@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camadas — collect city memory</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;margin:24px;max-width:760px;color:#1f2b2a;background:#eef3f1}
+button{font:inherit;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid #1f2b2a;background:#fff;cursor:pointer;margin:4px 8px 4px 0}
+pre{background:#fff;border:1px solid #d3ddd9;border-radius:10px;padding:12px;white-space:pre-wrap;max-height:50vh;overflow:auto}
+</style>
+</head>
+<body>
+<h1>Collect city memory</h1>
+<p>Gathers every geotagged Wikipedia article inside the test area of a city, in all of its source languages, merges them by Wikidata item, and computes a language-independent layer from the summed 30-day pageviews. Output: <code>memoria/places/&lt;city&gt;.json</code> (facts only; the texts the app speaks live in <code>&lt;city&gt;.hooks.json</code>, written from this memory). Runs in the browser because Wikipedia allows it from any page (CORS).</p>
+<p>
+  <button id="lis">Collect Lisbon</button>
+  <button id="bcn">Collect Barcelona</button>
+  <button id="dl" disabled>Download JSON</button>
+</p>
+<pre id="out">Ready.</pre>
+<script>
+// Kept in step with index.html: same test boxes as the OSM cache, same simulated routes.
+const CITY = {
+  lis:{name:"Lisbon", box:[38.700,-9.150,38.722,-9.120], langs:["pt","en","es","ca"],
+       route:[[38.7075,-9.1364],[38.7087,-9.1366],[38.7098,-9.1334],[38.7118,-9.1301],[38.7124,-9.1300],[38.7139,-9.1335]]},
+  bcn:{name:"Barcelona", box:[41.374,2.158,41.396,2.192], langs:["ca","es","en","pt"],
+       route:[[41.3870,2.1701],[41.3852,2.1730],[41.3840,2.1762],[41.3841,2.1775],[41.3837,2.1820],[41.3855,2.1838]]},
+};
+// Anchors from D3 / field-test plan: where well-known places must land. Used to set the thresholds.
+// Titles as written in the city's main Wikipedia (D3 anchors).
+const ANCHORS = {
+  lis:{pt:["Praça do Comércio","Sé de Lisboa"]},
+  bcn:{es:["Catedral de Barcelona","Basílica de Santa María del Mar"]},
+};
+const SKIP_TYPES=/^(city|adm|country|state|region|continent|globe|railwaystation)/;
+const NOT_PLACE=/^(L\d+ |Línia \d|Línea \d|Line \d|Linha |Metro de|Metro of|Metropolitano|Bombardeig|Bombardeo|Bombing of|Bombardeamento)/i;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const out=t=>{document.getElementById("out").textContent=t};
+let last=null;
+
+async function api(lang,params,tries=4){
+  const u=new URL(`https://${lang}.wikipedia.org/w/api.php`);
+  for(const [k,v] of Object.entries({format:"json",formatversion:2,origin:"*",maxlag:5,...params})) u.searchParams.set(k,v);
+  for(let i=0;i<tries;i++){
+    try{ const r=await fetch(u); const j=await r.json(); if(!j.error) return j; }catch(e){}
+    await sleep(800*(i+1));
+  }
+  throw new Error(`api ${lang} ${JSON.stringify(params).slice(0,80)}`);
+}
+function dist(a,b){const R=6371000,t=x=>x*Math.PI/180;const dLa=t(b[0]-a[0]),dLo=t(b[1]-a[1]);
+  const h=Math.sin(dLa/2)**2+Math.cos(t(a[0]))*Math.cos(t(b[0]))*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function distToRoute(p,route){ // metres from point to polyline (flat approximation, fine at city scale)
+  let best=Infinity; const k=111320, c=Math.cos(p[0]*Math.PI/180);
+  for(let i=0;i<route.length-1;i++){
+    const ax=route[i][1]*k*c, ay=route[i][0]*k, bx=route[i+1][1]*k*c, by=route[i+1][0]*k, px=p[1]*k*c, py=p[0]*k;
+    const dx=bx-ax, dy=by-ay, L=dx*dx+dy*dy||1; let t=((px-ax)*dx+(py-ay)*dy)/L; t=Math.max(0,Math.min(1,t));
+    best=Math.min(best,Math.hypot(px-ax-t*dx,py-ay-t*dy));
+  }
+  return best;
+}
+
+async function collect(cityKey,{log=out}={}){
+  const C=CITY[cityKey], [s,w,n,e]=C.box, inBox=(la,lo)=>la>=s&&la<=n&&lo>=w&&lo<=e;
+  // 3 x 3 grid of geosearch centres, radius 1 km each, so dense areas stay under the 500-result cap.
+  const centres=[]; for(let i=0;i<3;i++) for(let j=0;j<3;j++) centres.push([s+(n-s)*(i+.5)/3, w+(e-w)*(j+.5)/3]);
+  const byLang={};
+  for(const lang of C.langs){
+    const pages=new Map();
+    for(const [la,lo] of centres){
+      const j=await api(lang,{action:"query",list:"geosearch",gscoord:`${la}|${lo}`,gsradius:1000,gslimit:500,gsprop:"type|dim"});
+      for(const g of j.query?.geosearch||[]){
+        if(!inBox(g.lat,g.lon)) continue;
+        if(g.type&&SKIP_TYPES.test(g.type)) continue;
+        if(g.dim&&g.dim>=10000&&g.type!=="event") continue;
+        if(NOT_PLACE.test(g.title)) continue;
+        pages.set(g.pageid,{pageid:g.pageid,title:g.title,lat:g.lat,lon:g.lon,type:g.type||""});
+      }
+      log(`${C.name}: ${lang} ${pages.size} articles…`);
+    }
+    const ids=[...pages.keys()];
+    for(let i=0;i<ids.length;i+=50){
+      const j=await api(lang,{action:"query",pageids:ids.slice(i,i+50).join("|"),prop:"pageprops|pageviews|description",ppprop:"wikibase_item",pvipdays:30});
+      for(const pg of j.query?.pages||[]){
+        const p=pages.get(pg.pageid); if(!p) continue;
+        p.qid=pg.pageprops?.wikibase_item||""; p.desc=pg.description||"";
+        p.views=Object.values(pg.pageviews||{}).reduce((a,b)=>a+(b||0),0);
+      }
+    }
+    byLang[lang]=[...pages.values()];
+  }
+  // Merge by Wikidata item; articles without one stay as their own place.
+  const places=new Map();
+  for(const lang of C.langs) for(const p of byLang[lang]){
+    const id=p.qid||`${lang}:${p.pageid}`;
+    const q=places.get(id)||{id,lat:p.lat,lon:p.lon,titles:{},views:{},desc:{},type:p.type,total:0,top:0};
+    q.titles[lang]=p.title; q.views[lang]=p.views||0; if(p.desc) q.desc[lang]=p.desc;
+    q.total+=p.views||0; if((p.views||0)>q.top){q.top=p.views||0; q.lat=p.lat; q.lon=p.lon}
+    places.set(id,q);
+  }
+  const list=[...places.values()].sort((a,b)=>b.total-a.total);
+  // Language-independent thresholds for this city from the summed views: top 2 % icons, next 8 % known,
+  // next 25 % city, the rest neighbourhood; then make sure the anchor icons are icons.
+  const tot=list.map(p=>p.total);
+  const q=f=>tot[Math.min(tot.length-1,Math.floor(tot.length*f))]||0;
+  let th=[q(.02),q(.10),q(.35)];
+  for(const [lang,titles] of Object.entries(ANCHORS[cityKey])) for(const t of titles){
+    const p=list.find(x=>x.titles[lang]===t); if(p&&p.total<th[0]) th[0]=p.total; }
+  th=th.map(x=>Math.max(1,Math.round(x)));
+  for(const p of list){ p.layer=p.total>=th[0]?0:p.total>=th[1]?1:p.total>=th[2]?2:3;
+    p.route_m=Math.round(distToRoute([p.lat,p.lon],C.route)); delete p.top; }
+  const perLang=Object.fromEntries(C.langs.map(l=>[l,byLang[l].length]));
+  last={city:cityKey,built:new Date().toISOString(),box:C.box,langs:C.langs,thresholds_total_views_30d:th,
+        articles_per_lang:perLang,places:list};
+  const layers=[0,1,2,3].map(l=>list.filter(p=>p.layer===l).length);
+  log(`${C.name}: ${list.length} places (${JSON.stringify(perLang)} articles), layers ${layers.join("/")}, thresholds ${th.join("/")}. Within 40 m of the route: ${list.filter(p=>p.route_m<=40).length}.`);
+  document.getElementById("dl").disabled=false;
+  return last;
+}
+// Plain-text intro of an article, for writing the memory text (not spoken as is).
+async function intro(lang,title,sentences=6){
+  const j=await api(lang,{action:"query",prop:"extracts",titles:title,explaintext:1,exsentences:sentences,exsectionformat:"plain"});
+  return (j.query?.pages?.[0]?.extract||"").replace(/\s*\([^()]*\)/g,"").replace(/\s+/g," ").trim();
+}
+document.getElementById("lis").onclick=()=>collect("lis").catch(e=>out(String(e)));
+document.getElementById("bcn").onclick=()=>collect("bcn").catch(e=>out(String(e)));
+document.getElementById("dl").onclick=()=>{
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(last,null,1)],{type:"application/json"}));
+  a.download=`${last.city}.json`; a.click();
+};
+</script>
+</body>
+</html>
