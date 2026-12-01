@@ -190,7 +190,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.0-2026-12-01";
+const APP_VERSION = "v3.1-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -210,12 +210,17 @@ const WIKI_LIMIT = 200;      // artigos mais próximos por busca (no Gòtic em c
 const OSM_LIMIT = 500;
 const OSM_RADIUS = 600;     // m; consulta menor que a da Wikipédia porque o Overpass público anda sobrecarregado
 const MIN_REFETCH = 150;     // m; a nova busca acontece antes de sair da área coberta pela anterior
-const RETRY_AFTER_MS = 20000;// espera depois de uma falha, para não martelar as APIs a cada segundo
+const RETRY_AFTER_MS = 20000;// primeira espera depois de uma falha, para não martelar as APIs
+// v3.1: em 01/12/2026 (19:50) os quatro servidores públicos do Overpass falhavam ao mesmo tempo (502, 504 e >25 s).
+// Refazer a cada 20 s não adianta: a espera cresce 20 s → 1 min → 3 min → 5 min e volta a 20 s no primeiro acerto.
+const RETRY_MAX_MS = 300000;
 const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeout); os outros são espelhos públicos
   "https://overpass-api.de/api/interpreter",
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass.private.coffee/api/interpreter",
+  "https://overpass.kumi.systems/api/interpreter",
 ];
+let overpassFirst=0; // começa pelo último servidor que respondeu
 // Tipos de artigo geolocalizado que não são "lugar" (a cidade inteira, a região, o país)
 // v3: a story starts with a short hook; "Conta mais" plays the rest (docs/DECISIONS.md, D20).
 const HOOK_SENTENCES = 2, HOOK_MAX_CHARS = 260, MORE_SENTENCES = 12, MORE_MAX_CHARS = 320;
@@ -344,9 +349,10 @@ async function fetchOsm(lat,lon){
   // Tenta cada servidor com limite de 9 s; a v1 usava só o principal e um limite de 120 nós que,
   // no Gòtic, cortava pontos próximos (o Overpass não ordena por distância).
   let j=null, errs=[];
-  for(const ep of OVERPASS_ENDPOINTS){
+  for(let k=0;k<OVERPASS_ENDPOINTS.length;k++){
+    const idx=(overpassFirst+k)%OVERPASS_ENDPOINTS.length, ep=OVERPASS_ENDPOINTS[idx];
     const ac=new AbortController(); const tm=setTimeout(()=>ac.abort(),9000);
-    try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); break }
+    try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); overpassFirst=idx; break }
     catch(e){ clearTimeout(tm); errs.push(ep.split("/")[2]+": "+e.message) }
   }
   if(!j) throw new Error("osm "+errs.join("; "));
@@ -373,7 +379,7 @@ function osmToPois(elements,lat,lon){
 
 // Cada fonte (Wikipédia, OSM) tem seu próprio ciclo: posição da última busca, raio coberto, espera após falha.
 // Na v2 inicial as duas andavam juntas, e uma falha do Overpass só era refeita ~600 m depois.
-const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:""});
+const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:"",fails:0});
 S.fs={wiki:freshSrc(),osm:freshSrc()};
 function resetFetchState(){S.fs={wiki:freshSrc(),osm:freshSrc()}}
 function refresh(force){ refreshSrc("wiki",force); if(S.osm) refreshSrc("osm",force) }
@@ -390,16 +396,21 @@ async function refreshSrc(name,force){
     const list=await (name==="wiki"?fetchWiki(lat,lon,lang):fetchOsm(lat,lon));
     if(lang!==S.lang||S.fs[name]!==st) return; // trocou de idioma/cidade no meio da busca
     for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
-    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; via=list.via||"live";
+    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; st.fails=0; via=list.via||"live";
   }catch(e){
     if(S.fs[name]!==st) return;
-    errMsg=String(e?.message||e).slice(0,200); st.retry=Date.now()+RETRY_AFTER_MS; st.err=errMsg;
+    errMsg=String(e?.message||e).slice(0,200); st.fails++; st.retry=Date.now()+Math.min(RETRY_AFTER_MS*3**(st.fails-1),RETRY_MAX_MS); st.err=errMsg;
   }finally{ st.busy=false }
   logEvent("fetch",null,{fetch_src:name,fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
     fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(st.cov),fetch_err:errMsg,fetch_via:via});
   drawPois(); updateChips();
-  const failing=Object.entries(S.fs).filter(([k,v])=>v.err&&(k==="wiki"||S.osm)).map(([k])=>k==="wiki"?"Wikipédia":"OpenStreetMap");
-  setStatus(failing.length?`${S.pois.size} histórias. ${failing.join(" e ")} falhou, tento de novo em 20 s.`:`${S.pois.size} histórias por perto.`);
+  // v3.1: a Wikipédia é a fonte principal; placas do OSM são extra. Sem Wikipédia, o aviso é sério;
+  // sem OSM, só uma nota curta (o Overpass público cai com frequência, D5).
+  const wait=st=>{const s=Math.max(0,Math.round((st.retry-Date.now())/1000)); return s>=60?`${Math.round(s/60)} min`:`${s} s`};
+  const total=S.pois.size;
+  if(S.fs.wiki.err) setStatus(`Wikipédia não respondeu. Tento de novo em ${wait(S.fs.wiki)}.`);
+  else if(S.osm&&S.fs.osm.err) setStatus(`${total} histórias. Placas do OSM fora do ar agora.`);
+  else setStatus(`${total} histórias por perto.`);
   check();
 }
 

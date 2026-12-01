@@ -8,14 +8,14 @@ One page. Rewrite (do not append) at the end of every session.
 Field prototype + field test. Question being tested: do people prefer a guide that **converses** (short hook, more on request) over one that narrates, and do they go deep (layers 2–3)? Plan and pass/fail criteria: `docs/field-test-plan.pt.md` (Portuguese). Calendar (2026-12-02 → 12-13, decision 12-14) is **under review**: Balthazar asked to advance the build first (D20).
 
 ## Live
-- App: https://balthapaixao.github.io/camadas/ — **v2.2** on `main`. v3.0 waits in PR (`balthazar/redesign-v3`).
+- App: https://balthapaixao.github.io/camadas/ — **v2.2** on `main`. v3.1 waits in PR (`balthazar/redesign-v3`). Public Overpass was fully down on 2026-12-01 19:50; inside the test areas OSM comes from the static cache.
 - PR check `handoff-check` runs on pull requests. Route check: `python3 scripts/sim_check.py`.
 - City memory: Barcelona v1 (reviewed) · Lisbon v0 (draft; LIS-10/12/15 need a second source).
 
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/redesign-v3` | balthazar | v3.0: pastel strata design, short hooks + "Conta mais" by parts, depth control, `webapp-testing` + `scripts/sim_check.py`, D19–D21 | PR open — review on your phone, then merge |
+| `balthazar/redesign-v3` | balthazar | v3.1: pastel strata design, Overpass back-off (D22), short hooks + "Conta mais" by parts, depth control, `webapp-testing` + `scripts/sim_check.py`, D19–D21 | PR open — review on your phone, then merge |
 
 ## Next actions
 | # | What | Owner | When |
@@ -26,6 +26,7 @@ Field prototype + field test. Question being tested: do people prefer a guide th
 | 4 | Recruit 5 + 5 participants (Barcelona, Lisbon) | balthazar | per new calendar |
 | 5 | Review `memoria/lis.md` | balthazar | before Lisbon sessions |
 | 6 | Filter metro lines in Barcelona (D4 pending: "Línea 6" still plays) | any agent | before calibration |
+| 6b | When Overpass is back: widen the OSM cache beyond the test boxes (backlog 13) | balthazar (script runs on his machine) | when Overpass answers |
 | 7 | Add the partner as collaborator; optionally protect `main` | balthazar | any time |
 | 8 | After the test, if it passes: offline Writer + Verifier for real hooks (Wikipedia openings are definitions) | any agent | after decision |
 

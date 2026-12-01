@@ -201,6 +201,20 @@ def run(args):
                 page.wait_for_timeout(300)
                 log = page.evaluate("JSON.parse(localStorage.getItem('camadas.log')||'[]')")
                 header = page.evaluate("toCsv(S.log).split('\\n')[0].split(',')")
+                if scheme == "light" and city == "bcn":
+                    # Outside the cached areas with every Overpass server down (blocked here):
+                    # Wikipedia still works, the status says so briefly, and retries back off.
+                    r = page.evaluate("""async()=>{
+                        clearInterval(S.simTimer); setPos(41.4036,2.1744);
+                        await new Promise(r=>setTimeout(r,2500));
+                        const a={fails:S.fs.osm.fails, wait:S.fs.osm.retry-Date.now(), status:document.getElementById('status').textContent};
+                        await refreshSrc('osm',true);
+                        return {...a, fails2:S.fs.osm.fails, wait2:S.fs.osm.retry-Date.now()} }""")
+                    if not (r["fails"] >= 1 and "Placas do OSM" in r["status"]):
+                        fails.append(f"Overpass down: status/backoff wrong: {r}")
+                    if not (r["fails2"] == r["fails"] + 1 and r["wait2"] > 40000):
+                        fails.append(f"Overpass down: retry did not back off: {r}")
+                    notes.append(f"overpass-down: status '{r['status']}', waits {r['wait']//1000}s then {r['wait2']//1000}s")
                 ctx.close()
 
                 if header[:len(V1_COLUMNS)] != V1_COLUMNS:

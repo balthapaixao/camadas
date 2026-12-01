@@ -125,3 +125,11 @@ Balthazar's answers:
 - The four on/off chips allowed sets with gaps ({1,3}); the product question is how deep people go. The control now sets layers 0..N; tapping the deepest active layer goes up one. A saved v2 set with gaps loads as 0..max.
 - Still logged as one `layer_toggle` per changed layer, so the field-test metric (last depth per person) is read the same way.
 - Undo: restore `updateChips()` from v2.2.
+
+### D22. Overpass down: back off and say less (v3.1)
+- **[Measured]** 2026-12-01 19:50 (Madrid), from Balthazar's machine, query of 600 m around Eixample (outside the cached areas): overpass-api.de 502 in 0.1 s, maps.mail.ru 504 in 0.5 s, overpass.private.coffee and overpass.kumi.systems no answer in 25 s. Balthazar saw "OpenStreetMap falhou, tento de novo em 20 s".
+- Retrying every 20 s cannot help when all public servers are down. v3.1: wait 20 s → 1 min → 3 min → 5 min, reset on the first success; start with the last server that answered; kumi.systems added as a fourth server.
+- Status: only a Wikipedia failure is shown as a problem; an OSM failure becomes "N histórias. Placas do OSM fora do ar agora." (plaques are a layer-3 extra; inside the test areas the static cache is used anyway, D5).
+- `fetch` events with `fetch_err` are still logged, so reliability stays measurable.
+- Next, when Overpass is back: widen the static cache beyond the two test boxes (backlog).
+- Undo: set `RETRY_MAX_MS = RETRY_AFTER_MS`.

@@ -13,6 +13,7 @@ head_commit: 8e0cd13
 Balthazar (after merging PR #3): use taste-skill, explain the web-artifacts-builder conflict, pastel tones, propose and build the redesign now, shorter texts for more interactivity, add webapp-testing, ignore deadlines and advance as much as possible; review next steps at the end.
 
 ## Done
+- **v3.1 (after Balthazar reported "OpenStreetMap falhou, tento de novo em 20 s"):** all four public Overpass servers were down (measured, D22). Retries now back off 20 s → 1 min → 3 min → 5 min, start from the last server that answered, kumi.systems added; an OSM failure shows only "N histórias. Placas do OSM fora do ar agora." `sim_check.py` now also tests this (outside the cached box, Overpass blocked: status + 20 s then 60 s wait). Backlog 13: wider OSM cache.
 - `index.html` **v3.0** (`APP_VERSION = "v3.0-2026-12-01"`): pastel strata design (tokens in skill `camadas-ui`), greyscale map, Atkinson Hyperlegible Next, slim top bar, depth control ("até onde descer") replacing the chips, player with layer gauge, 2 × 2 actions (Conta mais | Pular / Gostei | Não curti), Registro moved into Ajustes, all UI copy shortened (no "·" strings, sentence case).
 - Narration in short turns: 2-sentence hook ≤ 260 chars (comma cut for long openings); "Conta mais" plays the next part ≤ 320 chars per tap; spoken cue on the first wiki story; per-utterance id so a cancelled hook cannot end the next part.
 - Saved v2 layer sets with gaps load as depth 0..N.
@@ -24,6 +25,7 @@ Balthazar (after merging PR #3): use taste-skill, explain the web-artifacts-buil
 - D19 (Balthazar: use taste-skill, add webapp-testing) — taste-skill local only; sim_check.
 - D20 (Balthazar: redesign now, pastel, short texts; supersedes D18 timing) — v3 design and short turns.
 - D21 — layers as a depth.
+- D22 — Overpass down: back off and say less (v3.1).
 
 ## State after this session
 - On branch `balthazar/redesign-v3`; Pages still serves v2.2 until merge.
@@ -47,7 +49,7 @@ Balthazar (after merging PR #3): use taste-skill, explain the web-artifacts-buil
 - `python3 scripts/handoff.py check` passes.
 - `pip install playwright && python3 -m playwright install chromium` once, then `python3 scripts/sim_check.py --shots shots` → `OK`. Look at `shots/*.png`.
 - Phone: https://raw.githack.com/balthapaixao/camadas/balthazar/redesign-v3/index.html → "Simular Lisboa" → "Começar passeio": short hook, then "Quer mais? Toque em Conta mais."; tap "Conta mais" twice: two short parts. Tap "Bairro" then "Cidade" in the depth control: Bairro switches off.
-- Export CSV (Ajustes › Registro do teste): header starts with the 12 v1 columns; `app` = `v3.0-2026-12-01`.
+- Export CSV (Ajustes › Registro do teste): header starts with the 12 v1 columns; `app` = `v3.1-2026-12-01`.
 
 ## Notes for the next agent
 - `play()` uses `S.playId`: speech `onend` from a cancelled utterance is ignored. Keep it, or "Conta mais" during a hook ends the new part.
