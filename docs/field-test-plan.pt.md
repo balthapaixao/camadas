@@ -3,7 +3,7 @@
 > **English summary:** two-week field test (2026-12-02 → 12-13) with 5 participants per city (Barcelona, then Lisbon). Each session = 20 min of app narration + 20 min of Balthazar acting as a conversational guide by phone (Wizard of Oz), then a short interview. Pass/fail criteria are fixed in §6 (6a: is conversation the differentiator? 6b: do deep layers interest people?). This file stays in Portuguese because it is read live during sessions.
 
 Período: quarta 2/12 a domingo 13/12/2026. Decisão: segunda 14/12.
-Versão do app: v2.1 (`balthapaixao.github.io/camadas`). Registro e análise: `analise/analisa.py`.
+Versão do app: v3.0 (`balthapaixao.github.io/camadas`): ganchos curtos, "Conta mais" por trechos, controle de profundidade. Teste com a mesma versão nas duas cidades. Registro e análise: `analise/analisa.py`.
 
 **Premissa:** você vai a Lisboa no fim de semana de 11 a 13/12. Se não der, veja "Plano B" no fim.
 
@@ -66,7 +66,7 @@ Com os limites v2, todas essas âncoras já caem onde deveriam. A calibração n
 3. **Ritmo:** narrações por 10 minutos. Se for mais de 8 sem respiro, baixe o raio ou desligue a camada 2 só no Gòtic, e anote isso como achado de densidade.
 4. **Não-lugares:** instituições (Generalitat, universidades, arquidiocese) que tocam como "ícone". Liste para filtrar.
 5. **Bateria:** % no início e no fim, com a tela ligada. Se gastar mais de 25% por hora, avise os participantes para virem com bateria cheia.
-6. **Voz:** se a voz en/es do seu iPhone soa aceitável. A catalã pode não existir.
+6. **Voz:** se a voz en/es do seu iPhone soa aceitável.
 
 Depois disso, **congele**: os mesmos limites, raio e versão para as 5 sessões da cidade. Ajuste no meio invalida a comparação.
 
@@ -76,7 +76,7 @@ Depois disso, **congele**: os mesmos limites, raio e versão para as 5 sessões 
 
 **Perfil:** 3 turistas de verdade + 2 moradores em cada cidade. Turistas: free walking tours (aborde no fim do tour), hostels, Couchsurfing Hangouts, grupos de Meetup de expatriados. Moradores: amigos de amigos, de preferência alguém que **não** seja da área de tecnologia.
 
-**Idioma:** cada pessoa usa o idioma em que lê melhor (registre). Em Barcelona, isso vai misturar es e en, e o catalão para moradores; o efeito do idioma entra na análise.
+**Idioma:** cada pessoa escolhe PT, EN ou ES no seletor da barra de cima (fica na coluna `lang` do CSV). Em Barcelona isso vai misturar es e en; o catalão saiu na v3.2 (D23). O efeito do idioma entra na análise.
 
 **Antes (5 min):**
 - Termo de consentimento: o app grava posição e cliques no celular; os dados ficam com você, anonimizados por código.
@@ -119,8 +119,8 @@ Do CSV (`python3 analise/analisa.py dados/*.csv`). As taxas são por pessoa e re
 | **Conclusão** por camada | `finished` ÷ `narrated` | Medida principal de atenção; não depende de a pessoa lembrar de apertar botão. |
 | **Pulos** por camada | `skip` ÷ `narrated` | Rejeição ativa. |
 | **Saldo** por camada | (`like` − `dislike`) ÷ `narrated` | Gosto declarado. Espere poucos cliques. |
-| **Quero mais** por camada | `deeper` ÷ `narrated` | Sinal de profundidade desejada. |
-| **Camadas desligadas** | último `layer_toggle` de cada pessoa | Se desligam a 3, a tese cai. |
+| **Conta mais** por camada | `deeper` ÷ `narrated` (e quantos trechos por história: `part`) | Sinal de profundidade desejada. Na v3 é o principal: o gancho é curto de propósito. |
+| **Profundidade escolhida** | último `layer_toggle` de cada pessoa (na v3 é "até onde descer") | Se sobem para ícones e não voltam ao bairro, a tese cai. |
 | **Densidade** | narrações e pontos com texto da camada 3 por 10 min | Responde a H1 (barata): há conteúdo profundo suficiente? |
 | **Confiabilidade** | eventos `fetch` com `fetch_err`; `fetch_via` | Separar "não gostou" de "não carregou". |
 

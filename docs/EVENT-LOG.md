@@ -21,7 +21,7 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `t` | ISO timestamp (UTC) |
 | `tester` | participant code typed in Registro (e.g. `B1-n`, `L3-c`) |
 | `mode` | `here` (real GPS), `lis` or `bcn` (simulation) |
-| `lang` | content language: `pt`, `es`, `ca`, `en` |
+| `lang` | language of screen, voice and content: `pt`, `en`, `es` (v3.2+, chosen in the top bar; `ca` only in logs before v3.2) |
 | `type` | event type (below) |
 | `key` | point id: `w:<lang>:<pageid>` (Wikipedia) or `o:<nodeid>` (OSM) |
 | `title` | point title |
@@ -47,15 +47,19 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `start` | Start/continue pressed | `thresholds` (a/b/c), `radius`, `osm_no_text`, `voice` |
 | `stop` | Pause pressed | — |
 | `fetch` | A data source finished (or failed) | `fetch_src` (wiki/osm), `fetch_via` (live/cache), `fetch_ms`, `fetch_new`, `fetch_l0..fetch_l3`, `coverage_m`, `fetch_err` |
-| `narrated` | A story started | `trigger` (auto/manual) |
-| `finished` | A story played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` |
+| `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3) |
+| `finished` | A story (or a "Conta mais" part) played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` (from v3: characters actually spoken in that turn) |
 | `like` / `dislike` | Buttons | — |
 | `skip` | Skip button | — |
-| `deeper` | "Quero mais deste" (longer extract) | `trigger` |
-| `layer_toggle` | Layer chip toggled | `layer`, `on` (true/false) |
+| `deeper` | "Conta mais" (v3; "Quero mais deste" before). v3: plays the next short part (≤ 320 characters); v2: re-read a longer extract | `trigger`, `part` (1, 2, … per story; v3) |
+| `layer_toggle` | A layer switched on or off. v3: the depth control can switch several at once (one event per layer) | `layer`, `on` (true/false) |
 | `settings` | Settings applied | `radius`, `thresholds`, `osm_no_text`, `voice` |
 | `teleport` | Map tapped in simulation | — |
 
 ## Derived metrics (see `analise/analisa.py`)
 
 Per person, then median across people, per city and layer: completion = finished ÷ narrated · skip rate · net like = (like − dislike) ÷ narrated · deeper rate · layers switched off at end.
+
+## Comparing versions
+
+Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes from repeated `deeper` (one per "Conta mais" tap); in v2 `narrated` read up to 4 sentences and `deeper` re-read 10. So completion and `chars` are not comparable across v2 and v3: compare cities and layers within one version.

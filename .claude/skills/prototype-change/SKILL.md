@@ -13,6 +13,7 @@ description: Rules and verification steps for changing the Camadas field prototy
 - UI text stays in Portuguese.
 
 ## Verify before opening a PR
+0. Run `python3 scripts/sim_check.py --shots shots` (Playwright, skill `webapp-testing`; Wikipedia mocked, add `--live` for the real API, `--leaflet DIR` if the CDN is blocked). It covers steps 3–4 below in light and dark; still look at the screenshots and do step 2 on a real phone for GPS and voice.
 1. Syntax: extract the `<script>` block and run `node --check` on it (or open the browser console and look for errors).
 2. Serve over HTTPS or localhost (`python3 -m http.server` works for simulation; GPS needs HTTPS → test on GitHub Pages after merge, or a preview host).
 3. Simulation **Lisboa** and **Barcelona**: choose the city, press Start, let the route run. Check in the console or the Registro dialog:

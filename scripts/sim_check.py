@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""Automated check of the two simulated routes (skill `prototype-change`, step 3).
+
+Runs index.html in headless Chrome with Playwright (skill `webapp-testing`), walks the
+Lisbon and Barcelona simulations with the voice replaced by a short timer, and checks:
+
+  - the CSV header still starts with the v1 columns, in order;
+  - every `narrated` has a matching `finished` or `skip` (no silent cut-offs, D7);
+  - OSM comes from the static cache inside the test areas;
+  - "Conta mais" plays only the continuation and logs `deeper`;
+  - while a story is shown, every action button is inside a 375 x 812 viewport and >= 44 px tall;
+  - no JavaScript errors in the console.
+
+It saves screenshots (light and dark, idle and playing) to --shots.
+
+By default Wikipedia is MOCKED (synthetic articles around each route), so the check runs offline
+and is repeatable. Use --live to call the real Wikipedia API (needs internet).
+If the Leaflet CDN is unreachable, pass --leaflet DIR with leaflet.js and leaflet.css
+(e.g. from `npm pack leaflet@1.9.4`).
+
+Usage:
+  python3 scripts/sim_check.py                    # mocked Wikipedia, both cities
+  python3 scripts/sim_check.py --live --shots shots
+Exit code 1 if any check fails.
+"""
+import argparse
+import functools
+import http.server
+import json
+import math
+import os
+import re
+import shutil
+import socketserver
+import sys
+import threading
+import urllib.parse
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+V1_COLUMNS = ["t", "tester", "mode", "lang", "type", "key", "title", "layer", "src", "views", "lat", "lon"]
+VIEWPORT = {"width": 375, "height": 812}
+
+LONG_TEXT = ("{title} é um lugar do centro com uma história curta para contar. "
+             "Foi construído no século XVIII depois de um incêndio. "
+             "Durante muitos anos serviu de mercado para o bairro. "
+             "Hoje recebe visitas guiadas aos sábados. "
+             "A fachada tem azulejos da fábrica que existia na rua ao lado. "
+             "Moradores contam que o sino foi trocado duas vezes. "
+             "O nome vem de uma família de comerciantes. "
+             "Em 1910 foi palco de um comício.")
+
+
+def free_port():
+    with socketserver.TCPServer(("127.0.0.1", 0), None) as s:
+        return s.server_address[1]
+
+
+def serve(directory, port):
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+    handler = functools.partial(Quiet, directory=str(directory))
+    httpd = socketserver.ThreadingTCPServer(("127.0.0.1", port), handler)
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    return httpd
+
+
+def fake_geosearch(lat, lon):
+    """40 articles in a spiral around the point, spread over the four layers."""
+    out = []
+    for i in range(40):
+        ang = i * 2.4
+        d = 15 + i * 9  # metres
+        dlat = d * math.cos(ang) / 111_320
+        dlon = d * math.sin(ang) / (111_320 * math.cos(math.radians(lat)))
+        pid = abs(hash((round(lat, 3), round(lon, 3), i))) % 10_000_000
+        out.append({"pageid": pid, "ns": 0, "title": f"Lugar {pid % 1000}", "lat": lat + dlat,
+                    "lon": lon + dlon, "dist": d, "type": "landmark", "dim": 100})
+    return out
+
+
+def views_for(pid):
+    return [4000, 800, 150, 20][pid % 4]  # one per layer for pt/es thresholds
+
+
+def mock_wiki(route):
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(route.request.url).query)
+    g = lambda k: q.get(k, [""])[0]
+    if g("list") == "geosearch":
+        lat, lon = map(float, g("gscoord").split("|"))
+        body = {"query": {"geosearch": fake_geosearch(lat, lon)}}
+    elif "pageviews" in g("prop"):
+        pages = []
+        for pid in g("pageids").split("|"):
+            v = views_for(int(pid))
+            pages.append({"pageid": int(pid), "description": "lugar de teste",
+                          "pageviews": {f"2026-11-{d:02d}": v // 30 for d in range(1, 31)}})
+        body = {"query": {"pages": pages}}
+    elif g("prop") == "extracts":
+        pid = int(g("pageids"))
+        n = int(g("exsentences") or 4)
+        sentences = re.split(r"(?<=\.) ", LONG_TEXT.format(title=f"Lugar {pid % 1000}"))
+        body = {"query": {"pages": [{"pageid": pid, "extract": " ".join(sentences[:n])}]}}
+    else:
+        body = {"query": {}}
+    route.fulfill(status=200, content_type="application/json", body=json.dumps(body))
+
+
+def launch(p):
+    exe = os.environ.get("CHROME") or shutil.which("google-chrome") or shutil.which("chromium")
+    try:
+        return p.chromium.launch(headless=True)
+    except Exception:
+        if not exe:
+            raise
+        return p.chromium.launch(headless=True, executable_path=exe)
+
+
+def run(args):
+    from playwright.sync_api import sync_playwright
+
+    port = free_port()
+    httpd = serve(ROOT, port)
+    url = f"http://127.0.0.1:{port}/index.html"
+    shots = Path(args.shots) if args.shots else None
+    if shots:
+        shots.mkdir(parents=True, exist_ok=True)
+    fails, notes = [], []
+
+    with sync_playwright() as p:
+        browser = launch(p)
+        for scheme in ("light", "dark"):
+            for city in ("lis", "bcn"):
+                ctx = browser.new_context(viewport=VIEWPORT, color_scheme=scheme, device_scale_factor=2)
+                page = ctx.new_page()
+                errors = []
+                page.on("pageerror", lambda e: errors.append(str(e)))
+                page.on("console", lambda m: m.type == "error" and errors.append(m.text))
+                if not args.live:
+                    page.route(re.compile(r"https://\w+\.wikipedia\.org/w/api\.php.*"), mock_wiki)
+                if args.leaflet:
+                    d = Path(args.leaflet)
+                    page.route("**/leaflet.min.js", lambda r: r.fulfill(path=str(d / "leaflet.js")))
+                    page.route("**/leaflet.min.css", lambda r: r.fulfill(path=str(d / "leaflet.css")))
+                # Map tiles and web fonts are not part of the check; keep it offline-safe.
+                page.route(re.compile(r".*tile\.openstreetmap\.org.*"), lambda r: r.fulfill(status=204, body=""))
+                page.route(re.compile(r".*fonts\.(googleapis|gstatic)\.com.*"), lambda r: r.abort())
+                page.route(re.compile(r".*overpass.*"), lambda r: r.abort())
+
+                page.goto(url)
+                page.wait_for_load_state("domcontentloaded")
+                page.evaluate("localStorage.clear()")
+                if scheme == "light" and city == "lis":
+                    # A v2 layer set with gaps must load as a depth (0..N).
+                    page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({layers:[1,3]}))""")
+                    page.reload()
+                    page.wait_for_timeout(300)
+                    got = page.evaluate("[...S.activeLayers].sort()")
+                    if got != [0, 1, 2, 3]:
+                        fails.append(f"saved layers [1,3] loaded as {got}, expected [0,1,2,3]")
+                    page.evaluate("localStorage.clear()")
+                # Run the routes in Portuguese (the default follows the device language).
+                page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({lang:'pt'}))""")
+                page.reload()
+                page.wait_for_timeout(500)
+                if scheme == "light" and city == "lis":
+                    # Language picker: English and Spanish screens carry no Portuguese UI words.
+                    pt_words = ["Começar", "Ajustes", "histórias", "Pular", "Gostei", "Conta mais", "Onde estou", "Bairro"]
+                    for lang in ("en", "es"):
+                        page.select_option("#lang", lang)
+                        page.wait_for_timeout(200)
+                        txt = page.evaluate("""document.body.innerText+' '+[...document.querySelectorAll('[aria-label]')]
+                            .map(e=>e.getAttribute('aria-label')).join(' ')+' '+[...document.querySelectorAll('option')].map(o=>o.textContent).join(' ')""")
+                        left = [w for w in pt_words if w in txt and not (lang == "es" and w in ("Ajustes",))]
+                        if left:
+                            fails.append(f"language {lang}: Portuguese left on screen: {left}")
+                        if page.evaluate("document.documentElement.lang") != lang:
+                            fails.append(f"language {lang}: <html lang> not updated")
+                    page.select_option("#lang", "pt")
+                    page.wait_for_timeout(200)
+                    notes.append("language picker: en and es screens checked")
+                if shots and city == "lis":
+                    page.screenshot(path=str(shots / f"idle-{scheme}.png"))
+                # Silent voice: each utterance "plays" for 1.2 s.
+                page.evaluate("speak=(t,cb)=>setTimeout(()=>cb&&cb(true),1200)")
+                page.select_option("#city", city)
+                page.wait_for_timeout(800)
+                page.evaluate("S.simSpeed=12")
+                page.click("#btnStart")
+                page.wait_for_function("document.getElementById('nowTitle').textContent.length>0", timeout=30000)
+                page.wait_for_timeout(300)
+
+                # Buttons inside the viewport and tall enough.
+                boxes = page.evaluate("""[...document.querySelectorAll('#sheet button, #layerChips button')]
+                    .filter(b=>b.offsetParent).map(b=>{const r=b.getBoundingClientRect();
+                    return {t:b.textContent.trim(),top:r.top,bottom:r.bottom,h:r.height}})""")
+                for b in boxes:
+                    if b["bottom"] > VIEWPORT["height"] + 0.5:
+                        fails.append(f"{scheme}/{city}: button '{b['t']}' below the fold (bottom {b['bottom']:.0f}px)")
+                    if b["h"] < 43.5:
+                        fails.append(f"{scheme}/{city}: button '{b['t']}' only {b['h']:.0f}px tall")
+                if shots:
+                    page.screenshot(path=str(shots / f"playing-{city}-{scheme}.png"))
+
+                # "Conta mais" on the first wiki story shown.
+                if page.is_visible("#btnDeeper"):
+                    hook = page.text_content("#nowText")
+                    page.click("#btnDeeper")
+                    page.wait_for_timeout(600)
+                    after = page.text_content("#nowText")
+                    if not after.startswith(hook.rstrip("…")) or len(after) <= len(hook):
+                        fails.append(f"{scheme}/{city}: 'Conta mais' did not append the continuation")
+                    if shots and scheme == "light":
+                        page.screenshot(path=str(shots / f"more-{city}-{scheme}.png"))
+
+                page.wait_for_timeout(args.walk * 1000)
+                page.click("#btnStop")
+                page.wait_for_timeout(300)
+                log = page.evaluate("JSON.parse(localStorage.getItem('camadas.log')||'[]')")
+                header = page.evaluate("toCsv(S.log).split('\\n')[0].split(',')")
+                if scheme == "light" and city == "bcn":
+                    # Outside the cached areas with every Overpass server down (blocked here):
+                    # Wikipedia still works, the status says so briefly, and retries back off.
+                    r = page.evaluate("""async()=>{
+                        clearInterval(S.simTimer); setPos(41.4036,2.1744);
+                        await new Promise(r=>setTimeout(r,2500));
+                        const a={fails:S.fs.osm.fails, wait:S.fs.osm.retry-Date.now(), status:document.getElementById('status').textContent};
+                        await refreshSrc('osm',true);
+                        return {...a, fails2:S.fs.osm.fails, wait2:S.fs.osm.retry-Date.now()} }""")
+                    if not (r["fails"] >= 1 and "Placas do OSM" in r["status"]):
+                        fails.append(f"Overpass down: status/backoff wrong: {r}")
+                    if not (r["fails2"] == r["fails"] + 1 and r["wait2"] > 40000):
+                        fails.append(f"Overpass down: retry did not back off: {r}")
+                    notes.append(f"overpass-down: status '{r['status']}', waits {r['wait']//1000}s then {r['wait2']//1000}s")
+                ctx.close()
+
+                if header[:len(V1_COLUMNS)] != V1_COLUMNS:
+                    fails.append(f"{scheme}/{city}: CSV header changed: {header[:12]}")
+                by = lambda t: [e for e in log if e["type"] == t]
+                narrated, finished, skips, deeper = by("narrated"), by("finished"), by("skip"), by("deeper")
+                # Each narrated/deeper ends in finished or skip, except the one cut by Pausar.
+                ended = len(finished) + len(skips)
+                started = len(narrated) + len(deeper)
+                if ended < started - 1:
+                    fails.append(f"{scheme}/{city}: {started} started, only {ended} finished or skipped")
+                osm = [e for e in by("fetch") if e.get("fetch_src") == "osm"]
+                if osm and any(e.get("fetch_via") != "cache" for e in osm):
+                    fails.append(f"{scheme}/{city}: OSM not served from cache: {[e.get('fetch_via') for e in osm]}")
+                if any(e.get("fetch_err") for e in by("fetch") if e.get("fetch_src") == "wiki"):
+                    fails.append(f"{scheme}/{city}: Wikipedia fetch error")
+                if not any(e.get("cue") == 1 for e in narrated if e.get("src") == "wiki"):
+                    notes.append(f"{scheme}/{city}: no first-story cue logged")
+                apps = {e.get("app") for e in log}
+                real_errors = [e for e in errors if "net::ERR" not in e and "Failed to load resource" not in e]
+                if real_errors:
+                    fails.append(f"{scheme}/{city}: console errors: {real_errors[:3]}")
+                layers = [sum(1 for e in narrated if e.get("layer") == l) for l in range(4)]
+                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} "
+                             f"finished={len(finished)} skip={len(skips)} deeper={len(deeper)} layers={layers}")
+        browser.close()
+    httpd.shutdown()
+
+    for n in notes:
+        print("  ", n)
+    if fails:
+        print("FAIL")
+        for f in fails:
+            print("  -", f)
+        return 1
+    print("OK — both routes, light and dark: buttons in view, CSV v1 header, no silent cut-offs, OSM from cache.")
+    return 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--live", action="store_true", help="use the real Wikipedia API instead of the mock")
+    ap.add_argument("--shots", help="folder for screenshots")
+    ap.add_argument("--walk", type=int, default=12, help="seconds to keep walking after the first story (default 12)")
+    ap.add_argument("--leaflet", help="folder with leaflet.js and leaflet.css, if the CDN is unreachable")
+    sys.exit(run(ap.parse_args()))

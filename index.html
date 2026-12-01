@@ -3,151 +3,185 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1d3b3a">
+<meta name="theme-color" content="#eef3f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172120" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Guia de rua que conta a história dos lugares por perto, do ícone à curiosidade do bairro.">
 <title>Camadas</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
-/* Layout: mapa em tela cheia, barra superior fina, painel inferior com o que está tocando. */
+/* v3 design (docs/UX-REVIEW.md, skill camadas-ui).
+   One idea carries the look: the four layers are strata, from sun (icons) to water (neighbourhood).
+   Pastel strata, a quiet grey map, ink for actions. One typeface, chosen for legibility outdoors. */
 :root{
-  --bg:#f3f1ec; --surface:#ffffff; --fg:#1b2423; --muted:#5d6967; --line:#d9dcd6;
-  --accent:#1d6b63; --accent-fg:#ffffff;
-  --l0:#b3412e; --l1:#c98a1b; --l2:#2f7d5b; --l3:#3b5ca8;
-  --display:"Fraunces",Georgia,serif; --body:"Inter",system-ui,-apple-system,sans-serif;
+  --bg:#eef3f1; --surface:#ffffff; --fg:#1f2b2a; --muted:#566461; --line:#d3ddd9;
+  --act:#1f2b2a; --act-fg:#ffffff;            /* ink buttons: the one strong colour */
+  --l0:#f5d77e; --l1:#f5b994; --l2:#a8d5b5; --l3:#9cc3e4;   /* sol, damasco, sálvia, água */
+  --stroke:#1f2b2a;
+  --font:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,-apple-system,sans-serif;
+  --r:14px;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#131817; --surface:#1c2322; --fg:#e8ecea; --muted:#9aa6a3; --line:#2e3836;
-  --accent:#4fb3a6; --accent-fg:#0d1413;
-  --l0:#e0715d; --l1:#e2ae4c; --l2:#5fb88d; --l3:#7d9be0; color-scheme:dark;}}
+  --bg:#172120; --surface:#1f2a29; --fg:#e6eeeb; --muted:#9db0ab; --line:#2f3d3b;
+  --act:#e6eeeb; --act-fg:#172120; --stroke:#0f1615; color-scheme:dark;}}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);display:flex;flex-direction:column;overflow:hidden}
-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
-  padding:calc(env(safe-area-inset-top,0px) + 8px) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));
-  background:var(--surface);border-bottom:1px solid var(--line);z-index:500}
-h1{font:600 20px/1 var(--display);margin:0;letter-spacing:.2px}
-.spacer{flex:1}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 var(--font);display:flex;flex-direction:column;overflow:hidden;-webkit-font-smoothing:antialiased}
 select,button,input{font:inherit;color:inherit}
-select,input[type=number]{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
-button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer}
-button.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
-button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#map{flex:1;min-height:0}
-.layers{display:flex;gap:6px;flex-wrap:wrap}
-.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 10px;border:1px solid var(--line);font-size:13px;user-select:none;cursor:pointer;background:var(--surface)}
-.chip .dot{width:10px;height:10px;border-radius:50%}
-.chip[aria-pressed=false]{opacity:.45}
-.chip .n{color:var(--muted);font-variant-numeric:tabular-nums}
+button{min-height:44px;border:1.5px solid var(--line);background:var(--surface);border-radius:var(--r);padding:8px 16px;cursor:pointer;font-weight:700}
+button:active{transform:translateY(1px)}
+button.act{background:var(--act);color:var(--act-fg);border-color:var(--act)}
+button.quiet{border-color:transparent;background:transparent;padding:8px 10px}
+select,input[type=number],input[type=text]{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px}
+:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+
+/* Top bar: name, city, settings; below it the depth control. */
+header{background:var(--surface);border-bottom:1px solid var(--line);z-index:500;
+  padding:calc(env(safe-area-inset-top,0px) + 8px) max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px));
+  display:flex;flex-direction:column;gap:8px}
+.bar{display:flex;align-items:center;gap:8px}
+/* v3.2: the name stays for screen readers; the space goes to the city and language pickers (375 px). */
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button.icon{width:44px;padding:0;font-size:22px;font-weight:400;flex:none}
+#city{flex:1;min-width:0}
+.lang{flex:none;width:68px;padding:8px 6px;font-weight:700}
+/* Depth control: four strata; tapping one plays every layer down to it. */
+.depth{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0;padding:0;border:0}
+.depth button{min-height:44px;padding:4px 6px;border-radius:10px;font-weight:700;font-size:14px;line-height:1.15;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;border:1.5px solid var(--line);background:var(--surface)}
+.depth button .n{font-weight:400;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.depth button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#1f2b2a}
+.depth button[aria-pressed=true] .n{color:#3b4846}
+
+#map{flex:1;min-height:0;background:var(--bg)}
+/* A quiet map so the strata read first. */
+.leaflet-tile-pane{filter:grayscale(1) contrast(.88) brightness(1.06)}
+@media (prefers-color-scheme:dark){.leaflet-tile-pane{filter:grayscale(1) invert(.9) contrast(.85) brightness(.9)}}
+.leaflet-container{font:14px/1.4 var(--font)}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--fg)}
+.leaflet-popup-content b{font-size:16px}
+.leaflet-popup-content .meta{color:var(--muted);font-size:13px;margin:2px 0 8px}
+.leaflet-control-zoom a{background:var(--surface)!important;color:var(--fg)!important}
+.me{width:18px;height:18px;border-radius:50%;background:var(--fg);border:3px solid var(--surface);box-shadow:0 0 0 2px var(--fg)}
+
+/* Player */
 #sheet{background:var(--surface);border-top:1px solid var(--line);z-index:500;
-  padding:10px max(14px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 10px) max(14px,env(safe-area-inset-left,0px));
-  display:flex;flex-direction:column;gap:8px;max-height:45vh;overflow:hidden}
-/* v2.2: actions stay visible; only the story text scrolls (docs/UX-REVIEW.md, P0). */
-#sheet button{min-height:44px}
-.now{display:flex;flex-direction:column;min-height:0}
+  padding:12px max(14px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 12px) max(14px,env(safe-area-inset-left,0px));
+  display:flex;flex-direction:column;gap:10px;max-height:52vh;overflow:hidden}
+.top{display:flex;align-items:center;gap:10px}
+.status{font-size:14px;color:var(--muted);flex:1}
+#btnStart{flex:1}
+.now{display:flex;flex-direction:column;gap:4px;min-height:0}
 .now[hidden]{display:none}
-.now .badge{align-self:flex-start}
-.now .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;flex:none}
-.status{font-size:13px;color:var(--muted)}
-.now h2{font:600 18px/1.2 var(--display);margin:2px 0 4px;text-wrap:balance}
-.now p{margin:0;max-width:65ch;min-height:3em;overflow:auto;overscroll-behavior:contain}
-.badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;border-radius:4px;padding:2px 6px}
+.where{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+/* The gauge: four bars, filled down to the story's layer. The one moving part. */
+.gauge{display:inline-grid;grid-template-rows:repeat(4,5px);gap:2px;width:26px;flex:none}
+.gauge i{display:block;border-radius:2px;background:var(--line);transition:background .4s ease}
+.gauge i.on{background:var(--c)}
+.now h2{font-size:21px;line-height:1.2;font-weight:700;margin:0;text-wrap:balance}
+.now p{margin:0;max-width:62ch;min-height:3em;overflow:auto;overscroll-behavior:contain}
+.src{font-size:13px;color:var(--muted)}
+.src a{color:inherit;text-decoration-thickness:1px;text-underline-offset:2px}
+.now .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;flex:none}
+#btnDeeper{background:var(--c,var(--l2));border-color:var(--c,var(--l2));color:#1f2b2a}
+.now .actions .wide{grid-column:1/-1}
+
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--fg);width:min(520px,94vw);padding:18px}
+dialog::backdrop{background:rgba(15,22,21,.4)}
+dialog h3{font-size:19px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr auto;gap:10px 12px;align-items:center}
+.grid label{font-size:15px}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.src{font-size:12px;color:var(--muted)}
-.src a{color:var(--accent)}
-dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--fg);max-width:min(520px,92vw);padding:18px}
-dialog::backdrop{background:rgba(0,0,0,.35)}
-dialog h3{font:600 18px var(--display);margin:0 0 10px}
-.grid{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center}
-.grid label{font-size:14px}
-.hint{font-size:12px;color:var(--muted);margin:8px 0 0}
-.leaflet-popup-content{font:14px/1.4 var(--body)}
-.leaflet-popup-content b{font-family:var(--display)}
-.me{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+.end{justify-content:flex-end;margin-top:16px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Camadas</h1>
-  <select id="city" aria-label="Cidade">
-    <option value="here">Onde estou (GPS)</option>
-    <option value="lis">Lisboa · simulação</option>
-    <option value="bcn">Barcelona · simulação</option>
-  </select>
-  <div class="layers" id="layerChips"></div>
-  <span class="spacer"></span>
-  <button id="btnSettings" type="button">Ajustes</button>
-  <button id="btnLog" type="button">Registro</button>
+  <div class="bar">
+    <h1>Camadas</h1>
+    <select id="city" data-i18n-aria="city">
+      <option value="here" data-i18n="cityHere">Onde estou</option>
+      <option value="lis" data-i18n="cityLis">Simular Lisboa</option>
+      <option value="bcn" data-i18n="cityBcn">Simular Barcelona</option>
+    </select>
+    <select id="lang" class="lang" data-i18n-aria="language">
+      <option value="pt" lang="pt">PT</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option>
+    </select>
+    <button id="btnSettings" class="quiet icon" type="button" data-i18n-aria="settings" aria-label="Ajustes">⚙︎</button>
+  </div>
+  <fieldset class="depth" id="layerChips" data-i18n-aria="depth"></fieldset>
 </header>
 <div id="map"></div>
-<section id="sheet">
-  <div class="row">
-    <button id="btnStart" class="primary" type="button">Começar passeio</button>
-    <button id="btnStop" type="button" hidden>Pausar</button>
-    <span class="status" id="status">Escolha a cidade e toque em Começar. O som só funciona depois de um toque.</span>
+<section id="sheet" aria-live="polite">
+  <div class="top">
+    <button id="btnStart" class="act" type="button" data-i18n="start">Começar passeio</button>
+    <span class="status" id="status" hidden></span>
+    <button id="btnStop" type="button" hidden data-i18n="pause">Pausar</button>
   </div>
   <div class="now" id="now" hidden>
-    <span class="badge" id="nowBadge"></span>
+    <div class="where"><span class="gauge" id="nowGauge" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="nowBadge"></span></div>
     <h2 id="nowTitle"></h2>
     <p id="nowText"></p>
     <div class="src" id="nowSrc"></div>
     <div class="actions">
-      <button id="btnLike" type="button">Gostei</button>
-      <button id="btnDislike" type="button">Não curti</button>
-      <button id="btnSkip" type="button">Pular</button>
-      <button id="btnDeeper" type="button">Quero mais deste</button>
+      <button id="btnDeeper" type="button" data-i18n="more">Conta mais</button>
+      <button id="btnSkip" type="button" data-i18n="skip">Pular</button>
+      <button id="btnLike" type="button" data-i18n="like">Gostei</button>
+      <button id="btnDislike" type="button" data-i18n="dislike">Não curti</button>
     </div>
   </div>
 </section>
 
 <dialog id="dlgSettings">
-  <h3>Ajustes</h3>
+  <h3 data-i18n="settings">Ajustes</h3>
   <div class="grid">
-    <label for="lang">Idioma das histórias</label>
-    <select id="lang"><option value="pt">Português</option><option value="es">Español</option><option value="ca">Català</option><option value="en">English</option></select>
-    <label for="radius">Raio de disparo (m)</label>
-    <input id="radius" type="number" min="10" max="200" step="5">
-    <label for="voice">Voz</label>
-    <span class="row" style="gap:6px;flex-wrap:nowrap"><select id="voice" style="max-width:170px"></select><button id="btnVoiceTest" type="button" aria-label="Ouvir amostra da voz">▶</button></span>
-    <label for="rate">Velocidade da voz</label>
+    <label for="voice" data-i18n="voice">Voz</label>
+    <span class="row" style="gap:6px;flex-wrap:nowrap"><select id="voice" style="max-width:170px"></select><button id="btnVoiceTest" type="button" data-i18n-aria="voiceTest">▶</button></span>
+    <label for="rate" data-i18n="rate">Velocidade da voz</label>
     <input id="rate" type="number" min="0.6" max="1.6" step="0.1">
-    <label for="t0">Camada 0 se visitas/30d ≥</label>
+    <label for="radius" data-i18n="radius">Distância para tocar (m)</label>
+    <input id="radius" type="number" min="10" max="200" step="5">
+    <label for="t0" data-i18n="t0">Ícone a partir de (visitas no mês)</label>
     <input id="t0" type="number" min="0" step="100">
-    <label for="t1">Camada 1 se visitas/30d ≥</label>
+    <label for="t1" data-i18n="t1">Conhecido a partir de</label>
     <input id="t1" type="number" min="0" step="50">
-    <label for="t2">Camada 2 se visitas/30d ≥</label>
+    <label for="t2" data-i18n="t2">Da cidade a partir de</label>
     <input id="t2" type="number" min="0" step="10">
-    <label for="osm">Incluir placas e memoriais (OSM)</label>
+    <label for="osm" data-i18n="osm">Placas e memoriais do OpenStreetMap</label>
     <input id="osm" type="checkbox">
-    <label for="osmNoText">Narrar marcos do OSM sem texto (só o nome)</label>
+    <label for="osmNoText" data-i18n="osmNoText">Tocar placas sem texto</label>
     <input id="osmNoText" type="checkbox">
-    <label for="simSpeed">Velocidade da simulação (×)</label>
+    <label for="simSpeed" data-i18n="simSpeed">Velocidade da simulação (×)</label>
     <input id="simSpeed" type="number" min="1" max="30" step="1">
   </div>
-  <p class="hint">Vozes melhores no iPhone: Ajustes → Acessibilidade → Conteúdo Falado → Vozes, baixe uma voz "Aprimorada" ou "Premium" do idioma e reabra o app. "Automática" escolhe a melhor que o aparelho expõe.</p>
-  <p class="hint">A camada vem da audiência do artigo na Wikipédia do idioma escolhido (visitas nos últimos 30 dias). Abaixo do limite da camada 2, o ponto vai para a camada 3, junto com placas e memoriais do OpenStreetMap. Os limites são hipóteses para calibrar na rua.</p>
-  <div class="row" style="margin-top:14px;justify-content:flex-end">
-    <button id="btnCloseSettings" class="primary" type="button">Aplicar</button>
+  <p class="hint" data-i18n="hintLayers">A camada vem das visitas ao artigo na Wikipédia no último mês. Abaixo de "Da cidade", vai para o bairro.</p>
+  <p class="hint" data-i18n="hintIos">iPhone: vozes melhores em Ajustes › Acessibilidade › Conteúdo Falado › Vozes.</p>
+  <div class="row end">
+    <button id="btnLog" type="button" data-i18n="log">Registro do teste</button>
+    <button id="btnCloseSettings" class="act" type="button" data-i18n="save">Salvar ajustes</button>
   </div>
 </dialog>
 
 <dialog id="dlgLog">
-  <h3>Registro do teste</h3>
-  <p id="logSummary" class="status"></p>
+  <h3 data-i18n="log">Registro do teste</h3>
+  <p id="logSummary" class="hint" style="margin-top:0;white-space:pre-line"></p>
   <div class="grid" style="margin-top:8px">
-    <label for="tester">Nome ou código do participante</label>
-    <input id="tester" type="text" style="background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px;width:160px">
+    <label for="tester" data-i18n="tester">Código do participante</label>
+    <input id="tester" type="text" style="width:150px">
   </div>
-  <div class="row" style="margin-top:14px;justify-content:flex-end">
-    <button id="btnExportCsv" type="button">Baixar CSV</button>
-    <button id="btnExportJson" type="button">Baixar JSON</button>
-    <button id="btnClearLog" type="button">Apagar registro</button>
-    <button id="btnCloseLog" class="primary" type="button">Fechar</button>
+  <p class="hint" data-i18n="hintLog">Fica só neste celular. Baixe depois de cada sessão.</p>
+  <div class="row end">
+    <button id="btnExportCsv" type="button" data-i18n="csv">Baixar CSV</button>
+    <button id="btnExportJson" type="button" data-i18n="json">Baixar JSON</button>
+    <button id="btnClearLog" type="button" data-i18n="clear">Apagar registro</button>
+    <button id="btnCloseLog" class="act" type="button" data-i18n="close">Fechar</button>
   </div>
-  <p class="hint">O registro fica só neste celular. Baixe depois de cada sessão de teste.</p>
 </dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -155,20 +189,20 @@ dialog h3{font:600 18px var(--display);margin:0 0 10px}
 "use strict";
 // ---------- Config ----------
 const LAYERS = [
-  {id:0, name:"Ícones",   color:"--l0"},
-  {id:1, name:"Conhecidos", color:"--l1"},
-  {id:2, name:"Da cidade", color:"--l2"},
-  {id:3, name:"Do bairro", color:"--l3"},
+  {id:0, name:"Ícone",      short:"Ícones",     color:"--l0"},
+  {id:1, name:"Conhecido",  short:"Conhecidos", color:"--l1"},
+  {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
+  {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v2.2-2026-12-01";
+const APP_VERSION = "v3.2-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
 const DEFAULT_THRESHOLDS = {
-  en:[2000,700,120], es:[2000,500,80], pt:[1000,300,60], ca:[600,150,30]
+  en:[2000,700,120], es:[2000,500,80], pt:[1000,300,60]
 };
 const THRESHOLDS_VERSION = 2; // limites salvos de versões anteriores são descartados
-const VOICE_LANG = {pt:"pt-BR", es:"es-ES", ca:"ca-ES", en:"en-GB"};
+const VOICE_LANG = {pt:"pt-BR", es:"es-ES", en:"en-GB"};
 const CITIES = {
   lis:{center:[38.7098,-9.1334], lang:"pt", route:[
     [38.7075,-9.1364],[38.7087,-9.1366],[38.7098,-9.1334],[38.7118,-9.1301],[38.7124,-9.1300],[38.7139,-9.1335]]},
@@ -180,13 +214,20 @@ const WIKI_LIMIT = 200;      // artigos mais próximos por busca (no Gòtic em c
 const OSM_LIMIT = 500;
 const OSM_RADIUS = 600;     // m; consulta menor que a da Wikipédia porque o Overpass público anda sobrecarregado
 const MIN_REFETCH = 150;     // m; a nova busca acontece antes de sair da área coberta pela anterior
-const RETRY_AFTER_MS = 20000;// espera depois de uma falha, para não martelar as APIs a cada segundo
+const RETRY_AFTER_MS = 20000;// primeira espera depois de uma falha, para não martelar as APIs
+// v3.1: em 01/12/2026 (19:50) os quatro servidores públicos do Overpass falhavam ao mesmo tempo (502, 504 e >25 s).
+// Refazer a cada 20 s não adianta: a espera cresce 20 s → 1 min → 3 min → 5 min e volta a 20 s no primeiro acerto.
+const RETRY_MAX_MS = 300000;
 const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeout); os outros são espelhos públicos
   "https://overpass-api.de/api/interpreter",
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass.private.coffee/api/interpreter",
+  "https://overpass.kumi.systems/api/interpreter",
 ];
+let overpassFirst=0; // começa pelo último servidor que respondeu
 // Tipos de artigo geolocalizado que não são "lugar" (a cidade inteira, a região, o país)
+// v3: a story starts with a short hook; "Conta mais" plays the rest (docs/DECISIONS.md, D20).
+const HOOK_SENTENCES = 2, HOOK_MAX_CHARS = 260, MORE_SENTENCES = 12, MORE_MAX_CHARS = 320;
 const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railwaystation)/; // estações de metrô enchiam a fila no Gòtic
 
 // ---------- Estado ----------
@@ -206,23 +247,115 @@ const store = {
   set(k,v){try{localStorage.setItem("camadas."+k,JSON.stringify(v))}catch(e){}}
 };
 (function load(){
+  const nav=(navigator.language||"pt").slice(0,2); S.lang=["en","es"].includes(nav)?nav:"pt"; // primeiro uso: idioma do aparelho
   const saved=store.get("settings",null);
   if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{}});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
-    if(saved.layers) S.activeLayers=new Set(saved.layers);}
+    // v3: camadas são uma profundidade (0 até N). Um conjunto salvo pela v2 com buracos ({1,2,3}) vira 0..N.
+    if(saved.layers?.length){ const d=Math.max(...saved.layers); S.activeLayers=new Set([0,1,2,3].filter(l=>l<=d)); }
+    if(!["pt","en","es"].includes(S.lang)) S.lang="es"; } // v3.2: catalão saiu; quem usava ca passa a espanhol
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
 function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-// v2.2: dark or white text on a coloured badge, whichever contrasts more (WCAG relative luminance).
-function onColor(hex){
-  const c=(hex.match(/[0-9a-f]{2}/gi)||["ff","ff","ff"]).slice(0,3).map(x=>{const v=parseInt(x,16)/255;return v<=0.03928?v/12.92:((v+0.055)/1.055)**2.4;});
-  const l=0.2126*c[0]+0.7152*c[1]+0.0722*c[2];
-  return (1.05/(l+0.05))>=((l+0.05)/0.0525)?"#ffffff":"#111816";
+function setStatus(t){const s=$("status"); s.textContent=t; s.hidden=!t}
+
+// ---------- Idioma (v3.2) ----------
+// Um idioma só para tudo: textos da tela, voz e Wikipédia (D23). Catalão saiu.
+const LANGS = ["pt","en","es"];
+const NUM_LOCALE = {pt:"pt-BR", en:"en-GB", es:"es-ES"};
+const I18N = {
+pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Cidade", language:"Idioma",
+  settings:"Ajustes", depth:"Até onde descer", start:"Começar passeio", resume:"Continuar passeio", pause:"Pausar",
+  more:"Conta mais", skip:"Pular", like:"Gostei", dislike:"Não curti",
+  voice:"Voz", voiceTest:"Ouvir a voz", rate:"Velocidade da voz", radius:"Distância para tocar (m)",
+  t0:"Ícone a partir de (visitas no mês)", t1:"Conhecido a partir de", t2:"Da cidade a partir de",
+  osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)",
+  hintLayers:'A camada vem das visitas ao artigo na Wikipédia no último mês. Abaixo de "Da cidade", vai para o bairro.',
+  hintIos:"iPhone: vozes melhores em Ajustes › Acessibilidade › Conteúdo Falado › Vozes.",
+  log:"Registro do teste", save:"Salvar ajustes", tester:"Código do participante",
+  hintLog:"Fica só neste celular. Baixe depois de cada sessão.", csv:"Baixar CSV", json:"Baixar JSON",
+  clear:"Apagar registro", clearArmed:"Toque de novo para apagar", close:"Fechar",
+  layer:["Ícone","Conhecido","Da cidade","Do bairro"], layerShort:["Ícones","Conhecidos","Cidade","Bairro"],
+  stories:n=>n===1?"1 história":`${n} histórias`,
+  searching:"Buscando histórias…", nearby:n=>`${n} histórias por perto.`,
+  wikiDown:w=>`Wikipédia não respondeu. Tento de novo em ${w}.`, osmDown:n=>`${n} histórias. Placas do OSM fora do ar agora.`,
+  routeEnd:"Fim da rota. Toque no mapa para andar.", sim:"Simulação. Toque no mapa para andar.", locating:"Procurando você…",
+  noGeo:"Este navegador não mostra sua localização. Use a simulação.",
+  geoDenied:"Localização bloqueada. Libere no navegador ou use a simulação.", noFix:"Sem sinal de GPS ainda. Vá para um lugar aberto.",
+  away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas no mês`,
+  srcWiki:(lang,n)=>`Wikipédia em ${lang}, ${n} visitas no mês. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Abrir fonte",
+  langName:{pt:"português",en:"inglês",es:"espanhol"}, playNow:"Ouvir agora",
+  noText:k=>`${k} sem texto registrado.`, cue:"Quer mais? Toque em Conta mais.",
+  noMore:"Isso é tudo o que a fonte diz sobre este lugar.", go:"Vamos lá.",
+  auto:"Automática", noVoice:"nenhuma voz neste idioma", sample:"Esta rua tem uma história que pouca gente conhece.",
+  kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico",other:"Marco histórico"},
+  events:n=>`${n} eventos.`, perLayer:(l,n,f,lk,dl,sk)=>`C${l}: ${n} ouvidos, ${f} até o fim, ${lk} gostei, ${dl} não curti, ${sk} pulados`},
+en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelona", city:"City", language:"Language",
+  settings:"Settings", depth:"How deep to go", start:"Start walk", resume:"Continue walk", pause:"Pause",
+  more:"Tell me more", skip:"Skip", like:"Like", dislike:"Not for me",
+  voice:"Voice", voiceTest:"Play a sample", rate:"Voice speed", radius:"Play within (m)",
+  t0:"Icon from (views a month)", t1:"Known from", t2:"City from",
+  osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)",
+  hintLayers:'The layer comes from the article\'s Wikipedia views in the last month. Below "City", it goes to "Local".',
+  hintIos:"iPhone: better voices in Settings › Accessibility › Spoken Content › Voices.",
+  log:"Test log", save:"Save settings", tester:"Participant code",
+  hintLog:"Stays on this phone only. Download it after each session.", csv:"Download CSV", json:"Download JSON",
+  clear:"Delete log", clearArmed:"Tap again to delete", close:"Close",
+  layer:["Icon","Known","City","Local"], layerShort:["Icons","Known","City","Local"],
+  stories:n=>n===1?"1 story":`${n} stories`,
+  searching:"Looking for stories…", nearby:n=>`${n} stories nearby.`,
+  wikiDown:w=>`Wikipedia did not answer. Trying again in ${w}.`, osmDown:n=>`${n} stories. OSM plaques are down right now.`,
+  routeEnd:"End of the route. Tap the map to walk.", sim:"Simulation. Tap the map to walk.", locating:"Finding you…",
+  noGeo:"This browser does not share your location. Use the simulation.",
+  geoDenied:"Location blocked. Allow it in the browser or use the simulation.", noFix:"No GPS signal yet. Move to an open spot.",
+  away:(l,d)=>`${l}, ${d} m away`, views:n=>`${n} views last month`,
+  srcWiki:(lang,n)=>`Wikipedia in ${lang}, ${n} views last month. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"View source",
+  langName:{pt:"Portuguese",en:"English",es:"Spanish"}, playNow:"Play now",
+  noText:k=>`${k} with no recorded text.`, cue:"Want more? Tap Tell me more.",
+  noMore:"That is all the source says about this place.", go:"Let's go.",
+  auto:"Automatic", noVoice:"no voice for this language", sample:"This street has a story few people know.",
+  kinds:{plaque:"Plaque",memorial:"Memorial",monument:"Monument",tile:"Tile panel",wayside_shrine:"Wayside shrine",ruins:"Ruins",archaeological_site:"Archaeological site",building:"Historic building",other:"Historic marker"},
+  events:n=>`${n} events.`, perLayer:(l,n,f,lk,dl,sk)=>`L${l}: ${n} heard, ${f} to the end, ${lk} liked, ${dl} not for me, ${sk} skipped`},
+es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Ciudad", language:"Idioma",
+  settings:"Ajustes", depth:"Hasta dónde bajar", start:"Empezar paseo", resume:"Seguir paseo", pause:"Pausar",
+  more:"Cuéntame más", skip:"Saltar", like:"Me gusta", dislike:"No me gusta",
+  voice:"Voz", voiceTest:"Escuchar la voz", rate:"Velocidad de la voz", radius:"Distancia para sonar (m)",
+  t0:"Icono desde (visitas al mes)", t1:"Conocido desde", t2:"De la ciudad desde",
+  osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)",
+  hintLayers:'La capa sale de las visitas al artículo en Wikipedia el último mes. Por debajo de "Ciudad", va al barrio.',
+  hintIos:"iPhone: mejores voces en Ajustes › Accesibilidad › Contenido leído › Voces.",
+  log:"Registro de la prueba", save:"Guardar ajustes", tester:"Código del participante",
+  hintLog:"Se queda solo en este móvil. Descárgalo después de cada sesión.", csv:"Descargar CSV", json:"Descargar JSON",
+  clear:"Borrar registro", clearArmed:"Toca otra vez para borrar", close:"Cerrar",
+  layer:["Icono","Conocido","De la ciudad","Del barrio"], layerShort:["Iconos","Conocidos","Ciudad","Barrio"],
+  stories:n=>n===1?"1 historia":`${n} historias`,
+  searching:"Buscando historias…", nearby:n=>`${n} historias cerca.`,
+  wikiDown:w=>`Wikipedia no respondió. Reintento en ${w}.`, osmDown:n=>`${n} historias. Las placas de OSM no responden ahora.`,
+  routeEnd:"Fin de la ruta. Toca el mapa para andar.", sim:"Simulación. Toca el mapa para andar.", locating:"Buscándote…",
+  noGeo:"Este navegador no comparte tu ubicación. Usa la simulación.",
+  geoDenied:"Ubicación bloqueada. Permítela en el navegador o usa la simulación.", noFix:"Todavía sin señal de GPS. Ve a un lugar abierto.",
+  away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas al mes`,
+  srcWiki:(lang,n)=>`Wikipedia en ${lang}, ${n} visitas el último mes. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Ver fuente",
+  langName:{pt:"portugués",en:"inglés",es:"español"}, playNow:"Escuchar ahora",
+  noText:k=>`${k} sin texto registrado.`, cue:"¿Quieres más? Toca Cuéntame más.",
+  noMore:"Eso es todo lo que dice la fuente sobre este lugar.", go:"Vamos allá.",
+  auto:"Automática", noVoice:"ninguna voz en este idioma", sample:"Esta calle tiene una historia que poca gente conoce.",
+  kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Hornacina",ruins:"Ruinas",archaeological_site:"Yacimiento arqueológico",building:"Edificio histórico",other:"Hito histórico"},
+  events:n=>`${n} eventos.`, perLayer:(l,n,f,lk,dl,sk)=>`C${l}: ${n} escuchadas, ${f} hasta el final, ${lk} me gusta, ${dl} no me gusta, ${sk} saltadas`},
+};
+const T = ()=>I18N[S.lang]||I18N.pt;
+const fmt = n=>Number(n).toLocaleString(NUM_LOCALE[S.lang]||"pt-BR");
+function applyI18n(){
+  const t=T(); document.documentElement.lang=S.lang==="pt"?"pt-BR":S.lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const v=t[el.dataset.i18n]; if(typeof v==="string") el.textContent=v});
+  document.querySelectorAll("[data-i18n-aria]").forEach(el=>{const v=t[el.dataset.i18nAria]; if(typeof v==="string") el.setAttribute("aria-label",v)});
+  $("btnStart").textContent=S.paused?t.resume:t.start;
+  $("lang").value=S.lang;
 }
-function setStatus(t){$("status").textContent=t}
+
 
 // ---------- Geo ----------
 function dist(a,b){const R=6371000,toR=x=>x*Math.PI/180;
@@ -317,9 +450,10 @@ async function fetchOsm(lat,lon){
   // Tenta cada servidor com limite de 9 s; a v1 usava só o principal e um limite de 120 nós que,
   // no Gòtic, cortava pontos próximos (o Overpass não ordena por distância).
   let j=null, errs=[];
-  for(const ep of OVERPASS_ENDPOINTS){
+  for(let k=0;k<OVERPASS_ENDPOINTS.length;k++){
+    const idx=(overpassFirst+k)%OVERPASS_ENDPOINTS.length, ep=OVERPASS_ENDPOINTS[idx];
     const ac=new AbortController(); const tm=setTimeout(()=>ac.abort(),9000);
-    try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); break }
+    try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); overpassFirst=idx; break }
     catch(e){ clearTimeout(tm); errs.push(ep.split("/")[2]+": "+e.message) }
   }
   if(!j) throw new Error("osm "+errs.join("; "));
@@ -336,7 +470,7 @@ function osmToPois(elements,lat,lon){
     const name=t["name:"+S.lang]||t.name||"";
     const text=t["inscription:"+S.lang]||t.inscription||t["description:"+S.lang]||t.description||"";
     if(!name&&!text) continue;
-    const kind={plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico"}[t.memorial==="plaque"?"plaque":t.historic]||"Marco histórico";
+    const K=T().kinds, kind=K[t.memorial==="plaque"?"plaque":t.historic]||K.other;
     out.push({key:`o:${e.id}`,src:"osm",lang:S.lang,title:name||kind,kind,text,lat:e.lat,lon:e.lon,views:0,layer:3,
       dist:Math.round(dist([lat,lon],[e.lat,e.lon])),has_text:text?1:0,
       url:`https://www.openstreetmap.org/node/${e.id}`});
@@ -346,7 +480,7 @@ function osmToPois(elements,lat,lon){
 
 // Cada fonte (Wikipédia, OSM) tem seu próprio ciclo: posição da última busca, raio coberto, espera após falha.
 // Na v2 inicial as duas andavam juntas, e uma falha do Overpass só era refeita ~600 m depois.
-const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:""});
+const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:"",fails:0});
 S.fs={wiki:freshSrc(),osm:freshSrc()};
 function resetFetchState(){S.fs={wiki:freshSrc(),osm:freshSrc()}}
 function refresh(force){ refreshSrc("wiki",force); if(S.osm) refreshSrc("osm",force) }
@@ -356,23 +490,28 @@ async function refreshSrc(name,force){
   if(!force&&Date.now()<st.retry) return;
   // Busca de novo antes de sair da área que a busca anterior cobriu (que pode ser bem menor que 800 m).
   if(!force&&st.at&&dist(S.pos,st.at)<Math.max(MIN_REFETCH,st.cov-200)) return;
-  st.busy=true; if(!S.pois.size) setStatus("Buscando histórias por perto…");
+  st.busy=true; if(!S.pois.size) setStatus(T().searching);
   const [lat,lon]=S.pos, t0=performance.now(), lang=S.lang;
   let n=0, errMsg="", via=""; const newByLayer=[0,0,0,0];
   try{
     const list=await (name==="wiki"?fetchWiki(lat,lon,lang):fetchOsm(lat,lon));
     if(lang!==S.lang||S.fs[name]!==st) return; // trocou de idioma/cidade no meio da busca
     for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
-    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; via=list.via||"live";
+    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; st.fails=0; via=list.via||"live";
   }catch(e){
     if(S.fs[name]!==st) return;
-    errMsg=String(e?.message||e).slice(0,200); st.retry=Date.now()+RETRY_AFTER_MS; st.err=errMsg;
+    errMsg=String(e?.message||e).slice(0,200); st.fails++; st.retry=Date.now()+Math.min(RETRY_AFTER_MS*3**(st.fails-1),RETRY_MAX_MS); st.err=errMsg;
   }finally{ st.busy=false }
   logEvent("fetch",null,{fetch_src:name,fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
     fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(st.cov),fetch_err:errMsg,fetch_via:via});
   drawPois(); updateChips();
-  const failing=Object.entries(S.fs).filter(([k,v])=>v.err&&(k==="wiki"||S.osm)).map(([k])=>k==="wiki"?"Wikipédia":"OpenStreetMap");
-  setStatus(failing.length?`${S.pois.size} pontos. Falhou: ${failing.join(" e ")}. Tento de novo em 20 s.`:`${S.pois.size} pontos carregados por perto.`);
+  // v3.1: a Wikipédia é a fonte principal; placas do OSM são extra. Sem Wikipédia, o aviso é sério;
+  // sem OSM, só uma nota curta (o Overpass público cai com frequência, D5).
+  const wait=st=>{const s=Math.max(0,Math.round((st.retry-Date.now())/1000)); return s>=60?`${Math.round(s/60)} min`:`${s} s`};
+  const total=S.pois.size;
+  if(S.fs.wiki.err) setStatus(T().wikiDown(wait(S.fs.wiki)));
+  else if(S.osm&&S.fs.osm.err) setStatus(T().osmDown(fmt(total)));
+  else setStatus(T().nearby(fmt(total)));
   check();
 }
 
@@ -388,14 +527,14 @@ function drawPois(){
   for(const p of S.pois.values()){
     if(!S.activeLayers.has(p.layer)) continue;
     const heard=S.heard.has(p.key);
-    const m=L.circleMarker([p.lat,p.lon],{radius:p.layer===0?9:p.layer===1?7:6,color:cssVar(LAYERS[p.layer].color),
-      weight:2,fillOpacity:heard?0.15:0.75,fillColor:cssVar(LAYERS[p.layer].color)});
+    const m=L.circleMarker([p.lat,p.lon],{radius:p.layer===0?10:p.layer===1?8:7,color:cssVar("--stroke"),
+      weight:heard?1:1.5,opacity:heard?0.5:0.9,fillOpacity:heard?0.3:0.95,fillColor:cssVar(LAYERS[p.layer].color)});
     const div=document.createElement("div");
     const b=document.createElement("b"); b.textContent=p.title; div.appendChild(b);
-    const meta=document.createElement("div"); meta.className="src";
-    meta.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`+(p.src==="wiki"?` · ${p.views.toLocaleString("pt-BR")} visitas/30d`:` · ${p.kind}`);
+    const meta=document.createElement("div"); meta.className="meta";
+    meta.textContent=T().layer[p.layer]+(p.src==="wiki"?`, ${T().views(fmt(p.views))}`:`, ${p.kind}`);
     div.appendChild(meta);
-    const btn=document.createElement("button"); btn.type="button"; btn.textContent="Ouvir agora"; btn.style.marginTop="6px";
+    const btn=document.createElement("button"); btn.type="button"; btn.textContent=T().playNow; btn.className="act";
     btn.onclick=()=>{map.closePopup(); playNow(p,"manual")}; div.appendChild(btn);
     m.bindPopup(div); poiLayer.addLayer(m);
   }
@@ -403,27 +542,34 @@ function drawPois(){
 function setPos(lat,lon){
   S.pos=[lat,lon];
   if(!meMarker){meMarker=L.marker(S.pos,{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[18,18]})}).addTo(map);
-    meCircle=L.circle(S.pos,{radius:S.radius,color:cssVar("--accent"),weight:1,fillOpacity:.08}).addTo(map);}
+    meCircle=L.circle(S.pos,{radius:S.radius,color:cssVar("--fg"),weight:1,dashArray:"4 4",fillOpacity:.05}).addTo(map);}
   meMarker.setLatLng(S.pos); meCircle.setLatLng(S.pos); meCircle.setRadius(S.radius);
   if(S.running) map.panTo(S.pos,{animate:true});
   refresh(false); check();
 }
 
-// ---------- Chips de camadas ----------
+// ---------- Profundidade (v3) ----------
+// Quatro estratos: tocar num deles liga todas as camadas até ele ("até onde descer").
+// Registra layer_toggle para cada camada que mudou, como na v2, para o CSV continuar comparável.
+function depthOf(){ let d=-1; for(const l of LAYERS) if(S.activeLayers.has(l.id)) d=l.id; return d }
+function setDepth(d){
+  for(const l of LAYERS){ const on=l.id<=d, was=S.activeLayers.has(l.id);
+    if(on===was) continue; on?S.activeLayers.add(l.id):S.activeLayers.delete(l.id);
+    logEvent("layer_toggle",null,{layer:l.id,on}); }
+  saveSettings(); updateChips(); drawPois();
+}
 function updateChips(){
   const counts=[0,0,0,0]; for(const p of S.pois.values()) counts[p.layer]++;
   const box=$("layerChips"); box.textContent="";
   for(const l of LAYERS){
-    const c=document.createElement("span"); c.className="chip"; c.tabIndex=0; c.setAttribute("role","button");
-    c.setAttribute("aria-pressed",S.activeLayers.has(l.id)?"true":"false");
-    c.title=`Camada ${l.id}: ${l.name}`;
-    const d=document.createElement("span"); d.className="dot"; d.style.background=cssVar(l.color);
-    const t=document.createElement("span"); t.textContent=`${l.id} ${l.name}`;
-    const n=document.createElement("span"); n.className="n"; n.textContent=counts[l.id];
-    c.append(d,t,n);
-    const toggle=()=>{S.activeLayers.has(l.id)?S.activeLayers.delete(l.id):S.activeLayers.add(l.id);saveSettings();updateChips();drawPois();logEvent("layer_toggle",null,{layer:l.id,on:S.activeLayers.has(l.id)})};
-    c.onclick=toggle; c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}};
-    box.appendChild(c);
+    const b=document.createElement("button"); b.type="button";
+    b.style.setProperty("--c",cssVar(l.color));
+    b.setAttribute("aria-pressed",S.activeLayers.has(l.id)?"true":"false");
+    const t=document.createElement("span"); t.textContent=T().layerShort[l.id];
+    const n=document.createElement("span"); n.className="n"; n.textContent=T().stories(counts[l.id]);
+    b.append(t,n); b.setAttribute("aria-label",`${T().layerShort[l.id]}: ${n.textContent}`);
+    b.onclick=()=>setDepth(depthOf()===l.id&&l.id>0?l.id-1:l.id);
+    box.appendChild(b);
   }
 }
 
@@ -453,17 +599,59 @@ async function next(){
 async function playNow(p,trigger){
   S.current=null; speechSynthesis.cancel(); S.queue=S.queue.filter(q=>q.key!==p.key); await play(p,trigger);
 }
+// Gancho curto: frases inteiras até max caracteres. Se a primeira frase já passa disso (comum na
+// Wikipédia, que abre com uma definição longa), corta na última vírgula e fecha com ponto.
+// Devolve o texto e quantos caracteres da fonte foram usados, para "Conta mais" continuar dali.
+// stretch > 1 deixa terminar a frase um pouco depois do limite antes de cortar na vírgula
+// (usado no "Conta mais", para não começar o trecho seguinte no meio de uma frase).
+function clip(text,max,stretch=1){
+  if(text.length<=max) return {text,used:text.length};
+  const lastEnd=t=>Math.max(t.lastIndexOf(". "),t.lastIndexOf("! "),t.lastIndexOf("? "),t.lastIndexOf(".\n"));
+  const cut=text.slice(0,max);
+  let end=lastEnd(cut);
+  if(end>60) return {text:cut.slice(0,end+1),used:end+1};
+  if(stretch>1){ const long=text.slice(0,Math.round(max*stretch)); end=lastEnd(long);
+    if(end>60) return {text:long.slice(0,end+1),used:end+1};
+    if(text.length<=max*stretch) return {text,used:text.length}; }
+  const comma=cut.lastIndexOf(", ");
+  if(comma>80) return {text:cut.slice(0,comma)+".",used:comma+1};
+  const sp=cut.lastIndexOf(" "); return {text:cut.slice(0,sp)+"…",used:sp};
+}
 async function play(p,trigger,deeper){
+  // v3: cada fala tem um número; o fim de uma fala cancelada (ex.: "Conta mais" no meio do gancho)
+  // não pode encerrar a seguinte, que é do mesmo ponto.
+  const id=S.playId=(S.playId||0)+1;
   S.current=p; S.heard.add(p.key); drawPois();
-  let text=p.text||"";
-  if(p.src==="wiki"){ try{ text=await fetchExtract(p,deeper?10:4)||p.desc }catch(e){ text=p.desc||"" } }
-  if(!text) text=p.kind?`${p.kind} sem texto registrado.`:"";
+  let text="", spoken="", extra={trigger};
+  if(!deeper){
+    // v3: gancho curto (2 frases, até 260 caracteres). O resto só se a pessoa pedir.
+    text=p.text||"";
+    if(p.src==="wiki"){ try{ text=await fetchExtract(p,HOOK_SENTENCES)||p.desc }catch(e){ text=p.desc||"" } }
+    if(!text) text=p.kind?T().noText(p.kind):"";
+    const c=clip(text,HOOK_MAX_CHARS); text=c.text; p.hook=text; p.hookUsed=c.used; p.shown=text; p.parts=0; p.full=null;
+    spoken=`${p.title}. ${text}`;
+    if(p.src==="wiki"&&!S.cueDone){ spoken+=" "+T().cue; S.cueDone=true; extra.cue=1 }
+  } else {
+    // Cada "Conta mais" toca o próximo trecho curto (até 320 caracteres), não o artigo inteiro.
+    if(p.full==null){ try{ p.full=await fetchExtract(p,MORE_SENTENCES) }catch(e){ p.full="" } }
+    p.shown=p.shown||p.hook||"";
+    let rest=(p.full||"").slice(p.hookUsed||0).replace(/^[\s,;:.]+/,"").trim();
+    let part="";
+    if(rest.length>=20){
+      rest=rest[0].toUpperCase()+rest.slice(1);
+      const c=clip(rest,MORE_MAX_CHARS,1.5); part=c.text;
+      p.hookUsed=(p.full.length-rest.length)+c.used;  // avança o cursor na fonte
+      p.shown+=" "+part; extra.part=++p.parts;
+    } else part=T().noMore;
+    text=p.shown; spoken=part;
+  }
+  if(id!==S.playId) return; // outra história começou enquanto buscava o texto
   showNow(p,text);
-  logEvent(deeper?"deeper":"narrated",p,{trigger});
+  logEvent(deeper?"deeper":"narrated",p,extra);
   const t0=Date.now();
-  speak(`${p.title}. ${text}`,ok=>{ if(S.current===p){
+  speak(spoken,ok=>{ if(S.current===p&&S.playId===id){
     // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
-    logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:text.length});
+    logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:spoken.length});
     // Pausa de 0,8 s entre histórias. Na v1 o check() da posição seguinte podia começar outra
     // história nesse intervalo e o setTimeout começava mais uma por cima, cortando a primeira
     // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
@@ -503,21 +691,26 @@ function currentVoice(lang){
 function fillVoices(lang){
   const sel=$("voice"); sel.textContent="";
   const auto=document.createElement("option"); auto.value=""; sel.appendChild(auto);
-  const b=bestVoice(lang); auto.textContent="Automática"+(b?` (${b.name})`:" (nenhuma voz neste idioma)");
+  const b=bestVoice(lang); auto.textContent=T().auto+(b?` (${b.name})`:` (${T().noVoice})`);
   for(const v of voicesFor(lang).sort((a,b)=>voiceScore(b,lang)-voiceScore(a,lang)||a.name.localeCompare(b.name))){
     const o=document.createElement("option"); o.value=v.voiceURI; o.textContent=`${v.name} · ${v.lang}`; sel.appendChild(o);
   }
   sel.value=S.voices[lang]||"";
 }
-const SAMPLE={pt:"Esta rua tem uma história que pouca gente conhece.",es:"Esta calle tiene una historia que poca gente conoce.",
-  ca:"Aquest carrer té una història que poca gent coneix.",en:"This street has a story few people know."};
+
 function showNow(p,text){
   $("now").hidden=false;
-  const b=$("nowBadge"); b.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`; const bg=cssVar(LAYERS[p.layer].color); b.style.background=bg; b.style.color=onColor(bg);
-  $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=0;
-  const src=$("nowSrc"); src.textContent=(p.src==="wiki"?`Wikipédia (${p.lang}) · ${p.views.toLocaleString("pt-BR")} visitas em 30 dias · `:`OpenStreetMap · ${p.kind} · `);
-  const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent="fonte"; src.appendChild(a);
+  const c=cssVar(LAYERS[p.layer].color); $("now").style.setProperty("--c",c);
+  [...$("nowGauge").children].forEach((bar,k)=>bar.classList.toggle("on",k<=p.layer));
+  const d=S.pos?Math.round(dist(S.pos,[p.lat,p.lon])):null;
+  $("nowBadge").textContent=d!=null?T().away(T().layer[p.layer],d):T().layer[p.layer];
+  $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=(p.parts?$("nowText").scrollHeight:0);
+  const src=$("nowSrc"); src.textContent=p.src==="wiki"
+    ?T().srcWiki(T().langName[p.lang]||p.lang,fmt(p.views))
+    :T().srcOsm(p.kind);
+  const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent=T().openSrc; src.appendChild(a);
   $("btnDeeper").hidden=p.src!=="wiki";
+  $("btnSkip").classList.toggle("wide",p.src!=="wiki");
 }
 
 // ---------- Registro para o teste ----------
@@ -545,8 +738,8 @@ function toCsv(rows){
 function logSummary(){
   const by=t=>S.log.filter(e=>e.type===t);
   const perLayer=[0,1,2,3].map(l=>{const n=by("narrated").filter(e=>e.layer===l).length,fi=by("finished").filter(e=>e.layer===l).length,lk=by("like").filter(e=>e.layer===l).length,dl=by("dislike").filter(e=>e.layer===l).length,sk=by("skip").filter(e=>e.layer===l).length;
-    return `C${l}: ${n} ouvidos, ${fi} até o fim, ${lk} gostei, ${dl} não curti, ${sk} pulados`});
-  return `${S.log.length} eventos. `+perLayer.join(" · ");
+    return T().perLayer(l,n,fi,lk,dl,sk)});
+  return T().events(S.log.length)+"\n"+perLayer.join("\n");
 }
 
 // ---------- Simulação ----------
@@ -556,7 +749,7 @@ function startSim(cityKey){
   clearInterval(S.simTimer);
   S.simTimer=setInterval(()=>{
     if(!S.running) return;
-    const a=route[seg], b=route[seg+1]; if(!b){clearInterval(S.simTimer);setStatus("Fim do roteiro simulado. Toque no mapa para mover o ponto.");return}
+    const a=route[seg], b=route[seg+1]; if(!b){clearInterval(S.simTimer);setStatus(T().routeEnd);return}
     const len=dist(a,b); t+=1.4*S.simSpeed; // 1,4 m/s caminhando
     if(t>=len){seg++; t=0; setPos(...b); return}
     const f=t/len; setPos(a[0]+(b[0]-a[0])*f, a[1]+(b[1]-a[1])*f);
@@ -569,36 +762,37 @@ let wakeLock=null;
 async function keepAwake(){try{wakeLock=await navigator.wakeLock?.request("screen")}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&S.running)keepAwake()});
 function startGps(){
-  if(!navigator.geolocation){setStatus("Este navegador não dá acesso à localização.");return}
+  if(!navigator.geolocation){setStatus(T().noGeo);return}
   S.watchId=navigator.geolocation.watchPosition(
     pos=>{const first=!S.pos; setPos(pos.coords.latitude,pos.coords.longitude); if(first) map.setView(S.pos,17)},
-    err=>setStatus(err.code===1?"Localização negada. Libere nas configurações do navegador ou use a simulação.":"Não consegui sua localização ainda. Tente em um lugar aberto."),
+    err=>setStatus(err.code===1?T().geoDenied:T().noFix),
     {enableHighAccuracy:true,maximumAge:5000,timeout:20000});
 }
 
 // ---------- Controles ----------
 function start(){
-  S.running=true; $("btnStart").hidden=true; $("btnStop").hidden=false;
+  S.running=true; S.paused=false; $("btnStart").hidden=true; $("btnStop").hidden=false;
   S.mode=$("city").value;
   // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
-  speak(S.lang==="en"?"Let's go.":S.lang==="es"?"Vamos allá.":S.lang==="ca"?"Som-hi.":"Vamos lá.");
+  speak(T().go);
   keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""}); // city vem da posição; o modo está em "mode"
-  if(S.mode==="here"){ setStatus("Procurando sua localização…"); startGps() }
-  else { setStatus("Simulando a caminhada. Toque no mapa para pular para outro ponto."); startSim(S.mode) }
+  if(S.mode==="here"){ setStatus(T().locating); startGps() }
+  else { setStatus(T().sim); startSim(S.mode) }
 }
 function stop(){
-  S.running=false; $("btnStart").hidden=false; $("btnStop").hidden=true; $("btnStart").textContent="Continuar";
+  S.running=false; $("btnStart").hidden=false; $("btnStop").hidden=true; $("btnStart").textContent=T().resume; S.paused=true;
   speechSynthesis.cancel(); S.current=null; S.queue=[];
   if(S.watchId!=null){navigator.geolocation.clearWatch(S.watchId);S.watchId=null}
   clearInterval(S.simTimer); wakeLock?.release?.().catch(()=>{}); logEvent("stop",null);
-  setStatus("Pausado.");
+  setStatus("");
 }
 $("btnStart").onclick=start; $("btnStop").onclick=stop;
 $("city").onchange=()=>{
   const v=$("city").value; if(S.running) stop();
   S.pois.clear(); S.heard.clear(); resetFetchState(); poiLayer.clearLayers();
-  if(v!=="here"){ S.lang=CITIES[v].lang; saveSettings(); map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
-  $("btnStart").textContent="Começar passeio"; updateChips();
+  // v3.2: a cidade não muda mais o idioma; quem escolhe é a pessoa (D23).
+  if(v!=="here"){ map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
+  $("btnStart").textContent=T().start; S.paused=false; setStatus(""); updateChips();
 };
 $("btnLike").onclick=()=>{if(S.current||lastShown())logEvent("like",S.current||lastShown())};
 $("btnDislike").onclick=()=>{if(S.current||lastShown())logEvent("dislike",S.current||lastShown())};
@@ -608,38 +802,46 @@ function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.va
 
 // Ajustes
 function fillSettings(){
-  $("lang").value=S.lang; fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
+  fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
   const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
 }
-$("lang").onchange=()=>{const th=S.thresholds[$("lang").value]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2]; fillVoices($("lang").value)};
+// Idioma: um seletor na barra de cima muda tela, voz e Wikipédia juntos; recomeça a busca no novo idioma.
+function setLang(l){
+  if(!LANGS.includes(l)||l===S.lang) return;
+  const was=S.running; if(was){ speechSynthesis.cancel(); S.current=null; S.queue=[] }
+  S.lang=l; S.cueDone=false; saveSettings(); applyI18n();
+  S.pois.clear(); S.heard.clear(); resetFetchState(); poiLayer.clearLayers(); $("now").hidden=true;
+  updateChips(); drawPois(); if(S.pos) refresh(true);
+  logEvent("settings",null,{radius:S.radius,thresholds:(S.thresholds[S.lang]||[]).join("/"),osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""});
+}
+$("lang").onchange=()=>setLang($("lang").value);
 $("btnVoiceTest").onclick=()=>{ // amostra com a voz e a velocidade selecionadas, sem salvar
-  const lang=$("lang").value, prevV=S.voices[lang], prevL=S.lang, prevR=S.rate;
-  S.voices[lang]=$("voice").value; S.lang=lang; S.rate=+$("rate").value||1;
-  speak(SAMPLE[lang]||SAMPLE.pt); S.voices[lang]=prevV; S.lang=prevL; S.rate=prevR;
+  const lang=S.lang, prevV=S.voices[lang], prevR=S.rate;
+  S.voices[lang]=$("voice").value; S.rate=+$("rate").value||1;
+  speak(T().sample); S.voices[lang]=prevV; S.rate=prevR;
 };
 $("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
 $("btnCloseSettings").onclick=()=>{
-  const langChanged=$("lang").value!==S.lang;
-  S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
+  S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
   S.voices[S.lang]=$("voice").value;
   saveSettings(); $("dlgSettings").close();
-  if(langChanged){S.pois.clear(); S.heard.clear(); resetFetchState()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
+  for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views);
   if(meCircle) meCircle.setRadius(S.radius);
   updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/"),osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""});
 };
 // Registro
-$("btnLog").onclick=()=>{$("logSummary").textContent=logSummary(); $("tester").value=S.tester; $("dlgLog").showModal()};
+$("btnLog").onclick=()=>{$("dlgSettings").close(); $("logSummary").textContent=logSummary(); $("tester").value=S.tester; $("dlgLog").showModal()};
 $("tester").onchange=()=>{S.tester=$("tester").value.trim(); store.set("tester",S.tester)};
 $("btnCloseLog").onclick=()=>$("dlgLog").close();
 $("btnExportCsv").onclick=()=>download(`camadas-${new Date().toISOString().slice(0,10)}.csv`,toCsv(S.log),"text/csv");
 $("btnExportJson").onclick=()=>download(`camadas-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(S.log,null,1),"application/json");
-$("btnClearLog").onclick=()=>{ if($("btnClearLog").dataset.armed){S.log=[];store.set("log",[]);$("logSummary").textContent=logSummary();$("btnClearLog").textContent="Apagar registro";delete $("btnClearLog").dataset.armed}
-  else {$("btnClearLog").dataset.armed="1";$("btnClearLog").textContent="Toque de novo para apagar"} };
+$("btnClearLog").onclick=()=>{ if($("btnClearLog").dataset.armed){S.log=[];store.set("log",[]);$("logSummary").textContent=logSummary();$("btnClearLog").textContent=T().clear;delete $("btnClearLog").dataset.armed}
+  else {$("btnClearLog").dataset.armed="1";$("btnClearLog").textContent=T().clearArmed} };
 
 // As vozes chegam depois do carregamento (Chrome/Safari); atualiza a lista se Ajustes estiver aberto.
-if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{ if($("dlgSettings").open) fillVoices($("lang").value) };
-updateChips();
+if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{ if($("dlgSettings").open) fillVoices(S.lang) };
+applyI18n(); updateChips();
 </script>
 </body>
 </html>
