@@ -1,0 +1,213 @@
+{
+ "batch": "bcn-013",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q3816124",
+   "titles": {
+    "ca": "Palau del Marquès de Llo (Barcelona)",
+    "es": "Palacio del Marqués de Lió",
+    "en": "Palau del Marquès de Lió"
+   },
+   "layer": 2,
+   "route_m": 142,
+   "lat": 41.38508,
+   "lon": 2.18088
+  },
+  {
+   "id": "Q120893716",
+   "titles": {
+    "ca": "Casa-fàbrica Cros"
+   },
+   "layer": 3,
+   "route_m": 142,
+   "lat": 41.38515,
+   "lon": 2.1801
+  },
+  {
+   "id": "Q50040778",
+   "titles": {
+    "es": "Barcelona Energia"
+   },
+   "layer": 2,
+   "route_m": 143,
+   "lat": 41.38278,
+   "lon": 2.17718
+  },
+  {
+   "id": "Q47170341",
+   "titles": {
+    "ca": "Casa Josep Martí i Fàbregas"
+   },
+   "layer": 3,
+   "route_m": 143,
+   "lat": 41.38375,
+   "lon": 2.17303
+  },
+  {
+   "id": "Q47170361",
+   "titles": {
+    "ca": "Casa del Baró de Castellet"
+   },
+   "layer": 3,
+   "route_m": 143,
+   "lat": 41.38508,
+   "lon": 2.18101
+  },
+  {
+   "id": "Q47170521",
+   "titles": {
+    "ca": "Casa Bosch i Alsina"
+   },
+   "layer": 3,
+   "route_m": 144,
+   "lat": 41.38709,
+   "lon": 2.16838
+  },
+  {
+   "id": "Q81100843",
+   "titles": {
+    "ca": "Casa del carrer de Sant Sever, 1"
+   },
+   "layer": 3,
+   "route_m": 144,
+   "lat": 41.38294,
+   "lon": 2.17517
+  },
+  {
+   "id": "Q2723971",
+   "titles": {
+    "ca": "Font de Canaletes",
+    "es": "Fuente de Canaletas",
+    "en": "Font de Canaletes",
+    "pt": "Font de Canaletes"
+   },
+   "layer": 1,
+   "route_m": 145,
+   "lat": 41.38528,
+   "lon": 2.17014
+  },
+  {
+   "id": "Q11938072",
+   "titles": {
+    "ca": "Museu de Cultures del Món"
+   },
+   "layer": 3,
+   "route_m": 145,
+   "lat": 41.38511,
+   "lon": 2.18088
+  },
+  {
+   "id": "Q47166648",
+   "titles": {
+    "ca": "Palau Benet-Desvilar"
+   },
+   "layer": 3,
+   "route_m": 145,
+   "lat": 41.38265,
+   "lon": 2.17907
+  },
+  {
+   "id": "Q11917999",
+   "titles": {
+    "ca": "Edifici Caixa Catalunya",
+    "es": "Edificio Caixa Catalunya"
+   },
+   "layer": 2,
+   "route_m": 148,
+   "lat": 41.38546,
+   "lon": 2.17627
+  },
+  {
+   "id": "Q8961932",
+   "titles": {
+    "es": "Fomento del Trabajo Nacional"
+   },
+   "layer": 1,
+   "route_m": 149,
+   "lat": 41.38542,
+   "lon": 2.17711
+  },
+  {
+   "id": "Q6101686",
+   "titles": {
+    "es": "Real Academia de Ciencias Económicas y Financieras"
+   },
+   "layer": 2,
+   "route_m": 149,
+   "lat": 41.38542,
+   "lon": 2.17711
+  },
+  {
+   "id": "Q11913822",
+   "titles": {
+    "ca": "Cine Avenida de la Luz"
+   },
+   "layer": 3,
+   "route_m": 149,
+   "lat": 41.38581,
+   "lon": 2.16922
+  },
+  {
+   "id": "Q81100464",
+   "titles": {
+    "ca": "Casa Josep Borrell"
+   },
+   "layer": 3,
+   "route_m": 149,
+   "lat": 41.38331,
+   "lon": 2.17406
+  },
+  {
+   "id": "Q41730719",
+   "titles": {
+    "ca": "Manifestació «Prou! Recuperem el seny»"
+   },
+   "layer": 2,
+   "route_m": 151,
+   "lat": 41.3854,
+   "lon": 2.1767
+  },
+  {
+   "id": "Q115972352",
+   "titles": {
+    "ca": "Seu del Foment del Treball Nacional"
+   },
+   "layer": 2,
+   "route_m": 151,
+   "lat": 41.38543,
+   "lon": 2.17712
+  },
+  {
+   "id": "Q18696664",
+   "titles": {
+    "ca": "Monument Homenatge a Picasso",
+    "es": "Homenaje a Picasso (Antoni Tàpies)"
+   },
+   "layer": 2,
+   "route_m": 151,
+   "lat": 41.38662,
+   "lon": 2.18482
+  },
+  {
+   "id": "Q115565688",
+   "titles": {
+    "ca": "Casa Francesc Simon"
+   },
+   "layer": 3,
+   "route_m": 152,
+   "lat": 41.38817,
+   "lon": 2.16917
+  },
+  {
+   "id": "Q11920779",
+   "titles": {
+    "ca": "Estació de Banc"
+   },
+   "layer": 3,
+   "route_m": 154,
+   "lat": 41.38544,
+   "lon": 2.17681
+  }
+ ]
+}

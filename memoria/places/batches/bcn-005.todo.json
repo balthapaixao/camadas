@@ -1,0 +1,212 @@
+{
+ "batch": "bcn-005",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q11941419",
+   "titles": {
+    "ca": "Pia Almoina de Barcelona",
+    "es": "Casa de la Pia Almoina (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 60,
+   "lat": 41.38458,
+   "lon": 2.17625
+  },
+  {
+   "id": "Q9046805",
+   "titles": {
+    "es": "Museo Diocesano de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 60,
+   "lat": 41.38458,
+   "lon": 2.17625
+  },
+  {
+   "id": "Q121857593",
+   "titles": {
+    "ca": "Palau del Marquès de Camps"
+   },
+   "layer": 3,
+   "route_m": 60,
+   "lat": 41.38474,
+   "lon": 2.17263
+  },
+  {
+   "id": "Q47166665",
+   "titles": {
+    "ca": "Casa Montagut"
+   },
+   "layer": 3,
+   "route_m": 60,
+   "lat": 41.38321,
+   "lon": 2.18138
+  },
+  {
+   "id": "Q3661125",
+   "titles": {
+    "es": "Casa Martí",
+    "en": "Casa Martí"
+   },
+   "layer": 1,
+   "route_m": 61,
+   "lat": 41.38564,
+   "lon": 2.17347
+  },
+  {
+   "id": "Q13405928",
+   "titles": {
+    "ca": "Monument a Francesc Macià",
+    "es": "Monumento a Francesc Macià"
+   },
+   "layer": 2,
+   "route_m": 61,
+   "lat": 41.38627,
+   "lon": 2.17013
+  },
+  {
+   "id": "Q21568884",
+   "titles": {
+    "ca": "Carrer de la Tapineria (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 61,
+   "lat": 41.38462,
+   "lon": 2.17708
+  },
+  {
+   "id": "Q47170761",
+   "titles": {
+    "ca": "Cereria Abella (Boters)"
+   },
+   "layer": 3,
+   "route_m": 62,
+   "lat": 41.38407,
+   "lon": 2.17434
+  },
+  {
+   "id": "Q81331580",
+   "titles": {
+    "ca": "Casa Antoni Nadal"
+   },
+   "layer": 3,
+   "route_m": 63,
+   "lat": 41.38514,
+   "lon": 2.1825
+  },
+  {
+   "id": "Q47170741",
+   "titles": {
+    "ca": "Casa Francesc Andreu"
+   },
+   "layer": 3,
+   "route_m": 63,
+   "lat": 41.38347,
+   "lon": 2.17818
+  },
+  {
+   "id": "Q24766839",
+   "titles": {
+    "ca": "El món neix en cada besada",
+    "es": "El mundo nace en cada beso"
+   },
+   "layer": 1,
+   "route_m": 64,
+   "lat": 41.38516,
+   "lon": 2.17482
+  },
+  {
+   "id": "Q16004135",
+   "titles": {
+    "es": "Barcelona (escultura)"
+   },
+   "layer": 2,
+   "route_m": 65,
+   "lat": 41.38757,
+   "lon": 2.17029
+  },
+  {
+   "id": "Q5755187",
+   "titles": {
+    "ca": "La Seca (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 65,
+   "lat": 41.38495,
+   "lon": 2.18227
+  },
+  {
+   "id": "Q22809746",
+   "titles": {
+    "ca": "Casa Gralla (Martorell)"
+   },
+   "layer": 3,
+   "route_m": 65,
+   "lat": 41.38424,
+   "lon": 2.17383
+  },
+  {
+   "id": "Q3753100",
+   "titles": {
+    "ca": "Cases dels Canonges",
+    "es": "Casa de los Canónigos"
+   },
+   "layer": 1,
+   "route_m": 67,
+   "lat": 41.38343,
+   "lon": 2.17662
+  },
+  {
+   "id": "Q17389826",
+   "titles": {
+    "ca": "Església de Sant Sever",
+    "es": "Iglesia de San Severo"
+   },
+   "layer": 1,
+   "route_m": 67,
+   "lat": 41.3835,
+   "lon": 2.17575
+  },
+  {
+   "id": "Q23817622",
+   "titles": {
+    "ca": "Casa Elena Castellana"
+   },
+   "layer": 3,
+   "route_m": 68,
+   "lat": 41.38538,
+   "lon": 2.17144
+  },
+  {
+   "id": "Q18005344",
+   "titles": {
+    "ca": "Palau Requesens (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 69,
+   "lat": 41.38337,
+   "lon": 2.17871
+  },
+  {
+   "id": "Q81331046",
+   "titles": {
+    "ca": "Casa Higinia del Pozo"
+   },
+   "layer": 3,
+   "route_m": 69,
+   "lat": 41.38467,
+   "lon": 2.18194
+  },
+  {
+   "id": "Q11906960",
+   "titles": {
+    "ca": "Associació Catalana d'Expresos Polítics del Franquisme"
+   },
+   "layer": 2,
+   "route_m": 71,
+   "lat": 41.38326,
+   "lon": 2.17969
+  }
+ ]
+}

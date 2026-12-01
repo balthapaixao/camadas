@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-010",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q11925158",
+   "titles": {
+    "ca": "Hala dels Draps",
+    "es": "Palacio del Virrey (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 112,
+   "lat": 41.38352,
+   "lon": 2.18349
+  },
+  {
+   "id": "Q44844296",
+   "titles": {
+    "ca": "Palau Nadal"
+   },
+   "layer": 3,
+   "route_m": 112,
+   "lat": 41.3848,
+   "lon": 2.18105
+  },
+  {
+   "id": "Q21903344",
+   "titles": {
+    "ca": "Hospital de Sant Sever",
+    "es": "Hospital de San Severo"
+   },
+   "layer": 2,
+   "route_m": 114,
+   "lat": 41.38356,
+   "lon": 2.17433
+  },
+  {
+   "id": "Q47170380",
+   "titles": {
+    "ca": "Palau Finestres"
+   },
+   "layer": 3,
+   "route_m": 114,
+   "lat": 41.38495,
+   "lon": 2.18154
+  },
+  {
+   "id": "Q114358369",
+   "titles": {
+    "ca": "Edifici de la Companyia Arrendatària de Tabacs",
+    "es": "Edificio de la Compañía Arrendataria de Tabacos"
+   },
+   "layer": 2,
+   "route_m": 115,
+   "lat": 41.38278,
+   "lon": 2.18068
+  },
+  {
+   "id": "Q11915239",
+   "titles": {
+    "ca": "Confraria de Sant Marc Evangelista de Mestres Sabaters de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 115,
+   "lat": 41.38346,
+   "lon": 2.17455
+  },
+  {
+   "id": "Q129759007",
+   "titles": {
+    "ca": "Casa Francesc Joan Sisteré"
+   },
+   "layer": 3,
+   "route_m": 115,
+   "lat": 41.38304,
+   "lon": 2.17775
+  },
+  {
+   "id": "Q126690259",
+   "titles": {
+    "ca": "Casa Joan d'Ortega"
+   },
+   "layer": 3,
+   "route_m": 115,
+   "lat": 41.38475,
+   "lon": 2.17156
+  },
+  {
+   "id": "Q15978530",
+   "titles": {
+    "ca": "Casa Gralla",
+    "es": "Casa Gralla"
+   },
+   "layer": 2,
+   "route_m": 117,
+   "lat": 41.3838,
+   "lon": 2.17361
+  },
+  {
+   "id": "Q81330359",
+   "titles": {
+    "ca": "Casa Francesc Tusquets"
+   },
+   "layer": 3,
+   "route_m": 117,
+   "lat": 41.38505,
+   "lon": 2.17871
+  },
+  {
+   "id": "Q81100829",
+   "titles": {
+    "ca": "Casa Ramon Constansó"
+   },
+   "layer": 3,
+   "route_m": 118,
+   "lat": 41.38294,
+   "lon": 2.1761
+  },
+  {
+   "id": "Q139308011",
+   "titles": {
+    "ca": "Casa Vicenç Ferrer (plaça de Catalunya)"
+   },
+   "layer": 3,
+   "route_m": 119,
+   "lat": 41.38796,
+   "lon": 2.17073
+  },
+  {
+   "id": "Q47462646",
+   "titles": {
+    "ca": "Plaça de la Llana"
+   },
+   "layer": 2,
+   "route_m": 120,
+   "lat": 41.38503,
+   "lon": 2.17925
+  },
+  {
+   "id": "Q11907005",
+   "titles": {
+    "ca": "Associació d'Amics del Barri de Sant Just"
+   },
+   "layer": 3,
+   "route_m": 120,
+   "lat": 41.38293,
+   "lon": 2.17845
+  },
+  {
+   "id": "Q117005245",
+   "titles": {
+    "ca": "Casa Pau Manich"
+   },
+   "layer": 3,
+   "route_m": 121,
+   "lat": 41.38499,
+   "lon": 2.17978
+  },
+  {
+   "id": "Q113141700",
+   "titles": {
+    "ca": "Casa Sicart"
+   },
+   "layer": 3,
+   "route_m": 122,
+   "lat": 41.38744,
+   "lon": 2.17169
+  },
+  {
+   "id": "Q31950666",
+   "titles": {
+    "ca": "Cine Cataluña"
+   },
+   "layer": 3,
+   "route_m": 122,
+   "lat": 41.386,
+   "lon": 2.16942
+  },
+  {
+   "id": "Q128783281",
+   "titles": {
+    "ca": "Volta d'Espolsa-sacs"
+   },
+   "layer": 3,
+   "route_m": 123,
+   "lat": 41.38645,
+   "lon": 2.1733
+  },
+  {
+   "id": "Q81100607",
+   "titles": {
+    "ca": "Casa Bacardí"
+   },
+   "layer": 3,
+   "route_m": 124,
+   "lat": 41.38287,
+   "lon": 2.1787
+  },
+  {
+   "id": "Q4892714",
+   "titles": {
+    "en": "Cercle Artístic de Sant Lluc"
+   },
+   "layer": 2,
+   "route_m": 125,
+   "lat": 41.38361,
+   "lon": 2.17389
+  }
+ ]
+}

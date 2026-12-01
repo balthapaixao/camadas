@@ -1,0 +1,221 @@
+{
+ "batch": "lis-003",
+ "city": "lis",
+ "places": [
+  {
+   "id": "Q932389",
+   "titles": {
+    "ca": "Campionat del Món d'esgrima de 1947"
+   },
+   "layer": 3,
+   "route_m": 218,
+   "lat": 38.70804,
+   "lon": -9.13902
+  },
+  {
+   "id": "Q25430504",
+   "titles": {
+    "pt": "Porta do Chafariz de El-Rei"
+   },
+   "layer": 3,
+   "route_m": 221,
+   "lat": 38.70959,
+   "lon": -9.1296
+  },
+  {
+   "id": "Q1508253",
+   "titles": {
+    "pt": "Terminal Fluvial do Terreiro do Paço",
+    "en": "South and Southeast railway station"
+   },
+   "layer": 2,
+   "route_m": 224,
+   "lat": 38.70667,
+   "lon": -9.13405
+  },
+  {
+   "id": "Q10348128",
+   "titles": {
+    "pt": "Pelourinho de Lisboa",
+    "en": "Pillory of Lisbon",
+    "es": "Picota de Lisboa"
+   },
+   "layer": 3,
+   "route_m": 235,
+   "lat": 38.70804,
+   "lon": -9.13922
+  },
+  {
+   "id": "Q1954395",
+   "titles": {
+    "pt": "Museu do Fado",
+    "en": "Fado Museum",
+    "es": "Museo del Fado"
+   },
+   "layer": 2,
+   "route_m": 239,
+   "lat": 38.7111,
+   "lon": -9.1275
+  },
+  {
+   "id": "Q9630871",
+   "titles": {
+    "ca": "Ribeira das Naus"
+   },
+   "layer": 3,
+   "route_m": 244,
+   "lat": 38.7075,
+   "lon": -9.13923
+  },
+  {
+   "id": "Q5166335",
+   "titles": {
+    "en": "Monastery of the Mónicas"
+   },
+   "layer": 3,
+   "route_m": 266,
+   "lat": 38.71525,
+   "lon": -9.13028
+  },
+  {
+   "id": "Q987548",
+   "titles": {
+    "ca": "Mouraria"
+   },
+   "layer": 3,
+   "route_m": 285,
+   "lat": 38.71594,
+   "lon": -9.13548
+  },
+  {
+   "id": "Q1725451",
+   "titles": {
+    "pt": "Rua Áurea"
+   },
+   "layer": 3,
+   "route_m": 294,
+   "lat": 38.71083,
+   "lon": -9.13861
+  },
+  {
+   "id": "Q804032",
+   "titles": {
+    "pt": "Baixa de Lisboa",
+    "en": "Lisbon Baixa",
+    "ca": "Baixa de Lisboa"
+   },
+   "layer": 2,
+   "route_m": 296,
+   "lat": 38.71139,
+   "lon": -9.13722
+  },
+  {
+   "id": "Q1850958",
+   "titles": {
+    "en": "São Jorge de Arroios, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 309,
+   "lat": 38.71667,
+   "lon": -9.13333
+  },
+  {
+   "id": "Q1786376",
+   "titles": {
+    "en": "Santa Justa, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 319,
+   "lat": 38.716,
+   "lon": -9.136
+  },
+  {
+   "id": "Q20716902",
+   "titles": {
+    "pt": "Praça Martim Moniz",
+    "en": "Praça Martim Moniz"
+   },
+   "layer": 2,
+   "route_m": 320,
+   "lat": 38.71547,
+   "lon": -9.13658
+  },
+  {
+   "id": "Q10292263",
+   "titles": {
+    "en": "Grémio Literário (Lisbon)"
+   },
+   "layer": 3,
+   "route_m": 329,
+   "lat": 38.71,
+   "lon": -9.14
+  },
+  {
+   "id": "Q1233796",
+   "titles": {
+    "ca": "Doclisboa"
+   },
+   "layer": 3,
+   "route_m": 329,
+   "lat": 38.71,
+   "lon": -9.14
+  },
+  {
+   "id": "Q1776168",
+   "titles": {
+    "pt": "Igreja de São Vicente de Fora",
+    "en": "Monastery of São Vicente de Fora",
+    "es": "Iglesia de San Vicente de Fora"
+   },
+   "layer": 0,
+   "route_m": 337,
+   "lat": 38.71472,
+   "lon": -9.1275
+  },
+  {
+   "id": "Q1110488",
+   "titles": {
+    "pt": "Patriarcado de Lisboa",
+    "en": "Patriarchate of Lisbon",
+    "es": "Patriarcado de Lisboa"
+   },
+   "layer": 1,
+   "route_m": 337,
+   "lat": 38.71472,
+   "lon": -9.1275
+  },
+  {
+   "id": "Q10299478",
+   "titles": {
+    "en": "ISPA – Instituto Universitário",
+    "es": "ISPA – Instituto Universitario"
+   },
+   "layer": 3,
+   "route_m": 352,
+   "lat": 38.71223,
+   "lon": -9.12595
+  },
+  {
+   "id": "Q1168827",
+   "titles": {
+    "pt": "Panteão dos Patriarcas de Lisboa",
+    "en": "Pantheon of the Patriarchs of Lisbon"
+   },
+   "layer": 3,
+   "route_m": 354,
+   "lat": 38.71464,
+   "lon": -9.12711
+  },
+  {
+   "id": "Q1638625",
+   "titles": {
+    "en": "Pantheon of the House of Braganza",
+    "es": "Panteón de los Braganza"
+   },
+   "layer": 1,
+   "route_m": 371,
+   "lat": 38.71472,
+   "lon": -9.12694
+  }
+ ]
+}

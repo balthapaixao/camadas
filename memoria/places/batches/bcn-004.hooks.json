@@ -1,0 +1,436 @@
+{
+ "batch": "bcn-004",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q18008069": {
+   "skip": "institution (economic society), not a walkable place"
+  },
+  "Q81331555": {
+   "title": {
+    "en": "Casa Joaquim Espalter i Rosàs",
+    "pt": "Casa Joaquim Espalter i Rosàs",
+    "es": "Casa Joaquim Espalter i Rosàs"
+   },
+   "en": {
+    "hook": "Indianas maker Joaquim Espalter rebuilt this Esparteria–Vidreria corner after buying neighbouring houses. What date sits in a medallion over the door?",
+    "more": "1783, the year he had the old houses pulled down and rebuilt. The ground floor has seven openings aligned with the floors above, for shops and the entrance."
+   },
+   "pt": {
+    "hook": "O fabricante de indianas Joaquim Espalter reconstruiu esta esquina Esparteria–Vidreria após comprar casas vizinhas. Que data aparece num medalhão sobre a porta?",
+    "more": "1783, o ano em que derrubou as casas velhas e reedificou. O rés do chão tem sete aberturas alinhadas com os andares de cima, para lojas e a entrada."
+   },
+   "es": {
+    "hook": "El fabricante de indianas Joaquim Espalter reconstruyó esta esquina Esparteria–Vidreria tras comprar casas vecinas. ¿Qué fecha aparece en un medallón sobre la puerta?",
+    "more": "1783, el año en que derribó las casas viejas y reedificó. La planta baja tiene siete aberturas alineadas con los pisos de arriba, para locales y la entrada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joaquim_Espalter_i_Ros%C3%A0s"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166678": {
+   "title": {
+    "en": "Casa-fàbrica Josep Reig",
+    "pt": "Casa-fábrica Josep Reig",
+    "es": "Casa-fábrica Josep Reig"
+   },
+   "en": {
+    "hook": "Silk manufacturer Josep Reig ran his woven-silk works from this Vigatans block. When did he ask to install a steam engine?",
+    "more": "In 1854, with a new wing on Carrer d'en Grunyí by architect Joan Nolla i Cortès. Between 1856 and 1863 he and his son also built a large silk mill near Cal Comte in Gràcia."
+   },
+   "pt": {
+    "hook": "O fabricante de seda Josep Reig tocava a fábrica de tecidos deste quarteirão de Vigatans. Quando pediu para instalar uma máquina a vapor?",
+    "more": "Em 1854, com um corpo novo na Carrer d'en Grunyí pelo arquiteto Joan Nolla i Cortès. Entre 1856 e 1863 ele e o filho também ergueram uma grande fábrica perto de Cal Comte, em Gràcia."
+   },
+   "es": {
+    "hook": "El fabricante de seda Josep Reig llevaba su fábrica de tejidos en esta manzana de Vigatans. ¿Cuándo pidió instalar una máquina de vapor?",
+    "more": "En 1854, con un cuerpo nuevo en la calle d'en Grunyí del arquitecto Joan Nolla i Cortès. Entre 1856 y 1863 él y su hijo también levantaron una gran fábrica cerca de Cal Comte, en Gràcia."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Josep_Reig"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81330444": {
+   "title": {
+    "en": "Casa Dalmases",
+    "pt": "Casa Dalmases",
+    "es": "Casa Dalmases"
+   },
+   "en": {
+    "hook": "Cloth shearer Pau Dalmases from Sant Martí Sesgueioles bought this Mirallers house in 1669. How is the casal organised inside?",
+    "more": "Around a courtyard reached through the central segmental-arched doorway flanked by stone pillars. The main floor opens onto two iron balconies with stone slabs and a stone-framed window between them."
+   },
+   "pt": {
+    "hook": "O paraire Pau Dalmases, de Sant Martí Sesgueioles, comprou esta casa de Mirallers em 1669. Como o casarão se organiza por dentro?",
+    "more": "Em torno de um pátio a que se chega pelo portal central de arco escarsero flanqueado por pilares de pedra. No piso nobre abrem-se dois balcões de ferro com laje de pedra e uma janela emoldurada de pedra entre eles."
+   },
+   "es": {
+    "hook": "El pelairo Pau Dalmases, de Sant Martí Sesgueioles, compró esta casa de Mirallers en 1669. ¿Cómo se organiza el casal por dentro?",
+    "more": "En torno a un patio al que se llega por el portal central de arco escarzano flanqueado por pilares de piedra. En el piso principal se abren dos balcones de hierro con losa de piedra y una ventana enmarcada de piedra entre ellos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dalmases_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11918004": {
+   "title": {
+    "en": "Catalana de Gas i Electricitat building",
+    "pt": "Edifício Catalana de Gas i Electricitat",
+    "es": "Edificio Catalana de Gas y Electricidad"
+   },
+   "en": {
+    "hook": "Josep Domènech i Estapà designed this Portal de l'Àngel headquarters for the gas company between 1893 and 1895. What stands out on the main façade?",
+    "more": "His monumental eclecticism: segmental openings, stilted round arches, a gallery of small columns and geometrised plant ornament. Interiors were largely remade, except the lobby stair."
+   },
+   "pt": {
+    "hook": "Josep Domènech i Estapà projetou esta sede do Portal de l'Àngel para a companhia do gás entre 1893 e 1895. O que se destaca na fachada principal?",
+    "more": "O ecletismo monumental dele: aberturas escarseras, arcos de meio ponto realçados, uma galeria de coluninhas e ornamento vegetal geometrizado. Os interiores foram em grande parte refeitos, salvo a escadaria do vestíbulo."
+   },
+   "es": {
+    "hook": "Josep Domènech i Estapà diseñó esta sede del Portal de l'Àngel para la compañía del gas entre 1893 y 1895. ¿Qué destaca en la fachada principal?",
+    "more": "Su eclecticismo monumental: aberturas escarzanas, arcos de medio punto peraltados, una galería de columnitas y ornamentación vegetal geometrizada. Los interiores se rehieron en gran parte, salvo la escalinata del vestíbulo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Catalana_de_Gas_i_Electricitat"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "now a clothing store per source: verify current tenant before naming the shop"
+  },
+  "Q11926296": {
+   "skip": "past event (1964 castells contest), not a walkable place"
+  },
+  "Q130637635": {
+   "title": {
+    "en": "Casa Josep Carreras i Duran",
+    "pt": "Casa Josep Carreras i Duran",
+    "es": "Casa Josep Carreras i Duran"
+   },
+   "en": {
+    "hook": "Silversmith Josep Carreras bought this Jaume I corner in 1827 and later remade the façade. Who drew the 1851 project?",
+    "more": "Architect Joan Nolla i Cortès. In 1856 Carreras and his children sold the property at auction to cord-maker Agustí Aymar i Gelabert, who later bought the adjoining room on Basea."
+   },
+   "pt": {
+    "hook": "O ourives Josep Carreras comprou esta esquina de Jaume I em 1827 e depois refez a fachada. Quem desenhou o projeto de 1851?",
+    "more": "O arquiteto Joan Nolla i Cortès. Em 1856 Carreras e os filhos venderam a propriedade em leilão ao cordoeiro Agustí Aymar i Gelabert, que depois comprou o cômodo vizinho na Basea."
+   },
+   "es": {
+    "hook": "El platero Josep Carreras compró esta esquina de Jaume I en 1827 y luego rehizo la fachada. ¿Quién trazó el proyecto de 1851?",
+    "more": "El arquitecto Joan Nolla i Cortès. En 1856 Carreras y sus hijos vendieron la propiedad en subasta al cordonero Agustí Aymar i Gelabert, que luego compró la habitación contigua en Basea."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Carreras_i_Duran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1333395": {
+   "title": {
+    "en": "Els Quatre Gats",
+    "pt": "Els Quatre Gats",
+    "es": "Els Quatre Gats"
+   },
+   "en": {
+    "hook": "This café in Casa Martí opened on 12 June 1897 and became a Modernista meeting place. Who ran it, after working at Le Chat Noir in Paris?",
+    "more": "Pere Romeu. Ramon Casas helped fund the medieval-style furniture by Puig i Cadafalch and the tandem painting of the two men. The bar closed in 1903 and reopened as a restaurant decades later."
+   },
+   "pt": {
+    "hook": "Este café na Casa Martí abriu em 12 de junho de 1897 e virou ponto do Modernismo. Quem o tocava, depois de trabalhar no Le Chat Noir em Paris?",
+    "more": "Pere Romeu. Ramon Casas ajudou a financiar o mobiliário de estilo medieval de Puig i Cadafalch e a pintura do tandem dos dois. O bar fechou em 1903 e reabriu como restaurante décadas depois."
+   },
+   "es": {
+    "hook": "Este café en la Casa Martí abrió el 12 de junio de 1897 y se hizo punto de encuentro modernista. ¿Quién lo llevaba, tras trabajar en Le Chat Noir de París?",
+    "more": "Pere Romeu. Ramon Casas ayudó a financiar el mobiliario de estilo medieval de Puig i Cadafalch y el cuadro del tándem de ambos. El bar cerró en 1903 y reabrió como restaurante décadas después."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Els_Quatre_Gats",
+    "https://es.wikipedia.org/wiki/Els_Quatre_Gats",
+    "https://en.wikipedia.org/wiki/Els_Quatre_Gats"
+   ],
+   "confidence": "high",
+   "validity": "living bar-restaurant: verify it still trades here before narrating as open"
+  },
+  "Q11918009": {
+   "title": {
+    "en": "House at Abaixadors, 14",
+    "pt": "Casa em Abaixadors, 14",
+    "es": "Casa en Abaixadors, 14"
+   },
+   "en": {
+    "hook": "On Caputxes this house still juts out on two stone columns that may be late Gothic. What date is etched in a plaque of the sgraffito?",
+    "more": "1735, from the deep 18th-century remake that shaped most of today's openings and the discrete rusticated sgraffito. The Plegamans side also cantilevers on stone corbels and beam ends."
+   },
+   "pt": {
+    "hook": "Em Caputxes esta casa ainda avança sobre duas colunas de pedra que podem ser do gótico tardio. Que data está gravada numa tarja do esgrafito?",
+    "more": "1735, da reforma profunda do século XVIII que deu forma à maioria das aberturas atuais e ao esgrafito discreto imitant cantaria. O lado de Plegamans também voa sobre mísulas de pedra e cabeças de viga."
+   },
+   "es": {
+    "hook": "En Caputxes esta casa aún vuela sobre dos columnas de piedra que pueden ser del gótico tardío. ¿Qué fecha está grabada en una tarja del esgrafiado?",
+    "more": "1735, de la reforma profunda del siglo XVIII que dio forma a la mayoría de las aberturas actuales y al esgrafiado discreto que imita sillares. El lado de Plegamans también vuela sobre ménsulas de piedra y cabezas de viga."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_al_carrer_Abaixadors%2C_14_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q9018489": {
+   "title": {
+    "en": "La Deessa",
+    "pt": "La Deessa",
+    "es": "La Diosa"
+   },
+   "en": {
+    "hook": "Josep Clarà's marble nude in Plaça de Catalunya is a copy. Where is the original today?",
+    "more": "In the lobby of the Casa de la Ciutat since 1982; Ricard Sala made the outdoor copy. Clarà modelled the work in Paris in 1909 as Enigma, and it was set here for the 1929 International Exposition."
+   },
+   "pt": {
+    "hook": "O mármore nu de Josep Clarà na Plaça de Catalunya é uma cópia. Onde está o original hoje?",
+    "more": "No vestíbulo da Casa de la Ciutat desde 1982; Ricard Sala fez a cópia ao ar livre. Clarà modelou a obra em Paris em 1909 como Enigma, e ela foi colocada aqui para a Exposição Internacional de 1929."
+   },
+   "es": {
+    "hook": "El mármol desnudo de Josep Clarà en la plaza de Cataluña es una copia. ¿Dónde está el original hoy?",
+    "more": "En el vestíbulo de la Casa de la Ciutat desde 1982; Ricard Sala hizo la copia al aire libre. Clarà modeló la obra en París en 1909 como Enigma, y se colocó aquí para la Exposición Internacional de 1929."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_deessa"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21603812": {
+   "title": {
+    "en": "Carrer de la Freneria",
+    "pt": "Carrer de la Freneria",
+    "es": "Calle de la Freneria"
+   },
+   "en": {
+    "hook": "This street takes its name from the frener guild, who made riding gear and horse bits. What does number 14 still keep from the 1400s?",
+    "more": "A timber jetty on octagonal stone pillars, a lobed window on the first floor and a twin window added later. Number 5 once held the house-workshop-museum of Modernista artist Alexandre de Riquer."
+   },
+   "pt": {
+    "hook": "Esta rua leva o nome do grêmio dos freners, que faziam arreios e freios de cavalo. O que o número 14 ainda guarda do século XV?",
+    "more": "Uma volada de madeira sobre pilares de pedra octogonais, uma janelinha lobulada no primeiro piso e outra geminada acrescentada depois. No número 5 ficava a casa-oficina-museu do artista modernista Alexandre de Riquer."
+   },
+   "es": {
+    "hook": "Esta calle toma el nombre del gremio de freneros, que hacían arreos y frenos de caballo. ¿Qué conserva aún el número 14 del siglo XV?",
+    "more": "Una volada de madera sobre pilares de piedra octogonales, una ventanita lobulada en el primer piso y otra geminada añadida después. En el número 5 estuvo la casa-taller-museo del artista modernista Alexandre de Riquer."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_la_Freneria"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100337": {
+   "title": {
+    "en": "Casa Jaume Canes",
+    "pt": "Casa Jaume Canes",
+    "es": "Casa Jaume Canes"
+   },
+   "en": {
+    "hook": "Veil weaver Jaume Canes bought this Boters house in 1847 and ordered a new building. Who was the architect?",
+    "more": "Joan Cortès i de Ribera, paid 18,155 pounds, 4 sous and 3 diners. Canes also administered the Fomento Industrial mining company that worked lignite around Calaf."
+   },
+   "pt": {
+    "hook": "O tecelão de véus Jaume Canes comprou esta casa dos Boters em 1847 e encomendou um prédio novo. Quem foi o arquiteto?",
+    "more": "Joan Cortès i de Ribera, pago com 18.155 libras, 4 sous e 3 diners. Canes também administrava a mineradora Fomento Industrial, que explorava linhito em torno de Calaf."
+   },
+   "es": {
+    "hook": "El tejedor de velos Jaume Canes compró esta casa de Boters en 1847 y encargó un edificio nuevo. ¿Quién fue el arquitecto?",
+    "more": "Joan Cortès i de Ribera, cobró 18.155 libras, 4 sueldos y 3 dineros. Canes también administraba la minera Fomento Industrial, que explotaba lignito en torno a Calaf."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Jaume_Canes"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2873850": {
+   "title": {
+    "en": "Portal de l'Àngel",
+    "pt": "Portal de l'Àngel",
+    "es": "Portal de l'Àngel"
+   },
+   "en": {
+    "hook": "This pedestrian avenue links Plaça de Catalunya to the Gothic Quarter's shopping streets. What rental ranking have sources given it?",
+    "more": "Among Spain's most expensive commercial streets: about €3,120 per m² on average in 2011 in one account, and €265 per m² in 2013 in another. International fashion brands line the walk."
+   },
+   "pt": {
+    "hook": "Esta avenida pedonal liga a Plaça de Catalunya às ruas comerciais do Bairro Gótico. Que ranking de aluguel as fontes lhe dão?",
+    "more": "Entre as ruas comerciais mais caras da Espanha: cerca de 3.120 €/m² em média em 2011 numa conta, e 265 €/m² em 2013 noutra. Marcas internacionais de moda alinham a calçada."
+   },
+   "es": {
+    "hook": "Esta avenida peatonal une la plaza de Cataluña con las calles comerciales del Barrio Gótico. ¿Qué ranking de alquiler le dan las fuentes?",
+    "more": "Entre las calles comerciales más caras de España: unos 3.120 €/m² de media en 2011 en una cuenta, y 265 €/m² en 2013 en otra. Marcas internacionales de moda alinean el paseo."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Puerta_del_%C3%81ngel_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Portal_de_l%27%C3%80ngel"
+   ],
+   "confidence": "medium (rental figures differ by year and source)",
+   "validity": "commercial rental rankings age quickly: treat figures as dated snapshots"
+  },
+  "Q116216149": {
+   "title": {
+    "en": "Carrer de l'Anisadeta",
+    "pt": "Carrer de l'Anisadeta",
+    "es": "Calle de l'Anisadeta"
+   },
+   "en": {
+    "hook": "At only five metres, this is Barcelona's shortest street, beside Santa Maria del Mar. Where does the name come from, according to Joan Amades?",
+    "more": "From a small tavern called Ca la Nisadeta, already cited in 10th-century documents in his telling, that later served anise with cool water—an anisadeta—to harbour workers from sheds against the basilica."
+   },
+   "pt": {
+    "hook": "Com só cinco metros, esta é a rua mais curta de Barcelona, junto a Santa Maria del Mar. De onde vem o nome, segundo Joan Amades?",
+    "more": "De uma pequena taverna chamada Ca la Nisadeta, já citada em documentos do século X no relato dele, que depois servia anis com água fresca—uma anisadeta—a trabalhadores do porto em barracas coladas à basílica."
+   },
+   "es": {
+    "hook": "Con solo cinco metros, esta es la calle más corta de Barcelona, junto a Santa María del Mar. ¿De dónde viene el nombre, según Joan Amades?",
+    "more": "De una pequeña taberna llamada Ca la Nisadeta, ya citada en documentos del siglo X en su relato, que luego servía anís con agua fresca—una anisadeta—a trabajadores del puerto en barracas adosadas a la basílica."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_l%27Anisadeta"
+   ],
+   "confidence": "medium (single Catalan source; naming story attributed to Joan Amades)"
+  },
+  "Q130341155": {
+   "title": {
+    "en": "Casa Bartomeu Trias",
+    "pt": "Casa Bartomeu Trias",
+    "es": "Casa Bartomeu Trias"
+   },
+   "en": {
+    "hook": "This Via Laietana office block was designed in 1931 for businessman Bartomeu Trias i Comas. Who was the architect?",
+    "more": "Francesc Guàrdia. It has a basement, ground floor, mezzanine and six floors; balconies shrink as they rise, with a continuous balcony on the first floor and a mansard on the sixth."
+   },
+   "pt": {
+    "hook": "Este bloco de escritórios da Via Laietana foi projetado em 1931 para o empresário Bartomeu Trias i Comas. Quem foi o arquiteto?",
+    "more": "Francesc Guàrdia. Tem subsolo, rés do chão, mezanino e seis andares; os balcões diminuem conforme sobem, com um balcão corrido no primeiro piso e uma mansarda no sexto."
+   },
+   "es": {
+    "hook": "Este bloque de oficinas de Via Laietana se proyectó en 1931 para el empresario Bartomeu Trias i Comas. ¿Quién fue el arquitecto?",
+    "more": "Francesc Guàrdia. Tiene sótano, planta baja, entresuelo y seis pisos; los balcones menguan al subir, con un balcón corrido en el primero y una mansarda en el sexto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bartomeu_Trias"
+   ],
+   "confidence": "medium (single Catalan source; short article)"
+  },
+  "Q11937554": {
+   "title": {
+    "en": "Monument to the Martyrs of Independence",
+    "pt": "Monumento aos Mártires da Independência",
+    "es": "A los mártires de la independencia"
+   },
+   "en": {
+    "hook": "This monument in Plaça de Garriga i Bachs remembers eight Barcelonans executed by Napoleonic forces in June 1809 after the Ascension plot.",
+    "more": "Architect Pere Benavent de Barberà designed it between 1929 and 1941 with sculptures by Josep Llimona and Vicenç Navarro. After the French left in 1815, the men's remains were moved to the cathedral sacristy."
+   },
+   "pt": {
+    "hook": "Este monumento na Plaça de Garriga i Bachs lembra oito barceloneses executados pelas tropas napoleônicas em junho de 1809 após o complô da Ascensão.",
+    "more": "O arquiteto Pere Benavent de Barberà o projetou entre 1929 e 1941 com esculturas de Josep Llimona e Vicenç Navarro. Depois que os franceses partiram em 1815, os restos foram levados à sacristia da catedral."
+   },
+   "es": {
+    "hook": "Este monumento en la plaza de Garriga i Bachs recuerda a ocho barceloneses ejecutados por las tropas napoleónicas en junio de 1809 tras el Complot de la Ascensión.",
+    "more": "El arquitecto Pere Benavent de Barberà lo proyectó entre 1929 y 1941 con esculturas de Josep Llimona y Vicenç Navarro. Tras la marcha francesa en 1815, los restos se trasladaron a la sacristía de la catedral."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/A_los_m%C3%A1rtires_de_la_independencia"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "care": "executions of 1809: serious tone, no guessing question, no political side"
+  },
+  "Q120547637": {
+   "title": {
+    "en": "Casa de la Carassa",
+    "pt": "Casa de la Carassa",
+    "es": "Casa de la Carassa"
+   },
+   "en": {
+    "hook": "Only the stone ground floor of this Mirallers–Vigatans corner survived a 1983 demolition. What face watches from the angle?",
+    "more": "A large androgynous carved head, or carassa, from the first half of the 15th century, sometimes read as a brothel sign. The city emptied and razed the listed house; a new social-housing block by Domènech and Amadó opened in 1985."
+   },
+   "pt": {
+    "hook": "Só o rés do chão de pedra desta esquina Mirallers–Vigatans sobreviveu a um derrube de 1983. Que rosto vigia no ângulo?",
+    "more": "Uma grande cabeça esculpida andrógina, ou carassa, da primeira metade do século XV, às vezes lida como sinal de prostíbulo. A cidade esvaziou e derrubou a casa catalogada; um bloco novo de habitação social de Domènech e Amadó abriu em 1985."
+   },
+   "es": {
+    "hook": "Solo la planta baja de piedra de esta esquina Mirallers–Vigatans sobrevivió a un derribo de 1983. ¿Qué rostro vigila en el ángulo?",
+    "more": "Una gran cabeza esculpida andrógina, o carassa, de la primera mitad del siglo XV, a veces leída como signo de prostíbulo. La ciudad vació y derribó la casa catalogada; un bloque nuevo de vivienda social de Domènech y Amadó abrió en 1985."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_la_Carassa"
+   ],
+   "confidence": "medium (single Catalan source; brothel reading is interpretive)"
+  },
+  "Q131137034": {
+   "title": {
+    "en": "Casa Rafael Boet",
+    "pt": "Casa Rafael Boet",
+    "es": "Casa Rafael Boet"
+   },
+   "en": {
+    "hook": "In 1849 Rafael Boet took this Banys Vells plot in emphyteusis with a duty to rebuild within two years. Who designed the new house?",
+    "more": "Architect Francesc Vila. It has a ground floor, four storeys and a terrace; openings run in four vertical axes, with a continuous balcony on the piano nobile."
+   },
+   "pt": {
+    "hook": "Em 1849 Rafael Boet tomou este lote dos Banys Vells em enfiteuse com a obrigação de reedificar em dois anos. Quem projetou a casa nova?",
+    "more": "O arquiteto Francesc Vila. Tem rés do chão, quatro andares e terraço; as aberturas correm em quatro eixos verticais, com um balcão corrido no piso nobre."
+   },
+   "es": {
+    "hook": "En 1849 Rafael Boet tomó este solar de Banys Vells en enfiteusis con la obligación de reedificar en dos años. ¿Quién diseñó la casa nueva?",
+    "more": "El arquitecto Francesc Vila. Tiene planta baja, cuatro pisos y terraza; las aberturas corren en cuatro ejes verticales, con un balcón corrido en el piso principal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rafael_Boet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903360": {
+   "title": {
+    "en": "Casa Santana i Soler",
+    "pt": "Casa Santana i Soler",
+    "es": "Casa Santana i Soler"
+   },
+   "en": {
+    "hook": "This Via Laietana corner (1918–1921) borrows from Chicago office pioneers. Who designed it for drugstore industrialist Josep Santana i Soler?",
+    "more": "Albert Juan i Torner, looking to buildings such as Louis Sullivan's Walker warehouses of 1888. In the late 1920s young architects who later formed GATCPAC kept offices here; today it is a hotel."
+   },
+   "pt": {
+    "hook": "Esta esquina da Via Laietana (1918–1921) bebe dos pioneiros de escritórios de Chicago. Quem a projetou para o industrial de drogaria Josep Santana i Soler?",
+    "more": "Albert Juan i Torner, olhando para prédios como os armazéns Walker de Louis Sullivan de 1888. No fim dos anos 1920 arquitetos jovens que depois formariam o GATCPAC tinham escritórios aqui; hoje é um hotel."
+   },
+   "es": {
+    "hook": "Esta esquina de Via Laietana (1918–1921) bebe de los pioneros de oficinas de Chicago. ¿Quién la diseñó para el industrial de droguería Josep Santana i Soler?",
+    "more": "Albert Juan i Torner, mirando edificios como los almacenes Walker de Louis Sullivan de 1888. A finales de los años 1920 arquitectos jóvenes que luego formarían el GATCPAC tenían despachos aquí; hoy es un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Santana_i_Soler"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel occupancy: verify current use before naming the business"
+  },
+  "Q131351646": {
+   "title": {
+    "en": "Cases Joaquima Guardiola",
+    "pt": "Cases Joaquima Guardiola",
+    "es": "Casas Joaquima Guardiola"
+   },
+   "en": {
+    "hook": "Three houses on Esquirol, Cotoners and Vigatans were rebuilt in 1880 for Joaquima Guardiola i Batista. Who was the architect?",
+    "more": "Joaquim Bassegoda i Amigó. Each block has a ground floor, mezzanine, four floors and a terrace, with horizontal stucco bands and framed openings at the floor levels."
+   },
+   "pt": {
+    "hook": "Três casas em Esquirol, Cotoners e Vigatans foram reconstruídas em 1880 para Joaquima Guardiola i Batista. Quem foi o arquiteto?",
+    "more": "Joaquim Bassegoda i Amigó. Cada bloco tem rés do chão, mezanino, quatro andares e terraço, com faixas horizontais de estuque e aberturas emolduradas na altura dos pavimentos."
+   },
+   "es": {
+    "hook": "Tres casas en Esquirol, Cotoners y Vigatans se reedificaron en 1880 para Joaquima Guardiola i Batista. ¿Quién fue el arquitecto?",
+    "more": "Joaquim Bassegoda i Amigó. Cada bloque tiene planta baja, entresuelo, cuatro pisos y terraza, con franjas horizontales de estuco y aberturas enmarcadas a la altura de los forjados."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Joaquima_Guardiola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

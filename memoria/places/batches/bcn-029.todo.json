@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-029",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q81332057",
+   "titles": {
+    "ca": "Casa Josep Gros"
+   },
+   "layer": 3,
+   "route_m": 293,
+   "lat": 41.3867,
+   "lon": 2.17692
+  },
+  {
+   "id": "Q2842129",
+   "titles": {
+    "en": "Barcelona–Cerbère railway"
+   },
+   "layer": 2,
+   "route_m": 294,
+   "lat": 41.384,
+   "lon": 2.1867
+  },
+  {
+   "id": "Q117774789",
+   "titles": {
+    "ca": "Rectoria del Pi"
+   },
+   "layer": 3,
+   "route_m": 294,
+   "lat": 41.38203,
+   "lon": 2.17359
+  },
+  {
+   "id": "Q18169048",
+   "titles": {
+    "ca": "A Marià Fortuny",
+    "es": "A Mariano Fortuny"
+   },
+   "layer": 2,
+   "route_m": 295,
+   "lat": 41.38334,
+   "lon": 2.17046
+  },
+  {
+   "id": "Q26896889",
+   "titles": {
+    "ca": "Font dels Nens",
+    "es": "Fuente de los Niños"
+   },
+   "layer": 2,
+   "route_m": 295,
+   "lat": 41.38815,
+   "lon": 2.184
+  },
+  {
+   "id": "Q125251351",
+   "titles": {
+    "ca": "Can Papell"
+   },
+   "layer": 3,
+   "route_m": 295,
+   "lat": 41.38668,
+   "lon": 2.17847
+  },
+  {
+   "id": "Q2386124",
+   "titles": {
+    "ca": "Conservatori Superior de Música del Liceu",
+    "es": "Conservatorio Superior de Música del Liceo",
+    "en": "Conservatori Superior de Música del Liceu"
+   },
+   "layer": 1,
+   "route_m": 296,
+   "lat": 41.38861,
+   "lon": 2.17306
+  },
+  {
+   "id": "Q47170824",
+   "titles": {
+    "ca": "Cafè-bar Cèntric"
+   },
+   "layer": 3,
+   "route_m": 296,
+   "lat": 41.38476,
+   "lon": 2.16814
+  },
+  {
+   "id": "Q47166688",
+   "titles": {
+    "ca": "Casa Antoni Tarrés"
+   },
+   "layer": 3,
+   "route_m": 297,
+   "lat": 41.38479,
+   "lon": 2.16809
+  },
+  {
+   "id": "Q115252763",
+   "titles": {
+    "ca": "Casa Dusai"
+   },
+   "layer": 3,
+   "route_m": 299,
+   "lat": 41.38125,
+   "lon": 2.17918
+  },
+  {
+   "id": "Q18006713",
+   "titles": {
+    "ca": "Sant Cugat del Rec"
+   },
+   "layer": 2,
+   "route_m": 300,
+   "lat": 41.38658,
+   "lon": 2.18008
+  },
+  {
+   "id": "Q47170829",
+   "titles": {
+    "ca": "Granja M. Viader"
+   },
+   "layer": 2,
+   "route_m": 300,
+   "lat": 41.38306,
+   "lon": 2.17082
+  },
+  {
+   "id": "Q11905721",
+   "titles": {
+    "ca": "Convent del Bonsuccés"
+   },
+   "layer": 3,
+   "route_m": 302,
+   "lat": 41.38389,
+   "lon": 2.16944
+  },
+  {
+   "id": "Q16089609",
+   "titles": {
+    "ca": "A Joan Güell i Ferrer",
+    "es": "A Joan Güell i Ferrer"
+   },
+   "layer": 2,
+   "route_m": 303,
+   "lat": 41.38871,
+   "lon": 2.16727
+  },
+  {
+   "id": "Q19291114",
+   "titles": {
+    "ca": "Homenatge al llibre",
+    "es": "Monumento al libro"
+   },
+   "layer": 2,
+   "route_m": 303,
+   "lat": 41.38926,
+   "lon": 2.16807
+  },
+  {
+   "id": "Q99459905",
+   "titles": {
+    "ca": "Nens cavalcant peixos",
+    "es": "Niños cabalgando sobre peces"
+   },
+   "layer": 2,
+   "route_m": 303,
+   "lat": 41.38848,
+   "lon": 2.16705
+  },
+  {
+   "id": "Q124424645",
+   "titles": {
+    "ca": "Vaga de fam per Palestina"
+   },
+   "layer": 3,
+   "route_m": 304,
+   "lat": 41.38132,
+   "lon": 2.17781
+  },
+  {
+   "id": "Q9007086",
+   "titles": {
+    "ca": "Parròquia de Sant Jaume (Barcelona)",
+    "es": "Iglesia de San Jaime (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 305,
+   "lat": 41.38131,
+   "lon": 2.1755
+  },
+  {
+   "id": "Q11915458",
+   "titles": {
+    "ca": "Convent de Sant Francesc de Paula de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 305,
+   "lat": 41.38749,
+   "lon": 2.17505
+  },
+  {
+   "id": "Q132444389",
+   "titles": {
+    "ca": "Casa Bonaventura Rovira"
+   },
+   "layer": 3,
+   "route_m": 305,
+   "lat": 41.38679,
+   "lon": 2.17828
+  }
+ ]
+}

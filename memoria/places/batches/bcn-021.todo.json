@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-021",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q17043321",
+   "titles": {
+    "es": "Museo del Mamut"
+   },
+   "layer": 3,
+   "route_m": 200,
+   "lat": 41.38567,
+   "lon": 2.18014
+  },
+  {
+   "id": "Q115775077",
+   "titles": {
+    "ca": "Casa Dolors de Perramon"
+   },
+   "layer": 3,
+   "route_m": 200,
+   "lat": 41.38382,
+   "lon": 2.17146
+  },
+  {
+   "id": "Q19848811",
+   "titles": {
+    "es": "Calle de la Princesa (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 201,
+   "lat": 41.38562,
+   "lon": 2.18081
+  },
+  {
+   "id": "Q21903367",
+   "titles": {
+    "ca": "Casa Josep Molleras"
+   },
+   "layer": 3,
+   "route_m": 202,
+   "lat": 41.38219,
+   "lon": 2.17635
+  },
+  {
+   "id": "Q3756831",
+   "titles": {
+    "ca": "Call de Barcelona",
+    "es": "Barrio judío de Barcelona",
+    "en": "Jewish quarter (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 203,
+   "lat": 41.38222,
+   "lon": 2.17694
+  },
+  {
+   "id": "Q128789927",
+   "titles": {
+    "ca": "Casa Vilalba"
+   },
+   "layer": 3,
+   "route_m": 203,
+   "lat": 41.38214,
+   "lon": 2.17892
+  },
+  {
+   "id": "Q126088778",
+   "titles": {
+    "ca": "Casa Joan Güell i Baucells"
+   },
+   "layer": 3,
+   "route_m": 203,
+   "lat": 41.38269,
+   "lon": 2.17427
+  },
+  {
+   "id": "Q11916426",
+   "titles": {
+    "es": "Círculo Maldá"
+   },
+   "layer": 3,
+   "route_m": 204,
+   "lat": 41.38282,
+   "lon": 2.17389
+  },
+  {
+   "id": "Q19257198",
+   "titles": {
+    "ca": "Paviments Escofet"
+   },
+   "layer": 3,
+   "route_m": 204,
+   "lat": 41.38686,
+   "lon": 2.16766
+  },
+  {
+   "id": "Q99509439",
+   "titles": {
+    "ca": "A Santiago Rusiñol"
+   },
+   "layer": 3,
+   "route_m": 204,
+   "lat": 41.38627,
+   "lon": 2.18152
+  },
+  {
+   "id": "Q44611470",
+   "titles": {
+    "ca": "Edifici de la Reial Acadèmia de Ciències i Arts de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 205,
+   "lat": 41.38422,
+   "lon": 2.17073
+  },
+  {
+   "id": "Q11163699",
+   "titles": {
+    "ca": "Pla de Palau (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 206,
+   "lat": 41.38278,
+   "lon": 2.18417
+  },
+  {
+   "id": "Q9082183",
+   "titles": {
+    "ca": "Teatre Novedades (Barcelona)",
+    "es": "Teatro Novedades (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 206,
+   "lat": 41.38883,
+   "lon": 2.16972
+  },
+  {
+   "id": "Q122948343",
+   "titles": {
+    "ca": "Cases Jeroni Rabassa"
+   },
+   "layer": 3,
+   "route_m": 206,
+   "lat": 41.38218,
+   "lon": 2.17678
+  },
+  {
+   "id": "Q131158456",
+   "titles": {
+    "ca": "Casa Descoll"
+   },
+   "layer": 3,
+   "route_m": 206,
+   "lat": 41.38218,
+   "lon": 2.17678
+  },
+  {
+   "id": "Q21903365",
+   "titles": {
+    "ca": "Impremta Cormellas"
+   },
+   "layer": 3,
+   "route_m": 206,
+   "lat": 41.38216,
+   "lon": 2.1759
+  },
+  {
+   "id": "Q131193058",
+   "titles": {
+    "ca": "Cases Urbà Partagàs"
+   },
+   "layer": 3,
+   "route_m": 206,
+   "lat": 41.38627,
+   "lon": 2.18148
+  },
+  {
+   "id": "Q9066994",
+   "titles": {
+    "es": "Real Academia de Ciencias y Artes de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 208,
+   "lat": 41.3842,
+   "lon": 2.1707
+  },
+  {
+   "id": "Q47170327",
+   "titles": {
+    "ca": "Palau Llar"
+   },
+   "layer": 3,
+   "route_m": 208,
+   "lat": 41.38278,
+   "lon": 2.17388
+  },
+  {
+   "id": "Q2309299",
+   "titles": {
+    "ca": "Casa de la Ciutat (Barcelona)",
+    "es": "Casa de la Ciudad (Barcelona)",
+    "en": "Barcelona City Hall"
+   },
+   "layer": 1,
+   "route_m": 210,
+   "lat": 41.3822,
+   "lon": 2.1775
+  }
+ ]
+}

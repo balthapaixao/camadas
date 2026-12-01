@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-052",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q113486467",
+   "titles": {
+    "ca": "Casa-fàbrica Salgado-Güell"
+   },
+   "layer": 3,
+   "route_m": 497,
+   "lat": 41.37954,
+   "lon": 2.17822
+  },
+  {
+   "id": "Q81332092",
+   "titles": {
+    "ca": "Casa-fàbrica Bosch-Masriera"
+   },
+   "layer": 3,
+   "route_m": 497,
+   "lat": 41.38847,
+   "lon": 2.17889
+  },
+  {
+   "id": "Q3485835",
+   "titles": {
+    "en": "Siege of Barcelona (1697)"
+   },
+   "layer": 2,
+   "route_m": 498,
+   "lat": 41.3833,
+   "lon": 2.1667
+  },
+  {
+   "id": "Q123437174",
+   "titles": {
+    "ca": "Casa-fàbrica Cuyàs"
+   },
+   "layer": 3,
+   "route_m": 498,
+   "lat": 41.38026,
+   "lon": 2.17283
+  },
+  {
+   "id": "Q17152410",
+   "titles": {
+    "ca": "Teatre Calvo-Vico"
+   },
+   "layer": 3,
+   "route_m": 498,
+   "lat": 41.39137,
+   "lon": 2.17138
+  },
+  {
+   "id": "Q47166659",
+   "titles": {
+    "ca": "Casa Esperança Rabassa de Colombí"
+   },
+   "layer": 3,
+   "route_m": 499,
+   "lat": 41.37963,
+   "lon": 2.17487
+  },
+  {
+   "id": "Q113481643",
+   "titles": {
+    "ca": "Casa-fàbrica Vernis-Cantarell"
+   },
+   "layer": 3,
+   "route_m": 500,
+   "lat": 41.38859,
+   "lon": 2.1777
+  },
+  {
+   "id": "Q117738669",
+   "titles": {
+    "ca": "Casa Antoni Guix"
+   },
+   "layer": 3,
+   "route_m": 503,
+   "lat": 41.37941,
+   "lon": 2.17908
+  },
+  {
+   "id": "Q116873890",
+   "titles": {
+    "ca": "Casa-fàbrica Enrich"
+   },
+   "layer": 3,
+   "route_m": 505,
+   "lat": 41.38889,
+   "lon": 2.17978
+  },
+  {
+   "id": "Q124418083",
+   "titles": {
+    "ca": "Casa-fàbrica Ramoneda"
+   },
+   "layer": 3,
+   "route_m": 508,
+   "lat": 41.38897,
+   "lon": 2.17656
+  },
+  {
+   "id": "Q124606660",
+   "titles": {
+    "ca": "Hotel Palace (Barcelona)",
+    "es": "Hotel El Palace (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 509,
+   "lat": 41.39144,
+   "lon": 2.17154
+  },
+  {
+   "id": "Q115058529",
+   "titles": {
+    "ca": "Cases Nadal i Pujolà"
+   },
+   "layer": 3,
+   "route_m": 511,
+   "lat": 41.3794,
+   "lon": 2.17834
+  },
+  {
+   "id": "Q135630",
+   "titles": {
+    "es": "Parlamento de Cataluña",
+    "en": "Parliament of Catalonia",
+    "pt": "Parlamento da Catalunha"
+   },
+   "layer": 0,
+   "route_m": 512,
+   "lat": 41.38806,
+   "lon": 2.18889
+  },
+  {
+   "id": "Q18005324",
+   "titles": {
+    "ca": "Palau del Parlament de Catalunya",
+    "es": "Palacio del Parlamento de Cataluña",
+    "en": "Palau del Parlament de Catalunya"
+   },
+   "layer": 1,
+   "route_m": 512,
+   "lat": 41.38806,
+   "lon": 2.18889
+  },
+  {
+   "id": "Q8206177",
+   "titles": {
+    "pt": "Assembleia Regional de Múrcia"
+   },
+   "layer": 3,
+   "route_m": 512,
+   "lat": 41.38806,
+   "lon": 2.18889
+  },
+  {
+   "id": "Q17605278",
+   "titles": {
+    "ca": "Hotel Orient",
+    "es": "Hotel Oriente"
+   },
+   "layer": 2,
+   "route_m": 513,
+   "lat": 41.37972,
+   "lon": 2.17391
+  },
+  {
+   "id": "Q118143575",
+   "titles": {
+    "ca": "Casa Puiggener"
+   },
+   "layer": 3,
+   "route_m": 514,
+   "lat": 41.37938,
+   "lon": 2.17626
+  },
+  {
+   "id": "Q130468290",
+   "titles": {
+    "ca": "Casa Marià Illa"
+   },
+   "layer": 3,
+   "route_m": 514,
+   "lat": 41.38871,
+   "lon": 2.17938
+  },
+  {
+   "id": "Q11917345",
+   "titles": {
+    "ca": "Dispensari Antituberculós",
+    "es": "Dispensario Central Antituberculoso"
+   },
+   "layer": 2,
+   "route_m": 515,
+   "lat": 41.38435,
+   "lon": 2.16505
+  },
+  {
+   "id": "Q11915473",
+   "titles": {
+    "ca": "Convent dels Àngels",
+    "es": "Convento de los Ángeles (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 517,
+   "lat": 41.38254,
+   "lon": 2.16758
+  }
+ ]
+}

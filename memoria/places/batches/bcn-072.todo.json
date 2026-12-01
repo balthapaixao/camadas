@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-072",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q1419892",
+   "titles": {
+    "es": "Paseo de Gracia",
+    "en": "Passeig de Gràcia"
+   },
+   "layer": 0,
+   "route_m": 841,
+   "lat": 41.39278,
+   "lon": 2.16361
+  },
+  {
+   "id": "Q11939266",
+   "titles": {
+    "es": "Oficina Antifraude de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 843,
+   "lat": 41.39281,
+   "lon": 2.18115
+  },
+  {
+   "id": "Q124049126",
+   "titles": {
+    "ca": "Fàbrica de cera Ballester"
+   },
+   "layer": 3,
+   "route_m": 843,
+   "lat": 41.37923,
+   "lon": 2.1668
+  },
+  {
+   "id": "Q121030433",
+   "titles": {
+    "ca": "Fàbrica d'indianes de Gregori French"
+   },
+   "layer": 3,
+   "route_m": 843,
+   "lat": 41.37722,
+   "lon": 2.1717
+  },
+  {
+   "id": "Q99509371",
+   "titles": {
+    "ca": "Crescendo appare"
+   },
+   "layer": 3,
+   "route_m": 844,
+   "lat": 41.37762,
+   "lon": 2.18804
+  },
+  {
+   "id": "Q20104554",
+   "titles": {
+    "ca": "Casa Ferran Guardiola",
+    "es": "Casa Ferran Guardiola"
+   },
+   "layer": 1,
+   "route_m": 846,
+   "lat": 41.38639,
+   "lon": 2.16
+  },
+  {
+   "id": "Q17600633",
+   "titles": {
+    "ca": "El Llantiol"
+   },
+   "layer": 2,
+   "route_m": 846,
+   "lat": 41.37884,
+   "lon": 2.16745
+  },
+  {
+   "id": "Q5046075",
+   "titles": {
+    "en": "Carrer de Roger de Llúria, Barcelona"
+   },
+   "layer": 2,
+   "route_m": 846,
+   "lat": 41.3943,
+   "lon": 2.1673
+  },
+  {
+   "id": "Q48781970",
+   "titles": {
+    "ca": "Plaça del Pedró",
+    "es": "Plaza del Pedró"
+   },
+   "layer": 2,
+   "route_m": 850,
+   "lat": 41.37955,
+   "lon": 2.16613
+  },
+  {
+   "id": "Q47170807",
+   "titles": {
+    "ca": "Antic Hostal del Carme"
+   },
+   "layer": 3,
+   "route_m": 850,
+   "lat": 41.37961,
+   "lon": 2.16605
+  },
+  {
+   "id": "Q112164500",
+   "titles": {
+    "ca": "Casa-fàbrica Lloberas"
+   },
+   "layer": 3,
+   "route_m": 853,
+   "lat": 41.37861,
+   "lon": 2.16778
+  },
+  {
+   "id": "Q114568138",
+   "titles": {
+    "ca": "Casa-fàbrica Balius"
+   },
+   "layer": 3,
+   "route_m": 856,
+   "lat": 41.37849,
+   "lon": 2.16799
+  },
+  {
+   "id": "Q124606532",
+   "titles": {
+    "ca": "Casa Pau Casades"
+   },
+   "layer": 3,
+   "route_m": 858,
+   "lat": 41.3922,
+   "lon": 2.17873
+  },
+  {
+   "id": "Q113290370",
+   "titles": {
+    "ca": "Casa-fàbrica Batlló-Llenas"
+   },
+   "layer": 3,
+   "route_m": 859,
+   "lat": 41.37828,
+   "lon": 2.16845
+  },
+  {
+   "id": "Q56070712",
+   "titles": {
+    "es": "Barcinógrafo"
+   },
+   "layer": 3,
+   "route_m": 860,
+   "lat": 41.39263,
+   "lon": 2.16305
+  },
+  {
+   "id": "Q114572688",
+   "titles": {
+    "ca": "Casa-fàbrica Terrés"
+   },
+   "layer": 3,
+   "route_m": 861,
+   "lat": 41.37838,
+   "lon": 2.16813
+  },
+  {
+   "id": "Q3312518",
+   "titles": {
+    "ca": "VilaWeb"
+   },
+   "layer": 1,
+   "route_m": 863,
+   "lat": 41.37712,
+   "lon": 2.17143
+  },
+  {
+   "id": "Q16013785",
+   "titles": {
+    "ca": "Font de Santa Eulàlia (del Pedró)",
+    "es": "Fuente de Santa Eulalia"
+   },
+   "layer": 2,
+   "route_m": 863,
+   "lat": 41.37952,
+   "lon": 2.16594
+  },
+  {
+   "id": "Q11694517",
+   "titles": {
+    "es": "Museo Egipcio de Barcelona",
+    "en": "Egyptian Museum of Barcelona"
+   },
+   "layer": 2,
+   "route_m": 864,
+   "lat": 41.39365,
+   "lon": 2.16476
+  },
+  {
+   "id": "Q30505974",
+   "titles": {
+    "ca": "Gran Cine Bohemia"
+   },
+   "layer": 3,
+   "route_m": 864,
+   "lat": 41.38168,
+   "lon": 2.16257
+  }
+ ]
+}

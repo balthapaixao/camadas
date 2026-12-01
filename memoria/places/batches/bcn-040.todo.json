@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-040",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q125945533",
+   "titles": {
+    "ca": "Casa-fàbrica Marquès"
+   },
+   "layer": 3,
+   "route_m": 423,
+   "lat": 41.38453,
+   "lon": 2.16625
+  },
+  {
+   "id": "Q65650760",
+   "titles": {
+    "ca": "Casa Gubern",
+    "es": "Casa Condeminas"
+   },
+   "layer": 2,
+   "route_m": 424,
+   "lat": 41.37998,
+   "lon": 2.18066
+  },
+  {
+   "id": "Q5728048",
+   "titles": {
+    "es": "Biblioteca del Parlamento de Cataluña"
+   },
+   "layer": 3,
+   "route_m": 424,
+   "lat": 41.38809,
+   "lon": 2.18753
+  },
+  {
+   "id": "Q117748959",
+   "titles": {
+    "ca": "Casa Rosa Bergnes de las Casas"
+   },
+   "layer": 3,
+   "route_m": 424,
+   "lat": 41.38012,
+   "lon": 2.17909
+  },
+  {
+   "id": "Q130391582",
+   "titles": {
+    "ca": "Casa-fàbrica Romà"
+   },
+   "layer": 3,
+   "route_m": 424,
+   "lat": 41.38781,
+   "lon": 2.17887
+  },
+  {
+   "id": "Q23856256",
+   "titles": {
+    "ca": "Casa Camil Mulleras"
+   },
+   "layer": 3,
+   "route_m": 425,
+   "lat": 41.3908,
+   "lon": 2.1706
+  },
+  {
+   "id": "Q17152406",
+   "titles": {
+    "ca": "Teatre Calderón (Rambla de Catalunya)"
+   },
+   "layer": 3,
+   "route_m": 426,
+   "lat": 41.38933,
+   "lon": 2.16606
+  },
+  {
+   "id": "Q17152413",
+   "titles": {
+    "ca": "Teatre Candilejas"
+   },
+   "layer": 3,
+   "route_m": 426,
+   "lat": 41.38933,
+   "lon": 2.16606
+  },
+  {
+   "id": "Q47170831",
+   "titles": {
+    "ca": "Herbolari Llansà"
+   },
+   "layer": 3,
+   "route_m": 428,
+   "lat": 41.38317,
+   "lon": 2.16823
+  },
+  {
+   "id": "Q47170364",
+   "titles": {
+    "ca": "Casa-fàbrica Castanyer"
+   },
+   "layer": 3,
+   "route_m": 428,
+   "lat": 41.38826,
+   "lon": 2.17629
+  },
+  {
+   "id": "Q14521476",
+   "titles": {
+    "ca": "Fets del ¡Cu-Cut!",
+    "en": "¡Cu-Cut! incident"
+   },
+   "layer": 1,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q17587742",
+   "titles": {
+    "ca": "Bàrcino"
+   },
+   "layer": 1,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q17335552",
+   "titles": {
+    "es": "Cristianisme i Justícia"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.39062,
+   "lon": 2.17186
+  },
+  {
+   "id": "Q3181317",
+   "titles": {
+    "ca": "La Mercè"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q28796601",
+   "titles": {
+    "ca": "Manifestació «Volem acollir»"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q5172891",
+   "titles": {
+    "ca": "Estació de Correus",
+    "en": "Correos station"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q28428088",
+   "titles": {
+    "ca": "Festival Internacional de Cinema Eròtic de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q3401683",
+   "titles": {
+    "ca": "I Congrés Internacional de la Llengua Catalana"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q60827183",
+   "titles": {
+    "ca": "Intent d'assassinat de Ferran el Catòlic"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q11921899",
+   "titles": {
+    "ca": "Festa de Sant Medir"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  }
+ ]
+}

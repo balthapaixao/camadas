@@ -1,0 +1,215 @@
+{
+ "batch": "bcn-074",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q125789713",
+   "titles": {
+    "ca": "Casa-fàbrica Valentí"
+   },
+   "layer": 3,
+   "route_m": 896,
+   "lat": 41.37779,
+   "lon": 2.16876
+  },
+  {
+   "id": "Q20102772",
+   "titles": {
+    "ca": "Torre Bayer"
+   },
+   "layer": 3,
+   "route_m": 897,
+   "lat": 41.39472,
+   "lon": 2.17316
+  },
+  {
+   "id": "Q8341626",
+   "titles": {
+    "ca": "Casa Evarist Juncosa",
+    "es": "Casa Juncosa"
+   },
+   "layer": 2,
+   "route_m": 898,
+   "lat": 41.39233,
+   "lon": 2.16203
+  },
+  {
+   "id": "Q19367825",
+   "titles": {
+    "ca": "Casa-fàbrica Gassó-Tous"
+   },
+   "layer": 3,
+   "route_m": 898,
+   "lat": 41.37757,
+   "lon": 2.1693
+  },
+  {
+   "id": "Q60166658",
+   "titles": {
+    "ca": "Cereria Abella"
+   },
+   "layer": 3,
+   "route_m": 898,
+   "lat": 41.37936,
+   "lon": 2.16555
+  },
+  {
+   "id": "Q19256052",
+   "titles": {
+    "ca": "Casa Elizalde"
+   },
+   "layer": 2,
+   "route_m": 899,
+   "lat": 41.39447,
+   "lon": 2.166
+  },
+  {
+   "id": "Q20875633",
+   "titles": {
+    "ca": "Mort de Juan Andrés Benítez",
+    "es": "Muerte de Juan Andrés Benítez"
+   },
+   "layer": 2,
+   "route_m": 900,
+   "lat": 41.37826,
+   "lon": 2.16747
+  },
+  {
+   "id": "Q19256590",
+   "titles": {
+    "ca": "Església de la Concepció (Barcelona)",
+    "es": "Basílica de la Purísima Concepción (Barcelona)",
+    "en": "Basilica of the Immaculate Conception (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 901,
+   "lat": 41.39483,
+   "lon": 2.16738
+  },
+  {
+   "id": "Q44690328",
+   "titles": {
+    "ca": "Junta d'Obres del Port",
+    "es": "Edificio de la Junta de Obras del Puerto (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 901,
+   "lat": 41.37583,
+   "lon": 2.17889
+  },
+  {
+   "id": "Q11994773",
+   "titles": {
+    "ca": "Parc de l'Estació del Nord",
+    "es": "Parque de la Estación del Norte"
+   },
+   "layer": 2,
+   "route_m": 901,
+   "lat": 41.39359,
+   "lon": 2.18414
+  },
+  {
+   "id": "Q112724392",
+   "titles": {
+    "ca": "Casa-fàbrica Padrós-Romeu"
+   },
+   "layer": 3,
+   "route_m": 903,
+   "lat": 41.38144,
+   "lon": 2.16223
+  },
+  {
+   "id": "Q1295951",
+   "titles": {
+    "ca": "Ictíneo I",
+    "en": "Ictíneo I"
+   },
+   "layer": 1,
+   "route_m": 904,
+   "lat": 41.3759,
+   "lon": 2.1755
+  },
+  {
+   "id": "Q118976714",
+   "titles": {
+    "ca": "Casa Pere Prats"
+   },
+   "layer": 3,
+   "route_m": 904,
+   "lat": 41.37719,
+   "lon": 2.17016
+  },
+  {
+   "id": "Q11920577",
+   "titles": {
+    "ca": "Església del Carme de Barcelona",
+    "es": "Iglesia de la Virgen del Carmen (El Raval)"
+   },
+   "layer": 2,
+   "route_m": 906,
+   "lat": 41.37956,
+   "lon": 2.16507
+  },
+  {
+   "id": "Q47171094",
+   "titles": {
+    "ca": "Església i Convent de les Adoratrius"
+   },
+   "layer": 2,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q11913811",
+   "titles": {
+    "ca": "Cine Alexandra"
+   },
+   "layer": 2,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q3449012",
+   "titles": {
+    "ca": "Carrer de Mallorca"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q19367604",
+   "titles": {
+    "ca": "Alexandra Teatre",
+    "es": "Alexandra Teatro"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q20104335",
+   "titles": {
+    "ca": "Fets del Paranimf"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q19256048",
+   "titles": {
+    "ca": "Casa Domènech i Estapà"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  }
+ ]
+}

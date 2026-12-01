@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-026",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q122839798",
+   "titles": {
+    "ca": "Casa Josep i Llogari Serra"
+   },
+   "layer": 3,
+   "route_m": 257,
+   "lat": 41.38153,
+   "lon": 2.18025
+  },
+  {
+   "id": "Q11910015",
+   "titles": {
+    "es": "Brossa Espai Escènic",
+    "en": "Brossa Espai Escènic"
+   },
+   "layer": 3,
+   "route_m": 259,
+   "lat": 41.38682,
+   "lon": 2.18124
+  },
+  {
+   "id": "Q81100319",
+   "titles": {
+    "ca": "Casa de la Volta del Remei"
+   },
+   "layer": 3,
+   "route_m": 261,
+   "lat": 41.38176,
+   "lon": 2.17528
+  },
+  {
+   "id": "Q28711832",
+   "titles": {
+    "ca": "Palau Marc o Gualbes"
+   },
+   "layer": 2,
+   "route_m": 262,
+   "lat": 41.3816,
+   "lon": 2.17899
+  },
+  {
+   "id": "Q81100423",
+   "titles": {
+    "ca": "Casa Troch"
+   },
+   "layer": 2,
+   "route_m": 262,
+   "lat": 41.38242,
+   "lon": 2.17341
+  },
+  {
+   "id": "Q108783864",
+   "titles": {
+    "ca": "Consolat General d'Argentina a Barcelona"
+   },
+   "layer": 3,
+   "route_m": 262,
+   "lat": 41.38891,
+   "lon": 2.16827
+  },
+  {
+   "id": "Q19594056",
+   "titles": {
+    "ca": "Portal de Mar",
+    "es": "Portal de Mar"
+   },
+   "layer": 2,
+   "route_m": 263,
+   "lat": 41.38232,
+   "lon": 2.18456
+  },
+  {
+   "id": "Q9072750",
+   "titles": {
+    "es": "Sala Parés",
+    "en": "Sala Parés"
+   },
+   "layer": 2,
+   "route_m": 263,
+   "lat": 41.3826,
+   "lon": 2.1729
+  },
+  {
+   "id": "Q2293331",
+   "titles": {
+    "ca": "Santa Maria del Pi",
+    "es": "Iglesia de Santa María del Pino",
+    "en": "Santa Maria del Pi, Barcelona",
+    "pt": "Santa Maria del Pi (Barcelona)"
+   },
+   "layer": 0,
+   "route_m": 264,
+   "lat": 41.38222,
+   "lon": 2.17389
+  },
+  {
+   "id": "Q1636785",
+   "titles": {
+    "en": "Statistical Institute of Catalonia"
+   },
+   "layer": 2,
+   "route_m": 264,
+   "lat": 41.38783,
+   "lon": 2.17372
+  },
+  {
+   "id": "Q81100834",
+   "titles": {
+    "ca": "Casa Joan Serrahima"
+   },
+   "layer": 3,
+   "route_m": 264,
+   "lat": 41.38147,
+   "lon": 2.18023
+  },
+  {
+   "id": "Q11947486",
+   "titles": {
+    "ca": "Santa Caterina (Ciutat Vella)"
+   },
+   "layer": 3,
+   "route_m": 266,
+   "lat": 41.38646,
+   "lon": 2.17806
+  },
+  {
+   "id": "Q47171105",
+   "titles": {
+    "ca": "Edifici Generali",
+    "es": "Edificio Generali"
+   },
+   "layer": 2,
+   "route_m": 267,
+   "lat": 41.38898,
+   "lon": 2.16829
+  },
+  {
+   "id": "Q28740100",
+   "titles": {
+    "ca": "Casal de l'Estalvi",
+    "es": "Edificio de la Caja de Pensiones de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 267,
+   "lat": 41.38761,
+   "lon": 2.17413
+  },
+  {
+   "id": "Q7583851",
+   "titles": {
+    "es": "Síndico de Agravios de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 267,
+   "lat": 41.38639,
+   "lon": 2.17889
+  },
+  {
+   "id": "Q3982102",
+   "titles": {
+    "es": "Teatro Poliorama"
+   },
+   "layer": 2,
+   "route_m": 267,
+   "lat": 41.38292,
+   "lon": 2.17192
+  },
+  {
+   "id": "Q3661489",
+   "titles": {
+    "es": "Facultad de Náutica de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 267,
+   "lat": 41.38231,
+   "lon": 2.18461
+  },
+  {
+   "id": "Q81331614",
+   "titles": {
+    "ca": "Casa Taxonera"
+   },
+   "layer": 3,
+   "route_m": 267,
+   "lat": 41.38634,
+   "lon": 2.17946
+  },
+  {
+   "id": "Q44416337",
+   "titles": {
+    "ca": "Casa de la Congregació de la Puríssima Sang"
+   },
+   "layer": 3,
+   "route_m": 267,
+   "lat": 41.38228,
+   "lon": 2.17363
+  },
+  {
+   "id": "Q120691801",
+   "titles": {
+    "ca": "Casa-fàbrica Esteve"
+   },
+   "layer": 3,
+   "route_m": 267,
+   "lat": 41.38723,
+   "lon": 2.17474
+  }
+ ]
+}

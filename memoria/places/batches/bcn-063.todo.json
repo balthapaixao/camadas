@@ -1,0 +1,213 @@
+{
+ "batch": "bcn-063",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q506814",
+   "titles": {
+    "ca": "Casa Amatller",
+    "es": "Casa Amatller",
+    "en": "Casa Amatller"
+   },
+   "layer": 0,
+   "route_m": 653,
+   "lat": 41.39145,
+   "lon": 2.16501
+  },
+  {
+   "id": "Q47171072",
+   "titles": {
+    "ca": "Restaurant Casa Ramonet"
+   },
+   "layer": 3,
+   "route_m": 655,
+   "lat": 41.38082,
+   "lon": 2.18893
+  },
+  {
+   "id": "Q130260618",
+   "titles": {
+    "ca": "Casa Francesc Bosch i Mas"
+   },
+   "layer": 3,
+   "route_m": 656,
+   "lat": 41.38082,
+   "lon": 2.16773
+  },
+  {
+   "id": "Q129672164",
+   "titles": {
+    "ca": "Casa Joan Font i Archer"
+   },
+   "layer": 3,
+   "route_m": 657,
+   "lat": 41.37803,
+   "lon": 2.1789
+  },
+  {
+   "id": "Q11913830",
+   "titles": {
+    "ca": "Cine Kursaal (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 659,
+   "lat": 41.3905,
+   "lon": 2.16373
+  },
+  {
+   "id": "Q104846013",
+   "titles": {
+    "ca": "Casa dels Lleons"
+   },
+   "layer": 3,
+   "route_m": 659,
+   "lat": 41.38818,
+   "lon": 2.19083
+  },
+  {
+   "id": "Q81084299",
+   "titles": {
+    "ca": "Casa Domínica Juera"
+   },
+   "layer": 3,
+   "route_m": 661,
+   "lat": 41.37808,
+   "lon": 2.17564
+  },
+  {
+   "id": "Q8197339",
+   "titles": {
+    "ca": "Amical de Mauthausen",
+    "es": "Amical de Mauthausen"
+   },
+   "layer": 2,
+   "route_m": 662,
+   "lat": 41.3781,
+   "lon": 2.17764
+  },
+  {
+   "id": "Q112841714",
+   "titles": {
+    "ca": "Cases Bach i Morlà"
+   },
+   "layer": 3,
+   "route_m": 663,
+   "lat": 41.37901,
+   "lon": 2.17176
+  },
+  {
+   "id": "Q114842563",
+   "titles": {
+    "ca": "Casa-fàbrica Francesc Aranyó"
+   },
+   "layer": 3,
+   "route_m": 664,
+   "lat": 41.3796,
+   "lon": 2.17015
+  },
+  {
+   "id": "Q124623954",
+   "titles": {
+    "ca": "Casa Napoleon"
+   },
+   "layer": 3,
+   "route_m": 665,
+   "lat": 41.37803,
+   "lon": 2.17622
+  },
+  {
+   "id": "Q15623876",
+   "titles": {
+    "es": "Fundación Vila Casas",
+    "en": "Fundació Vila Casas"
+   },
+   "layer": 2,
+   "route_m": 666,
+   "lat": 41.39095,
+   "lon": 2.17625
+  },
+  {
+   "id": "Q141727383",
+   "titles": {
+    "ca": "Casa Benet Vila"
+   },
+   "layer": 3,
+   "route_m": 666,
+   "lat": 41.38204,
+   "lon": 2.16559
+  },
+  {
+   "id": "Q5917209",
+   "titles": {
+    "es": "Instituto Balmes"
+   },
+   "layer": 2,
+   "route_m": 668,
+   "lat": 41.39257,
+   "lon": 2.16713
+  },
+  {
+   "id": "Q23865803",
+   "titles": {
+    "ca": "Casa Granell (Gran Via)"
+   },
+   "layer": 2,
+   "route_m": 668,
+   "lat": 41.38479,
+   "lon": 2.16267
+  },
+  {
+   "id": "Q461371",
+   "titles": {
+    "ca": "Casa Batlló",
+    "es": "Casa Batlló",
+    "en": "Casa Batlló",
+    "pt": "Casa Batlló"
+   },
+   "layer": 0,
+   "route_m": 669,
+   "lat": 41.39158,
+   "lon": 2.16492
+  },
+  {
+   "id": "Q129254448",
+   "titles": {
+    "ca": "Casa Joan Antoni Tresserra"
+   },
+   "layer": 3,
+   "route_m": 669,
+   "lat": 41.37791,
+   "lon": 2.17904
+  },
+  {
+   "id": "Q19367822",
+   "titles": {
+    "ca": "Casa-fàbrica Busqueta-Riera"
+   },
+   "layer": 3,
+   "route_m": 669,
+   "lat": 41.37933,
+   "lon": 2.17074
+  },
+  {
+   "id": "Q52696529",
+   "titles": {
+    "es": "Edificio Cedimatexsa"
+   },
+   "layer": 1,
+   "route_m": 674,
+   "lat": 41.38986,
+   "lon": 2.16298
+  },
+  {
+   "id": "Q126895995",
+   "titles": {
+    "ca": "Casa-fàbrica Julibert"
+   },
+   "layer": 3,
+   "route_m": 674,
+   "lat": 41.38153,
+   "lon": 2.16626
+  }
+ ]
+}

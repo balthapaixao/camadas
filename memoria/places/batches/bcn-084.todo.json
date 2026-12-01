@@ -1,0 +1,216 @@
+{
+ "batch": "bcn-084",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q20051103",
+   "titles": {
+    "ca": "Pintures murals del vestíbul de la Casa Milà"
+   },
+   "layer": 3,
+   "route_m": 1160,
+   "lat": 41.3953,
+   "lon": 2.1617
+  },
+  {
+   "id": "Q100871110",
+   "titles": {
+    "ca": "Jardins de Càndida Pérez"
+   },
+   "layer": 3,
+   "route_m": 1164,
+   "lat": 41.37774,
+   "lon": 2.16316
+  },
+  {
+   "id": "Q99509373",
+   "titles": {
+    "ca": "Una habitació on sempre plou"
+   },
+   "layer": 3,
+   "route_m": 1168,
+   "lat": 41.37485,
+   "lon": 2.18951
+  },
+  {
+   "id": "Q47165698",
+   "titles": {
+    "ca": "Metensmograf"
+   },
+   "layer": 3,
+   "route_m": 1168,
+   "lat": 41.37523,
+   "lon": 2.16832
+  },
+  {
+   "id": "Q388195",
+   "titles": {
+    "ca": "Funicular de Montjuïc",
+    "es": "Funicular de Montjuic",
+    "en": "Montjuïc Funicular"
+   },
+   "layer": 1,
+   "route_m": 1180,
+   "lat": 41.375,
+   "lon": 2.1686
+  },
+  {
+   "id": "Q122423404",
+   "titles": {
+    "ca": "Cases Codina i Casas-Carbó"
+   },
+   "layer": 2,
+   "route_m": 1180,
+   "lat": 41.39537,
+   "lon": 2.16143
+  },
+  {
+   "id": "Q11951021",
+   "titles": {
+    "ca": "Teatre Nou (Avinguda del Paral·lel)"
+   },
+   "layer": 2,
+   "route_m": 1184,
+   "lat": 41.37482,
+   "lon": 2.16898
+  },
+  {
+   "id": "Q3661153",
+   "titles": {
+    "es": "Casa Ramon Casas"
+   },
+   "layer": 2,
+   "route_m": 1190,
+   "lat": 41.39544,
+   "lon": 2.16136
+  },
+  {
+   "id": "Q9082199",
+   "titles": {
+    "ca": "Teatre Victòria (Barcelona)",
+    "es": "Teatro Victoria (Barcelona)",
+    "en": "Teatre Victòria"
+   },
+   "layer": 1,
+   "route_m": 1192,
+   "lat": 41.37481,
+   "lon": 2.16878
+  },
+  {
+   "id": "Q2313145",
+   "titles": {
+    "ca": "Estació de Paral·lel",
+    "en": "Paral·lel station"
+   },
+   "layer": 1,
+   "route_m": 1208,
+   "lat": 41.37472,
+   "lon": 2.16861
+  },
+  {
+   "id": "Q20103353",
+   "titles": {
+    "ca": "Sala Apolo",
+    "es": "Sala Apolo"
+   },
+   "layer": 2,
+   "route_m": 1208,
+   "lat": 41.37433,
+   "lon": 2.16964
+  },
+  {
+   "id": "Q87829224",
+   "titles": {
+    "ca": "Campionat d'Espanya de bàsquet femení de 1952"
+   },
+   "layer": 3,
+   "route_m": 1208,
+   "lat": 41.37433,
+   "lon": 2.16964
+  },
+  {
+   "id": "Q24653511",
+   "titles": {
+    "ca": "Església de Sant Ramon de Penyafort (Barcelona)",
+    "es": "Iglesia de San Raimundo de Peñafort (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 1213,
+   "lat": 41.3941,
+   "lon": 2.15908
+  },
+  {
+   "id": "Q111261262",
+   "titles": {
+    "es": "Instituto Abierto de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 1213,
+   "lat": 41.37478,
+   "lon": 2.16829
+  },
+  {
+   "id": "Q890391",
+   "titles": {
+    "ca": "Estació de Bogatell",
+    "en": "Bogatell station"
+   },
+   "layer": 3,
+   "route_m": 1217,
+   "lat": 41.395,
+   "lon": 2.191
+  },
+  {
+   "id": "Q2472213",
+   "titles": {
+    "en": "Provença–Diagonal station"
+   },
+   "layer": 2,
+   "route_m": 1221,
+   "lat": 41.39472,
+   "lon": 2.15972
+  },
+  {
+   "id": "Q60166162",
+   "titles": {
+    "ca": "Bar Borrell"
+   },
+   "layer": 3,
+   "route_m": 1226,
+   "lat": 41.37515,
+   "lon": 2.16696
+  },
+  {
+   "id": "Q112795138",
+   "titles": {
+    "ca": "Centre LGTBI de Barcelona",
+    "es": "Centro LGTBI de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 1229,
+   "lat": 41.37649,
+   "lon": 2.16396
+  },
+  {
+   "id": "Q1171015",
+   "titles": {
+    "pt": "Fundació Suñol"
+   },
+   "layer": 3,
+   "route_m": 1244,
+   "lat": 41.39576,
+   "lon": 2.16085
+  },
+  {
+   "id": "Q26836770",
+   "titles": {
+    "ca": "Farmàcia Tanganelli",
+    "es": "Farmacia Tanganelli"
+   },
+   "layer": 3,
+   "route_m": 1268,
+   "lat": 41.39444,
+   "lon": 2.15861
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-025",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q81330589",
+   "titles": {
+    "ca": "Hostal de la Bona Sort"
+   },
+   "layer": 1,
+   "route_m": 248,
+   "lat": 41.38611,
+   "lon": 2.18008
+  },
+  {
+   "id": "Q21903377",
+   "titles": {
+    "ca": "Casa Ferran-Civil"
+   },
+   "layer": 3,
+   "route_m": 249,
+   "lat": 41.38165,
+   "lon": 2.17969
+  },
+  {
+   "id": "Q47166639",
+   "titles": {
+    "ca": "Casa dels Banys Nous"
+   },
+   "layer": 3,
+   "route_m": 250,
+   "lat": 41.38186,
+   "lon": 2.17531
+  },
+  {
+   "id": "Q3392167",
+   "titles": {
+    "ca": "Plaça del Pi",
+    "es": "Plaza del Pino",
+    "en": "Plaça del Pi"
+   },
+   "layer": 1,
+   "route_m": 251,
+   "lat": 41.38243,
+   "lon": 2.17367
+  },
+  {
+   "id": "Q99484807",
+   "titles": {
+    "ca": "Rellotge dels Llums (Via Laietana)"
+   },
+   "layer": 3,
+   "route_m": 251,
+   "lat": 41.38804,
+   "lon": 2.17314
+  },
+  {
+   "id": "Q8350460",
+   "titles": {
+    "ca": "Convent de Sant Agustí Vell",
+    "es": "Convento de San Agustín Viejo",
+    "en": "Convent of Sant Agustí Vell"
+   },
+   "layer": 2,
+   "route_m": 252,
+   "lat": 41.38712,
+   "lon": 2.18169
+  },
+  {
+   "id": "Q111389529",
+   "titles": {
+    "es": "Hotel 1898"
+   },
+   "layer": 2,
+   "route_m": 252,
+   "lat": 41.3835,
+   "lon": 2.171
+  },
+  {
+   "id": "Q47170785",
+   "titles": {
+    "ca": "Porxos de Vidal-Quadras"
+   },
+   "layer": 2,
+   "route_m": 253,
+   "lat": 41.38148,
+   "lon": 2.18266
+  },
+  {
+   "id": "Q125725885",
+   "titles": {
+    "ca": "Granja Dulcinea"
+   },
+   "layer": 3,
+   "route_m": 253,
+   "lat": 41.3825,
+   "lon": 2.17343
+  },
+  {
+   "id": "Q81100434",
+   "titles": {
+    "ca": "Casa Fontrodona"
+   },
+   "layer": 3,
+   "route_m": 253,
+   "lat": 41.38254,
+   "lon": 2.17331
+  },
+  {
+   "id": "Q112625161",
+   "titles": {
+    "ca": "Casa-fàbrica Girona"
+   },
+   "layer": 3,
+   "route_m": 253,
+   "lat": 41.38637,
+   "lon": 2.17769
+  },
+  {
+   "id": "Q18696010",
+   "titles": {
+    "ca": "Casa Magarola"
+   },
+   "layer": 2,
+   "route_m": 254,
+   "lat": 41.38486,
+   "lon": 2.16878
+  },
+  {
+   "id": "Q21903351",
+   "titles": {
+    "ca": "Casa del Gremi de Revenedors"
+   },
+   "layer": 3,
+   "route_m": 254,
+   "lat": 41.38244,
+   "lon": 2.17355
+  },
+  {
+   "id": "Q24343595",
+   "titles": {
+    "ca": "Ganiveteria Roca"
+   },
+   "layer": 3,
+   "route_m": 254,
+   "lat": 41.38244,
+   "lon": 2.17355
+  },
+  {
+   "id": "Q81330280",
+   "titles": {
+    "ca": "Casa Salvador Puig"
+   },
+   "layer": 3,
+   "route_m": 255,
+   "lat": 41.38641,
+   "lon": 2.1809
+  },
+  {
+   "id": "Q11912838",
+   "titles": {
+    "ca": "Casa del Gremi de Velers",
+    "es": "Casa de la Seda"
+   },
+   "layer": 2,
+   "route_m": 256,
+   "lat": 41.38704,
+   "lon": 2.17496
+  },
+  {
+   "id": "Q116188777",
+   "titles": {
+    "ca": "Casa Cordelles"
+   },
+   "layer": 2,
+   "route_m": 256,
+   "lat": 41.38656,
+   "lon": 2.17624
+  },
+  {
+   "id": "Q112707591",
+   "titles": {
+    "ca": "Casa-fàbrica Clarós-Serra"
+   },
+   "layer": 3,
+   "route_m": 256,
+   "lat": 41.3869,
+   "lon": 2.17531
+  },
+  {
+   "id": "Q81100695",
+   "titles": {
+    "ca": "Casa Josepa Nadal"
+   },
+   "layer": 3,
+   "route_m": 256,
+   "lat": 41.38304,
+   "lon": 2.1719
+  },
+  {
+   "id": "Q99484779",
+   "titles": {
+    "ca": "Font de la Portaferrissa"
+   },
+   "layer": 3,
+   "route_m": 257,
+   "lat": 41.38303,
+   "lon": 2.1719
+  }
+ ]
+}

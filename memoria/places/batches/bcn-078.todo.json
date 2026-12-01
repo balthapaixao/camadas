@@ -1,0 +1,212 @@
+{
+ "batch": "bcn-078",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q17600468",
+   "titles": {
+    "ca": "El Cagalell"
+   },
+   "layer": 2,
+   "route_m": 967,
+   "lat": 41.37607,
+   "lon": 2.17146
+  },
+  {
+   "id": "Q108804943",
+   "titles": {
+    "ca": "Casa Maury-Parés",
+    "es": "Casa Maury-Parés"
+   },
+   "layer": 3,
+   "route_m": 967,
+   "lat": 41.39201,
+   "lon": 2.16064
+  },
+  {
+   "id": "Q114906282",
+   "titles": {
+    "ca": "Casa-fàbrica Roquer-Baró"
+   },
+   "layer": 3,
+   "route_m": 967,
+   "lat": 41.3782,
+   "lon": 2.16614
+  },
+  {
+   "id": "Q17516889",
+   "titles": {
+    "ca": "Mercat del Carme"
+   },
+   "layer": 3,
+   "route_m": 969,
+   "lat": 41.37555,
+   "lon": 2.1734
+  },
+  {
+   "id": "Q17623656",
+   "titles": {
+    "ca": "Nou Velòdrom de Barcelona",
+    "es": "Nuevo Velódromo de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 970,
+   "lat": 41.3871,
+   "lon": 2.15849
+  },
+  {
+   "id": "Q263924",
+   "titles": {
+    "ca": "Drassanes Reials de Barcelona",
+    "es": "Atarazanas Reales de Barcelona",
+    "en": "Barcelona Royal Shipyard"
+   },
+   "layer": 1,
+   "route_m": 972,
+   "lat": 41.37527,
+   "lon": 2.17628
+  },
+  {
+   "id": "Q50315543",
+   "titles": {
+    "es": "Calle Nueva de la Rambla"
+   },
+   "layer": 2,
+   "route_m": 972,
+   "lat": 41.37612,
+   "lon": 2.17118
+  },
+  {
+   "id": "Q115129271",
+   "titles": {
+    "ca": "Casa-fàbrica Mir"
+   },
+   "layer": 3,
+   "route_m": 972,
+   "lat": 41.37594,
+   "lon": 2.17174
+  },
+  {
+   "id": "Q130302198",
+   "titles": {
+    "ca": "Casa-fàbrica Masferrer"
+   },
+   "layer": 3,
+   "route_m": 973,
+   "lat": 41.37902,
+   "lon": 2.16468
+  },
+  {
+   "id": "Q99484737",
+   "titles": {
+    "ca": "A la memòria dels membres de la Marina dels EUA"
+   },
+   "layer": 3,
+   "route_m": 975,
+   "lat": 41.37523,
+   "lon": 2.17808
+  },
+  {
+   "id": "Q120647423",
+   "titles": {
+    "ca": "Fàbrica de sabó Manning-Cabanellas"
+   },
+   "layer": 3,
+   "route_m": 977,
+   "lat": 41.37553,
+   "lon": 2.17313
+  },
+  {
+   "id": "Q47171085",
+   "titles": {
+    "ca": "Edifici de la Companyia Auxiliar de Tramvies"
+   },
+   "layer": 3,
+   "route_m": 978,
+   "lat": 41.39339,
+   "lon": 2.17865
+  },
+  {
+   "id": "Q112861566",
+   "titles": {
+    "ca": "Casa-fàbrica Sadó"
+   },
+   "layer": 3,
+   "route_m": 981,
+   "lat": 41.3767,
+   "lon": 2.1694
+  },
+  {
+   "id": "Q19257065",
+   "titles": {
+    "ca": "Mercat de la Concepció"
+   },
+   "layer": 2,
+   "route_m": 983,
+   "lat": 41.39577,
+   "lon": 2.16874
+  },
+  {
+   "id": "Q19367819",
+   "titles": {
+    "ca": "Casa-fàbrica Aleu"
+   },
+   "layer": 3,
+   "route_m": 983,
+   "lat": 41.37726,
+   "lon": 2.16784
+  },
+  {
+   "id": "Q113575020",
+   "titles": {
+    "ca": "Casa-fàbrica Isaura"
+   },
+   "layer": 3,
+   "route_m": 983,
+   "lat": 41.37573,
+   "lon": 2.17208
+  },
+  {
+   "id": "Q105858253",
+   "titles": {
+    "ca": "Església de les Esclaves del Sagrat Cor de Jesús"
+   },
+   "layer": 3,
+   "route_m": 985,
+   "lat": 41.39211,
+   "lon": 2.16047
+  },
+  {
+   "id": "Q131523003",
+   "titles": {
+    "ca": "Casa del Marquès de Julià"
+   },
+   "layer": 3,
+   "route_m": 987,
+   "lat": 41.39447,
+   "lon": 2.16374
+  },
+  {
+   "id": "Q3118715",
+   "titles": {
+    "ca": "Plaça de Tetuan",
+    "es": "Plaza de Tetuán",
+    "en": "Plaça de Tetuan, Barcelona"
+   },
+   "layer": 1,
+   "route_m": 991,
+   "lat": 41.39492,
+   "lon": 2.17551
+  },
+  {
+   "id": "Q17405592",
+   "titles": {
+    "es": "Biblioteca Pública Arús"
+   },
+   "layer": 2,
+   "route_m": 991,
+   "lat": 41.39492,
+   "lon": 2.17551
+  }
+ ]
+}

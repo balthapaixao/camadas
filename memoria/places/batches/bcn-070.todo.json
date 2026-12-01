@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-070",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q47170477",
+   "titles": {
+    "ca": "Casa Olano"
+   },
+   "layer": 3,
+   "route_m": 796,
+   "lat": 41.39292,
+   "lon": 2.16476
+  },
+  {
+   "id": "Q123527572",
+   "titles": {
+    "ca": "Impremta de Lluís Tasso"
+   },
+   "layer": 3,
+   "route_m": 798,
+   "lat": 41.37695,
+   "lon": 2.17444
+  },
+  {
+   "id": "Q19256094",
+   "titles": {
+    "ca": "Casa Granell (carrer de Balmes)",
+    "es": "Casa Granell"
+   },
+   "layer": 3,
+   "route_m": 800,
+   "lat": 41.39,
+   "lon": 2.16139
+  },
+  {
+   "id": "Q112252970",
+   "titles": {
+    "ca": "Casa-fàbrica Font-Serra"
+   },
+   "layer": 3,
+   "route_m": 800,
+   "lat": 41.37948,
+   "lon": 2.16721
+  },
+  {
+   "id": "Q2456037",
+   "titles": {
+    "es": "Rambla de Cataluña",
+    "en": "Rambla de Catalunya"
+   },
+   "layer": 1,
+   "route_m": 802,
+   "lat": 41.39167,
+   "lon": 2.16278
+  },
+  {
+   "id": "Q1200948",
+   "titles": {
+    "es": "Aquarium de Barcelona",
+    "en": "Aquarium Barcelona"
+   },
+   "layer": 1,
+   "route_m": 803,
+   "lat": 41.37667,
+   "lon": 2.18417
+  },
+  {
+   "id": "Q1114612",
+   "titles": {
+    "ca": "Port Vell de Barcelona",
+    "en": "Port Vell"
+   },
+   "layer": 1,
+   "route_m": 804,
+   "lat": 41.37675,
+   "lon": 2.18464
+  },
+  {
+   "id": "Q9075895",
+   "titles": {
+    "ca": "Setmana del Llibre en Català",
+    "es": "Semana del Libro en Catalán"
+   },
+   "layer": 3,
+   "route_m": 804,
+   "lat": 41.37675,
+   "lon": 2.18464
+  },
+  {
+   "id": "Q124996429",
+   "titles": {
+    "ca": "Casa Carreras (el Raval)"
+   },
+   "layer": 3,
+   "route_m": 805,
+   "lat": 41.37732,
+   "lon": 2.17252
+  },
+  {
+   "id": "Q21903343",
+   "titles": {
+    "ca": "Antiga Foneria de Canons",
+    "es": "Antigua Fundición de Cañones"
+   },
+   "layer": 2,
+   "route_m": 806,
+   "lat": 41.3768,
+   "lon": 2.17718
+  },
+  {
+   "id": "Q4894418",
+   "titles": {
+    "es": "Filmoteca de Cataluña",
+    "en": "Filmoteca de Catalunya"
+   },
+   "layer": 2,
+   "route_m": 807,
+   "lat": 41.37676,
+   "lon": 2.17574
+  },
+  {
+   "id": "Q117377971",
+   "titles": {
+    "ca": "Hospital de Sant Llàtzer (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 809,
+   "lat": 41.37979,
+   "lon": 2.16653
+  },
+  {
+   "id": "Q105168254",
+   "titles": {
+    "ca": "Jardins de les Voltes d'en Cirés"
+   },
+   "layer": 3,
+   "route_m": 809,
+   "lat": 41.3772,
+   "lon": 2.1728
+  },
+  {
+   "id": "Q3824017",
+   "titles": {
+    "es": "Paseo de Colón (Barcelona)",
+    "en": "Passeig de Colom, Barcelona"
+   },
+   "layer": 2,
+   "route_m": 810,
+   "lat": 41.37667,
+   "lon": 2.17861
+  },
+  {
+   "id": "Q116345604",
+   "titles": {
+    "ca": "Casa Carles de Llança i de Carballo"
+   },
+   "layer": 3,
+   "route_m": 810,
+   "lat": 41.37767,
+   "lon": 2.17138
+  },
+  {
+   "id": "Q119847668",
+   "titles": {
+    "ca": "Casa-fàbrica Fisas"
+   },
+   "layer": 3,
+   "route_m": 813,
+   "lat": 41.3809,
+   "lon": 2.16466
+  },
+  {
+   "id": "Q140792758",
+   "titles": {
+    "ca": "Casa Josep Serra i Marrugat"
+   },
+   "layer": 3,
+   "route_m": 814,
+   "lat": 41.37938,
+   "lon": 2.1671
+  },
+  {
+   "id": "Q19367824",
+   "titles": {
+    "ca": "Casa-fàbrica Domènech"
+   },
+   "layer": 3,
+   "route_m": 815,
+   "lat": 41.37886,
+   "lon": 2.16812
+  },
+  {
+   "id": "Q133797067",
+   "titles": {
+    "ca": "Casa-fàbrica Puig"
+   },
+   "layer": 3,
+   "route_m": 815,
+   "lat": 41.38076,
+   "lon": 2.16484
+  },
+  {
+   "id": "Q21044533",
+   "titles": {
+    "ca": "Sala Price"
+   },
+   "layer": 3,
+   "route_m": 816,
+   "lat": 41.38204,
+   "lon": 2.16291
+  }
+ ]
+}

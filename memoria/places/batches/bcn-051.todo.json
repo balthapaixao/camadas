@@ -1,0 +1,215 @@
+{
+ "batch": "bcn-051",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q124422810",
+   "titles": {
+    "ca": "Casa-fàbrica Morull-Vilaró"
+   },
+   "layer": 3,
+   "route_m": 482,
+   "lat": 41.38865,
+   "lon": 2.17671
+  },
+  {
+   "id": "Q1067140",
+   "titles": {
+    "es": "Museo de Arte Contemporáneo de Barcelona",
+    "en": "Barcelona Museum of Contemporary Art"
+   },
+   "layer": 1,
+   "route_m": 483,
+   "lat": 41.38333,
+   "lon": 2.16694
+  },
+  {
+   "id": "Q133290055",
+   "titles": {
+    "ca": "Casa-fàbrica Canals"
+   },
+   "layer": 3,
+   "route_m": 483,
+   "lat": 41.38919,
+   "lon": 2.18076
+  },
+  {
+   "id": "Q113500864",
+   "titles": {
+    "ca": "Fàbrica d'indianes de Joan Rull"
+   },
+   "layer": 3,
+   "route_m": 483,
+   "lat": 41.37972,
+   "lon": 2.17762
+  },
+  {
+   "id": "Q83819",
+   "titles": {
+    "es": "Ferrocarriles de la Generalidad de Cataluña"
+   },
+   "layer": 1,
+   "route_m": 485,
+   "lat": 41.3885,
+   "lon": 2.16465
+  },
+  {
+   "id": "Q2037732",
+   "titles": {
+    "ca": "Basílica de la Mercè",
+    "es": "Basílica de la Merced (Barcelona)",
+    "en": "Basilica of Our Lady of Mercy"
+   },
+   "layer": 1,
+   "route_m": 486,
+   "lat": 41.37952,
+   "lon": 2.17958
+  },
+  {
+   "id": "Q26821310",
+   "titles": {
+    "ca": "Casa Rodolf Juncadella",
+    "es": "Casa Juncadella"
+   },
+   "layer": 2,
+   "route_m": 486,
+   "lat": 41.38944,
+   "lon": 2.16528
+  },
+  {
+   "id": "Q115864203",
+   "titles": {
+    "ca": "Casa Josep Ribes i Margarit"
+   },
+   "layer": 3,
+   "route_m": 486,
+   "lat": 41.38835,
+   "lon": 2.17916
+  },
+  {
+   "id": "Q125165996",
+   "titles": {
+    "ca": "Casa Víctor Blajot"
+   },
+   "layer": 3,
+   "route_m": 487,
+   "lat": 41.39085,
+   "lon": 2.16732
+  },
+  {
+   "id": "Q81332087",
+   "titles": {
+    "ca": "Casa Gaietà Ordeix"
+   },
+   "layer": 3,
+   "route_m": 489,
+   "lat": 41.38841,
+   "lon": 2.1788
+  },
+  {
+   "id": "Q99509283",
+   "titles": {
+    "ca": "Mamut (escultura)"
+   },
+   "layer": 2,
+   "route_m": 490,
+   "lat": 41.38908,
+   "lon": 2.18721
+  },
+  {
+   "id": "Q44842633",
+   "titles": {
+    "ca": "Edifici del Col·legi de Cirurgia"
+   },
+   "layer": 3,
+   "route_m": 492,
+   "lat": 41.3817,
+   "lon": 2.1694
+  },
+  {
+   "id": "Q99484778",
+   "titles": {
+    "ca": "A Alexander Fleming"
+   },
+   "layer": 3,
+   "route_m": 492,
+   "lat": 41.38157,
+   "lon": 2.16963
+  },
+  {
+   "id": "Q1046405",
+   "titles": {
+    "ca": "Casa Calvet",
+    "es": "Casa Calvet",
+    "en": "Casa Calvet",
+    "pt": "Casa Calvet"
+   },
+   "layer": 0,
+   "route_m": 493,
+   "lat": 41.39083,
+   "lon": 2.17306
+  },
+  {
+   "id": "Q26722833",
+   "titles": {
+    "ca": "Santa Maria de Montalegre",
+    "es": "Iglesia de Santa María de Montalegre"
+   },
+   "layer": 2,
+   "route_m": 494,
+   "lat": 41.38399,
+   "lon": 2.16575
+  },
+  {
+   "id": "Q47170736",
+   "titles": {
+    "ca": "Convent de la Mercè (Barcelona)",
+    "es": "Capitanía General de Cataluña"
+   },
+   "layer": 1,
+   "route_m": 495,
+   "lat": 41.37938,
+   "lon": 2.18023
+  },
+  {
+   "id": "Q1651038",
+   "titles": {
+    "ca": "Maians (illa)"
+   },
+   "layer": 2,
+   "route_m": 495,
+   "lat": 41.38361,
+   "lon": 2.18917
+  },
+  {
+   "id": "Q2937345",
+   "titles": {
+    "ca": "Capità general de Catalunya"
+   },
+   "layer": 2,
+   "route_m": 495,
+   "lat": 41.37938,
+   "lon": 2.18023
+  },
+  {
+   "id": "Q124431081",
+   "titles": {
+    "ca": "Casa-fàbrica Tirigall-Ballver"
+   },
+   "layer": 3,
+   "route_m": 495,
+   "lat": 41.38879,
+   "lon": 2.17667
+  },
+  {
+   "id": "Q28710783",
+   "titles": {
+    "ca": "Casa Felip de Riquer"
+   },
+   "layer": 2,
+   "route_m": 496,
+   "lat": 41.37955,
+   "lon": 2.17637
+  }
+ ]
+}

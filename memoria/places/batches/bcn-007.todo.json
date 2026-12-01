@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-007",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q3753211",
+   "titles": {
+    "es": "Centro Excursionista de Cataluña",
+    "pt": "Centro Excursionista da Catalunha (CEC)"
+   },
+   "layer": 2,
+   "route_m": 83,
+   "lat": 41.38333,
+   "lon": 2.17722
+  },
+  {
+   "id": "Q11945439",
+   "titles": {
+    "ca": "Revista Muntanya"
+   },
+   "layer": 3,
+   "route_m": 83,
+   "lat": 41.38333,
+   "lon": 2.17722
+  },
+  {
+   "id": "Q11906325",
+   "titles": {
+    "ca": "Aqüeducte de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 85,
+   "lat": 41.38543,
+   "lon": 2.17467
+  },
+  {
+   "id": "Q81406806",
+   "titles": {
+    "ca": "Casa Pere Alier i Vidal"
+   },
+   "layer": 3,
+   "route_m": 85,
+   "lat": 41.38491,
+   "lon": 2.18448
+  },
+  {
+   "id": "Q11704263",
+   "titles": {
+    "ca": "Teatre Eldorado (Barcelona)",
+    "es": "Teatro Eldorado (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 86,
+   "lat": 41.38667,
+   "lon": 2.16917
+  },
+  {
+   "id": "Q42911165",
+   "titles": {
+    "es": "Casa Carreras"
+   },
+   "layer": 3,
+   "route_m": 86,
+   "lat": 41.38576,
+   "lon": 2.17382
+  },
+  {
+   "id": "Q11923247",
+   "titles": {
+    "es": "Fundació Bernat Metge"
+   },
+   "layer": 2,
+   "route_m": 87,
+   "lat": 41.38487,
+   "lon": 2.17766
+  },
+  {
+   "id": "Q65212436",
+   "titles": {
+    "ca": "Casa del Bacalao"
+   },
+   "layer": 3,
+   "route_m": 88,
+   "lat": 41.38634,
+   "lon": 2.17281
+  },
+  {
+   "id": "Q127510118",
+   "titles": {
+    "ca": "Passatge del Patriarca"
+   },
+   "layer": 2,
+   "route_m": 89,
+   "lat": 41.38584,
+   "lon": 2.17367
+  },
+  {
+   "id": "Q115972353",
+   "titles": {
+    "ca": "Casa Felip Colldefors"
+   },
+   "layer": 3,
+   "route_m": 89,
+   "lat": 41.38306,
+   "lon": 2.18012
+  },
+  {
+   "id": "Q123058986",
+   "titles": {
+    "ca": "Hostal de Girona"
+   },
+   "layer": 3,
+   "route_m": 89,
+   "lat": 41.38482,
+   "lon": 2.17844
+  },
+  {
+   "id": "Q116559970",
+   "titles": {
+    "ca": "Hostal de la Rosa"
+   },
+   "layer": 3,
+   "route_m": 89,
+   "lat": 41.38552,
+   "lon": 2.18249
+  },
+  {
+   "id": "Q119947084",
+   "titles": {
+    "ca": "Casa Calicó (articles de pesca)"
+   },
+   "layer": 3,
+   "route_m": 90,
+   "lat": 41.38377,
+   "lon": 2.18341
+  },
+  {
+   "id": "Q96099975",
+   "titles": {
+    "ca": "Xarcuteria la Pineda"
+   },
+   "layer": 3,
+   "route_m": 90,
+   "lat": 41.38393,
+   "lon": 2.17398
+  },
+  {
+   "id": "Q21568883",
+   "titles": {
+    "ca": "Carrer de la Palla"
+   },
+   "layer": 2,
+   "route_m": 91,
+   "lat": 41.38369,
+   "lon": 2.1746
+  },
+  {
+   "id": "Q6034520",
+   "titles": {
+    "es": "Museo del Calzado de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 91,
+   "lat": 41.38346,
+   "lon": 2.17521
+  },
+  {
+   "id": "Q26912008",
+   "titles": {
+    "ca": "Casa Cambó",
+    "es": "Edificio Casa de Francesc Cambó i Batlle"
+   },
+   "layer": 2,
+   "route_m": 92,
+   "lat": 41.38491,
+   "lon": 2.17772
+  },
+  {
+   "id": "Q21580167",
+   "titles": {
+    "ca": "Carrer del Bisbe"
+   },
+   "layer": 2,
+   "route_m": 92,
+   "lat": 41.3832,
+   "lon": 2.17655
+  },
+  {
+   "id": "Q118050671",
+   "titles": {
+    "ca": "Casa Montaner (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 92,
+   "lat": 41.38567,
+   "lon": 2.17422
+  },
+  {
+   "id": "Q65212496",
+   "titles": {
+    "ca": "Mesón del Café"
+   },
+   "layer": 3,
+   "route_m": 92,
+   "lat": 41.38327,
+   "lon": 2.17749
+  }
+ ]
+}

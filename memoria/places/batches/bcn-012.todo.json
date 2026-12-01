@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-012",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q81100822",
+   "titles": {
+    "ca": "Casa Morell"
+   },
+   "layer": 3,
+   "route_m": 133,
+   "lat": 41.38281,
+   "lon": 2.17629
+  },
+  {
+   "id": "Q133285328",
+   "titles": {
+    "ca": "Cases Antoni Salvadó i Prim"
+   },
+   "layer": 3,
+   "route_m": 133,
+   "lat": 41.38634,
+   "lon": 2.18266
+  },
+  {
+   "id": "Q3661140",
+   "titles": {
+    "ca": "Casa Pich i Pon",
+    "es": "Casa Pich i Pon"
+   },
+   "layer": 1,
+   "route_m": 135,
+   "lat": 41.38755,
+   "lon": 2.16866
+  },
+  {
+   "id": "Q21903371",
+   "titles": {
+    "ca": "Església de l'Esperança (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 135,
+   "lat": 41.3828,
+   "lon": 2.17841
+  },
+  {
+   "id": "Q8347023",
+   "titles": {
+    "es": "Club Capitol"
+   },
+   "layer": 2,
+   "route_m": 137,
+   "lat": 41.38511,
+   "lon": 2.17058
+  },
+  {
+   "id": "Q47166667",
+   "titles": {
+    "ca": "Casa del Col·legi d'Adroguers i Confiters"
+   },
+   "layer": 3,
+   "route_m": 137,
+   "lat": 41.38524,
+   "lon": 2.17864
+  },
+  {
+   "id": "Q47170787",
+   "titles": {
+    "ca": "Palau Meca"
+   },
+   "layer": 2,
+   "route_m": 138,
+   "lat": 41.38502,
+   "lon": 2.18118
+  },
+  {
+   "id": "Q47170749",
+   "titles": {
+    "ca": "Palau del Baró de Vilagaià"
+   },
+   "layer": 3,
+   "route_m": 138,
+   "lat": 41.38652,
+   "lon": 2.17347
+  },
+  {
+   "id": "Q21903391",
+   "titles": {
+    "ca": "Seu de la Caixa d'Estalvis i Mont de Pietat de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 138,
+   "lat": 41.38285,
+   "lon": 2.17742
+  },
+  {
+   "id": "Q15581",
+   "titles": {
+    "ca": "Principat de Catalunya",
+    "en": "Principality of Catalonia"
+   },
+   "layer": 0,
+   "route_m": 139,
+   "lat": 41.38278,
+   "lon": 2.17667
+  },
+  {
+   "id": "Q599118",
+   "titles": {
+    "ca": "Palau de la Generalitat de Catalunya",
+    "es": "Palacio de la Generalidad de Cataluña",
+    "en": "Palace of the Generalitat of Catalonia",
+    "pt": "Palácio da Generalidade da Catalunha"
+   },
+   "layer": 0,
+   "route_m": 139,
+   "lat": 41.38278,
+   "lon": 2.17667
+  },
+  {
+   "id": "Q3118391",
+   "titles": {
+    "ca": "Vaga general de 1855"
+   },
+   "layer": 2,
+   "route_m": 139,
+   "lat": 41.3828,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q4890779",
+   "titles": {
+    "es": "Museo Textil y de la Indumentaria"
+   },
+   "layer": 3,
+   "route_m": 139,
+   "lat": 41.38506,
+   "lon": 2.18089
+  },
+  {
+   "id": "Q2562014",
+   "titles": {
+    "es": "Vía Layetana",
+    "en": "Via Laietana"
+   },
+   "layer": 1,
+   "route_m": 140,
+   "lat": 41.38532,
+   "lon": 2.17693
+  },
+  {
+   "id": "Q6430822",
+   "titles": {
+    "ca": "Església dels Sants Just i Pastor",
+    "es": "Basílica de los Santos Justo y Pastor",
+    "en": "Basilica of Saints Justus and Pastor"
+   },
+   "layer": 1,
+   "route_m": 140,
+   "lat": 41.38278,
+   "lon": 2.17806
+  },
+  {
+   "id": "Q124293721",
+   "titles": {
+    "ca": "Casa-fàbrica Costa"
+   },
+   "layer": 3,
+   "route_m": 140,
+   "lat": 41.38717,
+   "lon": 2.17246
+  },
+  {
+   "id": "Q17154",
+   "titles": {
+    "ca": "El Gòtic"
+   },
+   "layer": 1,
+   "route_m": 141,
+   "lat": 41.38278,
+   "lon": 2.17694
+  },
+  {
+   "id": "Q124307481",
+   "titles": {
+    "ca": "Casa Pau Llord"
+   },
+   "layer": 3,
+   "route_m": 141,
+   "lat": 41.38533,
+   "lon": 2.17798
+  },
+  {
+   "id": "Q117274834",
+   "titles": {
+    "ca": "Impremta Surià"
+   },
+   "layer": 3,
+   "route_m": 141,
+   "lat": 41.38327,
+   "lon": 2.17438
+  },
+  {
+   "id": "Q108093861",
+   "titles": {
+    "ca": "Cursa Infantil Adaptada al Barri Gòtic"
+   },
+   "layer": 3,
+   "route_m": 141,
+   "lat": 41.38278,
+   "lon": 2.17694
+  }
+ ]
+}

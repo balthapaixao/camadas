@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-028",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q19256301",
+   "titles": {
+    "ca": "Casal Sant Jordi (Barcelona)",
+    "es": "Casal de Sant Jordi"
+   },
+   "layer": 2,
+   "route_m": 284,
+   "lat": 41.38944,
+   "lon": 2.17111
+  },
+  {
+   "id": "Q47170731",
+   "titles": {
+    "ca": "Capella del Palau"
+   },
+   "layer": 2,
+   "route_m": 284,
+   "lat": 41.38147,
+   "lon": 2.17817
+  },
+  {
+   "id": "Q134699302",
+   "titles": {
+    "ca": "Capella de la Puríssima Sang"
+   },
+   "layer": 3,
+   "route_m": 284,
+   "lat": 41.3821,
+   "lon": 2.17367
+  },
+  {
+   "id": "Q47170751",
+   "titles": {
+    "ca": "Palau Vilana-Perles"
+   },
+   "layer": 2,
+   "route_m": 285,
+   "lat": 41.38136,
+   "lon": 2.17935
+  },
+  {
+   "id": "Q23902576",
+   "titles": {
+    "ca": "Carmela"
+   },
+   "layer": 2,
+   "route_m": 286,
+   "lat": 41.38722,
+   "lon": 2.17527
+  },
+  {
+   "id": "Q131377772",
+   "titles": {
+    "ca": "Casa Francesc Serrallach"
+   },
+   "layer": 3,
+   "route_m": 286,
+   "lat": 41.38117,
+   "lon": 2.18132
+  },
+  {
+   "id": "Q47166635",
+   "titles": {
+    "ca": "Cases Pere Masferrer"
+   },
+   "layer": 3,
+   "route_m": 286,
+   "lat": 41.38129,
+   "lon": 2.18001
+  },
+  {
+   "id": "Q18006799",
+   "titles": {
+    "ca": "Sant Francesc de Borja (església de Betlem)"
+   },
+   "layer": 3,
+   "route_m": 287,
+   "lat": 41.38291,
+   "lon": 2.17141
+  },
+  {
+   "id": "Q18006840",
+   "titles": {
+    "ca": "Sant Ignasi de Loiola (església de Betlem)"
+   },
+   "layer": 3,
+   "route_m": 287,
+   "lat": 41.38291,
+   "lon": 2.17141
+  },
+  {
+   "id": "Q1048705",
+   "titles": {
+    "ca": "Castell dels Tres Dragons",
+    "es": "Castillo de los Tres Dragones",
+    "en": "Castle of the Three Dragons"
+   },
+   "layer": 1,
+   "route_m": 288,
+   "lat": 41.38807,
+   "lon": 2.18339
+  },
+  {
+   "id": "Q81330596",
+   "titles": {
+    "ca": "Casa-fàbrica Bastons"
+   },
+   "layer": 3,
+   "route_m": 288,
+   "lat": 41.38646,
+   "lon": 2.18022
+  },
+  {
+   "id": "Q17190960",
+   "titles": {
+    "ca": "Fundació Prisba"
+   },
+   "layer": 3,
+   "route_m": 288,
+   "lat": 41.38647,
+   "lon": 2.18015
+  },
+  {
+   "id": "Q21707465",
+   "titles": {
+    "ca": "Plaça al Milicià Desconegut"
+   },
+   "layer": 3,
+   "route_m": 289,
+   "lat": 41.38181,
+   "lon": 2.17429
+  },
+  {
+   "id": "Q47166141",
+   "titles": {
+    "ca": "Casa Bartomeu Marroig"
+   },
+   "layer": 3,
+   "route_m": 289,
+   "lat": 41.38121,
+   "lon": 2.18065
+  },
+  {
+   "id": "Q81100437",
+   "titles": {
+    "ca": "Casa Jeroni Juncadella"
+   },
+   "layer": 3,
+   "route_m": 289,
+   "lat": 41.38144,
+   "lon": 2.17564
+  },
+  {
+   "id": "Q81331605",
+   "titles": {
+    "ca": "Casal de la Previsió"
+   },
+   "layer": 3,
+   "route_m": 290,
+   "lat": 41.38763,
+   "lon": 2.17454
+  },
+  {
+   "id": "Q122933486",
+   "titles": {
+    "ca": "Casa-fàbrica Gorgot-Aranyó"
+   },
+   "layer": 3,
+   "route_m": 290,
+   "lat": 41.38763,
+   "lon": 2.17454
+  },
+  {
+   "id": "Q21568888",
+   "titles": {
+    "ca": "Casa Francesc Piña"
+   },
+   "layer": 3,
+   "route_m": 290,
+   "lat": 41.38284,
+   "lon": 2.17152
+  },
+  {
+   "id": "Q99509370",
+   "titles": {
+    "ca": "Deuce Coop"
+   },
+   "layer": 3,
+   "route_m": 292,
+   "lat": 41.38758,
+   "lon": 2.18167
+  },
+  {
+   "id": "Q81100361",
+   "titles": {
+    "ca": "Casa Gil Grau"
+   },
+   "layer": 3,
+   "route_m": 292,
+   "lat": 41.3811,
+   "lon": 2.18154
+  }
+ ]
+}

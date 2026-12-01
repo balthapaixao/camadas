@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-022",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q8262593",
+   "titles": {
+    "ca": "Capella d'en Marcús",
+    "es": "Capilla de Marcús",
+    "en": "Marcùs Chapel"
+   },
+   "layer": 1,
+   "route_m": 211,
+   "lat": 41.38579,
+   "lon": 2.17991
+  },
+  {
+   "id": "Q5654151",
+   "titles": {
+    "ca": "Monument a Antonio López",
+    "es": "A López y López"
+   },
+   "layer": 2,
+   "route_m": 211,
+   "lat": 41.38181,
+   "lon": 2.18212
+  },
+  {
+   "id": "Q25434170",
+   "titles": {
+    "ca": "Convent de Sant Sebastià (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 211,
+   "lat": 41.38181,
+   "lon": 2.18208
+  },
+  {
+   "id": "Q130533206",
+   "titles": {
+    "ca": "Casa Carles Ramon"
+   },
+   "layer": 3,
+   "route_m": 211,
+   "lat": 41.38621,
+   "lon": 2.17596
+  },
+  {
+   "id": "Q81100349",
+   "titles": {
+    "ca": "Casa Timoteu Capella"
+   },
+   "layer": 3,
+   "route_m": 211,
+   "lat": 41.38213,
+   "lon": 2.1758
+  },
+  {
+   "id": "Q5101816",
+   "titles": {
+    "ca": "Teatre Tívoli (Barcelona)",
+    "es": "Teatro Tívoli (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 212,
+   "lat": 41.3889,
+   "lon": 2.17031
+  },
+  {
+   "id": "Q109578291",
+   "titles": {
+    "ca": "Casa Jaume Rusiñol"
+   },
+   "layer": 3,
+   "route_m": 214,
+   "lat": 41.3861,
+   "lon": 2.18119
+  },
+  {
+   "id": "Q126088791",
+   "titles": {
+    "ca": "Casa Artur Bulbena"
+   },
+   "layer": 3,
+   "route_m": 214,
+   "lat": 41.38706,
+   "lon": 2.17403
+  },
+  {
+   "id": "Q141175918",
+   "titles": {
+    "ca": "Fàbrica d'indianes de Josep Buch, Armengol i Cia"
+   },
+   "layer": 3,
+   "route_m": 214,
+   "lat": 41.38777,
+   "lon": 2.17288
+  },
+  {
+   "id": "Q21568918",
+   "titles": {
+    "ca": "Casa Dorotea Plassa"
+   },
+   "layer": 3,
+   "route_m": 214,
+   "lat": 41.38446,
+   "lon": 2.17017
+  },
+  {
+   "id": "Q121029393",
+   "titles": {
+    "ca": "Cases Jacint Ferran"
+   },
+   "layer": 3,
+   "route_m": 214,
+   "lat": 41.38241,
+   "lon": 2.17472
+  },
+  {
+   "id": "Q131388918",
+   "titles": {
+    "ca": "Cases Marcel·lí Girona"
+   },
+   "layer": 3,
+   "route_m": 215,
+   "lat": 41.38599,
+   "lon": 2.17666
+  },
+  {
+   "id": "Q47170753",
+   "titles": {
+    "ca": "Palau Fivaller"
+   },
+   "layer": 2,
+   "route_m": 217,
+   "lat": 41.38251,
+   "lon": 2.17436
+  },
+  {
+   "id": "Q11008618",
+   "titles": {
+    "ca": "Església de Sant Miquel (Barcelona)",
+    "es": "Iglesia de San Miguel (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 218,
+   "lat": 41.3821,
+   "lon": 2.17715
+  },
+  {
+   "id": "Q2890004",
+   "titles": {
+    "ca": "Porxos d'en Xifré"
+   },
+   "layer": 2,
+   "route_m": 218,
+   "lat": 41.38191,
+   "lon": 2.18305
+  },
+  {
+   "id": "Q9035018",
+   "titles": {
+    "es": "Monumento en memoria de los gais, lesbianas y personas transexuales represaliadas"
+   },
+   "layer": 2,
+   "route_m": 218,
+   "lat": 41.38614,
+   "lon": 2.18627
+  },
+  {
+   "id": "Q122973627",
+   "titles": {
+    "ca": "Casa Vilardell"
+   },
+   "layer": 2,
+   "route_m": 218,
+   "lat": 41.38698,
+   "lon": 2.17423
+  },
+  {
+   "id": "Q21684181",
+   "titles": {
+    "ca": "Carrer del Cometa"
+   },
+   "layer": 3,
+   "route_m": 218,
+   "lat": 41.382,
+   "lon": 2.17895
+  },
+  {
+   "id": "Q115571122",
+   "titles": {
+    "ca": "CEM Parc de la Ciutadella"
+   },
+   "layer": 3,
+   "route_m": 218,
+   "lat": 41.38546,
+   "lon": 2.18641
+  },
+  {
+   "id": "Q23857223",
+   "titles": {
+    "ca": "Cases Rocamora"
+   },
+   "layer": 2,
+   "route_m": 219,
+   "lat": 41.3889,
+   "lon": 2.1694
+  }
+ ]
+}

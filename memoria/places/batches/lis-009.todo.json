@@ -1,0 +1,216 @@
+{
+ "batch": "lis-009",
+ "city": "lis",
+ "places": [
+  {
+   "id": "Q10274479",
+   "titles": {
+    "pt": "Escola Superior de Dança"
+   },
+   "layer": 3,
+   "route_m": 1121,
+   "lat": 38.71333,
+   "lon": -9.14806
+  },
+  {
+   "id": "Q10378947",
+   "titles": {
+    "en": "Teatro Avenida"
+   },
+   "layer": 3,
+   "route_m": 1134,
+   "lat": 38.71961,
+   "lon": -9.14431
+  },
+  {
+   "id": "Q138324",
+   "titles": {
+    "en": "Constitutional Court (Portugal)",
+    "es": "Tribunal Constitucional (Portugal)"
+   },
+   "layer": 3,
+   "route_m": 1139,
+   "lat": 38.714,
+   "lon": -9.14781
+  },
+  {
+   "id": "Q1343207",
+   "titles": {
+    "pt": "Hot Clube de Portugal",
+    "en": "Hot Club of Portugal"
+   },
+   "layer": 3,
+   "route_m": 1167,
+   "lat": 38.71806,
+   "lon": -9.14583
+  },
+  {
+   "id": "Q10332162",
+   "titles": {
+    "pt": "Monumento aos Mortos da Grande Guerra",
+    "en": "Monument to the Fallen in the Great War"
+   },
+   "layer": 2,
+   "route_m": 1200,
+   "lat": 38.7195,
+   "lon": -9.14531
+  },
+  {
+   "id": "Q105137037",
+   "titles": {
+    "pt": "Embaixada da Espanha em Lisboa"
+   },
+   "layer": 3,
+   "route_m": 1218,
+   "lat": 38.71931,
+   "lon": -9.14569
+  },
+  {
+   "id": "Q959578",
+   "titles": {
+    "pt": "Palácio Lima Mayer",
+    "en": "Palacete Mayer",
+    "es": "Palacio Lima Mayer"
+   },
+   "layer": 2,
+   "route_m": 1219,
+   "lat": 38.71932,
+   "lon": -9.1457
+  },
+  {
+   "id": "Q10378939",
+   "titles": {
+    "en": "Teatro Variedades, Lisbon",
+    "ca": "Teatro Variedades"
+   },
+   "layer": 3,
+   "route_m": 1228,
+   "lat": 38.71889,
+   "lon": -9.14611
+  },
+  {
+   "id": "Q66814334",
+   "titles": {
+    "ca": "Teatro Tivoli"
+   },
+   "layer": 3,
+   "route_m": 1237,
+   "lat": 38.72049,
+   "lon": -9.14497
+  },
+  {
+   "id": "Q3775604",
+   "titles": {
+    "es": "Academia de las Ciencias de Lisboa"
+   },
+   "layer": 3,
+   "route_m": 1238,
+   "lat": 38.71315,
+   "lon": -9.14966
+  },
+  {
+   "id": "Q61929567",
+   "titles": {
+    "pt": "Convento de Nossa Senhora de Jesus"
+   },
+   "layer": 3,
+   "route_m": 1239,
+   "lat": 38.71306,
+   "lon": -9.14972
+  },
+  {
+   "id": "Q10345195",
+   "titles": {
+    "pt": "Parque Mayer",
+    "en": "Parque Mayer, Lisbon"
+   },
+   "layer": 2,
+   "route_m": 1259,
+   "lat": 38.71907,
+   "lon": -9.14639
+  },
+  {
+   "id": "Q10333493",
+   "titles": {
+    "es": "Museo Geológico de Lisboa"
+   },
+   "layer": 3,
+   "route_m": 1265,
+   "lat": 38.71318,
+   "lon": -9.14999
+  },
+  {
+   "id": "Q10378812",
+   "titles": {
+    "pt": "Cineteatro Capitólio"
+   },
+   "layer": 3,
+   "route_m": 1268,
+   "lat": 38.71886,
+   "lon": -9.14664
+  },
+  {
+   "id": "Q3516762",
+   "titles": {
+    "en": "Teatro Maria Vitória",
+    "ca": "Teatro Maria Vitória"
+   },
+   "layer": 3,
+   "route_m": 1272,
+   "lat": 38.71933,
+   "lon": -9.14639
+  },
+  {
+   "id": "Q790492",
+   "titles": {
+    "en": "Avenida da Liberdade",
+    "es": "Avenida da Liberdade (Lisboa)",
+    "ca": "Avenida da Liberdade"
+   },
+   "layer": 0,
+   "route_m": 1285,
+   "lat": 38.72028,
+   "lon": -9.14583
+  },
+  {
+   "id": "Q2415561",
+   "titles": {
+    "en": "Euronext Lisbon"
+   },
+   "layer": 2,
+   "route_m": 1317,
+   "lat": 38.72101,
+   "lon": -9.14562
+  },
+  {
+   "id": "Q1092450",
+   "titles": {
+    "es": "Cinema São Jorge"
+   },
+   "layer": 3,
+   "route_m": 1341,
+   "lat": 38.72035,
+   "lon": -9.14654
+  },
+  {
+   "id": "Q2145587",
+   "titles": {
+    "pt": "Reservatório da Patriarcal"
+   },
+   "layer": 3,
+   "route_m": 1344,
+   "lat": 38.71619,
+   "lon": -9.14874
+  },
+  {
+   "id": "Q104414224",
+   "titles": {
+    "pt": "Embaixada do Canadá em Lisboa"
+   },
+   "layer": 3,
+   "route_m": 1350,
+   "lat": 38.72127,
+   "lon": -9.14584
+  }
+ ]
+}

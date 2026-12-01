@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-044",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q80586139",
+   "titles": {
+    "ca": "Fotogramas de Plata 1961"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47166151",
+   "titles": {
+    "ca": "Casa Pompeu Sans"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q18015074",
+   "titles": {
+    "ca": "Congrés Obrer de 1865"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q8351234",
+   "titles": {
+    "ca": "Cort de Barcelona (1377-1378)",
+    "es": "Corte de Barcelona (1377-1378)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q80115513",
+   "titles": {
+    "ca": "Fotogramas de Plata 1971"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47166643",
+   "titles": {
+    "ca": "Habitatge al carrer Correu Vell, 12-14 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q69152161",
+   "titles": {
+    "ca": "Fotogramas de Plata 1978"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47166670",
+   "titles": {
+    "ca": "Habitatge al carrer Consolat de Mar, 35 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q80677234",
+   "titles": {
+    "ca": "Fotogramas de Plata 1955"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q97196090",
+   "titles": {
+    "ca": "Batalla de Barcelona (935)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q88385887",
+   "titles": {
+    "ca": "23a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q80681822",
+   "titles": {
+    "ca": "Fotogramas de Plata 1954"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q8351241",
+   "titles": {
+    "ca": "Cort de Barcelona (1436-1437)",
+    "es": "Corte de Barcelona (1436-1437)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q89195336",
+   "titles": {
+    "ca": "7a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q1277253",
+   "titles": {
+    "ca": "Cort de Barcelona (1529)",
+    "es": "Corte de Barcelona (1529)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q88478166",
+   "titles": {
+    "ca": "24a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q80675504",
+   "titles": {
+    "ca": "Fotogramas de Plata 1956"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q80117167",
+   "titles": {
+    "ca": "Fotogramas de Plata 1970"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q55830580",
+   "titles": {
+    "ca": "Fòrum Social Mundial de les Economies Transformadores"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q90154008",
+   "titles": {
+    "ca": "I Premis Barcelona de Cinema"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  }
+ ]
+}

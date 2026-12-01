@@ -1,0 +1,372 @@
+{
+ "batch": "bcn-008",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q8186512": {
+   "skip": "institution: literary academy of 1700; sessions linked to Palau Dalmases, covered separately"
+  },
+  "Q131535042": {
+   "skip": "disappeared house: demolished 1895 for Plaça de Catalunya; site covered by the square"
+  },
+  "Q123670320": {
+   "title": {
+    "en": "Casa Modolell",
+    "pt": "Casa Modolell",
+    "es": "Casa Modolell"
+   },
+   "en": {
+    "hook": "This house on Canvis Nous was held by the Modolell cloth merchants from 1791. Who widened the door in 1830?",
+    "more": "Pau Modolell i Negrevernís, to plans by master builder Pere Rovira. His widow had already rebuilt the Canvis front and raised a fourth floor in 1802."
+   },
+   "pt": {
+    "hook": "Esta casa nos Canvis Nous pertenceu aos mercadores de tecidos Modolell desde 1791. Quem alargou a porta em 1830?",
+    "more": "Pau Modolell i Negrevernís, com projeto do mestre de obras Pere Rovira. A viúva já tinha reconstruído a frente dos Canvis e elevado um quarto piso em 1802."
+   },
+   "es": {
+    "hook": "Esta casa en Canvis Nous fue de los mercaderes de telas Modolell desde 1791. ¿Quién ensanchó la puerta en 1830?",
+    "more": "Pau Modolell i Negrevernís, según el maestro de obras Pere Rovira. Su viuda ya había reconstruido el frente de Canvis y alzado un cuarto piso en 1802."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Modolell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q26935563": {
+   "title": {
+    "en": "Palau Dalmases",
+    "pt": "Palau Dalmases",
+    "es": "Palacio Dalmases"
+   },
+   "en": {
+    "hook": "Montcada 20 joins three old plots first gathered by the counts of Savallà. Who bought the Banys Vells inn house in 1585?",
+    "more": "Bernat de Boixadors i d'Erill, first count of Savallà, acquiring the Hostal de Vic plot. The Montcada houses were added in 1586 and 1612."
+   },
+   "pt": {
+    "hook": "Montcada 20 une três parcelas reunidas pelos condes de Savallà. Quem comprou a casa do hostal nos Banys Vells em 1585?",
+    "more": "Bernat de Boixadors i d'Erill, primeiro conde de Savallà, adquirindo o solar do Hostal de Vic. As casas do Montcada entraram em 1586 e 1612."
+   },
+   "es": {
+    "hook": "Montcada 20 une tres parcelas reunidas por los condes de Savallà. ¿Quién compró la casa del hostal en Banys Vells en 1585?",
+    "more": "Bernat de Boixadors i d'Erill, primer conde de Savallà, al adquirir el solar del Hostal de Vic. Las casas de Montcada se sumaron en 1586 y 1612."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Dalmases"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131151531": {
+   "skip": "disappeared Mai-Pinós house: wrecked in 1713–1714 siege; site covered by Casa Cornet, Palau Castanyer and Casa Samà"
+  },
+  "Q17606437": {
+   "skip": "institution: wax-chandlers' college/guild association, not a walkable building story"
+  },
+  "Q6034883": {
+   "title": {
+    "en": "Mutual Médica",
+    "pt": "Mutual Médica",
+    "es": "Mutual Médica"
+   },
+   "en": {
+    "hook": "This doctors' mutual was founded in Barcelona in 1920. Where did it start building its Casal del Médico in 1930?",
+    "more": "On an emblematic Via Laietana building. A group led by Dr Higini Sicart Soler created it to insure physicians and their families."
+   },
+   "pt": {
+    "hook": "Esta mutual de médicos foi fundada em Barcelona em 1920. Onde começou a construir o Casal del Médico em 1930?",
+    "more": "Num prédio emblemático da Via Laietana. Um grupo liderado pelo Dr. Higini Sicart Soler a criou para assegurar médicos e suas famílias."
+   },
+   "es": {
+    "hook": "Esta mutual de médicos se fundó en Barcelona en 1920. ¿Dónde empezó a construir su Casal del Médico en 1930?",
+    "more": "En un edificio emblemático de Via Laietana. Un grupo liderado por el Dr. Higini Sicart Soler la creó para asegurar a médicos y sus familias."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Mutual_M%C3%A9dica"
+   ],
+   "confidence": "medium (single Spanish source; living mutual)",
+   "validity": "living mutualidad and building use: confirm HQ still on Via Laietana before use"
+  },
+  "Q18005327": {
+   "title": {
+    "en": "Casa Cervelló-Giudice",
+    "pt": "Casa Cervelló-Giudice",
+    "es": "Casa Cervelló-Giudice"
+   },
+   "en": {
+    "hook": "Tradition places the birth of Maria de Cervelló here in 1230. Who is the first documented owner?",
+    "more": "Bonanat Sapera, a royal official in the conquest of Sardinia under James the Just. He died in 1341; the house later passed through the Desplà and Albert lines."
+   },
+   "pt": {
+    "hook": "A tradição situa aqui o nascimento de Maria de Cervelló em 1230. Quem é o primeiro dono documentado?",
+    "more": "Bonanat Sapera, funcionário real na conquista da Sardenha sob Jaime o Justo. Morreu em 1341; a casa depois passou pelas linhas Desplà e Albert."
+   },
+   "es": {
+    "hook": "La tradición sitúa aquí el nacimiento de Maria de Cervelló en 1230. ¿Quién es el primer propietario documentado?",
+    "more": "Bonanat Sapera, oficial real en la conquista de Cerdeña bajo Jaime el Justo. Murió en 1341; la casa pasó luego por las líneas Desplà y Albert."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Cervell%C3%B3-Giudice"
+   ],
+   "confidence": "medium (single Catalan source; birth is tradition)"
+  },
+  "Q21587735": {
+   "title": {
+    "en": "Carrer de Sant Sever",
+    "pt": "Carrer de Sant Sever",
+    "es": "Calle de Sant Sever"
+   },
+   "en": {
+    "hook": "This Gothic Quarter street is named for Sever, a weaver made bishop by popular choice. What relic linked to him is kept in the cathedral?",
+    "more": "A nail, in a silver urn. Tradition says he was martyred with a large nail in the head, so people invoke him for headaches."
+   },
+   "pt": {
+    "hook": "Esta rua do Bairro Gótico leva o nome de Sever, tecelão feito bispo por escolha popular. Que relíquia ligada a ele está na catedral?",
+    "more": "Um prego, numa urna de prata. A tradição diz que foi martirizado com um prego grande na cabeça, por isso o invocam contra dor de cabeça."
+   },
+   "es": {
+    "hook": "Esta calle del Barrio Gótico lleva el nombre de Sever, tejedor hecho obispo por elección popular. ¿Qué reliquia suya guarda la catedral?",
+    "more": "Un clavo, en una urna de plata. La tradición dice que lo martirizaron con un clavo grande en la cabeza, y por eso se le invoca contra el dolor de cabeza."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_Sant_Sever"
+   ],
+   "confidence": "medium (single Catalan source; Sever story told as tradition)"
+  },
+  "Q81100525": {
+   "title": {
+    "en": "Casa Traveria-Jover",
+    "pt": "Casa Traveria-Jover",
+    "es": "Casa Traveria-Jover"
+   },
+   "en": {
+    "hook": "This corner on Plaça de la Cucurulla was built after Casa Gralla fell in 1856. Who designed the new house?",
+    "more": "Architect Josep Oriol Mestres, for Antònia Traveria and her son-in-law Josep Jover i Sans. Two separate stairs served the noble floor and the flats above."
+   },
+   "pt": {
+    "hook": "Esta esquina na Plaça de la Cucurulla surgiu após a queda da Casa Gralla em 1856. Quem projetou a casa nova?",
+    "more": "O arquiteto Josep Oriol Mestres, para Antònia Traveria e o genro Josep Jover i Sans. Duas escadas separadas serviam o piso nobre e os apartamentos."
+   },
+   "es": {
+    "hook": "Esta esquina de la plaza de la Cucurulla surgió tras el derribo de Casa Gralla en 1856. ¿Quién diseñó la casa nueva?",
+    "more": "El arquitecto Josep Oriol Mestres, para Antònia Traveria y su yerno Josep Jover i Sans. Dos escaleras separadas servían el piso noble y los pisos altos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Traveria-Jover"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81330705": {
+   "title": {
+    "en": "Asil Bressol del Nen Jesús",
+    "pt": "Asil Bressol del Nen Jesús",
+    "es": "Asilo Cuna del Niño Jesús"
+   },
+   "en": {
+    "hook": "Montcada 18 gathers two 16th-century houses and once included the old Banys Vells. Who unified the plot?",
+    "more": "Francesc Benet Codina i Oliver by 1568, after his father had bought the uphill house in 1528. Today it houses the Order of Malta's Catalan delegation."
+   },
+   "pt": {
+    "hook": "Montcada 18 reúne duas casas do século XVI e já incluiu os Banys Vells. Quem unificou o solar?",
+    "more": "Francesc Benet Codina i Oliver até 1568, depois que o pai comprou a casa de montanha em 1528. Hoje abriga a delegação da Ordem de Malta na Catalunha."
+   },
+   "es": {
+    "hook": "Montcada 18 reúne dos casas del siglo XVI y llegó a incluir los Banys Vells. ¿Quién unificó el solar?",
+    "more": "Francesc Benet Codina i Oliver hacia 1568, tras comprar su padre la casa de montaña en 1528. Hoy alberga la delegación de la Orden de Malta en Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Asil_Bressol_del_Nen_Jes%C3%BAs"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "current Order of Malta use: confirm before stating as fact in a live session"
+  },
+  "Q117475926": {
+   "title": {
+    "en": "Palace of the Marquis of Ayerbe",
+    "pt": "Palácio do Marquês d'Ayerbe",
+    "es": "Palacio del Marqués de Ayerbe"
+   },
+   "en": {
+    "hook": "Only a corner apartment house survives of this Ripoll–Sagristans palace. Which Manresa noble line held it in the 1600s?",
+    "more": "The Aimeric (Aymerich) family. Bernat d'Aimeric i de Codina owned it by the 17th century; inventories describe a large house around a courtyard."
+   },
+   "pt": {
+    "hook": "Só resta um prédio de esquina deste palácio em Ripoll–Sagristans. Que linhagem nobre de Manresa o teve no século XVII?",
+    "more": "A família Aimeric (Aymerich). Bernat d'Aimeric i de Codina já o possuía no século XVII; inventários descrevem uma casa grande em torno de um pátio."
+   },
+   "es": {
+    "hook": "Solo sobrevive una casa de vecinos en esquina de este palacio en Ripoll–Sagristans. ¿Qué linaje noble de Manresa lo tuvo en el XVII?",
+    "more": "La familia Aimeric (Aymerich). Bernat d'Aimeric i de Codina ya lo poseía en el XVII; los inventarios describen una casa grande en torno a un patio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_d%27Ayerbe_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source; mostly disappeared)"
+  },
+  "Q96099979": {
+   "title": {
+    "en": "Xocolateria Fargas",
+    "pt": "Xocolateria Fargas",
+    "es": "Chocolatería Fargas"
+   },
+   "en": {
+    "hook": "Chocolate has been sold on this Pi block since 1827. Where did the shop move within the same building in late 2014?",
+    "more": "From the Boters corner to a frontage further along Carrer del Pi. The 1920s fittings were designed by Carles Farga for the shop's centenary."
+   },
+   "pt": {
+    "hook": "Chocolate se vende neste quarteirão do Pi desde 1827. Para onde a loja mudou dentro do mesmo prédio no fim de 2014?",
+    "more": "Da esquina com Boters para uma frente mais adiante na Carrer del Pi. O mobiliário dos anos 1920 foi desenhado por Carles Farga para o centenário."
+   },
+   "es": {
+    "hook": "Aquí se vende chocolate en la manzana del Pi desde 1827. ¿Adónde se mudó la tienda dentro del mismo edificio a finales de 2014?",
+    "more": "De la esquina con Boters a un frente más adelante en la calle del Pi. El mobiliario de los años 1920 lo diseñó Carles Farga para el centenario."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Xocolateria_Fargas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living chocolate shop: confirm it is still open on Carrer del Pi before use"
+  },
+  "Q11926700": {
+   "skip": "institution: Institut Cambó at Casa Cambó, covered separately"
+  },
+  "Q121613159": {
+   "title": {
+    "en": "Casa Germans Duran",
+    "pt": "Casa Germans Duran",
+    "es": "Casa Germans Duran"
+   },
+   "en": {
+    "hook": "This block faces Princesa, Barra de Ferro and Pou de la Cadena. Who rebuilt the Princesa screen façade in 1858?",
+    "more": "Brothers Manuel and Francesc Duran i Crehuet, with architect Joan Nolla i Cortès and master builder Pau Jambrú, when the new street cut through."
+   },
+   "pt": {
+    "hook": "Este quarteirão dá para Princesa, Barra de Ferro e Pou de la Cadena. Quem reconstruiu a fachada-tela da Princesa em 1858?",
+    "more": "Os irmãos Manuel e Francesc Duran i Crehuet, com o arquiteto Joan Nolla i Cortès e o mestre Pau Jambrú, quando a rua nova cortou o solar."
+   },
+   "es": {
+    "hook": "Esta manzana da a Princesa, Barra de Ferro y Pou de la Cadena. ¿Quién reedificó la fachada-pantalla de Princesa en 1858?",
+    "more": "Los hermanos Manuel y Francesc Duran i Crehuet, con el arquitecto Joan Nolla i Cortès y el maestro Pau Jambrú, al abrirse la calle nueva."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Germans_Duran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903345": {
+   "title": {
+    "en": "Casa Cornet",
+    "pt": "Casa Cornet",
+    "es": "Casa Cornet"
+   },
+   "en": {
+    "hook": "Also called Palau Castell de Pons, this Boters–Pi house rose on Mai-Pinós ruins. Who built the new house in 1803?",
+    "more": "Merchant Antoni Cornet i Fontanilles, to plans by master builder Miquel Bosch. Pau Rigalt later decorated the principal-floor ceilings."
+   },
+   "pt": {
+    "hook": "Também chamada Palau Castell de Pons, esta casa Boters–Pi subiu sobre ruínas Mai-Pinós. Quem a construiu em 1803?",
+    "more": "O mercador Antoni Cornet i Fontanilles, com projeto do mestre Miquel Bosch. Pau Rigalt depois decorou os tetos do piso principal."
+   },
+   "es": {
+    "hook": "También llamada Palacio Castell de Pons, esta casa Boters–Pi se alzó sobre ruinas Mai-Pinós. ¿Quién la construyó en 1803?",
+    "more": "El mercader Antoni Cornet i Fontanilles, según el maestro Miquel Bosch. Pau Rigalt decoró luego los techos del piso principal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Cornet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11940489": {
+   "title": {
+    "en": "Pati dels Tarongers",
+    "pt": "Pati dels Tarongers",
+    "es": "Patio de los Naranjos"
+   },
+   "en": {
+    "hook": "Orange trees in individual planters fill this Generalitat courtyard. When were the first 24 trees planted?",
+    "more": "On 28 January 1534, in the triennium of Dionís de Carcassona. The Saint George fountain in the centre is from 1926, by Frederic Galcerà Alabart."
+   },
+   "pt": {
+    "hook": "Laranjeiras em canteiros individuais enchem este pátio da Generalitat. Quando se plantaram as primeiras 24 árvores?",
+    "more": "Em 28 de janeiro de 1534, no triênio de Dionís de Carcassona. A fonte de Sant Jordi no centro é de 1926, de Frederic Galcerà Alabart."
+   },
+   "es": {
+    "hook": "Naranjos en alcorques individuales llenan este patio de la Generalitat. ¿Cuándo se plantaron los primeros 24 árboles?",
+    "more": "El 28 de enero de 1534, en el trienio de Dionís de Carcassona. La fuente de Sant Jordi del centro es de 1926, de Frederic Galcerà Alabart."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pati_dels_Tarongers"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "courtyard access depends on Generalitat opening hours; verify before promising a visit"
+  },
+  "Q114408779": {
+   "title": {
+    "en": "Balmesiana building",
+    "pt": "Edifício da Balmesiana",
+    "es": "Edificio de la Balmesiana"
+   },
+   "en": {
+    "hook": "This neo-Romanesque pile on Duran i Bas houses a Catholic foundation devoted to Jaume Balmes. Who designed the two linked buildings?",
+    "more": "Joan Rubió i Bellver, a pupil of Gaudí. They reuse older lintels and 13th-century wall paintings from the houses they replaced."
+   },
+   "pt": {
+    "hook": "Este conjunto neorromânico em Duran i Bas abriga uma fundação católica dedicada a Jaume Balmes. Quem projetou os dois prédios ligados?",
+    "more": "Joan Rubió i Bellver, discípulo de Gaudí. Reutilizam linteis antigos e pinturas murais do século XIII das casas que substituíram."
+   },
+   "es": {
+    "hook": "Este conjunto neorrománico en Duran i Bas alberga una fundación católica dedicada a Jaume Balmes. ¿Quién diseñó los dos edificios unidos?",
+    "more": "Joan Rubió i Bellver, discípulo de Gaudí. Reutilizan dinteles antiguos y pinturas murales del siglo XIII de las casas a las que sustituyeron."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_de_la_Balmesiana"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903376": {
+   "title": {
+    "en": "Grup Escolar Baixeras",
+    "pt": "Grup Escolar Baixeras",
+    "es": "Grupo Escolar Baixeras"
+   },
+   "en": {
+    "hook": "This Via Laietana school opened on 22 March 1922 for boys only. Who designed it?",
+    "more": "Josep Goday, in the Culture Commission's 1916 school plan. It is named for Àngel Baixeras, author of the plan that opened Via Laietana; girls entered from 1935."
+   },
+   "pt": {
+    "hook": "Esta escola da Via Laietana abriu em 22 de março de 1922 só para meninos. Quem a projetou?",
+    "more": "Josep Goday, no plano escolar da Comissão de Cultura de 1916. Leva o nome de Àngel Baixeras, autor do plano que abriu a Via Laietana; meninas entraram a partir de 1935."
+   },
+   "es": {
+    "hook": "Esta escuela de Via Laietana abrió el 22 de marzo de 1922 solo para niños. ¿Quién la diseñó?",
+    "more": "Josep Goday, en el plan escolar de la Comisión de Cultura de 1916. Lleva el nombre de Àngel Baixeras, autor del plan que abrió Via Laietana; las niñas entraron desde 1935."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Grup_Escolar_Baixeras"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21590887": {
+   "title": {
+    "en": "Carrer de Sant Honorat",
+    "pt": "Carrer de Sant Honorat",
+    "es": "Calle de Sant Honorat"
+   },
+   "en": {
+    "hook": "In Call times this street was Carrer de la Font dels Jueus. When was the public fountain opened?",
+    "more": "On 4 July 1356. A chapel of Sant Honorat was later built over it, and the name shortened to Carrer de Sant Honorat after the fountain was removed."
+   },
+   "pt": {
+    "hook": "No tempo do Call esta rua era a Carrer de la Font dels Jueus. Quando abriram a fonte pública?",
+    "more": "Em 4 de julho de 1356. Depois construíram sobre ela uma capela de Sant Honorat, e o nome encurtou para Carrer de Sant Honorat ao tirarem a fonte."
+   },
+   "es": {
+    "hook": "En tiempos del Call esta calle era la Carrer de la Font dels Jueus. ¿Cuándo se abrió la fuente pública?",
+    "more": "El 4 de julio de 1356. Luego se construyó sobre ella una capilla de Sant Honorat, y el nombre se acortó a Carrer de Sant Honorat al quitar la fuente."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_Sant_Honorat"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

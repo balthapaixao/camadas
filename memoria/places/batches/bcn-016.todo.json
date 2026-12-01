@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-016",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q19949713",
+   "titles": {
+    "ca": "Barcelona Negra",
+    "es": "Barcelona Negra"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q20021498",
+   "titles": {
+    "ca": "World Padel Tour"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q16773538",
+   "titles": {
+    "ca": "BCNWP Under 10"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q63714",
+   "titles": {
+    "ca": "Jocs Mediterranis de 1955"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q807924",
+   "titles": {
+    "ca": "Barcelona World Race"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q116220817",
+   "titles": {
+    "ca": "Casa Lluís Guarro"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.38582,
+   "lon": 2.17594
+  },
+  {
+   "id": "Q2538994",
+   "titles": {
+    "ca": "Torneig Ciutat de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q117304978",
+   "titles": {
+    "ca": "Queens League"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q47166654",
+   "titles": {
+    "ca": "Casa-fàbrica Costa i Ponces"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.38246,
+   "lon": 2.17598
+  },
+  {
+   "id": "Q8352736",
+   "titles": {
+    "ca": "Cursa d'El Corte Inglés"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q5939148",
+   "titles": {
+    "ca": "Cort de Barcelona (1454-1458)",
+    "es": "Corte de Barcelona (1454-1458)"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q39494149",
+   "titles": {
+    "ca": "Districte electoral de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q116731732",
+   "titles": {
+    "ca": "Pastisseria Brunells"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.38538,
+   "lon": 2.1806
+  },
+  {
+   "id": "Q669501",
+   "titles": {
+    "ca": "Supercopa d'Europa de futbol 1989"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q1277271",
+   "titles": {
+    "ca": "Cort de Barcelona (1519-1520)",
+    "es": "Corte de Barcelona (1519-1520)"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q8351226",
+   "titles": {
+    "ca": "Cort de Barcelona-Lleida-Barcelona-Tortosa (1364-1365)",
+    "es": "Corte de Barcelona-Lérida-Barcelona-Tortosa (1364-1365)"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q21030981",
+   "titles": {
+    "ca": "Mitja Marató de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q20104006",
+   "titles": {
+    "ca": "Obert internacional d'escacs de Sants, Hostafrancs i la Bordeta"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q2108532",
+   "titles": {
+    "ca": "Campionats del món de ciclisme en ruta de 1984"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q117536162",
+   "titles": {
+    "ca": "Casa del Marquès de Castellbell (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 172,
+   "lat": 41.38542,
+   "lon": 2.18019
+  }
+ ]
+}

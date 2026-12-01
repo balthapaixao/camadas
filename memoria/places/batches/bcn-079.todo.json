@@ -1,0 +1,212 @@
+{
+ "batch": "bcn-079",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q19257604",
+   "titles": {
+    "ca": "Taller Masriera",
+    "es": "Taller Masriera"
+   },
+   "layer": 1,
+   "route_m": 992,
+   "lat": 41.39569,
+   "lon": 2.17272
+  },
+  {
+   "id": "Q112287545",
+   "titles": {
+    "ca": "Cine Colón"
+   },
+   "layer": 3,
+   "route_m": 993,
+   "lat": 41.37547,
+   "lon": 2.17274
+  },
+  {
+   "id": "Q114891254",
+   "titles": {
+    "ca": "Casa-fàbrica Rosés"
+   },
+   "layer": 3,
+   "route_m": 993,
+   "lat": 41.37539,
+   "lon": 2.17308
+  },
+  {
+   "id": "Q18172411",
+   "titles": {
+    "ca": "Casa Santurce",
+    "es": "Casa Santurce"
+   },
+   "layer": 2,
+   "route_m": 995,
+   "lat": 41.39561,
+   "lon": 2.16689
+  },
+  {
+   "id": "Q113535597",
+   "titles": {
+    "ca": "Casa-fàbrica Torruella-Tous"
+   },
+   "layer": 3,
+   "route_m": 996,
+   "lat": 41.37617,
+   "lon": 2.1704
+  },
+  {
+   "id": "Q19256294",
+   "titles": {
+    "ca": "Casa Àngel Batlló"
+   },
+   "layer": 3,
+   "route_m": 996,
+   "lat": 41.39333,
+   "lon": 2.16167
+  },
+  {
+   "id": "Q114563442",
+   "titles": {
+    "ca": "Casa-fàbrica Clavell"
+   },
+   "layer": 3,
+   "route_m": 996,
+   "lat": 41.37736,
+   "lon": 2.16726
+  },
+  {
+   "id": "Q15726782",
+   "titles": {
+    "ca": "Monument al Doctor Robert",
+    "es": "Monumento al Doctor Robert"
+   },
+   "layer": 1,
+   "route_m": 998,
+   "lat": 41.39495,
+   "lon": 2.17563
+  },
+  {
+   "id": "Q46351770",
+   "titles": {
+    "ca": "Edifici del Conservatori Municipal de Música"
+   },
+   "layer": 3,
+   "route_m": 998,
+   "lat": 41.3958,
+   "lon": 2.1678
+  },
+  {
+   "id": "Q23855988",
+   "titles": {
+    "ca": "Casa Francesc Farreras"
+   },
+   "layer": 3,
+   "route_m": 1003,
+   "lat": 41.3825,
+   "lon": 2.1597
+  },
+  {
+   "id": "Q4890917",
+   "titles": {
+    "es": "Conservatorio Municipal de Música de Barcelona",
+    "en": "Municipal Conservatory of Barcelona"
+   },
+   "layer": 2,
+   "route_m": 1005,
+   "lat": 41.39584,
+   "lon": 2.16763
+  },
+  {
+   "id": "Q114897353",
+   "titles": {
+    "ca": "Fàbrica Ferran i Arnau"
+   },
+   "layer": 3,
+   "route_m": 1006,
+   "lat": 41.37517,
+   "lon": 2.17362
+  },
+  {
+   "id": "Q2101038",
+   "titles": {
+    "ca": "Sant Pau del Camp",
+    "es": "Monasterio de San Pablo del Campo",
+    "en": "Sant Pau del Camp"
+   },
+   "layer": 1,
+   "route_m": 1008,
+   "lat": 41.37636,
+   "lon": 2.16958
+  },
+  {
+   "id": "Q111598640",
+   "titles": {
+    "ca": "Casa-fàbrica Sagrera"
+   },
+   "layer": 3,
+   "route_m": 1008,
+   "lat": 41.37775,
+   "lon": 2.16614
+  },
+  {
+   "id": "Q131850301",
+   "titles": {
+    "es": "Portal de Santa Madrona"
+   },
+   "layer": 2,
+   "route_m": 1010,
+   "lat": 41.37497,
+   "lon": 2.17505
+  },
+  {
+   "id": "Q23851999",
+   "titles": {
+    "ca": "Casa Enric Batlló"
+   },
+   "layer": 2,
+   "route_m": 1013,
+   "lat": 41.3939,
+   "lon": 2.1622
+  },
+  {
+   "id": "Q19367829",
+   "titles": {
+    "ca": "Casa-fàbrica Rogent-Lloberas"
+   },
+   "layer": 3,
+   "route_m": 1013,
+   "lat": 41.37798,
+   "lon": 2.16561
+  },
+  {
+   "id": "Q113563955",
+   "titles": {
+    "ca": "Fàbrica Llimona"
+   },
+   "layer": 2,
+   "route_m": 1015,
+   "lat": 41.37557,
+   "lon": 2.17156
+  },
+  {
+   "id": "Q65060578",
+   "titles": {
+    "es": "Baños Orientales"
+   },
+   "layer": 2,
+   "route_m": 1016,
+   "lat": 41.37776,
+   "lon": 2.19123
+  },
+  {
+   "id": "Q112660214",
+   "titles": {
+    "ca": "Casa-fàbrica Vidal"
+   },
+   "layer": 3,
+   "route_m": 1016,
+   "lat": 41.37727,
+   "lon": 2.16698
+  }
+ ]
+}

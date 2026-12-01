@@ -1,0 +1,209 @@
+{
+ "batch": "lis-008",
+ "city": "lis",
+ "places": [
+  {
+   "id": "Q1567082",
+   "titles": {
+    "en": "Palace of the Counts of Azambuja"
+   },
+   "layer": 3,
+   "route_m": 859,
+   "lat": 38.71083,
+   "lon": -9.14611
+  },
+  {
+   "id": "Q2464248",
+   "titles": {
+    "es": "Túnel de Rossio"
+   },
+   "layer": 3,
+   "route_m": 862,
+   "lat": 38.7154,
+   "lon": -9.14324
+  },
+  {
+   "id": "Q23020255",
+   "titles": {
+    "pt": "Assassinato de Sidónio Pais",
+    "en": "Assassination of Sidónio Pais"
+   },
+   "layer": 2,
+   "route_m": 876,
+   "lat": 38.7,
+   "lon": -9.13333
+  },
+  {
+   "id": "Q99630",
+   "titles": {
+    "en": "Ascensor da Bica"
+   },
+   "layer": 2,
+   "route_m": 898,
+   "lat": 38.70861,
+   "lon": -9.14694
+  },
+  {
+   "id": "Q20060497",
+   "titles": {
+    "pt": "Palácio Ludovice"
+   },
+   "layer": 3,
+   "route_m": 901,
+   "lat": 38.71411,
+   "lon": -9.14431
+  },
+  {
+   "id": "Q7922575",
+   "titles": {
+    "en": "Verride Palace"
+   },
+   "layer": 3,
+   "route_m": 912,
+   "lat": 38.7098,
+   "lon": -9.147
+  },
+  {
+   "id": "Q9299839",
+   "titles": {
+    "es": "Museo de la Farmacia de Santa Catarina (Lisboa)"
+   },
+   "layer": 3,
+   "route_m": 947,
+   "lat": 38.71009,
+   "lon": -9.14735
+  },
+  {
+   "id": "Q7232691",
+   "titles": {
+    "en": "Supreme Administrative Court (Portugal)"
+   },
+   "layer": 3,
+   "route_m": 951,
+   "lat": 38.71457,
+   "lon": -9.14456
+  },
+  {
+   "id": "Q6672039",
+   "titles": {
+    "pt": "Jardim de São Pedro de Alcântara",
+    "es": "Jardín de São Pedro de Alcântara"
+   },
+   "layer": 3,
+   "route_m": 963,
+   "lat": 38.71528,
+   "lon": -9.14444
+  },
+  {
+   "id": "Q17390180",
+   "titles": {
+    "pt": "Palácio do Cunhal das Bolas"
+   },
+   "layer": 3,
+   "route_m": 979,
+   "lat": 38.71367,
+   "lon": -9.1459
+  },
+  {
+   "id": "Q1233617",
+   "titles": {
+    "en": "Pena, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 999,
+   "lat": 38.72136,
+   "lon": -9.13989
+  },
+  {
+   "id": "Q10305546",
+   "titles": {
+    "pt": "Jardim Braamcamp Freire"
+   },
+   "layer": 3,
+   "route_m": 1007,
+   "lat": 38.72139,
+   "lon": -9.14
+  },
+  {
+   "id": "Q105364823",
+   "titles": {
+    "pt": "Embaixada da Alemanha em Lisboa"
+   },
+   "layer": 3,
+   "route_m": 1040,
+   "lat": 38.72136,
+   "lon": -9.1407
+  },
+  {
+   "id": "Q9678396",
+   "titles": {
+    "pt": "Campo dos Mártires da Pátria"
+   },
+   "layer": 2,
+   "route_m": 1045,
+   "lat": 38.72194,
+   "lon": -9.13972
+  },
+  {
+   "id": "Q1817021",
+   "titles": {
+    "en": "Santa Catarina, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 1048,
+   "lat": 38.71138,
+   "lon": -9.14817
+  },
+  {
+   "id": "Q48861047",
+   "titles": {
+    "pt": "Igreja de São José dos Carpinteiros"
+   },
+   "layer": 3,
+   "route_m": 1049,
+   "lat": 38.71955,
+   "lon": -9.14317
+  },
+  {
+   "id": "Q1657860",
+   "titles": {
+    "pt": "Igreja de Santa Catarina (Lisboa)"
+   },
+   "layer": 3,
+   "route_m": 1058,
+   "lat": 38.71138,
+   "lon": -9.14829
+  },
+  {
+   "id": "Q6839958",
+   "titles": {
+    "pt": "Praça da Alegria (Lisboa)"
+   },
+   "layer": 3,
+   "route_m": 1111,
+   "lat": 38.71778,
+   "lon": -9.14528
+  },
+  {
+   "id": "Q1683439",
+   "titles": {
+    "pt": "Jardim Alfredo Keil"
+   },
+   "layer": 3,
+   "route_m": 1111,
+   "lat": 38.71778,
+   "lon": -9.14528
+  },
+  {
+   "id": "Q10302676",
+   "titles": {
+    "pt": "Instituto Superior Autónomo de Estudos Politécnicos",
+    "en": "Instituto Superior Autónomo de Estudos Politécnicos"
+   },
+   "layer": 3,
+   "route_m": 1116,
+   "lat": 38.7083,
+   "lon": -9.14944
+  }
+ ]
+}

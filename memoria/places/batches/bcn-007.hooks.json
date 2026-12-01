@@ -1,0 +1,375 @@
+{
+ "batch": "bcn-007",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q3753211": {
+   "title": {
+    "en": "Centre Excursionista de Catalunya",
+    "pt": "Centro Excursionista da Catalunha",
+    "es": "Centro Excursionista de Cataluña"
+   },
+   "en": {
+    "hook": "This hiking club was formed when two Catalanist excursion associations merged. In which year did it take its present name?",
+    "more": "1891, after an 1890 agreement by the two presidents under Antoni Rubió i Lluch. Since 1891 it has published its bulletin and helped start speleology in Catalonia."
+   },
+   "pt": {
+    "hook": "Este clube de montanha nasceu da fusão de duas associações excursionistas catalanistas. Em que ano adotou o nome atual?",
+    "more": "Em 1891, após um acordo de 1890 dos dois presidentes sob Antoni Rubió i Lluch. Desde 1891 publica o boletim e ajudou a iniciar a espeleologia na Catalunha."
+   },
+   "es": {
+    "hook": "Este club de montaña nació al fusionar dos asociaciones excursionistas catalanistas. ¿En qué año tomó su nombre actual?",
+    "more": "En 1891, tras un acuerdo de 1890 de los dos presidentes bajo Antoni Rubió i Lluch. Desde 1891 publica su boletín y ayudó a iniciar la espeleología en Cataluña."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Centro_Excursionista_de_Catalu%C3%B1a",
+    "https://pt.wikipedia.org/wiki/Centro_Excursionista_da_Catalunha_%28CEC%29"
+   ],
+   "confidence": "high (es/pt; pt says founded 1890, es 1891 — merger agreed 1890, name from 1891)"
+  },
+  "Q11945439": {
+   "skip": "not a place: quarterly mountain magazine of the CEC"
+  },
+  "Q11906325": {
+   "title": {
+    "en": "Barcelona aqueduct",
+    "pt": "Aqueduto de Barcelona",
+    "es": "Acueducto de Barcelona"
+   },
+   "en": {
+    "hook": "Roman Barcino drew water through an aqueduct built in the 1st century. When did it likely stop working?",
+    "more": "Around the 9th–10th century, as the Rec Comtal was begun. The extramural suburb that grew along its arches was called Vilanova dels Arcs."
+   },
+   "pt": {
+    "hook": "A Bàrcino romana recebia água por um aqueduto do século I. Quando ele provavelmente parou de funcionar?",
+    "more": "Por volta dos séculos IX–X, quando se começou o Rec Comtal. O bairro fora das muralhas junto aos arcos chamava-se Vilanova dels Arcs."
+   },
+   "es": {
+    "hook": "La Barcino romana recibía agua por un acueducto del siglo I. ¿Cuándo dejó probablemente de funcionar?",
+    "more": "Hacia los siglos IX–X, al empezar el Rec Comtal. El barrio extramuros junto a los arcos se llamó Vilanova dels Arcs."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Aq%C3%BCeducte_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source; visible remains elsewhere, not all at one spot)"
+  },
+  "Q81406806": {
+   "title": {
+    "en": "Casa Pere Alier i Vidal",
+    "pt": "Casa Pere Alier i Vidal",
+    "es": "Casa Pere Alier i Vidal"
+   },
+   "en": {
+    "hook": "Comerç 29 was ordered in 1882 for an entrepreneur who made fishing nets. Who was the master builder?",
+    "more": "Jeroni Granell i Mundet, for Pere Alier i Vidal, who put his net-factory office here. The ground floor opens in three semicircular arches on Tuscan pilasters."
+   },
+   "pt": {
+    "hook": "Comerç 29 foi encomendada em 1882 a um empresário de redes de pesca. Quem foi o mestre de obras?",
+    "more": "Jeroni Granell i Mundet, para Pere Alier i Vidal, que pôs aqui o escritório da fábrica de redes. O térreo abre em três arcos de meio ponto sobre pilastras toscanas."
+   },
+   "es": {
+    "hook": "Comerç 29 se encargó en 1882 para un empresario de redes de pesca. ¿Quién fue el maestro de obras?",
+    "more": "Jeroni Granell i Mundet, para Pere Alier i Vidal, que puso aquí la oficina de su fábrica de redes. La planta baja abre en tres arcos de medio punto sobre pilastras toscanas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Alier_i_Vidal"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11704263": {
+   "skip": "disappeared theatre: demolished 1929 for a bank building; site covered by later Plaça de Catalunya offices"
+  },
+  "Q42911165": {
+   "title": {
+    "en": "Casa Carreras",
+    "pt": "Casa Carreras",
+    "es": "Casa Carreras"
+   },
+   "en": {
+    "hook": "This neo-Gothic house on Montsió is attributed to Puig i Cadafalch around 1920. What older site lies under it?",
+    "more": "The former Santa Maria de Montsió monastery grounds, abandoned by Dominican nuns in 1888 and bought by the Martí textile family."
+   },
+   "pt": {
+    "hook": "Esta casa neogótica no Montsió é atribuída a Puig i Cadafalch por volta de 1920. Que sítio antigo fica por baixo?",
+    "more": "Os terrenos do antigo mosteiro de Santa Maria de Montsió, abandonado pelas dominicanas em 1888 e comprado pela família têxtil Martí."
+   },
+   "es": {
+    "hook": "Esta casa neogótica en Montsió se atribuye a Puig i Cadafalch hacia 1920. ¿Qué solar antiguo hay debajo?",
+    "more": "Los terrenos del antiguo monasterio de Santa María de Montesión, abandonado por las dominicas en 1888 y comprado por la familia textil Martí."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Casa_Carreras"
+   ],
+   "confidence": "medium (single Spanish source; attribution stated as such)"
+  },
+  "Q11923247": {
+   "skip": "institution: classical-translation foundation housed at Casa Cambó, covered separately"
+  },
+  "Q65212436": {
+   "title": {
+    "en": "Casa del Bacalao",
+    "pt": "Casa del Bacalao",
+    "es": "Casa del Bacalao"
+   },
+   "en": {
+    "hook": "Comtal 8 first opened as a photo shop in 1935. What arrived in 1983?",
+    "more": "A salt-cod shop. The white-and-blue wood front and small tiled interior still mark the left-hand ground-floor unit."
+   },
+   "pt": {
+    "hook": "Comtal 8 abriu primeiro como loja de fotografia em 1935. O que chegou em 1983?",
+    "more": "Uma bacalhauaria. A frente de madeira branca e azul e o interior azulejado ainda marcam o local à esquerda da porta."
+   },
+   "es": {
+    "hook": "Comtal 8 abrió primero como tienda de fotografía en 1935. ¿Qué llegó en 1983?",
+    "more": "Una bacalanería. El frente de madera blanco y azul y el interior alicatado aún marcan el local a la izquierda de la puerta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Bacalao"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living salt-cod shop: confirm it is still open at Comtal 8 before use"
+  },
+  "Q127510118": {
+   "title": {
+    "en": "Passatge del Patriarca",
+    "pt": "Passatge del Patriarca",
+    "es": "Pasaje del Patriarca"
+   },
+   "en": {
+    "hook": "This passage links Montsió to Portal de l'Àngel over the old Montsió monastery land. Which famous café opened on the ground floor in 1897?",
+    "more": "Els Quatre Gats, promoted by Ramon Casas, Santiago Rusiñol and Miquel Utrillo and run by Pere Romeu until 1903, in Puig i Cadafalch's Casa Martí."
+   },
+   "pt": {
+    "hook": "Este passadiço liga Montsió ao Portal de l'Àngel sobre o antigo mosteiro de Montsió. Qual café famoso abriu no térreo em 1897?",
+    "more": "Els Quatre Gats, promovido por Ramon Casas, Santiago Rusiñol e Miquel Utrillo e dirigido por Pere Romeu até 1903, na Casa Martí de Puig i Cadafalch."
+   },
+   "es": {
+    "hook": "Este pasaje une Montsió con Portal de l'Àngel sobre el antiguo monasterio de Montsió. ¿Qué café famoso abrió en la planta baja en 1897?",
+    "more": "Els Quatre Gats, impulsado por Ramon Casas, Santiago Rusiñol y Miquel Utrillo y regentado por Pere Romeu hasta 1903, en la Casa Martí de Puig i Cadafalch."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_del_Patriarca"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q115972353": {
+   "title": {
+    "en": "Casa Felip Colldefors",
+    "pt": "Casa Felip Colldefors",
+    "es": "Casa Felip Colldefors"
+   },
+   "en": {
+    "hook": "Via Laietana 12 was designed by Ramon Puig i Gairalt as offices for a machinery-parts maker. What crowns the corner?",
+    "more": "A small tower with a mixed-line gable, once topped by a spire now lost. Joan Mirambell painted the baroque-style sgraffiti of goddesses with flower baskets."
+   },
+   "pt": {
+    "hook": "Via Laietana 12 foi projetada por Ramon Puig i Gairalt como escritórios de um fabricante de peças. O que coroa a esquina?",
+    "more": "Uma torre pequena de frontão misto, antes rematada por uma cúspide hoje perdida. Joan Mirambell pintou os esgrafitos barrocos de deusas com cestos de flores."
+   },
+   "es": {
+    "hook": "Via Laietana 12 la diseñó Ramon Puig i Gairalt como oficinas de un fabricante de piezas. ¿Qué corona la esquina?",
+    "more": "Una torrecilla de frontón mixtilíneo, antes rematada por una cuculla hoy perdida. Joan Mirambell pintó los esgrafiados barrocos de diosas con cestas de flores."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Felip_Colldefors"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q123058986": {
+   "title": {
+    "en": "Hostal de Girona",
+    "pt": "Hostal de Girona",
+    "es": "Hostal de Girona"
+   },
+   "en": {
+    "hook": "This house on Carrer de l'Oli was bought by innkeeper Josep Figueras in 1714. What occupies it since 2023?",
+    "more": "Mater, Casa Museu de la Plaça de l'Oli. In 1802–1804 Josep Bordas rebuilt the façade after demolishing an overhang, to plans by Joan Massanes."
+   },
+   "pt": {
+    "hook": "Esta casa na Carrer de l'Oli foi comprada pelo hospedeiro Josep Figueras em 1714. O que há nela desde 2023?",
+    "more": "Mater, Casa Museu de la Plaça de l'Oli. Em 1802–1804 Josep Bordas reconstruiu a fachada após derrubar o beiral, com projeto de Joan Massanes."
+   },
+   "es": {
+    "hook": "Esta casa en la calle de l'Oli la compró el hostalero Josep Figueras en 1714. ¿Qué hay en ella desde 2023?",
+    "more": "Mater, Casa Museu de la Plaça de l'Oli. En 1802–1804 Josep Bordas reconstruyó la fachada tras derribar el voladizo, según Joan Massanes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hostal_de_Girona"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "museum/gallery use may change: confirm Mater is still there before use"
+  },
+  "Q116559970": {
+   "title": {
+    "en": "Hostal de la Rosa",
+    "pt": "Hostal de la Rosa",
+    "es": "Hostal de la Rosa"
+   },
+   "en": {
+    "hook": "These houses between Rec and Flassaders held an inn by the late 1700s. Who founded it?",
+    "more": "Innkeeper Oleguer Garrigosa. Its nearness to the port drew sailors and fish wholesalers; references fade after the mid-19th century."
+   },
+   "pt": {
+    "hook": "Estas casas entre Rec e Flassaders tiveram um hostal no fim do século XVIII. Quem o fundou?",
+    "more": "O hospedeiro Oleguer Garrigosa. A proximidade do porto atraía marinheiros e atacadistas de peixe; as menções somem após meados do século XIX."
+   },
+   "es": {
+    "hook": "Estas casas entre Rec y Flassaders tuvieron un hostal a finales del XVIII. ¿Quién lo fundó?",
+    "more": "El hostalero Oleguer Garrigosa. Su cercanía al puerto atraía marineros y mayoristas de pescado; las menciones se apagan tras mediados del siglo XIX."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hostal_de_la_Rosa"
+   ],
+   "confidence": "medium (single Catalan source; inn no longer operating)"
+  },
+  "Q119947084": {
+   "title": {
+    "en": "Casa Calicó",
+    "pt": "Casa Calicó",
+    "es": "Casa Calicó"
+   },
+   "en": {
+    "hook": "This fishing-tackle shop on Plaça de les Olles grew from a mid-19th-century textile firm. Who started the linen and hemp netting business?",
+    "more": "Josep Borrull i Gibert, later with his brother-in-law Pere Alier i Vidal. Early in the 20th century the family opened the wholesale and retail shop here."
+   },
+   "pt": {
+    "hook": "Esta loja de pesca na Plaça de les Olles veio de uma firma têxtil de meados do século XIX. Quem começou o negócio de redes de linho e cânhamo?",
+    "more": "Josep Borrull i Gibert, depois com o cunhado Pere Alier i Vidal. No início do século XX a família abriu aqui a loja a grosso e a retalho."
+   },
+   "es": {
+    "hook": "Esta tienda de pesca en la plaza de les Olles viene de una firma textil de mediados del XIX. ¿Quién inició el negocio de redes de lino y cáñamo?",
+    "more": "Josep Borrull i Gibert, luego con su cuñado Pere Alier i Vidal. A principios del siglo XX la familia abrió aquí la tienda al por mayor y al detalle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Calic%C3%B3_%28articles_de_pesca%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living fishing-tackle shop: confirm it is still open before use"
+  },
+  "Q96099975": {
+   "title": {
+    "en": "Xarcuteria la Pineda",
+    "pt": "Xarcuteria la Pineda",
+    "es": "Charcutería la Pineda"
+   },
+   "en": {
+    "hook": "This charcuterie sits on Carrer del Pi beside the old garden of Casa Castell de Pons. What covers the walls inside?",
+    "more": "White ceramic tiles, with a multicoloured marble counter and a raised vaulted loft at the back for hanging cured meats."
+   },
+   "pt": {
+    "hook": "Esta charcutaria fica na Carrer del Pi, ao lado do antigo jardim da Casa Castell de Pons. O que cobre as paredes por dentro?",
+    "more": "Azulejos brancos, com um balcão de mármore de várias cores e um mezanino abobadado ao fundo para pendurar embutidos."
+   },
+   "es": {
+    "hook": "Esta charcutería está en la calle del Pi, junto al antiguo jardín de la Casa Castell de Pons. ¿Qué cubre las paredes por dentro?",
+    "more": "Azulejos blancos, con un mostrador de mármol de varios colores y un altillo abovedado al fondo para colgar embutidos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Xarcuteria_la_Pineda"
+   ],
+   "confidence": "medium (single Catalan source; thin on founding date)",
+   "validity": "living charcuterie: confirm it is still open before use"
+  },
+  "Q21568883": {
+   "title": {
+    "en": "Carrer de la Palla",
+    "pt": "Carrer de la Palla",
+    "es": "Calle de la Palla"
+   },
+   "en": {
+    "hook": "This street follows the outer line of the Roman wall. Why was it renamed in 1355?",
+    "more": "A tax on straw, weighed here until 1626. Earlier it was called Cuyrater for the leather workshops; for years it was also the city's main antiques street."
+   },
+   "pt": {
+    "hook": "Esta rua segue a linha exterior da muralha romana. Por que mudou de nome em 1355?",
+    "more": "Um imposto sobre a palha, pesada aqui até 1626. Antes chamava-se Cuyrater pelos curtumes; por muitos anos foi também a principal rua de antiguidades."
+   },
+   "es": {
+    "hook": "Esta calle sigue la línea exterior de la muralla romana. ¿Por qué cambió de nombre en 1355?",
+    "more": "Un impuesto sobre la paja, pesada aquí hasta 1626. Antes se llamó Cuyrater por las tenerías; durante años fue también la gran calle de anticuarios."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_la_Palla"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6034520": {
+   "skip": "closed museum (2015); building covered by Casa del Gremi dels Sabaters"
+  },
+  "Q26912008": {
+   "title": {
+    "en": "Casa Cambó",
+    "pt": "Casa Cambó",
+    "es": "Casa Cambó"
+   },
+   "en": {
+    "hook": "Via Laietana 30 was inspired by Chicago roof gardens that impressed Francesc Cambó. Who designed the building and the roof garden?",
+    "more": "Adolf Florensa for the house (1923–1925, extended 1930–1931) and Nicolau Rubió i Tudurí for the garden, later remade by Joan Mirambell after the Civil War."
+   },
+   "pt": {
+    "hook": "Via Laietana 30 foi inspirada nos jardins de terraço de Chicago que impressionaram Francesc Cambó. Quem projetou o prédio e o jardim?",
+    "more": "Adolf Florensa para a casa (1923–1925, ampliada 1930–1931) e Nicolau Rubió i Tudurí para o jardim, depois refeito por Joan Mirambell após a Guerra Civil."
+   },
+   "es": {
+    "hook": "Via Laietana 30 se inspiró en los roof gardens de Chicago que impresionaron a Francesc Cambó. ¿Quién diseñó el edificio y el jardín?",
+    "more": "Adolf Florensa la casa (1923–1925, ampliada 1930–1931) y Nicolau Rubió i Tudurí el jardín, rehecho luego por Joan Mirambell tras la Guerra Civil."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Camb%C3%B3",
+    "https://es.wikipedia.org/wiki/Edificio_Casa_de_Francesc_Camb%C3%B3_i_Batlle"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q21580167": {
+   "title": {
+    "en": "Carrer del Bisbe",
+    "pt": "Carrer del Bisbe",
+    "es": "Calle del Bisbe"
+   },
+   "en": {
+    "hook": "This street has worn many names, from Santa Eulàlia to García Lorca. Since when is it simply Carrer del Bisbe?",
+    "more": "Since 1982, when the City settled on that short form. From the late 12th or early 13th century the bishops lived in the palace by the Roman Portal Bisbal."
+   },
+   "pt": {
+    "hook": "Esta rua teve muitos nomes, de Santa Eulàlia a García Lorca. Desde quando é simplesmente Carrer del Bisbe?",
+    "more": "Desde 1982, quando a Câmara fixou essa forma curta. Do fim do século XII ou início do XIII os bispos moravam no palácio junto ao Portal Bisbal romano."
+   },
+   "es": {
+    "hook": "Esta calle ha llevado muchos nombres, de Santa Eulàlia a García Lorca. ¿Desde cuándo es simplemente Carrer del Bisbe?",
+    "more": "Desde 1982, cuando el Ayuntamiento fijó esa forma corta. Desde finales del XII o inicios del XIII los obispos vivían en el palacio junto al Portal Bisbal romano."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Bisbe"
+   ],
+   "confidence": "medium (single Catalan source; skip disputed Civil War killing details)"
+  },
+  "Q118050671": {
+   "skip": "disappeared manor: site now the Balmesiana building, covered separately"
+  },
+  "Q65212496": {
+   "title": {
+    "en": "Mesón del Café",
+    "pt": "Mesón del Café",
+    "es": "Mesón del Café"
+   },
+   "en": {
+    "hook": "This café on Carrer de la Llibreteria was founded in 1909 by Joan Romagosa. What does the façade imitate?",
+    "more": "The gable of a masia: rustic white render and a two-slope roof over a centred door. Inside it keeps the original bottle cabinet and coffee-machine furniture."
+   },
+   "pt": {
+    "hook": "Este café na Carrer de la Llibreteria foi fundado em 1909 por Joan Romagosa. O que a fachada imita?",
+    "more": "O frontão de uma masia: reboco rústico branco e telhado de duas águas sobre a porta central. Dentro guarda o móvel das garrafas e o da antiga máquina de café."
+   },
+   "es": {
+    "hook": "Este café en la calle de la Llibreteria lo fundó en 1909 Joan Romagosa. ¿Qué imita la fachada?",
+    "more": "El hastial de una masía: enfoscado rústico blanco y cubierta a dos aguas sobre la puerta centrada. Dentro conserva el botellero y el mueble de la antigua máquina de café."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mes%C3%B3n_del_Caf%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café: confirm it is still open at Llibreteria 16 before use"
+  }
+ }
+}
