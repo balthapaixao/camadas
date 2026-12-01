@@ -92,3 +92,15 @@ Balthazar's answers:
 - Shared docs, rules and checkpoints are in **English** (decided by Balthazar). City content (`memoria/`), the field-test script for sessions (`docs/field-test-plan.pt.md`) and the app UI stay in Portuguese.
 - Git: **branch + PR** (decided by Balthazar). Every PR carries a checkpoint.
 - Undo: delete `handoff/`, `.agents/`, `AGENTS.md`, `CLAUDE.md`; nothing in the app depends on them.
+
+## 2026-12-01 (night) — Design skills and UX review (Balthazar + Claude)
+
+### D17. Design skills in the repo: `frontend-design` (vendored) + `camadas-ui` (new)
+- Balthazar asked to add ten design skills. Only `frontend-design` (Apache 2.0, licence kept) is vendored; `camadas-ui` holds the Camadas brief, tokens and checklist. The others are not about the app UI, conflict with the no-build rule, are Anthropic's own brand, or (taste-skill) have no licence and auto-run a hook. Reasons per skill: `docs/UX-REVIEW.md` §5.
+- Undo: delete `.agents/skills/frontend-design` and `.agents/skills/camadas-ui`, run `sync-skills`.
+
+### D18. v2.2: fix what biases the test now; redesign after 2026-12-14
+- **[Measured]** In v2.1, with a long Wikipedia story on a 375 × 812 screen, all reaction buttons were below the fold (y = 885–969 px). **[Hypothesis]** long texts are mostly shallow layers, so reactions would be under-counted unevenly across layers. Badge text contrast was 2.0–3.1:1 in several layer colours.
+- v2.2 pins the reaction buttons (2 × 2, 44 px), scrolls only the story text, and picks badge text colour by contrast. CSV, event types and labels unchanged. Both cities run v2.2.
+- Visual redesign (depth gauge, ordinal colour ramp, one legible font) is a proposal in `camadas-ui`, not a decision; it waits for the test result. UX re-evaluation of the hybrid guide: `docs/UX-REVIEW.md` §4.
+- Undo: revert the v2.2 commit; `APP_VERSION` tells the CSVs apart.
