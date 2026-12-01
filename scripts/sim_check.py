@@ -160,8 +160,26 @@ def run(args):
                     if got != [0, 1, 2, 3]:
                         fails.append(f"saved layers [1,3] loaded as {got}, expected [0,1,2,3]")
                     page.evaluate("localStorage.clear()")
+                # Run the routes in Portuguese (the default follows the device language).
+                page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({lang:'pt'}))""")
                 page.reload()
                 page.wait_for_timeout(500)
+                if scheme == "light" and city == "lis":
+                    # Language picker: English and Spanish screens carry no Portuguese UI words.
+                    pt_words = ["Começar", "Ajustes", "histórias", "Pular", "Gostei", "Conta mais", "Onde estou", "Bairro"]
+                    for lang in ("en", "es"):
+                        page.select_option("#lang", lang)
+                        page.wait_for_timeout(200)
+                        txt = page.evaluate("""document.body.innerText+' '+[...document.querySelectorAll('[aria-label]')]
+                            .map(e=>e.getAttribute('aria-label')).join(' ')+' '+[...document.querySelectorAll('option')].map(o=>o.textContent).join(' ')""")
+                        left = [w for w in pt_words if w in txt and not (lang == "es" and w in ("Ajustes",))]
+                        if left:
+                            fails.append(f"language {lang}: Portuguese left on screen: {left}")
+                        if page.evaluate("document.documentElement.lang") != lang:
+                            fails.append(f"language {lang}: <html lang> not updated")
+                    page.select_option("#lang", "pt")
+                    page.wait_for_timeout(200)
+                    notes.append("language picker: en and es screens checked")
                 if shots and city == "lis":
                     page.screenshot(path=str(shots / f"idle-{scheme}.png"))
                 # Silent voice: each utterance "plays" for 1.2 s.
