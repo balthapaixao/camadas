@@ -89,3 +89,11 @@ Asked by Balthazar: use taste-skill, pastel tones, redesign now, shorter texts f
 - Hooks are still the first sentences of Wikipedia, which are definitions, not hooks. Real hooks need the offline Writer + Verifier (`docs/ARCHITECTURE.md`, build order 2).
 - Metro lines still pass the non-place filter in Barcelona ("Línea 6"); see D4.
 - v3 numbers are not comparable with v2 CSVs (`docs/EVENT-LOG.md`, Comparing versions).
+
+## 8. Language picker (v3.2, same night)
+
+- Balthazar asked for a choice between Portuguese, English and Spanish, for everything at once (screen, voice, Wikipedia), and to drop Catalan.
+- Top bar: city | PT · EN · ES | gear. [Measured] With the picker added, "Simulate Barcelona" was cut to "Simula" at 375 px; settings became a 44 px gear icon and the visible app name was hidden (screen readers keep it).
+- [Measured] Branch preview, live Wikipedia: EN in Barcelona and ES in Lisbon play articles in that language; `<html lang>` follows.
+- [Measured] Lisbon in Spanish: 0 icons, 1 known, 12 city, 47 neighbourhood. The thresholds are per language, calibrated on each language's own city (es on Barcelona). A foreign-language Wikipedia has fewer views for the same place, so everything sinks one or two layers. Open question in STATUS: thresholds per city and language.
+- Catalan removed (D23). [Measured] earlier (README): along the Barcelona route, Catalan Wikipedia had 555 distinct geotagged articles, Spanish 329, Portuguese 19.

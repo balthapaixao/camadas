@@ -8,14 +8,14 @@ One page. Rewrite (do not append) at the end of every session.
 Field prototype + field test. Question being tested: do people prefer a guide that **converses** (short hook, more on request) over one that narrates, and do they go deep (layers 2–3)? Plan and pass/fail criteria: `docs/field-test-plan.pt.md` (Portuguese). Calendar (2026-12-02 → 12-13, decision 12-14) is **under review**: Balthazar asked to advance the build first (D20).
 
 ## Live
-- App: https://balthapaixao.github.io/camadas/ — **v2.2** on `main`. v3.1 waits in PR (`balthazar/redesign-v3`). Public Overpass was fully down on 2026-12-01 19:50; inside the test areas OSM comes from the static cache.
+- App: https://balthapaixao.github.io/camadas/ — **v2.2** on `main`. v3.2 waits in PR (`balthazar/redesign-v3`). Public Overpass was fully down on 2026-12-01 19:50; inside the test areas OSM comes from the static cache.
 - PR check `handoff-check` runs on pull requests. Route check: `python3 scripts/sim_check.py`.
 - City memory: Barcelona v1 (reviewed) · Lisbon v0 (draft; LIS-10/12/15 need a second source).
 
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/redesign-v3` | balthazar | v3.1: pastel strata design, Overpass back-off (D22), short hooks + "Conta mais" by parts, depth control, `webapp-testing` + `scripts/sim_check.py`, D19–D21 | PR open — review on your phone, then merge |
+| `balthazar/redesign-v3` | balthazar | v3.2: language picker PT/EN/ES (D23), pastel strata design, Overpass back-off (D22), short hooks + "Conta mais" by parts, depth control, `webapp-testing` + `scripts/sim_check.py`, D19–D21 | PR open — review on your phone, then merge |
 
 ## Next actions
 | # | What | Owner | When |
@@ -31,10 +31,11 @@ Field prototype + field test. Question being tested: do people prefer a guide th
 | 8 | After the test, if it passes: offline Writer + Verifier for real hooks (Wikipedia openings are definitions) | any agent | after decision |
 
 ## Open questions
+- Thresholds per city and language? Lisbon in Spanish has 0 icons; Barcelona without Catalan has fewer neighbourhood stories (D23). (balthazar)
 - Hook 260 / part 320 characters: right while walking? (balthazar, on the calibration walk)
 - Spoken "Conta mais" cue only on the first story, or the first 2–3? (balthazar)
 - New field-test dates? Is the Lisbon trip still 2026-12-11–13? (balthazar)
 - Partner GitHub handle; does the partner join sessions? (balthazar + partner)
 
 ## Do not
-- Push to `main` directly. Change the CSV column order. Regenerate `osm/` by hand. Commit secrets. Run the two cities on different app versions. Add violet/lavender, caps labels or "·" meta strings to the UI.
+- Push to `main` directly. Change the CSV column order. Regenerate `osm/` by hand. Commit secrets. Run the two cities on different app versions. Hard-code UI text outside `I18N`. Add violet/lavender, caps labels or "·" meta strings to the UI.

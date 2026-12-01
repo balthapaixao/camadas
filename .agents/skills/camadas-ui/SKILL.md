@@ -18,7 +18,7 @@ Read `docs/UX-REVIEW.md` first (measured problems, what v3 changed, open questio
 3. **Glance, don't read.** Gauge + layer name + title identify the story in under a second. Long text scrolls inside its own box.
 4. **Sunlight.** Text contrast ≥ 4.5:1. Text on a pastel layer colour is always ink `#1f2b2a`.
 5. **CSV contract** and `APP_VERSION` bump: skill `prototype-change`. Run `python3 scripts/sim_check.py` before a PR.
-6. **UI copy in Portuguese.**
+6. **UI copy in Portuguese, English and Spanish** (`I18N`). Portuguese is the reference; the other two say the same thing in their own idiom.
 
 ## The system (v3, implemented)
 - **Idea:** the four layers are strata from sun to water. Pastel strata carry the identity; a grey map keeps quiet under them; ink carries the actions.
@@ -27,6 +27,8 @@ Read `docs/UX-REVIEW.md` first (measured problems, what v3 changed, open questio
 - **Actions:** `button.act` = ink fill (inverts in dark). "Conta mais" takes the current layer's pastel. Everything else: outline buttons.
 - **Map:** tiles in greyscale (`.leaflet-tile-pane` filter; inverted in dark).
 - **Type:** one family, Atkinson Hyperlegible Next 400/700 (Google Fonts, OFL), body 16 px, title 21 px. No serif display.
+- **Top bar (v3.2):** city picker (flexible width), language picker PT · EN · ES (68 px), settings as a gear icon (44 px). The app name is visually hidden (kept for screen readers) so the pickers fit at 375 px.
+- **Language:** one choice drives screen text, voice and Wikipedia. All UI strings live in `I18N` in `index.html`; never hard-code a visible string, add it to all three languages. `sim_check.py` fails if Portuguese words remain on the EN or ES screen.
 - **Depth control:** four buttons under the top bar ("Ícones", "Conhecidos", "Cidade", "Bairro" + count). Tapping one plays every layer down to it; tapping the deepest active one goes up one. Logged as `layer_toggle` per changed layer.
 - **Player:** gauge (4 bars filled down to the layer) + "Do bairro, a 20 m" + title + text + source line + 2 × 2 actions: Conta mais | Pular / Gostei | Não curti.
 - **Motion:** only the gauge fill (0.4 s). `prefers-reduced-motion` turns it off.

@@ -21,7 +21,7 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `t` | ISO timestamp (UTC) |
 | `tester` | participant code typed in Registro (e.g. `B1-n`, `L3-c`) |
 | `mode` | `here` (real GPS), `lis` or `bcn` (simulation) |
-| `lang` | content language: `pt`, `es`, `ca`, `en` |
+| `lang` | language of screen, voice and content: `pt`, `en`, `es` (v3.2+, chosen in the top bar; `ca` only in logs before v3.2) |
 | `type` | event type (below) |
 | `key` | point id: `w:<lang>:<pageid>` (Wikipedia) or `o:<nodeid>` (OSM) |
 | `title` | point title |

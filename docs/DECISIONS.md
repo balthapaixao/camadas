@@ -133,3 +133,11 @@ Balthazar's answers:
 - `fetch` events with `fetch_err` are still logged, so reliability stays measurable.
 - Next, when Overpass is back: widen the static cache beyond the two test boxes (backlog).
 - Undo: set `RETRY_MAX_MS = RETRY_AFTER_MS`.
+
+### D23. One language picker (PT · EN · ES) for screen, voice and Wikipedia; Catalan removed (v3.2)
+- Decision (Balthazar, 21:14): "opção de escolher o idioma entre português, inglês e espanhol"; asked, he chose **everything together** and **remove Catalan**.
+- The picker sits in the top bar; the city no longer sets the language. First use follows the device language (en/es, else pt); a saved `ca` becomes `es`. Changing language clears the loaded stories and fetches again; it is logged as a `settings` event, and every event carries `lang`.
+- All UI strings are in `I18N` (pt reference, en, es). `scripts/sim_check.py` fails if Portuguese words remain on the EN or ES screen.
+- Cost, stated before he chose: Catalan Wikipedia has the most neighbourhood articles in Barcelona (**[Measured]** 555 vs 329 in Spanish along the route; README). Layer 3 in Barcelona will be thinner in Spanish.
+- **[Measured]** Lisbon in Spanish gives 0 icons and 1 known: thresholds are per language, not per city and language. Not changed yet (open question).
+- Undo: restore the `lang` select in Ajustes and `CITIES[v].lang` on city change (v3.1).

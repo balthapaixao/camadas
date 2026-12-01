@@ -9,11 +9,12 @@ Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, b
 - **Camadas calculadas por dados, não à mão.** A camada vem da audiência do artigo na Wikipédia do idioma escolhido (visitas nos últimos 30 dias):
   - 0 Ícones · 1 Conhecidos · 2 Da cidade · 3 Do bairro.
   - A camada 3 também recebe placas, memoriais e azulejos do OpenStreetMap que não têm artigo na Wikipédia. É a "curiosidade de bairro" mais barata de conseguir. Marcos que só têm nome (sem inscrição nem descrição) aparecem no mapa, mas por padrão não são narrados (Ajustes).
-  - Os limites (em Ajustes) são **hipóteses para calibrar na rua**. Padrão (v2, medido com a API real em 01/12/2026): pt ≥1.000 / ≥300 / ≥60; es ≥2.000 / ≥500 / ≥80; ca ≥600 / ≥150 / ≥30; en ≥2.000 / ≥700 / ≥120 visitas em 30 dias. Os da v1 (pt ≥8.000) eram ~5x altos.
+  - Os limites (em Ajustes) são **hipóteses para calibrar na rua**. Padrão (v2, medido com a API real em 01/12/2026): pt ≥1.000 / ≥300 / ≥60; es ≥2.000 / ≥500 / ≥80; en ≥2.000 / ≥700 / ≥120 visitas em 30 dias. Os da v1 (pt ≥8.000) eram ~5x altos.
   - Artigos que são a cidade, a região ou uma estação (ex.: "Barcelona", "Principado de Cataluña") são descartados.
 - **Disparo por proximidade.** Raio padrão de 35 m (o dobro para ícones). Fila ordenada por camada e distância, e descarta o que ficou para trás.
 - **Histórias curtas** (v3): cada ponto começa com um gancho de 2 frases. "Conta mais" toca o próximo trecho curto, quantas vezes a pessoa quiser.
-- **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido: pt, es, ca ou en. A voz é escolhida em Ajustes, com amostra; "Automática" prefere as vozes Premium/Aprimoradas do aparelho.
+- **Idioma** (v3.2): seletor PT · EN · ES na barra de cima. Muda de uma vez a tela, a voz e a Wikipédia usada. A cidade não muda o idioma. O catalão saiu (D23).
+- **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido. A voz é escolhida em Ajustes, com amostra; "Automática" prefere as vozes Premium/Aprimoradas do aparelho.
 - **Modo simulação** com roteiros prontos (Lisboa: Praça do Comércio → Sé → Santa Luzia → Castelo; Barcelona: Pl. Catalunya → Catedral → Pl. del Rei → Santa Maria del Mar → Born). Tocar no mapa move o ponto. Serve para testar de casa.
 - **Registro do teste:** botões Conta mais / Pular / Gostei / Não curti. Cada evento é salvo com a camada, a fonte, a audiência e a posição. O CSV ou JSON é baixado em Ajustes › Registro do teste.
   - Colunas da v1 mantidas na mesma ordem: `t, tester, mode, lang, type, key, title, layer, src, views, lat, lon`.
@@ -39,7 +40,7 @@ A localização só funciona em HTTPS. Escolha uma das opções:
 - **Tela ligada:** no iPhone o GPS e a voz param com a tela bloqueada. O app pede para manter a tela acesa, mas leve o celular desbloqueado no bolso ou na mão.
 - **Texto da Wikipédia lido em voz alta**, sem reescrita. Ele soa enciclopédico, e isso é de propósito: o teste mede se o *conteúdo* das camadas interessa, antes de gastar com o *estilo* da narração. A reescrita em tom de guia (com LLM) é o próximo passo, se o teste passar.
 - **Barcelona em português tem pouca camada profunda.** A Wikipédia em pt cobre pouco o bairro. Em ca e es a cobertura é bem maior (medido em 01/12/2026, artigos geolocalizados distintos em 3 buscas ao longo do roteiro simulado: ca 555, es 329, pt 19). Isso é um achado em si: a lacuna de conteúdo por idioma é exatamente onde tradução e reescrita com LLM agregariam valor.
-- **As vozes variam por aparelho.** O iPhone tem boas vozes pt-BR e es-ES; o catalão pode faltar.
+- **As vozes variam por aparelho.** O iPhone tem boas vozes pt-BR e es-ES.
 - **Densidade no Gòtic.** O roteiro simulado de Barcelona (es, ~1,3 km) carregou ~380 pontos e 26 dispararam no raio de 35 m (com a simulação acelerada). A pé, cada extrato de 4 frases leva uns 30–45 s, o que dá 40–60 m de caminhada, então a fila vai descartar boa parte.
 - **A fila prioriza a camada 0.** Com tudo ligado, ícones passam na frente e camadas 2–3 são descartadas mais vezes quando a área é densa. Compare camadas por taxa (gostei/ouvidos), não por contagem absoluta.
 - **Ruído de "não-lugares".** Instituições com sede geolocalizada (Generalitat, universidades, arquidiocese) e linhas de metrô entram como pontos. Estações já são filtradas; o resto fica para a calibração decidir.
