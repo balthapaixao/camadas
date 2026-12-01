@@ -1,7 +1,7 @@
 # Plano de teste de campo: 2 semanas, Barcelona e Lisboa
 
 Período: quarta 2/12 a domingo 13/12/2026. Decisão: segunda 14/12.
-Versão do app: v2 (`balthapaixao.github.io/camadas`). Registro e análise: `analise/analisa.py`.
+Versão do app: v2.1 (`balthapaixao.github.io/camadas`). Registro e análise: `analise/analisa.py`.
 
 **Premissa:** você vai a Lisboa no fim de semana de 11 a 13/12. Se não der, veja "Plano B" no fim.
 
@@ -9,28 +9,30 @@ Versão do app: v2 (`balthapaixao.github.io/camadas`). Registro e análise: `ana
 
 ## 1. O que o teste precisa provar
 
-O diferencial ficou em aberto (o trecho "o que os concorrentes não fazem" veio em branco). O que o teste precisa provar depende de qual destes três é o seu. Escolha um antes da primeira sessão.
+**Diferencial definido em 01/12/2026:** o Camadas **conversa** em vez de dar aula. O guia puxa assunto com um gancho curto e uma pergunta, explica só quando a pessoa pede e afirma só o que está numa ficha com fonte. Detalhes em ARQUITETURA.md.
 
-| | Diferencial candidato | O que o teste precisa mostrar | O protótipo testa isso? |
-|---|---|---|---|
-| **A** | **Profundidade escolhida.** Os outros contam o que está perto; o Camadas deixa a pessoa escolher até onde descer, e a camada vem de dados, não de curadoria manual. | As camadas 2–3 seguram a atenção tão bem quanto os ícones, as pessoas não desligam as camadas profundas, e as histórias lembradas no fim vêm também das camadas 2–3. | **Sim**, é o que ele mede melhor. |
-| **B** | **Hiperlocal verificável.** Cada história tem fonte; nada é inventado. Apps que geram a narração com IA erram ou ficam rasos no bairro. | (1) Há densidade suficiente de camada 3 com texto real por km; (2) as pessoas notam e valorizam a fonte; (3) os concorrentes de fato erram no mesmo trajeto. | **Em parte.** (1) e (2) sim. (3) não: exige o Passo 1 da pesquisa (mesma caminhada com 4–5 apps), que dá para fazer no dia da calibração. |
-| **C** | **Ponte de idioma.** O conhecimento do bairro está na língua local; o turista não lê. **[Medido]** No mesmo roteiro do Gòtic: 555 artigos geolocalizados em catalão, 329 em espanhol, 19 em português. | Histórias que só existem em ca/es, traduzidas, agradam o visitante estrangeiro tanto quanto as nativas. | **Não.** O app não traduz. Dá para testar no estilo Mágico de Oz: traduzir à mão (ou com LLM e revisão) 10 histórias só-catalãs da rota. Custa uma noite de trabalho. |
+**[Fato]** Conversar, no sentido de "pergunte e o guia responde", já existe em vários apps (Guidude, Matzu, Dorai, Audiala, Wexplo, Storia), e identificar monumento pela foto também (Citypik, Dorai, Lumiro). Nas páginas desses apps, nenhum diz que o guia **pergunta** ou que fica quieto até ser chamado. Esse é o espaço. Ele se copia fácil, então o teste precisa mostrar que vale e a vantagem tem de vir dos dados.
 
-**Recomendação [Hipótese]:** A como pergunta principal, porque é o que o app mede sem trabalho extra e é a premissa do produto. Some a parte barata de B (densidade + pergunta sobre a fonte) e faça o Passo 1 dos concorrentes na manhã de calibração em Barcelona. C é o achado mais interessante do dia, mas é outro produto (tradução); vale um teste separado se A passar.
+O teste precisa provar, nesta ordem:
 
-O que **este teste não responde**: se alguém paga (H4; a resposta "pagaria €X" na entrevista é fraca) e, sem o Passo 1, se os concorrentes erram (H2).
+| # | Pergunta | Como o teste responde |
+|---|---|---|
+| **C1** | As pessoas **preferem** conversar a ouvir narração, andando pela rua? | Cada pessoa faz metade do passeio de cada jeito (seção 4) e diz qual preferiu. |
+| **C2** | Ser perguntado **não irrita** ("parece prova", "me deixa em paz")? | Taxa de perguntas ignoradas; "quis desligar?" na entrevista. |
+| **C3** | A conversa faz a pessoa **lembrar mais**? | Histórias lembradas sem pista, por metade. |
+| **H3** | Elas querem descer de camada, ou só ouvem ícones? | O registro do app (camadas 0–3), como antes. |
+| **H1** | Há conteúdo de bairro suficiente para sustentar a conversa? | Densidade de pontos da camada 3 com texto por 10 min. |
 
----
+O que **este teste não responde:** se um LLM conversa tão bem quanto você (a metade "conversa" é você fazendo o papel do guia, então é o **teto** da ideia: se nem assim ganhar da narração, a ideia não se sustenta); se alguém paga (H4); se os concorrentes erram no bairro (H2).
 
 ## 2. Calendário
 
 | Dia | Onde | O quê | Tempo |
 |---|---|---|---|
-| Qua 2 ou Qui 3, noite | casa | Ativar o Pages (se ainda não). Rodar `python3 scripts/osm_cache.py`, fazer commit e push. Escolher A/B/C. Começar o recrutamento **das duas cidades** (seção 4). Preparar o termo de consentimento (1 parágrafo). | 1h30 |
+| Qua 2 ou Qui 3, noite | casa | Rodar `python3 scripts/osm_cache.py`, fazer commit e push. Começar o recrutamento **das duas cidades** (seção 4). Preparar o termo de consentimento (1 parágrafo). Ensaiar o papel de guia por telefone com um amigo (15 min). | 1h30 |
 | Sex 4, noite | casa | Simulação de Barcelona com os limites atuais; conferir as âncoras da seção 3. Traçar a rota fixa no mapa. | 45 min |
-| **Sáb 5**, manhã | Barcelona | **Calibração** (seção 3), em es e en. Se for B: Passo 1 dos concorrentes na mesma rota. Ajustar limites e raio; **congelar a versão** (`git tag teste-bcn`). | 3–4h |
-| Sáb 5, tarde · Dom 6 · Ter 8 | Barcelona | **5 sessões** (seção 4). Dia 8 é feriado na Espanha e em Portugal (Imaculada Conceição), bom para pegar moradores. | 1h15 por sessão |
+| **Sáb 5**, manhã | Barcelona | **Calibração** (seção 3), em es e en; escolher a voz em Ajustes. Se der tempo: a mesma rota com 2 concorrentes que conversam (ex.: Guidude, Audiala), para ver como é a conversa deles. Ajustar limites e raio; **congelar a versão** (`git tag teste-bcn`). | 3–4h |
+| Sáb 5, tarde · Dom 6 · Ter 8 | Barcelona | **5 sessões** (seção 4), de ~1h15 cada (2 × 20 min + entrevista). Dia 8 é feriado na Espanha e em Portugal (Imaculada Conceição), bom para pegar moradores. | 1h15 por sessão |
 | Seg 7 a Qua 9, noites | casa | Rodar `analisa.py` nos CSVs de Barcelona; transcrever entrevistas. Corrigir só bugs; **não mexer em limites nem no raio** antes de Lisboa. | 2h |
 | Qui 10 | casa | Confirmar os participantes de Lisboa. Conferir `osm/lis.json`. | 30 min |
 | **Sex 11** | Lisboa | **Calibração** de Lisboa (pt e en). `git tag teste-lis`. | 3h |
@@ -77,16 +79,24 @@ Depois disso, **congele**: os mesmos limites, raio e versão para as 5 sessões 
 **Antes (5 min):**
 - Termo de consentimento: o app grava posição e cliques no celular; os dados ficam com você, anonimizados por código.
 - Código do participante em Registro (ex.: `B1`…`B5`, `L1`…`L5`).
-- Explicação de uma frase: "ele conta histórias dos lugares quando você passa perto; use os botões se quiser; pode desligar camadas". **Não** explique o que cada camada significa nem que o teste é sobre profundidade.
+- Explicação de uma frase: "ele conta histórias dos lugares quando você passa perto; numa parte do passeio eu vou fazer o papel do guia pelo telefone; use os botões se quiser; pode desligar camadas". **Não** explique o que cada camada significa nem que o teste é sobre profundidade ou conversa.
 - Fone de ouvido, bateria acima de 70%, tela sempre ligada.
 
-**Durante (45 min):** a pessoa anda pela rota no ritmo dela, pode desviar. Você vai junto, sem interferir. Anote num papel: momentos em que ela para para olhar algo, ri, comenta, tira o fone ou olha o celular por mais de 10 s.
+**Durante (2 × 20 min, Mágico de Oz):** a pessoa anda pela rota no ritmo dela e pode desviar. O passeio tem duas metades, e a ordem alterna entre participantes (B1, B3, B5 começam pela narração; B2 e B4, pela conversa; o mesmo em Lisboa):
+- **Narração:** o app sozinho, como está. Você vai uns 10 m atrás, sem interferir.
+- **Conversa:** a pessoa fica numa ligação com você pelo fone; você anda uns 10 m atrás com o app aberto **no seu celular** e faz o papel do guia. Regras para você não virar professor:
+  - Quando um ponto disparar, fale **uma frase de gancho + uma pergunta**, usando só o texto que o app mostra. Exemplo: "Essa placa é de 1686 e manda as carruagens darem ré. Por que você acha que Lisboa precisava disso?"
+  - Se a pessoa responder, comente em uma frase e pare. Se pedir "conta mais", leia o texto do app. Se não responder em uns 5 s, siga em frente e não insista.
+  - No máximo um gancho a cada 2 minutos, mesmo se o app disparar mais. Escolha o que parecer mais curioso.
+  - Se não souber algo, diga "não sei, não tenho fonte para isso". Não invente.
+- Anote num papel, por metade: ganchos feitos, perguntas respondidas, "conta mais" pedidos, e momentos em que a pessoa para para olhar algo, ri, comenta, tira o fone ou olha o celular por mais de 10 s.
+- Registro: na metade narração, o app roda no celular da pessoa com o código `B1-n`; na metade conversa, roda no seu, com `B1-c` (assim ficam registrados os pontos que dispararam e os que você usou). Os botões Gostei/Pular da metade conversa são seus: marque "Gostei" quando a pessoa responder com interesse e "Pular" quando ignorar.
 
 **Depois (até 10 min), nesta ordem:**
-1. "Me conta uma ou duas histórias que você ouviu." (lembrança **sem pista**: anote o título; depois você marca a camada.)
-2. "Teve algum momento em que você quis desligar? Por quê?"
-3. "Teve alguma que você queria ouvir mais?"
-4. **Só para B:** "Você reparou de onde vinham as histórias? Faz diferença para você?"
+1. "Me conta uma ou duas histórias que você ouviu." (lembrança **sem pista**: anote o título; depois você marca a camada e a metade.)
+2. "Qual metade você preferiu, a que só contava ou a que conversava? Por quê?"
+3. "Teve algum momento em que você quis desligar ou que a pergunta incomodou? Por quê?"
+4. "Teve alguma que você queria ouvir mais?"
 5. "Você usaria isso sozinho na próxima cidade ou bairro?" (sim / talvez / não)
 6. "Quanto pagaria, se pagaria, por isso numa cidade?" (resposta aberta, depois a escada €0 / €3 / €5 / €10)
 7. "Quer que eu te mande quando tiver [outro bairro / outra cidade]? Deixa um e-mail." **Esse é o sinal de verdade:** deixar o e-mail custa algo; dizer "pagaria" não custa nada.
@@ -109,13 +119,29 @@ Do CSV (`python3 analise/analisa.py dados/*.csv`). As taxas são por pessoa e re
 | **Densidade** | narrações e pontos com texto da camada 3 por 10 min | Responde a H1 (barata): há conteúdo profundo suficiente? |
 | **Confiabilidade** | eventos `fetch` com `fetch_err`; `fetch_via` | Separar "não gostou" de "não carregou". |
 
-Da entrevista: % das histórias lembradas que são das camadas 2–3; "usaria de novo"; e-mails deixados.
+Das suas anotações (metade conversa): **taxa de resposta** = perguntas respondidas ÷ ganchos feitos; **"conta mais"** ÷ ganchos.
+
+Da entrevista: metade preferida; histórias lembradas por metade e por camada; "usaria de novo"; e-mails deixados.
 
 **Limites honestos da leitura:** são 10 pessoas e cerca de 20–40 narrações cada. Os números são direcionais, não estatísticos. Por isso os critérios abaixo estão escritos **antes** do teste e não mudam depois. Também sabemos que: o tom enciclopédico pesa igual em todas as camadas (então a comparação entre camadas ainda vale); a fila prioriza a camada 0 em área densa (por isso usar taxas, não contagens); e o idioma muda a profundidade disponível em Barcelona.
 
 ---
 
 ## 6. Critérios de decisão (fixados antes do teste)
+
+### 6a. A conversa é o diferencial?
+
+**SEGUIR com a conversa** (próxima fase: fichas offline + protótipo com LLM, ARQUITETURA.md) se **todos**:
+- ≥ 7 de 10 preferem a metade conversa;
+- taxa de resposta às perguntas ≥ 50% (mediana por pessoa);
+- no máximo 2 de 10 dizem que as perguntas incomodaram;
+- a metade conversa tem pelo menos tantas histórias lembradas quanto a metade narração (total das 10 pessoas).
+
+**Rever o formato** se preferem a conversa mas a taxa de resposta é baixa: as pessoas gostam do tom, não da pergunta. Teste ganchos sem pergunta ("sabia que…?") antes de desistir.
+
+**Largar a conversa como diferencial** se ≤ 4 de 10 preferem a conversa. Se nem você fazendo o papel de guia ganha da narração, um LLM não vai ganhar. Aí o diferencial volta a ser curadoria ou ponte de idioma.
+
+### 6b. As camadas profundas interessam?
 
 **SEGUIR** (próxima fase: conteúdo próprio e reescrita da narração) se **todos**:
 1. ≥ 6 de 10 dizem "sim" para usar de novo **e** ≥ 4 de 10 deixam e-mail.
@@ -148,7 +174,8 @@ Da entrevista: % das histórias lembradas que são das camadas 2–3; "usaria de
 
 - [ ] Pages ativo e app abrindo no iPhone em `balthapaixao.github.io/camadas`
 - [ ] `osm/lis.json` e `osm/bcn.json` gerados e publicados
-- [ ] Diferencial escolhido (A, B ou C)
+- [x] Diferencial escolhido: conversa (01/12/2026)
+- [ ] Ensaiar o papel de guia por telefone uma vez, com um amigo, antes da primeira sessão
 - [ ] Termo de consentimento
 - [ ] 5 + 5 participantes marcados (com 2 reservas em cada cidade)
 - [ ] Fone, carregador portátil, papel para anotações

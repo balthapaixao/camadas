@@ -10,7 +10,7 @@ Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, b
   - Os limites (em Ajustes) são **hipóteses para calibrar na rua**. Padrão (v2, medido com a API real em 01/12/2026): pt ≥1.000 / ≥300 / ≥60; es ≥2.000 / ≥500 / ≥80; ca ≥600 / ≥150 / ≥30; en ≥2.000 / ≥700 / ≥120 visitas em 30 dias. Os da v1 (pt ≥8.000) eram ~5x altos.
   - Artigos que são a cidade, a região ou uma estação (ex.: "Barcelona", "Principado de Cataluña") são descartados.
 - **Disparo por proximidade.** Raio padrão de 35 m (o dobro para ícones). Fila ordenada por camada e distância, e descarta o que ficou para trás.
-- **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido: pt, es, ca ou en.
+- **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido: pt, es, ca ou en. A voz é escolhida em Ajustes, com amostra; "Automática" prefere as vozes Premium/Aprimoradas do aparelho.
 - **Modo simulação** com roteiros prontos (Lisboa: Praça do Comércio → Sé → Santa Luzia → Castelo; Barcelona: Pl. Catalunya → Catedral → Pl. del Rei → Santa Maria del Mar → Born). Tocar no mapa move o ponto. Serve para testar de casa.
 - **Registro do teste:** botões Gostei / Não curti / Pular / Quero mais deste. Cada evento é salvo com a camada, a fonte, a audiência e a posição. O CSV ou JSON é baixado em "Registro".
   - Colunas da v1 mantidas na mesma ordem: `t, tester, mode, lang, type, key, title, layer, src, views, lat, lon`.
@@ -43,7 +43,7 @@ A localização só funciona em HTTPS. Escolha uma das opções:
 
 ## Roteiro de teste nas duas cidades
 
-> O plano detalhado de 2 semanas, com critérios de decisão, está em `PLANO-TESTE.md`. As decisões e o porquê estão em `DECISOES.md`. O resumo abaixo é o da v1.
+> O plano detalhado de 2 semanas, com critérios de decisão, está em `PLANO-TESTE.md`. As decisões e o porquê estão em `DECISOES.md`; o modo conversa proposto, em `ARQUITETURA.md`; as ideias para depois, em `BACKLOG.md`. O resumo abaixo é o da v1.
 
 **O que estamos testando (ver `ideias/guia-turistico-camadas.md`):**
 - H3: as pessoas querem descer de camada, ou só ouvem os ícones?

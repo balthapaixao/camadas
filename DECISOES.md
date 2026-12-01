@@ -16,7 +16,7 @@ Formato: data · decisão · por quê · como desfazer. Fatos medidos estão mar
 - **[Medido]** Audiência em 30 dias (API da Wikipédia, conferida com a API REST da Wikimedia, diferença < 4%): Castelo de São Jorge (pt) 1.604; Torre de Belém (pt) 2.432; Praça do Comércio (pt) 1.347; Sé de Lisboa (pt) 866; Sagrada Família (es) 13.222; Casa Batlló (es) 4.299; Santa María del Mar (es) 2.327; Catedral (es) 2.165; Palau de la Música (ca) 825; Catedral (ca) 399.
 - Com os limites da v1 (pt ≥ 8.000), nenhum ponto de Lisboa chegava à camada 0. Eram uns 5x altos.
 - **Novos padrões:** pt 1.000/300/60 · es 2.000/500/80 · ca 600/150/30 · en 2.000/700/120.
-- **[Hipótese]** Ainda são chutes informados. A calibração na rua (PLANO-TESTE.md, dias 1 e 8) decide.
+- **[Hipótese]** Ainda são chutes informados. A calibração na rua (PLANO-TESTE.md, seção 3) decide.
 - Limites salvos no celular pela v1 são descartados (`thv` = 2).
 
 ### D4. Filtrar artigos que não são "lugar"
@@ -44,5 +44,23 @@ Formato: data · decisão · por quê · como desfazer. Fatos medidos estão mar
 - **Mudança de significado:** na v1 a coluna `city` só existia no evento `start` e repetia o modo. Agora vem da posição em todos os eventos.
 - `analise/analisa.py` lê CSVs da v1 e da v2.
 
-### D9. O diferencial ainda não está escrito
-- O primeiro prompt pedia para explicar "o que os concorrentes não fazem" e o trecho veio em branco. O plano de teste (PLANO-TESTE.md, seção 1) lista três candidatos e o que cada um exige. **Escolher um antes da primeira sessão com usuário**, porque muda o roteiro e o critério de sucesso.
+### D9. Diferencial: conversa, não aula (definido em 01/12/2026, 18h23)
+- **Decisão (sua):** o guia puxa assunto com um gancho curto e uma pergunta, explica só quando pedem, e o tom é "mais sadio" do que um fluxo de explicações. Reconhecimento por foto conforme a cidade e o lugar, e uma arquitetura de micro-agentes para gastar pouco contexto.
+- **[Fato]** Responder quando o usuário pergunta já é comum: Guidude, Matzu, Dorai, Audiala, Wexplo e Storia anunciam "pergunte qualquer coisa"; Dorai, Lumiro e Citypik (Barcelona e Madri) identificam monumento por foto. Nas páginas lidas, nenhum diz que o guia pergunta ou que fica quieto até ser chamado.
+- **[Hipótese]** O estilo se copia com um prompt; o que sustenta a diferença é a base de fichas verificadas, o ranking de qual história contar e a visão restrita aos pontos próximos.
+- **Consequência no teste:** cada sessão passa a ter uma metade narração e uma metade conversa, com você fazendo o papel do guia por telefone (Mágico de Oz). Sem código novo. Critérios em PLANO-TESTE.md, seção 6a.
+- Arquitetura proposta em ARQUITETURA.md. Nada será construído antes do resultado.
+
+### D10. Troca de voz (v2.1)
+- Seletor de voz por idioma em Ajustes, com amostra. A opção "Automática" prefere vozes Premium/Aprimoradas/Neurais e descarta as de efeito (Bells, Zarvox…).
+- **[Medido]** No Mac (navegador do app Claude), das 180 vozes do sistema sobram: pt Luciana (pt-BR) e Joana (pt-PT); es Mónica e Paulina; ca Montse; en Daniel, Karen, Moira, Rishi, Samantha.
+- A voz em uso vai para os eventos `start` e `settings` (coluna nova `voice`). As colunas da v1 continuam iguais.
+- Voz realmente natural (TTS neural) exige um serviço pago e um servidor: está no BACKLOG.md, item 4.
+
+### D11. Gamificação vai para o backlog, não para o teste
+- Conquistas por lugar visitado: BACKLOG.md, item 6.
+- **Por quê:** agora ela atrapalharia a medição, porque a motivação de ganhar a conquista mascara se a história interessa. E "colecionar lugares" já existe em apps de câmera (Landmark Identifier: AI Scan, TourLingo).
+
+### D12. Script do cache do OSM refeito
+- A primeira versão fazia uma consulta grande por cidade e não terminava com o Overpass dando 502/504 (01/12/2026, 18h19, na sua máquina).
+- Agora usa 9 blocos por cidade, até 8 tentativas por bloco em 4 servidores, com espera crescente, e uma nova execução retoma de onde parou. Foi testado com um servidor falso que falha uma em cada três chamadas.
