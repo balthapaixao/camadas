@@ -13,6 +13,7 @@ AGENTS.md                  rules for every AI agent and human (read this first)
 CLAUDE.md                  imports AGENTS.md for Claude Code
 .gemini/settings.json      makes Gemini CLI read AGENTS.md
 .github/copilot-instructions.md   pointer to AGENTS.md for older Copilot setups
+.github/workflows/handoff-check.yml   read-only PR check (runs scripts/handoff.py check)
 .agents/skills/            canonical agent skills (SKILL.md, open Agent Skills format)
 .claude/skills/            mirror of .agents/skills (generated: scripts/handoff.py sync-skills)
 .github/skills/            mirror of .agents/skills (generated)
@@ -28,7 +29,6 @@ osm/{lis,bcn}.json         static OSM cache for the test areas (generated)
 memoria/{bcn,lis}.md       city curiosity memory (Portuguese content)
 scripts/osm_cache.py       regenerates osm/*.json (run locally; Overpass is flaky)
 scripts/handoff.py         session start/checkpoint/check/sync-skills (stdlib only)
-scripts/ci/handoff-check.yml  read-only PR check; a human moves it to .github/workflows/ to enable it
 analise/analisa.py         analyses exported CSVs against the test criteria
 ```
 
