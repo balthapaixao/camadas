@@ -114,6 +114,8 @@ dialog h3{font:600 18px var(--display);margin:0 0 10px}
     <input id="t2" type="number" min="0" step="10">
     <label for="osm">Incluir placas e memoriais (OSM)</label>
     <input id="osm" type="checkbox">
+    <label for="osmNoText">Narrar marcos do OSM sem texto (só o nome)</label>
+    <input id="osmNoText" type="checkbox">
     <label for="simSpeed">Velocidade da simulação (×)</label>
     <input id="simSpeed" type="number" min="1" max="30" step="1">
   </div>
@@ -176,11 +178,11 @@ const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeo
   "https://overpass.private.coffee/api/interpreter",
 ];
 // Tipos de artigo geolocalizado que não são "lugar" (a cidade inteira, a região, o país)
-const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe)/;
+const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railwaystation)/; // estações de metrô enchiam a fila no Gòtic
 
 // ---------- Estado ----------
 const S = {
-  lang:"pt", radius:35, rate:1.0, osm:true, simSpeed:6,
+  lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6,
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
   pos:null,
@@ -196,12 +198,12 @@ const store = {
 };
 (function load(){
   const saved=store.get("settings",null);
-  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,simSpeed:saved.simSpeed??S.simSpeed});
+  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
     if(saved.layers) S.activeLayers=new Set(saved.layers);}
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
-function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
+function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -395,6 +397,9 @@ function check(){
   const near=[];
   for(const p of S.pois.values()){
     if(S.heard.has(p.key)||!S.activeLayers.has(p.layer)) continue;
+    // Em Barcelona, ~3/4 dos marcos do OSM só têm nome ("Memorial. Memorial sem texto registrado."):
+    // por padrão ficam no mapa mas não disparam, para não contaminar a avaliação da camada 3.
+    if(p.src==="osm"&&!p.has_text&&!S.osmNoText) continue;
     if(S.queue.some(q=>q.key===p.key)||S.current?.key===p.key) continue;
     const r=p.layer===0?S.radius*2:S.radius; // ícones são grandes
     const d=dist(S.pos,[p.lat,p.lon]); if(d<=r) near.push({p,d});
@@ -403,7 +408,7 @@ function check(){
   for(const {p} of near) S.queue.push(p);
   // descarta da fila o que ficou para trás
   S.queue=S.queue.filter(p=>dist(S.pos,[p.lat,p.lon])<=(p.layer===0?S.radius*4:S.radius*2.5));
-  if(!S.current) next();
+  if(!S.current&&Date.now()>=(S.gapUntil||0)) next();
 }
 async function next(){
   const p=S.queue.shift(); if(!p){S.current=null;return}
@@ -423,7 +428,10 @@ async function play(p,trigger,deeper){
   speak(`${p.title}. ${text}`,ok=>{ if(S.current===p){
     // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
     logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:text.length});
-    S.current=null; setTimeout(()=>{next();check()},800)} });
+    // Pausa de 0,8 s entre histórias. Na v1 o check() da posição seguinte podia começar outra
+    // história nesse intervalo e o setTimeout começava mais uma por cima, cortando a primeira
+    // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
+    S.current=null; S.gapUntil=Date.now()+800; setTimeout(()=>{ if(!S.current) next(); check() },800)} });
 }
 function speak(text,onend){
   if(!("speechSynthesis" in window)){onend&&onend();return}
@@ -506,7 +514,7 @@ function start(){
   S.mode=$("city").value;
   // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
   speak(S.lang==="en"?"Let's go.":S.lang==="es"?"Vamos allá.":S.lang==="ca"?"Som-hi.":"Vamos lá.");
-  keepAwake(); logEvent("start",null,{city:S.mode});
+  keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0}); // city vem da posição; o modo está em "mode"
   if(S.mode==="here"){ setStatus("Procurando sua localização…"); startGps() }
   else { setStatus("Simulando a caminhada. Toque no mapa para pular para outro ponto."); startSim(S.mode) }
 }
@@ -532,19 +540,19 @@ function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.va
 
 // Ajustes
 function fillSettings(){
-  $("lang").value=S.lang; $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("simSpeed").value=S.simSpeed;
+  $("lang").value=S.lang; $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
   const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
 }
 $("lang").onchange=()=>{const th=S.thresholds[$("lang").value]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2]};
 $("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
 $("btnCloseSettings").onclick=()=>{
   const langChanged=$("lang").value!==S.lang;
-  S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.simSpeed=+$("simSpeed").value||6;
+  S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
   saveSettings(); $("dlgSettings").close();
   if(langChanged){S.pois.clear(); S.heard.clear(); resetFetchState()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
   if(meCircle) meCircle.setRadius(S.radius);
-  updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/")});
+  updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/"),osm_no_text:S.osmNoText?1:0});
 };
 // Registro
 $("btnLog").onclick=()=>{$("logSummary").textContent=logSummary(); $("tester").value=S.tester; $("dlgLog").showModal()};
