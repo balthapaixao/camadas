@@ -1,5 +1,7 @@
 # UX review — 2026-12-01
 
+> Sections 1–6: review of v2.1 and the v2.2 fixes. Section 7: the v3 redesign done the same night, after Balthazar asked to stop waiting for the test ("desconsidere os prazos").
+
 Review of the field prototype (`index.html` v2.1) and of the UX decisions for the proposed hybrid guide (`docs/ARCHITECTURE.md` Part 2), using the skill `frontend-design` and the Camadas brief in the skill `camadas-ui`. Tags: **[Measured]** observed here · **[Fact]** external with source · **[Hypothesis]** to validate.
 
 ## 1. Method
@@ -53,9 +55,37 @@ Only what protects the field-test measurement or is an accessibility bug. No vis
 | `canvas-design` | No | Static posters/art (5.4 MB with fonts). Could help a recruitment flyer for the test; use it from Claude when needed. |
 | `algorithmic-art`, `paint`, `slack-gif-creator` | No | Not about the app UI. |
 | `web-artifacts-builder` | No | React + build pipeline; conflicts with "single file, no build step". |
-| `taste-skill` (`design-taste-frontend` 2.5.1, praça) | No | No licence file found (cannot redistribute in a public repo); 40 MB / 1,631 files; installs a Stop hook that runs `node gate.mjs` automatically (Node 22+, Chrome); aimed at company and landing sites. Balthazar can keep using it locally. |
-| `webapp-testing` (praça, not in the request) | Not yet — **suggested** | Playwright; could automate the two simulated routes in `prototype-change`. Needs Balthazar's OK. |
+| `taste-skill` (`design-taste-frontend` 2.5.1, praça) | No, **used from Balthazar's machine** in v3 | No licence file found (cannot redistribute in a public repo); 40 MB / 1,631 files; installs a Stop hook that runs `node gate.mjs`. Its rules that fit an app (copy, no violet/lavender, 44 px, contrast) are written into `camadas-ui`; its `copy-lint.mjs` was run on v3. |
+| `webapp-testing` (praça, Apache 2.0) | **Yes** (v3, approved by Balthazar) | Drives `scripts/sim_check.py`, which automates the two simulated routes. |
 
-## 6. Open questions
-- Adopt `webapp-testing` to automate route checks? (balthazar)
-- Is the redesign direction (depth gauge, ramp, one font) worth a 1-day mock after the test, or does the test outcome come first? Default: test outcome first.
+## 6. Open questions (v2.2) — answered
+- `webapp-testing`: adopted.
+- Redesign before or after the test: before (Balthazar, 2026-12-01). See section 7.
+
+## 7. v3 redesign (2026-12-01, night)
+
+Asked by Balthazar: use taste-skill, pastel tones, redesign now, shorter texts for more interactivity.
+
+### Plan (frontend-design plan pass)
+- **Idea:** the layers are strata from sun to water. That one idea carries the look; everything else stays quiet.
+- **Colour:** pastel ordinal ramp sol `#f5d77e`, damasco `#f5b994`, sálvia `#a8d5b5`, água `#9cc3e4`; neutrals mist `#eef3f1`, white, ink `#1f2b2a`. No violet or lavender (taste-skill rule). Ink is the only strong colour, kept for the main action.
+- **Type:** Atkinson Hyperlegible Next only (outdoor legibility; replaces Fraunces + Inter).
+- **Layout:** slim top bar (name, city, Ajustes) + depth control; grey map; player with gauge, title, short text, source sentence, 2 × 2 actions.
+- **Review against the brief:** the first pass kept white text on pastel for the main button; changed to ink text (contrast). "Registro" left the top bar (researcher control) for Ajustes. The four on/off chips became a depth control, because the product question is how deep people go, not which layer they toggle.
+
+### Shorter texts, more turns
+- v2.2 read up to 4 Wikipedia sentences per story. [Measured] The Praça do Comércio text needed 261 px of height in a 123 px text box on a 375 × 812 screen, about twice what fits.
+- v3: **hook** = 2 sentences, at most 260 characters. Wikipedia openings are often one long definition (Praça do Comércio: 300+ characters in sentence 1), so a long first sentence is cut at its last comma and closed with a full stop.
+- **"Conta mais"** (was "Quero mais deste") plays the **next part** only, at most 320 characters, finishing the sentence when it ends within 1.5×. One tap, one short turn; the person decides how deep to go. [Measured] Barcelona, Línea 6: hook 257 characters, parts 309 and 316.
+- The first wiki story of a session ends with "Quer mais? Toque em Conta mais." (logged as `cue=1`) to teach the gesture once.
+- Copy across the UI shortened: status lines are one short sentence; meta strings with "·" became sentences; buttons are verbs.
+
+### Measured after the change
+- `scripts/sim_check.py` (Playwright, mocked Wikipedia): Lisbon and Barcelona, light and dark: every button inside 375 × 812 and ≥ 44 px; CSV v1 header intact; every `narrated`/`deeper` ends in `finished` or `skip`; OSM from cache; no console errors.
+- Real browser (branch preview, live Wikipedia, 375 × 812): font loads; OSM cache 321 ms; Wikipedia 2.1 s; first story Praça do Comércio hook 151 characters + cue; "Conta mais" logs `deeper` with `part`.
+- taste-skill `copy-lint.mjs`: 0 FAIL, 0 WARN (it is English-centred; it still catches caps, exclamation marks and residue).
+
+### Known limits
+- Hooks are still the first sentences of Wikipedia, which are definitions, not hooks. Real hooks need the offline Writer + Verifier (`docs/ARCHITECTURE.md`, build order 2).
+- Metro lines still pass the non-place filter in Barcelona ("Línea 6"); see D4.
+- v3 numbers are not comparable with v2 CSVs (`docs/EVENT-LOG.md`, Comparing versions).

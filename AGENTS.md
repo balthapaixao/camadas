@@ -58,13 +58,14 @@ Use the skill `session-checkpoint`. In short:
 | `docs/DECISIONS.md` | Append-only decisions log (D1, D2, …) |
 | `docs/ARCHITECTURE.md` | Repo layout, prototype, proposed product |
 | `docs/BACKLOG.md` | Prioritised ideas |
-| `docs/UX-REVIEW.md` | UX findings, what changed in v2.2, verdicts on product UX decisions |
+| `docs/UX-REVIEW.md` | UX findings, the v2.2 fixes and the v3 redesign, verdicts on product UX decisions |
 | `docs/EVENT-LOG.md` | CSV contract of the prototype |
 | `docs/field-test-plan.pt.md` | 2-week field test, criteria to continue / pivot / archive |
 | `index.html` | The prototype (no build step) |
 | `memoria/` | City curiosity memory (sourced, reviewed by a human) |
 | `osm/` | Static OSM cache — regenerate only with `scripts/osm_cache.py` |
 | `scripts/handoff.py` | `start` · `checkpoint` · `check` · `sync-skills` |
+| `scripts/sim_check.py` | Automated check of both simulated routes (Playwright) |
 | `.agents/skills/` | Canonical skills (mirrored to `.claude/skills/`, `.github/skills/`) |
 
 ## 8. Commands
@@ -76,9 +77,10 @@ python3 scripts/handoff.py check          # must pass before a PR
 python3 scripts/handoff.py sync-skills    # after editing anything in .agents/skills/
 python3 scripts/osm_cache.py              # regenerate OSM cache (needs internet; Overpass is flaky)
 python3 analise/analisa.py dados/*.csv    # analyse field-test logs
+python3 scripts/sim_check.py --shots shots # both simulated routes in headless Chrome (needs playwright)
 ```
 
-There is no build and no test suite for the prototype; verification = open `index.html` over HTTPS (GitHub Pages or any static host) and run both simulated routes (see skill `prototype-change`).
+There is no build. Verification = `python3 scripts/sim_check.py` (both simulated routes, light and dark, Wikipedia mocked) plus a look on a real phone over HTTPS (see skill `prototype-change`).
 
 ## 9. Skills
 
@@ -92,3 +94,4 @@ Skills are folders with a `SKILL.md` (open Agent Skills format). Canonical copie
 | `city-memory` | Adding, reviewing or verifying items in `memoria/` |
 | `camadas-ui` | Any visual or interaction change to the app (brief, tokens, walking checklist); use with `frontend-design` |
 | `frontend-design` | Generic design process (Anthropic, Apache 2.0, vendored unchanged) |
+| `webapp-testing` | Playwright browser checks (Apache 2.0, vendored unchanged); used by `scripts/sim_check.py` |

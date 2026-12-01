@@ -2,7 +2,7 @@
 
 > **For contributors and AI agents (English):** start with [`AGENTS.md`](AGENTS.md), then [`handoff/STATUS.md`](handoff/STATUS.md). Shared docs live in [`docs/`](docs/) (decisions, architecture, backlog, event-log schema). Run `python3 scripts/handoff.py start` at the beginning of a session and `python3 scripts/handoff.py check` before opening a PR. This README below is the Portuguese field guide for the prototype.
 
-Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas, que você liga e desliga.
+Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas; você escolhe até onde descer.
 
 ## O que ele faz
 
@@ -12,9 +12,10 @@ Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, b
   - Os limites (em Ajustes) são **hipóteses para calibrar na rua**. Padrão (v2, medido com a API real em 01/12/2026): pt ≥1.000 / ≥300 / ≥60; es ≥2.000 / ≥500 / ≥80; ca ≥600 / ≥150 / ≥30; en ≥2.000 / ≥700 / ≥120 visitas em 30 dias. Os da v1 (pt ≥8.000) eram ~5x altos.
   - Artigos que são a cidade, a região ou uma estação (ex.: "Barcelona", "Principado de Cataluña") são descartados.
 - **Disparo por proximidade.** Raio padrão de 35 m (o dobro para ícones). Fila ordenada por camada e distância, e descarta o que ficou para trás.
+- **Histórias curtas** (v3): cada ponto começa com um gancho de 2 frases. "Conta mais" toca o próximo trecho curto, quantas vezes a pessoa quiser.
 - **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido: pt, es, ca ou en. A voz é escolhida em Ajustes, com amostra; "Automática" prefere as vozes Premium/Aprimoradas do aparelho.
 - **Modo simulação** com roteiros prontos (Lisboa: Praça do Comércio → Sé → Santa Luzia → Castelo; Barcelona: Pl. Catalunya → Catedral → Pl. del Rei → Santa Maria del Mar → Born). Tocar no mapa move o ponto. Serve para testar de casa.
-- **Registro do teste:** botões Gostei / Não curti / Pular / Quero mais deste. Cada evento é salvo com a camada, a fonte, a audiência e a posição. O CSV ou JSON é baixado em "Registro".
+- **Registro do teste:** botões Conta mais / Pular / Gostei / Não curti. Cada evento é salvo com a camada, a fonte, a audiência e a posição. O CSV ou JSON é baixado em Ajustes › Registro do teste.
   - Colunas da v1 mantidas na mesma ordem: `t, tester, mode, lang, type, key, title, layer, src, views, lat, lon`.
   - Novas na v2: `app` (versão), `session`, `city` (lis/bcn/outra, pela posição), `has_text`, `dist_m`; no evento `fetch`: `fetch_src, fetch_ms, fetch_new, fetch_l0..l3, coverage_m, fetch_err`; no evento `finished` (ouviu até o fim): `ok, listen_s, chars`; no `start`: `thresholds, radius, osm_no_text`.
   - Tipos de evento: `start, stop, fetch, narrated, finished, like, dislike, skip, deeper, layer_toggle, settings, teleport`.
@@ -60,7 +61,7 @@ A localização só funciona em HTTPS. Escolha uma das opções:
 **Sessões com usuários (5 em cada cidade):**
 - Perfil: metade turistas de verdade (hostel, free walking tour, Couchsurfing), metade moradores.
 - 45 minutos de caminhada livre, com todas as camadas ligadas. Você vai junto, mas não interfere.
-- Antes, digite o código do participante em Registro. Depois, baixe o CSV.
+- Antes, digite o código do participante em Ajustes › Registro do teste. Depois, baixe o CSV.
 - Entrevista de 5 minutos:
   1. Qual história você lembra?
   2. Teve algum momento em que você quis desligar?
@@ -69,7 +70,7 @@ A localização só funciona em HTTPS. Escolha uma das opções:
 
 **Métricas para comparar (a partir do CSV):**
 - **Taxa de "Pular" e de "Gostei" por camada.** Se a camada 3 tiver "Gostei" igual ou maior que a camada 0, a tese das camadas se sustenta.
-- **"Quero mais deste" por camada:** sinal de profundidade desejada.
+- **"Conta mais" por camada:** sinal de profundidade desejada.
 - **Quantas camadas cada pessoa desligou, e quais.**
 - **Pontos por km em cada camada e cidade:** mostra a densidade de conteúdo.
 

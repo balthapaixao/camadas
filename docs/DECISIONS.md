@@ -104,3 +104,24 @@ Balthazar's answers:
 - v2.2 pins the reaction buttons (2 × 2, 44 px), scrolls only the story text, and picks badge text colour by contrast. CSV, event types and labels unchanged. Both cities run v2.2.
 - Visual redesign (depth gauge, ordinal colour ramp, one legible font) is a proposal in `camadas-ui`, not a decision; it waits for the test result. UX re-evaluation of the hybrid guide: `docs/UX-REVIEW.md` §4.
 - Undo: revert the v2.2 commit; `APP_VERSION` tells the CSVs apart.
+
+## 2026-12-01 (late night) — Redesign v3 and short turns (Balthazar + Claude)
+
+### D19. Design and test skills: taste-skill used locally, webapp-testing vendored, routes checked by script
+- Decision (Balthazar): taste-skill must be used; add webapp-testing.
+- taste-skill stays out of the repo (no licence file, 40 MB, auto-running hook). It was run from Balthazar's machine, and its rules that apply to an app (copy, no violet/lavender, tap size, contrast) are written into skill `camadas-ui`, so the partner's tools follow them too.
+- `webapp-testing` (Apache 2.0) vendored unchanged. `scripts/sim_check.py` uses Playwright to walk both simulated routes in light and dark (Wikipedia mocked by default, `--live` for the real API) and fails on: buttons off-screen or < 44 px, CSV header change, a story that neither finishes nor is skipped, OSM not from cache, console errors.
+- Undo: delete `.agents/skills/webapp-testing` and `scripts/sim_check.py`, run `sync-skills`.
+
+### D20. v3: redesign now, short hooks, "Conta mais" by parts. Supersedes D18 on timing
+- Decision (Balthazar, 19:29): ignore the calendar, advance as much as possible, pastel tones, shorter texts to increase interactivity. D18 had kept the redesign for after the test; it is done now, so both cities will test v3.
+- Design per `camadas-ui`: pastel strata ramp (sun → water), grey map, one typeface (Atkinson Hyperlegible Next), ink actions, depth control in place of the four chips, gauge in the player, Registro moved into Ajustes.
+- Narration: hook = 2 sentences, ≤ 260 characters (long first sentence cut at a comma). "Conta mais" (was "Quero mais deste") plays the next part, ≤ 320 characters, and can be tapped again. First wiki story ends with a spoken cue once per session.
+- **[Hypothesis]** Short hooks + "Conta mais" make `deeper` a much stronger depth signal than v2's reactions; the field test checks it (field-test plan §5).
+- CSV: v1 columns unchanged; new appended fields `cue` (narrated) and `part` (deeper); `chars` now counts what was spoken in that turn. v3 metrics are not comparable with v2 (`docs/EVENT-LOG.md`).
+- Undo: revert to tag/commit `8e0cd13` (v2.2).
+
+### D21. Layers become a depth ("até onde descer")
+- The four on/off chips allowed sets with gaps ({1,3}); the product question is how deep people go. The control now sets layers 0..N; tapping the deepest active layer goes up one. A saved v2 set with gaps loads as 0..max.
+- Still logged as one `layer_toggle` per changed layer, so the field-test metric (last depth per person) is read the same way.
+- Undo: restore `updateChips()` from v2.2.
