@@ -1,5 +1,7 @@
 # Plano de teste de campo: 2 semanas, Barcelona e Lisboa
 
+> **English summary:** two-week field test (2026-12-02 → 12-13) with 5 participants per city (Barcelona, then Lisbon). Each session = 20 min of app narration + 20 min of Balthazar acting as a conversational guide by phone (Wizard of Oz), then a short interview. Pass/fail criteria are fixed in §6 (6a: is conversation the differentiator? 6b: do deep layers interest people?). This file stays in Portuguese because it is read live during sessions.
+
 Período: quarta 2/12 a domingo 13/12/2026. Decisão: segunda 14/12.
 Versão do app: v2.1 (`balthapaixao.github.io/camadas`). Registro e análise: `analise/analisa.py`.
 
@@ -9,7 +11,7 @@ Versão do app: v2.1 (`balthapaixao.github.io/camadas`). Registro e análise: `a
 
 ## 1. O que o teste precisa provar
 
-**Diferencial definido em 01/12/2026:** o Camadas **conversa** em vez de dar aula. O guia puxa assunto com um gancho curto e uma pergunta, explica só quando a pessoa pede e afirma só o que está numa ficha com fonte. Detalhes em ARQUITETURA.md.
+**Diferencial definido em 01/12/2026:** o Camadas **conversa** em vez de dar aula. O guia puxa assunto com um gancho curto e uma pergunta, explica só quando a pessoa pede e afirma só o que está numa ficha com fonte. Detalhes em docs/ARCHITECTURE.md.
 
 **[Fato]** Conversar, no sentido de "pergunte e o guia responde", já existe em vários apps (Guidude, Matzu, Dorai, Audiala, Wexplo, Storia), e identificar monumento pela foto também (Citypik, Dorai, Lumiro). Nas páginas desses apps, nenhum diz que o guia **pergunta** ou que fica quieto até ser chamado. Esse é o espaço. Ele se copia fácil, então o teste precisa mostrar que vale e a vantagem tem de vir dos dados.
 
@@ -37,7 +39,7 @@ O que **este teste não responde:** se um LLM conversa tão bem quanto você (a 
 | Qui 10 | casa | Confirmar os participantes de Lisboa. Conferir `osm/lis.json`. **Folha de curiosidades de Lisboa** (azulejos, terremoto de 1755 e a Baixa pombalina, calçada portuguesa, Alfama que sobreviveu ao terremoto…), com fonte. | 2h |
 | **Sex 11** | Lisboa | **Calibração** de Lisboa (pt e en). `git tag teste-lis`. | 3h |
 | **Sáb 12 · Dom 13** | Lisboa | **5 sessões.** | 1h15 por sessão |
-| **Seg 14**, noite | casa | Análise conjunta e decisão (seção 6). Registrar no DECISOES.md. | 2h |
+| **Seg 14**, noite | casa | Análise conjunta e decisão (seção 6). Registrar em docs/DECISIONS.md. | 2h |
 
 ---
 
@@ -134,7 +136,7 @@ Da entrevista: metade preferida; histórias lembradas por metade e por camada; "
 
 ### 6a. A conversa é o diferencial?
 
-**SEGUIR com a conversa** (próxima fase: fichas offline + protótipo com LLM, ARQUITETURA.md) se **todos**:
+**SEGUIR com a conversa** (próxima fase: fichas offline + protótipo com LLM, docs/ARCHITECTURE.md) se **todos**:
 - ≥ 7 de 10 preferem a metade conversa;
 - taxa de resposta às perguntas ≥ 50% (mediana por pessoa);
 - no máximo 2 de 10 dizem que as perguntas incomodaram;

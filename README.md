@@ -1,5 +1,7 @@
 # Camadas: protótipo de campo (Lisboa e Barcelona)
 
+> **For contributors and AI agents (English):** start with [`AGENTS.md`](AGENTS.md), then [`handoff/STATUS.md`](handoff/STATUS.md). Shared docs live in [`docs/`](docs/) (decisions, architecture, backlog, event-log schema). Run `python3 scripts/handoff.py start` at the beginning of a session and `python3 scripts/handoff.py check` before opening a PR. This README below is the Portuguese field guide for the prototype.
+
 Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas, que você liga e desliga.
 
 ## O que ele faz
@@ -43,7 +45,7 @@ A localização só funciona em HTTPS. Escolha uma das opções:
 
 ## Roteiro de teste nas duas cidades
 
-> O plano detalhado de 2 semanas, com critérios de decisão, está em `PLANO-TESTE.md`. As decisões e o porquê estão em `DECISOES.md`; o modo conversa proposto, em `ARQUITETURA.md`; as ideias para depois, em `BACKLOG.md`. O resumo abaixo é o da v1.
+> O plano detalhado de 2 semanas, com critérios de decisão, está em `docs/field-test-plan.pt.md`. As decisões e o porquê estão em `docs/DECISIONS.md`; o modo conversa proposto, em `docs/ARCHITECTURE.md`; as ideias para depois, em `docs/BACKLOG.md` (esses três em inglês). O resumo abaixo é o da v1.
 
 **O que estamos testando (ver `ideias/guia-turistico-camadas.md`):**
 - H3: as pessoas querem descer de camada, ou só ouvem os ícones?
