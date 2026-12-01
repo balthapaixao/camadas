@@ -1,0 +1,1 @@
+Read and follow `AGENTS.md` at the repository root before doing anything. Start with `handoff/STATUS.md` and the two latest files in `handoff/checkpoints/`. Skills are in `.github/skills/` (mirror of `.agents/skills/`).

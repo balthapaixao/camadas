@@ -1,4 +1,4 @@
-"""Analisa os CSVs exportados pelo Camadas e aplica os critérios do PLANO-TESTE.md.
+"""Analisa os CSVs exportados pelo Camadas e aplica os critérios de docs/field-test-plan.pt.md.
 
 Uso:
     python analise/analisa.py dados/*.csv
@@ -121,7 +121,7 @@ def summarize(stats, toggles_off):
 
 def criteria(report):
     """Critérios quantitativos do PLANO-TESTE.md. Os de entrevista entram à mão."""
-    print("\n=== Critérios do log (os da entrevista são preenchidos à mão no PLANO-TESTE.md) ===")
+    print("\n=== Critérios do log (os da entrevista são preenchidos à mão em docs/field-test-plan.pt.md) ===")
     for c, rep in report.items():
         deep = [rep.get(2), rep.get(3)]
         top = [rep.get(0), rep.get(1)]
