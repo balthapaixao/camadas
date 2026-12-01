@@ -1,0 +1,393 @@
+{
+ "batch": "bcn-031",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q21603818": {
+   "title": {
+    "en": "Carrer d'en Rauric",
+    "pt": "Carrer d'en Rauric",
+    "es": "Calle d'en Rauric"
+   },
+   "en": {
+    "hook": "Tradition ties this Gothic-named street to Can Xarrupa and a plague vinegar. What deal freed the four thieves?",
+    "more": "Facing the gallows, they traded the secret that let them rob plague houses without catching the disease; the court freed them after they told the tavern-keeper."
+   },
+   "pt": {
+    "hook": "A tradição liga esta rua de nome gótico a Can Xarrupa e a um vinagre contra a peste. Que acordo libertou os quatro ladrões?",
+    "more": "Diante da forca, trocaram o segredo que lhes permitia roubar casas da peste sem adoecer; o tribunal os libertou depois de revelarem o segredo ao taberneiro."
+   },
+   "es": {
+    "hook": "La tradición une esta calle de nombre gótico a Can Xarrupa y a un vinagre contra la peste. ¿Qué trato liberó a los cuatro ladrones?",
+    "more": "Ante la horca, canjearon el secreto que les permitía robar casas de peste sin contagiarse; el tribunal los liberó tras revelarlo al tabernero."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_d%27en_Rauric"
+   ],
+   "confidence": "medium (single Catalan source; legend narrated as tradition)"
+  },
+  "Q83779040": {
+   "skip": "disappeared business: LGBT bookshop Cómplices closed 31 Dec 2022"
+  },
+  "Q118514208": {
+   "title": {
+    "en": "Casa-fàbrica Castanyer-Comas",
+    "pt": "Casa-fàbrica Castanyer-Comas",
+    "es": "Casa-fábrica Castanyer-Comas"
+   },
+   "en": {
+    "hook": "Tantarantana 4 joins two older houses into one listed casa-fàbrica. What did Josep Puiguriguer set up around 1770?",
+    "more": "An indianes printworks, after he took the neighbouring Alegret house in emphyteusis. The site unites the Clarina-Colomer and Alegret properties."
+   },
+   "pt": {
+    "hook": "Tantarantana 4 une duas casas antigas numa casa-fábrica catalogada. O que Josep Puiguriguer instalou por volta de 1770?",
+    "more": "Uma fábrica de indianas, depois de tomar em enfiteuse a casa vizinha dos Alegret. O solar une as propriedades Clarina-Colomer e Alegret."
+   },
+   "es": {
+    "hook": "Tantarantana 4 une dos casas antiguas en una casa-fábrica catalogada. ¿Qué instaló Josep Puiguriguer hacia 1770?",
+    "more": "Una fábrica de indianas, tras tomar en enfiteusis la casa vecina de los Alegret. El solar une las propiedades Clarina-Colomer y Alegret."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Castanyer-Comas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8242920": {
+   "skip": "whole former neighbourhood (Bòria) around the Roman road, not a single stop"
+  },
+  "Q119009321": {
+   "skip": "disappeared: Casa Bonaventura Sanç on Rambla/Cardenal Casañas no longer stands"
+  },
+  "Q24343802": {
+   "title": {
+    "en": "Casa Beethoven",
+    "pt": "Casa Beethoven",
+    "es": "Casa Beethoven"
+   },
+   "en": {
+    "hook": "Rambla 97, beside Virreina, still sells scores and instruments. Who founded it in 1880 as Casa Guàrdia?",
+    "more": "Publisher Rafael Guàrdia i Granell. In 1916 Lluís Gonzaga Jordà renamed it Casa Beethoven; Jaume Doncos has owned it since 1979."
+   },
+   "pt": {
+    "hook": "Rambla 97, ao lado da Virreina, ainda vende partituras e instrumentos. Quem a fundou em 1880 como Casa Guàrdia?",
+    "more": "O editor Rafael Guàrdia i Granell. Em 1916 Lluís Gonzaga Jordà a rebatizou Casa Beethoven; Jaume Doncos é o dono desde 1979."
+   },
+   "es": {
+    "hook": "Rambla 97, junto a Virreina, aún vende partituras e instrumentos. ¿Quién la fundó en 1880 como Casa Guàrdia?",
+    "more": "El editor Rafael Guàrdia i Granell. En 1916 Lluís Gonzaga Jordà la rebautizó Casa Beethoven; Jaume Doncos es el dueño desde 1979."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Beethoven"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living shop: confirm still open at Rambla 97 before use"
+  },
+  "Q117744185": {
+   "title": {
+    "en": "Safaretjos de Pau Giralt",
+    "pt": "Safaretjos de Pau Giralt",
+    "es": "Lavaderos de Pau Giralt"
+   },
+   "en": {
+    "hook": "Silk dyer Pau Giralt rebuilt wash houses on Riudarenes after buying a ruined house in 1832. Who redesigned them after the 1842 bombs?",
+    "more": "Architect Francesc Daniel Molina, with a rebuild permit in March 1843. Giralt fed the laundry with water from the Montcada mine via Sant Just."
+   },
+   "pt": {
+    "hook": "O tintureiro de sedas Pau Giralt reconstruiu lavanderias em Riudarenes após comprar uma casa em ruínas em 1832. Quem as redesenhou após as bombas de 1842?",
+    "more": "O arquiteto Francesc Daniel Molina, com licença em março de 1843. Giralt abastecia os tanques com água da mina de Montcada via Sant Just."
+   },
+   "es": {
+    "hook": "El tintorero de sedas Pau Giralt reconstruyó lavaderos en Riudarenes tras comprar una casa en ruinas en 1832. ¿Quién los rediseñó tras las bombas de 1842?",
+    "more": "El arquitecto Francesc Daniel Molina, con permiso en marzo de 1843. Giralt alimentaba los lavaderos con agua de la mina de Montcada vía Sant Just."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Safaretjos_de_Pau_Giralt"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q327940": {
+   "title": {
+    "en": "Palau de la Música Catalana",
+    "pt": "Palau de la Música Catalana",
+    "es": "Palacio de la Música Catalana"
+   },
+   "en": {
+    "hook": "Domènech i Montaner's modernista concert hall for Orfeó Català opened in 1908. When did UNESCO list it?",
+    "more": "In 1997, with Hospital de Sant Pau. First stone 23 April 1905; inauguration 9 February 1908; City award for best building of the year."
+   },
+   "pt": {
+    "hook": "A sala modernista de Domènech i Montaner para o Orfeó Català abriu em 1908. Quando a UNESCO a listou?",
+    "more": "Em 1997, com o Hospital de Sant Pau. Primeira pedra em 23 de abril de 1905; inauguração em 9 de fevereiro de 1908; prêmio da Câmara ao melhor edifício do ano."
+   },
+   "es": {
+    "hook": "La sala modernista de Domènech i Montaner para el Orfeó Català abrió en 1908. ¿Cuándo la listó la UNESCO?",
+    "more": "En 1997, con el Hospital de Sant Pau. Primera piedra el 23 de abril de 1905; inauguración el 9 de febrero de 1908; premio del Ayuntamiento al mejor edificio del año."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+    "https://es.wikipedia.org/wiki/Palacio_de_la_M%C3%BAsica_Catalana",
+    "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q81100867": {
+   "title": {
+    "en": "Casa Miquel Clavé",
+    "pt": "Casa Miquel Clavé",
+    "es": "Casa Miquel Clavé"
+   },
+   "en": {
+    "hook": "Avinyó 20, a local interest house, has held a Sagrada Família d'Urgell school since the early 1900s. Who built the merchant's deposit here?",
+    "more": "Miquel Clavé i Espanya, Ecuador's consul and silk partner in Dotres, Clavé i Fabra, after buying the strip and no. 20; Josep Buxareu designed it."
+   },
+   "pt": {
+    "hook": "Avinyó 20, bem de interesse local, abriga uma escola da Sagrada Família d'Urgell desde o início do século XX. Quem fez o depósito do comerciante aqui?",
+    "more": "Miquel Clavé i Espanya, cônsul do Equador e sócio de sedas em Dotres, Clavé i Fabra, após comprar a faixa e o nº 20; Josep Buxareu projetou."
+   },
+   "es": {
+    "hook": "Avinyó 20, bien de interés local, alberga un colegio de la Sagrada Família d'Urgell desde principios del siglo XX. ¿Quién hizo aquí el depósito del comerciante?",
+    "more": "Miquel Clavé i Espanya, cónsul de Ecuador y socio de sedas en Dotres, Clavé i Fabra, tras comprar la franja y el nº 20; Josep Buxareu lo diseñó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Clav%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "school occupancy may change: confirm Sagrada Família d'Urgell still here before use"
+  },
+  "Q17197331": {
+   "skip": "disappeared convent: Santa Clara razed after 1714 for the Ciutadella"
+  },
+  "Q11930972": {
+   "title": {
+    "en": "La cançó popular",
+    "pt": "La cançó popular",
+    "es": "La canción popular"
+   },
+   "en": {
+    "hook": "A 5 m high relief wraps the Palau de la Música corner like a ship's prow. Who sculpted this 1909 allegory of Catalan song?",
+    "more": "Miquel Blay. A maiden for song stands with people of all ages under Saint George; presented 8 December 1909."
+   },
+   "pt": {
+    "hook": "Um alto-relevo de 5 m envolve o canto do Palau de la Música como a proa de um navio. Quem esculpiu esta alegoria de 1909 da canção catalã?",
+    "more": "Miquel Blay. Uma donzela pela canção está com gente de todas as idades sob São Jorge; apresentado em 8 de dezembro de 1909."
+   },
+   "es": {
+    "hook": "Un altorrelieve de 5 m envuelve la esquina del Palau de la Música como la proa de un barco. ¿Quién esculpió esta alegoría de 1909 de la canción catalana?",
+    "more": "Miquel Blay. Una doncella por la canción está con gente de todas las edades bajo San Jorge; presentado el 8 de diciembre de 1909."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_can%C3%A7%C3%B3_popular"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q97621651": {
+   "title": {
+    "en": "Casa Sant Pere Més Baix 29",
+    "pt": "Casa Sant Pere Més Baix 29",
+    "es": "Casa Sant Pere Més Baix 29"
+   },
+   "en": {
+    "hook": "This local-interest house on Sant Pere Més Baix once belonged to a linen weaver. Who bought it in 1833?",
+    "more": "Lawyer Joaquim Jaumar i de la Carrera, later a Supreme Court chamber president and friend of General Prim. He left it to nephews in 1882."
+   },
+   "pt": {
+    "hook": "Esta casa de interesse local em Sant Pere Més Baix pertenceu a um tecelão de linho. Quem a comprou em 1833?",
+    "more": "O advogado Joaquim Jaumar i de la Carrera, depois presidente de sala do Supremo e amigo do general Prim. Em 1882 a deixou aos sobrinhos."
+   },
+   "es": {
+    "hook": "Esta casa de interés local en Sant Pere Més Baix perteneció a un tejedor de lino. ¿Quién la compró en 1833?",
+    "more": "El abogado Joaquim Jaumar i de la Carrera, luego presidente de sala del Supremo y amigo del general Prim. En 1882 la dejó a sus sobrinos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_carrer_de_Sant_Pere_M%C3%A9s_Baix%2C_29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q119441046": {
+   "title": {
+    "en": "Casa-fàbrica Vermell-Martí",
+    "pt": "Casa-fàbrica Vermell-Martí",
+    "es": "Casa-fábrica Vermell-Martí"
+   },
+   "en": {
+    "hook": "Jonqueres 10 began as an indianes works on land leased from Sant Francesc de Paula monks. Who were the 1779 partners?",
+    "more": "Cloth shopkeeper Josep Miquel, silk merchant Tomàs Llimona and printer Pere Vermell, obliged to invest at least 3,000 Barcelona pounds."
+   },
+   "pt": {
+    "hook": "Jonqueres 10 começou como fábrica de indianas em terra arrendada dos monges de Sant Francesc de Paula. Quem eram os sócios de 1779?",
+    "more": "O tecidos Josep Miquel, o mercador de sedas Tomàs Llimona e o estampador Pere Vermell, obrigados a investir ao menos 3.000 libras barcelonesas."
+   },
+   "es": {
+    "hook": "Jonqueres 10 empezó como fábrica de indianas en tierra arrendada a los monjes de Sant Francesc de Paula. ¿Quiénes eran los socios de 1779?",
+    "more": "El tendero de telas Josep Miquel, el mercader de sedas Tomàs Llimona y el estampador Pere Vermell, obligados a invertir al menos 3.000 libras barcelonesas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vermell-Mart%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166671": {
+   "title": {
+    "en": "Habitatge Carders 29",
+    "pt": "Habitação Carders 29",
+    "es": "Vivienda Carders 29"
+   },
+   "en": {
+    "hook": "Carders 29 shows ochre sgraffiti on a bluish ground and stone shop portals. Who asked to rebuild it in 1789?",
+    "more": "Nail-maker Antoni Roca i Garrud, with three openings per floor. Later a left bay was added; 19th-century balconies use Montjuïc stone slabs."
+   },
+   "pt": {
+    "hook": "Carders 29 mostra esgrafitos ocre sobre fundo azulado e portais de loja em pedra. Quem pediu para reconstruí-la em 1789?",
+    "more": "O fabricante de pregos Antoni Roca i Garrud, com três vãos por andar. Depois acrescentaram um eixo à esquerda; os balcões do século XIX usam lajes de Montjuïc."
+   },
+   "es": {
+    "hook": "Carders 29 muestra esgrafiados ocre sobre fondo azulado y portales de tienda en piedra. ¿Quién pidió reedificarla en 1789?",
+    "more": "El clavetero Antoni Roca i Garrud, con tres huecos por planta. Luego se añadió un eje a la izquierda; los balcones del XIX usan losas de Montjuïc."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Carders%2C_29_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21684201": {
+   "title": {
+    "en": "Carrer de la Lleona",
+    "pt": "Carrer de la Lleona",
+    "es": "Calle de la Lleona"
+   },
+   "en": {
+    "hook": "One story says this lane is named for the keeper of the lions in the old Hort de la Reina zoo. What else might have named it?",
+    "more": "Other voices cite a palace lioness moved here when tigers arrived, or a brothel-turned-inn called La Lleona. A 2007 dig found Roman wall fabric nearby."
+   },
+   "pt": {
+    "hook": "Uma história diz que este beco leva o nome do guardião dos leões do antigo zoológico do Hort de la Reina. O que mais pode ter nomeado a rua?",
+    "more": "Outras vozes citam uma leoa do palácio trazida para cá quando chegaram tigres, ou um bordel virado pousada chamado La Lleona. Escavação de 2007 achou muro romano perto."
+   },
+   "es": {
+    "hook": "Una historia dice que este callejón toma el nombre del cuidador de los leones del antiguo zoo del Hort de la Reina. ¿Qué más pudo nombrarlo?",
+    "more": "Otras voces citan una leona del palacio traída aquí al llegar tigres, o un burdel hecho fonda llamado La Lleona. Una excavación de 2007 halló lienzo romano cerca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_la_Lleona"
+   ],
+   "confidence": "medium (single Catalan source; etymologies as competing traditions)"
+  },
+  "Q47171079": {
+   "title": {
+    "en": "Cases Pascual i Pons",
+    "pt": "Cases Pascual i Pons",
+    "es": "Casas Pascual i Pons"
+   },
+   "en": {
+    "hook": "Passeig de Gràcia 2–4 is a twin pair by Enric Sagnier for siblings Alexandre and Isidra Pons. When were they built?",
+    "more": "Between 1890 and 1891. Long seat of Catalana Occident, still the owner; major façade work in 1984 and again finished in 2023."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia 2–4 é um par gêmeo de Enric Sagnier para os irmãos Alexandre e Isidra Pons. Quando foram construídas?",
+    "more": "Entre 1890 e 1891. Longa sede da Catalana Occident, ainda proprietária; grande obra de fachada em 1984 e outra concluída em 2023."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia 2–4 es un par gemelo de Enric Sagnier para los hermanos Alexandre e Isidra Pons. ¿Cuándo se construyeron?",
+    "more": "Entre 1890 y 1891. Larga sede de Catalana Occident, aún propietaria; gran obra de fachada en 1984 y otra terminada en 2023."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Pascual_i_Pons"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "insurance HQ and ground-floor uses change: verify current tenants before use"
+  },
+  "Q19256289": {
+   "title": {
+    "en": "Casa Vilà",
+    "pt": "Casa Vilà",
+    "es": "Casa Vilà"
+   },
+   "en": {
+    "hook": "Girona 46 is a stone Eixample house with a sinuous central pediment. Who designed it for Ramon Vilà i Costa?",
+    "more": "Architect Joan Maymó i Cabanellas: project 1913, finished 1916. Ground floor opens in three segmental portals; a continuous balcony with central tribune marks the main floor."
+   },
+   "pt": {
+    "hook": "Girona 46 é uma casa de pedra do Eixample com frontão central sinuoso. Quem a projetou para Ramon Vilà i Costa?",
+    "more": "O arquiteto Joan Maymó i Cabanellas: projeto em 1913, acabada em 1916. O rés-do-chão abre em três portais rebaixados; um balcão contínuo com tribuna central marca o principal."
+   },
+   "es": {
+    "hook": "Girona 46 es una casa de piedra del Eixample con frontón central sinuoso. ¿Quién la diseñó para Ramon Vilà i Costa?",
+    "more": "El arquitecto Joan Maymó i Cabanellas: proyecto en 1913, acabada en 1916. La planta baja abre en tres portales rebajados; un balcón corrido con tribuna central marca el principal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Vil%C3%A0_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47171099": {
+   "title": {
+    "en": "Església del Sagrat Cor de Jesús",
+    "pt": "Igreja do Sagrat Cor de Jesús",
+    "es": "Iglesia del Sagrado Corazón de Jesús"
+   },
+   "en": {
+    "hook": "This Casp church sits in the Col·legi Casp-Sagrat Cor complex. Who finished the dome in 1889?",
+    "more": "Joan Martorell and Camil Oliveras began works in late 1883; after both died, Enric Sagnier took over the finishing in 1906. Style mixes neo-Byzantine and neo-Romanesque."
+   },
+   "pt": {
+    "hook": "Esta igreja de Casp fica no complexo do Col·legi Casp-Sagrat Cor. Quem terminou a cúpula em 1889?",
+    "more": "Joan Martorell e Camil Oliveras iniciaram as obras no fim de 1883; após a morte de ambos, Enric Sagnier assumiu os acabamentos em 1906. Estilo entre neobizantino e neorromânico."
+   },
+   "es": {
+    "hook": "Esta iglesia de Casp está en el conjunto del Col·legi Casp-Sagrat Cor. ¿Quién terminó la cúpula en 1889?",
+    "more": "Joan Martorell y Camil Oliveras iniciaron las obras a fines de 1883; tras morir ambos, Enric Sagnier asumió los acabados en 1906. Estilo entre neobizantino y neorrománico."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_del_Sagrat_Cor_de_Jes%C3%BAs_%28Eixample%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19256315": {
+   "title": {
+    "en": "Cases Cabot",
+    "pt": "Cases Cabot",
+    "es": "Casas Cabot"
+   },
+   "en": {
+    "hook": "Roger de Llúria 8–14 is a pair of «siamese» houses by Vilaseca on different plots. What covers the wider façade at 12–14?",
+    "more": "A sgraffito of white flowers on a reddish ground, cut by flower-decorated balconies and broad tribunes near the party walls."
+   },
+   "pt": {
+    "hook": "Roger de Llúria 8–14 é um par de casas «siamesas» de Vilaseca em solares diferentes. O que cobre a fachada mais larga no 12–14?",
+    "more": "Um esgrafito de flores brancas sobre fundo avermelhado, cortado por balcões florais e tribunas largas junto às empenas."
+   },
+   "es": {
+    "hook": "Roger de Llúria 8–14 es un par de casas «siamesas» de Vilaseca en solares distintos. ¿Qué cubre la fachada más ancha en el 12–14?",
+    "more": "Un esgrafiado de flores blancas sobre fondo rojizo, recortado por balcones florales y amplias tribunas junto a las medianeras."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Cabot"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47169739": {
+   "title": {
+    "en": "Casa Maria Robert",
+    "pt": "Casa Maria Robert",
+    "es": "Casa Maria Robert"
+   },
+   "en": {
+    "hook": "Gran Via 684 wears an eclectic façade with diamond-point rusticated pilasters. Which year sits on the central sculpted shield?",
+    "more": "1890. Salvador Vinyals designed it in 1888 for Emília Artés; a lantern crowns the large central semicircular pediment."
+   },
+   "pt": {
+    "hook": "Gran Via 684 tem fachada eclética com pilastras de almofadado em ponta de diamante. Que ano aparece no escudo central esculpido?",
+    "more": "1890. Salvador Vinyals a projetou em 1888 para Emília Artés; um lanternim coroa o grande frontão semicircular central."
+   },
+   "es": {
+    "hook": "Gran Via 684 luce fachada ecléctica con pilastras de almohadillado en punta de diamante. ¿Qué año figura en el escudo central esculpido?",
+    "more": "1890. Salvador Vinyals la proyectó en 1888 para Emília Artés; un linternón corona el gran frontón semicircular central."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Maria_Robert"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
