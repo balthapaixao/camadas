@@ -1,0 +1,200 @@
+{
+ "city": "bcn",
+ "pivot": "en",
+ "written": "2026-12-01 by Claude Opus 5.5, from the Wikipedia intros in each place's sources (Catalan articles for the Catalan-only places), English first, then translated to pt (pt-BR) and es",
+ "rules": "skill city-memory: only facts from the sources; hook = 1-2 sentences + a question the next part answers (no question on sensitive topics); more = one short part; legends told as legends",
+ "reviewed": false,
+ "places": {
+  "Q17155": {
+   "title": {"en": "Barcelona Cathedral", "pt": "Catedral de Barcelona", "es": "Catedral de Barcelona"},
+   "en": {"hook": "The cathedral took two centuries to build, but its famous façade is much younger. When do you think it was added?", "more": "In the late 19th century: a neo-Gothic front laid over the plain exterior typical of Catalan churches. Inside, the cloister, finished in 1448, encloses the Well of the Geese."},
+   "pt": {"hook": "A catedral levou dois séculos para ficar pronta, mas a fachada famosa é bem mais nova. Quando você acha que ela foi feita?", "more": "No fim do século XIX: uma frente neogótica colocada sobre o exterior simples, típico das igrejas catalãs. Lá dentro, o claustro, terminado em 1448, guarda o Poço dos Gansos."},
+   "es": {"hook": "La catedral tardó dos siglos en construirse, pero su famosa fachada es mucho más joven. ¿Cuándo crees que se hizo?", "more": "A finales del siglo XIX: un frente neogótico puesto sobre el exterior sencillo, típico de las iglesias catalanas. Dentro, el claustro, terminado en 1448, guarda el Pozo de las Ocas."},
+   "sources": ["https://en.wikipedia.org/wiki/Barcelona_Cathedral"], "confidence": "high"
+  },
+  "Q908802": {
+   "title": {"en": "Santa Maria del Mar", "pt": "Santa Maria do Mar", "es": "Santa María del Mar"},
+   "en": {"hook": "Santa Maria del Mar was built in only 54 years, from 1329 to 1383, when Barcelona was at the height of its sea trade. What do you notice about its style?", "more": "It is all of a piece, one pure Catalan Gothic, which is unusual for a large medieval building. A church of Saint Mary by the Sea is first mentioned here in 998."},
+   "pt": {"hook": "Santa Maria do Mar foi construída em só 54 anos, de 1329 a 1383, no auge do comércio marítimo de Barcelona. O que você nota no estilo dela?", "more": "Ela é toda de uma peça só, gótico catalão puro, o que é raro num grande edifício medieval. Uma igreja de Santa Maria do Mar já é citada aqui em 998."},
+   "es": {"hook": "Santa María del Mar se construyó en solo 54 años, de 1329 a 1383, en el apogeo del comercio marítimo de Barcelona. ¿Qué notas en su estilo?", "more": "Es toda de una pieza, gótico catalán puro, algo raro en un gran edificio medieval. Una iglesia de Santa María del Mar ya se menciona aquí en el año 998."},
+   "sources": ["https://en.wikipedia.org/wiki/Santa_Maria_del_Mar,_Barcelona"], "confidence": "high"
+  },
+  "Q1116546": {
+   "title": {"en": "Royal Palace (Palau Reial Major)", "pt": "Palácio Real Maior", "es": "Palacio Real Mayor"},
+   "en": {"hook": "This was the home of the counts of Barcelona and then the kings of Aragon until the mid-1400s. It is really three buildings. Can you tell them apart?", "more": "The great hall, the Saló del Tinell, built by King Peter IV in 1359–1362; the royal chapel of Santa Àgata, from the time of James II; and the Lieutenant's Palace, from the time of Charles V."},
+   "pt": {"hook": "Aqui moravam os condes de Barcelona e depois os reis de Aragão, até meados do século XV. Na verdade são três prédios. Consegue distinguir?", "more": "O grande salão, o Saló del Tinell, feito pelo rei Pedro IV em 1359–1362; a capela real de Santa Àgata, da época de Jaime II; e o Palácio do Lugar-Tenente, da época de Carlos V."},
+   "es": {"hook": "Aquí vivieron los condes de Barcelona y después los reyes de Aragón, hasta mediados del siglo XV. En realidad son tres edificios. ¿Sabes distinguirlos?", "more": "El gran salón, el Saló del Tinell, construido por el rey Pedro IV en 1359–1362; la capilla real de Santa Ágata, de la época de Jaime II; y el Palacio del Lugarteniente, de la época de Carlos V."},
+   "sources": ["https://en.wikipedia.org/wiki/Palau_Reial_Major"], "confidence": "high"
+  },
+  "Q822881": {
+   "title": {"en": "Plaça de Catalunya", "pt": "Praça da Catalunha", "es": "Plaza de Cataluña"},
+   "en": {"hook": "This square is where the old city ends and the 19th-century Eixample begins. Look at the centre of the pavement: what is drawn there?", "more": "A compass rose. The square is known for its fountains, statues and pigeons, and some of the city's main streets meet here, Passeig de Gràcia and Rambla de Catalunya among them."},
+   "pt": {"hook": "Nesta praça termina a cidade antiga e começa o Eixample, do século XIX. Olhe o centro do calçamento: o que tem desenhado ali?", "more": "Uma rosa dos ventos. A praça é conhecida pelas fontes, estátuas e pombos, e algumas das ruas principais da cidade se encontram aqui, como o Passeig de Gràcia e a Rambla de Catalunya."},
+   "es": {"hook": "En esta plaza termina la ciudad antigua y empieza el Eixample, del siglo XIX. Mira el centro del pavimento: ¿qué hay dibujado?", "more": "Una rosa de los vientos. La plaza es conocida por sus fuentes, estatuas y palomas, y aquí se encuentran algunas de las calles principales, como el Passeig de Gràcia y la Rambla de Catalunya."},
+   "sources": ["https://en.wikipedia.org/wiki/Pla%C3%A7a_de_Catalunya"], "confidence": "high"
+  },
+  "Q2749521": {
+   "title": {"en": "Fossar de les Moreres", "pt": "Fossar de les Moreres", "es": "Fossar de les Moreres"},
+   "en": {"hook": "This square was a cemetery. Defenders of the city were buried here after the siege of 1714, at the end of the War of the Spanish Succession.", "more": "Today it is a memorial, with an eternal flame and lines from the poem El Fossar de les Moreres by Frederic Soler."},
+   "pt": {"hook": "Esta praça foi um cemitério. Aqui foram enterrados defensores da cidade depois do cerco de 1714, no fim da Guerra de Sucessão Espanhola.", "more": "Hoje é um memorial, com uma chama eterna e versos do poema El Fossar de les Moreres, de Frederic Soler."},
+   "es": {"hook": "Esta plaza fue un cementerio. Aquí se enterró a defensores de la ciudad tras el asedio de 1714, al final de la Guerra de Sucesión Española.", "more": "Hoy es un memorial, con una llama eterna y versos del poema El Fossar de les Moreres, de Frederic Soler."},
+   "sources": ["https://en.wikipedia.org/wiki/Fossar_de_les_Moreres"], "confidence": "high",
+   "care": "1714 and the Diada: serious tone, no guessing question, no political side"
+  },
+  "Q2067174": {
+   "title": {"en": "Plaça del Rei", "pt": "Praça do Rei", "es": "Plaza del Rey"},
+   "en": {"hook": "Plaça del Rei has been a square since the 14th century. One of the buildings around you was not here back then. Which one?", "more": "Casa Padellàs, on the south side: a 15th–16th-century palace moved here stone by stone from Carrer dels Mercaders in 1931. Look up as well: the tower is the Mirador del Rei Martí, from the 1400s."},
+   "pt": {"hook": "A Praça do Rei existe desde o século XIV. Um dos prédios em volta não estava aqui naquela época. Qual?", "more": "A Casa Padellàs, do lado sul: um palácio dos séculos XV e XVI trazido pedra por pedra da Carrer dels Mercaders em 1931. Olhe para cima também: a torre é o Mirador del Rei Martí, do século XV."},
+   "es": {"hook": "La Plaza del Rey existe desde el siglo XIV. Uno de los edificios que la rodean no estaba aquí entonces. ¿Cuál?", "more": "La Casa Padellàs, en el lado sur: un palacio de los siglos XV y XVI traído piedra a piedra desde la calle de los Mercaders en 1931. Mira arriba también: la torre es el Mirador del Rei Martí, del siglo XV."},
+   "sources": ["https://en.wikipedia.org/wiki/Pla%C3%A7a_del_Rei"], "confidence": "high"
+  },
+  "Q6928354": {
+   "title": {"en": "Roman walls", "pt": "Muralha romana", "es": "Muralla romana"},
+   "en": {"hook": "These stones belong to the wall that protected Barcino, Roman Barcelona. How old do you think the oldest parts are?", "more": "The wall was built in stages between the 1st century BC and the 4th century AD. It is listed as a cultural asset of national interest."},
+   "pt": {"hook": "Estas pedras são da muralha que protegia Barcino, a Barcelona romana. Quantos anos você acha que têm as partes mais antigas?", "more": "A muralha foi construída em etapas entre o século I a.C. e o século IV d.C. É bem cultural de interesse nacional."},
+   "es": {"hook": "Estas piedras son de la muralla que protegía Barcino, la Barcelona romana. ¿Cuántos años crees que tienen las partes más antiguas?", "more": "La muralla se construyó por etapas entre el siglo I a. C. y el siglo IV d. C. Es bien cultural de interés nacional."},
+   "sources": ["https://en.wikipedia.org/wiki/Roman_walls_of_Barcelona"], "confidence": "high"
+  },
+  "Q8341625": {
+   "title": {"en": "Can Jorba", "pt": "Can Jorba", "es": "Can Jorba"},
+   "en": {"hook": "This building opened in 1926 as the 'commercial palace' of a family firm, Jorba. Where do you think the family came from?", "more": "From Manresa. Pere Jorba's firm had a branch on Carrer del Call from 1911, run by his son Joan. The new store took the site of a noble house, the palace of the Baron of Ribelles."},
+   "pt": {"hook": "Este prédio abriu em 1926 como o 'palácio comercial' de uma empresa de família, a Jorba. De onde você acha que a família vinha?", "more": "De Manresa. A empresa de Pere Jorba tinha uma filial na Carrer del Call desde 1911, tocada pelo filho Joan. A loja nova ocupou o terreno de uma casa nobre, o palácio do Barão de Ribelles."},
+   "es": {"hook": "Este edificio abrió en 1926 como el 'palacio comercial' de una empresa familiar, Jorba. ¿De dónde crees que venía la familia?", "more": "De Manresa. La empresa de Pere Jorba tenía una sucursal en la calle del Call desde 1911, dirigida por su hijo Joan. La tienda nueva ocupó el solar de una casa noble, el palacio del Barón de Ribelles."},
+   "sources": ["https://ca.wikipedia.org/wiki/Can_Jorba_(Barcelona)"], "confidence": "medium (single source)"
+  },
+  "Q921152": {
+   "title": {"en": "Born Market", "pt": "Mercado do Born", "es": "Mercado del Born"},
+   "en": {"hook": "This iron hall was a city market. What do you think is inside it now?", "more": "A cultural centre built over archaeological remains. The building is a carefully made example of iron architecture from the Catalan modernista period."},
+   "pt": {"hook": "Este pavilhão de ferro foi um mercado da cidade. O que você acha que tem lá dentro hoje?", "more": "Um centro cultural construído sobre restos arqueológicos. O prédio é um exemplo caprichado da arquitetura do ferro do modernismo catalão."},
+   "es": {"hook": "Este pabellón de hierro fue un mercado de la ciudad. ¿Qué crees que hay dentro hoy?", "more": "Un centro cultural construido sobre restos arqueológicos. El edificio es un ejemplo muy elaborado de la arquitectura del hierro del modernismo catalán."},
+   "sources": ["https://es.wikipedia.org/wiki/Mercado_del_Borne"], "confidence": "high"
+  },
+  "Q14924660": {
+   "title": {"en": "Casa Padellàs", "pt": "Casa Padellàs", "es": "Casa Padellàs"},
+   "en": {"hook": "This Gothic palace once stood a few streets away, on Carrer dels Mercaders. Why do you think it was moved?", "more": "The new Via Laietana would have destroyed it, so in 1931 it was taken apart and rebuilt here. Since 1943 it has housed the Barcelona City History Museum."},
+   "pt": {"hook": "Este palácio gótico ficava algumas ruas daqui, na Carrer dels Mercaders. Por que você acha que ele mudou de lugar?", "more": "A nova Via Laietana ia destruí-lo, então em 1931 ele foi desmontado e remontado aqui. Desde 1943 abriga o Museu de História de Barcelona."},
+   "es": {"hook": "Este palacio gótico estaba a unas calles de aquí, en la calle de los Mercaders. ¿Por qué crees que lo cambiaron de sitio?", "more": "La nueva Via Laietana lo habría destruido, así que en 1931 se desmontó y se volvió a montar aquí. Desde 1943 alberga el Museo de Historia de Barcelona."},
+   "sources": ["https://en.wikipedia.org/wiki/Casa_Padell%C3%A0s"], "confidence": "high"
+  },
+  "Q3896289": {
+   "title": {"en": "Chapel of Santa Àgata", "pt": "Capela de Santa Águeda", "es": "Capilla de Santa Ágata"},
+   "en": {"hook": "This is the palace's royal chapel, built in 1302. Inside is a 15th-century altarpiece by a Catalan master. Do you know who?", "more": "Jaume Huguet. The chapel, dedicated to Saint Agatha, was declared a protected monument in 1866."},
+   "pt": {"hook": "Esta é a capela real do palácio, de 1302. Lá dentro há um retábulo do século XV de um mestre catalão. Sabe quem?", "more": "Jaume Huguet. A capela, dedicada a Santa Águeda, foi declarada monumento protegido em 1866."},
+   "es": {"hook": "Esta es la capilla real del palacio, de 1302. Dentro hay un retablo del siglo XV de un maestro catalán. ¿Sabes quién?", "more": "Jaume Huguet. La capilla, dedicada a Santa Ágata, fue declarada monumento protegido en 1866."},
+   "sources": ["https://en.wikipedia.org/wiki/Chapel_of_Santa_%C3%80gata"], "confidence": "high"
+  },
+  "Q3751457": {
+   "title": {"en": "Archdeacon's House", "pt": "Casa do Arquidiácono", "es": "Casa del Arcediano"},
+   "en": {"hook": "This house belonged to the archdeacon, a church office that no longer exists. Who do you think turned it into a palace?", "more": "Lluís Desplà i d'Oms, in the 16th century, who gave it its Gothic structure and the decorated doorway. Archdeacons had lived here since the 12th century, when the cathedral began to take its Gothic shape."},
+   "pt": {"hook": "Esta casa era do arquidiácono, um cargo da Igreja que não existe mais. Quem você acha que a transformou num palácio?", "more": "Lluís Desplà i d'Oms, no século XVI, que lhe deu a estrutura gótica e a portada decorada. Arquidiáconos moravam aqui desde o século XII, quando a catedral começou a ganhar a forma gótica."},
+   "es": {"hook": "Esta casa era del arcediano, un cargo de la Iglesia que ya no existe. ¿Quién crees que la convirtió en un palacio?", "more": "Lluís Desplà i d'Oms, en el siglo XVI, que le dio la estructura gótica y la portada decorada. Los arcedianos vivían aquí desde el siglo XII, cuando la catedral empezó a tomar su forma gótica."},
+   "sources": ["https://es.wikipedia.org/wiki/Casa_de_l%27Ardiaca"], "confidence": "high"
+  },
+  "Q17315298": {
+   "title": {"en": "Passeig del Born", "pt": "Passeig del Born", "es": "Paseo del Born"},
+   "en": {"hook": "Since the 13th century this promenade has hosted tournaments, fairs and festivals. One historian calls it something bigger. What do you think?", "more": "Barcelona's main square, at the end of the 17th century, according to the historian Albert García Espuche. In the 16th century the Inquisition also held executions here."},
+   "pt": {"hook": "Desde o século XIII este passeio recebe torneios, feiras e festas. Um historiador diz que ele foi mais do que isso. O quê?", "more": "A praça principal de Barcelona, no fim do século XVII, segundo o historiador Albert García Espuche. No século XVI, a Inquisição também fazia execuções aqui."},
+   "es": {"hook": "Desde el siglo XIII este paseo acoge torneos, ferias y fiestas. Un historiador dice que fue algo más. ¿Qué crees?", "more": "La plaza mayor de Barcelona, a finales del siglo XVII, según el historiador Albert García Espuche. En el siglo XVI la Inquisición también ejecutaba aquí a los condenados."},
+   "sources": ["https://es.wikipedia.org/wiki/Paseo_del_Borne_(Barcelona)"], "confidence": "medium (the main-square claim is one historian's view)"
+  },
+  "Q11942461": {
+   "title": {"en": "Bishop's Gate", "pt": "Portal do Bispo", "es": "Portal del Obispo"},
+   "en": {"hook": "The Roman wall had four gates. This is the only one still standing. Do you know its Roman name?", "more": "Porta Praetoria. Today it is the Portal del Bisbe, the Bishop's Gate, at the start of Carrer del Bisbe, facing Plaça Nova."},
+   "pt": {"hook": "A muralha romana tinha quatro portas. Esta é a única que ainda está de pé. Sabe o nome romano dela?", "more": "Porta Praetoria. Hoje é o Portal del Bisbe, a Porta do Bispo, no começo da Carrer del Bisbe, de frente para a Plaça Nova."},
+   "es": {"hook": "La muralla romana tenía cuatro puertas. Esta es la única que sigue en pie. ¿Sabes su nombre romano?", "more": "Porta Praetoria. Hoy es el Portal del Bisbe, la Puerta del Obispo, al principio de la calle del Bisbe, frente a la Plaça Nova."},
+   "sources": ["https://es.wikipedia.org/wiki/Portal_del_Bisbe"], "confidence": "high"
+  },
+  "Q126089230": {
+   "title": {"en": "Lieutenant's Palace", "pt": "Palácio do Lugar-Tenente", "es": "Palacio del Lugarteniente"},
+   "en": {"hook": "For centuries this palace kept the archive of the Crown of Aragon, until 1993. Who do you think it was built for?", "more": "For the king's lieutenants in Catalonia. The courts of Monzón, under Charles I, ordered it in 1547, and work began in 1549."},
+   "pt": {"hook": "Durante séculos este palácio guardou o arquivo da Coroa de Aragão, até 1993. Para quem você acha que ele foi construído?", "more": "Para os lugares-tenentes do rei na Catalunha. As cortes de Monzón, presididas por Carlos I, o encomendaram em 1547, e a obra começou em 1549."},
+   "es": {"hook": "Durante siglos este palacio guardó el archivo de la Corona de Aragón, hasta 1993. ¿Para quién crees que se construyó?", "more": "Para los lugartenientes del rey en Cataluña. Las cortes de Monzón, presididas por Carlos I, lo encargaron en 1547, y las obras empezaron en 1549."},
+   "sources": ["https://ca.wikipedia.org/wiki/Palau_del_Lloctinent"], "confidence": "high"
+  },
+  "Q30249533": {
+   "title": {"en": "Tomb of Saint Eulalia", "pt": "Sepulcro de Santa Eulália", "es": "Sepulcro de Santa Eulalia"},
+   "en": {"hook": "In the cathedral's crypt lies a 14th-century tomb for Saint Eulalia, patron of Barcelona. Who do you think carved it?", "more": "Lupo di Francesco, a sculptor from Pisa. The remains held to be Eulalia's were found by Bishop Frodoino in 878."},
+   "pt": {"hook": "Na cripta da catedral fica um sepulcro do século XIV de Santa Eulália, padroeira de Barcelona. Quem você acha que o esculpiu?", "more": "Lupo di Francesco, um escultor de Pisa. Os restos considerados de Eulália foram encontrados pelo bispo Frodoino em 878."},
+   "es": {"hook": "En la cripta de la catedral está un sepulcro del siglo XIV de Santa Eulalia, patrona de Barcelona. ¿Quién crees que lo esculpió?", "more": "Lupo di Francesco, un escultor de Pisa. Los restos considerados de Eulalia los encontró el obispo Frodoino en el año 878."},
+   "sources": ["https://es.wikipedia.org/wiki/Sepulcro_de_Santa_Eulalia", "https://ca.wikipedia.org/wiki/%C3%80ngel_(Felip_Ros)"], "confidence": "high"
+  },
+  "Q18696741": {
+   "title": {"en": "Bàrcino visual poem", "pt": "Poema visual Bàrcino", "es": "Poema visual Bàrcino"},
+   "en": {"hook": "Those big letters spell an old name of the city. Can you read it?", "more": "Barcino, the Roman name of Barcelona, in a visual poem by Joan Brossa from 1994. Brossa was a Catalan poet and artist, part of the Dau al Set group with Antoni Tàpies."},
+   "pt": {"hook": "Essas letras grandes formam um nome antigo da cidade. Consegue ler?", "more": "Barcino, o nome romano de Barcelona, num poema visual de Joan Brossa, de 1994. Brossa foi poeta e artista catalão, do grupo Dau al Set, com Antoni Tàpies."},
+   "es": {"hook": "Esas letras grandes forman un nombre antiguo de la ciudad. ¿Puedes leerlo?", "more": "Barcino, el nombre romano de Barcelona, en un poema visual de Joan Brossa de 1994. Brossa fue poeta y artista catalán, del grupo Dau al Set, con Antoni Tàpies."},
+   "sources": ["https://es.wikipedia.org/wiki/Barcino_(escultura)"], "confidence": "high"
+  },
+  "Q20103224": {
+   "title": {"en": "Les formigues mural", "pt": "Mural Les formigues", "es": "Mural Les formigues"},
+   "en": {"hook": "The mural on this wall is a poem by Joan Salvat-Papasseit, laid out as a drawing. Do you know what its title means?", "more": "Les formigues means The ants. The poem first appeared in his book L'irradiador del port i les gavines and in the magazine Proa, in the form of a haiku: three short lines."},
+   "pt": {"hook": "O mural desta parede é um poema de Joan Salvat-Papasseit, desenhado com as palavras. Sabe o que o título quer dizer?", "more": "Les formigues quer dizer As formigas. O poema saiu primeiro no livro L'irradiador del port i les gavines e na revista Proa, em forma de haicai: três versos curtos."},
+   "es": {"hook": "El mural de esta pared es un poema de Joan Salvat-Papasseit, dibujado con las palabras. ¿Sabes qué significa el título?", "more": "Les formigues quiere decir Las hormigas. El poema salió primero en el libro L'irradiador del port i les gavines y en la revista Proa, en forma de haiku: tres versos cortos."},
+   "sources": ["https://ca.wikipedia.org/wiki/Les_formigues"], "confidence": "medium (single source)"
+  },
+  "Q3819918": {
+   "title": {"en": "Topos V", "pt": "Topos V", "es": "Topos V"},
+   "en": {"hook": "This brown sculpture is by the Basque artist Eduardo Chillida, from 1986. Who do you think chose this spot for it?", "more": "Chillida himself. The city bought it after an exhibition at the Joan Miró Foundation, and he suggested Plaça del Rei, where its shapes could talk with the medieval stone around it."},
+   "pt": {"hook": "Esta escultura marrom é do artista basco Eduardo Chillida, de 1986. Quem você acha que escolheu este lugar para ela?", "more": "O próprio Chillida. A prefeitura a comprou depois de uma exposição na Fundação Joan Miró, e ele sugeriu a Praça do Rei, onde as formas conversam com a pedra medieval em volta."},
+   "es": {"hook": "Esta escultura marrón es del artista vasco Eduardo Chillida, de 1986. ¿Quién crees que eligió este sitio para ella?", "more": "El propio Chillida. El Ayuntamiento la compró tras una exposición en la Fundación Joan Miró, y él propuso la Plaza del Rey, donde sus formas dialogan con la piedra medieval de alrededor."},
+   "sources": ["https://en.wikipedia.org/wiki/Topos_V"], "confidence": "high"
+  },
+  "Q107704151": {
+   "title": {"en": "Gibert Pharmacy", "pt": "Farmácia Gibert", "es": "Farmacia Gibert"},
+   "en": {"hook": "A pharmacy that no longer exists stood near here. Its furniture was designed in 1879 by a young architect. Can you guess who?", "more": "Antoni Gaudí, just out of architecture school: it was one of his first works. From the same years are his design for the Girossi kiosks and a shop window for the Comella glove shop."},
+   "pt": {"hook": "Perto daqui ficava uma farmácia que não existe mais. Os móveis foram desenhados em 1879 por um arquiteto jovem. Adivinha quem?", "more": "Antoni Gaudí, recém-formado: foi uma das primeiras obras dele. Da mesma época são o projeto dos quiosques Girossi e uma vitrine para a luvaria Comella."},
+   "es": {"hook": "Cerca de aquí había una farmacia que ya no existe. Sus muebles los diseñó en 1879 un arquitecto joven. ¿Adivinas quién?", "more": "Antoni Gaudí, recién titulado: fue una de sus primeras obras. De los mismos años son el proyecto de los quioscos Girossi y un escaparate para la guantería Comella."},
+   "sources": ["https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Gibert"], "confidence": "high"
+  },
+  "Q99509365": {
+   "title": {"en": "Born sculpture", "pt": "Escultura Born", "es": "Escultura Born"},
+   "en": {"hook": "Look for an iron trunk on one of the stone benches. It is a sculpture by Jaume Plensa. What else is scattered around it?", "more": "Iron balls like cannonballs, each marked with a number and a letter, under a bench and on the steps of Santa Maria del Mar. Plensa made it for an exhibition opened on 21 July 1992, days before the Olympic Games."},
+   "pt": {"hook": "Procure um baú de ferro num dos bancos de pedra. É uma escultura de Jaume Plensa. O que mais está espalhado em volta?", "more": "Bolas de ferro, como balas de canhão, cada uma com um número e uma letra, debaixo de um banco e nos degraus de Santa Maria do Mar. Plensa a fez para uma exposição aberta em 21 de julho de 1992, dias antes dos Jogos Olímpicos."},
+   "es": {"hook": "Busca un baúl de hierro en uno de los bancos de piedra. Es una escultura de Jaume Plensa. ¿Qué más hay repartido alrededor?", "more": "Bolas de hierro, como balas de cañón, cada una con un número y una letra, bajo un banco y en las escaleras de Santa María del Mar. Plensa la hizo para una exposición inaugurada el 21 de julio de 1992, días antes de los Juegos Olímpicos."},
+   "sources": ["https://ca.wikipedia.org/wiki/Born_(escultura)"], "confidence": "high"
+  },
+  "Q81100391": {
+   "title": {"en": "Santa Anna fountain", "pt": "Fonte de Santa Anna", "es": "Fuente de Santa Anna"},
+   "en": {"hook": "This fountain dates from 1356, built when the city council knocked down a house to make room for it. How many sides do you think it had?", "more": "Eight: it was octagonal. In 1621 a building went up against it and three of its faces disappeared. It has been rebuilt several times since."},
+   "pt": {"hook": "Esta fonte é de 1356, feita quando o conselho da cidade derrubou uma casa para abrir espaço. Quantos lados você acha que ela tinha?", "more": "Oito: era octogonal. Em 1621 construíram um prédio colado nela e três faces sumiram. Desde então foi refeita várias vezes."},
+   "es": {"hook": "Esta fuente es de 1356, hecha cuando el consejo de la ciudad derribó una casa para hacerle sitio. ¿Cuántos lados crees que tenía?", "more": "Ocho: era octogonal. En 1621 se levantó un edificio pegado a ella y desaparecieron tres caras. Desde entonces se ha rehecho varias veces."},
+   "sources": ["https://ca.wikipedia.org/wiki/Font_de_Santa_Anna"], "confidence": "high"
+  },
+  "Q11925583": {
+   "title": {"en": "Old Hidroelèctrica building", "pt": "Antiga Hidroelèctrica", "es": "Antigua Hidroeléctrica"},
+   "en": {"hook": "Only the façade of this building survives. It was the headquarters of an electricity company. What do you think stood here before?", "more": "A noble house, Casa Gayolà, whose story goes back to 1668. The Central Catalana d'Electricitat bought it in 1903 and had the architect Arnau Calvet build its offices. Today it is a hotel."},
+   "pt": {"hook": "Deste prédio só resta a fachada. Ele foi a sede de uma companhia de eletricidade. O que você acha que existia aqui antes?", "more": "Uma casa nobre, a Casa Gayolà, com história desde 1668. A Central Catalana d'Electricitat a comprou em 1903 e encomendou a sede ao arquiteto Arnau Calvet. Hoje é um hotel."},
+   "es": {"hook": "De este edificio solo queda la fachada. Fue la sede de una compañía eléctrica. ¿Qué crees que había aquí antes?", "more": "Una casa noble, la Casa Gayolà, con historia desde 1668. La Central Catalana d'Electricitat la compró en 1903 y encargó la sede al arquitecto Arnau Calvet. Hoy es un hotel."},
+   "sources": ["https://ca.wikipedia.org/wiki/Antiga_Hidroel%C3%A8ctrica_de_Catalunya", "https://ca.wikipedia.org/wiki/Casa_Gayol%C3%A0"], "confidence": "high"
+  },
+  "Q96099977": {
+   "title": {"en": "Cereria Subirà", "pt": "Cereria Subirà", "es": "Cerería Subirà"},
+   "en": {"hook": "This candle shop is listed as of great heritage interest. Its candle-making family goes back to the 18th century. Guess what the first of them traded in?", "more": "Colonial goods: Francesc Galí, from Camprodon, set up on Carrer de l'Argenteria in the 18th century. His son Jacint became a wax-candle maker."},
+   "pt": {"hook": "Esta loja de velas é tombada como de grande interesse. A família de cereiros vem do século XVIII. Adivinha com o que o primeiro deles comerciava?", "more": "Produtos coloniais: Francesc Galí, de Camprodon, se instalou na Carrer de l'Argenteria no século XVIII. O filho, Jacint, virou fabricante de velas de cera."},
+   "es": {"hook": "Esta tienda de velas está catalogada como de gran interés. Su familia de cereros viene del siglo XVIII. ¿Adivinas con qué comerciaba el primero?", "more": "Productos coloniales: Francesc Galí, de Camprodon, se instaló en la calle de l'Argenteria en el siglo XVIII. Su hijo Jacint se hizo fabricante de velas de cera."},
+   "sources": ["https://ca.wikipedia.org/wiki/Cereria_Subir%C3%A0"], "confidence": "medium (single source)",
+   "validity": "verify before each session that the shop is still open (living business)"
+  },
+  "Q6173016": {
+   "title": {"en": "The Angel (Felip Ros)", "pt": "O Anjo (Felip Ros)", "es": "El Ángel (Felip Ros)"},
+   "en": {"hook": "This bronze angel dates from 1618. Who do you think it was dedicated to?", "more": "To Saint Eulalia, patron of Barcelona. The builder Rafel Plansó designed it, the silversmith Felip Ros made it, and it was unveiled on 10 August 1618 on top of an old obelisk."},
+   "pt": {"hook": "Este anjo de bronze é de 1618. A quem você acha que ele foi dedicado?", "more": "A Santa Eulália, padroeira de Barcelona. O mestre de obras Rafel Plansó o desenhou, o ourives Felip Ros o fez, e ele foi inaugurado em 10 de agosto de 1618 em cima de um antigo obelisco."},
+   "es": {"hook": "Este ángel de bronce es de 1618. ¿A quién crees que se dedicó?", "more": "A Santa Eulalia, patrona de Barcelona. El maestro de obras Rafel Plansó lo diseñó, el platero Felip Ros lo hizo, y se inauguró el 10 de agosto de 1618 sobre un antiguo obelisco."},
+   "sources": ["https://ca.wikipedia.org/wiki/%C3%80ngel_(Felip_Ros)"], "confidence": "high"
+  },
+  "Q99484805": {
+   "title": {"en": "Santa Anna wayside cross", "pt": "Cruzeiro de Santa Anna", "es": "Cruz de término de Santa Anna"},
+   "en": {"hook": "This stone cross in front of Santa Anna is a copy. The original came from a village far from Barcelona. Do you know why it travelled?", "more": "At the start of the Spanish Civil War, the sculptor Apel·les Fenosa took the cross of Almatret apart to protect it and left it at the monastery of Sant Cugat. Over the years its origin was forgotten. What stands here is a replica."},
+   "pt": {"hook": "Este cruzeiro de pedra em frente a Santa Anna é uma cópia. O original veio de um povoado longe de Barcelona. Sabe por que ele viajou?", "more": "No começo da Guerra Civil Espanhola, o escultor Apel·les Fenosa desmontou a cruz de Almatret para protegê-la e a deixou no mosteiro de Sant Cugat. Com os anos, a origem foi esquecida. O que está aqui é uma réplica."},
+   "es": {"hook": "Esta cruz de piedra frente a Santa Anna es una copia. La original venía de un pueblo lejos de Barcelona. ¿Sabes por qué viajó?", "more": "Al empezar la Guerra Civil, el escultor Apel·les Fenosa desmontó la cruz de Almatret para protegerla y la dejó en el monasterio de Sant Cugat. Con los años se olvidó su origen. Lo que está aquí es una réplica."},
+   "sources": ["https://ca.wikipedia.org/wiki/Creu_de_terme_de_Santa_Anna"], "confidence": "medium (single source)"
+  },
+  "Q47170774": {
+   "title": {"en": "Porxos del Rec arcades", "pt": "Arcadas do Rec", "es": "Porches del Rec"},
+   "en": {"hook": "These arcades began with a request from five tuna fishermen in 1786. What do you think they wanted them for?", "more": "A place to work, instead of their wooden shacks. The arcades were built over the Rec Comtal, the old open canal, in a part of town that lived from fishing."},
+   "pt": {"hook": "Estas arcadas nasceram de um pedido de cinco pescadores de atum em 1786. Para que você acha que eles as queriam?", "more": "Um lugar para trabalhar, no lugar dos barracos de madeira. As arcadas foram feitas sobre o Rec Comtal, o antigo canal a céu aberto, numa parte da cidade que vivia da pesca."},
+   "es": {"hook": "Estos porches nacieron de una petición de cinco pescadores de atún en 1786. ¿Para qué crees que los querían?", "more": "Un sitio para trabajar, en vez de sus barracas de madera. Se construyeron sobre el Rec Comtal, el antiguo canal a cielo abierto, en una parte de la ciudad que vivía de la pesca."},
+   "sources": ["https://ca.wikipedia.org/wiki/Porxos_del_Rec"], "confidence": "medium (single source)"
+  }
+ }
+}

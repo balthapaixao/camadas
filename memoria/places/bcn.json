@@ -1,0 +1,475 @@
+{
+ "city": "bcn",
+ "built": "2026-12-01",
+ "source": "tools/collect.html: Wikipedia geosearch in ca, es, en, pt; merged by Wikidata item; total = summed 30-day pageviews",
+ "coverage": "28 of the 84 places within 40 m of the simulated Barcelona route (chosen to span all layers and the Catalan-only depth). Thresholds and counts are from the whole test box. The other 56 and the rest of the box: run tools/collect.html and write hooks.",
+ "box": [
+  41.374,
+  2.158,
+  41.396,
+  2.192
+ ],
+ "langs": [
+  "ca",
+  "es",
+  "en",
+  "pt"
+ ],
+ "thresholds_total_views_30d": [
+  1062,
+  163,
+  25
+ ],
+ "articles_per_lang": {
+  "ca": 1536,
+  "es": 407,
+  "en": 166,
+  "pt": 19
+ },
+ "places_in_box": 1732,
+ "within_40m": 84,
+ "places": [
+  {
+   "id": "Q17155",
+   "lat": 41.38389,
+   "lon": 2.17639,
+   "layer": 0,
+   "total": 8971,
+   "views": {
+    "ca": 399,
+    "es": 2165,
+    "en": 5947,
+    "pt": 460
+   },
+   "titles": {
+    "ca": "Catedral de Barcelona",
+    "es": "Catedral de la Santa Cruz y Santa Eulalia (Barcelona)",
+    "en": "Barcelona Cathedral",
+    "pt": "Catedral de Barcelona"
+   },
+   "route_m": 14
+  },
+  {
+   "id": "Q908802",
+   "lat": 41.38361,
+   "lon": 2.18194,
+   "layer": 0,
+   "total": 4325,
+   "views": {
+    "ca": 329,
+    "es": 2327,
+    "en": 1465,
+    "pt": 204
+   },
+   "titles": {
+    "ca": "Santa Maria del Mar",
+    "es": "Basílica de Santa María del Mar",
+    "en": "Santa Maria del Mar, Barcelona",
+    "pt": "Igreja de Santa Maria do Mar"
+   },
+   "route_m": 10
+  },
+  {
+   "id": "Q822881",
+   "lat": 41.38667,
+   "lon": 2.17,
+   "layer": 0,
+   "total": 1735,
+   "views": {
+    "ca": 97,
+    "es": 630,
+    "en": 1008
+   },
+   "titles": {
+    "ca": "Plaça de Catalunya (Barcelona)",
+    "es": "Plaza de Cataluña",
+    "en": "Plaça de Catalunya"
+   },
+   "route_m": 34
+  },
+  {
+   "id": "Q1116546",
+   "lat": 41.38416,
+   "lon": 2.17757,
+   "layer": 0,
+   "total": 1145,
+   "views": {
+    "ca": 133,
+    "es": 487,
+    "en": 525
+   },
+   "titles": {
+    "ca": "Palau Reial Major",
+    "es": "Palacio Real Mayor de Barcelona",
+    "en": "Palau Reial Major"
+   },
+   "route_m": 8
+  },
+  {
+   "id": "Q2749521",
+   "lat": 41.38368,
+   "lon": 2.18243,
+   "layer": 1,
+   "total": 1043,
+   "views": {
+    "ca": 200,
+    "es": 609,
+    "en": 234
+   },
+   "titles": {
+    "ca": "Fossar de les Moreres",
+    "es": "Fossar de les Moreres",
+    "en": "Fossar de les Moreres"
+   },
+   "route_m": 30
+  },
+  {
+   "id": "Q2067174",
+   "lat": 41.38413,
+   "lon": 2.17744,
+   "layer": 1,
+   "total": 886,
+   "views": {
+    "ca": 142,
+    "es": 455,
+    "en": 289
+   },
+   "titles": {
+    "ca": "Plaça del Rei",
+    "es": "Plaza del Rey (Barcelona)",
+    "en": "Plaça del Rei"
+   },
+   "route_m": 4
+  },
+  {
+   "id": "Q6928354",
+   "lat": 41.38405,
+   "lon": 2.17537,
+   "layer": 1,
+   "total": 568,
+   "views": {
+    "ca": 69,
+    "en": 499
+   },
+   "titles": {
+    "ca": "Muralla romana de Barcelona",
+    "en": "Roman walls of Barcelona"
+   },
+   "route_m": 26
+  },
+  {
+   "id": "Q8341625",
+   "lat": 41.38586,
+   "lon": 2.17232,
+   "layer": 1,
+   "total": 444,
+   "views": {
+    "ca": 444
+   },
+   "titles": {
+    "ca": "Can Jorba (Barcelona)"
+   },
+   "route_m": 20
+  },
+  {
+   "id": "Q921152",
+   "lat": 41.3854,
+   "lon": 2.1841,
+   "layer": 1,
+   "total": 396,
+   "views": {
+    "ca": 143,
+    "es": 253
+   },
+   "titles": {
+    "ca": "Mercat del Born",
+    "es": "Mercado del Borne"
+   },
+   "route_m": 28
+  },
+  {
+   "id": "Q14924660",
+   "lat": 41.384,
+   "lon": 2.17763,
+   "layer": 1,
+   "total": 384,
+   "views": {
+    "ca": 120,
+    "es": 184,
+    "en": 80
+   },
+   "titles": {
+    "ca": "Casa Padellàs",
+    "es": "Casa Padellás",
+    "en": "Casa Padellàs"
+   },
+   "route_m": 10
+  },
+  {
+   "id": "Q3896289",
+   "lat": 41.38428,
+   "lon": 2.1775,
+   "layer": 1,
+   "total": 331,
+   "views": {
+    "ca": 76,
+    "es": 179,
+    "en": 76
+   },
+   "titles": {
+    "ca": "Capella de Santa Àgata",
+    "es": "Capilla de Santa Ágata",
+    "en": "Chapel of Santa Àgata"
+   },
+   "route_m": 20
+  },
+  {
+   "id": "Q3751457",
+   "lat": 41.38404,
+   "lon": 2.17557,
+   "layer": 1,
+   "total": 228,
+   "views": {
+    "ca": 94,
+    "es": 134
+   },
+   "titles": {
+    "ca": "Casa de l'Ardiaca",
+    "es": "Casa de l'Ardiaca"
+   },
+   "route_m": 19
+  },
+  {
+   "id": "Q17315298",
+   "lat": 41.38423,
+   "lon": 2.18244,
+   "layer": 2,
+   "total": 126,
+   "views": {
+    "ca": 22,
+    "es": 104
+   },
+   "titles": {
+    "ca": "Passeig del Born (Barcelona)",
+    "es": "Paseo del Borne (Barcelona)"
+   },
+   "route_m": 6
+  },
+  {
+   "id": "Q11942461",
+   "lat": 41.38404,
+   "lon": 2.17538,
+   "layer": 2,
+   "total": 119,
+   "views": {
+    "es": 119
+   },
+   "titles": {
+    "es": "Portal del Bisbe"
+   },
+   "route_m": 26
+  },
+  {
+   "id": "Q126089230",
+   "lat": 41.38403,
+   "lon": 2.17718,
+   "layer": 2,
+   "total": 102,
+   "views": {
+    "ca": 102
+   },
+   "titles": {
+    "ca": "Palau del Lloctinent"
+   },
+   "route_m": 5
+  },
+  {
+   "id": "Q30249533",
+   "lat": 41.38389,
+   "lon": 2.17639,
+   "layer": 2,
+   "total": 72,
+   "views": {
+    "ca": 13,
+    "es": 59
+   },
+   "titles": {
+    "ca": "Sepulcre de santa Eulàlia",
+    "es": "Sepulcro de Santa Eulalia"
+   },
+   "route_m": 14
+  },
+  {
+   "id": "Q18696741",
+   "lat": 41.38423,
+   "lon": 2.17538,
+   "layer": 2,
+   "total": 59,
+   "views": {
+    "ca": 21,
+    "es": 38
+   },
+   "titles": {
+    "ca": "Poema visual Bàrcino",
+    "es": "Barcino (escultura)"
+   },
+   "route_m": 7
+  },
+  {
+   "id": "Q20103224",
+   "lat": 41.38509,
+   "lon": 2.18289,
+   "layer": 2,
+   "total": 56,
+   "views": {
+    "ca": 56
+   },
+   "titles": {
+    "ca": "Les formigues"
+   },
+   "route_m": 33
+  },
+  {
+   "id": "Q3819918",
+   "lat": 41.384,
+   "lon": 2.1774,
+   "layer": 2,
+   "total": 52,
+   "views": {
+    "ca": 33,
+    "en": 19
+   },
+   "titles": {
+    "ca": "Topos V",
+    "en": "Topos V"
+   },
+   "route_m": 10
+  },
+  {
+   "id": "Q107704151",
+   "lat": 41.38489,
+   "lon": 2.17277,
+   "layer": 3,
+   "total": 24,
+   "views": {
+    "ca": 24
+   },
+   "titles": {
+    "ca": "Farmàcia Gibert"
+   },
+   "route_m": 39
+  },
+  {
+   "id": "Q99509365",
+   "lat": 41.3845,
+   "lon": 2.18267,
+   "layer": 3,
+   "total": 20,
+   "views": {
+    "ca": 20
+   },
+   "titles": {
+    "ca": "Born (escultura)"
+   },
+   "route_m": 9
+  },
+  {
+   "id": "Q81100391",
+   "lat": 41.38453,
+   "lon": 2.17421,
+   "layer": 3,
+   "total": 17,
+   "views": {
+    "ca": 17
+   },
+   "titles": {
+    "ca": "Font de Santa Anna"
+   },
+   "route_m": 21
+  },
+  {
+   "id": "Q11925583",
+   "lat": 41.3847,
+   "lon": 2.1744,
+   "layer": 3,
+   "total": 16,
+   "views": {
+    "ca": 16
+   },
+   "titles": {
+    "ca": "Antiga Hidroelèctrica de Catalunya"
+   },
+   "route_m": 2
+  },
+  {
+   "id": "Q128390631",
+   "lat": 41.3847,
+   "lon": 2.1744,
+   "layer": 3,
+   "total": 13,
+   "views": {
+    "ca": 13
+   },
+   "titles": {
+    "ca": "Casa Gayolà"
+   },
+   "route_m": 2
+  },
+  {
+   "id": "Q96099977",
+   "lat": 41.38381,
+   "lon": 2.17805,
+   "layer": 3,
+   "total": 11,
+   "views": {
+    "ca": 11
+   },
+   "titles": {
+    "ca": "Cereria Subirà"
+   },
+   "route_m": 26
+  },
+  {
+   "id": "Q6173016",
+   "lat": 41.38404,
+   "lon": 2.17835,
+   "layer": 3,
+   "total": 9,
+   "views": {
+    "ca": 9
+   },
+   "titles": {
+    "ca": "Àngel (Felip Ros)"
+   },
+   "route_m": 2
+  },
+  {
+   "id": "Q99484805",
+   "lat": 41.38583,
+   "lon": 2.17149,
+   "layer": 3,
+   "total": 7,
+   "views": {
+    "ca": 7
+   },
+   "titles": {
+    "ca": "Creu de terme de Santa Anna"
+   },
+   "route_m": 26
+  },
+  {
+   "id": "Q47170774",
+   "lat": 41.38476,
+   "lon": 2.18315,
+   "layer": 3,
+   "total": 3,
+   "views": {
+    "ca": 3
+   },
+   "titles": {
+    "ca": "Porxos del Rec"
+   },
+   "route_m": 6
+  }
+ ]
+}

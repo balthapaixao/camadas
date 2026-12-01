@@ -197,7 +197,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.3-2026-12-01";
+const APP_VERSION = "v3.4-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -290,7 +290,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   noGeo:"Este navegador não mostra sua localização. Use a simulação.",
   geoDenied:"Localização bloqueada. Libere no navegador ou use a simulação.", noFix:"Sem sinal de GPS ainda. Vá para um lugar aberto.",
   away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas no mês`,
-  srcWiki:(lang,n)=>`Wikipédia em ${lang}, ${n} visitas no mês. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Abrir fonte",
+  srcWiki:(lang,n)=>`Wikipédia em ${lang}, ${n} visitas no mês. `, srcMem:n=>`Memória da cidade, de fontes em várias línguas, ${n} visitas no mês. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Abrir fonte",
   langName:{pt:"português",en:"inglês",es:"espanhol"}, playNow:"Ouvir agora",
   noText:k=>`${k} sem texto registrado.`, cue:"Quer mais? Toque em Conta mais.",
   noMore:"Isso é tudo o que a fonte diz sobre este lugar.", go:"Vamos lá.",
@@ -317,7 +317,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   noGeo:"This browser does not share your location. Use the simulation.",
   geoDenied:"Location blocked. Allow it in the browser or use the simulation.", noFix:"No GPS signal yet. Move to an open spot.",
   away:(l,d)=>`${l}, ${d} m away`, views:n=>`${n} views last month`,
-  srcWiki:(lang,n)=>`Wikipedia in ${lang}, ${n} views last month. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"View source",
+  srcWiki:(lang,n)=>`Wikipedia in ${lang}, ${n} views last month. `, srcMem:n=>`City memory, from sources in several languages, ${n} views last month. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"View source",
   langName:{pt:"Portuguese",en:"English",es:"Spanish"}, playNow:"Play now",
   noText:k=>`${k} with no recorded text.`, cue:"Want more? Tap Tell me more.",
   noMore:"That is all the source says about this place.", go:"Let's go.",
@@ -344,7 +344,7 @@ es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelon
   noGeo:"Este navegador no comparte tu ubicación. Usa la simulación.",
   geoDenied:"Ubicación bloqueada. Permítela en el navegador o usa la simulación.", noFix:"Todavía sin señal de GPS. Ve a un lugar abierto.",
   away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas al mes`,
-  srcWiki:(lang,n)=>`Wikipedia en ${lang}, ${n} visitas el último mes. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Ver fuente",
+  srcWiki:(lang,n)=>`Wikipedia en ${lang}, ${n} visitas el último mes. `, srcMem:n=>`Memoria de la ciudad, de fuentes en varias lenguas, ${n} visitas el último mes. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Ver fuente",
   langName:{pt:"portugués",en:"inglés",es:"español"}, playNow:"Escuchar ahora",
   noText:k=>`${k} sin texto registrado.`, cue:"¿Quieres más? Toca Cuéntame más.",
   noMore:"Eso es todo lo que dice la fuente sobre este lugar.", go:"Vamos allá.",
@@ -405,22 +405,68 @@ async function fetchWiki(lat,lon,lang){
   for(let i=0;i<ids.length;i+=50){
     let cont={};
     for(let k=0;k<20;k++){
-      const j=await getJson(base+new URLSearchParams({...common,prop:"pageviews|description",pvipdays:"30",
+      const j=await getJson(base+new URLSearchParams({...common,prop:"pageviews|description|pageprops",ppprop:"wikibase_item",pvipdays:"30",
         pageids:ids.slice(i,i+50).join("|"),...cont}));
       for(const p of (j.query?.pages||[])){const o=byId.get(p.pageid); if(!o) continue;
-        Object.assign(o.pv,p.pageviews||{}); if(p.description) o.desc=p.description}
+        Object.assign(o.pv,p.pageviews||{}); if(p.description) o.desc=p.description;
+        if(p.pageprops?.wikibase_item) o.qid=p.pageprops.wikibase_item}
       if(!j.continue) break; cont=j.continue;
     }
   }
   const out=[];
   for(const p of byId.values()){
     const views=Object.values(p.pv).reduce((s,v)=>s+(v||0),0);
-    out.push({key:`w:${lang}:${p.pageid}`,src:"wiki",lang,pageid:p.pageid,title:p.title,desc:p.desc,
+    out.push({key:`w:${lang}:${p.pageid}`,src:"wiki",lang,pageid:p.pageid,qid:p.qid||"",title:p.title,desc:p.desc,
       lat:p.lat,lon:p.lon,views,layer:layerFor(views),dist:p.dist,has_text:1,
       url:`https://${lang}.wikipedia.org/?curid=${p.pageid}`});
   }
   // Raio efetivamente coberto: se veio o máximo de artigos, a busca não chegou aos 800 m.
-  out.coverage=(g.query?.geosearch||[]).length>=WIKI_LIMIT?Math.max(...g.query.geosearch.map(x=>x.dist)):FETCH_RADIUS;
+  const coverage=(g.query?.geosearch||[]).length>=WIKI_LIMIT?Math.max(...g.query.geosearch.map(x=>x.dist)):FETCH_RADIUS;
+  const merged=await withMemory(out,lat,lon,lang);
+  merged.coverage=coverage;
+  return merged;
+}
+
+// ---------- Memória da cidade (v3.4, D25) ----------
+// memoria/places/<cidade>.json: lugares coletados em todas as línguas (tools/collect.html), com camada
+// calculada pela soma das visitas em todas elas. <cidade>.hooks.json: o texto que o app fala, escrito a
+// partir dessa memória (pivô em inglês) e traduzido no fim para pt, en, es. Dentro das áreas de teste:
+//  - um lugar da memória com texto toca da memória (src "mem"), mesmo que não exista artigo no idioma
+//    escolhido (ex.: lugares só em catalão em Barcelona);
+//  - a camada vem da memória, não do idioma escolhido;
+//  - o resto (ainda fora da memória) continua vindo da Wikipédia ao vivo, como antes.
+const MEMORY={};
+async function loadMemory(k){
+  if(k in MEMORY) return MEMORY[k];
+  MEMORY[k]=null;
+  try{
+    const [f,h]=await Promise.all([fetch(`memoria/places/${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),
+                                   fetch(`memoria/places/${k}.hooks.json`).then(r=>{if(!r.ok)throw 0;return r.json()})]);
+    MEMORY[k]={facts:new Map(f.places.map(p=>[p.id,p])),hooks:h.places||{}};
+  }catch(e){ MEMORY[k]=null }
+  return MEMORY[k];
+}
+function memPoi(m,h,lang){
+  const t=h[lang]||h.en;
+  return {key:`m:${m.id}`,src:"mem",lang,qid:m.id,title:h.title?.[lang]||h.title?.en||Object.values(m.titles)[0],
+    mem:t,lat:m.lat,lon:m.lon,views:m.total,layer:m.layer,has_text:1,
+    url:h.sources?.[0]||`https://www.wikidata.org/wiki/${m.id}`};
+}
+async function withMemory(list,lat,lon,lang){
+  const k=cacheBoxFor(lat,lon); if(!k) return list;
+  const M=await loadMemory(k); if(!M) return list;
+  const out=[], seen=new Set();
+  for(const p of list){
+    const m=p.qid&&M.facts.get(p.qid);
+    if(m&&M.hooks[p.qid]){ if(!seen.has(p.qid)){ out.push(memPoi(m,M.hooks[p.qid],lang)); seen.add(p.qid) } continue }
+    if(m){ p.layer=m.layer; p.views=m.total }   // na memória sem texto ainda: só a camada vem da memória
+    out.push(p);
+  }
+  for(const [id,h] of Object.entries(M.hooks)){
+    const m=M.facts.get(id);
+    if(!m||seen.has(id)||dist([lat,lon],[m.lat,m.lon])>FETCH_RADIUS) continue;
+    out.push(memPoi(m,h,lang)); seen.add(id);
+  }
   return out;
 }
 async function fetchExtract(poi,sentences=4){
@@ -629,7 +675,13 @@ async function play(p,trigger,deeper){
   const id=S.playId=(S.playId||0)+1;
   S.current=p; S.heard.add(p.key); drawPois();
   let text="", spoken="", extra={trigger};
-  if(!deeper){
+  if(p.src==="mem"){
+    // v3.4: texto da memória da cidade; "Conta mais" toca a segunda parte escrita, depois acaba.
+    if(!deeper){ text=p.mem.hook; p.shown=text; p.parts=0; spoken=`${p.title}. ${text}`;
+      if(!S.cueDone){ spoken+=" "+T().cue; S.cueDone=true; extra.cue=1 } }
+    else if(!p.parts&&p.mem.more){ p.parts=1; extra.part=1; p.shown+=" "+p.mem.more; text=p.shown; spoken=p.mem.more }
+    else { text=p.shown; spoken=T().noMore }
+  } else if(!deeper){
     // v3: gancho curto (2 frases, até 260 caracteres). O resto só se a pessoa pedir.
     text=p.text||"";
     if(p.src==="wiki"){ try{ text=await fetchExtract(p,HOOK_SENTENCES)||p.desc }catch(e){ text=p.desc||"" } }
@@ -711,12 +763,12 @@ function showNow(p,text){
   const d=S.pos?Math.round(dist(S.pos,[p.lat,p.lon])):null;
   $("nowBadge").textContent=d!=null?T().away(T().layer[p.layer],d):T().layer[p.layer];
   $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=(p.parts?$("nowText").scrollHeight:0);
-  const src=$("nowSrc"); src.textContent=p.src==="wiki"
+  const src=$("nowSrc"); src.textContent=p.src==="mem"?T().srcMem(fmt(p.views)):p.src==="wiki"
     ?T().srcWiki(T().langName[p.lang]||p.lang,fmt(p.views))
     :T().srcOsm(p.kind);
   const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent=T().openSrc; src.appendChild(a);
-  $("btnDeeper").hidden=p.src!=="wiki"; markReaction(p);
-  $("btnSkip").classList.toggle("wide",p.src!=="wiki");
+  $("btnDeeper").hidden=p.src==="osm"; markReaction(p);
+  $("btnSkip").classList.toggle("wide",p.src==="osm");
 }
 
 // ---------- Registro para o teste ----------
@@ -818,7 +870,7 @@ function markReaction(p){
 $("btnLike").onclick=()=>react("like");
 $("btnDislike").onclick=()=>react("dislike");
 $("btnSkip").onclick=()=>{const p=S.current; S.current=null; speechSynthesis.cancel(); if(p){logEvent("skip",p); next()}};
-$("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src==="wiki") play(p,"manual",true)};
+$("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src!=="osm") play(p,"manual",true)};
 function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.values()) if(p.title===t) return p; return null}
 
 // Ajustes

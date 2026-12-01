@@ -255,21 +255,28 @@ def run(args):
                 # except the one cut by Pausar.
                 ended = len(finished) + len(skips) + len(by("dislike"))
                 started = len(narrated) + len(deeper)
-                if ended < started - 1:
+                # A hook cut by "Conta mais" is not silent: the deeper event records it.
+                if ended < started - 1 - len(deeper):
                     fails.append(f"{scheme}/{city}: {started} started, only {ended} finished or skipped")
                 osm = [e for e in by("fetch") if e.get("fetch_src") == "osm"]
                 if osm and any(e.get("fetch_via") != "cache" for e in osm):
                     fails.append(f"{scheme}/{city}: OSM not served from cache: {[e.get('fetch_via') for e in osm]}")
                 if any(e.get("fetch_err") for e in by("fetch") if e.get("fetch_src") == "wiki"):
                     fails.append(f"{scheme}/{city}: Wikipedia fetch error")
-                if not any(e.get("cue") == 1 for e in narrated if e.get("src") == "wiki"):
+                if not any(e.get("cue") == 1 for e in narrated if e.get("src") in ("wiki", "mem")):
                     notes.append(f"{scheme}/{city}: no first-story cue logged")
+                # Inside the test areas the city memory must be in use (src "mem", key "m:<Wikidata id>").
+                mem = [e for e in narrated if e.get("src") == "mem"]
+                if not mem:
+                    fails.append(f"{scheme}/{city}: no story played from the city memory")
+                elif not all(str(e.get("key", "")).startswith("m:Q") for e in mem):
+                    fails.append(f"{scheme}/{city}: memory stories without a Wikidata key")
                 apps = {e.get("app") for e in log}
                 real_errors = [e for e in errors if "net::ERR" not in e and "Failed to load resource" not in e]
                 if real_errors:
                     fails.append(f"{scheme}/{city}: console errors: {real_errors[:3]}")
                 layers = [sum(1 for e in narrated if e.get("layer") == l) for l in range(4)]
-                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} "
+                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} mem={len(mem)} "
                              f"finished={len(finished)} skip={len(skips)} deeper={len(deeper)} layers={layers}")
         browser.close()
     httpd.shutdown()
