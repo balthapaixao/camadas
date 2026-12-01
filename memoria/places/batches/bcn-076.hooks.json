@@ -1,0 +1,454 @@
+{
+ "batch": "bcn-076",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q47171101": {
+   "title": {
+    "en": "Palau Vedruna",
+    "pt": "Palácio Vedruna",
+    "es": "Palacio Vedruna"
+   },
+   "en": {
+    "hook": "On Pau Claris and València, the Vedruna palace was built for a Cuban indiana. When did Clos reopen it as a hotel?",
+    "more": "In 1992, for the Olympics, after MBM rebuilt the gutted interior. A first-floor room shows Egyptian art from the Clos Archaeological Foundation."
+   },
+   "pt": {
+    "hook": "No Pau Claris com València, o palácio Vedruna foi construído para uma indiana de Cuba. Quando Clos o reabriu como hotel?",
+    "more": "Em 1992, para as Olimpíadas, depois que a MBM reconstruiu o interior demolido. Uma sala no primeiro andar mostra arte egípcia da Fundação Arqueológica Clos."
+   },
+   "es": {
+    "hook": "En Pau Claris con València, el palacio Vedruna se construyó para una indiana de Cuba. ¿Cuándo Clos lo reabrió como hotel?",
+    "more": "En 1992, para los Juegos, tras reconstruir MBM el interior vaciado. Una sala del primer piso muestra arte egipcio de la Fundación Arqueológica Clos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Vedruna"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel use and Clos collection: verify still present"
+  },
+  "Q113548034": {
+   "title": {
+    "en": "Casa-fàbrica Gassó",
+    "pt": "Casa-fábrica Gassó",
+    "es": "Casa-fábrica Gassó"
+   },
+   "en": {
+    "hook": "At Sant Pau and Riereta, merchant Antoni Bonaventura Gassó built a corner house-factory after 1802. Whose orchards did he lease?",
+    "more": "Those of Tomàs Bartra's heirs. In 1804 he added another block at Sant Pau 80; the Riereta 37–37 bis building still holds elements of interest."
+   },
+   "pt": {
+    "hook": "Na esquina de Sant Pau e Riereta, o mercador Antoni Bonaventura Gassó ergueu uma casa-fábrica após 1802. De quem eram as hortas que arrendou?",
+    "more": "Dos herdeiros de Tomàs Bartra. Em 1804 acrescentou outro bloco no Sant Pau 80; o edifício da Riereta 37–37 bis ainda tem elementos de interesse."
+   },
+   "es": {
+    "hook": "En Sant Pau y Riereta, el comerciante Antoni Bonaventura Gassó levantó una casa-fábrica tras 1802. ¿De quiénes eran los huertos que arrendó?",
+    "more": "De los herederos de Tomàs Bartra. En 1804 añadió otro bloque en Sant Pau 80; el edificio de Riereta 37–37 bis aún tiene elementos de interés."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q116790519": {
+   "title": {
+    "en": "Casa Agustí Anglora",
+    "pt": "Casa Agustí Anglora",
+    "es": "Casa Agustí Anglora"
+   },
+   "en": {
+    "hook": "Isidre Reventós designed this Roger de Llúria house for Agustí Anglora in 1904. What opened on the ground floor in 1906?",
+    "more": "A pharmacy. The continuous tribune that runs the façade is its signature, with floral reliefs framing the shop arches below."
+   },
+   "pt": {
+    "hook": "Isidre Reventós projetou esta casa no Roger de Llúria para Agustí Anglora em 1904. O que abriu no térreo em 1906?",
+    "more": "Uma farmácia. A tribuna contínua que percorre a fachada é sua marca, com relevos florais emoldurando os arcos das lojas."
+   },
+   "es": {
+    "hook": "Isidre Reventós proyectó esta casa en Roger de Llúria para Agustí Anglora en 1904. ¿Qué abrió en la planta baja en 1906?",
+    "more": "Una farmacia. La tribuna continua que recorre la fachada es su sello, con relieves florales enmarcando los arcos de los locales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Agust%C3%AD_Anglora"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q23859228": {
+   "title": {
+    "en": "Farmàcia Ferrer Argelaguet",
+    "pt": "Farmácia Ferrer Argelaguet",
+    "es": "Farmacia Ferrer Argelaguet"
+   },
+   "en": {
+    "hook": "Josep Robert, from a Sitges indiana family, opened this Roger de Llúria pharmacy in 1906. Who took it over in 1947?",
+    "more": "Maria Ferrer Argelaguet. Oak doors still spell Robert in acid-etched glass, and a Pompeian trompe-l'oeil ceiling is attributed to Josep Vidal."
+   },
+   "pt": {
+    "hook": "Josep Robert, de uma família indiana de Sitges, abriu esta farmácia no Roger de Llúria em 1906. Quem a assumiu em 1947?",
+    "more": "Maria Ferrer Argelaguet. Portas de carvalho ainda trazem Robert no vidro gravado a ácido, e um teto trompe-l'oeil pompeiano é atribuído a Josep Vidal."
+   },
+   "es": {
+    "hook": "Josep Robert, de una familia indiana de Sitges, abrió esta farmacia en Roger de Llúria en 1906. ¿Quién la tomó en 1947?",
+    "more": "Maria Ferrer Argelaguet. Las puertas de roble aún muestran Robert en cristal al ácido, y un techo trompe-l'oeil pompeyano se atribuye a Josep Vidal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Ferrer_Argelaguet"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "pharmacy still operating: verify before sessions"
+  },
+  "Q124285881": {
+   "title": {
+    "en": "L'Espanya Industrial (el Raval)",
+    "pt": "L'Espanya Industrial (el Raval)",
+    "es": "La España Industrial (el Raval)"
+   },
+   "en": {
+    "hook": "Only the monumental gate at Sant Pau 92 survives of the Muntadas textile mill that later became a Civil Guard barracks. Who founded the line?",
+    "more": "Maties Muntadas of Igualada; his sons formed Pau Muntadas i Germans in 1839 with capital of 145,939 Barcelona pounds."
+   },
+   "pt": {
+    "hook": "Só a porta monumental no Sant Pau 92 resta da fábrica têxtil Muntadas que depois foi quartel da Guàrdia Civil. Quem fundou a linhagem?",
+    "more": "Maties Muntadas de Igualada; os filhos formaram Pau Muntadas i Germans em 1839 com capital de 145.939 libras barcelonesas."
+   },
+   "es": {
+    "hook": "Solo la puerta monumental de Sant Pau 92 queda de la fábrica textil Muntadas que luego fue cuartel de la Guardia Civil. ¿Quién fundó el linaje?",
+    "more": "Maties Muntadas de Igualada; sus hijos formaron Pau Muntadas i Germans en 1839 con un capital de 145.939 libras barcelonesas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/L%27Espanya_Industrial_%28el_Raval%29"
+   ],
+   "confidence": "medium (single Catalan source; factory gone)"
+  },
+  "Q23853426": {
+   "title": {
+    "en": "Casa Pons i Trabal",
+    "pt": "Casa Pons i Trabal",
+    "es": "Casa Pons i Trabal"
+   },
+   "en": {
+    "hook": "At Balmes 81–81 bis the modernist house was designed in 1908 by Joan Baptista Pons i Trabal. For whom?",
+    "more": "For himself. It has two stair cores, a stone-clad ground floor and five storeys under a walkable flat roof."
+   },
+   "pt": {
+    "hook": "No Balmes 81–81 bis a casa modernista foi projetada em 1908 por Joan Baptista Pons i Trabal. Para quem?",
+    "more": "Para si mesmo. Tem dois núcleos de escada, térreo revestido de pedra e cinco andares sob terraço plano transitável."
+   },
+   "es": {
+    "hook": "En Balmes 81–81 bis la casa modernista la proyectó en 1908 Joan Baptista Pons i Trabal. ¿Para quién?",
+    "more": "Para sí mismo. Tiene dos núcleos de escalera, planta baja de piedra y cinco pisos bajo un terrado plano transitable."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pons_i_Trabal"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81084261": {
+   "title": {
+    "en": "Casa-fàbrica Alabau",
+    "pt": "Casa-fábrica Alabau",
+    "es": "Casa-fábrica Alabau"
+   },
+   "en": {
+    "hook": "Silk weaver Francesc Alabau ran an indianes mill on Carrer d'en Botella by 1763. How many looms did a 1793 rental ad promise?",
+    "more": "Twelve tables for printers and two rooms with sixteen looms each, plus a women's workshop. The city launched a full rehab tender in 2021."
+   },
+   "pt": {
+    "hook": "O tecelão de seda Francesc Alabau tinha uma fábrica de indianas no Carrer d'en Botella em 1763. Quantos teares anunciava o aluguel de 1793?",
+    "more": "Doze mesas de estampagem e duas salas com dezesseis teares cada, mais oficina de mulheres. A cidade licitou a reabilitação integral em 2021."
+   },
+   "es": {
+    "hook": "El tejedor de seda Francesc Alabau tenía una fábrica de indianas en el Carrer d'en Botella en 1763. ¿Cuántos telares ofrecía el anuncio de 1793?",
+    "more": "Doce mesas para pintadores y dos naves con dieciséis telares cada una, más un taller de mujeres. La ciudad licitó la rehabilitación integral en 2021."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Alabau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q116036059": {
+   "title": {
+    "en": "Magatzems Nadal",
+    "pt": "Armazéns Nadal",
+    "es": "Almacenes Nadal"
+   },
+   "en": {
+    "hook": "Antoni Nadal bought a Sant Pau orchard in 1782 and raised warehouses on Tàpies and Nou de la Rambla. What municipal school is there now?",
+    "more": "The Can Xatarra workshop school, in the surviving Tàpies 6 block listed for Raval industrial heritage."
+   },
+   "pt": {
+    "hook": "Antoni Nadal comprou uma horta de Sant Pau em 1782 e ergueu armazéns na Tàpies e Nou de la Rambla. Que escola municipal há hoje?",
+    "more": "A escola-oficina Can Xatarra, no bloco sobrevivente da Tàpies 6 listado no patrimônio industrial do Raval."
+   },
+   "es": {
+    "hook": "Antoni Nadal compró un huerto de Sant Pau en 1782 y levantó almacenes en Tàpies y Nou de la Rambla. ¿Qué escuela municipal hay hoy?",
+    "more": "La escuela-taller Can Xatarra, en el bloque conservado de Tàpies 6 catalogado como patrimonio industrial del Raval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Magatzems_Nadal"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Can Xatarra occupancy: verify before sessions"
+  },
+  "Q19256674": {
+   "title": {
+    "en": "Forn de la Concepció",
+    "pt": "Forno de la Concepció",
+    "es": "Horno de la Concepció"
+   },
+   "en": {
+    "hook": "Josep Suñer's circa-1900 modernist bakery shop fronts Girona 74. Why do historians like this ordinary bakery?",
+    "more": "It shows modernisme reached everyday trade, not only bourgeois mansions. The painted glass panels and carved counter survive though baking stopped."
+   },
+   "pt": {
+    "hook": "A padaria modernista de cerca de 1900 de Josep Suñer fica no Girona 74. Por que historiadores gostam desta padaria comum?",
+    "more": "Mostra que o modernismo chegou ao comércio cotidiano, não só a mansões burguesas. Os painéis de vidro pintado e o balcão esculpido restam, sem mais assar pão."
+   },
+   "es": {
+    "hook": "La panadería modernista de hacia 1900 de Josep Suñer está en Girona 74. ¿Por qué gusta a los historiadores esta panadería corriente?",
+    "more": "Muestra que el modernismo llegó al comercio diario, no solo a mansiones burguesas. Los paneles de vidrio pintado y el mostrador tallado siguen, aunque ya no se hornea."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Forn_de_la_Concepci%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "shop no longer a bakery: verify current use"
+  },
+  "Q3813596": {
+   "title": {
+    "en": "Gaixample",
+    "pt": "Gaixample",
+    "es": "Gaixample"
+   },
+   "en": {
+    "hook": "Gaixample blends gai and Eixample for the late-20th-century gay strip of bars and shops. Which street packs the densest venues?",
+    "more": "Diputació between Aribau and Villarroel, inside the rectangle of Balmes, Gran Via, Comte d'Urgell and Aragó."
+   },
+   "pt": {
+    "hook": "Gaixample mistura gai e Eixample na faixa gay de bares e lojas do fim do século XX. Qual rua concentra mais locais?",
+    "more": "Diputació entre Aribau e Villarroel, no retângulo de Balmes, Gran Via, Comte d'Urgell e Aragó."
+   },
+   "es": {
+    "hook": "Gaixample mezcla gai y Eixample en la franja gay de bares y tiendas de finales del siglo XX. ¿Qué calle concentra más locales?",
+    "more": "Diputació entre Aribau y Villarroel, dentro del rectángulo de Balmes, Gran Via, Comte d'Urgell y Aragó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Gaixample"
+   ],
+   "confidence": "medium (single Catalan source; informal toponym)",
+   "validity": "venue mix changes: treat as area name, not a venue list"
+  },
+  "Q34181164": {
+   "title": {
+    "en": "Cinema Padró",
+    "pt": "Cinema Padró",
+    "es": "Cine Padró"
+   },
+   "en": {
+    "hook": "Carrer de la Cera 31 opened as Teatre Ambigú Barcelonès in 1897, then Palacio Parisién. When did Cinema Padró start?",
+    "more": "On 16 September 1922, with a bill including Entre llamas and El compañero nocturno de Torchy."
+   },
+   "pt": {
+    "hook": "O Carrer de la Cera 31 abriu como Teatre Ambigú Barcelonès em 1897, depois Palacio Parisién. Quando começou o Cinema Padró?",
+    "more": "Em 16 de setembro de 1922, com um programa que incluía Entre llamas e El compañero nocturno de Torchy."
+   },
+   "es": {
+    "hook": "Carrer de la Cera 31 abrió como Teatre Ambigú Barcelonès en 1897 y luego Palacio Parisién. ¿Cuándo empezó el Cinema Padró?",
+    "more": "El 16 de septiembre de 1922, con un programa que incluía Entre llamas y El compañero nocturno de Torchy."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cinema_Padr%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q111747507": {
+   "skip": "disappeared Raval house-factory on Sant Pau 89–93; thin remains narrative"
+  },
+  "Q5046067": {
+   "title": {
+    "en": "Carrer d'Aragó",
+    "pt": "Carrer d'Aragó",
+    "es": "Calle de Aragón"
+   },
+   "en": {
+    "hook": "Cerdà's letter-L street was named for Aragon in Víctor Balaguer's 1863 Eixample labelling plan. When was that name approved?",
+    "more": "On 25 October 1863. It runs between Carrer de València to the north and Consell de Cent to the south."
+   },
+   "pt": {
+    "hook": "A rua letra L de Cerdà recebeu o nome de Aragão no plano de rotulação de Víctor Balaguer em 1863. Quando o nome foi aprovado?",
+    "more": "Em 25 de outubro de 1863. Corre entre o Carrer de València ao norte e Consell de Cent ao sul."
+   },
+   "es": {
+    "hook": "La calle letra L de Cerdà recibió el nombre de Aragón en el plan de rotulación de Víctor Balaguer de 1863. ¿Cuándo se aprobó ese nombre?",
+    "more": "El 25 de octubre de 1863. Discurre entre la calle de València al norte y Consell de Cent al sur."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Arag%C3%B3n_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q18644199": {
+   "title": {
+    "en": "Carrer de Girona",
+    "pt": "Carrer de Girona",
+    "es": "Calle de Gerona"
+   },
+   "en": {
+    "hook": "Cerdà's street 33 honours the Catalan capital Girona in Balaguer's Eixample names. When was the name finally approved?",
+    "more": "On 1 January 1900, though Balaguer had proposed it around 1865."
+   },
+   "pt": {
+    "hook": "A rua 33 de Cerdà homenageia a capital catalã Girona nos nomes do Eixample de Balaguer. Quando o nome foi aprovado de fato?",
+    "more": "Em 1 de janeiro de 1900, embora Balaguer a tivesse proposto por volta de 1865."
+   },
+   "es": {
+    "hook": "La calle 33 de Cerdà honra a la capital catalana Girona en los nombres del Ensanche de Balaguer. ¿Cuándo se aprobó el nombre?",
+    "more": "El 1 de enero de 1900, aunque Balaguer lo había propuesto hacia 1865."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Gerona_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q33230354": {
+   "title": {
+    "en": "Cine Fantasio",
+    "pt": "Cine Fantasio",
+    "es": "Cine Fantasio"
+   },
+   "en": {
+    "hook": "Passeig de Gràcia 69 opened as Fantasio on 4 April 1931 under Luis Cabezas. What comfort made it famous in summer?",
+    "more": "Air conditioning rare for cinemas then. In 1963 Spain premiered Orson Welles's The Trial here; Balañá later fitted 812 seats."
+   },
+   "pt": {
+    "hook": "O Passeig de Gràcia 69 abriu como Fantasio em 4 de abril de 1931 sob Luis Cabezas. Que conforto o fez famoso no verão?",
+    "more": "Ar-condicionado raro nos cinemas da época. Em 1963 estreou na Espanha O processo de Orson Welles; Balañá depois deixou 812 lugares."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia 69 abrió como Fantasio el 4 de abril de 1931 bajo Luis Cabezas. ¿Qué confort lo hizo famoso en verano?",
+    "more": "Aire acondicionado poco habitual entonces. En 1963 se estrenó en España El proceso de Orson Welles; Balañá dejó luego 812 localidades."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Fantasio"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q131932570": {
+   "title": {
+    "en": "Casa-fàbrica Pi",
+    "pt": "Casa-fábrica Pi",
+    "es": "Casa-fábrica Pi"
+   },
+   "en": {
+    "hook": "Indianes maker Albert Pi sought dryer permits on Sant Antoni Abat from 1797, then bought onto Sant Climent. Who bought it at auction in 1828?",
+    "more": "Infantry sub-lieutenant Josep Borrell i Monreal, after creditors forced a sale in 1825. Pau Ribas later kept a textile shop here."
+   },
+   "pt": {
+    "hook": "O fabricante de indianas Albert Pi pediu licenças de estendedor no Sant Antoni Abat desde 1797 e comprou no Sant Climent. Quem a comprou em hasta em 1828?",
+    "more": "O subtenente de infantaria Josep Borrell i Monreal, após credores forçarem a venda em 1825. Pau Ribas depois teve loja de tecidos aqui."
+   },
+   "es": {
+    "hook": "El fabricante de indianas Albert Pi pidió permisos de tendedero en Sant Antoni Abat desde 1797 y compró en Sant Climent. ¿Quién la compró en subasta en 1828?",
+    "more": "El subteniente de infantería Josep Borrell i Monreal, tras forzar los acreedores la venta en 1825. Pau Ribas tuvo luego aquí una tienda de tejidos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124155044": {
+   "title": {
+    "en": "Casa Pere Torras i Lleó",
+    "pt": "Casa Pere Torras i Lleó",
+    "es": "Casa Pere Torras i Lleó"
+   },
+   "en": {
+    "hook": "Pere Torras bought Riereta land in 1841 and raised a house later called the Huguet, Petit, Guillamot factory. Who drafted it?",
+    "more": "Apparently architect Ramon Molet. Later Igualada industrial Narcís Castells ran a cylindrical card mill here with Manuel Barral."
+   },
+   "pt": {
+    "hook": "Pere Torras comprou terreno na Riereta em 1841 e ergueu a casa depois chamada fábrica Huguet, Petit, Guillamot. Quem a projetou?",
+    "more": "Ao que parece o arquiteto Ramon Molet. Depois o industrial de Igualada Narcís Castells teve aqui fábrica de cardas cilíndricas com Manuel Barral."
+   },
+   "es": {
+    "hook": "Pere Torras compró terreno en Riereta en 1841 y levantó la casa luego llamada fábrica Huguet, Petit, Guillamot. ¿Quién la proyectó?",
+    "more": "Al parecer el arquitecto Ramon Molet. Luego el industrial igualadino Narcís Castells tuvo aquí una fábrica de cardas cilíndricas con Manuel Barral."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Torras_i_Lle%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; architect attributed)"
+  },
+  "Q20104660": {
+   "title": {
+    "en": "Jaciment de Sant Pau del Camp",
+    "pt": "Sítio de Sant Pau del Camp",
+    "es": "Yacimiento de Sant Pau del Camp"
+   },
+   "en": {
+    "hook": "Under Sant Pau gardens and the Civil Guard barracks, digs in the early 1990s found Bronze Age and Neolithic layers. What Roman find sparked the survey?",
+    "more": "A necropolis and villa located in 1989 during parking works, plus a late-antique cemetery from the 4th–6th centuries nearby."
+   },
+   "pt": {
+    "hook": "Sob os jardins de Sant Pau e o quartel da Guàrdia Civil, escavações do início dos anos 1990 acharam Bronze e Neolítico. Que achado romano impulsionou a prospeção?",
+    "more": "Uma necrópole e villa localizadas em 1989 em obras de estacionamento, e uma necrópole tardoantiga dos séculos IV–VI por perto."
+   },
+   "es": {
+    "hook": "Bajo los jardines de Sant Pau y el cuartel de la Guardia Civil, excavaciones de inicios de los 1990 hallaron Bronce y Neolítico. ¿Qué hallazgo romano impulsó la prospección?",
+    "more": "Una necrópolis y villa localizadas en 1989 en obras de aparcamiento, y una necrópolis tardoantigua de los siglos IV–VI cerca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Jaciment_arqueol%C3%B2gic_de_Sant_Pau_del_Camp"
+   ],
+   "confidence": "medium (single Catalan source; remains not openly visible)"
+  },
+  "Q130241082": {
+   "title": {
+    "en": "Filatura Tomàs Coma",
+    "pt": "Fiação Tomàs Coma",
+    "es": "Hilatura Tomàs Coma"
+   },
+   "en": {
+    "hook": "Locals called Tomàs Coma's 1842 worsted mill on Peracamps and Cid the Vapor Vell de la Llana. What prize did he win in 1845?",
+    "more": "The Cross of Isabel the Catholic at Madrid's exhibition, confirmed again in 1850. The factory is gone."
+   },
+   "pt": {
+    "hook": "Os locais chamavam a fiação de estamagem de 1842 de Tomàs Coma em Peracamps e Cid de Vapor Vell de la Llana. Que prêmio ganhou em 1845?",
+    "more": "A Cruz de Isabel a Católica na exposição de Madri, confirmada de novo em 1850. A fábrica desapareceu."
+   },
+   "es": {
+    "hook": "Los vecinos llamaban a la hilatura de estambre de 1842 de Tomàs Coma en Peracamps y Cid Vapor Vell de la Llana. ¿Qué premio ganó en 1845?",
+    "more": "La Cruz de Isabel la Católica en la exposición de Madrid, confirmada otra vez en 1850. La fábrica ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Filatura_d%27estam_de_Tom%C3%A0s_Coma"
+   ],
+   "confidence": "medium (single Catalan source; factory gone)"
+  },
+  "Q18176944": {
+   "title": {
+    "en": "Cases Josefa Villanueva",
+    "pt": "Casas Josefa Villanueva",
+    "es": "Casas Josefa Villanueva"
+   },
+   "en": {
+    "hook": "Cuban textile heiress Josefa Villanueva commissioned Juli Fossas for twin houses on Roger de Llúria and València in 1904. What hallmark is missing one corner?",
+    "more": "An open stone tribune; the València-side twin was removed around the 1930s. Building finished in 1909."
+   },
+   "pt": {
+    "hook": "A herdeira de tecidos de Cuba Josefa Villanueva encarregou a Juli Fossas casas gêmeas em Roger de Llúria e València em 1904. Que marco falta numa esquina?",
+    "more": "Uma tribuna aberta de pedra; a gêmea do lado València foi retirada por volta dos anos 1930. A obra terminou em 1909."
+   },
+   "es": {
+    "hook": "La heredera textil cubana Josefa Villanueva encargó a Juli Fossas casas gemelas en Roger de Llúria y València en 1904. ¿Qué sello falta en una esquina?",
+    "more": "Una tribuna abierta de piedra; la gemela del lado València se retiró hacia los años 1930. La obra acabó en 1909."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Josefa_Villanueva",
+    "https://es.wikipedia.org/wiki/Casas_Josefa_Villanueva"
+   ],
+   "confidence": "high (ca + es agree on Fossas, 1904–1909, lost tribune)"
+  }
+ }
+}
