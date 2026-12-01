@@ -13,6 +13,8 @@ Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, b
   - Artigos que são a cidade, a região ou uma estação (ex.: "Barcelona", "Principado de Cataluña") são descartados.
 - **Disparo por proximidade.** Raio padrão de 35 m (o dobro para ícones). Fila ordenada por camada e distância, e descarta o que ficou para trás.
 - **Histórias curtas** (v3): cada ponto começa com um gancho de 2 frases. "Conta mais" toca o próximo trecho curto, quantas vezes a pessoa quiser.
+- **Memória da cidade** (v3.4): nas áreas de teste, as histórias saem de `memoria/places/` — lugares coletados em todas as línguas da Wikipédia (`tools/collect.html`), unidos pelo Wikidata, com camada pela soma das visitas; texto escrito a partir dessa memória (inglês como pivô) e traduzido no fim para pt e es. Por enquanto: 15 lugares em Lisboa e 27 em Barcelona, ao longo das rotas. O resto ainda vem da Wikipédia ao vivo.
+- **Gostei / Não curti** (v3.3): ficam marcados na história; "Não curti" numa história tocando passa para a próxima.
 - **Idioma** (v3.2): seletor PT · EN · ES na barra de cima. Muda de uma vez a tela, a voz e a Wikipédia usada. A cidade não muda o idioma. O catalão saiu (D23).
 - **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido. A voz é escolhida em Ajustes, com amostra; "Automática" prefere as vozes Premium/Aprimoradas do aparelho.
 - **Modo simulação** com roteiros prontos (Lisboa: Praça do Comércio → Sé → Santa Luzia → Castelo; Barcelona: Pl. Catalunya → Catedral → Pl. del Rei → Santa Maria del Mar → Born). Tocar no mapa move o ponto. Serve para testar de casa.

@@ -23,11 +23,11 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `mode` | `here` (real GPS), `lis` or `bcn` (simulation) |
 | `lang` | language of screen, voice and content: `pt`, `en`, `es` (v3.2+, chosen in the top bar; `ca` only in logs before v3.2) |
 | `type` | event type (below) |
-| `key` | point id: `w:<lang>:<pageid>` (Wikipedia) or `o:<nodeid>` (OSM) |
+| `key` | point id: `w:<lang>:<pageid>` (Wikipedia), `o:<nodeid>` (OSM) or `m:<Wikidata id>` (city memory, v3.4+) |
 | `title` | point title |
 | `layer` | 0–3 |
-| `src` | `wiki` or `osm` |
-| `views` | 30-day pageviews (0 for OSM) |
+| `src` | `wiki`, `osm` or `mem` (text from `memoria/places/<city>.hooks.json`, v3.4+) |
+| `views` | 30-day pageviews (0 for OSM; for `mem`, summed over every language of the article) |
 | `lat`, `lon` | user position (5 decimals) |
 
 ### Base columns — added in v2 (appended)
@@ -63,3 +63,7 @@ Per person, then median across people, per city and layer: completion = finished
 ## Comparing versions
 
 Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes from repeated `deeper` (one per "Conta mais" tap); in v2 `narrated` read up to 4 sentences and `deeper` re-read 10. So completion and `chars` are not comparable across v2 and v3: compare cities and layers within one version.
+
+### v3.3–v3.4 notes
+- `like` / `dislike` (v3.3): one per story (a second tap on the same button logs nothing). A `dislike` on the story that is playing stops it and plays the next; count it as an end, like `skip`.
+- `mem` stories (v3.4): `narrated` is the written hook; the first `deeper` plays the written second part (`part` = 1); further taps say there is nothing more and are still logged as `deeper` without `part`. Layers of `mem` stories come from the city memory (summed views across languages), not from the per-language thresholds.

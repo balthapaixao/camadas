@@ -223,6 +223,16 @@ def object_keys(body):
     return keys
 
 
+def check_city_memory(errors):
+    """memoria/places: every hooks file valid (scripts/memory.py check), so a batch PR cannot break the app."""
+    if not (ROOT / "scripts" / "memory.py").exists() or not (ROOT / "memoria" / "places").exists():
+        return
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "memory.py"), "check"], capture_output=True, text=True)
+    if r.returncode:
+        errors.append("city memory: " + "; ".join(l.strip("- ").strip() for l in r.stdout.splitlines() if l.startswith("  -"))[:600])
+
+
 def check_csv_contract(errors):
     html = ROOT / "index.html"
     if not html.exists():
@@ -268,6 +278,7 @@ def cmd_check(args):
     check_branch_has_checkpoint(errors, warnings)
     check_skills(errors)
     check_csv_contract(errors)
+    check_city_memory(errors)
     check_decisions(errors)
     check_secrets(errors)
     for w in warnings:

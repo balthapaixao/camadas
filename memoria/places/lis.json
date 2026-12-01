@@ -1,0 +1,276 @@
+{
+ "city": "lis",
+ "built": "2026-12-01",
+ "source": "tools/collect.html: Wikipedia geosearch in pt, en, es, ca; merged by Wikidata item; total = summed 30-day pageviews",
+ "coverage": "route corridor only (places within 40 m of the simulated Lisbon route). Thresholds and counts are from the whole test box. Run tools/collect.html for every place in the box.",
+ "box": [
+  38.7,
+  -9.15,
+  38.722,
+  -9.12
+ ],
+ "langs": [
+  "pt",
+  "en",
+  "es",
+  "ca"
+ ],
+ "thresholds_total_views_30d": [
+  1827,
+  1210,
+  146
+ ],
+ "articles_per_lang": {
+  "pt": 103,
+  "en": 113,
+  "es": 65,
+  "ca": 30
+ },
+ "places_in_box": 205,
+ "excluded": {
+  "Q815177": "Siege of Lisbon: an event, not a place (candidate for memoria/lis.md)",
+  "Q118906960": "Padrão da Légua: a place in Matosinhos with wrong coordinates on pt.wikipedia"
+ },
+ "places": [
+  {
+   "id": "Q636780",
+   "lat": 38.71389,
+   "lon": -9.13361,
+   "layer": 0,
+   "total": 5143,
+   "views": {
+    "pt": 1604,
+    "en": 3034,
+    "es": 496,
+    "ca": 9
+   },
+   "titles": {
+    "pt": "Castelo de São Jorge",
+    "en": "São Jorge Castle",
+    "es": "Castillo de San Jorge (Lisboa)",
+    "ca": "Castell de Sant Jordi de Lisboa"
+   },
+   "route_m": 10
+  },
+  {
+   "id": "Q432290",
+   "lat": 38.70972,
+   "lon": -9.13306,
+   "layer": 0,
+   "total": 3851,
+   "views": {
+    "pt": 866,
+    "en": 2360,
+    "es": 625
+   },
+   "titles": {
+    "pt": "Sé de Lisboa",
+    "en": "Lisbon Cathedral",
+    "es": "Catedral de Lisboa"
+   },
+   "route_m": 25
+  },
+  {
+   "id": "Q985517",
+   "lat": 38.71222,
+   "lon": -9.13,
+   "layer": 0,
+   "total": 2974,
+   "views": {
+    "pt": 363,
+    "en": 2611
+   },
+   "titles": {
+    "pt": "Alfama",
+    "en": "Alfama"
+   },
+   "route_m": 3
+  },
+  {
+   "id": "Q637590",
+   "lat": 38.7084,
+   "lon": -9.1368,
+   "layer": 0,
+   "total": 2014,
+   "views": {
+    "en": 1754,
+    "es": 260
+   },
+   "titles": {
+    "en": "Rua Augusta Arch",
+    "es": "Arco de la Rua Augusta"
+   },
+   "route_m": 22
+  },
+  {
+   "id": "Q999002",
+   "lat": 38.70778,
+   "lon": -9.13639,
+   "layer": 0,
+   "total": 1827,
+   "views": {
+    "pt": 1347,
+    "es": 454,
+    "ca": 26
+   },
+   "titles": {
+    "pt": "Praça do Comércio",
+    "es": "Praça do Comércio",
+    "ca": "Praça do Comércio"
+   },
+   "route_m": 5
+  },
+  {
+   "id": "Q2976487",
+   "lat": 38.71,
+   "lon": -9.13361,
+   "layer": 1,
+   "total": 1278,
+   "views": {
+    "pt": 258,
+    "en": 811,
+    "es": 209
+   },
+   "titles": {
+    "pt": "Igreja de Santo António de Lisboa",
+    "en": "Church of Saint Anthony of Lisbon",
+    "es": "Iglesia de San Antonio (Lisboa)"
+   },
+   "route_m": 28
+  },
+  {
+   "id": "Q18476235",
+   "lat": 38.70751,
+   "lon": -9.13646,
+   "layer": 2,
+   "total": 423,
+   "views": {
+    "en": 423
+   },
+   "titles": {
+    "en": "Statue of José I of Portugal"
+   },
+   "route_m": 5
+  },
+  {
+   "id": "Q7232693",
+   "lat": 38.70855,
+   "lon": -9.1364,
+   "layer": 2,
+   "total": 196,
+   "views": {
+    "en": 184,
+    "es": 12
+   },
+   "titles": {
+    "en": "Supreme Court of Justice (Portugal)",
+    "es": "Supremo Tribunal de Justicia de Portugal"
+   },
+   "route_m": 15
+  },
+  {
+   "id": "Q5994160",
+   "lat": 38.7118,
+   "lon": -9.13044,
+   "layer": 3,
+   "total": 138,
+   "views": {
+    "pt": 70,
+    "en": 46,
+    "es": 22
+   },
+   "titles": {
+    "pt": "Igreja de Santa Luzia (Lisboa)",
+    "en": "Igreja de Santa Luzia (Lisbon)",
+    "es": "Iglesia de Santa Lucía (Lisboa)"
+   },
+   "route_m": 18
+  },
+  {
+   "id": "Q17389986",
+   "lat": 38.71017,
+   "lon": -9.13274,
+   "layer": 3,
+   "total": 135,
+   "views": {
+    "en": 120,
+    "es": 15
+   },
+   "titles": {
+    "en": "Cadeia do Aljube",
+    "es": "Cadeia do Aljube"
+   },
+   "route_m": 2
+  },
+  {
+   "id": "Q17118523",
+   "lat": 38.71175,
+   "lon": -9.13082,
+   "layer": 3,
+   "total": 38,
+   "views": {
+    "pt": 38
+   },
+   "titles": {
+    "pt": "Igreja de Santiago (Lisboa)"
+   },
+   "route_m": 34
+  },
+  {
+   "id": "Q6837314",
+   "lat": 38.71169,
+   "lon": -9.13021,
+   "layer": 3,
+   "total": 32,
+   "views": {
+    "es": 32
+   },
+   "titles": {
+    "es": "Mirador de Santa Lucía"
+   },
+   "route_m": 4
+  },
+  {
+   "id": "Q25444334",
+   "lat": 38.71229,
+   "lon": -9.1302,
+   "layer": 3,
+   "total": 24,
+   "views": {
+    "pt": 24
+   },
+   "titles": {
+    "pt": "Porta do Sol (Lisboa)"
+   },
+   "route_m": 16
+  },
+  {
+   "id": "Q25430497",
+   "lat": 38.70922,
+   "lon": -9.13413,
+   "layer": 3,
+   "total": 12,
+   "views": {
+    "pt": 12
+   },
+   "titles": {
+    "pt": "Arco Escuro"
+   },
+   "route_m": 34
+  },
+  {
+   "id": "Q1786441",
+   "lat": 38.71167,
+   "lon": -9.13056,
+   "layer": 3,
+   "total": 11,
+   "views": {
+    "en": 11
+   },
+   "titles": {
+    "en": "Santiago, Lisbon"
+   },
+   "route_m": 13
+  }
+ ]
+}

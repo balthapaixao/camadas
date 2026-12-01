@@ -180,6 +180,13 @@ def run(args):
                     page.select_option("#lang", "pt")
                     page.wait_for_timeout(200)
                     notes.append("language picker: en and es screens checked")
+                    # D26: outside the city memory the app stays silent and says so.
+                    r = page.evaluate("""async()=>{ setPos(38.7400,-9.1500); await refreshSrc('wiki',true);
+                        await new Promise(r=>setTimeout(r,300));
+                        return {status:document.getElementById('status').textContent, queue:S.queue.length} }""")
+                    if "memória" not in r["status"]:
+                        fails.append(f"outside the memory: status should say there are no stories yet, got '{r['status']}'")
+                    notes.append(f"outside the memory: '{r['status']}'")
                 if shots and city == "lis":
                     page.screenshot(path=str(shots / f"idle-{scheme}.png"))
                 # Silent voice: each utterance "plays" for 1.2 s.
@@ -214,6 +221,18 @@ def run(args):
                     if shots and scheme == "light":
                         page.screenshot(path=str(shots / f"more-{city}-{scheme}.png"))
 
+                # Reactions: "Gostei" marks the story; "Não curti" on a playing story stops it.
+                if scheme == "light":
+                    page.wait_for_function("S.current!==null", timeout=30000)
+                    page.click("#btnLike")
+                    if page.get_attribute("#btnLike", "aria-pressed") != "true":
+                        fails.append(f"{scheme}/{city}: 'Gostei' not shown as pressed")
+                    page.wait_for_function("S.current!==null", timeout=30000)
+                    playing = page.evaluate("S.current.key")
+                    page.click("#btnDislike")
+                    page.wait_for_timeout(200)
+                    if page.evaluate("S.current&&S.current.key") == playing:
+                        fails.append(f"{scheme}/{city}: 'Não curti' did not stop the playing story")
                 page.wait_for_timeout(args.walk * 1000)
                 page.click("#btnStop")
                 page.wait_for_timeout(300)
@@ -223,7 +242,7 @@ def run(args):
                     # Outside the cached areas with every Overpass server down (blocked here):
                     # Wikipedia still works, the status says so briefly, and retries back off.
                     r = page.evaluate("""async()=>{
-                        clearInterval(S.simTimer); setPos(41.4036,2.1744);
+                        clearInterval(S.simTimer); S.live=true; S.osm=true; resetFetchState(); setPos(41.4036,2.1744);
                         await new Promise(r=>setTimeout(r,2500));
                         const a={fails:S.fs.osm.fails, wait:S.fs.osm.retry-Date.now(), status:document.getElementById('status').textContent};
                         await refreshSrc('osm',true);
@@ -239,24 +258,36 @@ def run(args):
                     fails.append(f"{scheme}/{city}: CSV header changed: {header[:12]}")
                 by = lambda t: [e for e in log if e["type"] == t]
                 narrated, finished, skips, deeper = by("narrated"), by("finished"), by("skip"), by("deeper")
-                # Each narrated/deeper ends in finished or skip, except the one cut by Pausar.
-                ended = len(finished) + len(skips)
+                # Each narrated/deeper ends in finished, skip or a dislike that stopped it,
+                # except the one cut by Pausar.
+                ended = len(finished) + len(skips) + len(by("dislike"))
                 started = len(narrated) + len(deeper)
-                if ended < started - 1:
+                # A hook cut by "Conta mais" is not silent: the deeper event records it.
+                if ended < started - 1 - len(deeper):
                     fails.append(f"{scheme}/{city}: {started} started, only {ended} finished or skipped")
                 osm = [e for e in by("fetch") if e.get("fetch_src") == "osm"]
                 if osm and any(e.get("fetch_via") != "cache" for e in osm):
                     fails.append(f"{scheme}/{city}: OSM not served from cache: {[e.get('fetch_via') for e in osm]}")
                 if any(e.get("fetch_err") for e in by("fetch") if e.get("fetch_src") == "wiki"):
                     fails.append(f"{scheme}/{city}: Wikipedia fetch error")
-                if not any(e.get("cue") == 1 for e in narrated if e.get("src") == "wiki"):
+                if not any(e.get("cue") == 1 for e in narrated if e.get("src") in ("wiki", "mem")):
                     notes.append(f"{scheme}/{city}: no first-story cue logged")
+                # v3.5 (D26): by default only the city memory speaks.
+                live_src = [e for e in narrated if e.get("src") in ("wiki", "osm")]
+                if live_src:
+                    fails.append(f"{scheme}/{city}: {len(live_src)} stories from live sources with memory-only on")
+                # Inside the test areas the city memory must be in use (src "mem", key "m:<Wikidata id>").
+                mem = [e for e in narrated if e.get("src") == "mem"]
+                if not mem:
+                    fails.append(f"{scheme}/{city}: no story played from the city memory")
+                elif not all(str(e.get("key", "")).startswith("m:Q") for e in mem):
+                    fails.append(f"{scheme}/{city}: memory stories without a Wikidata key")
                 apps = {e.get("app") for e in log}
                 real_errors = [e for e in errors if "net::ERR" not in e and "Failed to load resource" not in e]
                 if real_errors:
                     fails.append(f"{scheme}/{city}: console errors: {real_errors[:3]}")
                 layers = [sum(1 for e in narrated if e.get("layer") == l) for l in range(4)]
-                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} "
+                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} mem={len(mem)} "
                              f"finished={len(finished)} skip={len(skips)} deeper={len(deeper)} layers={layers}")
         browser.close()
     httpd.shutdown()

@@ -141,3 +141,34 @@ Balthazar's answers:
 - Cost, stated before he chose: Catalan Wikipedia has the most neighbourhood articles in Barcelona (**[Measured]** 555 vs 329 in Spanish along the route; README). Layer 3 in Barcelona will be thinner in Spanish.
 - **[Measured]** Lisbon in Spanish gives 0 icons and 1 known: thresholds are per language, not per city and language. Not changed yet (open question).
 - Undo: restore the `lang` select in Ajustes and `CITIES[v].lang` on city change (v3.1).
+
+## 2026-12-01 (night) — Reactions and the city memory (Balthazar + Claude)
+
+### D24. Like and dislike act (v3.3)
+- Balthazar: "os botões de gostei e não gostei ainda não têm funções" (they only logged).
+- Now: the pressed button stays marked on that story (✓) with a short confirmation and vibration; one event per story. "Não curti" on the story that is playing stops it and goes to the next.
+- They do **not** reorder the next stories: personalising the queue during the test would bias the layer comparison (same reasoning as D11). Backlog 15.
+- Undo: restore the two one-line handlers (v3.2).
+
+### D25. Stories come from a central city memory, written once and translated at the end (v3.4)
+- Decision (Balthazar, 22:41), for both problems of D23 (Barcelona without Catalan; layers sinking in a foreign language): gather as much as possible, centralise it in the memory, write the text from the memory, not straight from the sites, and translate only at the end. Asked: **Claude writes** (no API key), **English pivot**, **test areas first**.
+- `tools/collect.html` gathers every geotagged article in the box in all source languages, merges by Wikidata and sets layers from summed views. **[Measured]** 2026-12-01: Lisbon box 205 places (articles: pt 103, en 113, es 65, ca 30; 132 exist in one language only); Barcelona box 1,732 places (ca 1,536, es 407, en 166, pt 19; 1,411 in one language only). It runs in the browser because neither this workspace nor the Mac VM can reach Wikipedia.
+- `memoria/places/<city>.json` (facts) + `<city>.hooks.json` (text: English hook + one more part, then pt and es). v3.4 covers 15 Lisbon places and 27 Barcelona places along the simulated routes (Barcelona: 27 of 84 within 40 m). Draft, not reviewed.
+- Inside the test boxes, a memory place plays from the memory in any of the three languages and keeps the memory's layer. **[Measured]** branch preview, live Wikipedia: Barcelona in Portuguese played 6 of 6 stories from the memory, Catalan-only places included; Lisbon in Spanish now has 5 icons (was 0, D23).
+- Places not yet written still play from live Wikipedia (transitional); OSM plaques unchanged.
+- CSV: `src` `mem`, `key` `m:<Wikidata id>`; v1 columns unchanged.
+- Undo: delete `memoria/places/`; the app falls back to live Wikipedia.
+
+### D26. Silent outside the city memory (v3.5)
+- Decision (Balthazar, 23:18): outside the regions the memory covers, the app stays silent instead of reading live Wikipedia.
+- Default: only places with text in `memoria/places/*.hooks.json` are played; OSM plaques and live Wikipedia are off. Status: "Aqui ainda não há histórias na memória da cidade." A testing switch in Ajustes ("Fora da memória, ler Wikipédia e OSM ao vivo") brings the old behaviour back.
+- Consequence: coverage of the memory is now coverage of the product. That is why D27 exists.
+- Undo: default `S.live = true`.
+
+### D27. The city memory is written in parallel batches by any person or AI tool
+- Balthazar asked how to parallelise and whether other AIs (Cursor and others) can collect.
+- `scripts/memory.py` (stdlib): `collect` (all languages, merged by Wikidata; Python port of tools/collect.html), `plan` (batches of 20, nearest to the route first), `sources` (intros of a batch in every language → `memoria/places/sources/<batch>.json`, the only material a writer may use), `check` (schema, three languages, lengths, sources, care rules), `merge`, `status`. Skill `memory-batch` is the procedure.
+- Parallel without conflicts: each batch is its own files (`batches/<batch>.todo.json`, `batches/<batch>.hooks.json`, `sources/<batch>.json`); one PR per batch; only `merge` touches `<city>.hooks.json`, one at a time. A human assigns batches to tools. A different model reviews each batch against its sources file; only a human sets `reviewed`.
+- `handoff.py check` now runs `memory.py check`, so a broken batch cannot reach `main`.
+- Network: `collect` and `sources` need https to *.wikipedia.org (a laptop terminal, Cursor, Codex with internet). The Claude workspace here cannot reach Wikipedia; it writes from sources files others fetched, or collects through the browser.
+- **[Hypothesis]** About 20 places per batch per agent session; the Barcelona box (~1,700 places, many one-sentence Catalan stubs that will end as `skip`) is roughly 85 batches.
