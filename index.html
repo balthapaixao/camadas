@@ -43,10 +43,16 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .chip .n{color:var(--muted);font-variant-numeric:tabular-nums}
 #sheet{background:var(--surface);border-top:1px solid var(--line);z-index:500;
   padding:10px max(14px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 10px) max(14px,env(safe-area-inset-left,0px));
-  display:flex;flex-direction:column;gap:8px;max-height:45vh;overflow:auto}
+  display:flex;flex-direction:column;gap:8px;max-height:45vh;overflow:hidden}
+/* v2.2: actions stay visible; only the story text scrolls (docs/UX-REVIEW.md, P0). */
+#sheet button{min-height:44px}
+.now{display:flex;flex-direction:column;min-height:0}
+.now[hidden]{display:none}
+.now .badge{align-self:flex-start}
+.now .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;flex:none}
 .status{font-size:13px;color:var(--muted)}
 .now h2{font:600 18px/1.2 var(--display);margin:2px 0 4px;text-wrap:balance}
-.now p{margin:0;max-width:65ch}
+.now p{margin:0;max-width:65ch;min-height:3em;overflow:auto;overscroll-behavior:contain}
 .badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;border-radius:4px;padding:2px 6px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .src{font-size:12px;color:var(--muted)}
@@ -88,7 +94,7 @@ dialog h3{font:600 18px var(--display);margin:0 0 10px}
     <h2 id="nowTitle"></h2>
     <p id="nowText"></p>
     <div class="src" id="nowSrc"></div>
-    <div class="row" style="margin-top:8px">
+    <div class="actions">
       <button id="btnLike" type="button">Gostei</button>
       <button id="btnDislike" type="button">Não curti</button>
       <button id="btnSkip" type="button">Pular</button>
@@ -154,7 +160,7 @@ const LAYERS = [
   {id:2, name:"Da cidade", color:"--l2"},
   {id:3, name:"Do bairro", color:"--l3"},
 ];
-const APP_VERSION = "v2.1-2026-12-01";
+const APP_VERSION = "v2.2-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -210,6 +216,12 @@ function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+// v2.2: dark or white text on a coloured badge, whichever contrasts more (WCAG relative luminance).
+function onColor(hex){
+  const c=(hex.match(/[0-9a-f]{2}/gi)||["ff","ff","ff"]).slice(0,3).map(x=>{const v=parseInt(x,16)/255;return v<=0.03928?v/12.92:((v+0.055)/1.055)**2.4;});
+  const l=0.2126*c[0]+0.7152*c[1]+0.0722*c[2];
+  return (1.05/(l+0.05))>=((l+0.05)/0.0525)?"#ffffff":"#111816";
+}
 function setStatus(t){$("status").textContent=t}
 
 // ---------- Geo ----------
@@ -501,8 +513,8 @@ const SAMPLE={pt:"Esta rua tem uma história que pouca gente conhece.",es:"Esta 
   ca:"Aquest carrer té una història que poca gent coneix.",en:"This street has a story few people know."};
 function showNow(p,text){
   $("now").hidden=false;
-  const b=$("nowBadge"); b.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`; b.style.background=cssVar(LAYERS[p.layer].color);
-  $("nowTitle").textContent=p.title; $("nowText").textContent=text;
+  const b=$("nowBadge"); b.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`; const bg=cssVar(LAYERS[p.layer].color); b.style.background=bg; b.style.color=onColor(bg);
+  $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=0;
   const src=$("nowSrc"); src.textContent=(p.src==="wiki"?`Wikipédia (${p.lang}) · ${p.views.toLocaleString("pt-BR")} visitas em 30 dias · `:`OpenStreetMap · ${p.kind} · `);
   const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent="fonte"; src.appendChild(a);
   $("btnDeeper").hidden=p.src!=="wiki";
