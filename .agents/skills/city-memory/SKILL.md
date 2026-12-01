@@ -1,6 +1,6 @@
 ---
 name: city-memory
-description: Format, sourcing and review rules for the Camadas city curiosity memory files (memoria/bcn.md, memoria/lis.md, new cities). Use when adding, editing, translating or verifying curiosity items, or when drafting a memory for a new city.
+description: Format, sourcing and review rules for the Camadas city memory — curiosity files (memoria/<city>.md) and the places memory the app speaks from (memoria/places/<city>.json + <city>.hooks.json). Use when adding, editing, translating or verifying items, collecting places, or drafting a memory for a new city.
 ---
 
 # City curiosity memory (`memoria/<city>.md`)
@@ -31,3 +31,15 @@ Context facts **without a fixed address** (history, architecture, names, living 
 - OSM plaque transcriptions are a valid source for *what the plaque says*, not for the history behind it; mark `média` until a second source is found.
 - An agent may draft items but only a human ticks `[x] revisado`. Agents must not tick it.
 - Keep a "Lacunas" (gaps) section at the end for the next version.
+
+## Places memory (`memoria/places/`, v3.4, D25)
+
+The app's stories inside the test areas come from here, not straight from Wikipedia.
+
+1. **Collect** — open `tools/collect.html` (GitHub Pages or a raw.githack preview; it needs a browser, because Wikipedia is reached by CORS), pick the city. It gathers every geotagged article in the box in all source languages (Lisbon pt/en/es/ca, Barcelona ca/es/en/pt), merges them by Wikidata item, sums 30-day views across languages and sets language-independent layers. "Download JSON" saves `<city>.json`. Keep `places`, update `thresholds_total_views_30d`, `articles_per_lang`, `places_in_box`, `coverage`.
+2. **Write** — for each place, read the intros in every language it has (prefer the richest), then write in **English (pivot)**: `hook` = 1–2 sentences + one question that `more` answers (no question on sensitive topics), ≤ 170 characters; `more` = one short part, ≤ 240 characters. Only facts from the sources; legends as legends; `care` for sensitive places; `validity` for living businesses.
+3. **Translate last** — from the English text to `pt` (pt-BR) and `es`, plus `title` in each language. Never translate from the source article directly.
+4. **Check** — `python3 scripts/sim_check.py` (memory stories must play in both routes) and read the hooks aloud.
+5. **Review** — only a human sets `"reviewed": true` at file level after reading every place.
+
+Keys are Wikidata ids (`Q…`). A place in `<city>.json` without a hook keeps its memory layer but plays from live Wikipedia until written. Exclude events, whole cities, institutions geotagged at their HQ, and places with wrong coordinates (write why in `excluded`).

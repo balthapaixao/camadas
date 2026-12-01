@@ -141,3 +141,20 @@ Balthazar's answers:
 - Cost, stated before he chose: Catalan Wikipedia has the most neighbourhood articles in Barcelona (**[Measured]** 555 vs 329 in Spanish along the route; README). Layer 3 in Barcelona will be thinner in Spanish.
 - **[Measured]** Lisbon in Spanish gives 0 icons and 1 known: thresholds are per language, not per city and language. Not changed yet (open question).
 - Undo: restore the `lang` select in Ajustes and `CITIES[v].lang` on city change (v3.1).
+
+## 2026-12-01 (night) — Reactions and the city memory (Balthazar + Claude)
+
+### D24. Like and dislike act (v3.3)
+- Balthazar: "os botões de gostei e não gostei ainda não têm funções" (they only logged).
+- Now: the pressed button stays marked on that story (✓) with a short confirmation and vibration; one event per story. "Não curti" on the story that is playing stops it and goes to the next.
+- They do **not** reorder the next stories: personalising the queue during the test would bias the layer comparison (same reasoning as D11). Backlog 15.
+- Undo: restore the two one-line handlers (v3.2).
+
+### D25. Stories come from a central city memory, written once and translated at the end (v3.4)
+- Decision (Balthazar, 22:41), for both problems of D23 (Barcelona without Catalan; layers sinking in a foreign language): gather as much as possible, centralise it in the memory, write the text from the memory, not straight from the sites, and translate only at the end. Asked: **Claude writes** (no API key), **English pivot**, **test areas first**.
+- `tools/collect.html` gathers every geotagged article in the box in all source languages, merges by Wikidata and sets layers from summed views. **[Measured]** 2026-12-01: Lisbon box 205 places (articles: pt 103, en 113, es 65, ca 30; 132 exist in one language only); Barcelona box 1,732 places (ca 1,536, es 407, en 166, pt 19; 1,411 in one language only). It runs in the browser because neither this workspace nor the Mac VM can reach Wikipedia.
+- `memoria/places/<city>.json` (facts) + `<city>.hooks.json` (text: English hook + one more part, then pt and es). v3.4 covers 15 Lisbon places and 27 Barcelona places along the simulated routes (Barcelona: 27 of 84 within 40 m). Draft, not reviewed.
+- Inside the test boxes, a memory place plays from the memory in any of the three languages and keeps the memory's layer. **[Measured]** branch preview, live Wikipedia: Barcelona in Portuguese played 6 of 6 stories from the memory, Catalan-only places included; Lisbon in Spanish now has 5 icons (was 0, D23).
+- Places not yet written still play from live Wikipedia (transitional); OSM plaques unchanged.
+- CSV: `src` `mem`, `key` `m:<Wikidata id>`; v1 columns unchanged.
+- Undo: delete `memoria/places/`; the app falls back to live Wikipedia.

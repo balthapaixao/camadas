@@ -292,7 +292,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas no mês`,
   srcWiki:(lang,n)=>`Wikipédia em ${lang}, ${n} visitas no mês. `, srcMem:n=>`Memória da cidade, de fontes em várias línguas, ${n} visitas no mês. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Abrir fonte",
   langName:{pt:"português",en:"inglês",es:"espanhol"}, playNow:"Ouvir agora",
-  noText:k=>`${k} sem texto registrado.`, cue:"Quer mais? Toque em Conta mais.",
+  noText:k=>`${k} sem texto registrado.`, cue:"Quer mais? Toque em Conta mais.", cueAnswer:"A resposta está em Conta mais.",
   noMore:"Isso é tudo o que a fonte diz sobre este lugar.", go:"Vamos lá.",
   auto:"Automática", noVoice:"nenhuma voz neste idioma", sample:"Esta rua tem uma história que pouca gente conhece.",
   kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico",other:"Marco histórico"},
@@ -319,7 +319,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   away:(l,d)=>`${l}, ${d} m away`, views:n=>`${n} views last month`,
   srcWiki:(lang,n)=>`Wikipedia in ${lang}, ${n} views last month. `, srcMem:n=>`City memory, from sources in several languages, ${n} views last month. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"View source",
   langName:{pt:"Portuguese",en:"English",es:"Spanish"}, playNow:"Play now",
-  noText:k=>`${k} with no recorded text.`, cue:"Want more? Tap Tell me more.",
+  noText:k=>`${k} with no recorded text.`, cue:"Want more? Tap Tell me more.", cueAnswer:"The answer is behind Tell me more.",
   noMore:"That is all the source says about this place.", go:"Let's go.",
   auto:"Automatic", noVoice:"no voice for this language", sample:"This street has a story few people know.",
   kinds:{plaque:"Plaque",memorial:"Memorial",monument:"Monument",tile:"Tile panel",wayside_shrine:"Wayside shrine",ruins:"Ruins",archaeological_site:"Archaeological site",building:"Historic building",other:"Historic marker"},
@@ -346,7 +346,7 @@ es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelon
   away:(l,d)=>`${l}, a ${d} m`, views:n=>`${n} visitas al mes`,
   srcWiki:(lang,n)=>`Wikipedia en ${lang}, ${n} visitas el último mes. `, srcMem:n=>`Memoria de la ciudad, de fuentes en varias lenguas, ${n} visitas el último mes. `, srcOsm:k=>`OpenStreetMap, ${k}. `, openSrc:"Ver fuente",
   langName:{pt:"portugués",en:"inglés",es:"español"}, playNow:"Escuchar ahora",
-  noText:k=>`${k} sin texto registrado.`, cue:"¿Quieres más? Toca Cuéntame más.",
+  noText:k=>`${k} sin texto registrado.`, cue:"¿Quieres más? Toca Cuéntame más.", cueAnswer:"La respuesta está en Cuéntame más.",
   noMore:"Eso es todo lo que dice la fuente sobre este lugar.", go:"Vamos allá.",
   auto:"Automática", noVoice:"ninguna voz en este idioma", sample:"Esta calle tiene una historia que poca gente conoce.",
   kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Hornacina",ruins:"Ruinas",archaeological_site:"Yacimiento arqueológico",building:"Edificio histórico",other:"Hito histórico"},
@@ -678,7 +678,7 @@ async function play(p,trigger,deeper){
   if(p.src==="mem"){
     // v3.4: texto da memória da cidade; "Conta mais" toca a segunda parte escrita, depois acaba.
     if(!deeper){ text=p.mem.hook; p.shown=text; p.parts=0; spoken=`${p.title}. ${text}`;
-      if(!S.cueDone){ spoken+=" "+T().cue; S.cueDone=true; extra.cue=1 } }
+      if(!S.cueDone){ spoken+=" "+(text.trim().endsWith("?")?T().cueAnswer:T().cue); S.cueDone=true; extra.cue=1 } }
     else if(!p.parts&&p.mem.more){ p.parts=1; extra.part=1; p.shown+=" "+p.mem.more; text=p.shown; spoken=p.mem.more }
     else { text=p.shown; spoken=T().noMore }
   } else if(!deeper){
