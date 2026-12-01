@@ -1,0 +1,394 @@
+{
+ "batch": "bcn-085",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q720994": {
+   "skip": "whole neighbourhood: Barri de Sant Antoni district article, not a single landmark"
+  },
+  "Q127324974": {
+   "title": {
+    "en": "Cases Godó-Lallana",
+    "pt": "Cases Godó-Lallana",
+    "es": "Casas Godó-Lallana"
+   },
+   "en": {
+    "hook": "On Rambla de Catalunya 112–114 and Rosselló 243–245, Josep Majó designed three houses in 1900. Who commissioned them?",
+    "more": "Publisher Ramon Godó i Lallana, in his wife Rosa Valls's name, his mother Antònia Lallana's, and his own for number 245."
+   },
+   "pt": {
+    "hook": "Na Rambla de Catalunya 112–114 e Rosselló 243–245, Josep Majó projetou três casas em 1900. Quem as encomendeu?",
+    "more": "O editor Ramon Godó i Lallana, em nome da mulher Rosa Valls, da mãe Antònia Lallana e no próprio para o número 245."
+   },
+   "es": {
+    "hook": "En Rambla de Catalunya 112–114 y Rosselló 243–245, Josep Majó diseñó tres casas en 1900. ¿Quién las encargó?",
+    "more": "El editor Ramon Godó i Lallana, a nombre de su esposa Rosa Valls, de su madre Antònia Lallana y en el suyo para el 245."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_God%C3%B3-Lallana"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3753567": {
+   "title": {
+    "en": "El Molino",
+    "pt": "El Molino",
+    "es": "El Molino"
+   },
+   "en": {
+    "hook": "Paral·lel's famous red mill sails mark a café-concert open since 1898 as Pajarera Catalana. Why did Franco's regime force a name change in 1939?",
+    "more": "Petit Moulin Rouge had to drop «roig/rouge» and be Castilianised. The house was long known for double-entendre shows that dodged censors."
+   },
+   "pt": {
+    "hook": "As pás vermelhas do moinho no Paral·lel marcam um café-concerto aberto desde 1898 como Pajarera Catalana. Por que o regime de Franco forçou mudança de nome em 1939?",
+    "more": "Petit Moulin Rouge teve de perder «roig/rouge» e castelhanizar-se. A casa ficou famosa por números de duplo sentido que escapavam da censura."
+   },
+   "es": {
+    "hook": "Las aspas rojas del molino en el Paral·lel marcan un café-concierto abierto desde 1898 como Pajarera Catalana. ¿Por qué el régimen de Franco forzó un cambio de nombre en 1939?",
+    "more": "Petit Moulin Rouge tuvo que dejar «roig/rouge» y castellanizarse. La casa fue famosa por números de doble sentido que eludían la censura."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/El_Molino",
+    "https://es.wikipedia.org/wiki/El_Molino_%28cabar%C3%A9%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living venue: confirm El Molino still operating before use"
+  },
+  "Q122733393": {
+   "title": {
+    "en": "Casa Bonaventura Isern",
+    "pt": "Casa Bonaventura Isern",
+    "es": "Casa Bonaventura Isern"
+   },
+   "en": {
+    "hook": "On Parlament 34, Antoni Rovira i Rabassa built this house in 1881–1883 for 150,000 pesetas. Who was the wealthy client from Sant Pol de Mar?",
+    "more": "Bonaventura Isern i Ramon, married to Pau Roqueta. Her brother Tomàs had run clothing shops called A la ciudad de Barcelona."
+   },
+   "pt": {
+    "hook": "No Parlament 34, Antoni Rovira i Rabassa ergueu esta casa em 1881–1883 por 150.000 pesetas. Quem era a cliente rica de Sant Pol de Mar?",
+    "more": "Bonaventura Isern i Ramon, casada com Pau Roqueta. O irmão Tomàs tivera lojas de roupa chamadas A la ciudad de Barcelona."
+   },
+   "es": {
+    "hook": "En Parlament 34, Antoni Rovira i Rabassa levantó esta casa en 1881–1883 por 150.000 pesetas. ¿Quién era la cliente rica de Sant Pol de Mar?",
+    "more": "Bonaventura Isern i Ramon, casada con Pau Roqueta. Su hermano Tomàs había tenido tiendas de ropa llamadas A la ciudad de Barcelona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Isern"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11908700": {
+   "title": {
+    "en": "Bataclan (Barcelona)",
+    "pt": "Bataclan (Barcelona)",
+    "es": "Bataclan (Barcelona)"
+   },
+   "en": {
+    "hook": "At Paral·lel 85, a Recreo café-concert became Novelty music-hall before 1924. Who renamed it Bataclan after Paris?",
+    "more": "Francesc Serrano Arambul, then owner of El Molino. The Novelty years had drawn sailors and workers from Poble-sec and Sants."
+   },
+   "pt": {
+    "hook": "No Paral·lel 85, um café-concerto Recreo virou music-hall Novelty antes de 1924. Quem o rebatizou Bataclan à maneira de Paris?",
+    "more": "Francesc Serrano Arambul, então dono do El Molino. Os anos Novelty atraíam marinheiros e operários do Poble-sec e de Sants."
+   },
+   "es": {
+    "hook": "En Paral·lel 85, un café-concierto Recreo pasó a music-hall Novelty antes de 1924. ¿Quién lo rebautizó Bataclan al estilo de París?",
+    "more": "Francesc Serrano Arambul, entonces dueño de El Molino. Los años Novelty atrajeron marineros y obreros de Poble-sec y Sants."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bataclan_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q108828779": {
+   "skip": "institution HQ: South Korea consulate offices, not a walkable place story"
+  },
+  "Q18008273": {
+   "title": {
+    "en": "Teatre Talia",
+    "pt": "Teatre Talia",
+    "es": "Teatro Talía"
+   },
+   "en": {
+    "hook": "Paral·lel 100 opened on 4 August 1900, closed in April 1987, then burned and was demolished. What did the city pay for the empty plot in January 2022?",
+    "more": "5.7 million euros, after two years of talks, for social housing and neighbourhood facilities. Earlier names include Delícies, Líric and El Trianon."
+   },
+   "pt": {
+    "hook": "O Paral·lel 100 abriu em 4 de agosto de 1900, fechou em abril de 1987, depois pegou fogo e foi demolido. Quanto a cidade pagou pelo solar em janeiro de 2022?",
+    "more": "5,7 milhões de euros, após dois anos de negociação, para habitação social e equipamentos de bairro. Nomes anteriores incluem Delícies, Líric e El Trianon."
+   },
+   "es": {
+    "hook": "Paral·lel 100 abrió el 4 de agosto de 1900, cerró en abril de 1987, luego ardió y fue derribado. ¿Cuánto pagó la ciudad por el solar en enero de 2022?",
+    "more": "5,7 millones de euros, tras dos años de negociación, para vivienda social y equipamientos de barrio. Nombres previos incluyen Delicias, Lírico y El Trianón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Talia_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Tal%C3%ADa_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q116980323": {
+   "title": {
+    "en": "Fàbrica Moreno Olivella",
+    "pt": "Fàbrica Moreno Olivella",
+    "es": "Fábrica Moreno Olivella"
+   },
+   "en": {
+    "hook": "In 1881 nail-maker Andreu Olivella put an 18 CV steam boiler in a Parlament 30 shed. Who enlarged the plant in 1907–1917?",
+    "more": "Daughter Antònia with husband Laureano Moreno, to architect Josep Amargós's plans. By the 1940s Numbar espresso makers shared the premises."
+   },
+   "pt": {
+    "hook": "Em 1881 o fabricante de pregos Andreu Olivella pôs uma caldeira de 18 CV num galpão do Parlament 30. Quem ampliou a fábrica em 1907–1917?",
+    "more": "A filha Antònia com o marido Laureano Moreno, segundo planos de Josep Amargós. Nos anos 1940 a Numbar de cafeteiras expresso dividia o espaço."
+   },
+   "es": {
+    "hook": "En 1881 el fabricante de clavos Andreu Olivella puso una caldera de 18 CV en una nave del Parlament 30. ¿Quién amplió la fábrica en 1907–1917?",
+    "more": "La hija Antònia con su marido Laureano Moreno, según planos de Josep Amargós. En los años 1940 Numbar de cafeteras expreso compartía las instalaciones."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_Moreno_Olivella"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11951004": {
+   "title": {
+    "en": "Teatre Còmic",
+    "pt": "Teatre Còmic",
+    "es": "Teatro Cómico"
+   },
+   "en": {
+    "hook": "Joaquim Raspall's Paral·lel 87–89 theatre opened on 21 June 1905 and closed on 16 May 1962. What nickname stuck to this revue palace?",
+    "more": "Palacio de la revista. Stars from Alady to Raquel Meller played here; Manuel Penella premiered Amor ciego in 1907."
+   },
+   "pt": {
+    "hook": "O teatro de Joaquim Raspall no Paral·lel 87–89 abriu em 21 de junho de 1905 e fechou em 16 de maio de 1962. Que apelido grudou neste palácio da revista?",
+    "more": "Palacio de la revista. Estrelas de Alady a Raquel Meller passaram por aqui; Manuel Penella estreou Amor ciego em 1907."
+   },
+   "es": {
+    "hook": "El teatro de Joaquim Raspall en Paral·lel 87–89 abrió el 21 de junio de 1905 y cerró el 16 de mayo de 1962. ¿Qué apodo se pegó a este palacio de la revista?",
+    "more": "Palacio de la revista. Estrellas de Alady a Raquel Meller pasaron por aquí; Manuel Penella estrenó Amor ciego en 1907."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_C%C3%B2mic"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113663625": {
+   "title": {
+    "en": "Alzina de Mossèn Cinto",
+    "pt": "Alzina de Mossèn Cinto",
+    "es": "Encina de Mossèn Cinto"
+   },
+   "en": {
+    "hook": "Before Palau Robert on Passeig de Gràcia stands a holm oak planted where a century-old tree died in 1908. Who praised the first tree in 1903?",
+    "more": "Poet Jacint Verdaguer (Mossèn Cinto), in a text mourning the rural world vanishing as Barcelona grew. The replacement oak is itself now centenarian."
+   },
+   "pt": {
+    "hook": "Diante do Palau Robert no Passeig de Gràcia há uma azinheira onde uma árvore centenária morreu em 1908. Quem louvou a primeira em 1903?",
+    "more": "O poeta Jacint Verdaguer (Mossèn Cinto), num texto que lamentava o mundo rural sumindo com o crescimento de Barcelona. A azinheira substituta já é centenária."
+   },
+   "es": {
+    "hook": "Ante el Palau Robert en Passeig de Gràcia hay una encina donde un árbol centenario murió en 1908. ¿Quién alabó el primero en 1903?",
+    "more": "El poeta Jacint Verdaguer (Mossèn Cinto), en un texto que lloraba el mundo rural que desaparecía al crecer Barcelona. La encina de reemplazo ya es centenaria."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/L%27alzina_de_Moss%C3%A8n_Cinto"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6590385": {
+   "skip": "institution: Departament d'Empresa i Treball portfolio page, not a place"
+  },
+  "Q131160414": {
+   "title": {
+    "en": "Torre Muñoz",
+    "pt": "Torre Muñoz",
+    "es": "Torre Muñoz"
+   },
+   "en": {
+    "hook": "Raimon Duran i Reynals designed this 1949 office tower at Passeig de Gràcia 105 for Julio Muñoz Ramonet. When did the Generalitat buy it with Palau Robert?",
+    "more": "1981, for 630 million pesetas. A classicising two-storey link joins it to the palace; a 2024 contest sought a 1.8 million euro refurbishment."
+   },
+   "pt": {
+    "hook": "Raimon Duran i Reynals projetou esta torre de escritórios de 1949 no Passeig de Gràcia 105 para Julio Muñoz Ramonet. Quando a Generalitat a comprou com o Palau Robert?",
+    "more": "Em 1981, por 630 milhões de pesetas. Um corpo classicizante de dois andares a liga ao palácio; um concurso de 2024 buscou reforma de 1,8 milhão de euros."
+   },
+   "es": {
+    "hook": "Raimon Duran i Reynals diseñó esta torre de oficinas de 1949 en Passeig de Gràcia 105 para Julio Muñoz Ramonet. ¿Cuándo la compró la Generalitat con el Palau Robert?",
+    "more": "En 1981, por 630 millones de pesetas. Un cuerpo clasicista de dos plantas la une al palacio; un concurso de 2024 buscó una reforma de 1,8 millones de euros."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Torre_Mu%C3%B1oz_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20105758": {
+   "title": {
+    "en": "Casa Llorenç Armengol",
+    "pt": "Casa Llorenç Armengol",
+    "es": "Casa Llorenç Armengol"
+   },
+   "en": {
+    "hook": "Adolf Ruiz i Casamitjana designed this Modernista house at Rambla de Catalunya 125 in 1899 for Llorenç Armengol. What crowns the upper bays?",
+    "more": "Three pointed arches with sculpted vegetal shields. Side tribunes link the first two floors; a stone balcony runs across the first."
+   },
+   "pt": {
+    "hook": "Adolf Ruiz i Casamitjana projetou esta casa modernista na Rambla de Catalunya 125 em 1899 para Llorenç Armengol. O que coroa os vãos superiores?",
+    "more": "Três arcos ogivais com escudos vegetais esculpidos. Tribunas laterais ligam os dois primeiros andares; um balcão de pedra corre no primeiro."
+   },
+   "es": {
+    "hook": "Adolf Ruiz i Casamitjana diseñó esta casa modernista en Rambla de Catalunya 125 en 1899 para Llorenç Armengol. ¿Qué corona los vanos superiores?",
+    "more": "Tres arcos ojivales con escudos vegetales esculpidos. Tribunas laterales unen los dos primeros pisos; un balcón de piedra recorre el primero."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Lloren%C3%A7_Armengol"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124282514": {
+   "skip": "event: annual Cursa de Sant Antoni road race, not a lasting place"
+  },
+  "Q26836433": {
+   "title": {
+    "en": "Casa Antoni Costa",
+    "pt": "Casa Antoni Costa",
+    "es": "Casa Antonio Costa"
+   },
+   "en": {
+    "hook": "Josep Domènech i Estapà built Rambla de Catalunya 122 in 1902–1904 under Secession influence. Which of his big public works were nearly contemporary?",
+    "more": "The Model prison and the Hospital Clínic. Side tribunes and a monumental Modernista façade mark this private block also called Domènech Estapà."
+   },
+   "pt": {
+    "hook": "Josep Domènech i Estapà ergueu a Rambla de Catalunya 122 em 1902–1904 sob influência da Sezession. Quais grandes obras públicas suas eram quase contemporâneas?",
+    "more": "A prisão Model e o Hospital Clínic. Tribunas laterais e uma fachada modernista monumental marcam este prédio também chamado Domènech Estapà."
+   },
+   "es": {
+    "hook": "Josep Domènech i Estapà levantó Rambla de Catalunya 122 en 1902–1904 bajo influencia de la Sezession. ¿Cuáles de sus grandes obras públicas eran casi contemporáneas?",
+    "more": "La cárcel Modelo y el Hospital Clínic. Tribunas laterales y una fachada modernista monumental marcan este bloque también llamado Domènech Estapà."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_Costa",
+    "https://es.wikipedia.org/wiki/Casa_Antonio_Costa"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q965351": {
+   "title": {
+    "en": "Teatre Condal",
+    "pt": "Teatre Condal",
+    "es": "Teatro Condal"
+   },
+   "en": {
+    "hook": "Paral·lel 91 opened on 7 May 1903 as Gran Teatre Onofri for circus and pantomime. What sits downstairs after the house was split?",
+    "more": "A bingo hall; the old amphitheatre became the new stall-level theatre still called Condal, after a post-war spell as Cine Condal."
+   },
+   "pt": {
+    "hook": "O Paral·lel 91 abriu em 7 de maio de 1903 como Gran Teatre Onofri para circo e pantomima. O que fica no térreo depois da divisão da casa?",
+    "more": "Um bingo; o antigo anfiteatro virou a plateia do teatro ainda chamado Condal, após um período pós-guerra como Cine Condal."
+   },
+   "es": {
+    "hook": "Paral·lel 91 abrió el 7 de mayo de 1903 como Gran Teatre Onofri para circo y pantomima. ¿Qué hay abajo tras dividir la casa?",
+    "more": "Un bingo; el antiguo anfiteatro pasó a ser la platea del teatro aún llamado Condal, tras una etapa de posguerra como Cine Condal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Condal"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living theatre/bingo split: confirm both uses before claiming"
+  },
+  "Q47170845": {
+   "title": {
+    "en": "Santa Madrona del Poble-sec",
+    "pt": "Santa Madrona del Poble-sec",
+    "es": "Santa Madrona del Poble-sec"
+   },
+   "en": {
+    "hook": "On Tapioles 10, rector Joan Martí opened this parish church on 24 May 1888. Which royal party attended the inauguration?",
+    "more": "Queen-regent Maria Cristina, the future Alfonso XIII, his sisters, ministers and bishops from Barcelona to Potosí. The definitive altar arrived on 11 January 1898."
+   },
+   "pt": {
+    "hook": "Em Tapioles 10, o pároco Joan Martí inaugurou esta igreja paroquial em 24 de maio de 1888. Que comitiva real esteve presente?",
+    "more": "A rainha-regente Maria Cristina, o futuro Afonso XIII, as irmãs, ministros e bispos de Barcelona a Potosí. O altar definitivo chegou em 11 de janeiro de 1898."
+   },
+   "es": {
+    "hook": "En Tapioles 10, el rector Joan Martí inauguró esta iglesia parroquial el 24 de mayo de 1888. ¿Qué séquito real asistió?",
+    "more": "La reina regente María Cristina, el futuro Alfonso XIII, sus hermanas, ministros y obispos de Barcelona a Potosí. El altar definitivo llegó el 11 de enero de 1898."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Santa_Madrona_del_Poble-sec"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170543": {
+   "title": {
+    "en": "Casa Pericas",
+    "pt": "Casa Pericas",
+    "es": "Casa Pericas"
+   },
+   "en": {
+    "hook": "At Diagonal and Còrsega, Josep Maria Pericas designed this 1919 family house with two cylindrical tribunes. Where is the main door?",
+    "more": "At the right angle of the Diagonal façade, a round-arched portal with an ornate iron door leading to vestibule and light well."
+   },
+   "pt": {
+    "hook": "Na Diagonal com Còrsega, Josep Maria Pericas projetou esta casa familiar de 1919 com duas tribunas cilíndricas. Onde fica a porta principal?",
+    "more": "No ângulo direito da fachada da Diagonal, portal de arco de meio ponto com porta de ferro ornamentada que leva ao vestíbulo e ao poço de luz."
+   },
+   "es": {
+    "hook": "En Diagonal con Còrsega, Josep Maria Pericas diseñó esta casa familiar de 1919 con dos tribunas cilíndricas. ¿Dónde está la puerta principal?",
+    "more": "En el ángulo derecho de la fachada a Diagonal, portal de arco de medio punto con puerta de hierro ornamentada hacia el vestíbulo y el patio de luces."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pericas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2600537": {
+   "title": {
+    "en": "Avinguda del Paral·lel",
+    "pt": "Avinguda del Paral·lel",
+    "es": "Avenida del Paralelo"
+   },
+   "en": {
+    "hook": "This avenue from the Drassanes to Plaça Espanya follows latitude 41°22′34″ N. When was it officially opened?",
+    "more": "8 October 1894 in the Spanish source (11 October in English). It kept changing official names but people always called it el Paral·lel."
+   },
+   "pt": {
+    "hook": "Esta avenida das Drassanes à Plaça Espanya segue a latitude 41°22′34″ N. Quando foi inaugurada oficialmente?",
+    "more": "Em 8 de outubro de 1894 na fonte espanhola (11 de outubro na inglesa). Mudou de nome oficial várias vezes, mas a gente sempre a chamou el Paral·lel."
+   },
+   "es": {
+    "hook": "Esta avenida desde las Atarazanas a Plaça Espanya sigue la latitud 41°22′34″ N. ¿Cuándo se inauguró oficialmente?",
+    "more": "El 8 de octubre de 1894 en la fuente española (11 de octubre en la inglesa). Cambió de nombre oficial varias veces, pero la gente siempre la llamó el Paral·lel."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Avenida_del_Paralelo",
+    "https://en.wikipedia.org/wiki/Avinguda_del_Paral%C2%B7lel"
+   ],
+   "confidence": "high (es/en; date conflict noted)"
+  },
+  "Q11913846": {
+   "title": {
+    "en": "Cinerama Waldorf",
+    "pt": "Cinerama Waldorf",
+    "es": "Cinerama Waldorf"
+   },
+   "en": {
+    "hook": "Calàbria 38 opened as Cine Mistral in 1934 and became Cinerama Waldorf on 3 June 1966. Which Blake Edwards film inaugurated the three-camera system here?",
+    "more": "The Great Race (La carrera del Siglo). It was the city's third three-camera cinerama house, after Nuevo and Florida; four screens arrived in 1985."
+   },
+   "pt": {
+    "hook": "Calàbria 38 abriu como Cine Mistral em 1934 e virou Cinerama Waldorf em 3 de junho de 1966. Que filme de Blake Edwards inaugurou o sistema de três câmeras aqui?",
+    "more": "The Great Race (La carrera del Siglo). Foi a terceira casa de cinerama de três câmeras da cidade, depois do Nuevo e do Florida; quatro salas chegaram em 1985."
+   },
+   "es": {
+    "hook": "Calàbria 38 abrió como Cine Mistral en 1934 y pasó a Cinerama Waldorf el 3 de junio de 1966. ¿Qué filme de Blake Edwards inauguró aquí el sistema de tres cámaras?",
+    "more": "The Great Race (La carrera del Siglo). Fue la tercera sala de cinerama de tres cámaras de la ciudad, tras el Nuevo y el Florida; cuatro pantallas llegaron en 1985."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cinerama_Waldorf"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
