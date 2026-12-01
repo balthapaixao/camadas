@@ -277,7 +277,24 @@ async function fetchExtract(poi,sentences=4){
 }
 
 // ---------- Dados: OpenStreetMap (placas, memoriais, azulejos) ----------
+// Cache estático do OSM para as áreas de teste (osm/lis.json, osm/bcn.json), gerado por
+// scripts/osm_cache.py. No teste de 01/12/2026 o Overpass público falhou em cerca de metade das tentativas;
+// as placas não mudam em duas semanas, então dentro das áreas de teste o app não depende dele.
+const OSM_CACHE_BOXES = { lis:[38.700,-9.150,38.722,-9.120], bcn:[41.374,2.158,41.396,2.192] }; // s,w,n,e
+const osmCache = {};
+function cacheBoxFor(lat,lon){
+  for(const [k,[s,w,n,e]] of Object.entries(OSM_CACHE_BOXES)) if(lat>=s&&lat<=n&&lon>=w&&lon<=e) return k;
+  return null;
+}
 async function fetchOsm(lat,lon){
+  const box=cacheBoxFor(lat,lon);
+  if(box){
+    try{
+      osmCache[box]??=await getJson(`osm/${box}.json`,undefined,2);
+      const els=osmCache[box].elements.filter(e=>dist([lat,lon],[e.lat,e.lon])<=OSM_RADIUS);
+      const out=osmToPois(els,lat,lon); out.coverage=OSM_RADIUS; out.via="cache"; return out;
+    }catch(e){ delete osmCache[box] } // sem cache (script ainda não rodou): cai para o Overpass
+  }
   const q=`[out:json][timeout:20];(
     node(around:${OSM_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
     node(around:${OSM_RADIUS},${lat},${lon})["memorial"="plaque"];
@@ -291,8 +308,14 @@ async function fetchOsm(lat,lon){
     catch(e){ clearTimeout(tm); errs.push(ep.split("/")[2]+": "+e.message) }
   }
   if(!j) throw new Error("osm "+errs.join("; "));
+  const out=osmToPois(j.elements||[],lat,lon);
+  // Se bateu no limite, os nós vêm em ordem de id e não de distância: refaz a busca mais cedo.
+  out.coverage=(j.elements||[]).length>=OSM_LIMIT?OSM_RADIUS/2:OSM_RADIUS; out.via="live";
+  return out;
+}
+function osmToPois(elements,lat,lon){
   const out=[];
-  for(const e of (j.elements||[])){
+  for(const e of elements){
     const t=e.tags||{};
     if(t.wikipedia||t.wikidata) continue; // já coberto pela Wikipédia
     const name=t["name:"+S.lang]||t.name||"";
@@ -303,8 +326,6 @@ async function fetchOsm(lat,lon){
       dist:Math.round(dist([lat,lon],[e.lat,e.lon])),has_text:text?1:0,
       url:`https://www.openstreetmap.org/node/${e.id}`});
   }
-  // Se bateu no limite, os nós vêm em ordem de id e não de distância: refaz a busca mais cedo.
-  out.coverage=(j.elements||[]).length>=OSM_LIMIT?OSM_RADIUS/2:OSM_RADIUS;
   return out;
 }
 
@@ -322,18 +343,18 @@ async function refreshSrc(name,force){
   if(!force&&st.at&&dist(S.pos,st.at)<Math.max(MIN_REFETCH,st.cov-200)) return;
   st.busy=true; if(!S.pois.size) setStatus("Buscando histórias por perto…");
   const [lat,lon]=S.pos, t0=performance.now(), lang=S.lang;
-  let n=0, errMsg=""; const newByLayer=[0,0,0,0];
+  let n=0, errMsg="", via=""; const newByLayer=[0,0,0,0];
   try{
     const list=await (name==="wiki"?fetchWiki(lat,lon,lang):fetchOsm(lat,lon));
     if(lang!==S.lang||S.fs[name]!==st) return; // trocou de idioma/cidade no meio da busca
     for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
-    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err="";
+    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; via=list.via||"live";
   }catch(e){
     if(S.fs[name]!==st) return;
     errMsg=String(e?.message||e).slice(0,200); st.retry=Date.now()+RETRY_AFTER_MS; st.err=errMsg;
   }finally{ st.busy=false }
   logEvent("fetch",null,{fetch_src:name,fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
-    fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(st.cov),fetch_err:errMsg});
+    fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(st.cov),fetch_err:errMsg,fetch_via:via});
   drawPois(); updateChips();
   const failing=Object.entries(S.fs).filter(([k,v])=>v.err&&(k==="wiki"||S.osm)).map(([k])=>k==="wiki"?"Wikipédia":"OpenStreetMap");
   setStatus(failing.length?`${S.pois.size} pontos. Falhou: ${failing.join(" e ")}. Tento de novo em 20 s.`:`${S.pois.size} pontos carregados por perto.`);
