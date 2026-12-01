@@ -58,6 +58,7 @@ Use the skill `session-checkpoint`. In short:
 | `docs/DECISIONS.md` | Append-only decisions log (D1, D2, …) |
 | `docs/ARCHITECTURE.md` | Repo layout, prototype, proposed product |
 | `docs/BACKLOG.md` | Prioritised ideas |
+| `docs/UX-REVIEW.md` | UX findings, what changed in v2.2, verdicts on product UX decisions |
 | `docs/EVENT-LOG.md` | CSV contract of the prototype |
 | `docs/field-test-plan.pt.md` | 2-week field test, criteria to continue / pivot / archive |
 | `index.html` | The prototype (no build step) |
@@ -89,3 +90,5 @@ Skills are folders with a `SKILL.md` (open Agent Skills format). Canonical copie
 | `session-checkpoint` | Ending a session, handing over, or context is about to run out |
 | `prototype-change` | Changing `index.html` |
 | `city-memory` | Adding, reviewing or verifying items in `memoria/` |
+| `camadas-ui` | Any visual or interaction change to the app (brief, tokens, walking checklist); use with `frontend-design` |
+| `frontend-design` | Generic design process (Anthropic, Apache 2.0, vendored unchanged) |
