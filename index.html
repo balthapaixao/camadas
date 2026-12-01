@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d3b3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Camadas</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: mapa em tela cheia, barra superior fina, painel inferior com o que está tocando. */
+:root{
+  --bg:#f3f1ec; --surface:#ffffff; --fg:#1b2423; --muted:#5d6967; --line:#d9dcd6;
+  --accent:#1d6b63; --accent-fg:#ffffff;
+  --l0:#b3412e; --l1:#c98a1b; --l2:#2f7d5b; --l3:#3b5ca8;
+  --display:"Fraunces",Georgia,serif; --body:"Inter",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#131817; --surface:#1c2322; --fg:#e8ecea; --muted:#9aa6a3; --line:#2e3836;
+  --accent:#4fb3a6; --accent-fg:#0d1413;
+  --l0:#e0715d; --l1:#e2ae4c; --l2:#5fb88d; --l3:#7d9be0; color-scheme:dark;}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:calc(env(safe-area-inset-top,0px) + 8px) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));
+  background:var(--surface);border-bottom:1px solid var(--line);z-index:500}
+h1{font:600 20px/1 var(--display);margin:0;letter-spacing:.2px}
+.spacer{flex:1}
+select,button,input{font:inherit;color:inherit}
+select,input[type=number]{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer}
+button.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#map{flex:1;min-height:0}
+.layers{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 10px;border:1px solid var(--line);font-size:13px;user-select:none;cursor:pointer;background:var(--surface)}
+.chip .dot{width:10px;height:10px;border-radius:50%}
+.chip[aria-pressed=false]{opacity:.45}
+.chip .n{color:var(--muted);font-variant-numeric:tabular-nums}
+#sheet{background:var(--surface);border-top:1px solid var(--line);z-index:500;
+  padding:10px max(14px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 10px) max(14px,env(safe-area-inset-left,0px));
+  display:flex;flex-direction:column;gap:8px;max-height:45vh;overflow:auto}
+.status{font-size:13px;color:var(--muted)}
+.now h2{font:600 18px/1.2 var(--display);margin:2px 0 4px;text-wrap:balance}
+.now p{margin:0;max-width:65ch}
+.badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;border-radius:4px;padding:2px 6px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.src{font-size:12px;color:var(--muted)}
+.src a{color:var(--accent)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--fg);max-width:min(520px,92vw);padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog h3{font:600 18px var(--display);margin:0 0 10px}
+.grid{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center}
+.grid label{font-size:14px}
+.hint{font-size:12px;color:var(--muted);margin:8px 0 0}
+.leaflet-popup-content{font:14px/1.4 var(--body)}
+.leaflet-popup-content b{font-family:var(--display)}
+.me{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Camadas</h1>
+  <select id="city" aria-label="Cidade">
+    <option value="here">Onde estou (GPS)</option>
+    <option value="lis">Lisboa · simulação</option>
+    <option value="bcn">Barcelona · simulação</option>
+  </select>
+  <div class="layers" id="layerChips"></div>
+  <span class="spacer"></span>
+  <button id="btnSettings" type="button">Ajustes</button>
+  <button id="btnLog" type="button">Registro</button>
+</header>
+<div id="map"></div>
+<section id="sheet">
+  <div class="row">
+    <button id="btnStart" class="primary" type="button">Começar passeio</button>
+    <button id="btnStop" type="button" hidden>Pausar</button>
+    <span class="status" id="status">Escolha a cidade e toque em Começar. O som só funciona depois de um toque.</span>
+  </div>
+  <div class="now" id="now" hidden>
+    <span class="badge" id="nowBadge"></span>
+    <h2 id="nowTitle"></h2>
+    <p id="nowText"></p>
+    <div class="src" id="nowSrc"></div>
+    <div class="row" style="margin-top:8px">
+      <button id="btnLike" type="button">Gostei</button>
+      <button id="btnDislike" type="button">Não curti</button>
+      <button id="btnSkip" type="button">Pular</button>
+      <button id="btnDeeper" type="button">Quero mais deste</button>
+    </div>
+  </div>
+</section>
+
+<dialog id="dlgSettings">
+  <h3>Ajustes</h3>
+  <div class="grid">
+    <label for="lang">Idioma das histórias</label>
+    <select id="lang"><option value="pt">Português</option><option value="es">Español</option><option value="ca">Català</option><option value="en">English</option></select>
+    <label for="radius">Raio de disparo (m)</label>
+    <input id="radius" type="number" min="10" max="200" step="5">
+    <label for="rate">Velocidade da voz</label>
+    <input id="rate" type="number" min="0.6" max="1.6" step="0.1">
+    <label for="t0">Camada 0 se visitas/30d ≥</label>
+    <input id="t0" type="number" min="0" step="100">
+    <label for="t1">Camada 1 se visitas/30d ≥</label>
+    <input id="t1" type="number" min="0" step="50">
+    <label for="t2">Camada 2 se visitas/30d ≥</label>
+    <input id="t2" type="number" min="0" step="10">
+    <label for="osm">Incluir placas e memoriais (OSM)</label>
+    <input id="osm" type="checkbox">
+    <label for="simSpeed">Velocidade da simulação (×)</label>
+    <input id="simSpeed" type="number" min="1" max="30" step="1">
+  </div>
+  <p class="hint">A camada vem da audiência do artigo na Wikipédia do idioma escolhido (visitas nos últimos 30 dias). Abaixo do limite da camada 2, o ponto vai para a camada 3, junto com placas e memoriais do OpenStreetMap. Os limites são hipóteses para calibrar na rua.</p>
+  <div class="row" style="margin-top:14px;justify-content:flex-end">
+    <button id="btnCloseSettings" class="primary" type="button">Aplicar</button>
+  </div>
+</dialog>
+
+<dialog id="dlgLog">
+  <h3>Registro do teste</h3>
+  <p id="logSummary" class="status"></p>
+  <div class="grid" style="margin-top:8px">
+    <label for="tester">Nome ou código do participante</label>
+    <input id="tester" type="text" style="background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px;width:160px">
+  </div>
+  <div class="row" style="margin-top:14px;justify-content:flex-end">
+    <button id="btnExportCsv" type="button">Baixar CSV</button>
+    <button id="btnExportJson" type="button">Baixar JSON</button>
+    <button id="btnClearLog" type="button">Apagar registro</button>
+    <button id="btnCloseLog" class="primary" type="button">Fechar</button>
+  </div>
+  <p class="hint">O registro fica só neste celular. Baixe depois de cada sessão de teste.</p>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+"use strict";
+// ---------- Config ----------
+const LAYERS = [
+  {id:0, name:"Ícones",   color:"--l0"},
+  {id:1, name:"Conhecidos", color:"--l1"},
+  {id:2, name:"Da cidade", color:"--l2"},
+  {id:3, name:"Do bairro", color:"--l3"},
+];
+// Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes)
+const DEFAULT_THRESHOLDS = {
+  en:[30000,5000,600], es:[15000,2500,300], pt:[8000,1500,200], ca:[4000,800,100]
+};
+const VOICE_LANG = {pt:"pt-BR", es:"es-ES", ca:"ca-ES", en:"en-GB"};
+const CITIES = {
+  lis:{center:[38.7098,-9.1334], lang:"pt", route:[
+    [38.7075,-9.1364],[38.7087,-9.1366],[38.7098,-9.1334],[38.7118,-9.1301],[38.7124,-9.1300],[38.7139,-9.1335]]},
+  bcn:{center:[41.3840,2.1762], lang:"es", route:[
+    [41.3870,2.1701],[41.3852,2.1730],[41.3840,2.1762],[41.3841,2.1775],[41.3837,2.1820],[41.3855,2.1838]]},
+};
+const FETCH_RADIUS = 1000;   // m, raio da busca
+const REFETCH_AFTER = 400;   // m andados até buscar de novo
+
+// ---------- Estado ----------
+const S = {
+  lang:"pt", radius:35, rate:1.0, osm:true, simSpeed:6,
+  thresholds:{...DEFAULT_THRESHOLDS},
+  activeLayers:new Set([0,1,2,3]),
+  pos:null, lastFetchAt:null, fetching:false,
+  pois:new Map(),         // key -> poi
+  heard:new Set(), queue:[], current:null,
+  running:false, mode:"here", watchId:null, simTimer:null, simIdx:0,
+  log:[], tester:"",
+};
+const store = {
+  get(k,d){try{const v=localStorage.getItem("camadas."+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem("camadas."+k,JSON.stringify(v))}catch(e){}}
+};
+(function load(){
+  const saved=store.get("settings",null);
+  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,simSpeed:saved.simSpeed??S.simSpeed});
+    if(saved.thresholds) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
+    if(saved.layers) S.activeLayers=new Set(saved.layers);}
+  S.log=store.get("log",[]); S.tester=store.get("tester","");
+})();
+function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,simSpeed:S.simSpeed,thresholds:S.thresholds,layers:[...S.activeLayers]})}
+
+const $=id=>document.getElementById(id);
+const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function setStatus(t){$("status").textContent=t}
+
+// ---------- Geo ----------
+function dist(a,b){const R=6371000,toR=x=>x*Math.PI/180;
+  const dLat=toR(b[0]-a[0]),dLon=toR(b[1]-a[1]);
+  const h=Math.sin(dLat/2)**2+Math.cos(toR(a[0]))*Math.cos(toR(b[0]))*Math.sin(dLon/2)**2;
+  return 2*R*Math.asin(Math.sqrt(h));}
+
+// ---------- Camadas ----------
+function layerFor(views){
+  const [a,b,c]=S.thresholds[S.lang]||DEFAULT_THRESHOLDS.pt;
+  if(views>=a) return 0; if(views>=b) return 1; if(views>=c) return 2; return 3;
+}
+
+// ---------- Dados: Wikipédia ----------
+async function fetchWiki(lat,lon,lang){
+  const base=`https://${lang}.wikipedia.org/w/api.php`;
+  const params={action:"query",format:"json",formatversion:"2",origin:"*",
+    generator:"geosearch",ggscoord:`${lat}|${lon}`,ggsradius:String(FETCH_RADIUS),ggslimit:"60",
+    prop:"coordinates|pageviews|description",pvipdays:"30",colimit:"max"};
+  const pages=new Map(); let cont={};
+  for(let i=0;i<6;i++){
+    const url=base+"?"+new URLSearchParams({...params,...cont});
+    const r=await fetch(url); if(!r.ok) throw new Error("wiki "+r.status);
+    const j=await r.json();
+    for(const p of (j.query?.pages||[])){
+      const prev=pages.get(p.pageid)||{};
+      pages.set(p.pageid,{...prev,...p,pageviews:{...(prev.pageviews||{}),...(p.pageviews||{})}});
+    }
+    if(!j.continue) break; cont=j.continue;
+  }
+  const out=[];
+  for(const p of pages.values()){
+    const c=p.coordinates?.[0]; if(!c) continue;
+    const views=Object.values(p.pageviews||{}).reduce((s,v)=>s+(v||0),0);
+    out.push({key:`w:${lang}:${p.pageid}`,src:"wiki",lang,pageid:p.pageid,title:p.title,desc:p.description||"",
+      lat:c.lat,lon:c.lon,views,layer:layerFor(views),
+      url:`https://${lang}.wikipedia.org/?curid=${p.pageid}`});
+  }
+  return out;
+}
+async function fetchExtract(poi,sentences=4){
+  const url=`https://${poi.lang}.wikipedia.org/w/api.php?`+new URLSearchParams({action:"query",format:"json",formatversion:"2",origin:"*",
+    prop:"extracts",exintro:"1",explaintext:"1",exsentences:String(sentences),pageids:String(poi.pageid)});
+  const r=await fetch(url); if(!r.ok) throw new Error("extract "+r.status);
+  const j=await r.json(); return (j.query?.pages?.[0]?.extract||"").replace(/\s*\([^)]*\)/g,"").trim();
+}
+
+// ---------- Dados: OpenStreetMap (placas, memoriais, azulejos) ----------
+async function fetchOsm(lat,lon){
+  const q=`[out:json][timeout:20];(
+    node(around:${FETCH_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
+    node(around:${FETCH_RADIUS},${lat},${lon})["memorial"="plaque"];
+  );out body 120;`;
+  const r=await fetch("https://overpass-api.de/api/interpreter",{method:"POST",body:new URLSearchParams({data:q})});
+  if(!r.ok) throw new Error("osm "+r.status);
+  const j=await r.json(); const out=[];
+  for(const e of (j.elements||[])){
+    const t=e.tags||{};
+    if(t.wikipedia||t.wikidata) continue; // já coberto pela Wikipédia
+    const name=t["name:"+S.lang]||t.name||"";
+    const text=t["inscription:"+S.lang]||t.inscription||t["description:"+S.lang]||t.description||"";
+    if(!name&&!text) continue;
+    const kind={plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico"}[t.memorial==="plaque"?"plaque":t.historic]||"Marco histórico";
+    out.push({key:`o:${e.id}`,src:"osm",lang:S.lang,title:name||kind,kind,text,lat:e.lat,lon:e.lon,views:0,layer:3,
+      url:`https://www.openstreetmap.org/node/${e.id}`});
+  }
+  return out;
+}
+
+async function refresh(force){
+  if(!S.pos||S.fetching) return;
+  if(!force&&S.lastFetchAt&&dist(S.pos,S.lastFetchAt)<REFETCH_AFTER) return;
+  S.fetching=true; setStatus("Buscando histórias por perto…");
+  const [lat,lon]=S.pos;
+  const results=await Promise.allSettled([fetchWiki(lat,lon,S.lang),S.osm?fetchOsm(lat,lon):Promise.resolve([])]);
+  S.fetching=false; S.lastFetchAt=S.pos;
+  let n=0, errs=[];
+  results.forEach((r,i)=>{ if(r.status==="fulfilled"){for(const p of r.value){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++}}}
+    else errs.push(i===0?"Wikipédia":"OpenStreetMap"); });
+  drawPois(); updateChips();
+  setStatus(errs.length?`Não consegui carregar ${errs.join(" e ")}. Vou tentar de novo quando você andar.`:`${S.pois.size} pontos carregados por perto.`);
+  if(errs.length) S.lastFetchAt=null;
+  check();
+}
+
+// ---------- Mapa ----------
+const map=L.map("map",{zoomControl:false}).setView(CITIES.bcn.center,16);
+L.control.zoom({position:"topright"}).addTo(map);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);
+const poiLayer=L.layerGroup().addTo(map);
+new ResizeObserver(()=>{map.invalidateSize(); if(S.pos&&S.running) map.panTo(S.pos,{animate:false})}).observe($("map"));
+let meMarker=null, meCircle=null;
+function drawPois(){
+  poiLayer.clearLayers();
+  for(const p of S.pois.values()){
+    if(!S.activeLayers.has(p.layer)) continue;
+    const heard=S.heard.has(p.key);
+    const m=L.circleMarker([p.lat,p.lon],{radius:p.layer===0?9:p.layer===1?7:6,color:cssVar(LAYERS[p.layer].color),
+      weight:2,fillOpacity:heard?0.15:0.75,fillColor:cssVar(LAYERS[p.layer].color)});
+    const div=document.createElement("div");
+    const b=document.createElement("b"); b.textContent=p.title; div.appendChild(b);
+    const meta=document.createElement("div"); meta.className="src";
+    meta.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`+(p.src==="wiki"?` · ${p.views.toLocaleString("pt-BR")} visitas/30d`:` · ${p.kind}`);
+    div.appendChild(meta);
+    const btn=document.createElement("button"); btn.type="button"; btn.textContent="Ouvir agora"; btn.style.marginTop="6px";
+    btn.onclick=()=>{map.closePopup(); playNow(p,"manual")}; div.appendChild(btn);
+    m.bindPopup(div); poiLayer.addLayer(m);
+  }
+}
+function setPos(lat,lon){
+  S.pos=[lat,lon];
+  if(!meMarker){meMarker=L.marker(S.pos,{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[18,18]})}).addTo(map);
+    meCircle=L.circle(S.pos,{radius:S.radius,color:cssVar("--accent"),weight:1,fillOpacity:.08}).addTo(map);}
+  meMarker.setLatLng(S.pos); meCircle.setLatLng(S.pos); meCircle.setRadius(S.radius);
+  if(S.running) map.panTo(S.pos,{animate:true});
+  refresh(false); check();
+}
+
+// ---------- Chips de camadas ----------
+function updateChips(){
+  const counts=[0,0,0,0]; for(const p of S.pois.values()) counts[p.layer]++;
+  const box=$("layerChips"); box.textContent="";
+  for(const l of LAYERS){
+    const c=document.createElement("span"); c.className="chip"; c.tabIndex=0; c.setAttribute("role","button");
+    c.setAttribute("aria-pressed",S.activeLayers.has(l.id)?"true":"false");
+    c.title=`Camada ${l.id}: ${l.name}`;
+    const d=document.createElement("span"); d.className="dot"; d.style.background=cssVar(l.color);
+    const t=document.createElement("span"); t.textContent=`${l.id} ${l.name}`;
+    const n=document.createElement("span"); n.className="n"; n.textContent=counts[l.id];
+    c.append(d,t,n);
+    const toggle=()=>{S.activeLayers.has(l.id)?S.activeLayers.delete(l.id):S.activeLayers.add(l.id);saveSettings();updateChips();drawPois();logEvent("layer_toggle",null,{layer:l.id,on:S.activeLayers.has(l.id)})};
+    c.onclick=toggle; c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}};
+    box.appendChild(c);
+  }
+}
+
+// ---------- Disparo por proximidade ----------
+function check(){
+  if(!S.running||!S.pos) return;
+  const near=[];
+  for(const p of S.pois.values()){
+    if(S.heard.has(p.key)||!S.activeLayers.has(p.layer)) continue;
+    if(S.queue.some(q=>q.key===p.key)||S.current?.key===p.key) continue;
+    const r=p.layer===0?S.radius*2:S.radius; // ícones são grandes
+    const d=dist(S.pos,[p.lat,p.lon]); if(d<=r) near.push({p,d});
+  }
+  near.sort((a,b)=>a.p.layer-b.p.layer||a.d-b.d);
+  for(const {p} of near) S.queue.push(p);
+  // descarta da fila o que ficou para trás
+  S.queue=S.queue.filter(p=>dist(S.pos,[p.lat,p.lon])<=(p.layer===0?S.radius*4:S.radius*2.5));
+  if(!S.current) next();
+}
+async function next(){
+  const p=S.queue.shift(); if(!p){S.current=null;return}
+  await play(p,"auto");
+}
+async function playNow(p,trigger){
+  S.current=null; speechSynthesis.cancel(); S.queue=S.queue.filter(q=>q.key!==p.key); await play(p,trigger);
+}
+async function play(p,trigger,deeper){
+  S.current=p; S.heard.add(p.key); drawPois();
+  let text=p.text||"";
+  if(p.src==="wiki"){ try{ text=await fetchExtract(p,deeper?10:4)||p.desc }catch(e){ text=p.desc||"" } }
+  if(!text) text=p.kind?`${p.kind} sem texto registrado.`:"";
+  showNow(p,text);
+  logEvent(deeper?"deeper":"narrated",p,{trigger});
+  speak(`${p.title}. ${text}`,()=>{ if(S.current===p){S.current=null; setTimeout(()=>{next();check()},800)} });
+}
+function speak(text,onend){
+  if(!("speechSynthesis" in window)){onend&&onend();return}
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=VOICE_LANG[S.lang]||"pt-BR"; u.rate=S.rate;
+  const v=speechSynthesis.getVoices().find(v=>v.lang===u.lang)||speechSynthesis.getVoices().find(v=>v.lang.startsWith(S.lang));
+  if(v) u.voice=v;
+  u.onend=()=>onend&&onend(); u.onerror=()=>onend&&onend();
+  speechSynthesis.speak(u);
+}
+function showNow(p,text){
+  $("now").hidden=false;
+  const b=$("nowBadge"); b.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`; b.style.background=cssVar(LAYERS[p.layer].color);
+  $("nowTitle").textContent=p.title; $("nowText").textContent=text;
+  const src=$("nowSrc"); src.textContent=(p.src==="wiki"?`Wikipédia (${p.lang}) · ${p.views.toLocaleString("pt-BR")} visitas em 30 dias · `:`OpenStreetMap · ${p.kind} · `);
+  const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent="fonte"; src.appendChild(a);
+  $("btnDeeper").hidden=p.src!=="wiki";
+}
+
+// ---------- Registro para o teste ----------
+function logEvent(type,p,extra){
+  const e={t:new Date().toISOString(),tester:S.tester,mode:S.mode,lang:S.lang,type,
+    key:p?.key||"",title:p?.title||"",layer:p?.layer??"",src:p?.src||"",views:p?.views??"",
+    lat:S.pos?.[0]?.toFixed(5)||"",lon:S.pos?.[1]?.toFixed(5)||"",...(extra||{})};
+  S.log.push(e); store.set("log",S.log);
+}
+function download(name,content,type){
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([content],{type})); a.download=name;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+}
+function toCsv(rows){
+  const cols=[...new Set(rows.flatMap(r=>Object.keys(r)))];
+  const esc=v=>{const s=String(v??"");return /[",\n;]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+  return [cols.join(","),...rows.map(r=>cols.map(c=>esc(r[c])).join(","))].join("\n");
+}
+function logSummary(){
+  const by=t=>S.log.filter(e=>e.type===t);
+  const perLayer=[0,1,2,3].map(l=>{const n=by("narrated").filter(e=>e.layer===l).length,lk=by("like").filter(e=>e.layer===l).length,dl=by("dislike").filter(e=>e.layer===l).length,sk=by("skip").filter(e=>e.layer===l).length;
+    return `C${l}: ${n} ouvidos, ${lk} gostei, ${dl} não curti, ${sk} pulados`});
+  return `${S.log.length} eventos. `+perLayer.join(" · ");
+}
+
+// ---------- Simulação ----------
+function startSim(cityKey){
+  const c=CITIES[cityKey]; S.simIdx=0; let seg=0, t=0;
+  const route=c.route; setPos(...route[0]); map.setView(route[0],17);
+  clearInterval(S.simTimer);
+  S.simTimer=setInterval(()=>{
+    if(!S.running) return;
+    const a=route[seg], b=route[seg+1]; if(!b){clearInterval(S.simTimer);setStatus("Fim do roteiro simulado. Toque no mapa para mover o ponto.");return}
+    const len=dist(a,b); t+=1.4*S.simSpeed; // 1,4 m/s caminhando
+    if(t>=len){seg++; t=0; setPos(...b); return}
+    const f=t/len; setPos(a[0]+(b[0]-a[0])*f, a[1]+(b[1]-a[1])*f);
+  },1000);
+}
+map.on("click",e=>{ if(S.mode!=="here"){ setPos(e.latlng.lat,e.latlng.lng); logEvent("teleport",null) } });
+
+// ---------- GPS real ----------
+let wakeLock=null;
+async function keepAwake(){try{wakeLock=await navigator.wakeLock?.request("screen")}catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&S.running)keepAwake()});
+function startGps(){
+  if(!navigator.geolocation){setStatus("Este navegador não dá acesso à localização.");return}
+  S.watchId=navigator.geolocation.watchPosition(
+    pos=>{const first=!S.pos; setPos(pos.coords.latitude,pos.coords.longitude); if(first) map.setView(S.pos,17)},
+    err=>setStatus(err.code===1?"Localização negada. Libere nas configurações do navegador ou use a simulação.":"Não consegui sua localização ainda. Tente em um lugar aberto."),
+    {enableHighAccuracy:true,maximumAge:5000,timeout:20000});
+}
+
+// ---------- Controles ----------
+function start(){
+  S.running=true; $("btnStart").hidden=true; $("btnStop").hidden=false;
+  S.mode=$("city").value;
+  // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
+  speak(S.lang==="en"?"Let's go.":S.lang==="es"?"Vamos allá.":S.lang==="ca"?"Som-hi.":"Vamos lá.");
+  keepAwake(); logEvent("start",null,{city:S.mode});
+  if(S.mode==="here"){ setStatus("Procurando sua localização…"); startGps() }
+  else { setStatus("Simulando a caminhada. Toque no mapa para pular para outro ponto."); startSim(S.mode) }
+}
+function stop(){
+  S.running=false; $("btnStart").hidden=false; $("btnStop").hidden=true; $("btnStart").textContent="Continuar";
+  speechSynthesis.cancel(); S.current=null; S.queue=[];
+  if(S.watchId!=null){navigator.geolocation.clearWatch(S.watchId);S.watchId=null}
+  clearInterval(S.simTimer); wakeLock?.release?.().catch(()=>{}); logEvent("stop",null);
+  setStatus("Pausado.");
+}
+$("btnStart").onclick=start; $("btnStop").onclick=stop;
+$("city").onchange=()=>{
+  const v=$("city").value; if(S.running) stop();
+  S.pois.clear(); S.heard.clear(); S.lastFetchAt=null; poiLayer.clearLayers();
+  if(v!=="here"){ S.lang=CITIES[v].lang; saveSettings(); map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
+  $("btnStart").textContent="Começar passeio"; updateChips();
+};
+$("btnLike").onclick=()=>{if(S.current||lastShown())logEvent("like",S.current||lastShown())};
+$("btnDislike").onclick=()=>{if(S.current||lastShown())logEvent("dislike",S.current||lastShown())};
+$("btnSkip").onclick=()=>{const p=S.current; S.current=null; speechSynthesis.cancel(); if(p){logEvent("skip",p); next()}};
+$("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src==="wiki") play(p,"manual",true)};
+function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.values()) if(p.title===t) return p; return null}
+
+// Ajustes
+function fillSettings(){
+  $("lang").value=S.lang; $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("simSpeed").value=S.simSpeed;
+  const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
+}
+$("lang").onchange=()=>{const th=S.thresholds[$("lang").value]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2]};
+$("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
+$("btnCloseSettings").onclick=()=>{
+  const langChanged=$("lang").value!==S.lang;
+  S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.simSpeed=+$("simSpeed").value||6;
+  S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
+  saveSettings(); $("dlgSettings").close();
+  if(langChanged){S.pois.clear(); S.heard.clear()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
+  if(meCircle) meCircle.setRadius(S.radius);
+  updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/")});
+};
+// Registro
+$("btnLog").onclick=()=>{$("logSummary").textContent=logSummary(); $("tester").value=S.tester; $("dlgLog").showModal()};
+$("tester").onchange=()=>{S.tester=$("tester").value.trim(); store.set("tester",S.tester)};
+$("btnCloseLog").onclick=()=>$("dlgLog").close();
+$("btnExportCsv").onclick=()=>download(`camadas-${new Date().toISOString().slice(0,10)}.csv`,toCsv(S.log),"text/csv");
+$("btnExportJson").onclick=()=>download(`camadas-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(S.log,null,1),"application/json");
+$("btnClearLog").onclick=()=>{ if($("btnClearLog").dataset.armed){S.log=[];store.set("log",[]);$("logSummary").textContent=logSummary();$("btnClearLog").textContent="Apagar registro";delete $("btnClearLog").dataset.armed}
+  else {$("btnClearLog").dataset.armed="1";$("btnClearLog").textContent="Toque de novo para apagar"} };
+
+if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{};
+updateChips();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+# Camadas: protótipo de campo (Lisboa e Barcelona)
+
+Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas, que você liga e desliga.
+
+## O que ele faz
+
+- **Camadas calculadas por dados, não à mão.** A camada vem da audiência do artigo na Wikipédia do idioma escolhido (visitas nos últimos 30 dias):
+  - 0 Ícones · 1 Conhecidos · 2 Da cidade · 3 Do bairro.
+  - A camada 3 também recebe placas, memoriais e azulejos do OpenStreetMap que não têm artigo na Wikipédia. É a "curiosidade de bairro" mais barata de conseguir.
+  - Os limites (em Ajustes) são **hipóteses para calibrar na rua**. Padrão para pt: ≥8.000 / ≥1.500 / ≥200 visitas em 30 dias.
+- **Disparo por proximidade.** Raio padrão de 35 m (o dobro para ícones). Fila ordenada por camada e distância, e descarta o que ficou para trás.
+- **Narração** com a voz do próprio celular (Web Speech API), no idioma escolhido: pt, es, ca ou en.
+- **Modo simulação** com roteiros prontos (Lisboa: Praça do Comércio → Sé → Santa Luzia → Castelo; Barcelona: Pl. Catalunya → Catedral → Pl. del Rei → Santa Maria del Mar → Born). Tocar no mapa move o ponto. Serve para testar de casa.
+- **Registro do teste:** botões Gostei / Não curti / Pular / Quero mais deste. Cada evento é salvo com a camada, a fonte, a audiência e a posição. O CSV ou JSON é baixado em "Registro".
+
+Não tem servidor, cadastro, chave de API nem custo. Tudo vem em tempo real da API da Wikipédia e do Overpass (OSM).
+
+## Como colocar no ar (5 minutos)
+
+A localização só funciona em HTTPS. Escolha uma das opções:
+
+**Opção A, GitHub Pages (recomendada, porque eu consigo atualizar depois):**
+1. Crie um repositório público vazio, por exemplo `camadas`.
+2. Suba o `index.html` na raiz.
+3. Em Settings → Pages → Source, escolha "Deploy from a branch", `main`, `/ (root)`.
+4. Abra `https://<seu-usuário>.github.io/camadas/` no celular e, no iPhone, use "Adicionar à Tela de Início".
+
+**Opção B, Netlify Drop:** arraste a pasta para app.netlify.com/drop. Sai uma URL https na hora.
+
+## Limitações conhecidas
+
+- **Tela ligada:** no iPhone o GPS e a voz param com a tela bloqueada. O app pede para manter a tela acesa, mas leve o celular desbloqueado no bolso ou na mão.
+- **Texto da Wikipédia lido em voz alta**, sem reescrita. Ele soa enciclopédico, e isso é de propósito: o teste mede se o *conteúdo* das camadas interessa, antes de gastar com o *estilo* da narração. A reescrita em tom de guia (com LLM) é o próximo passo, se o teste passar.
+- **Barcelona em português tem pouca camada profunda.** A Wikipédia em pt cobre pouco o bairro. Em ca e es a cobertura é bem maior. Isso é um achado em si: a lacuna de conteúdo por idioma é exatamente onde tradução e reescrita com LLM agregariam valor.
+- **As vozes variam por aparelho.** O iPhone tem boas vozes pt-BR e es-ES; o catalão pode faltar.
+
+## Roteiro de teste nas duas cidades
+
+**O que estamos testando (ver `ideias/guia-turistico-camadas.md`):**
+- H3: as pessoas querem descer de camada, ou só ouvem os ícones?
+- H1 (versão barata): a Wikipédia + OSM já dão camada 3 suficiente, ou precisa de conteúdo próprio?
+- A diferença entre as cidades: Lisboa (turismo de miradouros e bairros históricos, mais caminhável) contra Barcelona (concentrado em Gaudí e no Gòtic).
+
+**Calibração (você, sozinho, 1 tarde em cada cidade, começando por Barcelona):**
+1. Faça o roteiro simulado em casa e ajuste os limites até a distribuição parecer certa (ex.: a Sagrada Família na camada 0, uma igreja de bairro na 2 ou 3).
+2. Faça o mesmo roteiro a pé com o GPS real. Anote os falsos disparos, os pontos perdidos e o raio que funciona.
+3. Anote os limites finais de cada idioma.
+
+**Sessões com usuários (5 em cada cidade):**
+- Perfil: metade turistas de verdade (hostel, free walking tour, Couchsurfing), metade moradores.
+- 45 minutos de caminhada livre, com todas as camadas ligadas. Você vai junto, mas não interfere.
+- Antes, digite o código do participante em Registro. Depois, baixe o CSV.
+- Entrevista de 5 minutos:
+  1. Qual história você lembra?
+  2. Teve algum momento em que você quis desligar?
+  3. Usaria isso sozinho na próxima viagem?
+  4. Pagaria? Quanto, por cidade ou por passeio?
+
+**Métricas para comparar (a partir do CSV):**
+- **Taxa de "Pular" e de "Gostei" por camada.** Se a camada 3 tiver "Gostei" igual ou maior que a camada 0, a tese das camadas se sustenta.
+- **"Quero mais deste" por camada:** sinal de profundidade desejada.
+- **Quantas camadas cada pessoa desligou, e quais.**
+- **Pontos por km em cada camada e cidade:** mostra a densidade de conteúdo.
+
+**Critério de decisão (proposta):** seguir se pelo menos 6 das 10 pessoas disserem que usariam de novo e a camada 2 ou 3 tiver avaliação líquida (gostei − não curti) positiva nas duas cidades. Caso contrário, rever o formato antes de investir em conteúdo.
