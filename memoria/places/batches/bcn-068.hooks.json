@@ -1,0 +1,454 @@
+{
+  "batch": "bcn-068",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q111593921": {
+      "title": {
+        "en": "Casa Joan Buxeres i Bultó",
+        "pt": "Casa Joan Buxeres i Bultó",
+        "es": "Casa Joan Buxeres i Bultó"
+      },
+      "en": {
+        "hook": "This Modernista corner block on Hospital and Sant Jeroni is gone. Who rebuilt it for colonial trader Joan Buxeres in 1905?",
+        "more": "Architect Antoni Serrallach. Earlier 1903–04 rebuild plans for Hospital 119–125 never rose; Buxeres bought no. 127 and opened Sant Jeroni through to Hospital."
+      },
+      "pt": {
+        "hook": "Este quarteirão modernista em Hospital e Sant Jeroni já não existe. Quem o reconstruiu para o comerciante colonial Joan Buxeres em 1905?",
+        "more": "O arquiteto Antoni Serrallach. Planos de 1903–04 para Hospital 119–125 não saíram; Buxeres comprou o nº 127 e abriu Sant Jeroni até Hospital."
+      },
+      "es": {
+        "hook": "Este bloque modernista en Hospital y Sant Jeroni ya no existe. ¿Quién lo reconstruyó para el comerciante colonial Joan Buxeres en 1905?",
+        "more": "El arquitecto Antoni Serrallach. Planes de 1903–04 para Hospital 119–125 no se hicieron; Buxeres compró el nº 127 y abrió Sant Jeroni hasta Hospital."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Joan_Buxeres_i_Bult%C3%B3"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q123953846": {
+      "title": {
+        "en": "La Cotonera",
+        "pt": "La Cotonera",
+        "es": "La Cotonera"
+      },
+      "en": {
+        "hook": "Part of this house-factory still stands on Ferlandina, Sant Vicenç and Paloma. Who put a 16 CV steam engine here in 1841?",
+        "more": "Dyer Pau Puech, who bought the plot from Lloberas and Soley and spun wool with a Diot (Lyon) engine. In 1845 he sold the building and engine to Santiago Poch and partners."
+      },
+      "pt": {
+        "hook": "Parte desta casa-fábrica ainda está em Ferlandina, Sant Vicenç e Paloma. Quem instalou aqui um vapor de 16 CV em 1841?",
+        "more": "O tintureiro Pau Puech, que comprou o lote a Lloberas e Soley e fiava lã com um motor Diot (Lyon). Em 1845 vendeu o prédio e o motor a Santiago Poch e sócios."
+      },
+      "es": {
+        "hook": "Parte de esta casa-fábrica aún está en Ferlandina, Sant Vicenç y Paloma. ¿Quién puso aquí un vapor de 16 CV en 1841?",
+        "more": "El tintorero Pau Puech, que compró el solar a Lloberas y Soley y hilaba lana con un motor Diot (Lyon). En 1845 vendió el edificio y el motor a Santiago Poch y socios."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/La_Cotonera"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q20787811": {
+      "title": {
+        "en": "Montaner i Simon Building",
+        "pt": "Edifício Montaner i Simon",
+        "es": "Edificio Montaner i Simon"
+      },
+      "en": {
+        "hook": "This Aragó 255 building is now Museu Tàpies. Which Domènech designed the publishing house that opened here in 1886?",
+        "more": "Lluís Domènech i Montaner, for Ramon de Montaner and Francesc Simon after a December 1879 permit. Works ran 1881–85; the firm closed in 1981 and the City ceded it to the Tàpies foundation."
+      },
+      "pt": {
+        "hook": "Este prédio da Aragó 255 é hoje o Museu Tàpies. Qual Domènech projetou a editora inaugurada aqui em 1886?",
+        "more": "Lluís Domènech i Montaner, para Ramon de Montaner e Francesc Simon após licença de dezembro de 1879. Obras de 1881–85; a firma fechou em 1981 e a prefeitura cedeu-o à fundação Tàpies."
+      },
+      "es": {
+        "hook": "Este edificio de Aragó 255 es hoy el Museu Tàpies. ¿Qué Domènech diseñó la editorial inaugurada aquí en 1886?",
+        "more": "Lluís Domènech i Montaner, para Ramon de Montaner y Francesc Simon tras licencia de diciembre de 1879. Obras de 1881–85; la firma cerró en 1981 y el Ayuntamiento lo cedió a la fundación Tàpies."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_Montaner_i_Simon"
+      ],
+      "confidence": "high (Catalan BCIN entry)"
+    },
+    "Q120883711": {
+      "title": {
+        "en": "Edifici Cros",
+        "pt": "Edifício Cros",
+        "es": "Edificio Cros"
+      },
+      "en": {
+        "hook": "At Passeig de Gràcia 56, this 1930 block was HQ for chemical firm SA Cros. Which architect signed the project?",
+        "more": "Joan Padrós i Fornaguera. Fashion Café with Naomi Campbell, Claudia Schiffer and Elle Macpherson opened here in December 1996 and closed in August 1998; Burberry took the space in 2002."
+      },
+      "pt": {
+        "hook": "No Passeig de Gràcia 56, este bloco de 1930 foi sede da química SA Cros. Qual arquiteto assinou o projeto?",
+        "more": "Joan Padrós i Fornaguera. O Fashion Café com Naomi Campbell, Claudia Schiffer e Elle Macpherson abriu em dezembro de 1996 e fechou em agosto de 1998; a Burberry chegou em 2002."
+      },
+      "es": {
+        "hook": "En el Passeig de Gràcia 56, este bloque de 1930 fue sede de la química SA Cros. ¿Qué arquitecto firmó el proyecto?",
+        "more": "Joan Padrós i Fornaguera. Fashion Café con Naomi Campbell, Claudia Schiffer y Elle Macpherson abrió en diciembre de 1996 y cerró en agosto de 1998; Burberry llegó en 2002."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_Cros"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "retail tenant changes; verify current occupant before claiming a brand"
+    },
+    "Q3781326": {
+      "title": {
+        "en": "Arts Santa Mònica",
+        "pt": "Arts Santa Mònica",
+        "es": "Arts Santa Mònica"
+      },
+      "en": {
+        "hook": "This Rambla art centre opened in 1988 inside a Discalced Augustinian convent. In which year was that convent built?",
+        "more": "1636 (English source says 1626 Renaissance convent; Catalan/Spanish stress 1636). Declared a national-interest monument in 1984; free entry for contemporary shows."
+      },
+      "pt": {
+        "hook": "Este centro de arte da Rambla abriu em 1988 num convento agostinho descalço. Em que ano o convento foi construído?",
+        "more": "1636 (a fonte inglesa diz convento renascentista de 1626; ca/es enfatizam 1636). Monumento de interesse nacional em 1984; entrada gratuita nas mostras contemporâneas."
+      },
+      "es": {
+        "hook": "Este centro de arte de la Rambla abrió en 1988 en un convento agustino descalzo. ¿En qué año se construyó el convento?",
+        "more": "1636 (la fuente inglesa dice convento renacentista de 1626; ca/es destacan 1636). Monumento de interés nacional en 1984; entrada gratuita a las muestras contemporáneas."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Arts_Santa_M%C3%B2nica",
+        "https://en.wikipedia.org/wiki/Centre_d%27Art_Santa_M%C3%B2nica"
+      ],
+      "confidence": "medium (build year 1636 vs 1626 across languages)"
+    },
+    "Q47170837": {
+      "title": {
+        "en": "Can Solé",
+        "pt": "Can Solé",
+        "es": "Can Solé"
+      },
+      "en": {
+        "hook": "This Barceloneta corner still shows the old ground-floor-and-one-storey type. Since which year has restaurant Can Solé occupied it?",
+        "more": "1903. The house sits on Comte de Santa Clara, Mar and Sant Carles; later additions include a side house and a second floor, but the original low typology remains readable."
+      },
+      "pt": {
+        "hook": "Esta esquina da Barceloneta ainda mostra o tipo térreo-mais-um-piso. Desde que ano o restaurante Can Solé o ocupa?",
+        "more": "1903. A casa está em Comte de Santa Clara, Mar e Sant Carles; acréscimos posteriores incluem uma casa lateral e um segundo piso, mas a tipologia baixa original ainda se lê."
+      },
+      "es": {
+        "hook": "Esta esquina de la Barceloneta aún muestra el tipo planta baja y un piso. ¿Desde qué año lo ocupa el restaurante Can Solé?",
+        "more": "1903. La casa está en Comte de Santa Clara, Mar y Sant Carles; añadidos posteriores incluyen una casa lateral y un segundo piso, pero la tipología baja original aún se lee."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Can_Sol%C3%A9"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "living restaurant; verify still open before naming it as active"
+    },
+    "Q85692758": {
+      "title": {
+        "en": "Biblioteca Barceloneta – La Fraternitat",
+        "pt": "Biblioteca Barceloneta – La Fraternitat",
+        "es": "Biblioteca Barceloneta – La Fraternitat"
+      },
+      "en": {
+        "hook": "This Barceloneta library sits in a 1917 Modernista co-op building. Who designed it for Cooperativa Obrera La Fraternitat?",
+        "more": "Francesc Guàrdia Vidal. The co-op began in 1879; the library opened in 2001 and specialises in gastronomy restoration, hospitality and contemporary dance."
+      },
+      "pt": {
+        "hook": "Esta biblioteca da Barceloneta fica num prédio modernista de 1917. Quem o projetou para a Cooperativa Obrera La Fraternitat?",
+        "more": "Francesc Guàrdia Vidal. A cooperativa começou em 1879; a biblioteca abriu em 2001 e especializa-se em restauração gastronômica, hotelaria e dança contemporânea."
+      },
+      "es": {
+        "hook": "Esta biblioteca de la Barceloneta está en un edificio modernista de 1917. ¿Quién lo diseñó para la Cooperativa Obrera La Fraternitat?",
+        "more": "Francesc Guàrdia Vidal. La cooperativa empezó en 1879; la biblioteca abrió en 2001 y se especializa en restauración gastronómica, hostelería y danza contemporánea."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Biblioteca_Barceloneta_-_La_Fraternitat"
+      ],
+      "confidence": "medium (single Spanish source)"
+    },
+    "Q118373056": {
+      "title": {
+        "en": "Bar Marsella",
+        "pt": "Bar Marsella",
+        "es": "Bar Marsella"
+      },
+      "en": {
+        "hook": "On Sant Pau and Sant Ramon, this Raval bar opened in 1820. What high-proof drink has been its speciality for over a century?",
+        "more": "Absinthe, prepared for the bar with a yellowish Catalan recipe that includes liquorice. Sources call it Barcelona's oldest bar; Picasso, Dalí and Hemingway are among names tied to its tables."
+      },
+      "pt": {
+        "hook": "Em Sant Pau e Sant Ramon, este bar do Raval abriu em 1820. Que bebida de alta graduação é a especialidade há mais de um século?",
+        "more": "Absinto, preparado para o bar com receita catalã amarelada e alcaçuz. Fontes o chamam o bar mais antigo de Barcelona; Picasso, Dalí e Hemingway estão entre os nomes ligados às suas mesas."
+      },
+      "es": {
+        "hook": "En Sant Pau y Sant Ramon, este bar del Raval abrió en 1820. ¿Qué bebida de alta graduación es su especialidad desde hace más de un siglo?",
+        "more": "Absenta, preparada para el bar con receta catalana amarillenta y regaliz. Fuentes lo llaman el bar más antiguo de Barcelona; Picasso, Dalí y Hemingway figuran entre los nombres ligados a sus mesas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Bar_Marsella"
+      ],
+      "confidence": "medium (single Catalan source; 'oldest' claim from that source)",
+      "validity": "living bar; verify still open and absinthe service before each session"
+    },
+    "Q81100295": {
+      "title": {
+        "en": "Passatge de la Banca",
+        "pt": "Passatge de la Banca",
+        "es": "Pasaje de la Banca"
+      },
+      "en": {
+        "hook": "This passage from the Rambla to Josep Anselm Clavé cuts the old cannon foundry site. Which credit company shaped it in the 1860s?",
+        "more": "Companyia General de Crèdit El Comercio, founded in 1865 by Ignasi Girona, Miquel Martorell and Marià Casi after buying Fontanellas bank lands next to Banc de Barcelona."
+      },
+      "pt": {
+        "hook": "Esta passagem da Rambla a Josep Anselm Clavé corta o antigo terreno da fundição de canhões. Qual companhia de crédito a moldou nos anos 1860?",
+        "more": "Companyia General de Crèdit El Comercio, fundada em 1865 por Ignasi Girona, Miquel Martorell e Marià Casi após comprar terras bancárias Fontanellas junto ao Banc de Barcelona."
+      },
+      "es": {
+        "hook": "Este pasaje de la Rambla a Josep Anselm Clavé corta el antiguo solar de la fundición de cañones. ¿Qué compañía de crédito lo formó en los años 1860?",
+        "more": "Compañía General de Crédito El Comercio, fundada en 1865 por Ignasi Girona, Miquel Martorell y Marià Casi tras comprar tierras bancarias Fontanellas junto al Banco de Barcelona."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Passatge_de_la_Banca"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q20104635": {
+      "title": {
+        "en": "Casa-fàbrica Gònima",
+        "pt": "Casa-fábrica Gònima",
+        "es": "Casa-fábrica Gònima"
+      },
+      "en": {
+        "hook": "Locals still call Carme 106 Ca l'Erasme. Who bought this indianes house-factory in 1783 and rebuilt it?",
+        "more": "Merchant Erasme de Gònima i Passarell. In 1785 he also sought a factory on Riera Alta with a sgraffito façade; the owner's palace front on Carme is listed BCIL."
+      },
+      "pt": {
+        "hook": "Os locais ainda chamam Carme 106 de Ca l'Erasme. Quem comprou esta casa-fábrica de indianas em 1783 e a reconstruiu?",
+        "more": "O comerciante Erasme de Gònima i Passarell. Em 1785 pediu também uma fábrica na Riera Alta com fachada esgrafitada; o palácio do dono na Carme é BCIL."
+      },
+      "es": {
+        "hook": "Los vecinos aún llaman Ca l'Erasme a Carme 106. ¿Quién compró esta casa-fábrica de indianas en 1783 y la reedificó?",
+        "more": "El comerciante Erasme de Gònima i Passarell. En 1785 pidió también una fábrica en Riera Alta con fachada esgrafiada; el palacio del dueño en Carme es BCIL."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_G%C3%B2nima"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q800446": {
+      "title": {
+        "en": "Passeig de Gràcia station",
+        "pt": "Estação Passeig de Gràcia",
+        "es": "Estación Passeig de Gràcia"
+      },
+      "en": {
+        "hook": "Under Passeig de Gràcia this hub links metro L2, L3, L4 and Rodalies R2. When did the surface halt open on Aragó?",
+        "more": "1902, when open-air trains still ran the Aragó trench. The Eixample had pulled the centre away from Estació de França, so a more central stop was needed."
+      },
+      "pt": {
+        "hook": "Sob o Passeig de Gràcia este nó liga metrô L2, L3, L4 e Rodalies R2. Quando o apeadeiro de superfície abriu na Aragó?",
+        "more": "1902, quando os trens ainda corriam ao ar livre na trincheira da Aragó. O Eixample tinha tirado o centro da Estació de França, e faltava uma parada mais central."
+      },
+      "es": {
+        "hook": "Bajo el Passeig de Gràcia este nudo une metro L2, L3, L4 y Rodalies R2. ¿Cuándo abrió el apeadero de superficie en Aragó?",
+        "more": "1902, cuando los trenes aún iban al aire libre en la trinchera de Aragó. El Eixample había alejado el centro de la Estació de França, y hacía falta una parada más céntrica."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Passeig_de_Gr%C3%A0cia"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q23504110": {
+      "title": {
+        "en": "Cooperativa La Fraternitat",
+        "pt": "Cooperativa La Fraternitat",
+        "es": "Cooperativa La Fraternitat"
+      },
+      "en": {
+        "hook": "This Barceloneta block once held a workers' co-op shop, café, library and hall. Which political model inspired its programme?",
+        "more": "The Casa del Pueblo idea linked to Lerroux: ground-floor shop and cellar, first-floor café and library, second-floor assembly hall, third-floor offices. Now the public library building."
+      },
+      "pt": {
+        "hook": "Este bloco da Barceloneta teve loja cooperativa, café, biblioteca e salão. Que modelo político inspirou o programa?",
+        "more": "A ideia de Casa del Pueblo ligada a Lerroux: loja e adega no térreo, café e biblioteca no primeiro, salão no segundo, escritórios no terceiro. Hoje é a biblioteca pública."
+      },
+      "es": {
+        "hook": "Este bloque de la Barceloneta tuvo tienda cooperativa, café, biblioteca y salón. ¿Qué modelo político inspiró el programa?",
+        "more": "La idea de Casa del Pueblo ligada a Lerroux: tienda y bodega en planta baja, café y biblioteca en el primero, salón en el segundo, oficinas en el tercero. Hoy es la biblioteca pública."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cooperativa_La_Fraternitat"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q112948806": {
+      "title": {
+        "en": "Balcells Warehouse-House",
+        "pt": "Casa-armazém Balcells",
+        "es": "Casa-almacén Balcells"
+      },
+      "en": {
+        "hook": "This vanished Raval warehouse on Nou de la Rambla belonged to an Indiano with a Havana grocery and a sailing fleet. Who was he?",
+        "more": "Bonaventura Balcells i Carol (1840–1903). With Andrés Avelino Subirán he ran Balcells y Subirán, among Spain's largest sail fleets on the Barcelona–Cuba run."
+      },
+      "pt": {
+        "hook": "Este armazém desaparecido do Raval na Nou de la Rambla era de um indiano com mercearia em Havana e frota a vela. Quem era ele?",
+        "more": "Bonaventura Balcells i Carol (1840–1903). Com Andrés Avelino Subirán dirigiu Balcells y Subirán, entre as maiores frotas a vela da Espanha na rota Barcelona–Cuba."
+      },
+      "es": {
+        "hook": "Este almacén desaparecido del Raval en Nou de la Rambla era de un indiano con ultramarinos en La Habana y flota de vela. ¿Quién era?",
+        "more": "Bonaventura Balcells i Carol (1840–1903). Con Andrés Avelino Subirán dirigió Balcells y Subirán, entre las mayores flotas de vela de España en la ruta Barcelona–Cuba."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-magatzem_Balcells"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q115009989": {
+      "title": {
+        "en": "Casa-fàbrica Miquel Capdevila",
+        "pt": "Casa-fábrica Miquel Capdevila",
+        "es": "Casa-fábrica Miquel Capdevila"
+      },
+      "en": {
+        "hook": "On vanished Cadena 16, spinner Miquel Capdevila built a house-factory in 1828. How many berguedana machines did the 1829 roll list?",
+        "more": "Ten, at old Cadena 60. By 1842 the Guía de forasteros still listed his cotton spinning and weaving at modern number 16; he later sold to Miquel Mata i Marquès."
+      },
+      "pt": {
+        "hook": "Na desaparecida Cadena 16, o fiandeiro Miquel Capdevila ergueu uma casa-fábrica em 1828. Quantas máquinas berguedanas constavam no rol de 1829?",
+        "more": "Dez, no antigo Cadena 60. Em 1842 a Guía de forasteros ainda listava sua fiação e tecelagem de algodão no nº 16 moderno; depois vendeu a Miquel Mata i Marquès."
+      },
+      "es": {
+        "hook": "En la desaparecida Cadena 16, el hilador Miquel Capdevila levantó una casa-fábrica en 1828. ¿Cuántas máquinas berguedanas figuraban en el padrón de 1829?",
+        "more": "Diez, en el antiguo Cadena 60. En 1842 la Guía de forasteros aún listaba su hilatura y tejidos de algodón en el nº 16 moderno; luego vendió a Miquel Mata i Marquès."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Miquel_Capdevila"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q119427140": {
+      "title": {
+        "en": "Cantó i Reig tile factory",
+        "pt": "Fábrica de azulejos Cantó i Reig",
+        "es": "Fábrica de azulejos Cantó i Reig"
+      },
+      "en": {
+        "hook": "A tile works once stood on Sant Vicenç and Sant Erasme. In 1858 which master builder signed the plant for Cantó and Reig?",
+        "more": "Josep Calçada. Municipal architect Francesc Daniel Molina approved it if the chimney rose 146 palms; the Diario de Barcelona still advertised Cantó y Reig at Sant Vicenç 25 in 1864."
+      },
+      "pt": {
+        "hook": "Uma fábrica de azulejos houve em Sant Vicenç e Sant Erasme. Em 1858 qual mestre de obras assinou a planta para Cantó e Reig?",
+        "more": "Josep Calçada. O arquiteto municipal Francesc Daniel Molina aprovou se a chaminé tivesse 146 palmos; o Diario de Barcelona ainda anunciava Cantó y Reig em Sant Vicenç 25 em 1864."
+      },
+      "es": {
+        "hook": "Hubo una fábrica de azulejos en Sant Vicenç y Sant Erasme. En 1858, ¿qué maestro de obras firmó la planta para Cantó y Reig?",
+        "more": "Josep Calçada. El arquitecto municipal Francesc Daniel Molina la aprobó si la chimenea medía 146 palmos; el Diario de Barcelona aún anunciaba Cantó y Reig en Sant Vicenç 25 en 1864."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_rajoles_Cant%C3%B3_i_Reig"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q377070": {
+      "skip": "whole neighbourhood: La Barceloneta already covered as district-scale area, not a single place story"
+    },
+    "Q20101214": {
+      "title": {
+        "en": "Sock (Antoni Tàpies)",
+        "pt": "Meia (Antoni Tàpies)",
+        "es": "Calcetín (Antoni Tàpies)"
+      },
+      "en": {
+        "hook": "A 2.75 m sock sculpture sits on the Museu Tàpies terrace. For which hall did Gae Aulenti first ask Tàpies for a piece in 1991?",
+        "more": "The Oval Hall of the Palau Nacional during MNAC works. The first proposal sparked controversy; the foundation later made a smaller version of the white sock pierced by black filaments."
+      },
+      "pt": {
+        "hook": "Uma escultura de meia de 2,75 m fica no terraço do Museu Tàpies. Para qual sala Gae Aulenti pediu uma peça a Tàpies em 1991?",
+        "more": "O Salão Oval do Palau Nacional nas obras do MNAC. A proposta inicial gerou polêmica; a fundação depois fez uma versão menor da meia branca atravessada por filamentos pretos."
+      },
+      "es": {
+        "hook": "Una escultura de calcetín de 2,75 m está en la terraza del Museu Tàpies. ¿Para qué sala Gae Aulenti pidió una pieza a Tàpies en 1991?",
+        "more": "El Salón Oval del Palau Nacional en las obras del MNAC. La propuesta inicial suscitó polémica; la fundación luego hizo una versión menor del calcetín blanco atravesado por filamentos negros."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Calcet%C3%ADn_%28Antoni_T%C3%A0pies%29"
+      ],
+      "confidence": "medium (single Spanish source)"
+    },
+    "Q47171081": {
+      "title": {
+        "en": "Central Vilanova",
+        "pt": "Central Vilanova",
+        "es": "Central Vilanova"
+      },
+      "en": {
+        "hook": "This Modernista block on Avinguda de Vilanova was a coal power plant. Which society formed on 2 March 1896 to build it?",
+        "more": "Central Catalana d'Electricitat, half owned by Catalana de Gas lighting and half by Eugène Lebon. Pere Falqués designed it; Antoni Costa signed the plans."
+      },
+      "pt": {
+        "hook": "Este bloco modernista na Avinguda de Vilanova foi uma usina a carvão. Qual sociedade se formou em 2 de março de 1896 para construí-la?",
+        "more": "Central Catalana d'Electricitat, metade da Catalana de Gas e metade de Eugène Lebon. Pere Falqués projetou; Antoni Costa assinou os planos."
+      },
+      "es": {
+        "hook": "Este bloque modernista en la Avinguda de Vilanova fue una central de carbón. ¿Qué sociedad se formó el 2 de marzo de 1896 para construirla?",
+        "more": "Central Catalana d'Electricitat, mitad de Catalana de Gas y mitad de Eugène Lebon. Pere Falqués la proyectó; Antoni Costa firmó los planos."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Central_Vilanova",
+        "https://es.wikipedia.org/wiki/Central_Vilanova"
+      ],
+      "confidence": "high (ca/es agree on dates and architects)"
+    },
+    "Q4890551": {
+      "title": {
+        "en": "Royal Barcelona Yacht Club",
+        "pt": "Real Club Náutico de Barcelona",
+        "es": "Real Club Náutico de Barcelona"
+      },
+      "en": {
+        "hook": "This member yacht club at the harbour end dates from 1876. How many of its 175 moorings are for hire?",
+        "more": "Twenty; the rest are private. The Port Authority concession also houses a public restaurant overlooking the boats, beside rival Reial Club Marítim."
+      },
+      "pt": {
+        "hook": "Este iate clube do porto data de 1876. Quantas das 175 amarrações estão para alugar?",
+        "more": "Vinte; o resto é privado. A concessão da Autoridade Portuária também abriga um restaurante público com vista aos barcos, ao lado do rival Reial Club Marítim."
+      },
+      "es": {
+        "hook": "Este club náutico del puerto data de 1876. ¿Cuántos de sus 175 amarres están en alquiler?",
+        "more": "Veinte; el resto es privado. La concesión de la Autoridad Portuaria también alberga un restaurante público con vistas a los barcos, junto al rival Reial Club Marítim."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Club_N%C3%A1utico_de_Barcelona"
+      ],
+      "confidence": "medium (single English source)",
+      "validity": "private club; verify public restaurant access before promising entry"
+    },
+    "Q111601731": {
+      "title": {
+        "en": "Cristalleria Buxeres",
+        "pt": "Cristalleria Buxeres",
+        "es": "Cristalería Buxeres"
+      },
+      "en": {
+        "hook": "A Modernista glass works once stood where Plaça del Pes de la Palla is now. Who designed Emili Buxeres's 1909 factory?",
+        "more": "Antoni Serrallach. The firm made Modernista stained glass; sold to Cristalería Catalana in 1930 and demolished in 1975 by Núñez i Navarro, though a Ferlandina wall ad lingered."
+      },
+      "pt": {
+        "hook": "Uma vidraria modernista houve onde hoje é a Plaça del Pes de la Palla. Quem projetou a fábrica de Emili Buxeres em 1909?",
+        "more": "Antoni Serrallach. A firma fez vitrais modernistas; vendeu à Cristalería Catalana em 1930 e foi demolida em 1975 pela Núñez i Navarro, mas um anúncio na parede de Ferlandina ficou."
+      },
+      "es": {
+        "hook": "Hubo una cristalería modernista donde hoy está la Plaça del Pes de la Palla. ¿Quién diseñó la fábrica de Emili Buxeres en 1909?",
+        "more": "Antoni Serrallach. La firma hizo vitrales modernistas; se vendió a Cristalería Catalana en 1930 y la demolió Núñez i Navarro en 1975, aunque un anuncio en Ferlandina persistió."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cristalleria_Buxeres"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    }
+  }
+}

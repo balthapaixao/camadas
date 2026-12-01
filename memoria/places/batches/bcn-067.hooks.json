@@ -1,0 +1,416 @@
+{
+  "batch": "bcn-067",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q109424479": {
+      "skip": "institution: Culture Department of the Generalitat (ministry HQ), not a place story"
+    },
+    "Q141133383": {
+      "title": {
+        "en": "Ciutadella Campus",
+        "pt": "Campus da Ciutadella",
+        "es": "Campus de la Ciutadella"
+      },
+      "en": {
+        "hook": "UPF's Ciutadella Campus reused the Jaume I and Roger de Llúria barracks finished in 1887. When did Humanities and Economics move in?",
+        "more": "25 September 1996, after Esteve Bonell and Josep Maria Gil's rehab won the 1996 City of Barcelona architecture prize. Law moved to Roger de Llúria in 2000 under MBM."
+      },
+      "pt": {
+        "hook": "O campus Ciutadella da UPF reaproveitou os quartéis Jaume I e Roger de Llúria acabados em 1887. Quando entraram Humanidades e Economia?",
+        "more": "25 de setembro de 1996, após a reforma de Esteve Bonell e Josep Maria Gil ganhar o prêmio Ciutat de Barcelona de arquitetura. Direito foi para Roger de Llúria em 2000 com a MBM."
+      },
+      "es": {
+        "hook": "El campus Ciutadella de la UPF reaprovechó los cuarteles Jaume I y Roger de Llúria acabados en 1887. ¿Cuándo entraron Humanidades y Economía?",
+        "more": "El 25 de septiembre de 1996, tras la reforma de Esteve Bonell y Josep Maria Gil ganar el premio Ciutat de Barcelona de arquitectura. Derecho pasó a Roger de Llúria en 2000 con MBM."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Campus_de_la_Ciutadella"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "university campus: confirm faculties still on these barracks buildings"
+    },
+    "Q876794": {
+      "title": {
+        "en": "Barcelona Wax Museum",
+        "pt": "Museu de Cera de Barcelona",
+        "es": "Museo de Cera de Barcelona"
+      },
+      "en": {
+        "hook": "The Nuevo Museo de Cera shows more than 150 figures in 28 scenes and was fully renovated in 2020. What was the 1873 building first built for?",
+        "more": "Compañía General de Crédito El Comercio, founded by Ignacio Girona. Domènec Balet raised the ground floor; later floors served Caixa Vilumara and Crédito y Docks."
+      },
+      "pt": {
+        "hook": "O Nuevo Museo de Cera mostra mais de 150 figuras em 28 cenários e foi renovado por completo em 2020. Para que se construiu o edifício de 1873?",
+        "more": "A Compañía General de Crédito El Comercio, de Ignacio Girona. Domènec Balet fez o rés-do-chão; pisos posteriores serviram à Caixa Vilumara e ao Crédito y Docks."
+      },
+      "es": {
+        "hook": "El Nuevo Museo de Cera muestra más de 150 figuras en 28 escenarios y se renovó por completo en 2020. ¿Para qué se construyó el edificio de 1873?",
+        "more": "La Compañía General de Crédito El Comercio, de Ignacio Girona. Domènec Balet hizo la planta baja; pisos posteriores sirvieron a la Caixa Vilumara y a Crédito y Docks."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Museo_de_Cera_de_Barcelona"
+      ],
+      "confidence": "medium (single Spanish source)",
+      "validity": "living museum: confirm renovation claims and ticket offer before speaking"
+    },
+    "Q112180361": {
+      "title": {
+        "en": "Espalter House-Factory",
+        "pt": "Casa-fábrica Espalter",
+        "es": "Casa-fábrica Espalter"
+      },
+      "en": {
+        "hook": "This vanished Sant Pau–Espalter house-factory began as Francesc de Clota's calico works finished in 1749. Who bought it for 7,500 pounds in 1778?",
+        "more": "Joaquim Espalter i Rosàs, who ran indianes under Joaquim Espalter i Rosàs i Cia (Reina Santíssima del Roser). Clota's plant had 48 looms and 117 workers."
+      },
+      "pt": {
+        "hook": "Esta casa-fábrica desaparecida em Sant Pau–Espalter começou como a fábrica de indianas de Francesc de Clota, pronta em 1749. Quem a comprou por 7.500 libras em 1778?",
+        "more": "Joaquim Espalter i Rosàs, que fez indianas sob Joaquim Espalter i Rosàs i Cia (Reina Santíssima del Roser). A planta de Clota tinha 48 teares e 117 trabalhadores."
+      },
+      "es": {
+        "hook": "Esta casa-fábrica desaparecida en Sant Pau–Espalter empezó como la fábrica de indianas de Francesc de Clota, lista en 1749. ¿Quién la compró por 7.500 libras en 1778?",
+        "more": "Joaquim Espalter i Rosàs, que hacía indianas bajo Joaquim Espalter i Rosàs i Cia (Reina Santíssima del Roser). La planta de Clota tenía 48 telares y 117 trabajadores."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Espalter"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q142319486": {
+      "title": {
+        "en": "Rusiñol and Cabré Houses",
+        "pt": "Casas Miquel Rusiñol i Josep Cabré",
+        "es": "Casas Miquel Rusiñol y Josep Cabré"
+      },
+      "en": {
+        "hook": "In 1852 carpenters Rusiñol and mason Cabré raised five houses on Ferlandina and Sant Vicenç from Ca l'Erasme land. Who designed the block?",
+        "more": "Master builder Felip Ubach: ground floor, mezzanine and four storeys, with eight opening axes on Ferlandina and nine on Sant Vicenç. Debt forced a creditor contest by 1855."
+      },
+      "pt": {
+        "hook": "Em 1852 os carpinteiros Rusiñol e o pedreiro Cabré ergueram cinco casas em Ferlandina e Sant Vicenç em terra de Ca l'Erasme. Quem projetou o conjunto?",
+        "more": "O mestre de obras Felip Ubach: rés-do-chão, entresol e quatro pisos, com oito eixos em Ferlandina e nove em Sant Vicenç. Dívidas forçaram concurso de credores em 1855."
+      },
+      "es": {
+        "hook": "En 1852 los carpinteros Rusiñol y el albañil Cabré alzaron cinco casas en Ferlandina y Sant Vicenç en tierra de Ca l'Erasme. ¿Quién diseñó el conjunto?",
+        "more": "El maestro de obras Felip Ubach: planta baja, entresuelo y cuatro pisos, con ocho ejes en Ferlandina y nueve en Sant Vicenç. Deudas forzaron concurso de acreedores en 1855."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cases_Miquel_Rusi%C3%B1ol_i_Josep_Cabr%C3%A9"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q4727705": {
+      "skip": "thin source: one English sentence naming a Michelin-starred restaurant, no concrete fact"
+    },
+    "Q17598779": {
+      "title": {
+        "en": "Colmado Quílez",
+        "pt": "Colmado Quílez",
+        "es": "Colmado Quílez"
+      },
+      "en": {
+        "hook": "This grocery at Aragó 251 and Rambla Catalunya 63-65 opened in 1940 with Julià Quilez and Josep Múrria. Who took the whole corner in 1974?",
+        "more": "Andrés Lafuente, who enlarged the shop across the chamfer. In 2014 his children reduced the floor area; the rest became a fashion shop, though the original display cabinet survives."
+      },
+      "pt": {
+        "hook": "Esta mercearia em Aragó 251 e Rambla Catalunya 63-65 abriu em 1940 com Julià Quilez e Josep Múrria. Quem ficou com todo o chafrão em 1974?",
+        "more": "Andrés Lafuente, que ampliou a loja pelo chafrão. Em 2014 os filhos reduziram a área; o resto virou moda, mas o móvel-aparador original permanece."
+      },
+      "es": {
+        "hook": "Esta tienda de ultramarinos en Aragó 251 y Rambla Catalunya 63-65 abrió en 1940 con Julià Quilez y Josep Múrria. ¿Quién ocupó todo el chaflán en 1974?",
+        "more": "Andrés Lafuente, que amplió el local por el chaflán. En 2014 sus hijos redujeron la superficie; el resto pasó a moda, aunque se conserva el mueble escaparate original."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Colmado_Qu%C3%ADlez"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "living grocery: confirm Quílez still trades and floor area after 2014 split"
+    },
+    "Q19256272": {
+      "title": {
+        "en": "Casa Tomàs Roger",
+        "pt": "Casa Tomàs Roger",
+        "es": "Casa Tomàs Roger"
+      },
+      "en": {
+        "hook": "At Ausiàs Marc 37-39 Enric Sagnier built twin façades for Tomàs Roger between 1892 and 1895. What factory once filled the block?",
+        "more": "A steam works of Josep Claramunt i Cia, later Claudi Aranyó's. Number 37 rose first against Casa Antoni Roger; the shared crowning is now gone."
+      },
+      "pt": {
+        "hook": "Em Ausiàs Marc 37-39 Enric Sagnier fez fachadas gémeas para Tomàs Roger entre 1892 e 1895. Que fábrica ocupava a quadra?",
+        "more": "Uma fábrica a vapor de Josep Claramunt i Cia, depois de Claudi Aranyó. O nº 37 subiu primeiro junto à Casa Antoni Roger; o coroamento comum já não existe."
+      },
+      "es": {
+        "hook": "En Ausiàs Marc 37-39 Enric Sagnier hizo fachadas gemelas para Tomàs Roger entre 1892 y 1895. ¿Qué fábrica ocupaba la manzana?",
+        "more": "Una fábrica de vapor de Josep Claramunt i Cia, luego de Claudi Aranyó. El nº 37 se alzó primero junto a la Casa Antoni Roger; el coronamiento común ya no existe."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Tom%C3%A0s_Roger"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q8350449": {
+      "title": {
+        "en": "Convent of Sant Francesc",
+        "pt": "Convento de Sant Francesc",
+        "es": "Convento de San Francisco"
+      },
+      "en": {
+        "hook": "Barcelona's main Franciscan house stood from the Rambla to today's Duc de Medinaceli square. When was the early-Gothic complex demolished?",
+        "more": "In 1837, after 1835–36 disentailment and exclaustration. Tradition says Francis of Assisi lodged nearby in 1211; the definitive church was finished in 1297."
+      },
+      "pt": {
+        "hook": "A principal casa franciscana de Barcelona ia da Rambla à atual praça Duc de Medinaceli. Quando o conjunto gótico primitivo foi demolido?",
+        "more": "Em 1837, após a desamortização e exclaustração de 1835–36. A tradição diz que Francisco de Assis se hospedou perto em 1211; a igreja definitiva acabou em 1297."
+      },
+      "es": {
+        "hook": "La principal casa franciscana de Barcelona iba de la Rambla a la actual plaza Duc de Medinaceli. ¿Cuándo se demolió el conjunto gótico primitivo?",
+        "more": "En 1837, tras la desamortización y exclaustración de 1835–36. La tradición dice que Francisco de Asís se alojó cerca en 1211; la iglesia definitiva acabó en 1297."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Convent_de_Sant_Francesc_de_Barcelona",
+        "https://es.wikipedia.org/wiki/Convento_de_San_Francisco_%28Barcelona%29"
+      ],
+      "confidence": "high (ca/es; demolition year 1837 vs desamortización 1835)"
+    },
+    "Q23504160": {
+      "title": {
+        "en": "Housing on Sant Carles 7",
+        "pt": "Habitação no carrer Sant Carles, 7",
+        "es": "Vivienda en el carrer Sant Carles, 7"
+      },
+      "en": {
+        "hook": "This Barceloneta corner house faces three streets with ground floor, three floors and a set-back attic. Where do neighbours enter?",
+        "more": "Through the portal on Carrer Pescadors into the stair hall. Two other portals serve the ground-floor shop; façades mix stone, glazed ceramic medallions and iron rails."
+      },
+      "pt": {
+        "hook": "Esta casa de esquina da Barceloneta dá para três ruas com rés-do-chão, três pisos e ático recuado. Por onde entram os vizinhos?",
+        "more": "Pelo portal do Carrer Pescadors até o vestíbulo da escada. Dois outros portais servem o comércio; as fachadas misturam pedra, medalhões de cerâmica e grades de ferro."
+      },
+      "es": {
+        "hook": "Esta casa de esquina de la Barceloneta da a tres calles con planta baja, tres pisos y ático retirado. ¿Por dónde entran los vecinos?",
+        "more": "Por el portal del Carrer Pescadors al vestíbulo de la escalera. Otros dos portales sirven al comercio; las fachadas mezclan piedra, medallones de cerámica y barandas de hierro."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_d%27habitatges_al_carrer_Sant_Carles%2C_7_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source; inventory description)"
+    },
+    "Q121095035": {
+      "title": {
+        "en": "Guàrdia-Desvalls House-Factory",
+        "pt": "Casa-fábrica Guàrdia-Desvalls",
+        "es": "Casa-fábrica Guàrdia-Desvalls"
+      },
+      "en": {
+        "hook": "Jaume Guàrdia opened a calico factory here after buying a huge Trentaclaus orchard in 1746. Who was Barcelona's Napoleonic-era maire from the family?",
+        "more": "Melcior de Guàrdia i Ardèvol, Audiencia magistrate and mayor in 1812–13. In 1803 he sought a three-storey corner house on Guàrdia and Trentaclaus by Benet Paradell."
+      },
+      "pt": {
+        "hook": "Jaume Guàrdia abriu aqui uma fábrica de indianas após comprar um horto enorme em Trentaclaus em 1746. Quem da família foi maire napoleônico de Barcelona?",
+        "more": "Melcior de Guàrdia i Ardèvol, magistrado da Audiência e alcaide em 1812–13. Em 1803 pediu uma casa de três pisos na esquina Guàrdia e Trentaclaus, de Benet Paradell."
+      },
+      "es": {
+        "hook": "Jaume Guàrdia abrió aquí una fábrica de indianas tras comprar un huerto enorme en Trentaclaus en 1746. ¿Quién de la familia fue maire napoleónico de Barcelona?",
+        "more": "Melcior de Guàrdia i Ardèvol, magistrado de la Audiencia y alcalde en 1812–13. En 1803 pidió una casa de tres pisos en la esquina Guàrdia y Trentaclaus, de Benet Paradell."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gu%C3%A0rdia-Desvalls"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q121141588": {
+      "title": {
+        "en": "Oleguer Iglésias Calico Factory",
+        "pt": "Fábrica de indianas d'Oleguer Iglésias",
+        "es": "Fábrica de indianas de Oleguer Iglésias"
+      },
+      "en": {
+        "hook": "Gardener Oleguer Iglésias leased Augustinian ground on Trentaclaus in 1762 for a calico plant. How many looms did it hold by 1772?",
+        "more": "Twelve, and it held a stake in the Royal Cotton Yarn Company. After he died in 1784 his widow entered creditor contest; son Francesc later founded a calico works in Mexico."
+      },
+      "pt": {
+        "hook": "O hortelão Oleguer Iglésias arrendou terra agostinha em Trentaclaus em 1762 para uma fábrica de indianas. Quantos teares tinha em 1772?",
+        "more": "Doze, e participava da Real Companhia de Fios de Algodão. Após morrer em 1784 a viúva entrou em concurso de credores; o filho Francesc depois fundou uma fábrica no México."
+      },
+      "es": {
+        "hook": "El hortelano Oleguer Iglésias arrendó tierra agustina en Trentaclaus en 1762 para una fábrica de indianas. ¿Cuántos telares tenía en 1772?",
+        "more": "Doce, y participaba en la Real Compañía de Hilados de Algodón. Tras morir en 1784 la viuda entró en concurso de acreedores; el hijo Francesc fundó luego una fábrica en México."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/F%C3%A0brica_d%27indianes_d%27Oleguer_Igl%C3%A9sias"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q112580121": {
+      "title": {
+        "en": "Ribes-Xifré House-Factory",
+        "pt": "Casa-fábrica Ribes-Xifré",
+        "es": "Casa-fábrica Ribes-Xifré"
+      },
+      "en": {
+        "hook": "On Nou de la Rambla 42 and Marquès de Barberà 23-25 this listed house-factory began as a soap works. Who partnered with Marià Ribes in 1791–92?",
+        "more": "Merchant Francesc Busquets i Vidal; they asked to build two houses with ground floor, mezzanine and three storeys. Ribes later kept the soap factory that exported to the Americas."
+      },
+      "pt": {
+        "hook": "Em Nou de la Rambla 42 e Marquès de Barberà 23-25 esta casa-fábrica catalogada começou como fábrica de sabão. Quem se associou a Marià Ribes em 1791–92?",
+        "more": "O comerciante Francesc Busquets i Vidal; pediram duas casas com rés-do-chão, entresol e três pisos. Ribes depois ficou com a fábrica de sabão que exportava para as Américas."
+      },
+      "es": {
+        "hook": "En Nou de la Rambla 42 y Marquès de Barberà 23-25 esta casa-fábrica catalogada empezó como fábrica de jabón. ¿Quién se asoció con Marià Ribes en 1791–92?",
+        "more": "El comerciante Francesc Busquets i Vidal; pidieron dos casas con planta baja, entresuelo y tres pisos. Ribes se quedó luego con la jabonería que exportaba a las Américas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Ribes-Xifr%C3%A9"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q60166166": {
+      "title": {
+        "en": "Bar el Pastís",
+        "pt": "Bar el Pastís",
+        "es": "Bar el Pastís"
+      },
+      "en": {
+        "hook": "On Carrer de Santa Mònica this tiny bar has served Occitan pastis since the Folch couple opened it in 1947. What look did they want?",
+        "more": "A French port-bar feel recalling Marseille, with existentialist-style paintings by the first owner still on the walls and a single street opening beside the door."
+      },
+      "pt": {
+        "hook": "No Carrer de Santa Mònica este bar minúsculo serve pastis occitano desde que o casal Folch o abriu em 1947. Que estética eles queriam?",
+        "more": "Clima de bar de porto francês à la Marselha, com quadros de inspiração existencialista do primeiro dono ainda nas paredes e uma só abertura na fachada ao lado da porta."
+      },
+      "es": {
+        "hook": "En el Carrer de Santa Mònica este bar minúsculo sirve pastis occitano desde que el matrimonio Folch lo abrió en 1947. ¿Qué estética querían?",
+        "more": "Ambiente de bar de puerto francés a lo Marsella, con cuadros de inspiración existencialista del primer dueño aún en las paredes y una sola abertura en fachada junto a la puerta."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Bar_el_Past%C3%ADs"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "living bar: confirm Pastís still open on Santa Mònica before speaking"
+    },
+    "Q17603572": {
+      "skip": "institution: Federació de Mutualitats de Catalunya (federation HQ), not a street-place story"
+    },
+    "Q112863359": {
+      "title": {
+        "en": "Cauhé House-Factory",
+        "pt": "Casa-fábrica Cauhé",
+        "es": "Casa-fábrica Cauhé"
+      },
+      "en": {
+        "hook": "On Hospital 121–125 and Aurora 6 this vanished house-factory was raised by the Cauhé family of shopkeepers. Who rented the workshop in 1838?",
+        "more": "Spinner Josep Urell took the shop, first floor and quadra of number 121 for five years at 800 pounds a year. Jeroni Cauhé had remounted floors in 1832 under Antoni Valls i Galí."
+      },
+      "pt": {
+        "hook": "Em Hospital 121–125 e Aurora 6 esta casa-fábrica desaparecida foi erguida pela família Cauhé de comerciantes. Quem alugou a oficina em 1838?",
+        "more": "O fiandeiro Josep Urell ficou com a loja, o primeiro piso e a quadra do nº 121 por cinco anos a 800 libras ao ano. Jeroni Cauhé remonta pisos em 1832 com Antoni Valls i Galí."
+      },
+      "es": {
+        "hook": "En Hospital 121–125 y Aurora 6 esta casa-fábrica desaparecida la alzó la familia Cauhé de tenderos. ¿Quién alquiló el taller en 1838?",
+        "more": "El hilador Josep Urell tomó la tienda, el primer piso y la cuadra del nº 121 por cinco años a 800 libras al año. Jeroni Cauhé remontó pisos en 1832 con Antoni Valls i Galí."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Cauh%C3%A9"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q135919407": {
+      "title": {
+        "en": "Pujadas House-Factory",
+        "pt": "Casa-fábrica Pujadas",
+        "es": "Casa-fábrica Pujadas"
+      },
+      "en": {
+        "hook": "Machine carpenter Antoni Pujadas built this vanished Cadena–Sadurní house-factory from 1827. Who bought it for 11,000 pounds in 1839?",
+        "more": "Cotton spinner Josep Urell, while Maria Pujadas kept her dwelling part. Pujadas had earlier helped build a steam engine for Jacint Ramon under Francesc Santponç."
+      },
+      "pt": {
+        "hook": "O carpinteiro-maquinista Antoni Pujadas ergueu esta casa-fábrica desaparecida em Cadena–Sadurní a partir de 1827. Quem a comprou por 11.000 libras em 1839?",
+        "more": "O fiandeiro de algodão Josep Urell, enquanto Maria Pujadas ficou com a parte de moradia. Pujadas antes ajudara a construir um vapor para Jacint Ramon sob Francesc Santponç."
+      },
+      "es": {
+        "hook": "El carpintero maquinista Antoni Pujadas alzó esta casa-fábrica desaparecida en Cadena–Sadurní desde 1827. ¿Quién la compró por 11.000 libras en 1839?",
+        "more": "El hilador de algodón Josep Urell, mientras Maria Pujadas se quedó con la parte de vivienda. Pujadas había ayudado antes a construir un vapor para Jacint Ramon bajo Francesc Santponç."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pujadas"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q2447148": {
+      "title": {
+        "en": "Museu Tàpies",
+        "pt": "Museu Tàpies",
+        "es": "Museo Tàpies"
+      },
+      "en": {
+        "hook": "Antoni Tàpies founded this contemporary art centre in 1984; it opened in June 1990. How large is the Tàpies gift?",
+        "more": "More than 360 original works plus about 1,000 prints and artist books from every period, given by the painter and Teresa Tàpies. Until 2024 it was called Fundació Antoni Tàpies."
+      },
+      "pt": {
+        "hook": "Antoni Tàpies fundou este centro de arte contemporânea em 1984; abriu em junho de 1990. Quão grande é o acervo doado?",
+        "more": "Mais de 360 obras originais e cerca de 1.000 gravuras e livros de artista de todos os períodos, doados pelo pintor e por Teresa Tàpies. Até 2024 chamava-se Fundació Antoni Tàpies."
+      },
+      "es": {
+        "hook": "Antoni Tàpies fundó este centro de arte contemporáneo en 1984; abrió en junio de 1990. ¿De qué tamaño es el legado Tàpies?",
+        "more": "Más de 360 obras originales y unos 1.000 grabados y libros de artista de todos los periodos, donados por el pintor y Teresa Tàpies. Hasta 2024 se llamó Fundació Antoni Tàpies."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Museo_T%C3%A0pies"
+      ],
+      "confidence": "medium (single Spanish source)",
+      "validity": "museum name: confirm Museu Tàpies branding after 2024 rename"
+    },
+    "Q30049823": {
+      "title": {
+        "en": "Cine Florida",
+        "pt": "Cine Florida",
+        "es": "Cine Florida"
+      },
+      "en": {
+        "hook": "Cinema Florida opened on 1 January 1935, once Sala Argentina. A Civil War bomb in 1938 collapsed the building and ended the cinema.",
+        "more": "Its first bill mixed Un marido en apuros, Una mujer para dos and Palacio flotante. Today's Filmoteca screening rooms partly occupy the old Florida and Argentina footprint under Plaça Salvador Seguí."
+      },
+      "pt": {
+        "hook": "O Cinema Florida abriu em 1 de janeiro de 1935, antes Sala Argentina. Uma bomba da Guerra Civil em 1938 derrubou o prédio e acabou com o cinema.",
+        "more": "A primeira sessão misturou Un marido en apuros, Una mujer para dos e Palacio flotante. As salas da Filmoteca hoje ocupam em parte o espaço do Florida e da Argentina sob a Plaça Salvador Seguí."
+      },
+      "es": {
+        "hook": "El Cinema Florida abrió el 1 de enero de 1935, antes Sala Argentina. Una bomba de la Guerra Civil en 1938 derrumbó el edificio y acabó con el cine.",
+        "more": "La primera sesión mezcló Un marido en apuros, Una mujer para dos y Palacio flotante. Las salas de la Filmoteca ocupan hoy en parte el espacio del Florida y la Argentina bajo la Plaça Salvador Seguí."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cine_Florida"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "care": "Civil War bombing death of the cinema: serious tone, no question"
+    },
+    "Q97930208": {
+      "title": {
+        "en": "Friqui Triangle",
+        "pt": "Triângulo friqui",
+        "es": "Triángulo friki"
+      },
+      "en": {
+        "hook": "Around Arc de Triomf, Passeig de Sant Joan and Ronda de Sant Pere more than twenty shops sell comics and geek culture. Which shop opened the first vertex in 1983?",
+        "more": "Norma Còmics, beside Rafa Martínez's imprint. Gigamesh followed in 1985 and Freaks in 1999; by the 2010s locals even spoke of a Friki Valley."
+      },
+      "pt": {
+        "hook": "Em torno do Arc de Triomf, Passeig de Sant Joan e Ronda de Sant Pere mais de vinte lojas vendem comics e cultura geek. Qual loja abriu o primeiro vértice em 1983?",
+        "more": "A Norma Còmics, ao lado da editora de Rafa Martínez. A Gigamesh veio em 1985 e a Freaks em 1999; nos anos 2010 já se falava de Friki Valley."
+      },
+      "es": {
+        "hook": "En torno al Arc de Triomf, Passeig de Sant Joan y Ronda de Sant Pere más de veinte tiendas venden cómics y cultura friki. ¿Qué tienda abrió el primer vértice en 1983?",
+        "more": "Norma Còmics, junto al sello de Rafa Martínez. Gigamesh llegó en 1985 y Freaks en 1999; en los años 2010 ya se hablaba de Friki Valley."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Triangle_friqui"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "retail cluster: shop names and count change; verify before listing specific stores"
+    }
+  }
+}
