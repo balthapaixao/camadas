@@ -180,6 +180,13 @@ def run(args):
                     page.select_option("#lang", "pt")
                     page.wait_for_timeout(200)
                     notes.append("language picker: en and es screens checked")
+                    # D26: outside the city memory the app stays silent and says so.
+                    r = page.evaluate("""async()=>{ setPos(38.7400,-9.1500); await refreshSrc('wiki',true);
+                        await new Promise(r=>setTimeout(r,300));
+                        return {status:document.getElementById('status').textContent, queue:S.queue.length} }""")
+                    if "memória" not in r["status"]:
+                        fails.append(f"outside the memory: status should say there are no stories yet, got '{r['status']}'")
+                    notes.append(f"outside the memory: '{r['status']}'")
                 if shots and city == "lis":
                     page.screenshot(path=str(shots / f"idle-{scheme}.png"))
                 # Silent voice: each utterance "plays" for 1.2 s.
@@ -235,7 +242,7 @@ def run(args):
                     # Outside the cached areas with every Overpass server down (blocked here):
                     # Wikipedia still works, the status says so briefly, and retries back off.
                     r = page.evaluate("""async()=>{
-                        clearInterval(S.simTimer); setPos(41.4036,2.1744);
+                        clearInterval(S.simTimer); S.live=true; S.osm=true; resetFetchState(); setPos(41.4036,2.1744);
                         await new Promise(r=>setTimeout(r,2500));
                         const a={fails:S.fs.osm.fails, wait:S.fs.osm.retry-Date.now(), status:document.getElementById('status').textContent};
                         await refreshSrc('osm',true);
@@ -265,6 +272,10 @@ def run(args):
                     fails.append(f"{scheme}/{city}: Wikipedia fetch error")
                 if not any(e.get("cue") == 1 for e in narrated if e.get("src") in ("wiki", "mem")):
                     notes.append(f"{scheme}/{city}: no first-story cue logged")
+                # v3.5 (D26): by default only the city memory speaks.
+                live_src = [e for e in narrated if e.get("src") in ("wiki", "osm")]
+                if live_src:
+                    fails.append(f"{scheme}/{city}: {len(live_src)} stories from live sources with memory-only on")
                 # Inside the test areas the city memory must be in use (src "mem", key "m:<Wikidata id>").
                 mem = [e for e in narrated if e.get("src") == "mem"]
                 if not mem:

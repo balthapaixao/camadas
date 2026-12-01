@@ -160,6 +160,8 @@ dialog h3{font-size:19px;margin:0 0 12px}
     <input id="osm" type="checkbox">
     <label for="osmNoText" data-i18n="osmNoText">Tocar placas sem texto</label>
     <input id="osmNoText" type="checkbox">
+    <label for="live" data-i18n="live">Fora da memória, ler Wikipédia e OSM ao vivo (teste)</label>
+    <input id="live" type="checkbox">
     <label for="simSpeed" data-i18n="simSpeed">Velocidade da simulação (×)</label>
     <input id="simSpeed" type="number" min="1" max="30" step="1">
   </div>
@@ -197,7 +199,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.4-2026-12-01";
+const APP_VERSION = "v3.5-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -235,7 +237,8 @@ const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railways
 
 // ---------- Estado ----------
 const S = {
-  lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6, voices:{}, // voices: idioma -> voiceURI ("" = automática)
+  lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6, voices:{},
+  live:false, // v3.5 (D26): só a memória da cidade fala; true = fora da memória, Wikipédia e OSM ao vivo (para testes) // voices: idioma -> voiceURI ("" = automática)
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
   pos:null,
@@ -252,14 +255,14 @@ const store = {
 (function load(){
   const nav=(navigator.language||"pt").slice(0,2); S.lang=["en","es"].includes(nav)?nav:"pt"; // primeiro uso: idioma do aparelho
   const saved=store.get("settings",null);
-  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{}});
+  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{},live:saved.live??S.live});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
     // v3: camadas são uma profundidade (0 até N). Um conjunto salvo pela v2 com buracos ({1,2,3}) vira 0..N.
     if(saved.layers?.length){ const d=Math.max(...saved.layers); S.activeLayers=new Set([0,1,2,3].filter(l=>l<=d)); }
     if(!["pt","en","es"].includes(S.lang)) S.lang="es"; } // v3.2: catalão saiu; quem usava ca passa a espanhol
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
-function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
+function saveSettings(){store.set("settings",{live:S.live,lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -276,7 +279,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   liked:"Anotado: você gostou desta.", disliked:"Anotado: esta não.", dislikedNext:"Anotado. Vamos para a próxima.",
   voice:"Voz", voiceTest:"Ouvir a voz", rate:"Velocidade da voz", radius:"Distância para tocar (m)",
   t0:"Ícone a partir de (visitas no mês)", t1:"Conhecido a partir de", t2:"Da cidade a partir de",
-  osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)",
+  osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)", live:"Fora da memória, ler Wikipédia e OSM ao vivo (teste)", noMemory:"Aqui ainda não há histórias na memória da cidade.",
   hintLayers:'A camada vem das visitas ao artigo na Wikipédia no último mês. Abaixo de "Da cidade", vai para o bairro.',
   hintIos:"iPhone: vozes melhores em Ajustes › Acessibilidade › Conteúdo Falado › Vozes.",
   log:"Registro do teste", save:"Salvar ajustes", tester:"Código do participante",
@@ -303,7 +306,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   liked:"Noted: you liked this one.", disliked:"Noted: not this one.", dislikedNext:"Noted. On to the next one.",
   voice:"Voice", voiceTest:"Play a sample", rate:"Voice speed", radius:"Play within (m)",
   t0:"Icon from (views a month)", t1:"Known from", t2:"City from",
-  osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)",
+  osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)", live:"Outside the memory, read Wikipedia and OSM live (testing)", noMemory:"No stories in the city memory here yet.",
   hintLayers:'The layer comes from the article\'s Wikipedia views in the last month. Below "City", it goes to "Local".',
   hintIos:"iPhone: better voices in Settings › Accessibility › Spoken Content › Voices.",
   log:"Test log", save:"Save settings", tester:"Participant code",
@@ -330,7 +333,7 @@ es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelon
   liked:"Anotado: te gustó esta.", disliked:"Anotado: esta no.", dislikedNext:"Anotado. Vamos con la siguiente.",
   voice:"Voz", voiceTest:"Escuchar la voz", rate:"Velocidad de la voz", radius:"Distancia para sonar (m)",
   t0:"Icono desde (visitas al mes)", t1:"Conocido desde", t2:"De la ciudad desde",
-  osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)",
+  osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)", live:"Fuera de la memoria, leer Wikipedia y OSM en directo (pruebas)", noMemory:"Aquí todavía no hay historias en la memoria de la ciudad.",
   hintLayers:'La capa sale de las visitas al artículo en Wikipedia el último mes. Por debajo de "Ciudad", va al barrio.',
   hintIos:"iPhone: mejores voces en Ajustes › Accesibilidad › Contenido leído › Voces.",
   log:"Registro de la prueba", save:"Guardar ajustes", tester:"Código del participante",
@@ -395,6 +398,7 @@ async function getJson(url,opts,tries=4){
 // A v1 usava generator=geosearch com continuação, que refaz a busca geográfica a cada página de
 // continuação e é barrada pela Wikimedia; as páginas sem audiência caíam na camada 3 por engano.
 async function fetchWiki(lat,lon,lang){
+  if(!S.live) return memoryOnly(lat,lon,lang);
   const base=`https://${lang}.wikipedia.org/w/api.php?`;
   const common={action:"query",format:"json",formatversion:"2",origin:"*"};
   const g=await getJson(base+new URLSearchParams({...common,list:"geosearch",gscoord:`${lat}|${lon}`,
@@ -442,7 +446,7 @@ async function loadMemory(k){
   try{
     const [f,h]=await Promise.all([fetch(`memoria/places/${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),
                                    fetch(`memoria/places/${k}.hooks.json`).then(r=>{if(!r.ok)throw 0;return r.json()})]);
-    MEMORY[k]={facts:new Map(f.places.map(p=>[p.id,p])),hooks:h.places||{}};
+    MEMORY[k]={box:f.box,facts:new Map(f.places.map(p=>[p.id,p])),hooks:h.places||{}};
   }catch(e){ MEMORY[k]=null }
   return MEMORY[k];
 }
@@ -451,6 +455,20 @@ function memPoi(m,h,lang){
   return {key:`m:${m.id}`,src:"mem",lang,qid:m.id,title:h.title?.[lang]||h.title?.en||Object.values(m.titles)[0],
     mem:t,lat:m.lat,lon:m.lon,views:m.total,layer:m.layer,has_text:1,
     url:h.sources?.[0]||`https://www.wikidata.org/wiki/${m.id}`};
+}
+// v3.5 (D26): fora da memória, silêncio. Só lugares com texto na memória entram na fila.
+const MEMORY_CITIES=["lis","bcn"];
+async function memoryOnly(lat,lon,lang){
+  const out=[];
+  for(const k of MEMORY_CITIES){
+    const M=await loadMemory(k); if(!M) continue;
+    const [s,w,n,e]=M.box; if(lat<s||lat>n||lon<w||lon>e) continue;
+    for(const [id,h] of Object.entries(M.hooks)){
+      const m=M.facts.get(id); if(m&&dist([lat,lon],[m.lat,m.lon])<=FETCH_RADIUS) out.push(memPoi(m,h,lang));
+    }
+  }
+  out.via="memory"; out.coverage=FETCH_RADIUS;
+  return out;
 }
 async function withMemory(list,lat,lon,lang){
   const k=cacheBoxFor(lat,lon); if(!k) return list;
@@ -535,7 +553,7 @@ function osmToPois(elements,lat,lon){
 const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:"",fails:0});
 S.fs={wiki:freshSrc(),osm:freshSrc()};
 function resetFetchState(){S.fs={wiki:freshSrc(),osm:freshSrc()}}
-function refresh(force){ refreshSrc("wiki",force); if(S.osm) refreshSrc("osm",force) }
+function refresh(force){ refreshSrc("wiki",force); if(S.osm&&S.live) refreshSrc("osm",force) }
 async function refreshSrc(name,force){
   const st=S.fs[name];
   if(!S.pos||st.busy) return;
@@ -563,6 +581,7 @@ async function refreshSrc(name,force){
   const total=S.pois.size;
   if(S.fs.wiki.err) setStatus(T().wikiDown(wait(S.fs.wiki)));
   else if(S.osm&&S.fs.osm.err) setStatus(T().osmDown(fmt(total)));
+  else if(!S.live&&![...S.pois.values()].some(p=>dist(S.pos,[p.lat,p.lon])<=FETCH_RADIUS)) setStatus(T().noMemory);
   else setStatus(T().nearby(fmt(total)));
   check();
 }
@@ -875,7 +894,7 @@ function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.va
 
 // Ajustes
 function fillSettings(){
-  fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
+  fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed; $("live").checked=S.live;
   const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
 }
 // Idioma: um seletor na barra de cima muda tela, voz e Wikipédia juntos; recomeça a busca no novo idioma.
@@ -896,6 +915,7 @@ $("btnVoiceTest").onclick=()=>{ // amostra com a voz e a velocidade selecionadas
 $("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
 $("btnCloseSettings").onclick=()=>{
   S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
+  if($("live").checked!==S.live){ S.live=$("live").checked; S.pois.clear(); S.heard.clear(); resetFetchState(); poiLayer.clearLayers() }
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
   S.voices[S.lang]=$("voice").value;
   saveSettings(); $("dlgSettings").close();
