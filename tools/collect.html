@@ -72,7 +72,8 @@ async function collect(cityKey,{log=out}={}){
       for(const g of j.query?.geosearch||[]){
         if(!inBox(g.lat,g.lon)) continue;
         if(g.type&&SKIP_TYPES.test(g.type)) continue;
-        if(g.dim&&g.dim>=10000&&g.type!=="event") continue;
+        if(g.dim&&g.dim>=10000) continue;
+        if(g.type==="event") continue; // events (accidents, attacks, regicide) are not places; they belong in memoria/<city>.md with care notes
         if(NOT_PLACE.test(g.title)) continue;
         pages.set(g.pageid,{pageid:g.pageid,title:g.title,lat:g.lat,lon:g.lon,type:g.type||""});
       }
@@ -80,12 +81,18 @@ async function collect(cityKey,{log=out}={}){
     }
     const ids=[...pages.keys()];
     for(let i=0;i<ids.length;i+=50){
-      const j=await api(lang,{action:"query",pageids:ids.slice(i,i+50).join("|"),prop:"pageprops|pageviews|description",ppprop:"wikibase_item",pvipdays:30});
-      for(const pg of j.query?.pages||[]){
-        const p=pages.get(pg.pageid); if(!p) continue;
-        p.qid=pg.pageprops?.wikibase_item||""; p.desc=pg.description||"";
-        p.views=Object.values(pg.pageviews||{}).reduce((a,b)=>a+(b||0),0);
-      }
+      // pageviews comes back in parts: follow "continue" until every page has its numbers.
+      let cont={};
+      do{
+        const j=await api(lang,{action:"query",pageids:ids.slice(i,i+50).join("|"),prop:"pageprops|pageviews|description",ppprop:"wikibase_item",pvipdays:30,...cont});
+        for(const pg of j.query?.pages||[]){
+          const p=pages.get(pg.pageid); if(!p) continue;
+          if(pg.pageprops?.wikibase_item) p.qid=pg.pageprops.wikibase_item;
+          if(pg.description) p.desc=pg.description;
+          if(pg.pageviews) p.views=Object.values(pg.pageviews).reduce((a,b)=>a+(b||0),0);
+        }
+        cont=j.continue||null;
+      } while(cont);
     }
     byLang[lang]=[...pages.values()];
   }
