@@ -27,7 +27,10 @@ Balthazar: "adicione essas skills para o design e reavalie as decisoes de uiux" 
 
 ## State after this session
 - On this branch only; Pages still serves v2.1 until the PR is merged.
-- v2.2 layout was verified on the live v2.1 page by injecting the same CSS (Lisbon route, 375 × 812, dark): buttons moved from y = 885–969 px (below the 812 px fold) to y = 706–802 px. See "How to verify" for the branch preview run.
+- [Measured] v2.2 from this branch (raw.githack preview, 375 × 812, sound replaced by a 1.5 s timer):
+  - Lisbon: `APP_VERSION` v2.2-2026-12-01; OSM `via=cache` (514 ms), Wikipedia live (2.6 s); 1 narrated / 1 finished; reaction buttons at y = 706–802 px (v2.1: 885–969 px, below the fold).
+  - Barcelona: OSM cache (317 ms), Wikipedia live (2.4 s); 6 narrated / 6 finished; 0 fetch errors; layer counts 4 / 13 / 68 / 149; buttons at y = 706–802 px.
+  - Badge text dark on light layer colours (dark scheme, layer 0), white on dark ones; CSV keys still start with the 12 v1 columns.
 - Not done: the redesign itself (proposal only), `webapp-testing` skill (suggested, needs OK), Claude Project mirror of the new docs.
 
 ## Next steps
@@ -50,6 +53,7 @@ Balthazar: "adicione essas skills para o design e reavalie as decisoes de uiux" 
 - `.now` is now `display:flex`; the `.now[hidden]{display:none}` rule is required or the card shows before the first story.
 - `onColor()` reads hex from CSS variables; if a layer colour is ever written as `rgb()`/`hsl()` it will default to dark text.
 - The `frontend-design` copy must stay byte-identical to upstream (licence); put Camadas-specific guidance in `camadas-ui`.
+- If the colour scheme switches while a story is shown, the badge keeps the previous scheme's colours until the next story (inline style). Harmless; noted.
 - taste-skill was deliberately not vendored: no licence file, 40 MB, and an auto-running Stop hook.
 
 ## Commits in this session
