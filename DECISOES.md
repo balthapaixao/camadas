@@ -75,3 +75,14 @@ Suas respostas:
 **[Fato]** Escolher o narrador já existe (Pocket Tour Guide, What's That), e se vender como "companheiro que conversa" também (Matzu, Guidude). O estudo da Lore (Bella Goldberg) é uma referência de interface sem pesquisa nem teste com usuários. Dele aproveitamos: histórias perdidas guardadas, perguntas sugeridas, resposta em áudio, espera visível e permissões explicadas.
 
 **Consequência no teste:** antes das sessões, montar à mão uma folha de 15–20 curiosidades por cidade, com fonte. Na metade conversa, anotar cada pergunta livre e se a resposta saiu da ficha, da folha ou de conhecimento geral. Isso mede se a memória da cidade é viável e de que tamanho precisa ser.
+
+### D14. A memória da cidade inclui cultura viva; rascunho de Barcelona feito (01/12/2026, 18h36)
+- **Decisão (sua):** além de história, arquitetura e nomes, a memória de curiosidades inclui **cultura viva** (festas, costumes, comida, o que os moradores fazem).
+- **Regras que isso exigiu:**
+  1. Cada item tem um campo de **validade**: perene, sazonal (quando faz sentido contar) ou "verificar" (horário ou data que muda, conferido antes de cada sessão).
+  2. Cada item tem uma **confiança**: alta (fonte oficial ou mais de uma) ou média (lenda ou fonte única). **Lenda é narrada como lenda.**
+  3. Temas sensíveis (guerra, mortes, 1714/Diada) têm uma nota de **cuidado**: tom sério, sem pergunta de adivinhação, sem tomar lado político.
+  4. Nomes de bares ou lojas não entram sem verificação recente.
+- **Rascunho:** `memoria/bcn.md`, com 20 itens (13 de história, arquitetura e nomes; 7 de cultura viva), cada um com fonte. Três deles são de dezembro (Fira de Santa Llúcia, caganer e tió) e combinam com as sessões de teste.
+- **Conflito encontrado e resolvido:** Sant Felip Neri. A placa da prefeitura diz 42 mortos; o Time Out diz "mais de 200". Usamos a placa e registramos o conflito.
+- **Mudança no teste:** a sexta 4/12 vira **revisão** do rascunho, não pesquisa do zero. O tempo de revisão é o novo dado para H1 (custo de manter a memória com um rascunho gerado por IA mais uma checagem humana).

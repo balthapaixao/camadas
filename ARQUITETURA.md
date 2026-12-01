@@ -22,7 +22,7 @@ Decidido em 01/12/2026 (D13):
 | Base | O que é | Exemplo | Usada para |
 |---|---|---|---|
 | **Fichas de ponto** | 5–10 fatos atômicos por lugar com coordenada, cada um com fonte | Placa de 1686 na Rua do Salvador | Ganchos ao passar perto; perguntas sobre "isto aqui" |
-| **Memória de curiosidades da cidade** | Fatos de contexto **sem endereço**, marcados por tema, bairro e gatilho visual, cada um com fonte | Por que há azulejo nas fachadas; o terremoto de 1755 e a Baixa reta; a calçada portuguesa; o modernismo catalão; por que o Eixample tem esquinas cortadas | Perguntas gerais ("por que os prédios são coloridos?"); assunto entre pontos; contexto que liga duas histórias |
+| **Memória de curiosidades da cidade** | Fatos de contexto **sem endereço**, de história, arquitetura e nomes **e de cultura viva** (festas, costumes, comida), marcados por tema, bairro e gatilho visual, cada um com fonte, confiança e validade (perene / sazonal / verificar) | Por que há azulejo nas fachadas; o terremoto de 1755; por que o Eixample tem esquinas cortadas; "fer el vermut"; o caganer no presépio | Perguntas gerais ("por que os prédios são coloridos?"); assunto entre pontos; contexto que liga duas histórias |
 
 A memória da cidade cobre a lacuna que o exemplo do ChatGPT deixou à mostra. A pergunta "por que os prédios de Lisboa são coloridos?" não tem ponto no mapa. Sem a memória, o guia cai na generalidade sem fonte.
 
@@ -31,7 +31,8 @@ A memória da cidade cobre a lacuna que o exemplo do ChatGPT deixou à mostra. A
 - Extrair fatos curtos e concretos (data, nome, número, causa).
 - Pontuar cada fato como "surpreendente × manjado".
 - Etiquetar com tema, bairro e o que se vê na rua (azulejo, fachada colorida, rua estreita).
-- O primeiro corte é manual: 15 a 20 curiosidades por cidade, no teste de campo (PLANO-TESTE.md).
+- O primeiro corte: rascunho gerado por IA com fontes e revisado por você, com 15 a 20 itens por cidade (exemplo: `memoria/bcn.md`, 20 itens).
+- Cultura viva envelhece: o curador só usa um item "verificar" se a data de verificação for recente, e itens sazonais só na época certa.
 
 ## Princípio para gastar pouco token
 

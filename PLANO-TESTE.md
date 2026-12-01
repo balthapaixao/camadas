@@ -30,7 +30,7 @@ O que **este teste não responde:** se um LLM conversa tão bem quanto você (a 
 | Dia | Onde | O quê | Tempo |
 |---|---|---|---|
 | Qua 2 ou Qui 3, noite | casa | Rodar `python3 scripts/osm_cache.py`, fazer commit e push. Começar o recrutamento **das duas cidades** (seção 4). Preparar o termo de consentimento (1 parágrafo). Ensaiar o papel de guia por telefone com um amigo (15 min). | 1h30 |
-| Sex 4, noite | casa | **Folha de curiosidades de Barcelona**: 15–20 fatos de contexto da cidade e do Gòtic/Born, sem endereço (por que as esquinas do Eixample são cortadas, o que é o modernismo, por que o bairro gótico é em parte neogótico…), cada um com fonte e uma frase. Anote quanto tempo levou: isso já mede H1 para a memória da cidade. Depois: simulação de Barcelona com os limites atuais, conferir as âncoras da seção 3 e traçar a rota fixa no mapa. | 2h15 |
+| Sex 4, noite | casa | **Revisar a folha de curiosidades de Barcelona** (`memoria/bcn.md`, rascunho com 20 itens e fontes): conferir cada fonte, cortar o que não for bom, reescrever os ganchos no seu jeito, conferir as datas da Fira e o horário das sardanas. Anote o tempo de revisão: isso mede H1 para a memória da cidade. Depois: simulação de Barcelona com os limites atuais, conferir as âncoras da seção 3 e traçar a rota fixa no mapa. | 2h15 |
 | **Sáb 5**, manhã | Barcelona | **Calibração** (seção 3), em es e en; escolher a voz em Ajustes. Se der tempo: a mesma rota com 2 concorrentes que conversam (ex.: Guidude, Audiala), para ver como é a conversa deles. Ajustar limites e raio; **congelar a versão** (`git tag teste-bcn`). | 3–4h |
 | Sáb 5, tarde · Dom 6 · Ter 8 | Barcelona | **5 sessões** (seção 4), de ~1h15 cada (2 × 20 min + entrevista). Dia 8 é feriado na Espanha e em Portugal (Imaculada Conceição), bom para pegar moradores. | 1h15 por sessão |
 | Seg 7 a Qua 9, noites | casa | Rodar `analisa.py` nos CSVs de Barcelona; transcrever entrevistas. Corrigir só bugs; **não mexer em limites nem no raio** antes de Lisboa. | 2h |
@@ -179,7 +179,7 @@ Da entrevista: metade preferida; histórias lembradas por metade e por camada; "
 - [ ] `osm/lis.json` e `osm/bcn.json` gerados e publicados
 - [x] Diferencial escolhido: conversa (01/12/2026)
 - [ ] Ensaiar o papel de guia por telefone uma vez, com um amigo, antes da primeira sessão
-- [ ] Folhas de curiosidades de Barcelona e Lisboa (15–20 fatos com fonte cada)
+- [ ] Folha de Barcelona revisada (`memoria/bcn.md`) · [ ] Folha de Lisboa (rascunho + revisão)
 - [ ] Termo de consentimento
 - [ ] 5 + 5 participantes marcados (com 2 reservas em cada cidade)
 - [ ] Fone, carregador portátil, papel para anotações
