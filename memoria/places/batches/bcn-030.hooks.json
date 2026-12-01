@@ -1,0 +1,414 @@
+{
+ "batch": "bcn-030",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q116853538": {
+   "skip": "disappeared building: Casa-fàbrica Altayó, no longer standing on Sant Pere Més Baix"
+  },
+  "Q17596819": {
+   "title": {
+    "en": "Castell del Regomir",
+    "pt": "Castell del Regomir",
+    "es": "Castillo del Regomir"
+   },
+   "en": {
+    "hook": "This early-medieval castle rose on Barcelona's Roman sea gate. What chapel once stood inside one of its towers?",
+    "more": "Saint Christopher's, demolished in 1862 and rebuilt in the new house. First documented in 1015, it was also called the episcopal castle under the bishop's jurisdiction."
+   },
+   "pt": {
+    "hook": "Este castelo alto-medieval ergueu-se sobre a porta romana da cidade para o mar. Que capela houve dentro de uma das torres?",
+    "more": "A de São Cristóvão, demolida em 1862 e reconstruída no edifício novo. Documentado desde 1015, também era chamado castelo episcopal sob jurisdição do bispo."
+   },
+   "es": {
+    "hook": "Este castillo altomedieval se alzó sobre la puerta romana de la ciudad al mar. ¿Qué capilla hubo dentro de una de sus torres?",
+    "more": "La de San Cristóbal, demolida en 1862 y reconstruida en el edificio nuevo. Documentado desde 1015, también se llamó castillo episcopal bajo jurisdicción del obispo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Castell_del_Regomir"
+   ],
+   "confidence": "medium (single Catalan source; remains limited)"
+  },
+  "Q16189770": {
+   "skip": "institution: Council of Procurators' Colleges of Catalonia, not a walkable place story"
+  },
+  "Q118753436": {
+   "title": {
+    "en": "Casa Laribal",
+    "pt": "Casa Laribal",
+    "es": "Casa Laribal"
+   },
+   "en": {
+    "hook": "In 1902 El Diluvio's director Josep Laribal ordered a new press seat on Avinyó. Which municipal architect is credited with the design?",
+    "more": "Pere Falqués, though the drawings were signed by master of works Lluís de Miguel. After Laribal died in 1904, Enric Sagnier later raised it as a telephone exchange opened in 1910."
+   },
+   "pt": {
+    "hook": "Em 1902 o diretor de El Diluvio, Josep Laribal, pediu uma nova sede de imprensa na Avinyó. Que arquiteto municipal é creditado pelo projeto?",
+    "more": "Pere Falqués, embora os planos fossem assinados pelo mestre de obras Lluís de Miguel. Após a morte de Laribal em 1904, Enric Sagnier depois a elevou como central telefônica inaugurada em 1910."
+   },
+   "es": {
+    "hook": "En 1902 el director de El Diluvio, Josep Laribal, encargó una nueva sede de prensa en Avinyó. ¿Qué arquitecto municipal se acredita el diseño?",
+    "more": "Pere Falqués, aunque los planos los firmó el maestro de obras Lluís de Miguel. Tras la muerte de Laribal en 1904, Enric Sagnier luego la alzó como central telefónica inaugurada en 1910."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Laribal"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "building now a hostel: verify current street use before claiming press or phone history as present activity"
+  },
+  "Q8183266": {
+   "title": {
+    "en": "A Lluís Millet",
+    "pt": "A Lluís Millet",
+    "es": "A Lluís Millet"
+   },
+   "en": {
+    "hook": "A life-size bronze of composer Lluís Millet by Josep Salvadó Jassans stands by the Palau de la Música. When was it unveiled?",
+    "more": "On 3 December 1991, for the 50th anniversary of Millet's death and the Orfeó Català's centenary. Millet co-founded that choir."
+   },
+   "pt": {
+    "hook": "Um bronze em tamanho natural do compositor Lluís Millet por Josep Salvadó Jassans fica junto ao Palau de la Música. Quando foi inaugurado?",
+    "more": "Em 3 de dezembro de 1991, pelos 50 anos da morte de Millet e o centenário do Orfeó Català. Millet foi cofundador desse coral."
+   },
+   "es": {
+    "hook": "Un bronce a tamaño natural del compositor Lluís Millet por Josep Salvadó Jassans está junto al Palau de la Música. ¿Cuándo se inauguró?",
+    "more": "El 3 de diciembre de 1991, por el 50 aniversario de la muerte de Millet y el centenario del Orfeó Català. Millet cofundó ese coro."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Llu%C3%ADs_Millet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q116220818": {
+   "title": {
+    "en": "Casa Vídua de Guarro",
+    "pt": "Casa Vídua de Guarro",
+    "es": "Casa Viuda de Guarro"
+   },
+   "en": {
+    "hook": "Paper maker Josep Guarro kept a warehouse at Ample 46 from 1837. Who finished the new corner house after his daughter-in-law's 1922 project?",
+    "more": "Son Lluís Guarro i Casas completed it in 1926 after Camil·la Casas died in 1924; architect Antoni Puig i Gairalt had drawn the five-storey rental block."
+   },
+   "pt": {
+    "hook": "O fabricante de papel Josep Guarro tinha depósito no Ample 46 desde 1837. Quem terminou a casa nova do canto após o projeto de 1922 da nora?",
+    "more": "O filho Lluís Guarro i Casas a concluiu em 1926 após a morte de Camil·la Casas em 1924; o arquiteto Antoni Puig i Gairalt tinha desenhado o bloco de aluguel de cinco andares."
+   },
+   "es": {
+    "hook": "El fabricante de papel Josep Guarro tenía almacén en Ample 46 desde 1837. ¿Quién terminó la casa nueva de la esquina tras el proyecto de 1922 de la nuera?",
+    "more": "El hijo Lluís Guarro i Casas la concluyó en 1926 tras la muerte de Camil·la Casas en 1924; el arquitecto Antoni Puig i Gairalt había dibujado el bloque de alquiler de cinco pisos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_V%C3%ADdua_de_Guarro"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q122179783": {
+   "title": {
+    "en": "Casa Miquel Diumenjó",
+    "pt": "Casa Miquel Diumenjó",
+    "es": "Casa Miquel Diumenjó"
+   },
+   "en": {
+    "hook": "Only the main façade remains of blanquer Miquel Diumenjó's Tantarantana house. What 1861 collapse reshaped the plot?",
+    "more": "A stretch of the Rec Comtal vault fell, threatening the neighbour; Rovira i Trias and Rogent split the damaged land, and Diumenjó rebuilt his side in 1861–62."
+   },
+   "pt": {
+    "hook": "Só resta a fachada principal da casa do blanquer Miquel Diumenjó na Tantarantana. Que desabamento de 1861 redesenhou o lote?",
+    "more": "Um trecho da abóbada do Rec Comtal caiu e ameaçou o vizinho; Rovira i Trias e Rogent dividiram o terreno danificado, e Diumenjó reconstruiu o seu lado em 1861–62."
+   },
+   "es": {
+    "hook": "Solo queda la fachada principal de la casa del blanquer Miquel Diumenjó en Tantarantana. ¿Qué derrumbe de 1861 redibujó la parcela?",
+    "more": "Un tramo de la bóveda del Rec Comtal cayó y amenazó al vecino; Rovira i Trias y Rogent dividieron el terreno dañado, y Diumenjó reconstruyó su lado en 1861–62."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Diumenj%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; façade only)"
+  },
+  "Q5350918": {
+   "title": {
+    "en": "El Cap de Barcelona",
+    "pt": "El Cap de Barcelona",
+    "es": "El Cap de Barcelona"
+   },
+   "en": {
+    "hook": "Roy Lichtenstein's 15-metre Cap de Barcelona on Passeig de Colom was built for the 1992 Olympics makeover. What craft homage sits in the red dots?",
+    "more": "Ceramic mosaic covering the dotted ground, nodding to Catalan Modernisme, over eight prefabricated artificial-stone pieces weighing about 90 tonnes with Diego Delgado Rajado."
+   },
+   "pt": {
+    "hook": "O Cap de Barcelona de 15 metros de Roy Lichtenstein no Passeig de Colom foi feito para a remodelação olímpica de 1992. Que homenagem artesanal há nos pontos vermelhos?",
+    "more": "Mosaico cerâmico cobrindo o fundo de pontos, aceno ao modernismo catalão, sobre oito peças pré-fabricadas de pedra artificial de cerca de 90 toneladas com Diego Delgado Rajado."
+   },
+   "es": {
+    "hook": "El Cap de Barcelona de 15 metros de Roy Lichtenstein en el Passeig de Colom se hizo para el remodelado olímpico de 1992. ¿Qué homenaje artesanal hay en los puntos rojos?",
+    "more": "Mosaico cerámico que cubre el fondo de puntos, guiño al modernismo catalán, sobre ocho piezas prefabricadas de piedra artificial de unas 90 toneladas con Diego Delgado Rajado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_cara_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q117811150": {
+   "title": {
+    "en": "Casa-fàbrica Josep Aranyó",
+    "pt": "Casa-fábrica Josep Aranyó",
+    "es": "Casa-fábrica Josep Aranyó"
+   },
+   "en": {
+    "hook": "German merchant Christian Andreas Tilebein and Salvador de March founded a textile-and-wine firm here in 1768. What duty came with Tilebein's Sant Cugat lease?",
+    "more": "Invest 6,000 pounds in improvements for a seigneurial residence on land taken in emphyteusis from Sant Cugat del Vallès monastery. The surviving houses sit on Verdaguer i Callís and Mare de Déu del Pilar."
+   },
+   "pt": {
+    "hook": "O mercador alemão Christian Andreas Tilebein e Salvador de March fundaram aqui uma firma têxtil e de vinhos em 1768. Que obrigação veio com a enfiteuse de Tilebein em Sant Cugat?",
+    "more": "Investir 6.000 libras em melhorias para uma residência senhorial em terra do mosteiro de Sant Cugat del Vallès. As casas que restam ficam em Verdaguer i Callís e Mare de Déu del Pilar."
+   },
+   "es": {
+    "hook": "El mercader alemán Christian Andreas Tilebein y Salvador de March fundaron aquí una firma textil y de vinos en 1768. ¿Qué obligación trajo la enfiteusis de Tilebein en Sant Cugat?",
+    "more": "Invertir 6.000 libras en mejoras para una residencia señorial en tierra del monasterio de Sant Cugat del Vallès. Las casas que quedan están en Verdaguer i Callís y Mare de Déu del Pilar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Josep_Arany%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11918354": {
+   "title": {
+    "en": "El Ingenio",
+    "pt": "El Ingenio",
+    "es": "El Ingenio"
+   },
+   "en": {
+    "hook": "Sculptor Benet Escaler founded this Rauric papier-mâché workshop in 1885. What festive figures left this tiny shop for Catalan towns?",
+    "more": "Giants, big-heads and bestiary pieces; many village gegants and capgrossos were made here, and modernist sculptor Lambert Escaler collaborated at times."
+   },
+   "pt": {
+    "hook": "O escultor Benet Escaler fundou esta oficina de cartão-pedra na Rauric em 1885. Que figuras de festa saíram desta loja pequena para vilas catalãs?",
+    "more": "Gigantes, cabeçudos e bestiário; muitos gegants e capgrossos de povoados foram feitos aqui, e o escultor modernista Lambert Escaler colaborou em várias etapas."
+   },
+   "es": {
+    "hook": "El escultor Benet Escaler fundó este taller de cartón piedra en Rauric en 1885. ¿Qué figuras festivas salieron de esta tienda pequeña hacia pueblos catalanes?",
+    "more": "Gigantes, cabezudos y bestiario; muchos gegants y capgrossos de pueblos se hicieron aquí, y el escultor modernista Lambert Escaler colaboró en varias etapas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/El_Ingenio"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living workshop-shop: confirm it still operates at Carrer de Rauric 6 before use"
+  },
+  "Q21936950": {
+   "title": {
+    "en": "Casa de Cervantes",
+    "pt": "Casa de Cervantes",
+    "es": "Casa de Cervantes"
+   },
+   "en": {
+    "hook": "Tradition says Miguel de Cervantes stayed a few days in this Passeig de Colom–Mercè house. What do the sources say about that claim?",
+    "more": "It has not been confirmed in documents. In the 1500s the house belonged to veguer Francesc Cosme Fivaller i Boixadors."
+   },
+   "pt": {
+    "hook": "A tradição diz que Miguel de Cervantes ficou alguns dias nesta casa do Passeig de Colom–Mercè. O que dizem as fontes sobre essa afirmação?",
+    "more": "Não foi confirmada em documentos. No século XVI a casa pertencia ao veguer Francesc Cosme Fivaller i Boixadors."
+   },
+   "es": {
+    "hook": "La tradición dice que Miguel de Cervantes se alojó unos días en esta casa del Passeig de Colom–Mercè. ¿Qué dicen las fuentes sobre esa afirmación?",
+    "more": "No se ha podido confirmar documentalmente. En el siglo XVI la casa pertenecía al veguer Francesc Cosme Fivaller i Boixadors."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_Cervantes_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source; Cervantes stay as unverified tradition)"
+  },
+  "Q81100420": {
+   "title": {
+    "en": "Casa Manuel de Compte",
+    "pt": "Casa Manuel de Compte",
+    "es": "Casa Manuel de Compte"
+   },
+   "en": {
+    "hook": "After buying the Palau Reial Menor in 1857, Manuel de Compte had Elies Rogent design this Palau street house. What German style did Rogent import?",
+    "more": "Rundbogenstil, after his 1855 travels in German lands. Together with neighbour Casa Buxeres it is among the first Catalan examples of that historicist round-arch look."
+   },
+   "pt": {
+    "hook": "Após comprar o Palau Reial Menor em 1857, Manuel de Compte mandou Elies Rogent projetar esta casa da rua del Palau. Que estilo alemão Rogent importou?",
+    "more": "O Rundbogenstil, após a viagem de 1855 por terras alemãs. Com a vizinha Casa Buxeres é um dos primeiros exemplos catalães desse historicismo de arco pleno."
+   },
+   "es": {
+    "hook": "Tras comprar el Palau Reial Menor en 1857, Manuel de Compte encargó a Elies Rogent esta casa de la calle del Palau. ¿Qué estilo alemán importó Rogent?",
+    "more": "El Rundbogenstil, tras su viaje de 1855 por tierras alemanas. Con la vecina Casa Buxeres es uno de los primeros ejemplos catalanes de ese historicismo de arco de medio punto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Manuel_de_Compte"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3329871": {
+   "title": {
+    "en": "Museu de l'Eròtica",
+    "pt": "Museu da Erótica",
+    "es": "Museo de la Erótica"
+   },
+   "en": {
+    "hook": "Spain's first erotic-art museum sits on the Rambla with about 800 works. What royal film room does it keep?",
+    "more": "A gallery of pornographic films commissioned by King Alfonso XIII, showing three of them among sculptures, paintings and computer-retouched photos."
+   },
+   "pt": {
+    "hook": "O primeiro museu de arte erótica da Espanha fica na Rambla com cerca de 800 obras. Que sala de filmes reais ele guarda?",
+    "more": "Uma galeria de filmes pornográficos encomendados pelo rei Afonso XIII, com três deles entre esculturas, pinturas e fotos retocadas por computador."
+   },
+   "es": {
+    "hook": "El primer museo de arte erótica de España está en la Rambla con unas 800 obras. ¿Qué sala de cine real guarda?",
+    "more": "Una galería de películas pornográficas encargadas por el rey Alfonso XIII, con tres de ellas entre esculturas, pinturas y fotos retocadas por ordenador."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_de_la_Er%C3%B3tica_de_Barcelona"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living museum: confirm opening and content rating before use; adult venue"
+  },
+  "Q81100294": {
+   "title": {
+    "en": "Casa Josep Antoni Buxeres",
+    "pt": "Casa Josep Antoni Buxeres",
+    "es": "Casa Josep Antoni Buxeres"
+   },
+   "en": {
+    "hook": "Lawyer Josep Antoni Buxeres bought a plot from the broken-up Palau Reial Menor and hired Elies Rogent. Whose death does a façade plaque recall?",
+    "more": "Pedagogue and palaeographer Esteve Paluzie i Cantalozella, who died here on 9 July 1873. The round-arched street door and stucco ashlar belong to Rogent's Rundbogenstil."
+   },
+   "pt": {
+    "hook": "O advogado Josep Antoni Buxeres comprou um lote do Palau Reial Menor desmembrado e contratou Elies Rogent. De quem a placa na fachada lembra a morte?",
+    "more": "O pedagogo e paleógrafo Esteve Paluzie i Cantalozella, morto aqui em 9 de julho de 1873. O portal de arco pleno e o estuque de cantaria são do Rundbogenstil de Rogent."
+   },
+   "es": {
+    "hook": "El abogado Josep Antoni Buxeres compró un solar del Palau Reial Menor desmembrado y encargó a Elies Rogent. ¿De quién recuerda la muerte una placa en la fachada?",
+    "more": "El pedagogo y paleógrafo Esteve Paluzie i Cantalozella, muerto aquí el 9 de julio de 1873. El portal de medio punto y el estuco de sillería son del Rundbogenstil de Rogent."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Antoni_Buxeres"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170833": {
+   "title": {
+    "en": "Herboristeria Manantial de Salud",
+    "pt": "Herboristeria Manantial de Salud",
+    "es": "Herboristería Manantial de Salud"
+   },
+   "en": {
+    "hook": "Josep Guarro, once head clerk of the King's herbalist's, opened this Xuclà shop in 1923. Who took it over in 1984?",
+    "more": "Manantial de Salud, which had other city shops since 1953. The long interior still keeps some of the old furniture."
+   },
+   "pt": {
+    "hook": "Josep Guarro, outrora encarregado-mor da herboristeria do Rei, abriu esta loja da Xuclà em 1923. Quem a assumiu em 1984?",
+    "more": "Manantial de Salud, que já tinha outras lojas na cidade desde 1953. O interior alongado ainda guarda parte do mobiliário antigo."
+   },
+   "es": {
+    "hook": "Josep Guarro, antes encargado mayor de la herboristería del Rey, abrió esta tienda de Xuclà en 1923. ¿Quién la tomó en 1984?",
+    "more": "Manantial de Salud, que ya tenía otras tiendas en la ciudad desde 1953. El interior alargado aún conserva parte del mobiliario antiguo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Herboristeria_Manantial_de_Salud"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living herbalist shop: confirm it still operates at Xuclà 23 before use"
+  },
+  "Q122965780": {
+   "skip": "disappeared building: Casa-fàbrica Viladomat, no longer standing on Ramelleres"
+  },
+  "Q131441147": {
+   "title": {
+    "en": "Casa Francesc Camprubí",
+    "pt": "Casa Francesc Camprubí",
+    "es": "Casa Francesc Camprubí"
+   },
+   "en": {
+    "hook": "Cuban fortune from Santiago funded this Gignàs–Regomir corner for indiano Francesc Camprubí's heirs. Who designed the 1851 house?",
+    "more": "Architect Antoni Rovira i Trias, with a named crew of masons, carpenter, locksmith, glaziers and painter. Camprubí's 1846 will ordered his capital invested in property."
+   },
+   "pt": {
+    "hook": "A fortuna de Santiago de Cuba financiou este canto Gignàs–Regomir para os herdeiros do indiano Francesc Camprubí. Quem projetou a casa de 1851?",
+    "more": "O arquiteto Antoni Rovira i Trias, com equipe nomeada de pedreiros, carpinteiro, ferreiro, vidraceiros e pintor. O testamento de 1846 de Camprubí mandava investir o capital em imóveis."
+   },
+   "es": {
+    "hook": "La fortuna de Santiago de Cuba financió esta esquina Gignàs–Regomir para los herederos del indiano Francesc Camprubí. ¿Quién diseñó la casa de 1851?",
+    "more": "El arquitecto Antoni Rovira i Trias, con cuadrilla nombrada de albañiles, carpintero, cerrajero, vidrieros y pintor. El testamento de 1846 de Camprubí ordenaba invertir el capital en inmuebles."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Camprub%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20875090": {
+   "title": {
+    "en": "Domus Avinyó",
+    "pt": "Domus Avinyó",
+    "es": "Domus Avinyó"
+   },
+   "en": {
+    "hook": "Under Avinyó 15 a Roman suburban house opened as a MUHBA site in April 2015. What large oven grew into the old intervallum street?",
+    "more": "A bread oven taking part of the roughly 7.5 m intramural street once lined with a porch outside Barcino's wall, in a suburb of homes, workshops and vineyards."
+   },
+   "pt": {
+    "hook": "Sob Avinyó 15 uma casa romana suburbana abriu como sede do MUHBA em abril de 2015. Que forno grande avançou sobre a antiga rua do intervallum?",
+    "more": "Um forno de pão tomando parte da rua intramuros de cerca de 7,5 m que um dia teve pórtico fora da muralha de Bàrcino, num subúrbio de casas, oficinas e vinhas."
+   },
+   "es": {
+    "hook": "Bajo Avinyó 15 una casa romana suburbana abrió como sede del MUHBA en abril de 2015. ¿Qué horno grande avanzó sobre la antigua calle del intervallum?",
+    "more": "Un horno de pan que tomó parte de la calle intramuros de unos 7,5 m que un día tuvo porche fuera de la muralla de Barcino, en un suburbio de casas, talleres y viñas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Domus_Aviny%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "museum site: confirm opening hours before use"
+  },
+  "Q111595170": {
+   "title": {
+    "en": "Col·legi Casp",
+    "pt": "Col·legi Casp",
+    "es": "Colegio Casp"
+   },
+   "en": {
+    "hook": "Jesuit Col·legi Casp–Sagrat Cor opened on 1 October 1881 with 108 pupils on Carrer de Casp. Which older Jesuit schools does it succeed?",
+    "more": "Col·legi de Betlem (1546) and Col·legi de Cordelles (to Jesuits in 1659), both on Rambla dels Estudis until the 1767 expulsion. In 1932 it became a municipal school while the Society was dissolved, returning in 1939."
+   },
+   "pt": {
+    "hook": "O jesuíta Col·legi Casp–Sagrat Cor abriu em 1 de outubro de 1881 com 108 alunos na Carrer de Casp. Que colégios jesuítas mais antigos ele sucede?",
+    "more": "O Col·legi de Betlem (1546) e o de Cordelles (aos jesuítas em 1659), ambos na Rambla dels Estudis até a expulsão de 1767. Em 1932 virou escola municipal com a Sociedade dissolvida, voltando em 1939."
+   },
+   "es": {
+    "hook": "El jesuita Col·legi Casp–Sagrat Cor abrió el 1 de octubre de 1881 con 108 alumnos en la calle Casp. ¿Qué colegios jesuitas más antiguos sucede?",
+    "more": "El Col·legi de Betlem (1546) y el de Cordelles (a los jesuitas en 1659), ambos en la Rambla dels Estudis hasta la expulsión de 1767. En 1932 pasó a escuela municipal con la Compañía disuelta, y volvió en 1939."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Col%C2%B7legi_Casp"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living school: private Jesuit campus; verify public access before treating as visit stop"
+  },
+  "Q122615370": {
+   "title": {
+    "en": "Casa Sebastià Anton Pascual",
+    "pt": "Casa Sebastià Anton Pascual",
+    "es": "Casa Sebastià Anton Pascual"
+   },
+   "en": {
+    "hook": "Collector Sebastià Anton Pascual bought the former Elisabets convent house on Xuclà and added a hall for his picture gallery. When did the widow raise two rental floors?",
+    "more": "In 1877, with master of works Jaume Brossa i Mascaró stuccoing the façade and giving balconies stone slabs. Pascual had asked to remodel third-floor balconies in 1872 shortly before his death."
+   },
+   "pt": {
+    "hook": "O colecionador Sebastià Anton Pascual comprou a antiga casa do convento de Elisabets na Xuclà e acrescentou um salão para a pinacoteca. Quando a viúva ergueu dois andares de aluguel?",
+    "more": "Em 1877, com o mestre de obras Jaume Brossa i Mascaró estucando a fachada e dando lajes de pedra aos balcões. Pascual pedira reforma dos balcões do terceiro andar em 1872 pouco antes de morrer."
+   },
+   "es": {
+    "hook": "El coleccionista Sebastià Anton Pascual compró la antigua casa del convento de Elisabets en Xuclà y añadió un salón para su pinacoteca. ¿Cuándo alzó la viuda dos pisos de alquiler?",
+    "more": "En 1877, con el maestro de obras Jaume Brossa i Mascaró estucando la fachada y dando losas de piedra a los balcones. Pascual había pedido reformar balcones del tercer piso en 1872 poco antes de morir."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Sebasti%C3%A0_Anton_Pascual"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
