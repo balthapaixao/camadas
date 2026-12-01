@@ -490,11 +490,17 @@ async function playNow(p,trigger){
 // Gancho curto: frases inteiras até max caracteres. Se a primeira frase já passa disso (comum na
 // Wikipédia, que abre com uma definição longa), corta na última vírgula e fecha com ponto.
 // Devolve o texto e quantos caracteres da fonte foram usados, para "Conta mais" continuar dali.
-function clip(text,max){
+// stretch > 1 deixa terminar a frase um pouco depois do limite antes de cortar na vírgula
+// (usado no "Conta mais", para não começar o trecho seguinte no meio de uma frase).
+function clip(text,max,stretch=1){
   if(text.length<=max) return {text,used:text.length};
+  const lastEnd=t=>Math.max(t.lastIndexOf(". "),t.lastIndexOf("! "),t.lastIndexOf("? "),t.lastIndexOf(".\n"));
   const cut=text.slice(0,max);
-  const end=Math.max(cut.lastIndexOf(". "),cut.lastIndexOf("! "),cut.lastIndexOf("? "));
+  let end=lastEnd(cut);
   if(end>60) return {text:cut.slice(0,end+1),used:end+1};
+  if(stretch>1){ const long=text.slice(0,Math.round(max*stretch)); end=lastEnd(long);
+    if(end>60) return {text:long.slice(0,end+1),used:end+1};
+    if(text.length<=max*stretch) return {text,used:text.length}; }
   const comma=cut.lastIndexOf(", ");
   if(comma>80) return {text:cut.slice(0,comma)+".",used:comma+1};
   const sp=cut.lastIndexOf(" "); return {text:cut.slice(0,sp)+"…",used:sp};
@@ -521,7 +527,7 @@ async function play(p,trigger,deeper){
     let part="";
     if(rest.length>=20){
       rest=rest[0].toUpperCase()+rest.slice(1);
-      const c=clip(rest,MORE_MAX_CHARS); part=c.text;
+      const c=clip(rest,MORE_MAX_CHARS,1.5); part=c.text;
       p.hookUsed=(p.full.length-rest.length)+c.used;  // avança o cursor na fonte
       p.shown+=" "+part; extra.part=++p.parts;
     } else part="Isso é tudo o que a fonte diz sobre este lugar.";
