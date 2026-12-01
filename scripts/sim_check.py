@@ -151,6 +151,15 @@ def run(args):
                 page.goto(url)
                 page.wait_for_load_state("domcontentloaded")
                 page.evaluate("localStorage.clear()")
+                if scheme == "light" and city == "lis":
+                    # A v2 layer set with gaps must load as a depth (0..N).
+                    page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({layers:[1,3]}))""")
+                    page.reload()
+                    page.wait_for_timeout(300)
+                    got = page.evaluate("[...S.activeLayers].sort()")
+                    if got != [0, 1, 2, 3]:
+                        fails.append(f"saved layers [1,3] loaded as {got}, expected [0,1,2,3]")
+                    page.evaluate("localStorage.clear()")
                 page.reload()
                 page.wait_for_timeout(500)
                 if shots and city == "lis":

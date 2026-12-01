@@ -241,7 +241,8 @@ const store = {
   const saved=store.get("settings",null);
   if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{}});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
-    if(saved.layers) S.activeLayers=new Set(saved.layers);}
+    // v3: camadas são uma profundidade (0 até N). Um conjunto salvo pela v2 com buracos ({1,2,3}) vira 0..N.
+    if(saved.layers?.length){ const d=Math.max(...saved.layers); S.activeLayers=new Set([0,1,2,3].filter(l=>l<=d)); }}
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
 function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
