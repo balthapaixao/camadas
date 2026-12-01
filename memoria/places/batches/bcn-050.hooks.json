@@ -1,0 +1,374 @@
+{
+ "batch": "bcn-050",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q115054199": {
+   "title": {
+    "en": "Casa Joan Rull",
+    "pt": "Casa Joan Rull",
+    "es": "Casa Joan Rull"
+   },
+   "en": {
+    "hook": "At Còdols 13, calico maker Joan Rull had Anton Vallescà raise a house of ground floor and three floors in 1805. Who later kept a warehouse here?",
+    "more": "Güell, Ramis i Cia, founded in 1848, then the Massó, Font i Cia drugstore. Debt forced Rull's son to sell in 1828 for 26,000 pounds."
+   },
+   "pt": {
+    "hook": "No Còdols 13, o fabricante de indianas Joan Rull mandou Anton Vallescà erguer uma casa de térreo e três andares em 1805. Quem depois teve depósito aqui?",
+    "more": "Güell, Ramis i Cia, fundada em 1848, e depois a drogaria Massó, Font i Cia. Dívidas forçaram o filho de Rull a vender em 1828 por 26.000 libras."
+   },
+   "es": {
+    "hook": "En Còdols 13, el fabricante de indianas Joan Rull encargó a Anton Vallescà una casa de baja y tres pisos en 1805. ¿Quién guardó luego un almacén aquí?",
+    "more": "Güell, Ramis i Cia, fundada en 1848, y luego la droguería Massó, Font i Cia. Las deudas obligaron al hijo de Rull a vender en 1828 por 26.000 libras."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Rull"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112575772": {
+   "title": {
+    "en": "Casa-fàbrica Ribes i Margarit",
+    "pt": "Casa-fàbrica Ribes i Margarit",
+    "es": "Casa-fábrica Ribes i Margarit"
+   },
+   "en": {
+    "hook": "At Llàstics 5, master builder Josep Ribes and cloth-dyer kin formed Josep Aimar i Cia in 1762 for cotton and calicoes. Where did they put the factory?",
+    "more": "In an old pile Ribes bought from silversmith Antoni Riera for 1,700 pounds, next to his own houses. The firm closed in 1773 and leased the plant to Joan Gallissà."
+   },
+   "pt": {
+    "hook": "No Llàstics 5, o mestre de obras Josep Ribes e parentes tintureiros formaram Josep Aimar i Cia em 1762 para algodão e indianas. Onde instalaram a fábrica?",
+    "more": "Num casarão que Ribes comprou do ourives Antoni Riera por 1.700 libras, ao lado das suas casas. A firma fechou em 1773 e alugou a planta a Joan Gallissà."
+   },
+   "es": {
+    "hook": "En Llàstics 5, el maestro de obras Josep Ribes y parientes tintoreros formaron Josep Aimar i Cia en 1762 para algodón e indianas. ¿Dónde pusieron la fábrica?",
+    "more": "En un caserón que Ribes compró al platero Antoni Riera por 1.700 libras, junto a sus casas. La firma cerró en 1773 y alquiló la planta a Joan Gallissà."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Ribes_i_Margarit"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1935564": {
+   "title": {
+    "en": "Ictíneo II",
+    "pt": "Ictíneo II",
+    "es": "Ictíneo II"
+   },
+   "en": {
+    "hook": "Ictíneo II left the Port of Barcelona on 2 October 1864, built by self-taught engineer Narcís Monturiol. What made its engine special?",
+    "more": "It was the first air-independent, combustion-powered submarine, running on a peroxide chemical reaction that supplied its own oxygen underwater."
+   },
+   "pt": {
+    "hook": "O Ictíneo II saiu do Porto de Barcelona em 2 de outubro de 1864, obra do engenheiro autodidata Narcís Monturiol. O que tornava o motor especial?",
+    "more": "Foi o primeiro submarino a combustão independente do ar, movido por uma reação química com peróxido que gerava o próprio oxigênio debaixo d'água."
+   },
+   "es": {
+    "hook": "El Ictíneo II salió del Puerto de Barcelona el 2 de octubre de 1864, obra del ingeniero autodidacta Narcís Monturiol. ¿Qué hacía especial su motor?",
+    "more": "Fue el primer submarino de combustión independiente del aire, impulsado por una reacción química con peróxido que aportaba su propio oxígeno bajo el agua."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ict%C3%ADneo_II"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q16219321": {
+   "title": {
+    "en": "Dama del paraigua",
+    "pt": "Dama do guarda-chuva",
+    "es": "Dama del paraguas"
+   },
+   "en": {
+    "hook": "This 1884 Joan Roig i Solé statue crowns a Fontserè fountain at Barcelona Zoo. What was meant to stand there instead?",
+    "more": "An allegory of Progress for the 1888 Universal Exhibition. Placed in 1885, many Barcelonans first found the lady too banal for the park."
+   },
+   "pt": {
+    "hook": "Esta estátua de 1884 de Joan Roig i Solé coroa uma fonte de Fontserè no Zoo de Barcelona. O que deveria ficar no lugar?",
+    "more": "Uma alegoria do Progresso para a Exposição Universal de 1888. Colocada em 1885, muitos barceloneses a acharam banal demais para o parque."
+   },
+   "es": {
+    "hook": "Esta estatua de 1884 de Joan Roig i Solé corona una fuente de Fontserè en el Zoo de Barcelona. ¿Qué debía ir en su lugar?",
+    "more": "Una alegoría del Progreso para la Exposición Universal de 1888. Colocada en 1885, muchos barceloneses la hallaron demasiado banal para el parque."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Dama_del_paraigua",
+    "https://es.wikipedia.org/wiki/Dama_del_paraguas"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q141256491": {
+   "skip": "thin source: early ownership chain; factory story not in intro"
+  },
+  "Q2945260": {
+   "skip": "institution: CCCB arts centre consortium, not a single walkable place story"
+  },
+  "Q130391581": {
+   "title": {
+    "en": "Casa Genís Català",
+    "pt": "Casa Genís Català",
+    "es": "Casa Genís Català"
+   },
+   "en": {
+    "hook": "At Mònec and Sant Pere Mitjà, tavern keeper Genís Català rebuilt this corner house from 1793. Who bought it in 1847?",
+    "more": "Cotton weaver Josep Margall i Garriga, for 6,000 pounds. His grandson, poet Joan Maragall, was born in 1860 at the family's Jaume Giralt factory-home."
+   },
+   "pt": {
+    "hook": "No Mònec e Sant Pere Mitjà, o taberneiro Genís Català reconstruiu esta casa de esquina a partir de 1793. Quem a comprou em 1847?",
+    "more": "O tecelão de algodão Josep Margall i Garriga, por 6.000 libras. O neto, o poeta Joan Maragall, nasceu em 1860 na casa-fábrica da família em Jaume Giralt."
+   },
+   "es": {
+    "hook": "En Mònec y Sant Pere Mitjà, el tabernero Genís Català reconstruyó esta casa de esquina desde 1793. ¿Quién la compró en 1847?",
+    "more": "El tejedor de algodón Josep Margall i Garriga, por 6.000 libras. Su nieto, el poeta Joan Maragall, nació en 1860 en la casa-fábrica familiar de Jaume Giralt."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Gen%C3%ADs_Catal%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q141649082": {
+   "title": {
+    "en": "Casa-fàbrica Basart",
+    "pt": "Casa-fàbrica Basart",
+    "es": "Casa-fábrica Basart"
+   },
+   "en": {
+    "hook": "At Sant Pere Més Alt 37, semolina miller Francesc Basart bought the little Sampere house in 1844 and raised yards behind. What ran there by 1857?",
+    "more": "A starch factory. Later the address held offices of Abelló i Santos print works and of Joan Pujol's Manlleu cotton mill."
+   },
+   "pt": {
+    "hook": "No Sant Pere Més Alt 37, o semoleiro Francesc Basart comprou a casinha Sampere em 1844 e ergueu pátios atrás. O que funcionava ali em 1857?",
+    "more": "Uma fábrica de amido. Depois o endereço abrigou escritórios da estamparia Abelló i Santos e da fábrica de algodão de Joan Pujol em Manlleu."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Alt 37, el semolero Francesc Basart compró la casita Sampere en 1844 y levantó naves detrás. ¿Qué había allí en 1857?",
+    "more": "Una fábrica de almidón. Luego la dirección acogió oficinas de la estampación Abelló i Santos y de la fábrica de algodón de Joan Pujol en Manlleu."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Basart"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5754097": {
+   "title": {
+    "en": "Casa Berenguer",
+    "pt": "Casa Berenguer",
+    "es": "Casa Berenguer"
+   },
+   "en": {
+    "hook": "On Diputació 246, textile firm Sobrinos de Berenguer had Bonaventura Bassegoda design this rental block in 1907–08. What prize did it win in 1910?",
+    "more": "Third mention in the City's artistic buildings contest. Mid-century the neo-Gothic side turrets came down; a 1990 rehab kept ceilings and wood floors."
+   },
+   "pt": {
+    "hook": "Na Diputació 246, a têxtil Sobrinos de Berenguer encarregou Bonaventura Bassegoda deste bloco de aluguel em 1907–08. Que prêmio ganhou em 1910?",
+    "more": "Terceira menção no concurso de edifícios artísticos da Câmara. No meio do século XX caíram as torretas neogóticas; a reforma de 1990 manteve tetos e pisos de madeira."
+   },
+   "es": {
+    "hook": "En Diputació 246, la textil Sobrinos de Berenguer encargó a Bonaventura Bassegoda este bloque de alquiler en 1907–08. ¿Qué premio ganó en 1910?",
+    "more": "Tercera mención en el concurso de edificios artísticos del Ayuntamiento. A mediados del siglo XX cayeron las torretas neogóticas; la reforma de 1990 conservó techos y suelos de madera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Berenguer",
+    "https://es.wikipedia.org/wiki/Casa_Berenguer"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q136447927": {
+   "title": {
+    "en": "Casa-fàbrica Puig i Bas",
+    "pt": "Casa-fàbrica Puig i Bas",
+    "es": "Casa-fábrica Puig i Bas"
+   },
+   "en": {
+    "hook": "At Basses de Sant Pere, Cortines and Volta dels Jueus, Jaume Puig i Bas ran a late-18th-century calico works. What did the 1801 emphyteusis demand?",
+    "more": "3,000 pounds of improvements in six years on the neighbouring Parent dye-works plot. Architect Carles Gauran altered façade openings in 1873."
+   },
+   "pt": {
+    "hook": "Nas Basses de Sant Pere, Cortines e Volta dels Jueus, Jaume Puig i Bas tinha uma fábrica de indianas no fim do século XVIII. O que a enfiteuse de 1801 exigia?",
+    "more": "3.000 libras em melhorias em seis anos no lote vizinho da tinturaria Parent. O arquiteto Carles Gauran alterou aberturas da fachada em 1873."
+   },
+   "es": {
+    "hook": "En Basses de Sant Pere, Cortines y Volta dels Jueus, Jaume Puig i Bas tenía una fábrica de indianas a finales del XVIII. ¿Qué exigía la enfiteusis de 1801?",
+    "more": "3.000 libras en mejoras en seis años en la parcela vecina de la tintorería Parent. El arquitecto Carles Gauran alteró huecos de fachada en 1873."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Puig_i_Bas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11909584": {
+   "skip": "event: 1893 Liceu bombing"
+  },
+  "Q81332034": {
+   "title": {
+    "en": "Casa-fàbrica Casas",
+    "pt": "Casa-fàbrica Casas",
+    "es": "Casa-fábrica Casas"
+   },
+   "en": {
+    "hook": "At Sant Pere Més Alt 46, merchant Llorenç Giralt rebuilt after the 1697 siege. Who put a calico factory in the garden in 1779?",
+    "more": "Ramon Argila i Taraval hired master builder Joan Santananch and carpenter Jaume Tintorer after taking the plot in emphyteusis the year before."
+   },
+   "pt": {
+    "hook": "No Sant Pere Més Alt 46, o comerciante Llorenç Giralt reconstruiu após o cerco de 1697. Quem pôs uma fábrica de indianas no jardim em 1779?",
+    "more": "Ramon Argila i Taraval contratou o mestre de obras Joan Santananch e o carpinteiro Jaume Tintorer após tomar o lote em enfiteuse no ano anterior."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Alt 46, el comerciante Llorenç Giralt reconstruyó tras el sitio de 1697. ¿Quién puso una fábrica de indianas en el huerto en 1779?",
+    "more": "Ramon Argila i Taraval contrató al maestro de obras Joan Santananch y al carpintero Jaume Tintorer tras tomar la finca en enfiteusis el año anterior."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Casas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q17606792": {
+   "title": {
+    "en": "Sala Imperio",
+    "pt": "Sala Imperio",
+    "es": "Sala Imperio"
+   },
+   "en": {
+    "hook": "On Diputació between Rambla Catalunya and Balmes, Sala Imperio ran from 1909 to 1918. Which Falla premiere reached Barcelona here?",
+    "more": "Pastora Imperio brought El amor brujo in 1915, months after Madrid. The hall was demolished for Casa Fabra i Coats."
+   },
+   "pt": {
+    "hook": "Na Diputació entre Rambla Catalunya e Balmes, a Sala Imperio funcionou de 1909 a 1918. Qual estreia de Falla chegou a Barcelona aqui?",
+    "more": "Pastora Imperio trouxe El amor brujo em 1915, meses após Madri. A sala foi demolida para a Casa Fabra i Coats."
+   },
+   "es": {
+    "hook": "En Diputació entre Rambla Catalunya y Balmes, la Sala Imperio funcionó de 1909 a 1918. ¿Qué estreno de Falla llegó a Barcelona aquí?",
+    "more": "Pastora Imperio trajo El amor brujo en 1915, meses después de Madrid. La sala se derribó para la Casa Fabra i Coats."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sala_Imperio"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "demolished 1918: historical venue only"
+  },
+  "Q18644089": {
+   "skip": "thin source: Eixample street name origin only"
+  },
+  "Q15136557": {
+   "title": {
+    "en": "Convent del Carme",
+    "pt": "Convento do Carmo",
+    "es": "Convento del Carmen"
+   },
+   "en": {
+    "hook": "This Carmelite convent once stood between Carme and Àngels until demolition in 1874. Where is its Gothic portal now?",
+    "more": "In a Sant Adrià de Besòs roundabout, restored in 1991 by Joan Bassegoda i Nonell after motorway works. Jaime II lodged here in 1323."
+   },
+   "pt": {
+    "hook": "Este convento carmelita ficava entre Carme e Àngels até a demolição em 1874. Onde está o portal gótico agora?",
+    "more": "Numa rotatória de Sant Adrià de Besòs, restaurado em 1991 por Joan Bassegoda i Nonell após obras da via. Jaime II se hospedou aqui em 1323."
+   },
+   "es": {
+    "hook": "Este convento carmelita estuvo entre Carme y Àngels hasta su derribo en 1874. ¿Dónde está ahora su portada gótica?",
+    "more": "En una rotonda de Sant Adrià de Besòs, restaurada en 1991 por Joan Bassegoda i Nonell tras obras de la vía. Jaime II se alojó aquí en 1323."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Convent_del_Carme_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Convento_del_Carmen_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "convent demolished 1874; portal is in Sant Adrià de Besòs"
+  },
+  "Q9023922": {
+   "title": {
+    "en": "Los Caracoles",
+    "pt": "Los Caracoles",
+    "es": "Los Caracoles"
+   },
+   "en": {
+    "hook": "At Escudellers 14, Los Caracoles—also Casa Bofarull—opened in 1835 and still serves Barcelona cooking. Why the name?",
+    "more": "Snails were an early house specialty as a tapa with wine. The Bofarull family has run it for nearly five generations; roast chicken is another staple."
+   },
+   "pt": {
+    "hook": "No Escudellers 14, o Los Caracoles—também Casa Bofarull—abriu em 1835 e ainda serve cozinha de Barcelona. Por que o nome?",
+    "more": "Os caracóis eram especialidade desde o início, em tapa com vinho. A família Bofarull o dirige há quase cinco gerações; o frango no espeto é outro clássico."
+   },
+   "es": {
+    "hook": "En Escudellers 14, Los Caracoles—también Casa Bofarull—abrió en 1835 y sigue sirviendo cocina de Barcelona. ¿Por qué el nombre?",
+    "more": "Los caracoles fueron especialidad desde el inicio, en tapa con vino. La familia Bofarull lo lleva desde hace casi cinco generaciones; el pollo al ast es otro clásico."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Los_Caracoles"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living restaurant: confirm still open before use"
+  },
+  "Q123819136": {
+   "title": {
+    "en": "Cases Fills de Pau Ribas",
+    "pt": "Cases Fills de Pau Ribas",
+    "es": "Casas Hijos de Pau Ribas"
+   },
+   "en": {
+    "hook": "On Ronda de Sant Pere 25 and Ausiàs Marc 4–10, the Ribas brothers built shops and warehouses in 1895–96. Who designed them?",
+    "more": "Architect Salvador Vinyals and master builder Antoni Serra i Pujals. Their father Pau Ribas had started as a Raval cloth merchant."
+   },
+   "pt": {
+    "hook": "Na Ronda de Sant Pere 25 e Ausiàs Marc 4–10, os irmãos Ribas ergueram lojas e depósitos em 1895–96. Quem projetou?",
+    "more": "O arquiteto Salvador Vinyals e o mestre de obras Antoni Serra i Pujals. O pai Pau Ribas começara como comerciante de tecidos no Raval."
+   },
+   "es": {
+    "hook": "En Ronda de Sant Pere 25 y Ausiàs Marc 4–10, los hermanos Ribas levantaron tiendas y almacenes en 1895–96. ¿Quién los diseñó?",
+    "more": "El arquitecto Salvador Vinyals y el maestro de obras Antoni Serra i Pujals. Su padre Pau Ribas había empezado como tendero de telas en el Raval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Fills_de_Pau_Ribas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q123156326": {
+   "title": {
+    "en": "Casa Joan Anglada",
+    "pt": "Casa Joan Anglada",
+    "es": "Casa Joan Anglada"
+   },
+   "en": {
+    "hook": "At Hospital 36, indian Joan Anglada from Sant Feliu de Guíxols rebuilt this Raval house in 1871. Who drew the plans?",
+    "more": "Master builder Josep Fontserè i Mestre. Textile warehouses Vilardell opened here in 1911 before a Laietana branch in 1928."
+   },
+   "pt": {
+    "hook": "No Hospital 36, o indiano Joan Anglada de Sant Feliu de Guíxols reconstruiu esta casa do Raval em 1871. Quem desenhou o projeto?",
+    "more": "O mestre de obras Josep Fontserè i Mestre. Os armazéns têxteis Vilardell abriram aqui em 1911 antes de uma filial na Via Laietana em 1928."
+   },
+   "es": {
+    "hook": "En Hospital 36, el indiano Joan Anglada de Sant Feliu de Guíxols reconstruyó esta casa del Raval en 1871. ¿Quién trazó el proyecto?",
+    "more": "El maestro de obras Josep Fontserè i Mestre. Los almacenes textiles Vilardell abrieron aquí en 1911 antes de una sucursal en Via Laietana en 1928."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Anglada_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q130391580": {
+   "skip": "thin source: façade description only, little history"
+  },
+  "Q19256237": {
+   "title": {
+    "en": "Casa Salvadó",
+    "pt": "Casa Salvadó",
+    "es": "Casa Salvadó"
+   },
+   "en": {
+    "hook": "At Casp 46, Antoni Salvadó commissioned Juli Batllevell in 1902 for an eclectic block finished by 1907. What styles did he borrow?",
+    "more": "Renaissance and Baroque cues—balustrades and curved pediments—while modernism peaked nearby. The top floor is a later add-on."
+   },
+   "pt": {
+    "hook": "No Casp 46, Antoni Salvadó encarregou Juli Batllevell em 1902 de um bloco eclético concluído em 1907. Que estilos ele tomou emprestado?",
+    "more": "Toques renascentistas e barrocos—balaustradas e frontões curvos—enquanto o modernismo explodia ao lado. O último andar é acréscimo posterior."
+   },
+   "es": {
+    "hook": "En Casp 46, Antoni Salvadó encargó a Juli Batllevell en 1902 un bloque ecléctico acabado en 1907. ¿Qué estilos tomó prestados?",
+    "more": "Gestos renacentistas y barrocos—balaustradas y frontones curvos—mientras el modernismo saturaba cerca. El último piso es un añadido posterior."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Salvad%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

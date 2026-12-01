@@ -1,0 +1,210 @@
+{
+  "batch": "bcn-046",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q90301485": {
+      "skip": "event: II Premis Barcelona de Cinema awards ceremony (2004)"
+    },
+    "Q69580701": {
+      "skip": "event: Fotogramas de Plata 1974 awards ceremony"
+    },
+    "Q69505214": {
+      "skip": "event: Fotogramas de Plata 1975 awards ceremony"
+    },
+    "Q47166669": {
+      "title": {
+        "en": "House at Consolat de Mar 33",
+        "pt": "Habitação no carrer Consolat de Mar, 33",
+        "es": "Vivienda en el carrer Consolat de Mar, 33"
+      },
+      "en": {
+        "hook": "This chamfered corner on Consolat de Mar forms part of the Voltes dels Pintors, near Santa Maria del Mar. What stands in front of the ground floor?",
+        "more": "A walkable wooden porch on stone pillars. The ground-floor opening has a timber lintel on lobed corbels; upper floors open onto flush balconies with wrought-iron rails."
+      },
+      "pt": {
+        "hook": "Esta esquina chanfrada no Consolat de Mar faz parte das Voltes dels Pintors, perto de Santa Maria del Mar. O que fica na frente do térreo?",
+        "more": "Um pórtico de madeira transitável sobre pilares de pedra. A abertura do térreo tem lintel de madeira sobre mísulas lobuladas; os andares abrem a sacadas sem saliência com grades de ferro forjado."
+      },
+      "es": {
+        "hook": "Esta esquina chaflanada en Consolat de Mar forma parte de las Voltes dels Pintors, cerca de Santa Maria del Mar. ¿Qué hay delante de la planta baja?",
+        "more": "Un porche de madera transitable sobre pilares de piedra. El hueco de la planta baja tiene dintel de madera sobre ménsulas lobuladas; los pisos abren a balcones sin vuelo con barandillas de hierro forjado."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Consolat_de_Mar%2C_33_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q80589315": {
+      "skip": "event: Fotogramas de Plata 1959 awards ceremony"
+    },
+    "Q69682357": {
+      "skip": "event: Fotogramas de Plata 1972 awards ceremony"
+    },
+    "Q47166674": {
+      "title": {
+        "en": "House at Sant Antoni dels Sombrerers 3",
+        "pt": "Habitação no carrer Sant Antoni dels Sombrerers, 3",
+        "es": "Vivienda en el carrer Sant Antoni dels Sombrerers, 3"
+      },
+      "en": {
+        "hook": "At Sant Antoni dels Sombrerers 3 the ground floor mixes three openings: a shop arch, a housing door and a narrow side door. What marks the first floor?",
+        "more": "A Gothic-style window whose imposts are sculpted heads, beside a plain window and a wide balcony with a moulded stone slab."
+      },
+      "pt": {
+        "hook": "No Sant Antoni dels Sombrerers 3 o térreo mistura três aberturas: arco de loja, porta da casa e uma porta estreita. O que marca o primeiro andar?",
+        "more": "Uma janela de ar gótico com cabeças esculpidas no lugar das impostas, ao lado de uma janela simples e uma sacada ampla com laje de pedra moldurada."
+      },
+      "es": {
+        "hook": "En Sant Antoni dels Sombrerers 3 la planta baja mezcla tres huecos: arco de tienda, puerta de vivienda y una puerta estrecha. ¿Qué marca el primer piso?",
+        "more": "Una ventana de aire gótico con cabezas esculpidas en lugar de impostas, junto a una ventana sencilla y un balcón amplio con losa de piedra moldurada."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Sant_Antoni_dels_Sombrerers%2C_3_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q68708725": {
+      "skip": "event: Fotogramas de Plata 1979 awards ceremony"
+    },
+    "Q80314711": {
+      "skip": "event: Fotogramas de Plata 1965 awards ceremony"
+    },
+    "Q21077462": {
+      "skip": "event: Concili de Barcelona of 906"
+    },
+    "Q47166661": {
+      "title": {
+        "en": "Casa Francesc Borràs",
+        "pt": "Casa Francesc Borràs",
+        "es": "Casa Francesc Borràs"
+      },
+      "en": {
+        "hook": "Regomir 2 was designed in 1793 for Francesc Borràs i Cabanyes, a gilder and familiar of the Inquisition. Who drew the plans?",
+        "more": "Master builder Ignasi March. In 1849 surgeon Salvador Borràs sold it with the neighbouring house to locksmith Nicolau Costa i Subielus."
+      },
+      "pt": {
+        "hook": "O Regomir 2 foi projetado em 1793 para Francesc Borràs i Cabanyes, dourador e familiar do Tribunal da Inquisição. Quem fez o projeto?",
+        "more": "O mestre de obras Ignasi March. Em 1849 o cirurgião Salvador Borràs vendeu-a com a casa vizinha ao serralheiro Nicolau Costa i Subielus."
+      },
+      "es": {
+        "hook": "Regomir 2 se proyectó en 1793 para Francesc Borràs i Cabanyes, dorador y familiar del Tribunal de la Inquisición. ¿Quién hizo el proyecto?",
+        "more": "El maestro de obras Ignasi March. En 1849 el cirujano Salvador Borràs la vendió con la casa vecina al cerrajero Nicolau Costa i Subielus."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Francesc_Borr%C3%A0s"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q80300675": {
+      "skip": "event: Fotogramas de Plata 1966 awards ceremony"
+    },
+    "Q16189684": {
+      "skip": "event: Complot de Sant Maties (1462 conspiracy and executions)"
+    },
+    "Q80368130": {
+      "skip": "event: Fotogramas de Plata 1962 awards ceremony"
+    },
+    "Q80297034": {
+      "skip": "event: Fotogramas de Plata 1967 awards ceremony"
+    },
+    "Q3815359": {
+      "title": {
+        "en": "Desconsol",
+        "pt": "Desconsol",
+        "es": "Desconsuelo"
+      },
+      "en": {
+        "hook": "Josep Llimona's Desconsol began as plaster in 1903 and won the Honor Prize in 1907. What stands in Ciutadella park today?",
+        "more": "A copy. The 1917 marble for Forestier's oval pond was replaced in 1984 for pollution damage; that original is kept inside the Catalan Parliament."
+      },
+      "pt": {
+        "hook": "O Desconsol de Josep Llimona começou em gesso em 1903 e ganhou o Prêmio de Honra em 1907. O que há hoje no parque da Ciutadella?",
+        "more": "Uma cópia. O mármore de 1917 para o lago oval de Forestier foi substituído em 1984 por dano da poluição; esse original fica no interior do Parlamento da Catalunha."
+      },
+      "es": {
+        "hook": "Desconsol de Josep Llimona empezó en yeso en 1903 y ganó el Premio de Honor en 1907. ¿Qué hay hoy en el parque de la Ciutadella?",
+        "more": "Una copia. El mármol de 1917 para el estanque oval de Forestier se sustituyó en 1984 por daño de la contaminación; ese original se guarda dentro del Parlamento de Cataluña."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Desconsol",
+        "https://es.wikipedia.org/wiki/Desconsuelo"
+      ],
+      "confidence": "high (ca/es)"
+    },
+    "Q23935845": {
+      "title": {
+        "en": "En presència del Senyor",
+        "pt": "En presència del Senyor",
+        "es": "En presencia del Señor"
+      },
+      "en": {
+        "hook": "Francesc Masriera painted En presència del Senyor in 1891 as an oil on canvas 191.5 by 93 cm. Where is it kept?",
+        "more": "At the Museu Nacional d'Art de Catalunya. A 1932 museum note praised it as a clear sample of Masriera's elegant portrait style."
+      },
+      "pt": {
+        "hook": "Francesc Masriera pintou En presència del Senyor em 1891, óleo sobre tela de 191,5 por 93 cm. Onde está guardada?",
+        "more": "No Museu Nacional d'Art de Catalunya. Uma nota de museu de 1932 a elogiou como amostra clara do estilo elegante de retrato de Masriera."
+      },
+      "es": {
+        "hook": "Francesc Masriera pintó En presència del Senyor en 1891, óleo sobre lienzo de 191,5 por 93 cm. ¿Dónde se conserva?",
+        "more": "En el Museu Nacional d'Art de Catalunya. Una nota de museo de 1932 la elogió como muestra clara del estilo elegante de retrato de Masriera."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/En_pres%C3%A8ncia_del_Senyor"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q27576338": {
+      "title": {
+        "en": "Cretina de Boí",
+        "pt": "Cretina de Boí",
+        "es": "Cretina de Boí"
+      },
+      "en": {
+        "hook": "Isidre Nonell's Cretina de Boí is an 1896–97 ink and colour-pencil drawing of a woman with cretinism and her child, seen in Boí.",
+        "more": "It belongs to a series of drawings from 1896. Some, including this one, appeared in Papitu magazine in 1911 and are kept at MNAC."
+      },
+      "pt": {
+        "hook": "Cretina de Boí de Isidre Nonell é um desenho a tinta e lápis de cor de 1896–97 de uma mulher com cretinismo e seu filho, visto em Boí.",
+        "more": "Pertence a uma série de desenhos de 1896. Alguns, incluindo este, saíram na revista Papitu em 1911 e estão no MNAC."
+      },
+      "es": {
+        "hook": "Cretina de Boí de Isidre Nonell es un dibujo a tinta y lápiz de color de 1896–97 de una mujer con cretinismo y su hijo, visto en Boí.",
+        "more": "Pertenece a una serie de dibujos de 1896. Algunos, incluido este, salieron en la revista Papitu en 1911 y se conservan en el MNAC."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cretina_de_Bo%C3%AD"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "care": "disability portrayed in historical art: state the subject factually, no mockery"
+    },
+    "Q11951019": {
+      "skip": "disappeared: Teatre Nou (1843–1848) on the site of today's Plaça Reial"
+    },
+    "Q27574045": {
+      "title": {
+        "en": "La terrassa (Vayreda)",
+        "pt": "La terrassa (Vayreda)",
+        "es": "La terraza (Vayreda)"
+      },
+      "en": {
+        "hook": "Joaquim Vayreda's La terrassa (1891) shows a woman at a stone rail and a girl on a carpet. Whose house terrace is it?",
+        "more": "His family home in Olot. Behind the rail are the houses of Carrer de Mulleres; the widow and children gave the painting to MNAC in 1921."
+      },
+      "pt": {
+        "hook": "La terrassa (1891) de Joaquim Vayreda mostra uma mulher no parapeito de pedra e uma menina no tapete. De quem é o terraço?",
+        "more": "Da casa familiar dele em Olot. Atrás do parapeito estão as casas do carrer de Mulleres; a viúva e os filhos deram a pintura ao MNAC em 1921."
+      },
+      "es": {
+        "hook": "La terrassa (1891) de Joaquim Vayreda muestra a una mujer en el pretil de piedra y a una niña en la alfombra. ¿De quién es la terraza?",
+        "more": "De su casa familiar en Olot. Detrás del pretil están las casas del carrer de Mulleres; la viuda y los hijos dieron el cuadro al MNAC en 1921."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/La_terrassa_%28Vayreda%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    }
+  }
+}

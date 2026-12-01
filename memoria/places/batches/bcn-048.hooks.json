@@ -1,0 +1,380 @@
+{
+  "batch": "bcn-048",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q131389635": {
+      "title": {
+        "en": "Casa-fàbrica Giraudier",
+        "pt": "Casa-fàbrica Giraudier",
+        "es": "Casa-fábrica Giraudier"
+      },
+      "en": {
+        "hook": "At Còdols 5, Antoni Giraudier set up Catalonia's first factory of Paris pins in 1835. Who had rebuilt the house a few years earlier?",
+        "more": "His father Baltasar Giraudier, a Lyon-born liquor maker, with master builder Josep Nolla after taking the plot in emphyteusis from potter Josep Usich in 1831."
+      },
+      "pt": {
+        "hook": "No Còdols 5, Antoni Giraudier instalou em 1835 a primeira fábrica de pontas de Paris da Catalunha. Quem tinha reconstruído a casa poucos anos antes?",
+        "more": "O pai Baltasar Giraudier, fabricante de licores nascido em Lyon, com o mestre de obras Josep Nolla depois de tomar a parcela em enfiteuse do oleiro Josep Usich em 1831."
+      },
+      "es": {
+        "hook": "En Còdols 5, Antoni Giraudier instaló en 1835 la primera fábrica de puntas de París de Cataluña. ¿Quién había reconstruido la casa unos años antes?",
+        "more": "Su padre Baltasar Giraudier, fabricante de licores nacido en Lyon, con el maestro de obras Josep Nolla tras tomar la parcela en enfiteusis del alfarero Josep Usich en 1831."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Giraudier"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q18146384": {
+      "title": {
+        "en": "Fountain of the Three Graces",
+        "pt": "Fonte das Três Graças",
+        "es": "Fuente de las Tres Gracias"
+      },
+      "en": {
+        "hook": "The iron fountain in Plaça Reial was installed in 1876 after a plaster statue of Ferdinand the Catholic was smashed by stones. Who cast the French model?",
+        "more": "Antoine Durenne in 1867, after a design by Louis Visconti; municipal architect Antoni Rovira i Trias set it here. The three Graces stand back to back with joined hands."
+      },
+      "pt": {
+        "hook": "A fonte de ferro na Plaça Reial foi instalada em 1876 depois que uma estátua de gesso de Fernando o Católico foi destruída a pedradas. Quem fundiu o modelo francês?",
+        "more": "Antoine Durenne em 1867, sobre desenho de Louis Visconti; o arquiteto municipal Antoni Rovira i Trias a colocou aqui. As três Graças ficam costas com costas, de mãos dadas."
+      },
+      "es": {
+        "hook": "La fuente de hierro de la Plaza Real se instaló en 1876 después de que una estatua de yeso de Fernando el Católico fuera destrozada a pedradas. ¿Quién fundió el modelo francés?",
+        "more": "Antoine Durenne en 1867, sobre diseño de Louis Visconti; el arquitecto municipal Antoni Rovira i Trias la colocó aquí. Las tres Gracias están espalda con espalda, con las manos enlazadas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Font_de_les_Tres_Gr%C3%A0cies",
+        "https://es.wikipedia.org/wiki/Fuente_de_las_Tres_Gracias_%28Barcelona%29"
+      ],
+      "confidence": "high (ca/es)"
+    },
+    "Q20104388": {
+      "skip": "event: seasonal Fira de Rams fair on Rambla de Catalunya"
+    },
+    "Q121301331": {
+      "skip": "disappeared: Casa Josep Ribes i Solà demolished in early 21st century for PERI"
+    },
+    "Q21603805": {
+      "title": {
+        "en": "Carrer d'en Carabassa",
+        "pt": "Carrer d'en Carabassa",
+        "es": "Calle d'en Carabassa"
+      },
+      "en": {
+        "hook": "This lane from Escudellers to Ample is named after a potter — or, by another telling, a brothel that hung a squash as its sign. What spans the street overhead?",
+        "more": "Two raised bridges that once linked manor houses to their gardens and water towers. Architect Enric Miralles had his studio here."
+      },
+      "pt": {
+        "hook": "Esta rua de Escudellers a Ample leva o nome de um oleiro — ou, noutra versão, de um bordel que pendurava uma abóbora como placa. O que atravessa a rua por cima?",
+        "more": "Duas pontes elevadas que uniam casarões aos jardins e torres de água. O arquiteto Enric Miralles tinha o ateliê aqui."
+      },
+      "es": {
+        "hook": "Esta calle de Escudellers a Ample toma el nombre de un alfarero — o, en otra versión, de un burdel que colgaba una calabaza como emblema. ¿Qué cruza la calle por encima?",
+        "more": "Dos puentes elevados que unían caserones a sus jardines y torres de agua. El arquitecto Enric Miralles tenía su estudio aquí."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Carrer_d%27en_Carabassa"
+      ],
+      "confidence": "medium (single Catalan source; name origin contested)"
+    },
+    "Q81331668": {
+      "title": {
+        "en": "Volta dels Jueus",
+        "pt": "Volta dels Jueus",
+        "es": "Volta dels Jueus"
+      },
+      "en": {
+        "hook": "Portal Nou opens into the Volta dels Jueus through a covered passage on two stone basket arches. What do those arches carry?",
+        "more": "A timber beam ceiling. The street name and the vaulted entry mark numbers 21 and 23, rebuilt and raised floor by floor from the late 18th century."
+      },
+      "pt": {
+        "hook": "O Portal Nou abre à Volta dels Jueus por um passage coberto sobre dois arcos carpanéis de pedra. O que esses arcos sustentam?",
+        "more": "Um forro de vigas de madeira. O nome da rua e a entrada abobadada marcam os números 21 e 23, reconstruídos e elevados andar a andar desde o fim do século XVIII."
+      },
+      "es": {
+        "hook": "Portal Nou abre a la Volta dels Jueus por un pasaje cubierto sobre dos arcos carpaneles de piedra. ¿Qué sostienen esos arcos?",
+        "more": "Un forjado de vigas de madera. El nombre de la calle y la entrada abovedada marcan los números 21 y 23, reconstruidos y elevados piso a piso desde finales del siglo XVIII."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Volta_dels_Jueus"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q4892360": {
+      "skip": "institution: CIDOB think tank"
+    },
+    "Q29642042": {
+      "title": {
+        "en": "Glorieta de la Transsexual Sònia",
+        "pt": "Glorieta de la Transsexual Sònia",
+        "es": "Glorieta de la transexual Sonia"
+      },
+      "en": {
+        "hook": "This 1884 music kiosk by Antoni Maria Gallissà in Ciutadella park was renamed in 2013 for Sònia Rescalvo Zafra, a trans woman murdered here by neonazis in 1991.",
+        "more": "In 2021 the surrounding space became Plaça Sonia Rescalvo Zafra. It is an annual meeting point for LGBT remembrance; the plaque was stolen or damaged three times in the first five years."
+      },
+      "pt": {
+        "hook": "Este quiosque de música de 1884 de Antoni Maria Gallissà no parque da Ciutadella foi rebatizado em 2013 em memória de Sònia Rescalvo Zafra, mulher trans assassinada aqui por neonazistas em 1991.",
+        "more": "Em 2021 o entorno virou Plaça Sonia Rescalvo Zafra. É ponto anual de homenagem LGBT; a placa foi roubada ou danificada três vezes nos primeiros cinco anos."
+      },
+      "es": {
+        "hook": "Este quiosco de música de 1884 de Antoni Maria Gallissà en el parque de la Ciutadella se rebautizó en 2013 en memoria de Sònia Rescalvo Zafra, mujer trans asesinada aquí por neonazis en 1991.",
+        "more": "En 2021 el entorno pasó a llamarse Plaça Sonia Rescalvo Zafra. Es punto anual de homenaje LGTBI; la placa fue robada o dañada tres veces en los primeros cinco años."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Glorieta_de_la_Transsexual_S%C3%B2nia",
+        "https://es.wikipedia.org/wiki/Glorieta_de_la_transexual_Sonia"
+      ],
+      "confidence": "high (ca/es)",
+      "care": "hate crime memorial: serious tone, no guessing question, no political framing beyond sourced facts"
+    },
+    "Q1753029": {
+      "title": {
+        "en": "Museum of the History of Catalonia",
+        "pt": "Museu d'Història de Catalunya",
+        "es": "Museo de Historia de Cataluña"
+      },
+      "en": {
+        "hook": "Inside the Palau de Mar, the Museu d'Història de Catalunya opened in 1996 to tell the country's story with objects, recreations and media. Who funds it?",
+        "more": "The Government of Catalonia through the Catalan Cultural Heritage Agency. The permanent route The memory of a country runs across the second and third floors."
+      },
+      "pt": {
+        "hook": "Dentro do Palau de Mar, o Museu d'Història de Catalunya abriu em 1996 para contar a história do país com objetos, recriações e meios audiovisuais. Quem o financia?",
+        "more": "O Governo da Catalunha pela Agência Catalã do Patrimônio Cultural. O percurso permanente A memória de um país ocupa o segundo e o terceiro andares."
+      },
+      "es": {
+        "hook": "Dentro del Palacio de Mar, el Museu d'Història de Catalunya abrió en 1996 para contar la historia del país con objetos, recreaciones y medios. ¿Quién lo financia?",
+        "more": "El Gobierno de Cataluña a través de la Agencia Catalana del Patrimonio Cultural. El recorrido permanente La memoria de un país ocupa el segundo y el tercer piso."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Museo_de_Historia_de_Catalu%C3%B1a",
+        "https://en.wikipedia.org/wiki/Museum_of_the_History_of_Catalonia"
+      ],
+      "confidence": "high (es/en)",
+      "validity": "museum programmes change: confirm opening and permanent exhibition before use"
+    },
+    "Q5755089": {
+      "title": {
+        "en": "Casa de la Caritat",
+        "pt": "Casa de la Caritat",
+        "es": "Casa de la Caridad"
+      },
+      "en": {
+        "hook": "This Raval complex on Montalegre began as a 14th-century monastery and later a Tridentine seminary; from 1803 to 1957 it ran as a charity hospice. What sits in the Pati de les Dones now?",
+        "more": "The CCCB. The Pati Manning holds the Diputació's CERC, and another wing houses Blanquerna's Faculty of Communication."
+      },
+      "pt": {
+        "hook": "Este conjunto do Raval em Montalegre começou como mosteiro do século XIV e depois seminário tridentino; de 1803 a 1957 foi hospício de caridade. O que há hoje no Pati de les Dones?",
+        "more": "O CCCB. O Pati Manning abriga o CERC da Diputació, e outra ala a Faculdade de Comunicação Blanquerna."
+      },
+      "es": {
+        "hook": "Este conjunto del Raval en Montalegre empezó como monasterio del siglo XIV y luego seminario tridentino; de 1803 a 1957 fue hospicio de caridad. ¿Qué hay hoy en el Pati de les Dones?",
+        "more": "El CCCB. El Pati Manning alberga el CERC de la Diputació, y otra ala la Facultad de Comunicación Blanquerna."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_de_la_Caritat_de_Barcelona",
+        "https://es.wikipedia.org/wiki/Casa_de_la_Caridad_de_Barcelona"
+      ],
+      "confidence": "high (ca/es)",
+      "validity": "institutional tenants may change: confirm CCCB/CERC/Blanquerna still here"
+    },
+    "Q47170387": {
+      "title": {
+        "en": "Casa Marcel·lí Lluís Oriol",
+        "pt": "Casa Marcel·lí Lluís Oriol",
+        "es": "Casa Marcel·lí Lluís Oriol"
+      },
+      "en": {
+        "hook": "On Doctor Dou and Pintor Fortuny, Marcel·lí Lluís Oriol commissioned a rental house in 1875 on the former garden of Casa Sagarra. Who drew the plans?",
+        "more": "Master builder Ramon Soriano i Tomba. The tall carriage portal climbs half the mezzanine; a corner gallery wraps the mezzanine on Pintor Fortuny."
+      },
+      "pt": {
+        "hook": "No Doctor Dou e Pintor Fortuny, Marcel·lí Lluís Oriol encomendou em 1875 uma casa de aluguel no antigo jardim da Casa Sagarra. Quem fez o projeto?",
+        "more": "O mestre de obras Ramon Soriano i Tomba. O alto portal de carruagens sobe até metade do entressolo; uma galeria de canto envolve o entressolo no Pintor Fortuny."
+      },
+      "es": {
+        "hook": "En Doctor Dou y Pintor Fortuny, Marcel·lí Lluís Oriol encargó en 1875 una casa de alquiler en el antiguo jardín de la Casa Sagarra. ¿Quién hizo el proyecto?",
+        "more": "El maestro de obras Ramon Soriano i Tomba. El alto portal de carruajes sube hasta la mitad del entresuelo; una galería en esquina envuelve el entresuelo en Pintor Fortuny."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Marcel%C2%B7l%C3%AD_Llu%C3%ADs_Oriol"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q17621747": {
+      "skip": "event: assassination of Sònia Rescalvo Zafra (covered at the Glorieta memorial)"
+    },
+    "Q123182664": {
+      "title": {
+        "en": "Casa Joan Manuel Bofill",
+        "pt": "Casa Joan Manuel Bofill",
+        "es": "Casa Joan Manuel Bofill"
+      },
+      "en": {
+        "hook": "Ample 23 was rebuilt for Colombian-born indian Joan Manuel Bofill after he bought most of the plot in 1860 for 29,000 duros. Which architect did he hire?",
+        "more": "Elies Rogent. Bofill's shipping firm with the Martorell brothers sat nearby on Ample; later the coal import house J.M. Bofill i Fill used this building."
+      },
+      "pt": {
+        "hook": "O Ample 23 foi reconstruído para o indiano Joan Manuel Bofill, nascido em Cartagena das Índias, depois de comprar a maior parte da parcela em 1860 por 29.000 duros. Que arquiteto ele contratou?",
+        "more": "Elies Rogent. A companhia de navegação de Bofill com os irmãos Martorell ficava perto no Ample; depois a casa de importação de carvão J.M. Bofill i Fill usou este prédio."
+      },
+      "es": {
+        "hook": "Ample 23 se reconstruyó para el indiano Joan Manuel Bofill, nacido en Cartagena de Indias, tras comprar la mayor parte de la parcela en 1860 por 29.000 duros. ¿Qué arquitecto contrató?",
+        "more": "Elies Rogent. La naviera de Bofill con los hermanos Martorell estaba cerca en Ample; después la casa de importación de carbón J.M. Bofill i Fill usó este edificio."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Joan_Manuel_Bofill"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q19256108": {
+      "title": {
+        "en": "Casa Ibarz Bernat",
+        "pt": "Casa Ibarz Bernat",
+        "es": "Casa Ibarz Bernat"
+      },
+      "en": {
+        "hook": "Diputació 248, built 1901–1904 by Salvador Soteras, is often misattributed to Joaquim Bassegoda next door. Which figures flank the central portal?",
+        "more": "Hermes for commerce and Ceres for agriculture, carved as giant corbels under the main balcony. Side tribunes frame a central bay of windows and balconies."
+      },
+      "pt": {
+        "hook": "O Diputació 248, de 1901–1904 por Salvador Soteras, costuma ser atribuído por engano a Joaquim Bassegoda da casa vizinha. Que figuras flanqueiam o portal central?",
+        "more": "Hermes pelo comércio e Ceres pela agricultura, esculpidos como grandes mísulas sob a sacada principal. Tribunas laterais emolduram um corpo central de janelas e sacadas."
+      },
+      "es": {
+        "hook": "Diputació 248, de 1901–1904 por Salvador Soteras, se atribuye a menudo por error a Joaquim Bassegoda de la casa vecina. ¿Qué figuras flanquean el portal central?",
+        "more": "Hermes por el comercio y Ceres por la agricultura, tallados como grandes ménsulas bajo el balcón principal. Tribunas laterales enmarcan un cuerpo central de ventanas y balcones."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Ibarz_Bernat"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q1519964": {
+      "title": {
+        "en": "Plaça Reial",
+        "pt": "Plaça Reial",
+        "es": "Plaza Real"
+      },
+      "en": {
+        "hook": "This arcaded neoclassical square rose from 1850 on the site of the Capuchin convent of Santa Madrona. Who won the 1848 contest to design it?",
+        "more": "Francesc Daniel Molina. An earlier 1841 idea for a theatre was dropped; only one vehicle entry opens from the Rambla, plus the Bacardí and Madoz passages."
+      },
+      "pt": {
+        "hook": "Esta praça neoclássica com arcadas surgiu a partir de 1850 no solar do convento dos capuchinhos de Santa Madrona. Quem ganhou o concurso de 1848?",
+        "more": "Francesc Daniel Molina. A ideia anterior de 1841 de um teatro foi abandonada; só uma entrada de veículos abre da Rambla, além dos passages Bacardí e Madoz."
+      },
+      "es": {
+        "hook": "Esta plaza neoclásica con arcadas surgió desde 1850 en el solar del convento de capuchinos de Santa Madrona. ¿Quién ganó el concurso de 1848?",
+        "more": "Francesc Daniel Molina. La idea anterior de 1841 de un teatro se descartó; solo una entrada de vehículos abre desde la Rambla, más los pasajes Bacardí y Madoz."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Pla%C3%A7a_Reial",
+        "https://es.wikipedia.org/wiki/Plaza_Real",
+        "https://en.wikipedia.org/wiki/Royal_Square_%28Barcelona%29"
+      ],
+      "confidence": "high (ca/es/en)"
+    },
+    "Q11912727": {
+      "title": {
+        "en": "Casa Garriga-Nogués",
+        "pt": "Casa Garriga-Nogués",
+        "es": "Casa Garriga Nogués"
+      },
+      "en": {
+        "hook": "Diputació 250 was built 1902–1904 by Enric Sagnier for banker Rupert Garriga-Nogués. Which museum closed here in July 2025?",
+        "more": "The Museu de l'Art Prohibit, opened in 2023 under Tatxo Benet. Earlier tenants included Enciclopèdia Catalana, the Godia foundation museum and Fundación Mapfre shows until 2020."
+      },
+      "pt": {
+        "hook": "O Diputació 250 foi construído em 1902–1904 por Enric Sagnier para o banqueiro Rupert Garriga-Nogués. Que museu fechou aqui em julho de 2025?",
+        "more": "O Museu de l'Art Prohibit, aberto em 2023 sob Tatxo Benet. Antes passaram Enciclopèdia Catalana, o museu da fundação Godia e exposições da Fundación Mapfre até 2020."
+      },
+      "es": {
+        "hook": "Diputació 250 se construyó en 1902–1904 por Enric Sagnier para el banquero Rupert Garriga-Nogués. ¿Qué museo cerró aquí en julio de 2025?",
+        "more": "El Museu de l'Art Prohibit, abierto en 2023 bajo Tatxo Benet. Antes pasaron Enciclopèdia Catalana, el museo de la fundación Godia y exposiciones de Fundación Mapfre hasta 2020."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Garriga-Nogu%C3%A9s",
+        "https://es.wikipedia.org/wiki/Casa_Garriga_Nogu%C3%A9s"
+      ],
+      "confidence": "high (ca/es; ca notes 2025 closure)",
+      "validity": "cultural tenancy changes often: confirm current use before use"
+    },
+    "Q18619206": {
+      "skip": "disappeared: Estació de Ferran metro terminus closed 1 March 1968"
+    },
+    "Q21568978": {
+      "title": {
+        "en": "Church of Sant Pere Nolasc",
+        "pt": "Igreja de Sant Pere Nolasc",
+        "es": "Iglesia de San Pedro Nolasco"
+      },
+      "en": {
+        "hook": "On Plaça de Castella this church is all that remains of the Paüls' Casa de la Missió, once called Sant Sever. Who paid for the church fabric around 1729?",
+        "more": "Brother Philippe-Emmanuel de Bette. The congregation had been founded in Barcelona in 1703; painter Flaugier redecorated the interior around 1800."
+      },
+      "pt": {
+        "hook": "Na Plaça de Castella esta igreja é o que resta da Casa de la Missió dos Paüls, outrora Sant Sever. Quem custeou a fábrica da igreja por volta de 1729?",
+        "more": "O irmão Philippe-Emmanuel de Bette. A congregação fora fundada em Barcelona em 1703; o pintor Flaugier redecorou o interior por volta de 1800."
+      },
+      "es": {
+        "hook": "En la Plaça de Castella esta iglesia es lo que queda de la Casa de la Missió de los Paüls, antes Sant Sever. ¿Quién sufragó la fábrica de la iglesia hacia 1729?",
+        "more": "El hermano Philippe-Emmanuel de Bette. La congregación se había fundado en Barcelona en 1703; el pintor Flaugier redecoró el interior hacia 1800."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Pere_Nolasc_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q114135434": {
+      "title": {
+        "en": "Casa-fàbrica Calafell",
+        "pt": "Casa-fàbrica Calafell",
+        "es": "Casa-fábrica Calafell"
+      },
+      "en": {
+        "hook": "Around Sant Pere Mitjà, Mònec and Sant Pere Més Baix, indianes maker Joan Calafell assembled a house-factory block from 1813. What stood here before he bought in?",
+        "more": "Linen weaver Josep Albafull's rebuilt houses from 1805. By mid-century Calafell's widow-and-son firm spun cotton; later finishing and mixed-weave shops shared the addresses."
+      },
+      "pt": {
+        "hook": "Em torno de Sant Pere Mitjà, Mònec e Sant Pere Més Baix, o fabricante de indianas Joan Calafell reuniu um bloco casa-fábrica a partir de 1813. O que havia antes da compra dele?",
+        "more": "Casas reconstruídas do tecelão de linho Josep Albafull em 1805. Em meados do século a firma da viúva e filho de Calafell fiava algodão; depois oficinas de acabamento e tecidos mistos dividiram os endereços."
+      },
+      "es": {
+        "hook": "En torno a Sant Pere Mitjà, Mònec y Sant Pere Més Baix, el fabricante de indianas Joan Calafell reunió un bloque casa-fábrica desde 1813. ¿Qué había antes de su compra?",
+        "more": "Casas reconstruidas del tejedor de lino Josep Albafull en 1805. A mediados de siglo la firma de la viuda e hijo de Calafell hilaba algodón; luego talleres de acabados y tejidos mixtos compartieron las direcciones."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Calafell"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q19256449": {
+      "title": {
+        "en": "Lebon Gas Company building",
+        "pt": "Edifício da Companyia de Gas Lebon",
+        "es": "Edificio de la Compañía de Gas Lebon"
+      },
+      "en": {
+        "hook": "Balmes 19 was built 1894–1896 as offices for the Lebon Gas Company by Francesc de Paula Villar i Carmona. How tall did its garden facade pretend to be?",
+        "more": "A free-standing pavilion: the main front opened to a garden toward Gran Via while the side wall hugged the Balmes party wall. It now houses Mutua Universal."
+      },
+      "pt": {
+        "hook": "O Balmes 19 foi construído em 1894–1896 como escritórios da Companyia de Gas Lebon por Francesc de Paula Villar i Carmona. Como a fachada do jardim fingia ser?",
+        "more": "Um pavilhão isento: a frente principal abria a um jardim em direção à Gran Via enquanto a parede lateral colava na medianeira de Balmes. Hoje abriga a Mutua Universal."
+      },
+      "es": {
+        "hook": "Balmes 19 se construyó en 1894–1896 como oficinas de la Compañía de Gas Lebon por Francesc de Paula Villar i Carmona. ¿Cómo fingía ser la fachada al jardín?",
+        "more": "Un pabellón exento: el frente principal abría a un jardín hacia la Gran Via mientras el muro lateral abrazaba la medianera de Balmes. Hoy alberga Mutua Universal."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_de_la_Companyia_de_Gas_Lebon"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "office tenant may change: confirm Mutua Universal still here"
+    }
+  }
+}
