@@ -149,10 +149,14 @@ const LAYERS = [
   {id:2, name:"Da cidade", color:"--l2"},
   {id:3, name:"Do bairro", color:"--l3"},
 ];
-// Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes)
+const APP_VERSION = "v2-2026-12-01";
+// Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
+// v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (ver DECISOES.md).
+// Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
 const DEFAULT_THRESHOLDS = {
-  en:[30000,5000,600], es:[15000,2500,300], pt:[8000,1500,200], ca:[4000,800,100]
+  en:[2000,700,120], es:[2000,500,80], pt:[1000,300,60], ca:[600,150,30]
 };
+const THRESHOLDS_VERSION = 2; // limites salvos de versões anteriores são descartados
 const VOICE_LANG = {pt:"pt-BR", es:"es-ES", ca:"ca-ES", en:"en-GB"};
 const CITIES = {
   lis:{center:[38.7098,-9.1334], lang:"pt", route:[
@@ -160,15 +164,26 @@ const CITIES = {
   bcn:{center:[41.3840,2.1762], lang:"es", route:[
     [41.3870,2.1701],[41.3852,2.1730],[41.3840,2.1762],[41.3841,2.1775],[41.3837,2.1820],[41.3855,2.1838]]},
 };
-const FETCH_RADIUS = 1000;   // m, raio da busca
-const REFETCH_AFTER = 400;   // m andados até buscar de novo
+const FETCH_RADIUS = 800;    // m, raio da busca
+const WIKI_LIMIT = 200;      // artigos mais próximos por busca (no Gòtic em catalão, 200 cobrem só ~250–450 m)
+const OSM_LIMIT = 500;
+const MIN_REFETCH = 150;     // m; a nova busca acontece antes de sair da área coberta pela anterior
+const RETRY_AFTER_MS = 20000;// espera depois de uma falha, para não martelar as APIs a cada segundo
+const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeout); os outros são espelhos públicos
+  "https://overpass-api.de/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "https://overpass.private.coffee/api/interpreter",
+];
+// Tipos de artigo geolocalizado que não são "lugar" (a cidade inteira, a região, o país)
+const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe)/;
 
 // ---------- Estado ----------
 const S = {
   lang:"pt", radius:35, rate:1.0, osm:true, simSpeed:6,
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
-  pos:null, lastFetchAt:null, fetching:false,
+  pos:null, lastFetchAt:null, fetching:false, coverage:FETCH_RADIUS, retryAt:0,
+  session:Math.random().toString(36).slice(2,8),
   pois:new Map(),         // key -> poi
   heard:new Set(), queue:[], current:null,
   running:false, mode:"here", watchId:null, simTimer:null, simIdx:0,
@@ -181,11 +196,11 @@ const store = {
 (function load(){
   const saved=store.get("settings",null);
   if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,simSpeed:saved.simSpeed??S.simSpeed});
-    if(saved.thresholds) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
+    if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
     if(saved.layers) S.activeLayers=new Set(saved.layers);}
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
-function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,simSpeed:S.simSpeed,thresholds:S.thresholds,layers:[...S.activeLayers]})}
+function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -204,30 +219,51 @@ function layerFor(views){
 }
 
 // ---------- Dados: Wikipédia ----------
+// A API pode responder 200 com {error:...} (ex.: "cirrussearch-too-busy-error"). A v1 tratava isso como
+// "nenhum resultado" e a Lisboa simulada chegava vazia. Aqui: erro vira exceção, com 3 novas tentativas.
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function getJson(url,opts,tries=4){
+  let last;
+  for(let i=0;i<tries;i++){
+    try{
+      const r=await fetch(url,opts);
+      if(r.ok){const j=await r.json(); if(!j.error) return j; last=j.error.code||"api error"}
+      else last="HTTP "+r.status;
+    }catch(e){last=String(e)}
+    if(i<tries-1) await sleep(700*2**i);
+  }
+  throw new Error(last);
+}
+// Duas etapas: (1) list=geosearch numa chamada só; (2) audiência e descrição por lotes de 50 pageids.
+// A v1 usava generator=geosearch com continuação, que refaz a busca geográfica a cada página de
+// continuação e é barrada pela Wikimedia; as páginas sem audiência caíam na camada 3 por engano.
 async function fetchWiki(lat,lon,lang){
-  const base=`https://${lang}.wikipedia.org/w/api.php`;
-  const params={action:"query",format:"json",formatversion:"2",origin:"*",
-    generator:"geosearch",ggscoord:`${lat}|${lon}`,ggsradius:String(FETCH_RADIUS),ggslimit:"60",
-    prop:"coordinates|pageviews|description",pvipdays:"30",colimit:"max"};
-  const pages=new Map(); let cont={};
-  for(let i=0;i<6;i++){
-    const url=base+"?"+new URLSearchParams({...params,...cont});
-    const r=await fetch(url); if(!r.ok) throw new Error("wiki "+r.status);
-    const j=await r.json();
-    for(const p of (j.query?.pages||[])){
-      const prev=pages.get(p.pageid)||{};
-      pages.set(p.pageid,{...prev,...p,pageviews:{...(prev.pageviews||{}),...(p.pageviews||{})}});
+  const base=`https://${lang}.wikipedia.org/w/api.php?`;
+  const common={action:"query",format:"json",formatversion:"2",origin:"*"};
+  const g=await getJson(base+new URLSearchParams({...common,list:"geosearch",gscoord:`${lat}|${lon}`,
+    gsradius:String(FETCH_RADIUS),gslimit:String(WIKI_LIMIT),gsnamespace:"0",gsprop:"type|dim"}));
+  const geo=(g.query?.geosearch||[]).filter(x=>!SKIP_GEO_TYPES.test(x.type||"")&&!((x.dim||0)>=10000&&x.type!=="event"));
+  const byId=new Map(geo.map(x=>[x.pageid,{...x,pv:{},desc:""}]));
+  const ids=[...byId.keys()];
+  for(let i=0;i<ids.length;i+=50){
+    let cont={};
+    for(let k=0;k<20;k++){
+      const j=await getJson(base+new URLSearchParams({...common,prop:"pageviews|description",pvipdays:"30",
+        pageids:ids.slice(i,i+50).join("|"),...cont}));
+      for(const p of (j.query?.pages||[])){const o=byId.get(p.pageid); if(!o) continue;
+        Object.assign(o.pv,p.pageviews||{}); if(p.description) o.desc=p.description}
+      if(!j.continue) break; cont=j.continue;
     }
-    if(!j.continue) break; cont=j.continue;
   }
   const out=[];
-  for(const p of pages.values()){
-    const c=p.coordinates?.[0]; if(!c) continue;
-    const views=Object.values(p.pageviews||{}).reduce((s,v)=>s+(v||0),0);
-    out.push({key:`w:${lang}:${p.pageid}`,src:"wiki",lang,pageid:p.pageid,title:p.title,desc:p.description||"",
-      lat:c.lat,lon:c.lon,views,layer:layerFor(views),
+  for(const p of byId.values()){
+    const views=Object.values(p.pv).reduce((s,v)=>s+(v||0),0);
+    out.push({key:`w:${lang}:${p.pageid}`,src:"wiki",lang,pageid:p.pageid,title:p.title,desc:p.desc,
+      lat:p.lat,lon:p.lon,views,layer:layerFor(views),dist:p.dist,has_text:1,
       url:`https://${lang}.wikipedia.org/?curid=${p.pageid}`});
   }
+  // Raio efetivamente coberto: se veio o máximo de artigos, a busca não chegou aos 800 m.
+  out.coverage=(g.query?.geosearch||[]).length>=WIKI_LIMIT?Math.max(...g.query.geosearch.map(x=>x.dist)):FETCH_RADIUS;
   return out;
 }
 async function fetchExtract(poi,sentences=4){
@@ -242,10 +278,17 @@ async function fetchOsm(lat,lon){
   const q=`[out:json][timeout:20];(
     node(around:${FETCH_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
     node(around:${FETCH_RADIUS},${lat},${lon})["memorial"="plaque"];
-  );out body 120;`;
-  const r=await fetch("https://overpass-api.de/api/interpreter",{method:"POST",body:new URLSearchParams({data:q})});
-  if(!r.ok) throw new Error("osm "+r.status);
-  const j=await r.json(); const out=[];
+  );out body ${OSM_LIMIT};`;
+  // Tenta cada servidor com limite de 15 s; a v1 usava só o principal e um limite de 120 nós que,
+  // no Gòtic, cortava pontos próximos (o Overpass não ordena por distância).
+  let j=null, errs=[];
+  for(const ep of OVERPASS_ENDPOINTS){
+    const ac=new AbortController(); const tm=setTimeout(()=>ac.abort(),15000);
+    try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); break }
+    catch(e){ clearTimeout(tm); errs.push(ep.split("/")[2]+": "+e.message) }
+  }
+  if(!j) throw new Error("osm "+errs.join("; "));
+  const out=[];
   for(const e of (j.elements||[])){
     const t=e.tags||{};
     if(t.wikipedia||t.wikidata) continue; // já coberto pela Wikipédia
@@ -254,6 +297,7 @@ async function fetchOsm(lat,lon){
     if(!name&&!text) continue;
     const kind={plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico"}[t.memorial==="plaque"?"plaque":t.historic]||"Marco histórico";
     out.push({key:`o:${e.id}`,src:"osm",lang:S.lang,title:name||kind,kind,text,lat:e.lat,lon:e.lon,views:0,layer:3,
+      dist:Math.round(dist([lat,lon],[e.lat,e.lon])),has_text:text?1:0,
       url:`https://www.openstreetmap.org/node/${e.id}`});
   }
   return out;
@@ -261,17 +305,24 @@ async function fetchOsm(lat,lon){
 
 async function refresh(force){
   if(!S.pos||S.fetching) return;
-  if(!force&&S.lastFetchAt&&dist(S.pos,S.lastFetchAt)<REFETCH_AFTER) return;
+  if(!force&&Date.now()<S.retryAt) return;
+  // Busca de novo antes de sair da área que a busca anterior cobriu (que pode ser bem menor que 800 m).
+  if(!force&&S.lastFetchAt&&dist(S.pos,S.lastFetchAt)<Math.max(MIN_REFETCH,S.coverage-200)) return;
   S.fetching=true; setStatus("Buscando histórias por perto…");
-  const [lat,lon]=S.pos;
-  const results=await Promise.allSettled([fetchWiki(lat,lon,S.lang),S.osm?fetchOsm(lat,lon):Promise.resolve([])]);
-  S.fetching=false; S.lastFetchAt=S.pos;
-  let n=0, errs=[];
-  results.forEach((r,i)=>{ if(r.status==="fulfilled"){for(const p of r.value){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++}}}
-    else errs.push(i===0?"Wikipédia":"OpenStreetMap"); });
+  const [lat,lon]=S.pos, t0=performance.now(), lang=S.lang;
+  const results=await Promise.allSettled([fetchWiki(lat,lon,lang),S.osm?fetchOsm(lat,lon):Promise.resolve([])]);
+  S.fetching=false;
+  if(lang!==S.lang) return; // trocou de idioma no meio da busca
+  let n=0, errs=[], errMsg=[]; const newByLayer=[0,0,0,0];
+  results.forEach((r,i)=>{ if(r.status==="fulfilled"){for(const p of r.value){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}}
+    else {errs.push(i===0?"Wikipédia":"OpenStreetMap"); errMsg.push(String(r.reason?.message||r.reason).slice(0,160))} });
+  const wikiOk=results[0].status==="fulfilled";
+  if(wikiOk){ S.lastFetchAt=[lat,lon]; S.coverage=results[0].value.coverage||FETCH_RADIUS; S.retryAt=0 }
+  else { S.retryAt=Date.now()+RETRY_AFTER_MS }
+  logEvent("fetch",null,{fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
+    fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(S.coverage),fetch_err:errMsg.join(" | ")});
   drawPois(); updateChips();
-  setStatus(errs.length?`Não consegui carregar ${errs.join(" e ")}. Vou tentar de novo quando você andar.`:`${S.pois.size} pontos carregados por perto.`);
-  if(errs.length) S.lastFetchAt=null;
+  setStatus(errs.length?`Não consegui carregar ${errs.join(" e ")}. Tento de novo em instantes.`:`${S.pois.size} pontos carregados por perto.`);
   check();
 }
 
@@ -356,7 +407,11 @@ async function play(p,trigger,deeper){
   if(!text) text=p.kind?`${p.kind} sem texto registrado.`:"";
   showNow(p,text);
   logEvent(deeper?"deeper":"narrated",p,{trigger});
-  speak(`${p.title}. ${text}`,()=>{ if(S.current===p){S.current=null; setTimeout(()=>{next();check()},800)} });
+  const t0=Date.now();
+  speak(`${p.title}. ${text}`,ok=>{ if(S.current===p){
+    // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
+    logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:text.length});
+    S.current=null; setTimeout(()=>{next();check()},800)} });
 }
 function speak(text,onend){
   if(!("speechSynthesis" in window)){onend&&onend();return}
@@ -365,7 +420,7 @@ function speak(text,onend){
   u.lang=VOICE_LANG[S.lang]||"pt-BR"; u.rate=S.rate;
   const v=speechSynthesis.getVoices().find(v=>v.lang===u.lang)||speechSynthesis.getVoices().find(v=>v.lang.startsWith(S.lang));
   if(v) u.voice=v;
-  u.onend=()=>onend&&onend(); u.onerror=()=>onend&&onend();
+  u.onend=()=>onend&&onend(true); u.onerror=()=>onend&&onend(false);
   speechSynthesis.speak(u);
 }
 function showNow(p,text){
@@ -379,11 +434,17 @@ function showNow(p,text){
 
 // ---------- Registro para o teste ----------
 function logEvent(type,p,extra){
+  // Colunas da v1 mantidas na mesma ordem; v2 acrescenta app, session, city, has_text e dist_m no fim.
   const e={t:new Date().toISOString(),tester:S.tester,mode:S.mode,lang:S.lang,type,
     key:p?.key||"",title:p?.title||"",layer:p?.layer??"",src:p?.src||"",views:p?.views??"",
-    lat:S.pos?.[0]?.toFixed(5)||"",lon:S.pos?.[1]?.toFixed(5)||"",...(extra||{})};
+    lat:S.pos?.[0]?.toFixed(5)||"",lon:S.pos?.[1]?.toFixed(5)||"",
+    app:APP_VERSION,session:S.session,city:cityOf(S.pos),has_text:p?.has_text??"",
+    dist_m:p&&S.pos?Math.round(dist(S.pos,[p.lat,p.lon])):"",...(extra||{})};
   S.log.push(e); store.set("log",S.log);
 }
+// Cidade pela posição (no GPS real o "mode" é sempre "here"; isto separa Lisboa de Barcelona no CSV).
+function cityOf(pos){ if(!pos) return "";
+  for(const [k,c] of Object.entries(CITIES)) if(dist(pos,c.center)<25000) return k; return "outra" }
 function download(name,content,type){
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([content],{type})); a.download=name;
   document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
@@ -395,8 +456,8 @@ function toCsv(rows){
 }
 function logSummary(){
   const by=t=>S.log.filter(e=>e.type===t);
-  const perLayer=[0,1,2,3].map(l=>{const n=by("narrated").filter(e=>e.layer===l).length,lk=by("like").filter(e=>e.layer===l).length,dl=by("dislike").filter(e=>e.layer===l).length,sk=by("skip").filter(e=>e.layer===l).length;
-    return `C${l}: ${n} ouvidos, ${lk} gostei, ${dl} não curti, ${sk} pulados`});
+  const perLayer=[0,1,2,3].map(l=>{const n=by("narrated").filter(e=>e.layer===l).length,fi=by("finished").filter(e=>e.layer===l).length,lk=by("like").filter(e=>e.layer===l).length,dl=by("dislike").filter(e=>e.layer===l).length,sk=by("skip").filter(e=>e.layer===l).length;
+    return `C${l}: ${n} ouvidos, ${fi} até o fim, ${lk} gostei, ${dl} não curti, ${sk} pulados`});
   return `${S.log.length} eventos. `+perLayer.join(" · ");
 }
 
@@ -447,7 +508,7 @@ function stop(){
 $("btnStart").onclick=start; $("btnStop").onclick=stop;
 $("city").onchange=()=>{
   const v=$("city").value; if(S.running) stop();
-  S.pois.clear(); S.heard.clear(); S.lastFetchAt=null; poiLayer.clearLayers();
+  S.pois.clear(); S.heard.clear(); S.lastFetchAt=null; S.retryAt=0; S.coverage=FETCH_RADIUS; poiLayer.clearLayers();
   if(v!=="here"){ S.lang=CITIES[v].lang; saveSettings(); map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
   $("btnStart").textContent="Começar passeio"; updateChips();
 };
