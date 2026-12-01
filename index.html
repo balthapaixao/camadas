@@ -104,6 +104,8 @@ dialog h3{font:600 18px var(--display);margin:0 0 10px}
     <select id="lang"><option value="pt">Português</option><option value="es">Español</option><option value="ca">Català</option><option value="en">English</option></select>
     <label for="radius">Raio de disparo (m)</label>
     <input id="radius" type="number" min="10" max="200" step="5">
+    <label for="voice">Voz</label>
+    <span class="row" style="gap:6px;flex-wrap:nowrap"><select id="voice" style="max-width:170px"></select><button id="btnVoiceTest" type="button" aria-label="Ouvir amostra da voz">▶</button></span>
     <label for="rate">Velocidade da voz</label>
     <input id="rate" type="number" min="0.6" max="1.6" step="0.1">
     <label for="t0">Camada 0 se visitas/30d ≥</label>
@@ -119,6 +121,7 @@ dialog h3{font:600 18px var(--display);margin:0 0 10px}
     <label for="simSpeed">Velocidade da simulação (×)</label>
     <input id="simSpeed" type="number" min="1" max="30" step="1">
   </div>
+  <p class="hint">Vozes melhores no iPhone: Ajustes → Acessibilidade → Conteúdo Falado → Vozes, baixe uma voz "Aprimorada" ou "Premium" do idioma e reabra o app. "Automática" escolhe a melhor que o aparelho expõe.</p>
   <p class="hint">A camada vem da audiência do artigo na Wikipédia do idioma escolhido (visitas nos últimos 30 dias). Abaixo do limite da camada 2, o ponto vai para a camada 3, junto com placas e memoriais do OpenStreetMap. Os limites são hipóteses para calibrar na rua.</p>
   <div class="row" style="margin-top:14px;justify-content:flex-end">
     <button id="btnCloseSettings" class="primary" type="button">Aplicar</button>
@@ -151,7 +154,7 @@ const LAYERS = [
   {id:2, name:"Da cidade", color:"--l2"},
   {id:3, name:"Do bairro", color:"--l3"},
 ];
-const APP_VERSION = "v2-2026-12-01";
+const APP_VERSION = "v2.1-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (ver DECISOES.md).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -182,7 +185,7 @@ const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railways
 
 // ---------- Estado ----------
 const S = {
-  lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6,
+  lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6, voices:{}, // voices: idioma -> voiceURI ("" = automática)
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
   pos:null,
@@ -198,12 +201,12 @@ const store = {
 };
 (function load(){
   const saved=store.get("settings",null);
-  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed});
+  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{}});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
     if(saved.layers) S.activeLayers=new Set(saved.layers);}
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
-function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
+function saveSettings(){store.set("settings",{lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -459,11 +462,43 @@ function speak(text,onend){
   speechSynthesis.cancel();
   const u=new SpeechSynthesisUtterance(text);
   u.lang=VOICE_LANG[S.lang]||"pt-BR"; u.rate=S.rate;
-  const v=speechSynthesis.getVoices().find(v=>v.lang===u.lang)||speechSynthesis.getVoices().find(v=>v.lang.startsWith(S.lang));
-  if(v) u.voice=v;
+  const v=currentVoice(S.lang);
+  if(v){u.voice=v; u.lang=v.lang}
   u.onend=()=>onend&&onend(true); u.onerror=()=>onend&&onend(false);
   speechSynthesis.speak(u);
 }
+// ---------- Vozes ----------
+// v1 pegava a primeira voz do idioma, que no iPhone costuma ser a mais robótica da lista.
+// Agora: a pessoa escolhe em Ajustes, ou "Automática" ranqueia: Premium/Aprimorada/Neural > variante
+// regional certa (pt-BR, es-ES…) > voz local. Vozes de efeito (Bells, Zarvox…) ficam de fora.
+const NOVELTY_VOICES=/^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Junior|Ralph|Fred|Kathy|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
+function voicesFor(lang){
+  if(!("speechSynthesis" in window)) return [];
+  return speechSynthesis.getVoices().filter(v=>v.lang.replace("_","-").toLowerCase().startsWith(lang)&&!NOVELTY_VOICES.test(v.name));
+}
+function voiceScore(v,lang){
+  let s=0; const n=v.name.toLowerCase(), want=(VOICE_LANG[lang]||"").toLowerCase();
+  if(/premium|enhanced|aprimorad|mejorad|millorad|neural|natural|wavenet|online/.test(n)) s+=4;
+  if(v.lang.replace("_","-").toLowerCase()===want) s+=2;
+  if(v.localService) s+=1;
+  return s;
+}
+function bestVoice(lang){ return voicesFor(lang).sort((a,b)=>voiceScore(b,lang)-voiceScore(a,lang))[0]||null }
+function currentVoice(lang){
+  const chosen=S.voices[lang]&&voicesFor(lang).find(v=>v.voiceURI===S.voices[lang]);
+  return chosen||bestVoice(lang);
+}
+function fillVoices(lang){
+  const sel=$("voice"); sel.textContent="";
+  const auto=document.createElement("option"); auto.value=""; sel.appendChild(auto);
+  const b=bestVoice(lang); auto.textContent="Automática"+(b?` (${b.name})`:" (nenhuma voz neste idioma)");
+  for(const v of voicesFor(lang).sort((a,b)=>voiceScore(b,lang)-voiceScore(a,lang)||a.name.localeCompare(b.name))){
+    const o=document.createElement("option"); o.value=v.voiceURI; o.textContent=`${v.name} · ${v.lang}`; sel.appendChild(o);
+  }
+  sel.value=S.voices[lang]||"";
+}
+const SAMPLE={pt:"Esta rua tem uma história que pouca gente conhece.",es:"Esta calle tiene una historia que poca gente conoce.",
+  ca:"Aquest carrer té una història que poca gent coneix.",en:"This street has a story few people know."};
 function showNow(p,text){
   $("now").hidden=false;
   const b=$("nowBadge"); b.textContent=`Camada ${p.layer} · ${LAYERS[p.layer].name}`; b.style.background=cssVar(LAYERS[p.layer].color);
@@ -535,7 +570,7 @@ function start(){
   S.mode=$("city").value;
   // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
   speak(S.lang==="en"?"Let's go.":S.lang==="es"?"Vamos allá.":S.lang==="ca"?"Som-hi.":"Vamos lá.");
-  keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0}); // city vem da posição; o modo está em "mode"
+  keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""}); // city vem da posição; o modo está em "mode"
   if(S.mode==="here"){ setStatus("Procurando sua localização…"); startGps() }
   else { setStatus("Simulando a caminhada. Toque no mapa para pular para outro ponto."); startSim(S.mode) }
 }
@@ -561,19 +596,25 @@ function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.va
 
 // Ajustes
 function fillSettings(){
-  $("lang").value=S.lang; $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
+  $("lang").value=S.lang; fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed;
   const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
 }
-$("lang").onchange=()=>{const th=S.thresholds[$("lang").value]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2]};
+$("lang").onchange=()=>{const th=S.thresholds[$("lang").value]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2]; fillVoices($("lang").value)};
+$("btnVoiceTest").onclick=()=>{ // amostra com a voz e a velocidade selecionadas, sem salvar
+  const lang=$("lang").value, prevV=S.voices[lang], prevL=S.lang, prevR=S.rate;
+  S.voices[lang]=$("voice").value; S.lang=lang; S.rate=+$("rate").value||1;
+  speak(SAMPLE[lang]||SAMPLE.pt); S.voices[lang]=prevV; S.lang=prevL; S.rate=prevR;
+};
 $("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
 $("btnCloseSettings").onclick=()=>{
   const langChanged=$("lang").value!==S.lang;
   S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
+  S.voices[S.lang]=$("voice").value;
   saveSettings(); $("dlgSettings").close();
   if(langChanged){S.pois.clear(); S.heard.clear(); resetFetchState()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
   if(meCircle) meCircle.setRadius(S.radius);
-  updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/"),osm_no_text:S.osmNoText?1:0});
+  updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/"),osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""});
 };
 // Registro
 $("btnLog").onclick=()=>{$("logSummary").textContent=logSummary(); $("tester").value=S.tester; $("dlgLog").showModal()};
@@ -584,7 +625,8 @@ $("btnExportJson").onclick=()=>download(`camadas-${new Date().toISOString().slic
 $("btnClearLog").onclick=()=>{ if($("btnClearLog").dataset.armed){S.log=[];store.set("log",[]);$("logSummary").textContent=logSummary();$("btnClearLog").textContent="Apagar registro";delete $("btnClearLog").dataset.armed}
   else {$("btnClearLog").dataset.armed="1";$("btnClearLog").textContent="Toque de novo para apagar"} };
 
-if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{};
+// As vozes chegam depois do carregamento (Chrome/Safari); atualiza a lista se Ajustes estiver aberto.
+if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{ if($("dlgSettings").open) fillVoices($("lang").value) };
 updateChips();
 </script>
 </body>
