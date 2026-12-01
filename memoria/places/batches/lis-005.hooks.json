@@ -1,0 +1,381 @@
+{
+ "batch": "lis-005",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q15296483": {
+   "skip": "institution: DGS secret police successor to PIDE, not a walkable place story"
+  },
+  "Q10316373": {
+   "title": {
+    "en": "Largo do Carmo",
+    "pt": "Largo do Carmo",
+    "es": "Largo do Carmo"
+   },
+   "en": {
+    "hook": "Under the jacarandas, Marcello Caetano took refuge in the Carmo barracks on 25 April 1974. What marks that surrender on the ground?",
+    "more": "An inscription dedicated to Salgueiro Maia. The square also holds the Carmo ruins, the 1771 Chafariz do Carmo and the upper gate of the Santa Justa Lift."
+   },
+   "pt": {
+    "hook": "Sob os jacarandás, Marcello Caetano refugiou-se no Quartel do Carmo a 25 de abril de 1974. O que marca essa rendição no chão?",
+    "more": "Uma inscrição dedicada a Salgueiro Maia. O largo também tem as ruínas do Carmo, o Chafariz do Carmo de 1771 e o portão alto do Elevador de Santa Justa."
+   },
+   "es": {
+    "hook": "Bajo las jacarandas, Marcello Caetano se refugió en el cuartel do Carmo el 25 de abril de 1974. ¿Qué marca esa rendición en el suelo?",
+    "more": "Una inscripción dedicada a Salgueiro Maia. La plaza también tiene las ruinas do Carmo, el Chafariz do Carmo de 1771 y la puerta alta del Elevador de Santa Justa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Largo_do_Carmo_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1549270": {
+   "title": {
+    "en": "Rossio",
+    "pt": "Praça D. Pedro IV",
+    "es": "Plaza Pedro IV"
+   },
+   "en": {
+    "hook": "Lisboans still call this Pombaline square Rossio, a nerve centre since the Middle Ages. Who stands on the column in the middle?",
+    "more": "Pedro IV, also first emperor of Brazil as Pedro I. After 1755 Carlos Mardel reshaped the space into a rectangle about 166 by 52 metres."
+   },
+   "pt": {
+    "hook": "Os lisboetas ainda chamam esta praça pombalina de Rossio, centro nervoso desde a Idade Média. Quem está no topo da coluna no meio?",
+    "more": "D. Pedro IV, também primeiro imperador do Brasil como Pedro I. Depois de 1755 Carlos Mardel redesenhou o espaço num retângulo de cerca de 166 por 52 metros."
+   },
+   "es": {
+    "hook": "Los lisboetas aún llaman Rossio a esta plaza pombalina, centro neurálgico desde la Edad Media. ¿Quién está en lo alto de la columna del centro?",
+    "more": "Pedro IV, también primer emperador de Brasil como Pedro I. Tras 1755 Carlos Mardel rediseñó el espacio en un rectángulo de unos 166 por 52 metros."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pra%C3%A7a_D._Pedro_IV",
+    "https://en.wikipedia.org/wiki/Rossio",
+    "https://es.wikipedia.org/wiki/Plaza_Pedro_IV"
+   ],
+   "confidence": "high"
+  },
+  "Q5150196": {
+   "title": {
+    "en": "Column of Pedro IV",
+    "pt": "Estátua de D. Pedro IV",
+    "es": "Columna de Pedro IV"
+   },
+   "en": {
+    "hook": "This Rossio monument opened on 29 April 1870, on the charter's anniversary. What does the bronze king hold in his right hand?",
+    "more": "The Constitutional Charter of 1826. He stands about 23 metres up a Corinthian column, in general's uniform and royal cloak, crowned with laurels."
+   },
+   "pt": {
+    "hook": "Este monumento do Rossio foi inaugurado a 29 de abril de 1870, no aniversário da Carta. O que o rei de bronze segura na mão direita?",
+    "more": "A Carta Constitucional de 1826. Fica a cerca de 23 metros sobre uma coluna coríntia, em uniforme de general e manto real, com a cabeça coroada de louros."
+   },
+   "es": {
+    "hook": "Este monumento del Rossio se inauguró el 29 de abril de 1870, en el aniversario de la Carta. ¿Qué sostiene el rey de bronce en la mano derecha?",
+    "more": "La Carta Constitucional de 1826. Está a unos 23 metros sobre una columna corintia, con uniforme de general y manto real, coronado de laureles."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Est%C3%A1tua_de_D._Pedro_IV",
+    "https://en.wikipedia.org/wiki/Column_of_Pedro_IV"
+   ],
+   "confidence": "high"
+  },
+  "Q1601019": {
+   "title": {
+    "en": "Church of Santa Engrácia",
+    "pt": "Igreja de Santa Engrácia",
+    "es": "Iglesia de Santa Engrácia"
+   },
+   "en": {
+    "hook": "Work on this baroque church dragged so long that Portuguese still say obras de Santa Engrácia for endless jobs. When did the pantheon finally open?",
+    "more": "On 1 December 1966, after becoming National Pantheon by law in 1916. João Antunes designed the rebuild begun in 1682; the giant dome is modern."
+   },
+   "pt": {
+    "hook": "As obras desta igreja barroca demoraram tanto que ainda se diz obras de Santa Engrácia para coisa que não acaba. Quando o panteão enfim abriu?",
+    "more": "A 1 de dezembro de 1966, depois de virar Panteão Nacional por lei em 1916. João Antunes projetou a reedificação começada em 1682; o zimbório gigante é moderno."
+   },
+   "es": {
+    "hook": "Las obras de esta iglesia barroca tardaron tanto que aún se dice obras de Santa Engrácia para algo que no acaba. ¿Cuándo abrió por fin el panteón?",
+    "more": "El 1 de diciembre de 1966, tras pasar a Panteón Nacional por ley en 1916. João Antunes diseñó la reedificación empezada en 1682; la cúpula gigante es moderna."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_Santa_Engr%C3%A1cia",
+    "https://en.wikipedia.org/wiki/Church_of_Santa_Engr%C3%A1cia",
+    "https://es.wikipedia.org/wiki/Pante%C3%B3n_Nacional_de_Portugal"
+   ],
+   "confidence": "high"
+  },
+  "Q2547006": {
+   "title": {
+    "en": "Café A Brasileira",
+    "pt": "Café A Brasileira",
+    "es": "Café A Brasileira"
+   },
+   "en": {
+    "hook": "Adriano Telles opened this Chiado café on 19 November 1905 to sell Brazilian coffee. Where does Lisbon's word bica for espresso come from?",
+    "more": "From the machine taps here — bicas — that served coffee straight instead of via a pot. Pessoa and other writers later made the terrace famous; his statue sits outside."
+   },
+   "pt": {
+    "hook": "Adriano Telles abriu este café do Chiado a 19 de novembro de 1905 para vender café do Brasil. De onde vem a palavra lisboeta bica para espresso?",
+    "more": "Das torneiras da máquina aqui — as bicas — que serviam o café direto, sem passar pela cafeteira. Pessoa e outros escritores depois tornaram a esplanada famosa; a estátua dele fica do lado de fora."
+   },
+   "es": {
+    "hook": "Adriano Telles abrió este café del Chiado el 19 de noviembre de 1905 para vender café de Brasil. ¿De dónde viene la palabra lisboeta bica para el espresso?",
+    "more": "De los grifos de la máquina aquí — las bicas — que servían el café directo, sin pasar por la cafetera. Pessoa y otros escritores luego hicieron famosa la terraza; su estatua está fuera."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira",
+    "https://es.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira"
+   ],
+   "confidence": "high",
+   "validity": "living café: verify it still operates on Rua Garrett before narrating as open"
+  },
+  "Q133501412": {
+   "title": {
+    "en": "Statue of Fernando Pessoa",
+    "pt": "Estátua de Fernando Pessoa",
+    "es": "Estatua de Fernando Pessoa"
+   },
+   "en": {
+    "hook": "A bronze Pessoa sits at a café table outside A Brasileira. Who sculpted him, and when was he unveiled?",
+    "more": "Lagoa Henriques, on 13 June 1988, Pessoa's centenary, by President Mário Soares. An empty chair faces the poet across the table."
+   },
+   "pt": {
+    "hook": "Um Pessoa de bronze senta-se à mesa de café em frente à Brasileira. Quem o esculpiu, e quando foi inaugurado?",
+    "more": "Lagoa Henriques, a 13 de junho de 1988, no centenário de Pessoa, pelo presidente Mário Soares. Uma cadeira vazia fica do outro lado da mesa."
+   },
+   "es": {
+    "hook": "Un Pessoa de bronce se sienta a la mesa de café frente a A Brasileira. ¿Quién lo esculpió, y cuándo se inauguró?",
+    "more": "Lagoa Henriques, el 13 de junio de 1988, en el centenario de Pessoa, por el presidente Mário Soares. Una silla vacía queda al otro lado de la mesa."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Fernando_Pessoa"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q601430": {
+   "title": {
+    "en": "Chiado",
+    "pt": "Chiado",
+    "es": "Chiado"
+   },
+   "en": {
+    "hook": "This cultural shopping quarter burned on 25 August 1988. Which architect led the rebuild that restored its value?",
+    "more": "Álvaro Siza Vieira. The name, known since about 1567, is widely tied to the Évora poet António Ribeiro, nicknamed chiado, who lived here."
+   },
+   "pt": {
+    "hook": "Este bairro cultural e comercial ardeu a 25 de agosto de 1988. Que arquiteto liderou a reconstrução que lhe devolveu o valor?",
+    "more": "Álvaro Siza Vieira. O nome, conhecido desde cerca de 1567, liga-se em geral ao poeta eborense António Ribeiro, cognome chiado, que aqui viveu."
+   },
+   "es": {
+    "hook": "Este barrio cultural y comercial ardió el 25 de agosto de 1988. ¿Qué arquitecto lideró la reconstrucción que le devolvió el valor?",
+    "more": "Álvaro Siza Vieira. El nombre, conocido desde hacia 1567, se liga a menudo al poeta de Évora António Ribeiro, apodado chiado, que vivió aquí."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chiado",
+    "https://ca.wikipedia.org/wiki/Chiado"
+   ],
+   "confidence": "high"
+  },
+  "Q130283945": {
+   "title": {
+    "en": "Statue of António Ribeiro Chiado",
+    "pt": "Estátua de António Ribeiro Chiado",
+    "es": "Estatua de António Ribeiro Chiado"
+   },
+   "en": {
+    "hook": "A bronze 16th-century poet sits talking on a limestone pedestal in Chiado Square. Who made the monument unveiled in 1925?",
+    "more": "António Augusto da Costa Motta, on 18 December 1925. António Ribeiro, nicknamed Chiado, gave the neighbourhood its lasting name."
+   },
+   "pt": {
+    "hook": "Um poeta do século XVI em bronze conversa sobre um pedestal de calcário no Largo do Chiado. Quem fez o monumento inaugurado em 1925?",
+    "more": "António Augusto da Costa Motta, a 18 de dezembro de 1925. António Ribeiro, cognome Chiado, deu ao bairro o nome que ficou."
+   },
+   "es": {
+    "hook": "Un poeta del siglo XVI en bronce conversa sobre un pedestal de caliza en el Largo do Chiado. ¿Quién hizo el monumento inaugurado en 1925?",
+    "more": "António Augusto da Costa Motta, el 18 de diciembre de 1925. António Ribeiro, apodado Chiado, dio al barrio el nombre que perduró."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Ant%C3%B3nio_Ribeiro_Chiado"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q10328802": {
+   "title": {
+    "en": "Mercado de Santa Clara",
+    "pt": "Mercado de Santa Clara",
+    "es": "Mercado de Santa Clara"
+   },
+   "en": {
+    "hook": "This iron-and-glass market on Campo de Santa Clara was among Portugal's first of its kind. When did it open?",
+    "more": "On 7 October 1877, to a design by Emiliano Augusto de Bettencourt approved in 1876. Built for fresh food on a sloping 1,250 m² plan to drain water."
+   },
+   "pt": {
+    "hook": "Este mercado de ferro e vidro no Campo de Santa Clara foi dos primeiros do género em Portugal. Quando abriu?",
+    "more": "A 7 de outubro de 1877, com projeto de Emiliano Augusto de Bettencourt aprovado em 1876. Feito para comida fresca num plano inclinado de 1.250 m² para escoar água."
+   },
+   "es": {
+    "hook": "Este mercado de hierro y vidrio en el Campo de Santa Clara fue de los primeros de su tipo en Portugal. ¿Cuándo abrió?",
+    "more": "El 7 de octubre de 1877, con proyecto de Emiliano Augusto de Bettencourt aprobado en 1876. Hecho para comida fresca en un plano inclinado de 1.250 m² para drenar agua."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Mercado_de_Santa_Clara"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living market building: verify current market use and hours before narrating as open"
+  },
+  "Q922693": {
+   "skip": "institution: European Maritime Safety Agency headquarters, not a walkable place story"
+  },
+  "Q141549595": {
+   "title": {
+    "en": "National Pantheon",
+    "pt": "Panteão Nacional",
+    "es": "Panteón Nacional"
+   },
+   "en": {
+    "hook": "Since 1 December 1966 Portugal's National Pantheon occupies Santa Engrácia. Where did it stand from 1836 until then?",
+    "more": "In the Jerónimos Monastery. A decree of 1836 created the pantheon to honour citizens who served the country in office, arms, culture or the defence of freedom."
+   },
+   "pt": {
+    "hook": "Desde 1 de dezembro de 1966 o Panteão Nacional de Portugal ocupa Santa Engrácia. Onde esteve de 1836 até então?",
+    "more": "No Mosteiro dos Jerónimos. Um decreto de 1836 criou o panteão para honrar cidadãos que serviram o país no cargo, nas armas, na cultura ou na defesa da liberdade."
+   },
+   "es": {
+    "hook": "Desde el 1 de diciembre de 1966 el Panteón Nacional de Portugal ocupa Santa Engrácia. ¿Dónde estuvo de 1836 hasta entonces?",
+    "more": "En el Monasterio de los Jerónimos. Un decreto de 1836 creó el panteón para honrar a ciudadanos que sirvieron al país en el cargo, las armas, la cultura o la defensa de la libertad."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pante%C3%A3o_Nacional"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "monument-museum: verify opening hours; same building as Santa Engrácia"
+  },
+  "Q1280906": {
+   "skip": "institution: National Republican Guard as a force; Carmo barracks already covered at Largo do Carmo"
+  },
+  "Q10064": {
+   "title": {
+    "en": "Largo do Chiado",
+    "pt": "Largo do Chiado",
+    "es": "Largo do Chiado"
+   },
+   "en": {
+    "hook": "This square prolongs Rua Garrett between Santa Maria Maior and Misericórdia. What stood at its west end until the early 18th century?",
+    "more": "The towers of the Santa Catarina gates in the Fernandine wall, built 1373–1375. Their site is now the churches of Loreto and Encarnação."
+   },
+   "pt": {
+    "hook": "Este largo prolonga a Rua Garrett entre Santa Maria Maior e Misericórdia. O que havia no extremo poente até o início do século XVIII?",
+    "more": "As torres das Portas de Santa Catarina da muralha fernandina, de 1373–1375. No lugar ficam hoje as igrejas do Loreto e da Encarnação."
+   },
+   "es": {
+    "hook": "Este largo prolonga la Rua Garrett entre Santa Maria Maior y Misericórdia. ¿Qué hubo en el extremo oeste hasta inicios del siglo XVIII?",
+    "more": "Las torres de las puertas de Santa Catarina de la muralla fernandina, de 1373–1375. Su sitio lo ocupan hoy las iglesias del Loreto y de la Encarnação."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Largo_do_Chiado"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q10358202": {
+   "skip": "institution: youth association Rede Ex Aequo, not a walkable place story"
+  },
+  "Q116125": {
+   "title": {
+    "en": "D. Maria II National Theatre",
+    "pt": "Teatro Nacional D. Maria II",
+    "es": "Teatro Nacional Doña María II"
+   },
+   "en": {
+    "hook": "This neoclassical theatre rose on Rossio between 1842 and 1846 where the Estaus Palace had burned in 1836. Who designed it?",
+    "more": "Italian architect Fortunato Lodi, after Almeida Garrett pushed for a modern house dedicated to Queen Maria II. It has been a National Monument since 2003."
+   },
+   "pt": {
+    "hook": "Este teatro neoclássico ergueu-se no Rossio entre 1842 e 1846 onde o Paço dos Estaus ardera em 1836. Quem o projetou?",
+    "more": "O arquiteto italiano Fortunato Lodi, depois de Almeida Garrett pugnar por uma casa moderna dedicada a D. Maria II. É Monumento Nacional desde 2003."
+   },
+   "es": {
+    "hook": "Este teatro neoclásico se alzó en el Rossio entre 1842 y 1846 donde el Paço dos Estaus había ardido en 1836. ¿Quién lo diseñó?",
+    "more": "El arquitecto italiano Fortunato Lodi, tras empujar Almeida Garrett por una casa moderna dedicada a María II. Es Monumento Nacional desde 2003."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/D._Maria_II_National_Theatre",
+    "https://es.wikipedia.org/wiki/Teatro_Nacional_Do%C3%B1a_Mar%C3%ADa_II"
+   ],
+   "confidence": "high",
+   "validity": "working national theatre: verify programme before promising a performance"
+  },
+  "Q1342595": {
+   "skip": "disappeared building: Estaus Palace burned in 1836; D. Maria II theatre now on the site"
+  },
+  "Q6813351": {
+   "title": {
+    "en": "Senhora do Monte viewpoint",
+    "pt": "Miradouro da Senhora do Monte",
+    "es": "Mirador de la Senhora do Monte"
+   },
+   "en": {
+    "hook": "From Lisbon's highest Graça hill you see the castle, Baixa and the Tagus. What hermitage stands beside the viewpoint?",
+    "more": "Nossa Senhora do Monte, founded in 1147 and tied to Saint Gens. Tradition says Afonso Henriques camped on this Monte de São Gens for the siege of Lisbon."
+   },
+   "pt": {
+    "hook": "Do ponto mais alto da Graça vê-se o castelo, a Baixa e o Tejo. Que ermida fica ao lado do miradouro?",
+    "more": "Nossa Senhora do Monte, fundada em 1147 e ligada a São Gens. Diz a tradição que D. Afonso Henriques acampou neste Monte de São Gens para o cerco de Lisboa."
+   },
+   "es": {
+    "hook": "Desde el punto más alto de Graça se ven el castillo, la Baixa y el Tajo. ¿Qué ermita queda junto al mirador?",
+    "more": "Nossa Senhora do Monte, fundada en 1147 y ligada a San Gens. La tradición dice que Afonso Henriques acampó en este Monte de São Gens para el asedio de Lisboa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Miradouro_da_Senhora_do_Monte"
+   ],
+   "confidence": "medium (single Portuguese source; camp told as tradition)"
+  },
+  "Q9870835": {
+   "title": {
+    "en": "Convent of the Incarnation",
+    "pt": "Convento da Encarnação",
+    "es": "Convento de la Encarnación"
+   },
+   "en": {
+    "hook": "This Arroios convent of 1630 belonged to the Commandery of St Benedict of Avis. When was it damaged by fire?",
+    "more": "In 1734. Built on land of Aleixo de Meneses under Philip II of Portugal, it has been a property of public interest since 1996."
+   },
+   "pt": {
+    "hook": "Este convento de Arroios de 1630 pertenceu à comenda de São Bento de Avis. Quando um incêndio o danificou?",
+    "more": "Em 1734. Erguido em terras de Aleixo de Meneses sob Filipe II de Portugal, é Imóvel de Interesse Público desde 1996."
+   },
+   "es": {
+    "hook": "Este convento de Arroios de 1630 perteneció a la encomienda de San Benito de Avis. ¿Cuándo lo dañó un incendio?",
+    "more": "En 1734. Alzado en tierras de Aleixo de Meneses bajo Felipe II de Portugal, es Inmueble de Interés Público desde 1996."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Convent_of_the_Incarnation_%28Lisbon%29"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q10378853": {
+   "title": {
+    "en": "Teatro Gymnasio",
+    "pt": "Teatro Gymnasio",
+    "es": "Teatro Gymnasio"
+   },
+   "en": {
+    "hook": "Only the neoclassical façade remains of this Chiado theatre that opened in 1845. What ended the house in 1921?",
+    "more": "A fire that destroyed it completely and killed one person. It had staged early Portuguese revista; the front is now Espaço Chiado and a property of public interest since 1983."
+   },
+   "pt": {
+    "hook": "Só resta a fachada neoclássica deste teatro do Chiado que abriu em 1845. O que acabou com a casa em 1921?",
+    "more": "Um incêndio que a destruiu por completo e matou uma pessoa. Ali estrearam as primeiras revistas à portuguesa; a frontaria é hoje o Espaço Chiado e Imóvel de Interesse Público desde 1983."
+   },
+   "es": {
+    "hook": "Solo queda la fachada neoclásica de este teatro del Chiado que abrió en 1845. ¿Qué acabó con la casa en 1921?",
+    "more": "Un incendio que la destruyó por completo y mató a una persona. Allí se estrenaron las primeras revistas a la portuguesa; la frontis es hoy el Espaço Chiado e Inmueble de Interés Público desde 1983."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Teatro_Gymnasio"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  }
+ }
+}

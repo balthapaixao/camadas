@@ -1,0 +1,367 @@
+{
+ "batch": "lis-004",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q473021": {
+   "skip": "thin source: metro station with only architect and painter names"
+  },
+  "Q2745620": {
+   "title": {
+    "en": "Chiado Museum",
+    "pt": "Museu do Chiado",
+    "es": "Museo del Chiado"
+   },
+   "en": {
+    "hook": "Lisbon's contemporary art museum opened in 1911 and closed after the Chiado fire of 1988. When did it reopen?",
+    "more": "On 12 July 1994, after a French-backed remodel by Jean-Michel Wilmotte. Its main collection of paintings runs from 1850 to 1950, from Romanticism to Modernism."
+   },
+   "pt": {
+    "hook": "O museu de arte contemporânea de Lisboa abriu em 1911 e fechou após o incêndio do Chiado de 1988. Quando reabriu?",
+    "more": "A 12 de julho de 1994, após remodelação com apoio francês de Jean-Michel Wilmotte. A coleção principal de pintura vai de 1850 a 1950, do Romantismo ao Modernismo."
+   },
+   "es": {
+    "hook": "El museo de arte contemporáneo de Lisboa abrió en 1911 y cerró tras el incendio del Chiado de 1988. ¿Cuándo reabrió?",
+    "more": "El 12 de julio de 1994, tras una remodelación con apoyo francés de Jean-Michel Wilmotte. Su colección principal de pintura va de 1850 a 1950, del Romanticismo al Modernismo."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_del_Chiado",
+    "https://ca.wikipedia.org/wiki/Museu_de_Chiado"
+   ],
+   "confidence": "high",
+   "validity": "national museum: verify opening hours before narrating a visit"
+  },
+  "Q17117463": {
+   "title": {
+    "en": "Graça Convent",
+    "pt": "Convento da Graça",
+    "es": "Convento de Gracia"
+   },
+   "en": {
+    "hook": "One of Lisbon's oldest convents, founded in 1271 for Augustinian hermits. Whose remains were buried in a chapel here in 1566?",
+    "more": "Afonso de Albuquerque. The convent on Lisbon's highest hill faced a belvedere over the city and Tagus and was the order's Portuguese headquarters."
+   },
+   "pt": {
+    "hook": "Um dos conventos mais antigos de Lisboa, fundado em 1271 para eremitas agostinhos. De quem foram sepultados os restos numa capela aqui em 1566?",
+    "more": "Afonso de Albuquerque. No ponto mais alto da cidade, o convento olhava um miradouro sobre Lisboa e o Tejo e foi sede portuguesa da ordem."
+   },
+   "es": {
+    "hook": "Uno de los conventos más antiguos de Lisboa, fundado en 1271 para ermitaños agustinos. ¿De quién se enterraron los restos en una capilla aquí en 1566?",
+    "more": "Afonso de Albuquerque. En el punto más alto de la ciudad, el convento miraba un mirador sobre Lisboa y el Tajo y fue sede portuguesa de la orden."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gra%C3%A7a_Convent",
+    "https://es.wikipedia.org/wiki/Convento_de_Gracia_%28Lisboa%29"
+   ],
+   "confidence": "high"
+  },
+  "Q1709719": {
+   "title": {
+    "en": "Rua Garrett",
+    "pt": "Rua Garrett",
+    "es": "Rua Garrett"
+   },
+   "en": {
+    "hook": "This Chiado street was called Rua do Chiado until 1880. Which Romantic writer gave it its present name?",
+    "more": "Almeida Garrett. Along it stand Livraria Bertrand, founded in 1732, and Café A Brasileira, where 20th-century Portuguese culture gathered."
+   },
+   "pt": {
+    "hook": "Esta rua do Chiado chamou-se Rua do Chiado até 1880. Que escritor romântico lhe deu o nome atual?",
+    "more": "Almeida Garrett. Nela ficam a Livraria Bertrand, fundada em 1732, e o Café A Brasileira, onde se reuniu a cultura portuguesa do século XX."
+   },
+   "es": {
+    "hook": "Esta calle del Chiado se llamó Rua do Chiado hasta 1880. ¿Qué escritor romántico le dio su nombre actual?",
+    "more": "Almeida Garrett. En ella están la Livraria Bertrand, fundada en 1732, y el Café A Brasileira, donde se reunió la cultura portuguesa del siglo XX."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Rua_Garrett"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q662515": {
+   "skip": "disappeared building: All Saints Royal Hospital destroyed in 1755 and demolished in 1775; site under Praça da Figueira"
+  },
+  "Q1977280": {
+   "title": {
+    "en": "Church of São Domingos",
+    "pt": "Igreja de São Domingos",
+    "es": "Iglesia de Santo Domingo"
+   },
+   "en": {
+    "hook": "Dedicated in 1241, this was once Lisbon's largest church and the usual setting for royal weddings. A 1959 fire left scars still visible after the 1994 reopening.",
+    "more": "In 1506 the church and square saw the Lisbon massacre of New Christians. The 1755 earthquake almost destroyed it; only the chapel stood until a baroque restoration finished in 1807."
+   },
+   "pt": {
+    "hook": "Sagrada em 1241, foi um dia a maior igreja de Lisboa e o lugar habitual das bodas reais. Um incêndio em 1959 deixou marcas ainda visíveis após a reabertura de 1994.",
+    "more": "Em 1506 a igreja e o largo viram o massacre de cristãos-novos. O terremoto de 1755 quase a destruiu; só a capela ficou de pé até a restauração barroca concluída em 1807."
+   },
+   "es": {
+    "hook": "Consagrada en 1241, fue un día la mayor iglesia de Lisboa y el lugar habitual de las bodas reales. Un incendio en 1959 dejó marcas aún visibles tras la reapertura de 1994.",
+    "more": "En 1506 la iglesia y la plaza vieron la masacre de cristianos nuevos. El terremoto de 1755 casi la destruyó; solo quedó la capilla hasta la restauración barroca terminada en 1807."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Domingos_%28Lisbon%29",
+    "https://es.wikipedia.org/wiki/Iglesia_de_Santo_Domingo_%28Lisboa%29"
+   ],
+   "confidence": "high",
+   "care": "massacre of 1506, Inquisition and fire deaths: serious tone, no guessing question"
+  },
+  "Q1146936": {
+   "title": {
+    "en": "Teatro Nacional de São Carlos",
+    "pt": "Teatro Nacional de São Carlos",
+    "es": "Teatro Nacional de São Carlos"
+   },
+   "en": {
+    "hook": "Lisbon's opera house opened on 30 June 1793 to replace the Tejo theatre lost in 1755. How long did the build take?",
+    "more": "Only six months, to a design by José da Costa e Silva inspired by La Scala and Naples' San Carlo. It seats 844 and faces the square where Fernando Pessoa was born."
+   },
+   "pt": {
+    "hook": "A ópera de Lisboa abriu a 30 de junho de 1793 para substituir o Teatro do Tejo perdido em 1755. Em quanto tempo foi construída?",
+    "more": "Em apenas seis meses, com projeto de José da Costa e Silva inspirado na Scala e no San Carlo de Nápoles. Tem 844 lugares e fica no largo onde nasceu Fernando Pessoa."
+   },
+   "es": {
+    "hook": "La ópera de Lisboa abrió el 30 de junio de 1793 para sustituir el Teatro del Tajo perdido en 1755. ¿En cuánto tiempo se construyó?",
+    "more": "En solo seis meses, con proyecto de José da Costa e Silva inspirado en La Scala y el San Carlo de Nápoles. Tiene 844 asientos y mira a la plaza donde nació Fernando Pessoa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Teatro_Nacional_de_S%C3%A3o_Carlos",
+    "https://en.wikipedia.org/wiki/Teatro_Nacional_de_S%C3%A3o_Carlos",
+    "https://es.wikipedia.org/wiki/Teatro_Nacional_de_S%C3%A3o_Carlos"
+   ],
+   "confidence": "high",
+   "validity": "working opera house: verify performance calendar before promising a show"
+  },
+  "Q2171456": {
+   "title": {
+    "en": "Rua do Carmo",
+    "pt": "Rua do Carmo",
+    "es": "Rua do Carmo"
+   },
+   "en": {
+    "hook": "This short Baixa street runs from Rua Garrett to Rossio and takes its name from the Carmo convent. Who led the post-1988 Chiado recovery that revived it?",
+    "more": "Álvaro Siza Vieira. After the Chiado fire the street declined until about 1995, when the Grandes Armazéns do Chiado reopened under his plan."
+   },
+   "pt": {
+    "hook": "Esta rua curta da Baixa vai da Rua Garrett ao Rossio e deve o nome ao Convento do Carmo. Quem liderou a recuperação do Chiado depois de 1988 que a reanimou?",
+    "more": "Álvaro Siza Vieira. Depois do incêndio do Chiado a rua decaiu até cerca de 1995, quando reabriram os Grandes Armazéns do Chiado com o plano dele."
+   },
+   "es": {
+    "hook": "Esta calle corta de la Baixa va de la Rua Garrett al Rossio y debe su nombre al convento do Carmo. ¿Quién lideró la recuperación del Chiado tras 1988 que la reanimó?",
+    "more": "Álvaro Siza Vieira. Tras el incendio del Chiado la calle decayó hasta hacia 1995, cuando reabrieron los Grandes Armazéns do Chiado con su plan."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Rua_do_Carmo_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q1866547": {
+   "title": {
+    "en": "Livraria Bertrand",
+    "pt": "Livraria Bertrand",
+    "es": "Librería Bertrand"
+   },
+   "en": {
+    "hook": "Guinness listed this Chiado bookshop in 2011 as the world's oldest still trading. When did Pedro Faure open it?",
+    "more": "In 1732, on Rua Direita do Loreto. French booksellers shaped Lisbon's book trade; Pierre Bertrand later joined Faure's shop that kept the Bertrand name."
+   },
+   "pt": {
+    "hook": "O Guinness registrou esta livraria do Chiado em 2011 como a mais antiga do mundo ainda em atividade. Quando Pedro Faure a abriu?",
+    "more": "Em 1732, na Rua Direita do Loreto. Livreiro franceses marcaram o comércio de livros em Lisboa; Pierre Bertrand depois associou-se à loja de Faure, que ficou Bertrand."
+   },
+   "es": {
+    "hook": "El Guinness registró esta librería del Chiado en 2011 como la más antigua del mundo aún en actividad. ¿Cuándo la abrió Pedro Faure?",
+    "more": "En 1732, en la Rua Direita do Loreto. Libreros franceses marcaron el comercio de libros en Lisboa; Pierre Bertrand luego se asoció a la tienda de Faure, que quedó Bertrand."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Livraria_Bertrand"
+   ],
+   "confidence": "high (Guinness claim as stated by the source)",
+   "validity": "living bookstore chain: verify the Chiado shop still trades at this address"
+  },
+  "Q109590063": {
+   "title": {
+    "en": "São José Hospital",
+    "pt": "Hospital de São José",
+    "es": "Hospital de São José"
+   },
+   "en": {
+    "hook": "Lisbon's main public hospital moved here in 1775 after All Saints fell in 1755. What Jesuit college had filled this building since 1593?",
+    "more": "The College of Saint Anthony the Great, built from 1579 under Cardinal Henry. The crown seized it when the Jesuits were expelled in 1759."
+   },
+   "pt": {
+    "hook": "O principal hospital público de Lisboa veio para cá em 1775 depois de Todos-os-Santos cair em 1755. Que colégio jesuíta ocupava este edifício desde 1593?",
+    "more": "O Colégio de Santo Antão, construído a partir de 1579 sob D. Henrique. A coroa o apreendeu quando os jesuítas foram expulsos em 1759."
+   },
+   "es": {
+    "hook": "El principal hospital público de Lisboa vino aquí en 1775 tras caer Todos-os-Santos en 1755. ¿Qué colegio jesuita ocupaba este edificio desde 1593?",
+    "more": "El Colegio de Santo Antão, construido desde 1579 bajo el cardenal Enrique. La corona lo confiscó cuando expulsaron a los jesuitas en 1759."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_Hospital"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "working hospital: do not narrate as a tourist visit"
+  },
+  "Q25421369": {
+   "title": {
+    "en": "Basilica of Our Lady of the Martyrs",
+    "pt": "Basílica de Nossa Senhora dos Mártires",
+    "es": "Basílica de Nuestra Señora de los Mártires"
+   },
+   "en": {
+    "hook": "Tradition says the first baptism after the 1147 reconquest happened in a chapel for English crusaders' Virgin here. Who designed the present church of 1784?",
+    "more": "Reinaldo Manuel dos Santos, in late baroque and neoclassical forms after the 1755 earthquake erased the earlier baroque hermitage."
+   },
+   "pt": {
+    "hook": "Diz a tradição que o primeiro batismo após a reconquista de 1147 foi numa capela da Virgem trazida por cruzados ingleses aqui. Quem projetou a igreja atual de 1784?",
+    "more": "Reinaldo Manuel dos Santos, em formas barrocas tardias e neoclássicas, depois de o terremoto de 1755 apagar a ermida barroca anterior."
+   },
+   "es": {
+    "hook": "La tradición dice que el primer bautismo tras la reconquista de 1147 fue en una capilla de la Virgen traída por cruzados ingleses aquí. ¿Quién diseñó la iglesia actual de 1784?",
+    "more": "Reinaldo Manuel dos Santos, en formas barrocas tardías y neoclásicas, tras borrar el terremoto de 1755 la ermita barroca anterior."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Martyrs%2C_Lisbon",
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_los_M%C3%A1rtires"
+   ],
+   "confidence": "medium (baptism and crusader chapel told as tradition)"
+  },
+  "Q168001": {
+   "title": {
+    "en": "Santa Justa Lift",
+    "pt": "Elevador de Santa Justa",
+    "es": "Elevador de Santa Justa"
+   },
+   "en": {
+    "hook": "This neo-Gothic iron tower links Baixa to Largo do Carmo. Who engineered it, and when did it open?",
+    "more": "Raoul Mesnier du Ponsard; works began in 1900 and the lift opened in 1902. It is Lisbon's only remaining vertical street elevator."
+   },
+   "pt": {
+    "hook": "Esta torre de ferro neogótica liga a Baixa ao Largo do Carmo. Quem a engenhou, e quando abriu?",
+    "more": "Raoul Mesnier du Ponsard; as obras começaram em 1900 e o elevador abriu em 1902. É o único elevador vertical de rua que resta em Lisboa."
+   },
+   "es": {
+    "hook": "Esta torre de hierro neogótica une la Baixa al Largo do Carmo. ¿Quién la ingenió, y cuándo abrió?",
+    "more": "Raoul Mesnier du Ponsard; las obras empezaron en 1900 y el ascensor abrió en 1902. Es el único ascensor vertical de calle que queda en Lisboa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Elevador_de_Santa_Justa",
+    "https://en.wikipedia.org/wiki/Santa_Justa_Lift",
+    "https://es.wikipedia.org/wiki/Elevador_de_Santa_Justa"
+   ],
+   "confidence": "high",
+   "validity": "working public lift: verify it is running before promising a ride"
+  },
+  "Q17389997": {
+   "title": {
+    "en": "Campo de Santa Clara",
+    "pt": "Campo de Santa Clara",
+    "es": "Campo de Santa Clara"
+   },
+   "en": {
+    "hook": "This eastern square takes its name from a Poor Clares monastery of 1294 lost in 1755. Which two great temples face it?",
+    "more": "São Vicente de Fora and the National Pantheon in Santa Engrácia. The field also holds the Santa Clara market and several civilian and military palaces."
+   },
+   "pt": {
+    "hook": "Este largo a oriente deve o nome a um mosteiro de clarissas de 1294 perdido em 1755. Que dois grandes templos o ladeiam?",
+    "more": "São Vicente de Fora e o Panteão Nacional em Santa Engrácia. O campo também tem o Mercado de Santa Clara e vários palácios civis e militares."
+   },
+   "es": {
+    "hook": "Este largo al este debe su nombre a un monasterio de clarisas de 1294 perdido en 1755. ¿Qué dos grandes templos lo flanquean?",
+    "more": "São Vicente de Fora y el Panteón Nacional en Santa Engrácia. El campo también tiene el Mercado de Santa Clara y varios palacios civiles y militares."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Campo_de_Santa_Clara"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q432607": {
+   "skip": "thin source: former parish with area, population and a monument list"
+  },
+  "Q1560877": {
+   "skip": "thin source: metro station with little beyond architect, painter and bus links"
+  },
+  "Q1305091": {
+   "title": {
+    "en": "Praça da Figueira",
+    "pt": "Praça da Figueira",
+    "es": "Praça da Figueira"
+   },
+   "en": {
+    "hook": "Before 1755 All Saints Hospital filled this square; Pombal then made it the city's main market. When did the covered market of 1885 come down?",
+    "more": "In the 1950s. A bronze equestrian statue of João I by Leopoldo de Almeida was raised here in 1971."
+   },
+   "pt": {
+    "hook": "Antes de 1755 o Hospital de Todos-os-Santos ocupava esta praça; Pombal a tornou o mercado principal. Quando caiu o mercado coberto de 1885?",
+    "more": "Nos anos 1950. Uma estátua equestre de bronze de D. João I, de Leopoldo de Almeida, foi erguida aqui em 1971."
+   },
+   "es": {
+    "hook": "Antes de 1755 el Hospital de Todos-os-Santos llenaba esta plaza; Pombal la hizo el mercado principal. ¿Cuándo se derribó el mercado cubierto de 1885?",
+    "more": "En los años 1950. Una estatua ecuestre de bronce de João I, de Leopoldo de Almeida, se alzó aquí en 1971."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pra%C3%A7a_da_Figueira",
+    "https://en.wikipedia.org/wiki/Pra%C3%A7a_da_Figueira",
+    "https://es.wikipedia.org/wiki/Pra%C3%A7a_da_Figueira"
+   ],
+   "confidence": "high"
+  },
+  "Q1470414": {
+   "title": {
+    "en": "Carmo Convent",
+    "pt": "Convento do Carmo",
+    "es": "Convento do Carmo"
+   },
+   "en": {
+    "hook": "Nuno Álvares Pereira founded this Carmelite convent in 1389. Why do its Gothic church walls still stand open to the sky?",
+    "more": "The 1755 earthquake ruined them and they were never fully rebuilt, so they remain a visible witness of the disaster. The ruins now house the Carmo Archaeological Museum."
+   },
+   "pt": {
+    "hook": "D. Nuno Álvares Pereira fundou este convento carmelita em 1389. Por que as paredes góticas da igreja ainda ficam abertas ao céu?",
+    "more": "O terremoto de 1755 as arruinou e nunca foram plenamente reconstruídas, e assim restam testemunho visível da catástrofe. Nas ruínas funciona o Museu Arqueológico do Carmo."
+   },
+   "es": {
+    "hook": "Nuno Álvares Pereira fundó este convento carmelita en 1389. ¿Por qué los muros góticos de la iglesia siguen abiertos al cielo?",
+    "more": "El terremoto de 1755 los arruinó y nunca se reconstruyeron del todo, y así siguen como testimonio visible del desastre. En las ruinas está el Museo Arqueológico do Carmo."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Convento_do_Carmo_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Carmo_Convent",
+    "https://es.wikipedia.org/wiki/Convento_do_Carmo_%28Lisboa%29"
+   ],
+   "confidence": "high"
+  },
+  "Q1146790": {
+   "title": {
+    "en": "Carmo Archaeological Museum",
+    "pt": "Museu Arqueológico do Carmo",
+    "es": "Museo Arqueológico do Carmo"
+   },
+   "en": {
+    "hook": "Founded in 1864 inside the Carmo ruins to save national heritage after the religious orders ended. Who created it?",
+    "more": "Joaquim Possidónio Narciso da Silva, first president of the Portuguese Archaeologists' Association. Its draws include pre-Columbian ceramics and two mummies on permanent display."
+   },
+   "pt": {
+    "hook": "Fundado em 1864 nas ruínas do Carmo para salvar património após o fim das ordens religiosas. Quem o criou?",
+    "more": "Joaquim Possidónio Narciso da Silva, primeiro presidente da Associação dos Arqueólogos Portugueses. Entre os atrativos há cerâmica pré-colombiana e duas múmias em exposição permanente."
+   },
+   "es": {
+    "hook": "Fundado en 1864 en las ruinas do Carmo para salvar patrimonio tras el fin de las órdenes religiosas. ¿Quién lo creó?",
+    "more": "Joaquim Possidónio Narciso da Silva, primer presidente de la Asociación de Arqueólogos Portugueses. Entre sus atractivos hay cerámica precolombina y dos momias en exposición permanente."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_do_Carmo"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "museum in the Carmo ruins: verify opening hours before narrating a visit"
+  },
+  "Q1817058": {
+   "skip": "thin source: former parish with only area, population and 2012 merger"
+  },
+  "Q958917": {
+   "skip": "institution: PIDE secret police as an agency, not a walkable building story"
+  }
+ }
+}
