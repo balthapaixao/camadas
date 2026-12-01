@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-003",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q119269311",
+   "titles": {
+    "ca": "Casa Manuel Camps"
+   },
+   "layer": 3,
+   "route_m": 28,
+   "lat": 41.38549,
+   "lon": 2.172
+  },
+  {
+   "id": "Q21903370",
+   "titles": {
+    "ca": "Edifici d'habitatges al carrer Freneria, 14 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 28,
+   "lat": 41.38383,
+   "lon": 2.17728
+  },
+  {
+   "id": "Q124623799",
+   "titles": {
+    "ca": "Capella de Santa Llúcia"
+   },
+   "layer": 2,
+   "route_m": 31,
+   "lat": 41.38386,
+   "lon": 2.17574
+  },
+  {
+   "id": "Q21684220",
+   "titles": {
+    "ca": "Carrer del Veguer"
+   },
+   "layer": 3,
+   "route_m": 31,
+   "lat": 41.3838,
+   "lon": 2.17774
+  },
+  {
+   "id": "Q3049748",
+   "titles": {
+    "ca": "El Born"
+   },
+   "layer": 2,
+   "route_m": 32,
+   "lat": 41.38556,
+   "lon": 2.18417
+  },
+  {
+   "id": "Q24343527",
+   "titles": {
+    "ca": "Guanteria Alonso"
+   },
+   "layer": 3,
+   "route_m": 32,
+   "lat": 41.38557,
+   "lon": 2.1718
+  },
+  {
+   "id": "Q47170771",
+   "titles": {
+    "ca": "Font de Santa Maria"
+   },
+   "layer": 3,
+   "route_m": 33,
+   "lat": 41.38344,
+   "lon": 2.18154
+  },
+  {
+   "id": "Q47170374",
+   "titles": {
+    "ca": "Casa Meca"
+   },
+   "layer": 3,
+   "route_m": 34,
+   "lat": 41.38476,
+   "lon": 2.18255
+  },
+  {
+   "id": "Q16726061",
+   "titles": {
+    "es": "Esculturas de la plaza de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 35,
+   "lat": 41.38699,
+   "lon": 2.17078
+  },
+  {
+   "id": "Q47170744",
+   "titles": {
+    "ca": "Antiga Casa dels Canonges de Santa Anna"
+   },
+   "layer": 3,
+   "route_m": 35,
+   "lat": 41.38559,
+   "lon": 2.17172
+  },
+  {
+   "id": "Q21568882",
+   "titles": {
+    "ca": "Carrer de la Corríbia"
+   },
+   "layer": 3,
+   "route_m": 36,
+   "lat": 41.38454,
+   "lon": 2.17573
+  },
+  {
+   "id": "Q24343162",
+   "titles": {
+    "ca": "Casa Gispert"
+   },
+   "layer": 3,
+   "route_m": 36,
+   "lat": 41.38432,
+   "lon": 2.18208
+  },
+  {
+   "id": "Q12254809",
+   "titles": {
+    "ca": "Palau Episcopal de Barcelona",
+    "es": "Palacio Episcopal de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 37,
+   "lat": 41.38404,
+   "lon": 2.1751
+  },
+  {
+   "id": "Q47170321",
+   "titles": {
+    "ca": "Casa Bassols-Pignatelli"
+   },
+   "layer": 2,
+   "route_m": 37,
+   "lat": 41.38437,
+   "lon": 2.17421
+  },
+  {
+   "id": "Q1630272",
+   "titles": {
+    "es": "Museo Frederic Marès",
+    "en": "Museu Frederic Marès"
+   },
+   "layer": 1,
+   "route_m": 40,
+   "lat": 41.3844,
+   "lon": 2.17667
+  },
+  {
+   "id": "Q115217984",
+   "titles": {
+    "ca": "Casa Besora"
+   },
+   "layer": 3,
+   "route_m": 40,
+   "lat": 41.3854,
+   "lon": 2.17354
+  },
+  {
+   "id": "Q137558644",
+   "titles": {
+    "ca": "Cases del carrer de les Caputxes, 1 i 3 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 40,
+   "lat": 41.38337,
+   "lon": 2.18164
+  },
+  {
+   "id": "Q5338038",
+   "titles": {
+    "ca": "Edifici de Sindicats",
+    "en": "Edifici de Sindicats"
+   },
+   "layer": 2,
+   "route_m": 42,
+   "lat": 41.38354,
+   "lon": 2.17955
+  },
+  {
+   "id": "Q47166145",
+   "titles": {
+    "ca": "Casa al carrer de Basea, 8-10 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 44,
+   "lat": 41.3834,
+   "lon": 2.18085
+  },
+  {
+   "id": "Q24023050",
+   "titles": {
+    "ca": "A Ramon Berenguer III",
+    "es": "A Ramón Berenguer III"
+   },
+   "layer": 2,
+   "route_m": 45,
+   "lat": 41.38448,
+   "lon": 2.17779
+  }
+ ]
+}

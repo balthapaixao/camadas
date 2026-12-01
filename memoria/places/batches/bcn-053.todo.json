@@ -1,0 +1,218 @@
+{
+ "batch": "bcn-053",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q131767250",
+   "titles": {
+    "ca": "Casa-fàbrica Solà-Grau"
+   },
+   "layer": 3,
+   "route_m": 517,
+   "lat": 41.3887,
+   "lon": 2.17932
+  },
+  {
+   "id": "Q4650839",
+   "titles": {
+    "es": "Editorial Actar"
+   },
+   "layer": 3,
+   "route_m": 517,
+   "lat": 41.38254,
+   "lon": 2.16758
+  },
+  {
+   "id": "Q115956401",
+   "titles": {
+    "ca": "Fonda de Sant Agustí"
+   },
+   "layer": 3,
+   "route_m": 519,
+   "lat": 41.38055,
+   "lon": 2.1715
+  },
+  {
+   "id": "Q219615",
+   "titles": {
+    "es": "Universidad de Barcelona",
+    "en": "University of Barcelona"
+   },
+   "layer": 0,
+   "route_m": 520,
+   "lat": 41.38667,
+   "lon": 2.16389
+  },
+  {
+   "id": "Q8772074",
+   "titles": {
+    "ca": "Edifici històric de la Universitat de Barcelona",
+    "es": "Edificio de la Universidad de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 520,
+   "lat": 41.3866,
+   "lon": 2.1639
+  },
+  {
+   "id": "Q683875",
+   "titles": {
+    "ca": "Hospital de la Santa Creu de Barcelona",
+    "es": "Hospital de la Santa Cruz",
+    "en": "Old Hospital de la Santa Creu, Barcelona"
+   },
+   "layer": 1,
+   "route_m": 521,
+   "lat": 41.3811,
+   "lon": 2.17
+  },
+  {
+   "id": "Q47166140",
+   "titles": {
+    "ca": "Edifici del Crèdit Mercantil"
+   },
+   "layer": 3,
+   "route_m": 521,
+   "lat": 41.37925,
+   "lon": 2.17901
+  },
+  {
+   "id": "Q119947932",
+   "titles": {
+    "ca": "Casa-fàbrica Jaume Aimar"
+   },
+   "layer": 3,
+   "route_m": 521,
+   "lat": 41.3889,
+   "lon": 2.17952
+  },
+  {
+   "id": "Q4931395",
+   "titles": {
+    "es": "Mesa del Parlamento de Cataluña",
+    "en": "Board of the Parliament of Catalonia"
+   },
+   "layer": 2,
+   "route_m": 522,
+   "lat": 41.38817,
+   "lon": 2.18894
+  },
+  {
+   "id": "Q23857286",
+   "titles": {
+    "ca": "Casa Malagrida"
+   },
+   "layer": 2,
+   "route_m": 522,
+   "lat": 41.3906,
+   "lon": 2.1661
+  },
+  {
+   "id": "Q24091736",
+   "titles": {
+    "ca": "Casa de Convalescència (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 522,
+   "lat": 41.38145,
+   "lon": 2.16924
+  },
+  {
+   "id": "Q1542370",
+   "titles": {
+    "ca": "Hotel Internacional"
+   },
+   "layer": 2,
+   "route_m": 522,
+   "lat": 41.37907,
+   "lon": 2.18093
+  },
+  {
+   "id": "Q18120931",
+   "titles": {
+    "ca": "Font de Diana",
+    "es": "Fuente de Diana",
+    "pt": "Fonte de Diana"
+   },
+   "layer": 2,
+   "route_m": 522,
+   "lat": 41.39162,
+   "lon": 2.1712
+  },
+  {
+   "id": "Q7142570",
+   "titles": {
+    "ca": "Passeig de Lluís Companys",
+    "es": "Paseo de Lluís Companys",
+    "en": "Passeig de Lluís Companys, Barcelona"
+   },
+   "layer": 1,
+   "route_m": 523,
+   "lat": 41.39,
+   "lon": 2.182
+  },
+  {
+   "id": "Q128800407",
+   "titles": {
+    "ca": "Casa-fàbrica Baladia"
+   },
+   "layer": 3,
+   "route_m": 523,
+   "lat": 41.3892,
+   "lon": 2.17995
+  },
+  {
+   "id": "Q24543",
+   "titles": {
+    "es": "Universidad Pompeu Fabra",
+    "en": "Pompeu Fabra University"
+   },
+   "layer": 0,
+   "route_m": 525,
+   "lat": 41.37917,
+   "lon": 2.17951
+  },
+  {
+   "id": "Q21568975",
+   "titles": {
+    "ca": "Grup Escolar Milà i Fontanals"
+   },
+   "layer": 2,
+   "route_m": 526,
+   "lat": 41.38183,
+   "lon": 2.16855
+  },
+  {
+   "id": "Q2594019",
+   "titles": {
+    "es": "Plaza de la Universidad (Barcelona)",
+    "en": "Plaça de la Universitat, Barcelona"
+   },
+   "layer": 1,
+   "route_m": 527,
+   "lat": 41.38564,
+   "lon": 2.16405
+  },
+  {
+   "id": "Q5046078",
+   "titles": {
+    "ca": "Carrer del Carme (Barcelona)",
+    "es": "Calle del Carmen (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 527,
+   "lat": 41.38156,
+   "lon": 2.16896
+  },
+  {
+   "id": "Q124623325",
+   "titles": {
+    "ca": "Casa-fàbrica Cantarell"
+   },
+   "layer": 3,
+   "route_m": 527,
+   "lat": 41.38909,
+   "lon": 2.17969
+  }
+ ]
+}

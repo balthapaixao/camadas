@@ -1,0 +1,207 @@
+{
+ "batch": "bcn-023",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q7429453",
+   "titles": {
+    "en": "Saüc"
+   },
+   "layer": 3,
+   "route_m": 219,
+   "lat": 41.38697,
+   "lon": 2.17427
+  },
+  {
+   "id": "Q140363433",
+   "titles": {
+    "ca": "Casa-fàbrica Sarriera"
+   },
+   "layer": 3,
+   "route_m": 219,
+   "lat": 41.38634,
+   "lon": 2.17583
+  },
+  {
+   "id": "Q47166642",
+   "titles": {
+    "ca": "Casa Bonaventura Roig"
+   },
+   "layer": 3,
+   "route_m": 220,
+   "lat": 41.38206,
+   "lon": 2.1757
+  },
+  {
+   "id": "Q24344774",
+   "titles": {
+    "ca": "Farmàcia Santa Caterina"
+   },
+   "layer": 3,
+   "route_m": 221,
+   "lat": 41.38589,
+   "lon": 2.17986
+  },
+  {
+   "id": "Q19256531",
+   "titles": {
+    "ca": "Edifici Hispano Olivetti"
+   },
+   "layer": 3,
+   "route_m": 222,
+   "lat": 41.38675,
+   "lon": 2.16746
+  },
+  {
+   "id": "Q47166651",
+   "titles": {
+    "ca": "Casa Josep Vilanova"
+   },
+   "layer": 3,
+   "route_m": 222,
+   "lat": 41.38318,
+   "lon": 2.17245
+  },
+  {
+   "id": "Q8347721",
+   "titles": {
+    "es": "Colegio de Periodistas de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 223,
+   "lat": 41.38807,
+   "lon": 2.16784
+  },
+  {
+   "id": "Q116923137",
+   "titles": {
+    "ca": "Casa Heribert Salas"
+   },
+   "layer": 3,
+   "route_m": 224,
+   "lat": 41.38683,
+   "lon": 2.17466
+  },
+  {
+   "id": "Q123701798",
+   "titles": {
+    "ca": "Casa Francesc Vilarassau"
+   },
+   "layer": 3,
+   "route_m": 224,
+   "lat": 41.38631,
+   "lon": 2.18125
+  },
+  {
+   "id": "Q17582138",
+   "titles": {
+    "ca": "Palau Bassols"
+   },
+   "layer": 3,
+   "route_m": 225,
+   "lat": 41.38609,
+   "lon": 2.17693
+  },
+  {
+   "id": "Q11926010",
+   "titles": {
+    "ca": "Homenatge als castellers"
+   },
+   "layer": 2,
+   "route_m": 226,
+   "lat": 41.38202,
+   "lon": 2.17697
+  },
+  {
+   "id": "Q20104302",
+   "titles": {
+    "ca": "Per sempre i un dia"
+   },
+   "layer": 3,
+   "route_m": 226,
+   "lat": 41.38603,
+   "lon": 2.17875
+  },
+  {
+   "id": "Q263293",
+   "titles": {
+    "en": "Gran Via de les Corts Catalanes"
+   },
+   "layer": 1,
+   "route_m": 227,
+   "lat": 41.38889,
+   "lon": 2.17111
+  },
+  {
+   "id": "Q21684208",
+   "titles": {
+    "ca": "Passatge del Crèdit"
+   },
+   "layer": 2,
+   "route_m": 228,
+   "lat": 41.38195,
+   "lon": 2.17633
+  },
+  {
+   "id": "Q47166685",
+   "titles": {
+    "ca": "Casa Rafael Galceran"
+   },
+   "layer": 3,
+   "route_m": 228,
+   "lat": 41.38463,
+   "lon": 2.16963
+  },
+  {
+   "id": "Q541163",
+   "titles": {
+    "ca": "Palau Moja",
+    "es": "Palacio Moja"
+   },
+   "layer": 1,
+   "route_m": 229,
+   "lat": 41.38331,
+   "lon": 2.17191
+  },
+  {
+   "id": "Q117405905",
+   "titles": {
+    "ca": "Casa Miquel Gusi"
+   },
+   "layer": 3,
+   "route_m": 229,
+   "lat": 41.38198,
+   "lon": 2.17566
+  },
+  {
+   "id": "Q5016807",
+   "titles": {
+    "en": "Caelis"
+   },
+   "layer": 2,
+   "route_m": 230,
+   "lat": 41.38706,
+   "lon": 2.17433
+  },
+  {
+   "id": "Q123149429",
+   "titles": {
+    "ca": "Cases Francesc Moragas"
+   },
+   "layer": 3,
+   "route_m": 230,
+   "lat": 41.38657,
+   "lon": 2.1755
+  },
+  {
+   "id": "Q47170763",
+   "titles": {
+    "ca": "La Granja (carrer Banys Nous, Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 231,
+   "lat": 41.38203,
+   "lon": 2.17532
+  }
+ ]
+}

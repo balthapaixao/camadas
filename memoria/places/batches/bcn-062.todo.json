@@ -1,0 +1,213 @@
+{
+ "batch": "bcn-062",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q81084279",
+   "titles": {
+    "ca": "Casa Bonaventura Barba"
+   },
+   "layer": 3,
+   "route_m": 632,
+   "lat": 41.38184,
+   "lon": 2.16655
+  },
+  {
+   "id": "Q112320456",
+   "titles": {
+    "ca": "Casa-fàbrica Rogent-Roig"
+   },
+   "layer": 2,
+   "route_m": 634,
+   "lat": 41.37958,
+   "lon": 2.171
+  },
+  {
+   "id": "Q15267038",
+   "titles": {
+    "ca": "Plaça del Duc de Medinaceli",
+    "es": "Plaza del Duque de Medinaceli",
+    "en": "Plaça del Duc de Medinaceli"
+   },
+   "layer": 2,
+   "route_m": 635,
+   "lat": 41.3782,
+   "lon": 2.17927
+  },
+  {
+   "id": "Q15728944",
+   "titles": {
+    "ca": "A Francesc Layret",
+    "es": "A Francesc Layret"
+   },
+   "layer": 2,
+   "route_m": 640,
+   "lat": 41.38392,
+   "lon": 2.16363
+  },
+  {
+   "id": "Q81100403",
+   "titles": {
+    "ca": "Casa Antonio López"
+   },
+   "layer": 3,
+   "route_m": 640,
+   "lat": 41.37821,
+   "lon": 2.17861
+  },
+  {
+   "id": "Q109806993",
+   "titles": {
+    "ca": "El Castell (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 641,
+   "lat": 41.39008,
+   "lon": 2.18845
+  },
+  {
+   "id": "Q3042289",
+   "titles": {
+    "ca": "Illa de la Discòrdia (Barcelona)",
+    "en": "Illa de la Discòrdia"
+   },
+   "layer": 1,
+   "route_m": 642,
+   "lat": 41.39143,
+   "lon": 2.16517
+  },
+  {
+   "id": "Q64587220",
+   "titles": {
+    "ca": "Casa Delfina Bonet",
+    "en": "Casa Bonet (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 642,
+   "lat": 41.39143,
+   "lon": 2.16517
+  },
+  {
+   "id": "Q131928045",
+   "titles": {
+    "ca": "Casa-fàbrica Portell-Marimon"
+   },
+   "layer": 3,
+   "route_m": 644,
+   "lat": 41.38006,
+   "lon": 2.16947
+  },
+  {
+   "id": "Q37513056",
+   "titles": {
+    "ca": "IMAX Port Vell"
+   },
+   "layer": 2,
+   "route_m": 645,
+   "lat": 41.37799,
+   "lon": 2.1833
+  },
+  {
+   "id": "Q47170323",
+   "titles": {
+    "ca": "Palau del Marquès d'Alfarràs (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 645,
+   "lat": 41.37819,
+   "lon": 2.17837
+  },
+  {
+   "id": "Q37490509",
+   "titles": {
+    "ca": "Cine Maremagnum"
+   },
+   "layer": 3,
+   "route_m": 645,
+   "lat": 41.37799,
+   "lon": 2.1833
+  },
+  {
+   "id": "Q114865200",
+   "titles": {
+    "ca": "Casa Rabassa i Villavecchia"
+   },
+   "layer": 3,
+   "route_m": 645,
+   "lat": 41.37855,
+   "lon": 2.17358
+  },
+  {
+   "id": "Q81100400",
+   "titles": {
+    "ca": "Casa Pere Villoch"
+   },
+   "layer": 3,
+   "route_m": 646,
+   "lat": 41.37814,
+   "lon": 2.1788
+  },
+  {
+   "id": "Q113142175",
+   "titles": {
+    "ca": "Casa-fàbrica Lebret"
+   },
+   "layer": 3,
+   "route_m": 647,
+   "lat": 41.37848,
+   "lon": 2.17376
+  },
+  {
+   "id": "Q23855569",
+   "titles": {
+    "ca": "Casa Dolors Calm"
+   },
+   "layer": 3,
+   "route_m": 649,
+   "lat": 41.3908,
+   "lon": 2.1642
+  },
+  {
+   "id": "Q81084275",
+   "titles": {
+    "ca": "Casa Tomàs Paxeras"
+   },
+   "layer": 3,
+   "route_m": 649,
+   "lat": 41.38013,
+   "lon": 2.16917
+  },
+  {
+   "id": "Q8842368",
+   "titles": {
+    "ca": "Estació de Wellington - UPF"
+   },
+   "layer": 3,
+   "route_m": 649,
+   "lat": 41.39017,
+   "lon": 2.18846
+  },
+  {
+   "id": "Q631075",
+   "titles": {
+    "ca": "Arc de Triomf de Barcelona",
+    "es": "Arco de Triunfo de Barcelona",
+    "en": "Arc de Triomf"
+   },
+   "layer": 0,
+   "route_m": 652,
+   "lat": 41.39083,
+   "lon": 2.18056
+  },
+  {
+   "id": "Q143912",
+   "titles": {
+    "es": "Arco de triunfo"
+   },
+   "layer": 0,
+   "route_m": 652,
+   "lat": 41.39083,
+   "lon": 2.18056
+  }
+ ]
+}

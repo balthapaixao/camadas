@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-024",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q18005317",
+   "titles": {
+    "ca": "Palau del Cinema (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 234,
+   "lat": 41.38733,
+   "lon": 2.17397
+  },
+  {
+   "id": "Q47170760",
+   "titles": {
+    "ca": "Bar del Pi"
+   },
+   "layer": 3,
+   "route_m": 235,
+   "lat": 41.38248,
+   "lon": 2.17396
+  },
+  {
+   "id": "Q47170762",
+   "titles": {
+    "ca": "Barreteria Mil"
+   },
+   "layer": 3,
+   "route_m": 236,
+   "lat": 41.38817,
+   "lon": 2.17264
+  },
+  {
+   "id": "Q122382116",
+   "titles": {
+    "ca": "Casa Antoni Rovira i Trias"
+   },
+   "layer": 3,
+   "route_m": 237,
+   "lat": 41.38203,
+   "lon": 2.17512
+  },
+  {
+   "id": "Q18007461",
+   "titles": {
+    "ca": "Mercat de Santa Caterina",
+    "es": "Mercado de Santa Catalina"
+   },
+   "layer": 1,
+   "route_m": 238,
+   "lat": 41.38618,
+   "lon": 2.17834
+  },
+  {
+   "id": "Q47170775",
+   "titles": {
+    "ca": "Hivernacle (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 238,
+   "lat": 41.38764,
+   "lon": 2.18393
+  },
+  {
+   "id": "Q11914783",
+   "titles": {
+    "es": "Colegio de Cordellas"
+   },
+   "layer": 3,
+   "route_m": 238,
+   "lat": 41.38361,
+   "lon": 2.1711
+  },
+  {
+   "id": "Q118711799",
+   "titles": {
+    "ca": "Casa Antoni Codina"
+   },
+   "layer": 3,
+   "route_m": 238,
+   "lat": 41.38185,
+   "lon": 2.17864
+  },
+  {
+   "id": "Q5046076",
+   "titles": {
+    "es": "Calle de Pelayo (Barcelona)",
+    "en": "Carrer de Pelai, Barcelona"
+   },
+   "layer": 1,
+   "route_m": 239,
+   "lat": 41.38607,
+   "lon": 2.16752
+  },
+  {
+   "id": "Q5903287",
+   "titles": {
+    "ca": "Edifici Tabacs de Filipines",
+    "es": "Edificio Tabacos de Filipinas"
+   },
+   "layer": 2,
+   "route_m": 240,
+   "lat": 41.38358,
+   "lon": 2.17111
+  },
+  {
+   "id": "Q11906811",
+   "titles": {
+    "es": "Archivo Fotográfico de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 241,
+   "lat": 41.38704,
+   "lon": 2.18177
+  },
+  {
+   "id": "Q24343318",
+   "titles": {
+    "ca": "Barreteria Obach"
+   },
+   "layer": 3,
+   "route_m": 241,
+   "lat": 41.3819,
+   "lon": 2.17551
+  },
+  {
+   "id": "Q127171437",
+   "titles": {
+    "ca": "Casa Oliveras (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 242,
+   "lat": 41.38258,
+   "lon": 2.1735
+  },
+  {
+   "id": "Q21857821",
+   "titles": {
+    "ca": "Llibreria Quera"
+   },
+   "layer": 3,
+   "route_m": 244,
+   "lat": 41.3826,
+   "lon": 2.1734
+  },
+  {
+   "id": "Q116850192",
+   "titles": {
+    "ca": "Casa Pau Turull"
+   },
+   "layer": 3,
+   "route_m": 244,
+   "lat": 41.38181,
+   "lon": 2.17611
+  },
+  {
+   "id": "Q21903346",
+   "titles": {
+    "ca": "Casa de Correus i Telègrafs (Barcelona)",
+    "es": "Edificio de Correos de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 245,
+   "lat": 41.38153,
+   "lon": 2.18145
+  },
+  {
+   "id": "Q130344948",
+   "titles": {
+    "ca": "Cases Manuel Pujol de Senillosa i Ignasi López"
+   },
+   "layer": 3,
+   "route_m": 246,
+   "lat": 41.38296,
+   "lon": 2.17238
+  },
+  {
+   "id": "Q800449",
+   "titles": {
+    "ca": "Estació de França"
+   },
+   "layer": 2,
+   "route_m": 247,
+   "lat": 41.384,
+   "lon": 2.186
+  },
+  {
+   "id": "Q85693333",
+   "titles": {
+    "es": "Biblioteca Francesca Bonnemaison"
+   },
+   "layer": 2,
+   "route_m": 247,
+   "lat": 41.38649,
+   "lon": 2.17618
+  },
+  {
+   "id": "Q47170369",
+   "titles": {
+    "ca": "Casa Collaso"
+   },
+   "layer": 3,
+   "route_m": 247,
+   "lat": 41.38204,
+   "lon": 2.18397
+  }
+ ]
+}

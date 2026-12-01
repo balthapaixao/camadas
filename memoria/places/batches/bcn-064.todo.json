@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-064",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q98804543",
+   "titles": {
+    "ca": "Grup d'habitatges La Maquinista"
+   },
+   "layer": 3,
+   "route_m": 675,
+   "lat": 41.3814,
+   "lon": 2.1898
+  },
+  {
+   "id": "Q111538754",
+   "titles": {
+    "ca": "Casa Ramon de Vilar"
+   },
+   "layer": 3,
+   "route_m": 676,
+   "lat": 41.3789,
+   "lon": 2.1717
+  },
+  {
+   "id": "Q115639",
+   "titles": {
+    "es": "Instituto Barcelona de Estudios Internacionales",
+    "en": "Institut Barcelona d'Estudis Internacionals"
+   },
+   "layer": 1,
+   "route_m": 679,
+   "lat": 41.3897,
+   "lon": 2.1897
+  },
+  {
+   "id": "Q11905327",
+   "titles": {
+    "ca": "Amics dels Jardins"
+   },
+   "layer": 3,
+   "route_m": 679,
+   "lat": 41.39268,
+   "lon": 2.17306
+  },
+  {
+   "id": "Q19367830",
+   "titles": {
+    "ca": "Passatge Bernardí Martorell"
+   },
+   "layer": 3,
+   "route_m": 680,
+   "lat": 41.37971,
+   "lon": 2.16944
+  },
+  {
+   "id": "Q60166164",
+   "titles": {
+    "ca": "Bar Resolis"
+   },
+   "layer": 3,
+   "route_m": 680,
+   "lat": 41.3804,
+   "lon": 2.16797
+  },
+  {
+   "id": "Q131333378",
+   "titles": {
+    "ca": "Convent de Carmelites Calçades (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 681,
+   "lat": 41.37992,
+   "lon": 2.16888
+  },
+  {
+   "id": "Q11946662",
+   "titles": {
+    "es": "Sala Muntaner"
+   },
+   "layer": 3,
+   "route_m": 681,
+   "lat": 41.384,
+   "lon": 2.163
+  },
+  {
+   "id": "Q111994056",
+   "titles": {
+    "ca": "Casa-fàbrica Amigó"
+   },
+   "layer": 3,
+   "route_m": 681,
+   "lat": 41.37896,
+   "lon": 2.1714
+  },
+  {
+   "id": "Q126895994",
+   "titles": {
+    "ca": "Casa-fàbrica Martí i Salarich"
+   },
+   "layer": 2,
+   "route_m": 682,
+   "lat": 41.38137,
+   "lon": 2.16637
+  },
+  {
+   "id": "Q113921131",
+   "titles": {
+    "ca": "Casa-fàbrica Molins"
+   },
+   "layer": 3,
+   "route_m": 682,
+   "lat": 41.38271,
+   "lon": 2.16427
+  },
+  {
+   "id": "Q127510204",
+   "titles": {
+    "ca": "Seu del Col·legi d'Enginyers Tècnics Industrials de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 682,
+   "lat": 41.39288,
+   "lon": 2.1678
+  },
+  {
+   "id": "Q1758503",
+   "titles": {
+    "ca": "El Raval"
+   },
+   "layer": 1,
+   "route_m": 686,
+   "lat": 41.38,
+   "lon": 2.1686
+  },
+  {
+   "id": "Q16512361",
+   "titles": {
+    "es": "Cataluña Internacional"
+   },
+   "layer": 2,
+   "route_m": 687,
+   "lat": 41.37783,
+   "lon": 2.1763
+  },
+  {
+   "id": "Q106009766",
+   "titles": {
+    "es": "Ateneo Universitario San Paciano"
+   },
+   "layer": 2,
+   "route_m": 687,
+   "lat": 41.39278,
+   "lon": 2.16722
+  },
+  {
+   "id": "Q8218981",
+   "titles": {
+    "ca": "Casa Francesc Burés",
+    "es": "Casa Burés"
+   },
+   "layer": 2,
+   "route_m": 691,
+   "lat": 41.39137,
+   "lon": 2.17604
+  },
+  {
+   "id": "Q17301260",
+   "titles": {
+    "ca": "Sant Miquel del Port",
+    "es": "Iglesia de San Miguel del Puerto"
+   },
+   "layer": 2,
+   "route_m": 691,
+   "lat": 41.3797,
+   "lon": 2.18833
+  },
+  {
+   "id": "Q20105639",
+   "titles": {
+    "ca": "Dipòsit de les Aigües del Parc de la Ciutadella"
+   },
+   "layer": 2,
+   "route_m": 696,
+   "lat": 41.39038,
+   "lon": 2.18901
+  },
+  {
+   "id": "Q9008669",
+   "titles": {
+    "es": "Instituto Amatller de Arte Hispánico"
+   },
+   "layer": 2,
+   "route_m": 696,
+   "lat": 41.39194,
+   "lon": 2.165
+  },
+  {
+   "id": "Q47170819",
+   "titles": {
+    "ca": "Pastisseria Pujol"
+   },
+   "layer": 3,
+   "route_m": 696,
+   "lat": 41.37816,
+   "lon": 2.17323
+  }
+ ]
+}

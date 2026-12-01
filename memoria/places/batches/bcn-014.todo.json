@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-014",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q47170366",
+   "titles": {
+    "ca": "Palau Berenguer d'Aguilar"
+   },
+   "layer": 2,
+   "route_m": 155,
+   "lat": 41.38519,
+   "lon": 2.18098
+  },
+  {
+   "id": "Q47170739",
+   "titles": {
+    "ca": "Casa Sagrera (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 155,
+   "lat": 41.38261,
+   "lon": 2.17847
+  },
+  {
+   "id": "Q65212475",
+   "titles": {
+    "ca": "Habitatge a la Baixada de Santa Eulàlia, 3"
+   },
+   "layer": 3,
+   "route_m": 155,
+   "lat": 41.38291,
+   "lon": 2.17495
+  },
+  {
+   "id": "Q28503583",
+   "titles": {
+    "es": "Calle Condal"
+   },
+   "layer": 2,
+   "route_m": 156,
+   "lat": 41.38662,
+   "lon": 2.17364
+  },
+  {
+   "id": "Q11917643",
+   "titles": {
+    "ca": "Domus del carrer de la Fruita"
+   },
+   "layer": 3,
+   "route_m": 156,
+   "lat": 41.38261,
+   "lon": 2.17594
+  },
+  {
+   "id": "Q1050032",
+   "titles": {
+    "es": "Museo Picasso de Barcelona",
+    "en": "Museu Picasso"
+   },
+   "layer": 0,
+   "route_m": 157,
+   "lat": 41.38522,
+   "lon": 2.18089
+  },
+  {
+   "id": "Q47170754",
+   "titles": {
+    "ca": "Palau Pallejà"
+   },
+   "layer": 3,
+   "route_m": 157,
+   "lat": 41.38256,
+   "lon": 2.17888
+  },
+  {
+   "id": "Q115972351",
+   "titles": {
+    "ca": "Edifici de la Companyia Espanyola d'Assegurances"
+   },
+   "layer": 3,
+   "route_m": 157,
+   "lat": 41.38236,
+   "lon": 2.18106
+  },
+  {
+   "id": "Q2545699",
+   "titles": {
+    "es": "Caixa Catalunya"
+   },
+   "layer": 1,
+   "route_m": 158,
+   "lat": 41.38552,
+   "lon": 2.17639
+  },
+  {
+   "id": "Q134980839",
+   "titles": {
+    "ca": "Sinagoga Major de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 159,
+   "lat": 41.38262,
+   "lon": 2.17572
+  },
+  {
+   "id": "Q21604344",
+   "titles": {
+    "ca": "Placeta de Manuel Ribé",
+    "es": "Plazuela de Manuel Ribé"
+   },
+   "layer": 3,
+   "route_m": 159,
+   "lat": 41.38269,
+   "lon": 2.17543
+  },
+  {
+   "id": "Q21903358",
+   "titles": {
+    "ca": "Casa Moxó"
+   },
+   "layer": 3,
+   "route_m": 159,
+   "lat": 41.38259,
+   "lon": 2.17651
+  },
+  {
+   "id": "Q11922474",
+   "titles": {
+    "ca": "Font del Geni Català",
+    "es": "Fuente del Genio Catalán"
+   },
+   "layer": 2,
+   "route_m": 160,
+   "lat": 41.3828,
+   "lon": 2.1835
+  },
+  {
+   "id": "Q47170345",
+   "titles": {
+    "ca": "Casa Adret"
+   },
+   "layer": 2,
+   "route_m": 160,
+   "lat": 41.38257,
+   "lon": 2.17597
+  },
+  {
+   "id": "Q47166655",
+   "titles": {
+    "ca": "Casa del carrer de Salomó ben Adret, 7"
+   },
+   "layer": 3,
+   "route_m": 160,
+   "lat": 41.38259,
+   "lon": 2.1758
+  },
+  {
+   "id": "Q47170515",
+   "titles": {
+    "ca": "Casa Emília Carles"
+   },
+   "layer": 3,
+   "route_m": 160,
+   "lat": 41.38639,
+   "lon": 2.16836
+  },
+  {
+   "id": "Q140917193",
+   "titles": {
+    "ca": "Església de Sant Jaume (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 162,
+   "lat": 41.38261,
+   "lon": 2.1772
+  },
+  {
+   "id": "Q81100517",
+   "titles": {
+    "ca": "Casa Siscar"
+   },
+   "layer": 3,
+   "route_m": 162,
+   "lat": 41.38351,
+   "lon": 2.17317
+  },
+  {
+   "id": "Q130545367",
+   "titles": {
+    "ca": "Casa Vendrell (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 162,
+   "lat": 41.38549,
+   "lon": 2.17838
+  },
+  {
+   "id": "Q11913829",
+   "titles": {
+    "es": "Cinema Maldà"
+   },
+   "layer": 3,
+   "route_m": 163,
+   "lat": 41.38323,
+   "lon": 2.1739
+  }
+ ]
+}

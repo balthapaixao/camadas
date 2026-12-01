@@ -1,0 +1,214 @@
+{
+ "batch": "bcn-083",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q19831009",
+   "titles": {
+    "ca": "L'estel ferit"
+   },
+   "layer": 2,
+   "route_m": 1119,
+   "lat": 41.37619,
+   "lon": 2.1909
+  },
+  {
+   "id": "Q11913531",
+   "titles": {
+    "es": "Círculo de Economía"
+   },
+   "layer": 2,
+   "route_m": 1125,
+   "lat": 41.39513,
+   "lon": 2.16209
+  },
+  {
+   "id": "Q98637317",
+   "titles": {
+    "ca": "Confiteria i Colmado Vallés"
+   },
+   "layer": 3,
+   "route_m": 1127,
+   "lat": 41.39394,
+   "lon": 2.16027
+  },
+  {
+   "id": "Q44208097",
+   "titles": {
+    "es": "Institut de Drets Humans de Catalunya"
+   },
+   "layer": 3,
+   "route_m": 1131,
+   "lat": 41.39534,
+   "lon": 2.18718
+  },
+  {
+   "id": "Q2107762",
+   "titles": {
+    "ca": "Fort Pienc"
+   },
+   "layer": 1,
+   "route_m": 1132,
+   "lat": 41.39567,
+   "lon": 2.1837
+  },
+  {
+   "id": "Q17605247",
+   "titles": {
+    "es": "FundiPau"
+   },
+   "layer": 3,
+   "route_m": 1132,
+   "lat": 41.39534,
+   "lon": 2.18723
+  },
+  {
+   "id": "Q11912781",
+   "titles": {
+    "ca": "Casa Puig i Cadafalch (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 1135,
+   "lat": 41.39317,
+   "lon": 2.15928
+  },
+  {
+   "id": "Q113646192",
+   "titles": {
+    "ca": "Casa Miquel Brillas"
+   },
+   "layer": 3,
+   "route_m": 1136,
+   "lat": 41.3758,
+   "lon": 2.16764
+  },
+  {
+   "id": "Q78366989",
+   "titles": {
+    "ca": "Cafè Espanyol",
+    "es": "Cafè Espanyol"
+   },
+   "layer": 2,
+   "route_m": 1137,
+   "lat": 41.37511,
+   "lon": 2.16945
+  },
+  {
+   "id": "Q11907461",
+   "titles": {
+    "ca": "Gran Teatre Espanyol",
+    "es": "Sala BARTS"
+   },
+   "layer": 2,
+   "route_m": 1141,
+   "lat": 41.37511,
+   "lon": 2.16936
+  },
+  {
+   "id": "Q15211781",
+   "titles": {
+    "ca": "Les Tres Xemeneies",
+    "es": "Jardines de las Tres Chimeneas"
+   },
+   "layer": 1,
+   "route_m": 1143,
+   "lat": 41.37418,
+   "lon": 2.17222
+  },
+  {
+   "id": "Q3753734",
+   "titles": {
+    "ca": "Mercat de Sant Antoni",
+    "es": "Mercado de San Antonio (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 1147,
+   "lat": 41.37861,
+   "lon": 2.16208
+  },
+  {
+   "id": "Q47170498",
+   "titles": {
+    "ca": "Casa Francesc Coll"
+   },
+   "layer": 3,
+   "route_m": 1148,
+   "lat": 41.38,
+   "lon": 2.16
+  },
+  {
+   "id": "Q20106506",
+   "titles": {
+    "ca": "Fira de Reis per Sant Tomàs"
+   },
+   "layer": 3,
+   "route_m": 1148,
+   "lat": 41.38,
+   "lon": 2.16
+  },
+  {
+   "id": "Q18005837",
+   "titles": {
+    "ca": "Pompeia (music-hall)"
+   },
+   "layer": 3,
+   "route_m": 1148,
+   "lat": 41.38,
+   "lon": 2.16
+  },
+  {
+   "id": "Q88579112",
+   "titles": {
+    "ca": "16a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 1148,
+   "lat": 41.38,
+   "lon": 2.16
+  },
+  {
+   "id": "Q3571546",
+   "titles": {
+    "en": "General Archive of the Crown of Aragon"
+   },
+   "layer": 2,
+   "route_m": 1152,
+   "lat": 41.39547,
+   "lon": 2.1875
+  },
+  {
+   "id": "Q11951003",
+   "titles": {
+    "ca": "Teatre Circ Olympia",
+    "es": "Teatro-Circo Olympia"
+   },
+   "layer": 2,
+   "route_m": 1153,
+   "lat": 41.37608,
+   "lon": 2.16646
+  },
+  {
+   "id": "Q47170821",
+   "titles": {
+    "ca": "La Confiteria (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 1158,
+   "lat": 41.37548,
+   "lon": 2.16792
+  },
+  {
+   "id": "Q207870",
+   "titles": {
+    "ca": "Casa Milà",
+    "es": "Casa Milà",
+    "en": "La Pedrera, Barcelona",
+    "pt": "Casa Milà"
+   },
+   "layer": 0,
+   "route_m": 1160,
+   "lat": 41.39528,
+   "lon": 2.16167
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-073",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q116036060",
+   "titles": {
+    "ca": "Cases Guardiola"
+   },
+   "layer": 3,
+   "route_m": 866,
+   "lat": 41.38034,
+   "lon": 2.16457
+  },
+  {
+   "id": "Q58903566",
+   "titles": {
+    "ca": "Església de la Mare de Déu dels Àngels (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 867,
+   "lat": 41.39075,
+   "lon": 2.161
+  },
+  {
+   "id": "Q112817132",
+   "titles": {
+    "ca": "Vapor Capdevila i Mata"
+   },
+   "layer": 3,
+   "route_m": 867,
+   "lat": 41.3785,
+   "lon": 2.1677
+  },
+  {
+   "id": "Q11946191",
+   "titles": {
+    "es": "Ronda de San Antonio"
+   },
+   "layer": 2,
+   "route_m": 868,
+   "lat": 41.38103,
+   "lon": 2.16341
+  },
+  {
+   "id": "Q4859854",
+   "titles": {
+    "ca": "Centre Internacional de Fotografia de Barcelona",
+    "en": "Barcelona International Centre of Photography"
+   },
+   "layer": 3,
+   "route_m": 868,
+   "lat": 41.37846,
+   "lon": 2.16778
+  },
+  {
+   "id": "Q112449664",
+   "titles": {
+    "ca": "Casa-fàbrica Borrell-Gispert"
+   },
+   "layer": 3,
+   "route_m": 871,
+   "lat": 41.37786,
+   "lon": 2.16924
+  },
+  {
+   "id": "Q125760639",
+   "titles": {
+    "ca": "Casa-fàbrica Moragas"
+   },
+   "layer": 3,
+   "route_m": 873,
+   "lat": 41.37809,
+   "lon": 2.16857
+  },
+  {
+   "id": "Q112728026",
+   "titles": {
+    "ca": "Fàbrica d'indianes de Pau i Jacint Ramon"
+   },
+   "layer": 3,
+   "route_m": 874,
+   "lat": 41.37739,
+   "lon": 2.17041
+  },
+  {
+   "id": "Q19367827",
+   "titles": {
+    "ca": "Casa-fàbrica Juncadella"
+   },
+   "layer": 3,
+   "route_m": 874,
+   "lat": 41.37864,
+   "lon": 2.16726
+  },
+  {
+   "id": "Q119891359",
+   "titles": {
+    "ca": "Casa-fàbrica Vilella"
+   },
+   "layer": 3,
+   "route_m": 879,
+   "lat": 41.37816,
+   "lon": 2.16824
+  },
+  {
+   "id": "Q114932896",
+   "titles": {
+    "ca": "Casa Francesca Vilardell"
+   },
+   "layer": 3,
+   "route_m": 879,
+   "lat": 41.37816,
+   "lon": 2.16824
+  },
+  {
+   "id": "Q115036111",
+   "titles": {
+    "ca": "Casa-fàbrica Jordà"
+   },
+   "layer": 3,
+   "route_m": 880,
+   "lat": 41.37627,
+   "lon": 2.17397
+  },
+  {
+   "id": "Q112814580",
+   "titles": {
+    "ca": "Fàbrica Armengol-Capdevila"
+   },
+   "layer": 3,
+   "route_m": 882,
+   "lat": 41.37832,
+   "lon": 2.16776
+  },
+  {
+   "id": "Q112686914",
+   "titles": {
+    "ca": "Can Ricart (el Raval)"
+   },
+   "layer": 3,
+   "route_m": 884,
+   "lat": 41.37712,
+   "lon": 2.17087
+  },
+  {
+   "id": "Q17606986",
+   "titles": {
+    "ca": "Jardins d'Euterpe"
+   },
+   "layer": 3,
+   "route_m": 884,
+   "lat": 41.39268,
+   "lon": 2.1627
+  },
+  {
+   "id": "Q2606185",
+   "titles": {
+    "ca": "Estació de Girona (Metro de Barcelona)",
+    "en": "Girona station (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 887,
+   "lat": 41.39494,
+   "lon": 2.17099
+  },
+  {
+   "id": "Q127164606",
+   "titles": {
+    "ca": "Hotel Majestic (Barcelona)",
+    "es": "Hotel Majestic (Barcelona)",
+    "en": "Hotel Majestic (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 888,
+   "lat": 41.39352,
+   "lon": 2.16398
+  },
+  {
+   "id": "Q115122879",
+   "titles": {
+    "ca": "Can Seixanta"
+   },
+   "layer": 2,
+   "route_m": 890,
+   "lat": 41.37792,
+   "lon": 2.16858
+  },
+  {
+   "id": "Q17581789",
+   "titles": {
+    "ca": "Torre de les Puces"
+   },
+   "layer": 3,
+   "route_m": 891,
+   "lat": 41.376,
+   "lon": 2.17794
+  },
+  {
+   "id": "Q47165676",
+   "titles": {
+    "ca": "Cine Walkyria"
+   },
+   "layer": 3,
+   "route_m": 895,
+   "lat": 41.3806,
+   "lon": 2.1636
+  }
+ ]
+}

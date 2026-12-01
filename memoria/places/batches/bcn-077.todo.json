@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-077",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q114947119",
+   "titles": {
+    "ca": "Fàbrica Arnau i Vilar"
+   },
+   "layer": 3,
+   "route_m": 936,
+   "lat": 41.37579,
+   "lon": 2.17376
+  },
+  {
+   "id": "Q1286354",
+   "titles": {
+    "es": "Museo Marítimo de Barcelona",
+    "en": "Maritime Museum of Barcelona"
+   },
+   "layer": 1,
+   "route_m": 940,
+   "lat": 41.37556,
+   "lon": 2.17583
+  },
+  {
+   "id": "Q28501770",
+   "titles": {
+    "es": "Sociedad Española de Medicina de Familia y Comunitaria"
+   },
+   "layer": 3,
+   "route_m": 941,
+   "lat": 41.39527,
+   "lon": 2.17244
+  },
+  {
+   "id": "Q3926575",
+   "titles": {
+    "ca": "Quadrat d'Or"
+   },
+   "layer": 2,
+   "route_m": 942,
+   "lat": 41.39361,
+   "lon": 2.16306
+  },
+  {
+   "id": "Q11951057",
+   "titles": {
+    "es": "Teatro del Raval"
+   },
+   "layer": 3,
+   "route_m": 943,
+   "lat": 41.37914,
+   "lon": 2.16506
+  },
+  {
+   "id": "Q127510086",
+   "titles": {
+    "ca": "Casa Jaume Larcegui"
+   },
+   "layer": 3,
+   "route_m": 944,
+   "lat": 41.39096,
+   "lon": 2.1601
+  },
+  {
+   "id": "Q33125393",
+   "titles": {
+    "ca": "Cine Excelsior"
+   },
+   "layer": 3,
+   "route_m": 945,
+   "lat": 41.38298,
+   "lon": 2.16014
+  },
+  {
+   "id": "Q973726",
+   "titles": {
+    "ca": "Estació del Nord (Barcelona)",
+    "en": "Estació del Nord (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 949,
+   "lat": 41.39399,
+   "lon": 2.1828
+  },
+  {
+   "id": "Q123221509",
+   "titles": {
+    "ca": "Casa-magatzem Fontanellas"
+   },
+   "layer": 3,
+   "route_m": 949,
+   "lat": 41.37626,
+   "lon": 2.17145
+  },
+  {
+   "id": "Q19381034",
+   "titles": {
+    "ca": "Maremagnum"
+   },
+   "layer": 2,
+   "route_m": 952,
+   "lat": 41.37517,
+   "lon": 2.18274
+  },
+  {
+   "id": "Q20108511",
+   "titles": {
+    "ca": "Cine Monumental (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 952,
+   "lat": 41.37683,
+   "lon": 2.16982
+  },
+  {
+   "id": "Q115690032",
+   "titles": {
+    "ca": "Casa-fàbrica Soley"
+   },
+   "layer": 3,
+   "route_m": 955,
+   "lat": 41.37854,
+   "lon": 2.1658
+  },
+  {
+   "id": "Q61291892",
+   "titles": {
+    "ca": "Jardins de Sant Pau del Camp"
+   },
+   "layer": 3,
+   "route_m": 956,
+   "lat": 41.37652,
+   "lon": 2.17054
+  },
+  {
+   "id": "Q112791413",
+   "titles": {
+    "ca": "Fàbrica Santaló"
+   },
+   "layer": 3,
+   "route_m": 956,
+   "lat": 41.37652,
+   "lon": 2.17054
+  },
+  {
+   "id": "Q114904432",
+   "titles": {
+    "ca": "Casa-fàbrica Comerma i Riera"
+   },
+   "layer": 3,
+   "route_m": 958,
+   "lat": 41.37556,
+   "lon": 2.17397
+  },
+  {
+   "id": "Q5646332",
+   "titles": {
+    "ca": "Casa Isabel Pomar",
+    "es": "Casa Pomar",
+    "en": "Casa Pomar"
+   },
+   "layer": 2,
+   "route_m": 959,
+   "lat": 41.39561,
+   "lon": 2.17028
+  },
+  {
+   "id": "Q124256742",
+   "titles": {
+    "ca": "Casa Pau Tresmots"
+   },
+   "layer": 3,
+   "route_m": 964,
+   "lat": 41.37757,
+   "lon": 2.16754
+  },
+  {
+   "id": "Q1904302",
+   "titles": {
+    "ca": "Dreta de l'Eixample"
+   },
+   "layer": 2,
+   "route_m": 965,
+   "lat": 41.39528,
+   "lon": 2.16667
+  },
+  {
+   "id": "Q779617",
+   "titles": {
+    "ca": "Tennis de taula als Jocs Olímpics d'Estiu de 1992"
+   },
+   "layer": 3,
+   "route_m": 966,
+   "lat": 41.39414,
+   "lon": 2.18274
+  },
+  {
+   "id": "Q11944535",
+   "titles": {
+    "ca": "Rambla de Mar",
+    "es": "Rambla de Mar"
+   },
+   "layer": 2,
+   "route_m": 967,
+   "lat": 41.37504,
+   "lon": 2.18103
+  }
+ ]
+}

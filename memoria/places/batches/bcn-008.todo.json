@@ -1,0 +1,206 @@
+{
+ "batch": "bcn-008",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q8186512",
+   "titles": {
+    "es": "Academia de los Desconfiados"
+   },
+   "layer": 2,
+   "route_m": 94,
+   "lat": 41.38464,
+   "lon": 2.18154
+  },
+  {
+   "id": "Q131535042",
+   "titles": {
+    "ca": "Casa Gibert (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 94,
+   "lat": 41.38741,
+   "lon": 2.16911
+  },
+  {
+   "id": "Q123670320",
+   "titles": {
+    "ca": "Casa Modolell"
+   },
+   "layer": 3,
+   "route_m": 94,
+   "lat": 41.38289,
+   "lon": 2.18151
+  },
+  {
+   "id": "Q26935563",
+   "titles": {
+    "ca": "Palau Dalmases"
+   },
+   "layer": 2,
+   "route_m": 95,
+   "lat": 41.38461,
+   "lon": 2.18147
+  },
+  {
+   "id": "Q131151531",
+   "titles": {
+    "ca": "Casa Mai-Pinós"
+   },
+   "layer": 3,
+   "route_m": 95,
+   "lat": 41.38377,
+   "lon": 2.17426
+  },
+  {
+   "id": "Q17606437",
+   "titles": {
+    "ca": "Honorable Col·legi de Cerers"
+   },
+   "layer": 3,
+   "route_m": 95,
+   "lat": 41.38324,
+   "lon": 2.17743
+  },
+  {
+   "id": "Q6034883",
+   "titles": {
+    "es": "Mutual Médica"
+   },
+   "layer": 2,
+   "route_m": 96,
+   "lat": 41.38495,
+   "lon": 2.17733
+  },
+  {
+   "id": "Q18005327",
+   "titles": {
+    "ca": "Casa Cervelló-Giudice"
+   },
+   "layer": 2,
+   "route_m": 96,
+   "lat": 41.38471,
+   "lon": 2.18157
+  },
+  {
+   "id": "Q21587735",
+   "titles": {
+    "ca": "Carrer de Sant Sever"
+   },
+   "layer": 3,
+   "route_m": 96,
+   "lat": 41.38326,
+   "lon": 2.17559
+  },
+  {
+   "id": "Q81100525",
+   "titles": {
+    "ca": "Casa Traveria-Jover"
+   },
+   "layer": 3,
+   "route_m": 96,
+   "lat": 41.38397,
+   "lon": 2.17371
+  },
+  {
+   "id": "Q81330705",
+   "titles": {
+    "ca": "Asil Bressol del Nen Jesús"
+   },
+   "layer": 3,
+   "route_m": 97,
+   "lat": 41.38465,
+   "lon": 2.18119
+  },
+  {
+   "id": "Q117475926",
+   "titles": {
+    "ca": "Palau del Marquès d'Ayerbe (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 97,
+   "lat": 41.38535,
+   "lon": 2.17519
+  },
+  {
+   "id": "Q96099979",
+   "titles": {
+    "ca": "Xocolateria Fargas"
+   },
+   "layer": 1,
+   "route_m": 98,
+   "lat": 41.38386,
+   "lon": 2.17395
+  },
+  {
+   "id": "Q11926700",
+   "titles": {
+    "es": "Institut Cambó"
+   },
+   "layer": 3,
+   "route_m": 98,
+   "lat": 41.38497,
+   "lon": 2.17766
+  },
+  {
+   "id": "Q121613159",
+   "titles": {
+    "ca": "Casa Germans Duran"
+   },
+   "layer": 3,
+   "route_m": 98,
+   "lat": 41.38477,
+   "lon": 2.17989
+  },
+  {
+   "id": "Q21903345",
+   "titles": {
+    "ca": "Casa Cornet"
+   },
+   "layer": 2,
+   "route_m": 99,
+   "lat": 41.38383,
+   "lon": 2.17401
+  },
+  {
+   "id": "Q11940489",
+   "titles": {
+    "ca": "Pati dels Tarongers"
+   },
+   "layer": 2,
+   "route_m": 99,
+   "lat": 41.38311,
+   "lon": 2.17631
+  },
+  {
+   "id": "Q114408779",
+   "titles": {
+    "ca": "Edifici de la Balmesiana"
+   },
+   "layer": 2,
+   "route_m": 100,
+   "lat": 41.38567,
+   "lon": 2.17443
+  },
+  {
+   "id": "Q21903376",
+   "titles": {
+    "ca": "Grup Escolar Baixeras"
+   },
+   "layer": 2,
+   "route_m": 100,
+   "lat": 41.38299,
+   "lon": 2.17983
+  },
+  {
+   "id": "Q21590887",
+   "titles": {
+    "ca": "Carrer de Sant Honorat"
+   },
+   "layer": 3,
+   "route_m": 100,
+   "lat": 41.38313,
+   "lon": 2.17591
+  }
+ ]
+}

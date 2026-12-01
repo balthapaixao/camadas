@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-039",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q47166645",
+   "titles": {
+    "ca": "Casa Joan Asbornà"
+   },
+   "layer": 2,
+   "route_m": 412,
+   "lat": 41.38034,
+   "lon": 2.17704
+  },
+  {
+   "id": "Q120168710",
+   "titles": {
+    "ca": "Casa Pau Capella"
+   },
+   "layer": 3,
+   "route_m": 412,
+   "lat": 41.38107,
+   "lon": 2.17299
+  },
+  {
+   "id": "Q127510168",
+   "titles": {
+    "ca": "Edifici de l'Institut Català de la Salut"
+   },
+   "layer": 3,
+   "route_m": 413,
+   "lat": 41.38763,
+   "lon": 2.16523
+  },
+  {
+   "id": "Q9070935",
+   "titles": {
+    "ca": "Rovell de l'Ou"
+   },
+   "layer": 3,
+   "route_m": 413,
+   "lat": 41.38117,
+   "lon": 2.17269
+  },
+  {
+   "id": "Q131370283",
+   "titles": {
+    "ca": "Casa Josep Pariera"
+   },
+   "layer": 3,
+   "route_m": 413,
+   "lat": 41.38036,
+   "lon": 2.17756
+  },
+  {
+   "id": "Q131418905",
+   "titles": {
+    "ca": "Casa-fàbrica Ausich"
+   },
+   "layer": 3,
+   "route_m": 415,
+   "lat": 41.38778,
+   "lon": 2.17834
+  },
+  {
+   "id": "Q81100408",
+   "titles": {
+    "ca": "Casa Gertrudis Zorrilla"
+   },
+   "layer": 2,
+   "route_m": 416,
+   "lat": 41.38033,
+   "lon": 2.17728
+  },
+  {
+   "id": "Q81100431",
+   "titles": {
+    "ca": "Casa Òdena"
+   },
+   "layer": 3,
+   "route_m": 416,
+   "lat": 41.38051,
+   "lon": 2.17443
+  },
+  {
+   "id": "Q135529435",
+   "titles": {
+    "ca": "Casa Jacint Ratés"
+   },
+   "layer": 3,
+   "route_m": 417,
+   "lat": 41.38819,
+   "lon": 2.1762
+  },
+  {
+   "id": "Q4202960",
+   "titles": {
+    "es": "Bolsa de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 418,
+   "lat": 41.38997,
+   "lon": 2.16703
+  },
+  {
+   "id": "Q26821344",
+   "titles": {
+    "ca": "Casa Asols",
+    "es": "Casa Asols"
+   },
+   "layer": 2,
+   "route_m": 418,
+   "lat": 41.38908,
+   "lon": 2.16594
+  },
+  {
+   "id": "Q137598278",
+   "titles": {
+    "ca": "Muntanyes de Montserrat del Parc de la Ciutadella"
+   },
+   "layer": 3,
+   "route_m": 418,
+   "lat": 41.38589,
+   "lon": 2.18878
+  },
+  {
+   "id": "Q113968676",
+   "titles": {
+    "ca": "Casa-fàbrica Torras i Lleó"
+   },
+   "layer": 3,
+   "route_m": 418,
+   "lat": 41.382,
+   "lon": 2.17039
+  },
+  {
+   "id": "Q8191730",
+   "titles": {
+    "ca": "Agrupació (asseguradora)"
+   },
+   "layer": 2,
+   "route_m": 419,
+   "lat": 41.39075,
+   "lon": 2.16962
+  },
+  {
+   "id": "Q301135",
+   "titles": {
+    "ca": "Parc de la Ciutadella",
+    "es": "Parque de la Ciudadela",
+    "en": "Parc de la Ciutadella"
+   },
+   "layer": 0,
+   "route_m": 420,
+   "lat": 41.38806,
+   "lon": 2.1875
+  },
+  {
+   "id": "Q47166633",
+   "titles": {
+    "ca": "Casa Llaurador"
+   },
+   "layer": 2,
+   "route_m": 420,
+   "lat": 41.38018,
+   "lon": 2.1789
+  },
+  {
+   "id": "Q1384735",
+   "titles": {
+    "ca": "Exposició Universal de Barcelona",
+    "en": "1888 Barcelona Universal Exposition"
+   },
+   "layer": 1,
+   "route_m": 421,
+   "lat": 41.38861,
+   "lon": 2.18667
+  },
+  {
+   "id": "Q5641812",
+   "titles": {
+    "es": "Universidad Progresista de Verano de Cataluña"
+   },
+   "layer": 3,
+   "route_m": 421,
+   "lat": 41.38431,
+   "lon": 2.16656
+  },
+  {
+   "id": "Q21568966",
+   "titles": {
+    "ca": "Casa Pau Ginestà"
+   },
+   "layer": 3,
+   "route_m": 421,
+   "lat": 41.38114,
+   "lon": 2.17255
+  },
+  {
+   "id": "Q120123030",
+   "titles": {
+    "ca": "Casa Joaquim Mateu Eudal"
+   },
+   "layer": 3,
+   "route_m": 422,
+   "lat": 41.38218,
+   "lon": 2.16994
+  }
+ ]
+}

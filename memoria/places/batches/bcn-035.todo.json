@@ -1,0 +1,212 @@
+{
+ "batch": "bcn-035",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q47166675",
+   "titles": {
+    "ca": "Casa Antoni Cardeñas"
+   },
+   "layer": 3,
+   "route_m": 363,
+   "lat": 41.38772,
+   "lon": 2.176
+  },
+  {
+   "id": "Q1334899",
+   "titles": {
+    "ca": "Mercat de la Boqueria",
+    "es": "La Boquería",
+    "en": "La Boqueria"
+   },
+   "layer": 0,
+   "route_m": 364,
+   "lat": 41.38194,
+   "lon": 2.17194
+  },
+  {
+   "id": "Q5963518",
+   "titles": {
+    "ca": "La Gamba",
+    "es": "La Gamba (escultura)"
+   },
+   "layer": 1,
+   "route_m": 364,
+   "lat": 41.38043,
+   "lon": 2.18182
+  },
+  {
+   "id": "Q11912701",
+   "titles": {
+    "ca": "Casa Bruno Cuadros"
+   },
+   "layer": 2,
+   "route_m": 364,
+   "lat": 41.38142,
+   "lon": 2.17333
+  },
+  {
+   "id": "Q113044459",
+   "titles": {
+    "ca": "Casa Vallescà"
+   },
+   "layer": 2,
+   "route_m": 364,
+   "lat": 41.38717,
+   "lon": 2.17999
+  },
+  {
+   "id": "Q10975785",
+   "titles": {
+    "es": "Calle de Avinyó"
+   },
+   "layer": 2,
+   "route_m": 365,
+   "lat": 41.3808,
+   "lon": 2.17751
+  },
+  {
+   "id": "Q129166950",
+   "titles": {
+    "ca": "Casa Oleguer Juncosa"
+   },
+   "layer": 2,
+   "route_m": 365,
+   "lat": 41.38078,
+   "lon": 2.17535
+  },
+  {
+   "id": "Q47171065",
+   "titles": {
+    "ca": "Bar Mundial"
+   },
+   "layer": 3,
+   "route_m": 365,
+   "lat": 41.38763,
+   "lon": 2.18047
+  },
+  {
+   "id": "Q21568890",
+   "titles": {
+    "ca": "Casa Heribert Pons",
+    "es": "Casa Heribert Pons"
+   },
+   "layer": 2,
+   "route_m": 367,
+   "lat": 41.38872,
+   "lon": 2.16635
+  },
+  {
+   "id": "Q130356866",
+   "titles": {
+    "ca": "Casa Massana (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 367,
+   "lat": 41.38084,
+   "lon": 2.17494
+  },
+  {
+   "id": "Q21684196",
+   "titles": {
+    "ca": "Carrer de les Heures"
+   },
+   "layer": 3,
+   "route_m": 367,
+   "lat": 41.38078,
+   "lon": 2.17526
+  },
+  {
+   "id": "Q118558956",
+   "titles": {
+    "ca": "Casa-fàbrica Eudald Fargas"
+   },
+   "layer": 3,
+   "route_m": 367,
+   "lat": 41.38785,
+   "lon": 2.18071
+  },
+  {
+   "id": "Q117776223",
+   "titles": {
+    "ca": "Casa-fàbrica Rotxotxo"
+   },
+   "layer": 3,
+   "route_m": 368,
+   "lat": 41.3807,
+   "lon": 2.17586
+  },
+  {
+   "id": "Q21903353",
+   "titles": {
+    "ca": "Casa dels Quatre Rius"
+   },
+   "layer": 2,
+   "route_m": 369,
+   "lat": 41.38075,
+   "lon": 2.17732
+  },
+  {
+   "id": "Q21903379",
+   "titles": {
+    "ca": "Palau Sessa-Larrard",
+    "es": "Palacio del Duque de Sessa"
+   },
+   "layer": 2,
+   "route_m": 370,
+   "lat": 41.38052,
+   "lon": 2.1801
+  },
+  {
+   "id": "Q117865531",
+   "titles": {
+    "ca": "Carrer de Milans"
+   },
+   "layer": 3,
+   "route_m": 370,
+   "lat": 41.38061,
+   "lon": 2.17909
+  },
+  {
+   "id": "Q96100999",
+   "titles": {
+    "ca": "Llauneria Grassi"
+   },
+   "layer": 3,
+   "route_m": 370,
+   "lat": 41.38052,
+   "lon": 2.1801
+  },
+  {
+   "id": "Q81332069",
+   "titles": {
+    "ca": "Casa-fàbrica Vilumara"
+   },
+   "layer": 2,
+   "route_m": 371,
+   "lat": 41.38743,
+   "lon": 2.17778
+  },
+  {
+   "id": "Q3755642",
+   "titles": {
+    "ca": "Antiga Casa Figueras",
+    "es": "Antigua Casa Figueras"
+   },
+   "layer": 2,
+   "route_m": 373,
+   "lat": 41.38159,
+   "lon": 2.17265
+  },
+  {
+   "id": "Q9046873",
+   "titles": {
+    "es": "Museo Municipal de Bellas Artes de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 373,
+   "lat": 41.38873,
+   "lon": 2.18259
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-050",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q115054199",
+   "titles": {
+    "ca": "Casa Joan Rull"
+   },
+   "layer": 3,
+   "route_m": 470,
+   "lat": 41.37981,
+   "lon": 2.17797
+  },
+  {
+   "id": "Q112575772",
+   "titles": {
+    "ca": "Casa-fàbrica Ribes i Margarit"
+   },
+   "layer": 3,
+   "route_m": 470,
+   "lat": 41.38822,
+   "lon": 2.1795
+  },
+  {
+   "id": "Q1935564",
+   "titles": {
+    "en": "Ictíneo II"
+   },
+   "layer": 1,
+   "route_m": 471,
+   "lat": 41.3796,
+   "lon": 2.1834
+  },
+  {
+   "id": "Q16219321",
+   "titles": {
+    "ca": "Dama del paraigua",
+    "es": "Dama del paraguas"
+   },
+   "layer": 2,
+   "route_m": 471,
+   "lat": 41.38558,
+   "lon": 2.18944
+  },
+  {
+   "id": "Q141256491",
+   "titles": {
+    "ca": "Casa-fàbrica Armans-Parcet"
+   },
+   "layer": 3,
+   "route_m": 471,
+   "lat": 41.38286,
+   "lon": 2.16792
+  },
+  {
+   "id": "Q2945260",
+   "titles": {
+    "es": "Centro de Cultura Contemporánea de Barcelona",
+    "en": "Centre de Cultura Contemporània de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 473,
+   "lat": 41.38361,
+   "lon": 2.16667
+  },
+  {
+   "id": "Q130391581",
+   "titles": {
+    "ca": "Casa Genís Català"
+   },
+   "layer": 3,
+   "route_m": 473,
+   "lat": 41.38833,
+   "lon": 2.17805
+  },
+  {
+   "id": "Q141649082",
+   "titles": {
+    "ca": "Casa-fàbrica Basart"
+   },
+   "layer": 3,
+   "route_m": 473,
+   "lat": 41.38859,
+   "lon": 2.17664
+  },
+  {
+   "id": "Q5754097",
+   "titles": {
+    "ca": "Casa Berenguer",
+    "es": "Casa Berenguer"
+   },
+   "layer": 2,
+   "route_m": 474,
+   "lat": 41.38864,
+   "lon": 2.16486
+  },
+  {
+   "id": "Q136447927",
+   "titles": {
+    "ca": "Casa-fàbrica Puig i Bas"
+   },
+   "layer": 3,
+   "route_m": 474,
+   "lat": 41.38873,
+   "lon": 2.18011
+  },
+  {
+   "id": "Q11909584",
+   "titles": {
+    "ca": "Bomba del Liceu"
+   },
+   "layer": 1,
+   "route_m": 477,
+   "lat": 41.3803,
+   "lon": 2.1733
+  },
+  {
+   "id": "Q81332034",
+   "titles": {
+    "ca": "Casa-fàbrica Casas"
+   },
+   "layer": 3,
+   "route_m": 477,
+   "lat": 41.38853,
+   "lon": 2.1769
+  },
+  {
+   "id": "Q17606792",
+   "titles": {
+    "ca": "Sala Imperio"
+   },
+   "layer": 3,
+   "route_m": 477,
+   "lat": 41.38903,
+   "lon": 2.16507
+  },
+  {
+   "id": "Q18644089",
+   "titles": {
+    "es": "Calle de la Diputación (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 479,
+   "lat": 41.38872,
+   "lon": 2.16484
+  },
+  {
+   "id": "Q15136557",
+   "titles": {
+    "ca": "Convent del Carme (Barcelona)",
+    "es": "Convento del Carmen (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 479,
+   "lat": 41.38211,
+   "lon": 2.16898
+  },
+  {
+   "id": "Q9023922",
+   "titles": {
+    "es": "Los Caracoles"
+   },
+   "layer": 2,
+   "route_m": 480,
+   "lat": 41.37969,
+   "lon": 2.17651
+  },
+  {
+   "id": "Q123819136",
+   "titles": {
+    "ca": "Cases Fills de Pau Ribas"
+   },
+   "layer": 3,
+   "route_m": 480,
+   "lat": 41.38988,
+   "lon": 2.17448
+  },
+  {
+   "id": "Q123156326",
+   "titles": {
+    "ca": "Casa Joan Anglada (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 480,
+   "lat": 41.38091,
+   "lon": 2.17159
+  },
+  {
+   "id": "Q130391580",
+   "titles": {
+    "ca": "Casa del carrer d'en Mònec, 6-8 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 481,
+   "lat": 41.38841,
+   "lon": 2.17794
+  },
+  {
+   "id": "Q19256237",
+   "titles": {
+    "ca": "Casa Salvadó"
+   },
+   "layer": 3,
+   "route_m": 482,
+   "lat": 41.39083,
+   "lon": 2.17278
+  }
+ ]
+}

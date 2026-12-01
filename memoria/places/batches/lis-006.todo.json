@@ -1,0 +1,212 @@
+{
+ "batch": "lis-006",
+ "city": "lis",
+ "places": [
+  {
+   "id": "Q1657876",
+   "titles": {
+    "pt": "Igreja do Loreto",
+    "es": "Iglesia de Loreto (Lisboa)"
+   },
+   "layer": 3,
+   "route_m": 587,
+   "lat": 38.71083,
+   "lon": -9.14278
+  },
+  {
+   "id": "Q10343917",
+   "titles": {
+    "es": "Palacio Alverca"
+   },
+   "layer": 3,
+   "route_m": 595,
+   "lat": 38.71588,
+   "lon": -9.13986
+  },
+  {
+   "id": "Q17390046",
+   "titles": {
+    "pt": "Casa do Ferreira das Tabuletas"
+   },
+   "layer": 3,
+   "route_m": 596,
+   "lat": 38.712,
+   "lon": -9.142
+  },
+  {
+   "id": "Q10343973",
+   "titles": {
+    "pt": "Palácio Sinel de Cordes"
+   },
+   "layer": 3,
+   "route_m": 599,
+   "lat": 38.71611,
+   "lon": -9.125
+  },
+  {
+   "id": "Q531789",
+   "titles": {
+    "pt": "Estação Ferroviária de Lisboa-Santa Apolónia"
+   },
+   "layer": 2,
+   "route_m": 606,
+   "lat": 38.71366,
+   "lon": -9.12321
+  },
+  {
+   "id": "Q1377256",
+   "titles": {
+    "en": "European Union Drugs Agency"
+   },
+   "layer": 2,
+   "route_m": 612,
+   "lat": 38.70572,
+   "lon": -9.14307
+  },
+  {
+   "id": "Q1370629",
+   "titles": {
+    "pt": "Praça de Luís de Camões",
+    "es": "Praça Luís de Camões"
+   },
+   "layer": 2,
+   "route_m": 620,
+   "lat": 38.71056,
+   "lon": -9.14333
+  },
+  {
+   "id": "Q136390741",
+   "titles": {
+    "en": "Bristol Club"
+   },
+   "layer": 3,
+   "route_m": 621,
+   "lat": 38.71567,
+   "lon": -9.14028
+  },
+  {
+   "id": "Q10332143",
+   "titles": {
+    "pt": "Monumento a Camões",
+    "en": "Camões Monument"
+   },
+   "layer": 2,
+   "route_m": 624,
+   "lat": 38.7105,
+   "lon": -9.1434
+  },
+  {
+   "id": "Q2119362",
+   "titles": {
+    "en": "Queer Lisboa International Queer Film Festival",
+    "ca": "Festival de Cinema Gai i Lèsbic de Lisboa"
+   },
+   "layer": 3,
+   "route_m": 624,
+   "lat": 38.70278,
+   "lon": -9.14028
+  },
+  {
+   "id": "Q3068026",
+   "titles": {
+    "es": "Feira da Ladra"
+   },
+   "layer": 3,
+   "route_m": 632,
+   "lat": 38.7158,
+   "lon": -9.12417
+  },
+  {
+   "id": "Q7689027",
+   "titles": {
+    "en": "Tavares (restaurant)"
+   },
+   "layer": 3,
+   "route_m": 642,
+   "lat": 38.71135,
+   "lon": -9.14316
+  },
+  {
+   "id": "Q1108805",
+   "titles": {
+    "pt": "Coliseu dos Recreios",
+    "es": "Coliseu dos Recreios"
+   },
+   "layer": 2,
+   "route_m": 661,
+   "lat": 38.71675,
+   "lon": -9.14017
+  },
+  {
+   "id": "Q2676124",
+   "titles": {
+    "es": "Hotel Avenida Palace"
+   },
+   "layer": 3,
+   "route_m": 683,
+   "lat": 38.71481,
+   "lon": -9.14128
+  },
+  {
+   "id": "Q389608",
+   "titles": {
+    "pt": "Estação Ferroviária do Cais do Sodré",
+    "en": "Cais do Sodré railway station"
+   },
+   "layer": 2,
+   "route_m": 700,
+   "lat": 38.70583,
+   "lon": -9.14417
+  },
+  {
+   "id": "Q1339983",
+   "titles": {
+    "en": "Encarnação, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 703,
+   "lat": 38.7125,
+   "lon": -9.14306
+  },
+  {
+   "id": "Q182737",
+   "titles": {
+    "en": "Mercês, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 703,
+   "lat": 38.7125,
+   "lon": -9.14306
+  },
+  {
+   "id": "Q2398804",
+   "titles": {
+    "en": "Teatro Politeama, Lisbon"
+   },
+   "layer": 3,
+   "route_m": 711,
+   "lat": 38.71656,
+   "lon": -9.14094
+  },
+  {
+   "id": "Q122688193",
+   "titles": {
+    "pt": "Cais do Sodré"
+   },
+   "layer": 2,
+   "route_m": 717,
+   "lat": 38.70661,
+   "lon": -9.14458
+  },
+  {
+   "id": "Q10276609",
+   "titles": {
+    "es": "Estrela d'Ouro"
+   },
+   "layer": 3,
+   "route_m": 733,
+   "lat": 38.72002,
+   "lon": -9.1304
+  }
+ ]
+}

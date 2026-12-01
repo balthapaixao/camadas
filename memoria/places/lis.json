@@ -1,8 +1,8 @@
 {
  "city": "lis",
  "built": "2026-12-01",
- "source": "tools/collect.html: Wikipedia geosearch in pt, en, es, ca; merged by Wikidata item; total = summed 30-day pageviews",
- "coverage": "route corridor only (places within 40 m of the simulated Lisbon route). Thresholds and counts are from the whole test box. Run tools/collect.html for every place in the box.",
+ "source": "scripts/memory.py collect: Wikipedia geosearch in pt, en, es, ca; merged by Wikidata item; total = summed 30-day pageviews",
+ "coverage": "every geotagged article in the box",
  "box": [
   38.7,
   -9.15,
@@ -17,8 +17,8 @@
  ],
  "thresholds_total_views_30d": [
   1827,
-  1210,
-  146
+  1155,
+  143
  ],
  "articles_per_lang": {
   "pt": 103,
@@ -26,7 +26,7 @@
   "es": 65,
   "ca": 30
  },
- "places_in_box": 205,
+ "places_in_box": 203,
  "excluded": {
   "Q815177": "Siege of Lisbon: an event, not a place (candidate for memoria/lis.md)",
   "Q118906960": "Padrão da Légua: a place in Matosinhos with wrong coordinates on pt.wikipedia"
@@ -36,241 +36,3055 @@
    "id": "Q636780",
    "lat": 38.71389,
    "lon": -9.13361,
-   "layer": 0,
-   "total": 5143,
-   "views": {
-    "pt": 1604,
-    "en": 3034,
-    "es": 496,
-    "ca": 9
-   },
    "titles": {
     "pt": "Castelo de São Jorge",
     "en": "São Jorge Castle",
     "es": "Castillo de San Jorge (Lisboa)",
     "ca": "Castell de Sant Jordi de Lisboa"
    },
+   "views": {
+    "pt": 1604,
+    "en": 3034,
+    "es": 496,
+    "ca": 9
+   },
+   "total": 5143,
+   "layer": 0,
    "route_m": 10
   },
   {
    "id": "Q432290",
    "lat": 38.70972,
    "lon": -9.13306,
-   "layer": 0,
-   "total": 3851,
-   "views": {
-    "pt": 866,
-    "en": 2360,
-    "es": 625
-   },
    "titles": {
     "pt": "Sé de Lisboa",
     "en": "Lisbon Cathedral",
     "es": "Catedral de Lisboa"
    },
+   "views": {
+    "pt": 866,
+    "en": 2360,
+    "es": 625
+   },
+   "total": 3851,
+   "layer": 0,
    "route_m": 25
   },
   {
    "id": "Q985517",
    "lat": 38.71222,
    "lon": -9.13,
-   "layer": 0,
-   "total": 2974,
-   "views": {
-    "pt": 363,
-    "en": 2611
-   },
    "titles": {
     "pt": "Alfama",
     "en": "Alfama"
    },
+   "views": {
+    "pt": 363,
+    "en": 2611
+   },
+   "total": 2974,
+   "layer": 0,
    "route_m": 3
+  },
+  {
+   "id": "Q168001",
+   "lat": 38.71222,
+   "lon": -9.13944,
+   "titles": {
+    "pt": "Elevador de Santa Justa",
+    "en": "Santa Justa Lift",
+    "es": "Elevador de Santa Justa"
+   },
+   "views": {
+    "pt": 580,
+    "en": 2069,
+    "es": 292
+   },
+   "total": 2941,
+   "layer": 0,
+   "route_m": 463
+  },
+  {
+   "id": "Q1549270",
+   "lat": 38.71389,
+   "lon": -9.13944,
+   "titles": {
+    "pt": "Praça D. Pedro IV",
+    "en": "Rossio",
+    "es": "Plaza Pedro IV"
+   },
+   "views": {
+    "pt": 1203,
+    "en": 1234,
+    "es": 170
+   },
+   "total": 2607,
+   "layer": 0,
+   "route_m": 516
+  },
+  {
+   "id": "Q1470414",
+   "lat": 38.71222,
+   "lon": -9.14,
+   "titles": {
+    "pt": "Convento do Carmo (Lisboa)",
+    "en": "Carmo Convent",
+    "es": "Convento do Carmo (Lisboa)",
+    "ca": "Convento do Carmo (Lisboa)"
+   },
+   "views": {
+    "pt": 594,
+    "en": 1237,
+    "es": 218,
+    "ca": 22
+   },
+   "total": 2071,
+   "layer": 0,
+   "route_m": 491
+  },
+  {
+   "id": "Q958917",
+   "lat": 38.70853,
+   "lon": -9.14252,
+   "titles": {
+    "en": "PIDE"
+   },
+   "views": {
+    "en": 2036
+   },
+   "total": 2036,
+   "layer": 0,
+   "route_m": 515
+  },
+  {
+   "id": "Q1776168",
+   "lat": 38.71472,
+   "lon": -9.1275,
+   "titles": {
+    "pt": "Igreja de São Vicente de Fora",
+    "en": "Monastery of São Vicente de Fora",
+    "es": "Iglesia de San Vicente de Fora"
+   },
+   "views": {
+    "pt": 903,
+    "en": 836,
+    "es": 285
+   },
+   "total": 2024,
+   "layer": 0,
+   "route_m": 337
   },
   {
    "id": "Q637590",
    "lat": 38.7084,
    "lon": -9.1368,
-   "layer": 0,
-   "total": 2014,
-   "views": {
-    "en": 1754,
-    "es": 260
-   },
    "titles": {
     "en": "Rua Augusta Arch",
     "es": "Arco de la Rua Augusta"
    },
+   "views": {
+    "en": 1754,
+    "es": 260
+   },
+   "total": 2014,
+   "layer": 0,
    "route_m": 22
+  },
+  {
+   "id": "Q790492",
+   "lat": 38.72028,
+   "lon": -9.14583,
+   "titles": {
+    "en": "Avenida da Liberdade",
+    "es": "Avenida da Liberdade (Lisboa)",
+    "ca": "Avenida da Liberdade"
+   },
+   "views": {
+    "en": 1734,
+    "es": 116,
+    "ca": 6
+   },
+   "total": 1856,
+   "layer": 0,
+   "route_m": 1285
   },
   {
    "id": "Q999002",
    "lat": 38.70778,
    "lon": -9.13639,
-   "layer": 0,
-   "total": 1827,
-   "views": {
-    "pt": 1347,
-    "es": 454,
-    "ca": 26
-   },
    "titles": {
     "pt": "Praça do Comércio",
     "es": "Praça do Comércio",
     "ca": "Praça do Comércio"
    },
+   "views": {
+    "pt": 1347,
+    "es": 454,
+    "ca": 26
+   },
+   "total": 1827,
+   "layer": 0,
    "route_m": 5
+  },
+  {
+   "id": "Q959567",
+   "lat": 38.71585,
+   "lon": -9.14163,
+   "titles": {
+    "pt": "Praça dos Restauradores",
+    "en": "Restauradores Square",
+    "es": "Praça dos Restauradores",
+    "ca": "Praça dos Restauradores"
+   },
+   "views": {
+    "pt": 1114,
+    "en": 365,
+    "es": 82,
+    "ca": 8
+   },
+   "total": 1569,
+   "layer": 1,
+   "route_m": 739
+  },
+  {
+   "id": "Q1939953",
+   "lat": 38.70728,
+   "lon": -9.13822,
+   "titles": {
+    "en": "Ribeira Palace",
+    "es": "Palacio de Ribeira",
+    "ca": "Palau de Ribeira"
+   },
+   "views": {
+    "en": 1267,
+    "es": 247,
+    "ca": 2
+   },
+   "total": 1516,
+   "layer": 1,
+   "route_m": 160
+  },
+  {
+   "id": "Q1110488",
+   "lat": 38.71472,
+   "lon": -9.1275,
+   "titles": {
+    "pt": "Patriarcado de Lisboa",
+    "en": "Patriarchate of Lisbon",
+    "es": "Patriarcado de Lisboa"
+   },
+   "views": {
+    "pt": 597,
+    "en": 477,
+    "es": 273
+   },
+   "total": 1347,
+   "layer": 1,
+   "route_m": 337
+  },
+  {
+   "id": "Q1280906",
+   "lat": 38.7126,
+   "lon": -9.14048,
+   "titles": {
+    "en": "National Republican Guard (Portugal)"
+   },
+   "views": {
+    "en": 1331
+   },
+   "total": 1331,
+   "layer": 1,
+   "route_m": 550
   },
   {
    "id": "Q2976487",
    "lat": 38.71,
    "lon": -9.13361,
-   "layer": 1,
-   "total": 1278,
-   "views": {
-    "pt": 258,
-    "en": 811,
-    "es": 209
-   },
    "titles": {
     "pt": "Igreja de Santo António de Lisboa",
     "en": "Church of Saint Anthony of Lisbon",
     "es": "Iglesia de San Antonio (Lisboa)"
    },
+   "views": {
+    "pt": 258,
+    "en": 811,
+    "es": 209
+   },
+   "total": 1278,
+   "layer": 1,
    "route_m": 28
+  },
+  {
+   "id": "Q99636",
+   "lat": 38.71611,
+   "lon": -9.14278,
+   "titles": {
+    "en": "Ascensor da Glória",
+    "es": "Elevador de la Gloria",
+    "ca": "Elevador de la Glòria"
+   },
+   "views": {
+    "en": 1139,
+    "es": 123,
+    "ca": 3
+   },
+   "total": 1265,
+   "layer": 1,
+   "route_m": 843
+  },
+  {
+   "id": "Q1638625",
+   "lat": 38.71472,
+   "lon": -9.12694,
+   "titles": {
+    "en": "Pantheon of the House of Braganza",
+    "es": "Panteón de los Braganza"
+   },
+   "views": {
+    "en": 1026,
+    "es": 234
+   },
+   "total": 1260,
+   "layer": 1,
+   "route_m": 371
+  },
+  {
+   "id": "Q1866547",
+   "lat": 38.71064,
+   "lon": -9.14114,
+   "titles": {
+    "en": "Livraria Bertrand"
+   },
+   "views": {
+    "en": 1215
+   },
+   "total": 1215,
+   "layer": 1,
+   "route_m": 450
+  },
+  {
+   "id": "Q1601019",
+   "lat": 38.715,
+   "lon": -9.125,
+   "titles": {
+    "pt": "Igreja de Santa Engrácia",
+    "en": "Church of Santa Engrácia",
+    "es": "Panteón Nacional de Portugal"
+   },
+   "views": {
+    "pt": 204,
+    "en": 814,
+    "es": 192
+   },
+   "total": 1210,
+   "layer": 1,
+   "route_m": 522
+  },
+  {
+   "id": "Q1078864",
+   "lat": 38.71361,
+   "lon": -9.14361,
+   "titles": {
+    "pt": "Igreja de São Roque (Lisboa)",
+    "en": "Igreja de São Roque",
+    "es": "Iglesia de San Roque (Lisboa)"
+   },
+   "views": {
+    "pt": 549,
+    "en": 541,
+    "es": 65
+   },
+   "total": 1155,
+   "layer": 1,
+   "route_m": 818
+  },
+  {
+   "id": "Q2547006",
+   "lat": 38.71069,
+   "lon": -9.14205,
+   "titles": {
+    "pt": "Café A Brasileira (Lisboa)",
+    "en": "Café A Brasileira",
+    "es": "Café A Brasileira"
+   },
+   "views": {
+    "pt": 457,
+    "en": 423,
+    "es": 167
+   },
+   "total": 1047,
+   "layer": 2,
+   "route_m": 523
+  },
+  {
+   "id": "Q431458",
+   "lat": 38.71472,
+   "lon": -9.14222,
+   "titles": {
+    "pt": "Estação Ferroviária do Rossio",
+    "en": "Rossio railway station",
+    "es": "Estación de Rossio"
+   },
+   "views": {
+    "pt": 396,
+    "en": 521,
+    "es": 79
+   },
+   "total": 996,
+   "layer": 2,
+   "route_m": 763
+  },
+  {
+   "id": "Q804032",
+   "lat": 38.71139,
+   "lon": -9.13722,
+   "titles": {
+    "pt": "Baixa de Lisboa",
+    "en": "Lisbon Baixa",
+    "ca": "Baixa de Lisboa"
+   },
+   "views": {
+    "pt": 335,
+    "en": 641,
+    "ca": 8
+   },
+   "total": 984,
+   "layer": 2,
+   "route_m": 296
+  },
+  {
+   "id": "Q17488861",
+   "lat": 38.7219,
+   "lon": -9.1478,
+   "titles": {
+    "en": "Novo Banco"
+   },
+   "views": {
+    "en": 979
+   },
+   "total": 979,
+   "layer": 2,
+   "route_m": 1528
+  },
+  {
+   "id": "Q141549595",
+   "lat": 38.71503,
+   "lon": -9.12467,
+   "titles": {
+    "pt": "Panteão Nacional"
+   },
+   "views": {
+    "pt": 807
+   },
+   "total": 807,
+   "layer": 2,
+   "route_m": 548
+  },
+  {
+   "id": "Q5150196",
+   "lat": 38.7139,
+   "lon": -9.13944,
+   "titles": {
+    "pt": "Estátua de D. Pedro IV",
+    "en": "Column of Pedro IV"
+   },
+   "views": {
+    "pt": 595,
+    "en": 203
+   },
+   "total": 798,
+   "layer": 2,
+   "route_m": 516
+  },
+  {
+   "id": "Q3781561",
+   "lat": 38.71222,
+   "lon": -9.13397,
+   "titles": {
+    "en": "Olisipo",
+    "ca": "Olisipo"
+   },
+   "views": {
+    "en": 751,
+    "ca": 6
+   },
+   "total": 757,
+   "layer": 2,
+   "route_m": 184
+  },
+  {
+   "id": "Q601430",
+   "lat": 38.71056,
+   "lon": -9.14222,
+   "titles": {
+    "en": "Chiado",
+    "ca": "Chiado"
+   },
+   "views": {
+    "en": 694,
+    "ca": 8
+   },
+   "total": 702,
+   "layer": 2,
+   "route_m": 530
+  },
+  {
+   "id": "Q1977280",
+   "lat": 38.71474,
+   "lon": -9.13838,
+   "titles": {
+    "en": "Igreja de São Domingos (Lisbon)",
+    "es": "Iglesia de Santo Domingo (Lisboa)"
+   },
+   "views": {
+    "en": 647,
+    "es": 42
+   },
+   "total": 689,
+   "layer": 2,
+   "route_m": 434
+  },
+  {
+   "id": "Q652613",
+   "lat": 38.71222,
+   "lon": -9.145,
+   "titles": {
+    "pt": "Bairro Alto",
+    "en": "Bairro Alto",
+    "es": "Barrio Alto de Lisboa",
+    "ca": "Bairro Alto"
+   },
+   "views": {
+    "pt": 188,
+    "en": 438,
+    "es": 51,
+    "ca": 2
+   },
+   "total": 679,
+   "layer": 2,
+   "route_m": 828
+  },
+  {
+   "id": "Q1305091",
+   "lat": 38.71278,
+   "lon": -9.13889,
+   "titles": {
+    "pt": "Praça da Figueira",
+    "en": "Praça da Figueira",
+    "es": "Praça da Figueira"
+   },
+   "views": {
+    "pt": 236,
+    "en": 391,
+    "es": 37
+   },
+   "total": 664,
+   "layer": 2,
+   "route_m": 485
+  },
+  {
+   "id": "Q99642",
+   "lat": 38.71786,
+   "lon": -9.14177,
+   "titles": {
+    "pt": "Elevador do Lavra"
+   },
+   "views": {
+    "pt": 597
+   },
+   "total": 597,
+   "layer": 2,
+   "route_m": 843
+  },
+  {
+   "id": "Q16990265",
+   "lat": 38.71585,
+   "lon": -9.14163,
+   "titles": {
+    "pt": "Monumento aos Restauradores",
+    "en": "Monument to the Restorers",
+    "es": "Monumento de los Restauradores"
+   },
+   "views": {
+    "pt": 301,
+    "en": 242,
+    "es": 51
+   },
+   "total": 594,
+   "layer": 2,
+   "route_m": 739
+  },
+  {
+   "id": "Q1146936",
+   "lat": 38.70944,
+   "lon": -9.14167,
+   "titles": {
+    "pt": "Teatro Nacional de São Carlos",
+    "en": "Teatro Nacional de São Carlos",
+    "es": "Teatro Nacional de São Carlos",
+    "ca": "Teatro Nacional de São Carlos"
+   },
+   "views": {
+    "pt": 241,
+    "en": 254,
+    "es": 39,
+    "ca": 6
+   },
+   "total": 540,
+   "layer": 2,
+   "route_m": 448
+  },
+  {
+   "id": "Q378372",
+   "lat": 38.70873,
+   "lon": -9.13815,
+   "titles": {
+    "en": "Banco de Portugal",
+    "es": "Banco de Portugal"
+   },
+   "views": {
+    "en": 444,
+    "es": 66
+   },
+   "total": 510,
+   "layer": 2,
+   "route_m": 135
   },
   {
    "id": "Q18476235",
    "lat": 38.70751,
    "lon": -9.13646,
-   "layer": 2,
-   "total": 423,
-   "views": {
-    "en": 423
-   },
    "titles": {
     "en": "Statue of José I of Portugal"
    },
+   "views": {
+    "en": 423
+   },
+   "total": 423,
+   "layer": 2,
    "route_m": 5
+  },
+  {
+   "id": "Q10345195",
+   "lat": 38.71907,
+   "lon": -9.14639,
+   "titles": {
+    "pt": "Parque Mayer",
+    "en": "Parque Mayer, Lisbon"
+   },
+   "views": {
+    "pt": 325,
+    "en": 44
+   },
+   "total": 369,
+   "layer": 2,
+   "route_m": 1259
+  },
+  {
+   "id": "Q1377256",
+   "lat": 38.70572,
+   "lon": -9.14307,
+   "titles": {
+    "en": "European Union Drugs Agency"
+   },
+   "views": {
+    "en": 364
+   },
+   "total": 364,
+   "layer": 2,
+   "route_m": 612
+  },
+  {
+   "id": "Q2700618",
+   "lat": 38.70911,
+   "lon": -9.13269,
+   "titles": {
+    "en": "Casa dos Bicos",
+    "es": "Casa dos Bicos"
+   },
+   "views": {
+    "en": 251,
+    "es": 106
+   },
+   "total": 357,
+   "layer": 2,
+   "route_m": 98
+  },
+  {
+   "id": "Q15296483",
+   "lat": 38.70853,
+   "lon": -9.14252,
+   "titles": {
+    "en": "General Directorate of Security (Portugal)"
+   },
+   "views": {
+    "en": 353
+   },
+   "total": 353,
+   "layer": 2,
+   "route_m": 515
+  },
+  {
+   "id": "Q922693",
+   "lat": 38.70564,
+   "lon": -9.14216,
+   "titles": {
+    "en": "European Maritime Safety Agency",
+    "es": "Agencia Europea de Seguridad Marítima"
+   },
+   "views": {
+    "en": 291,
+    "es": 28
+   },
+   "total": 319,
+   "layer": 2,
+   "route_m": 542
+  },
+  {
+   "id": "Q1108805",
+   "lat": 38.71675,
+   "lon": -9.14017,
+   "titles": {
+    "pt": "Coliseu dos Recreios",
+    "es": "Coliseu dos Recreios"
+   },
+   "views": {
+    "pt": 275,
+    "es": 43
+   },
+   "total": 318,
+   "layer": 2,
+   "route_m": 661
+  },
+  {
+   "id": "Q5116936",
+   "lat": 38.70889,
+   "lon": -9.13417,
+   "titles": {
+    "pt": "Igreja da Conceição Velha",
+    "en": "Church of Nossa Senhora da Conceição Velha"
+   },
+   "views": {
+    "pt": 122,
+    "en": 195
+   },
+   "total": 317,
+   "layer": 2,
+   "route_m": 66
+  },
+  {
+   "id": "Q389608",
+   "lat": 38.70583,
+   "lon": -9.14417,
+   "titles": {
+    "pt": "Estação Ferroviária do Cais do Sodré",
+    "en": "Cais do Sodré railway station"
+   },
+   "views": {
+    "pt": 93,
+    "en": 220
+   },
+   "total": 313,
+   "layer": 2,
+   "route_m": 700
+  },
+  {
+   "id": "Q2415561",
+   "lat": 38.72101,
+   "lon": -9.14562,
+   "titles": {
+    "en": "Euronext Lisbon"
+   },
+   "views": {
+    "en": 306
+   },
+   "total": 306,
+   "layer": 2,
+   "route_m": 1317
+  },
+  {
+   "id": "Q28226115",
+   "lat": 38.70694,
+   "lon": -9.14556,
+   "titles": {
+    "en": "Time Out Market Lisboa"
+   },
+   "views": {
+    "en": 295
+   },
+   "total": 295,
+   "layer": 2,
+   "route_m": 797
+  },
+  {
+   "id": "Q99630",
+   "lat": 38.70861,
+   "lon": -9.14694,
+   "titles": {
+    "en": "Ascensor da Bica"
+   },
+   "views": {
+    "en": 295
+   },
+   "total": 295,
+   "layer": 2,
+   "route_m": 898
+  },
+  {
+   "id": "Q17117463",
+   "lat": 38.71699,
+   "lon": -9.13087,
+   "titles": {
+    "en": "Graça Convent",
+    "es": "Convento de Gracia (Lisboa)"
+   },
+   "views": {
+    "en": 244,
+    "es": 42
+   },
+   "total": 286,
+   "layer": 2,
+   "route_m": 411
+  },
+  {
+   "id": "Q1370629",
+   "lat": 38.71056,
+   "lon": -9.14333,
+   "titles": {
+    "pt": "Praça de Luís de Camões",
+    "es": "Praça Luís de Camões"
+   },
+   "views": {
+    "pt": 218,
+    "es": 46
+   },
+   "total": 264,
+   "layer": 2,
+   "route_m": 620
+  },
+  {
+   "id": "Q23020255",
+   "lat": 38.7,
+   "lon": -9.13333,
+   "titles": {
+    "pt": "Assassinato de Sidónio Pais",
+    "en": "Assassination of Sidónio Pais"
+   },
+   "views": {
+    "pt": 124,
+    "en": 127
+   },
+   "total": 251,
+   "layer": 2,
+   "route_m": 876
+  },
+  {
+   "id": "Q116125",
+   "lat": 38.7148,
+   "lon": -9.1398,
+   "titles": {
+    "en": "D. Maria II National Theatre",
+    "es": "Teatro Nacional Doña María II"
+   },
+   "views": {
+    "en": 205,
+    "es": 45
+   },
+   "total": 250,
+   "layer": 2,
+   "route_m": 556
+  },
+  {
+   "id": "Q742117",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "en": "Estremadura Province (1936–1976)",
+    "ca": "Estremadura"
+   },
+   "views": {
+    "en": 234,
+    "ca": 14
+   },
+   "total": 248,
+   "layer": 2,
+   "route_m": 218
+  },
+  {
+   "id": "Q20716902",
+   "lat": 38.71547,
+   "lon": -9.13658,
+   "titles": {
+    "pt": "Praça Martim Moniz",
+    "en": "Praça Martim Moniz"
+   },
+   "views": {
+    "pt": 103,
+    "en": 131
+   },
+   "total": 234,
+   "layer": 2,
+   "route_m": 320
+  },
+  {
+   "id": "Q5994073",
+   "lat": 38.71028,
+   "lon": -9.135,
+   "titles": {
+    "pt": "Igreja da Madalena",
+    "en": "Igreja da Madalena",
+    "es": "Iglesia de la Madalena"
+   },
+   "views": {
+    "pt": 86,
+    "en": 128,
+    "es": 19
+   },
+   "total": 233,
+   "layer": 2,
+   "route_m": 105
+  },
+  {
+   "id": "Q10332143",
+   "lat": 38.7105,
+   "lon": -9.1434,
+   "titles": {
+    "pt": "Monumento a Camões",
+    "en": "Camões Monument"
+   },
+   "views": {
+    "pt": 101,
+    "en": 122
+   },
+   "total": 223,
+   "layer": 2,
+   "route_m": 624
+  },
+  {
+   "id": "Q133501412",
+   "lat": 38.71064,
+   "lon": -9.14211,
+   "titles": {
+    "en": "Statue of Fernando Pessoa"
+   },
+   "views": {
+    "en": 210
+   },
+   "total": 210,
+   "layer": 2,
+   "route_m": 525
+  },
+  {
+   "id": "Q959578",
+   "lat": 38.71932,
+   "lon": -9.1457,
+   "titles": {
+    "pt": "Palácio Lima Mayer",
+    "en": "Palacete Mayer",
+    "es": "Palacio Lima Mayer"
+   },
+   "views": {
+    "pt": 155,
+    "en": 29,
+    "es": 16
+   },
+   "total": 200,
+   "layer": 2,
+   "route_m": 1219
+  },
+  {
+   "id": "Q9678396",
+   "lat": 38.72194,
+   "lon": -9.13972,
+   "titles": {
+    "pt": "Campo dos Mártires da Pátria"
+   },
+   "views": {
+    "pt": 197
+   },
+   "total": 197,
+   "layer": 2,
+   "route_m": 1045
   },
   {
    "id": "Q7232693",
    "lat": 38.70855,
    "lon": -9.1364,
-   "layer": 2,
-   "total": 196,
-   "views": {
-    "en": 184,
-    "es": 12
-   },
    "titles": {
     "en": "Supreme Court of Justice (Portugal)",
     "es": "Supremo Tribunal de Justicia de Portugal"
    },
+   "views": {
+    "en": 184,
+    "es": 12
+   },
+   "total": 196,
+   "layer": 2,
    "route_m": 15
+  },
+  {
+   "id": "Q10332162",
+   "lat": 38.7195,
+   "lon": -9.14531,
+   "titles": {
+    "pt": "Monumento aos Mortos da Grande Guerra",
+    "en": "Monument to the Fallen in the Great War"
+   },
+   "views": {
+    "pt": 102,
+    "en": 90
+   },
+   "total": 192,
+   "layer": 2,
+   "route_m": 1200
+  },
+  {
+   "id": "Q531789",
+   "lat": 38.71366,
+   "lon": -9.12321,
+   "titles": {
+    "pt": "Estação Ferroviária de Lisboa-Santa Apolónia"
+   },
+   "views": {
+    "pt": 191
+   },
+   "total": 191,
+   "layer": 2,
+   "route_m": 606
+  },
+  {
+   "id": "Q10316373",
+   "lat": 38.71194,
+   "lon": -9.14083,
+   "titles": {
+    "pt": "Largo do Carmo (Lisboa)"
+   },
+   "views": {
+    "pt": 187
+   },
+   "total": 187,
+   "layer": 2,
+   "route_m": 515
+  },
+  {
+   "id": "Q25421369",
+   "lat": 38.7104,
+   "lon": -9.1414,
+   "titles": {
+    "en": "Basilica of Our Lady of the Martyrs, Lisbon",
+    "es": "Basílica de Nuestra Señora de los Mártires"
+   },
+   "views": {
+    "en": 145,
+    "es": 36
+   },
+   "total": 181,
+   "layer": 2,
+   "route_m": 458
+  },
+  {
+   "id": "Q20059161",
+   "lat": 38.7082,
+   "lon": -9.1386,
+   "titles": {
+    "en": "Lisbon City Hall",
+    "es": "Ayuntamiento de Lisboa"
+   },
+   "views": {
+    "en": 149,
+    "es": 31
+   },
+   "total": 180,
+   "layer": 2,
+   "route_m": 179
+  },
+  {
+   "id": "Q1954395",
+   "lat": 38.7111,
+   "lon": -9.1275,
+   "titles": {
+    "pt": "Museu do Fado",
+    "en": "Fado Museum",
+    "es": "Museo del Fado"
+   },
+   "views": {
+    "pt": 80,
+    "en": 75,
+    "es": 22
+   },
+   "total": 177,
+   "layer": 2,
+   "route_m": 239
+  },
+  {
+   "id": "Q4294291",
+   "lat": 38.70821,
+   "lon": -9.13524,
+   "titles": {
+    "en": "Ministry of Home Affairs (Portugal)"
+   },
+   "views": {
+    "en": 169
+   },
+   "total": 169,
+   "layer": 2,
+   "route_m": 98
+  },
+  {
+   "id": "Q1508253",
+   "lat": 38.70667,
+   "lon": -9.13405,
+   "titles": {
+    "pt": "Terminal Fluvial do Terreiro do Paço",
+    "en": "South and Southeast railway station"
+   },
+   "views": {
+    "pt": 123,
+    "en": 40
+   },
+   "total": 163,
+   "layer": 2,
+   "route_m": 224
+  },
+  {
+   "id": "Q122688193",
+   "lat": 38.70661,
+   "lon": -9.14458,
+   "titles": {
+    "pt": "Cais do Sodré"
+   },
+   "views": {
+    "pt": 156
+   },
+   "total": 156,
+   "layer": 2,
+   "route_m": 717
+  },
+  {
+   "id": "Q5994220",
+   "lat": 38.71218,
+   "lon": -9.12796,
+   "titles": {
+    "pt": "Igreja de Santo Estêvão (Lisboa)",
+    "en": "Igreja de Santo Estêvão (Lisbon)",
+    "es": "Iglesia de Santo Estêvão (Lisboa)"
+   },
+   "views": {
+    "pt": 70,
+    "en": 55,
+    "es": 27
+   },
+   "total": 152,
+   "layer": 2,
+   "route_m": 179
+  },
+  {
+   "id": "Q10286950",
+   "lat": 38.72109,
+   "lon": -9.13505,
+   "titles": {
+    "pt": "Fábrica de Cerâmica da Viúva Lamego"
+   },
+   "views": {
+    "pt": 146
+   },
+   "total": 146,
+   "layer": 2,
+   "route_m": 812
+  },
+  {
+   "id": "Q4294790",
+   "lat": 38.70766,
+   "lon": -9.13389,
+   "titles": {
+    "en": "Ministry of Finance (Portugal)"
+   },
+   "views": {
+    "en": 143
+   },
+   "total": 143,
+   "layer": 2,
+   "route_m": 201
+  },
+  {
+   "id": "Q25445164",
+   "lat": 38.71086,
+   "lon": -9.13439,
+   "titles": {
+    "en": "Penafiel Palace"
+   },
+   "views": {
+    "en": 142
+   },
+   "total": 142,
+   "layer": 3,
+   "route_m": 143
+  },
+  {
+   "id": "Q1343207",
+   "lat": 38.71806,
+   "lon": -9.14583,
+   "titles": {
+    "pt": "Hot Clube de Portugal",
+    "en": "Hot Club of Portugal"
+   },
+   "views": {
+    "pt": 108,
+    "en": 33
+   },
+   "total": 141,
+   "layer": 3,
+   "route_m": 1167
+  },
+  {
+   "id": "Q138324",
+   "lat": 38.714,
+   "lon": -9.14781,
+   "titles": {
+    "en": "Constitutional Court (Portugal)",
+    "es": "Tribunal Constitucional (Portugal)"
+   },
+   "views": {
+    "en": 130,
+    "es": 11
+   },
+   "total": 141,
+   "layer": 3,
+   "route_m": 1139
+  },
+  {
+   "id": "Q10343928",
+   "lat": 38.71246,
+   "lon": -9.1316,
+   "titles": {
+    "pt": "Palácio Belmonte",
+    "en": "Palácio Belmonte"
+   },
+   "views": {
+    "pt": 87,
+    "en": 53
+   },
+   "total": 140,
+   "layer": 3,
+   "route_m": 61
+  },
+  {
+   "id": "Q10348128",
+   "lat": 38.70804,
+   "lon": -9.13922,
+   "titles": {
+    "pt": "Pelourinho de Lisboa",
+    "en": "Pillory of Lisbon",
+    "es": "Picota de Lisboa"
+   },
+   "views": {
+    "pt": 63,
+    "en": 61,
+    "es": 15
+   },
+   "total": 139,
+   "layer": 3,
+   "route_m": 235
   },
   {
    "id": "Q5994160",
    "lat": 38.7118,
    "lon": -9.13044,
-   "layer": 3,
-   "total": 138,
-   "views": {
-    "pt": 70,
-    "en": 46,
-    "es": 22
-   },
    "titles": {
     "pt": "Igreja de Santa Luzia (Lisboa)",
     "en": "Igreja de Santa Luzia (Lisbon)",
     "es": "Iglesia de Santa Lucía (Lisboa)"
    },
+   "views": {
+    "pt": 70,
+    "en": 46,
+    "es": 22
+   },
+   "total": 138,
+   "layer": 3,
    "route_m": 18
   },
   {
    "id": "Q17389986",
    "lat": 38.71017,
    "lon": -9.13274,
-   "layer": 3,
-   "total": 135,
-   "views": {
-    "en": 120,
-    "es": 15
-   },
    "titles": {
     "en": "Cadeia do Aljube",
     "es": "Cadeia do Aljube"
    },
-   "route_m": 2
+   "views": {
+    "en": 120,
+    "es": 15
+   },
+   "total": 135,
+   "layer": 3,
+   "route_m": 3
+  },
+  {
+   "id": "Q10344003",
+   "lat": 38.7147,
+   "lon": -9.13499,
+   "titles": {
+    "pt": "Palácio da Rosa"
+   },
+   "views": {
+    "pt": 130
+   },
+   "total": 130,
+   "layer": 3,
+   "route_m": 157
+  },
+  {
+   "id": "Q109590063",
+   "lat": 38.7169,
+   "lon": -9.1371,
+   "titles": {
+    "en": "São José Hospital"
+   },
+   "views": {
+    "en": 129
+   },
+   "total": 129,
+   "layer": 3,
+   "route_m": 457
+  },
+  {
+   "id": "Q1725451",
+   "lat": 38.71083,
+   "lon": -9.13861,
+   "titles": {
+    "pt": "Rua Áurea"
+   },
+   "views": {
+    "pt": 128
+   },
+   "total": 128,
+   "layer": 3,
+   "route_m": 294
+  },
+  {
+   "id": "Q1517035",
+   "lat": 38.707,
+   "lon": -9.146,
+   "titles": {
+    "pt": "Mercado da Ribeira",
+    "es": "Mercado de la Ribeira"
+   },
+   "views": {
+    "pt": 92,
+    "es": 33
+   },
+   "total": 125,
+   "layer": 3,
+   "route_m": 834
+  },
+  {
+   "id": "Q6672039",
+   "lat": 38.71528,
+   "lon": -9.14444,
+   "titles": {
+    "pt": "Jardim de São Pedro de Alcântara",
+    "es": "Jardín de São Pedro de Alcântara"
+   },
+   "views": {
+    "pt": 103,
+    "es": 22
+   },
+   "total": 125,
+   "layer": 3,
+   "route_m": 963
+  },
+  {
+   "id": "Q5994334",
+   "lat": 38.71368,
+   "lon": -9.13141,
+   "titles": {
+    "pt": "Igreja do Menino Deus",
+    "en": "Igreja do Menino Deus"
+   },
+   "views": {
+    "pt": 86,
+    "en": 37
+   },
+   "total": 123,
+   "layer": 3,
+   "route_m": 66
+  },
+  {
+   "id": "Q1342595",
+   "lat": 38.7148,
+   "lon": -9.1398,
+   "titles": {
+    "en": "Estaus Palace",
+    "ca": "Palácio dos Estaus"
+   },
+   "views": {
+    "en": 118,
+    "ca": 3
+   },
+   "total": 121,
+   "layer": 3,
+   "route_m": 556
+  },
+  {
+   "id": "Q6813351",
+   "lat": 38.71889,
+   "lon": -9.13278,
+   "titles": {
+    "pt": "Miradouro da Senhora do Monte"
+   },
+   "views": {
+    "pt": 120
+   },
+   "total": 120,
+   "layer": 3,
+   "route_m": 559
+  },
+  {
+   "id": "Q30255955",
+   "lat": 38.70821,
+   "lon": -9.13854,
+   "titles": {
+    "en": "Lisbon Municipal Chamber"
+   },
+   "views": {
+    "en": 116
+   },
+   "total": 116,
+   "layer": 3,
+   "route_m": 174
+  },
+  {
+   "id": "Q25430174",
+   "lat": 38.70598,
+   "lon": -9.14578,
+   "titles": {
+    "pt": "Desastre do Cais do Sodré"
+   },
+   "views": {
+    "pt": 115
+   },
+   "total": 115,
+   "layer": 3,
+   "route_m": 832
+  },
+  {
+   "id": "Q1168827",
+   "lat": 38.71464,
+   "lon": -9.12711,
+   "titles": {
+    "pt": "Panteão dos Patriarcas de Lisboa",
+    "en": "Pantheon of the Patriarchs of Lisbon"
+   },
+   "views": {
+    "pt": 85,
+    "en": 28
+   },
+   "total": 113,
+   "layer": 3,
+   "route_m": 354
+  },
+  {
+   "id": "Q10299478",
+   "lat": 38.71223,
+   "lon": -9.12595,
+   "titles": {
+    "en": "ISPA – Instituto Universitário",
+    "es": "ISPA – Instituto Universitario"
+   },
+   "views": {
+    "en": 79,
+    "es": 34
+   },
+   "total": 113,
+   "layer": 3,
+   "route_m": 352
+  },
+  {
+   "id": "Q1657876",
+   "lat": 38.71083,
+   "lon": -9.14278,
+   "titles": {
+    "pt": "Igreja do Loreto",
+    "es": "Iglesia de Loreto (Lisboa)"
+   },
+   "views": {
+    "pt": 90,
+    "es": 19
+   },
+   "total": 109,
+   "layer": 3,
+   "route_m": 587
+  },
+  {
+   "id": "Q662515",
+   "lat": 38.7136,
+   "lon": -9.13839,
+   "titles": {
+    "en": "Hospital Real de Todos-os-Santos",
+    "es": "Hospital Real de Todos os Santos"
+   },
+   "views": {
+    "en": 68,
+    "es": 34
+   },
+   "total": 102,
+   "layer": 3,
+   "route_m": 426
+  },
+  {
+   "id": "Q15664663",
+   "lat": 38.7091,
+   "lon": -9.1327,
+   "titles": {
+    "en": "José Saramago Foundation"
+   },
+   "views": {
+    "en": 100
+   },
+   "total": 100,
+   "layer": 3,
+   "route_m": 99
+  },
+  {
+   "id": "Q1657860",
+   "lat": 38.71138,
+   "lon": -9.14829,
+   "titles": {
+    "pt": "Igreja de Santa Catarina (Lisboa)"
+   },
+   "views": {
+    "pt": 98
+   },
+   "total": 98,
+   "layer": 3,
+   "route_m": 1058
+  },
+  {
+   "id": "Q17389997",
+   "lat": 38.71528,
+   "lon": -9.12611,
+   "titles": {
+    "pt": "Campo de Santa Clara"
+   },
+   "views": {
+    "pt": 96
+   },
+   "total": 96,
+   "layer": 3,
+   "route_m": 466
+  },
+  {
+   "id": "Q4294868",
+   "lat": 38.70835,
+   "lon": -9.13722,
+   "titles": {
+    "en": "Ministry of Justice (Portugal)"
+   },
+   "views": {
+    "en": 92
+   },
+   "total": 92,
+   "layer": 3,
+   "route_m": 58
+  },
+  {
+   "id": "Q10298561",
+   "lat": 38.72056,
+   "lon": -9.1361,
+   "titles": {
+    "pt": "Hospital do Desterro"
+   },
+   "views": {
+    "pt": 91
+   },
+   "total": 91,
+   "layer": 3,
+   "route_m": 775
+  },
+  {
+   "id": "Q6839958",
+   "lat": 38.71778,
+   "lon": -9.14528,
+   "titles": {
+    "pt": "Praça da Alegria (Lisboa)"
+   },
+   "views": {
+    "pt": 80
+   },
+   "total": 80,
+   "layer": 3,
+   "route_m": 1111
+  },
+  {
+   "id": "Q10378812",
+   "lat": 38.71886,
+   "lon": -9.14664,
+   "titles": {
+    "pt": "Cineteatro Capitólio"
+   },
+   "views": {
+    "pt": 80
+   },
+   "total": 80,
+   "layer": 3,
+   "route_m": 1268
+  },
+  {
+   "id": "Q1560877",
+   "lat": 38.7138,
+   "lon": -9.139,
+   "titles": {
+    "en": "Rossio Station"
+   },
+   "views": {
+    "en": 74
+   },
+   "total": 74,
+   "layer": 3,
+   "route_m": 478
+  },
+  {
+   "id": "Q28678581",
+   "lat": 38.71251,
+   "lon": -9.13454,
+   "titles": {
+    "pt": "Palácio Vila Flor"
+   },
+   "views": {
+    "pt": 73
+   },
+   "total": 73,
+   "layer": 3,
+   "route_m": 179
+  },
+  {
+   "id": "Q6973518",
+   "lat": 38.70872,
+   "lon": -9.13197,
+   "titles": {
+    "pt": "Instituto Nacional da Propriedade Industrial (Portugal)",
+    "en": "National Industrial Property Institute (Portugal)"
+   },
+   "views": {
+    "pt": 53,
+    "en": 17
+   },
+   "total": 70,
+   "layer": 3,
+   "route_m": 171
+  },
+  {
+   "id": "Q17118524",
+   "lat": 38.71283,
+   "lon": -9.13556,
+   "titles": {
+    "pt": "Igreja de São Cristóvão (Lisboa)"
+   },
+   "views": {
+    "pt": 67
+   },
+   "total": 67,
+   "layer": 3,
+   "route_m": 215
+  },
+  {
+   "id": "Q17390046",
+   "lat": 38.712,
+   "lon": -9.142,
+   "titles": {
+    "pt": "Casa do Ferreira das Tabuletas"
+   },
+   "views": {
+    "pt": 65
+   },
+   "total": 65,
+   "layer": 3,
+   "route_m": 596
+  },
+  {
+   "id": "Q2398804",
+   "lat": 38.71656,
+   "lon": -9.14094,
+   "titles": {
+    "en": "Teatro Politeama, Lisbon"
+   },
+   "views": {
+    "en": 64
+   },
+   "total": 64,
+   "layer": 3,
+   "route_m": 711
+  },
+  {
+   "id": "Q48861047",
+   "lat": 38.71955,
+   "lon": -9.14317,
+   "titles": {
+    "pt": "Igreja de São José dos Carpinteiros"
+   },
+   "views": {
+    "pt": 62
+   },
+   "total": 62,
+   "layer": 3,
+   "route_m": 1049
+  },
+  {
+   "id": "Q25430511",
+   "lat": 38.7143,
+   "lon": -9.13268,
+   "titles": {
+    "pt": "Porta do Moniz"
+   },
+   "views": {
+    "pt": 61
+   },
+   "total": 61,
+   "layer": 3,
+   "route_m": 73
+  },
+  {
+   "id": "Q1146790",
+   "lat": 38.71222,
+   "lon": -9.14,
+   "titles": {
+    "es": "Museo Arqueológico do Carmo"
+   },
+   "views": {
+    "es": 61
+   },
+   "total": 61,
+   "layer": 3,
+   "route_m": 491
+  },
+  {
+   "id": "Q10300798",
+   "lat": 38.71115,
+   "lon": -9.12944,
+   "titles": {
+    "pt": "Igreja de São Miguel (Lisboa)"
+   },
+   "views": {
+    "pt": 57
+   },
+   "total": 57,
+   "layer": 3,
+   "route_m": 92
+  },
+  {
+   "id": "Q61929567",
+   "lat": 38.71306,
+   "lon": -9.14972,
+   "titles": {
+    "pt": "Convento de Nossa Senhora de Jesus"
+   },
+   "views": {
+    "pt": 57
+   },
+   "total": 57,
+   "layer": 3,
+   "route_m": 1239
+  },
+  {
+   "id": "Q10343973",
+   "lat": 38.71611,
+   "lon": -9.125,
+   "titles": {
+    "pt": "Palácio Sinel de Cordes"
+   },
+   "views": {
+    "pt": 57
+   },
+   "total": 57,
+   "layer": 3,
+   "route_m": 599
+  },
+  {
+   "id": "Q10292263",
+   "lat": 38.71,
+   "lon": -9.14,
+   "titles": {
+    "en": "Grémio Literário (Lisbon)"
+   },
+   "views": {
+    "en": 56
+   },
+   "total": 56,
+   "layer": 3,
+   "route_m": 329
+  },
+  {
+   "id": "Q1817021",
+   "lat": 38.71138,
+   "lon": -9.14817,
+   "titles": {
+    "en": "Santa Catarina, Lisbon"
+   },
+   "views": {
+    "en": 55
+   },
+   "total": 55,
+   "layer": 3,
+   "route_m": 1048
+  },
+  {
+   "id": "Q105428841",
+   "lat": 38.72133,
+   "lon": -9.14878,
+   "titles": {
+    "pt": "Embaixada das Filipinas em Lisboa",
+    "en": "Embassy of the Philippines, Lisbon"
+   },
+   "views": {
+    "pt": 9,
+    "en": 44
+   },
+   "total": 53,
+   "layer": 3,
+   "route_m": 1564
+  },
+  {
+   "id": "Q1567082",
+   "lat": 38.71083,
+   "lon": -9.14611,
+   "titles": {
+    "en": "Palace of the Counts of Azambuja"
+   },
+   "views": {
+    "en": 51
+   },
+   "total": 51,
+   "layer": 3,
+   "route_m": 859
+  },
+  {
+   "id": "Q3775604",
+   "lat": 38.71315,
+   "lon": -9.14966,
+   "titles": {
+    "es": "Academia de las Ciencias de Lisboa"
+   },
+   "views": {
+    "es": 47
+   },
+   "total": 47,
+   "layer": 3,
+   "route_m": 1238
+  },
+  {
+   "id": "Q473021",
+   "lat": 38.7168,
+   "lon": -9.1357,
+   "titles": {
+    "en": "Martim Moniz Station"
+   },
+   "views": {
+    "en": 46
+   },
+   "total": 46,
+   "layer": 3,
+   "route_m": 375
+  },
+  {
+   "id": "Q1092430",
+   "lat": 38.71681,
+   "lon": -9.14139,
+   "titles": {
+    "pt": "Cinema Odéon"
+   },
+   "views": {
+    "pt": 45
+   },
+   "total": 45,
+   "layer": 3,
+   "route_m": 758
+  },
+  {
+   "id": "Q20060497",
+   "lat": 38.71411,
+   "lon": -9.14431,
+   "titles": {
+    "pt": "Palácio Ludovice"
+   },
+   "views": {
+    "pt": 43
+   },
+   "total": 43,
+   "layer": 3,
+   "route_m": 901
+  },
+  {
+   "id": "Q96406468",
+   "lat": 38.7133,
+   "lon": -9.1431,
+   "titles": {
+    "en": "Statue of António Vieira"
+   },
+   "views": {
+    "en": 43
+   },
+   "total": 43,
+   "layer": 3,
+   "route_m": 762
+  },
+  {
+   "id": "Q10378853",
+   "lat": 38.71124,
+   "lon": -9.1424,
+   "titles": {
+    "pt": "Teatro Gymnasio"
+   },
+   "views": {
+    "pt": 42
+   },
+   "total": 42,
+   "layer": 3,
+   "route_m": 578
+  },
+  {
+   "id": "Q7689027",
+   "lat": 38.71135,
+   "lon": -9.14316,
+   "titles": {
+    "en": "Tavares (restaurant)"
+   },
+   "views": {
+    "en": 40
+   },
+   "total": 40,
+   "layer": 3,
+   "route_m": 642
+  },
+  {
+   "id": "Q7232691",
+   "lat": 38.71457,
+   "lon": -9.14456,
+   "titles": {
+    "en": "Supreme Administrative Court (Portugal)"
+   },
+   "views": {
+    "en": 40
+   },
+   "total": 40,
+   "layer": 3,
+   "route_m": 951
+  },
+  {
+   "id": "Q10302676",
+   "lat": 38.7083,
+   "lon": -9.14944,
+   "titles": {
+    "pt": "Instituto Superior Autónomo de Estudos Politécnicos",
+    "en": "Instituto Superior Autónomo de Estudos Politécnicos"
+   },
+   "views": {
+    "pt": 32,
+    "en": 6
+   },
+   "total": 38,
+   "layer": 3,
+   "route_m": 1116
   },
   {
    "id": "Q17118523",
    "lat": 38.71175,
    "lon": -9.13082,
-   "layer": 3,
-   "total": 38,
-   "views": {
-    "pt": 38
-   },
    "titles": {
     "pt": "Igreja de Santiago (Lisboa)"
    },
+   "views": {
+    "pt": 38
+   },
+   "total": 38,
+   "layer": 3,
    "route_m": 34
+  },
+  {
+   "id": "Q2145587",
+   "lat": 38.71619,
+   "lon": -9.14874,
+   "titles": {
+    "pt": "Reservatório da Patriarcal"
+   },
+   "views": {
+    "pt": 38
+   },
+   "total": 38,
+   "layer": 3,
+   "route_m": 1344
+  },
+  {
+   "id": "Q106608982",
+   "lat": 38.70841,
+   "lon": -9.14606,
+   "titles": {
+    "en": "British School of Lisbon"
+   },
+   "views": {
+    "en": 38
+   },
+   "total": 38,
+   "layer": 3,
+   "route_m": 822
+  },
+  {
+   "id": "Q7922575",
+   "lat": 38.7098,
+   "lon": -9.147,
+   "titles": {
+    "en": "Verride Palace"
+   },
+   "views": {
+    "en": 38
+   },
+   "total": 38,
+   "layer": 3,
+   "route_m": 912
+  },
+  {
+   "id": "Q2119362",
+   "lat": 38.70278,
+   "lon": -9.14028,
+   "titles": {
+    "en": "Queer Lisboa International Queer Film Festival",
+    "ca": "Festival de Cinema Gai i Lèsbic de Lisboa"
+   },
+   "views": {
+    "en": 35,
+    "ca": 2
+   },
+   "total": 37,
+   "layer": 3,
+   "route_m": 624
+  },
+  {
+   "id": "Q105137037",
+   "lat": 38.71931,
+   "lon": -9.14569,
+   "titles": {
+    "pt": "Embaixada da Espanha em Lisboa"
+   },
+   "views": {
+    "pt": 33
+   },
+   "total": 33,
+   "layer": 3,
+   "route_m": 1218
+  },
+  {
+   "id": "Q10328802",
+   "lat": 38.71567,
+   "lon": -9.12547,
+   "titles": {
+    "pt": "Mercado de Santa Clara"
+   },
+   "views": {
+    "pt": 33
+   },
+   "total": 33,
+   "layer": 3,
+   "route_m": 536
+  },
+  {
+   "id": "Q17390180",
+   "lat": 38.71367,
+   "lon": -9.1459,
+   "titles": {
+    "pt": "Palácio do Cunhal das Bolas"
+   },
+   "views": {
+    "pt": 32
+   },
+   "total": 32,
+   "layer": 3,
+   "route_m": 979
   },
   {
    "id": "Q6837314",
    "lat": 38.71169,
    "lon": -9.13021,
-   "layer": 3,
-   "total": 32,
-   "views": {
-    "es": 32
-   },
    "titles": {
     "es": "Mirador de Santa Lucía"
    },
+   "views": {
+    "es": 32
+   },
+   "total": 32,
+   "layer": 3,
    "route_m": 4
+  },
+  {
+   "id": "Q10274479",
+   "lat": 38.71333,
+   "lon": -9.14806,
+   "titles": {
+    "pt": "Escola Superior de Dança"
+   },
+   "views": {
+    "pt": 31
+   },
+   "total": 31,
+   "layer": 3,
+   "route_m": 1121
+  },
+  {
+   "id": "Q1233617",
+   "lat": 38.72136,
+   "lon": -9.13989,
+   "titles": {
+    "en": "Pena, Lisbon"
+   },
+   "views": {
+    "en": 31
+   },
+   "total": 31,
+   "layer": 3,
+   "route_m": 999
+  },
+  {
+   "id": "Q1775733",
+   "lat": 38.72028,
+   "lon": -9.13611,
+   "titles": {
+    "pt": "Convento de Nossa Senhora do Desterro (Lisboa)"
+   },
+   "views": {
+    "pt": 30
+   },
+   "total": 30,
+   "layer": 3,
+   "route_m": 746
+  },
+  {
+   "id": "Q55246778",
+   "lat": 38.7206,
+   "lon": -9.1353,
+   "titles": {
+    "pt": "Almirante Reis, 2-2K"
+   },
+   "views": {
+    "pt": 30
+   },
+   "total": 30,
+   "layer": 3,
+   "route_m": 762
+  },
+  {
+   "id": "Q1339983",
+   "lat": 38.7125,
+   "lon": -9.14306,
+   "titles": {
+    "en": "Encarnação, Lisbon"
+   },
+   "views": {
+    "en": 28
+   },
+   "total": 28,
+   "layer": 3,
+   "route_m": 703
+  },
+  {
+   "id": "Q136390741",
+   "lat": 38.71567,
+   "lon": -9.14028,
+   "titles": {
+    "en": "Bristol Club"
+   },
+   "views": {
+    "en": 28
+   },
+   "total": 28,
+   "layer": 3,
+   "route_m": 621
+  },
+  {
+   "id": "Q23005909",
+   "lat": 38.71218,
+   "lon": -9.13288,
+   "titles": {
+    "pt": "Porta de São Jorge"
+   },
+   "views": {
+    "pt": 26
+   },
+   "total": 26,
+   "layer": 3,
+   "route_m": 142
+  },
+  {
+   "id": "Q10378939",
+   "lat": 38.71889,
+   "lon": -9.14611,
+   "titles": {
+    "en": "Teatro Variedades, Lisbon",
+    "ca": "Teatro Variedades"
+   },
+   "views": {
+    "en": 20,
+    "ca": 5
+   },
+   "total": 25,
+   "layer": 3,
+   "route_m": 1228
+  },
+  {
+   "id": "Q5166335",
+   "lat": 38.71525,
+   "lon": -9.13028,
+   "titles": {
+    "en": "Monastery of the Mónicas"
+   },
+   "views": {
+    "en": 25
+   },
+   "total": 25,
+   "layer": 3,
+   "route_m": 266
+  },
+  {
+   "id": "Q1709719",
+   "lat": 38.71084,
+   "lon": -9.14048,
+   "titles": {
+    "es": "Rua Garrett"
+   },
+   "views": {
+    "es": 25
+   },
+   "total": 25,
+   "layer": 3,
+   "route_m": 413
   },
   {
    "id": "Q25444334",
    "lat": 38.71229,
    "lon": -9.1302,
-   "layer": 3,
-   "total": 24,
-   "views": {
-    "pt": 24
-   },
    "titles": {
     "pt": "Porta do Sol (Lisboa)"
    },
+   "views": {
+    "pt": 24
+   },
+   "total": 24,
+   "layer": 3,
    "route_m": 16
+  },
+  {
+   "id": "Q130283945",
+   "lat": 38.71053,
+   "lon": -9.14224,
+   "titles": {
+    "en": "Statue of António Ribeiro Chiado"
+   },
+   "views": {
+    "en": 24
+   },
+   "total": 24,
+   "layer": 3,
+   "route_m": 531
+  },
+  {
+   "id": "Q9647985",
+   "lat": 38.7078,
+   "lon": -9.14586,
+   "titles": {
+    "pt": "Banhos de São Paulo"
+   },
+   "views": {
+    "pt": 22
+   },
+   "total": 22,
+   "layer": 3,
+   "route_m": 811
+  },
+  {
+   "id": "Q23005908",
+   "lat": 38.70904,
+   "lon": -9.13313,
+   "titles": {
+    "pt": "Porta do Mar a São João"
+   },
+   "views": {
+    "pt": 22
+   },
+   "total": 22,
+   "layer": 3,
+   "route_m": 87
+  },
+  {
+   "id": "Q1683439",
+   "lat": 38.71778,
+   "lon": -9.14528,
+   "titles": {
+    "pt": "Jardim Alfredo Keil"
+   },
+   "views": {
+    "pt": 22
+   },
+   "total": 22,
+   "layer": 3,
+   "route_m": 1111
+  },
+  {
+   "id": "Q10372760",
+   "lat": 38.72111,
+   "lon": -9.14945,
+   "titles": {
+    "en": "National Society of Fine Arts"
+   },
+   "views": {
+    "en": 21
+   },
+   "total": 21,
+   "layer": 3,
+   "route_m": 1601
+  },
+  {
+   "id": "Q3516762",
+   "lat": 38.71933,
+   "lon": -9.14639,
+   "titles": {
+    "en": "Teatro Maria Vitória",
+    "ca": "Teatro Maria Vitória"
+   },
+   "views": {
+    "en": 19,
+    "ca": 1
+   },
+   "total": 20,
+   "layer": 3,
+   "route_m": 1272
+  },
+  {
+   "id": "Q10378947",
+   "lat": 38.71961,
+   "lon": -9.14431,
+   "titles": {
+    "en": "Teatro Avenida"
+   },
+   "views": {
+    "en": 20
+   },
+   "total": 20,
+   "layer": 3,
+   "route_m": 1134
+  },
+  {
+   "id": "Q10358202",
+   "lat": 38.71833,
+   "lon": -9.13639,
+   "titles": {
+    "pt": "Rede Ex Aequo"
+   },
+   "views": {
+    "pt": 19
+   },
+   "total": 19,
+   "layer": 3,
+   "route_m": 553
+  },
+  {
+   "id": "Q10378952",
+   "lat": 38.71669,
+   "lon": -9.14181,
+   "titles": {
+    "en": "Teatro da Rua dos Condes"
+   },
+   "views": {
+    "en": 19
+   },
+   "total": 19,
+   "layer": 3,
+   "route_m": 786
+  },
+  {
+   "id": "Q10343917",
+   "lat": 38.71588,
+   "lon": -9.13986,
+   "titles": {
+    "es": "Palacio Alverca"
+   },
+   "views": {
+    "es": 19
+   },
+   "total": 19,
+   "layer": 3,
+   "route_m": 595
+  },
+  {
+   "id": "Q25430499",
+   "lat": 38.71158,
+   "lon": -9.13361,
+   "titles": {
+    "pt": "Porta da Alfôfa"
+   },
+   "views": {
+    "pt": 18
+   },
+   "total": 18,
+   "layer": 3,
+   "route_m": 168
+  },
+  {
+   "id": "Q2745620",
+   "lat": 38.70889,
+   "lon": -9.14111,
+   "titles": {
+    "es": "Museo del Chiado",
+    "ca": "Museu de Chiado"
+   },
+   "views": {
+    "es": 15,
+    "ca": 3
+   },
+   "total": 18,
+   "layer": 3,
+   "route_m": 392
+  },
+  {
+   "id": "Q894833",
+   "lat": 38.71567,
+   "lon": -9.14942,
+   "titles": {
+    "pt": "Embaixada dos Emirados Árabes Unidos em Lisboa"
+   },
+   "views": {
+    "pt": 17
+   },
+   "total": 17,
+   "layer": 3,
+   "route_m": 1357
+  },
+  {
+   "id": "Q1786384",
+   "lat": 38.708,
+   "lon": -9.137,
+   "titles": {
+    "en": "São Nicolau, Lisbon"
+   },
+   "views": {
+    "en": 17
+   },
+   "total": 17,
+   "layer": 3,
+   "route_m": 45
+  },
+  {
+   "id": "Q28022003",
+   "lat": 38.71016,
+   "lon": -9.13451,
+   "titles": {
+    "pt": "Porta do Ferro"
+   },
+   "views": {
+    "pt": 16
+   },
+   "total": 16,
+   "layer": 3,
+   "route_m": 76
+  },
+  {
+   "id": "Q105364823",
+   "lat": 38.72136,
+   "lon": -9.1407,
+   "titles": {
+    "pt": "Embaixada da Alemanha em Lisboa"
+   },
+   "views": {
+    "pt": 16
+   },
+   "total": 16,
+   "layer": 3,
+   "route_m": 1040
+  },
+  {
+   "id": "Q2464248",
+   "lat": 38.7154,
+   "lon": -9.14324,
+   "titles": {
+    "es": "Túnel de Rossio"
+   },
+   "views": {
+    "es": 16
+   },
+   "total": 16,
+   "layer": 3,
+   "route_m": 862
+  },
+  {
+   "id": "Q1657870",
+   "lat": 38.71,
+   "lon": -9.1306,
+   "titles": {
+    "pt": "Igreja de São João da Praça"
+   },
+   "views": {
+    "pt": 15
+   },
+   "total": 15,
+   "layer": 3,
+   "route_m": 132
+  },
+  {
+   "id": "Q9870835",
+   "lat": 38.71644,
+   "lon": -9.13908,
+   "titles": {
+    "en": "Convent of the Incarnation (Lisbon)"
+   },
+   "views": {
+    "en": 15
+   },
+   "total": 15,
+   "layer": 3,
+   "route_m": 561
+  },
+  {
+   "id": "Q1850958",
+   "lat": 38.71667,
+   "lon": -9.13333,
+   "titles": {
+    "en": "São Jorge de Arroios, Lisbon"
+   },
+   "views": {
+    "en": 15
+   },
+   "total": 15,
+   "layer": 3,
+   "route_m": 309
+  },
+  {
+   "id": "Q48869091",
+   "lat": 38.70844,
+   "lon": -9.13559,
+   "titles": {
+    "es": "Museu da Cerveja"
+   },
+   "views": {
+    "es": 15
+   },
+   "total": 15,
+   "layer": 3,
+   "route_m": 62
+  },
+  {
+   "id": "Q2676124",
+   "lat": 38.71481,
+   "lon": -9.14128,
+   "titles": {
+    "es": "Hotel Avenida Palace"
+   },
+   "views": {
+    "es": 15
+   },
+   "total": 15,
+   "layer": 3,
+   "route_m": 683
+  },
+  {
+   "id": "Q105414511",
+   "lat": 38.7205,
+   "lon": -9.14909,
+   "titles": {
+    "pt": "Embaixada da Dinamarca em Lisboa"
+   },
+   "views": {
+    "pt": 14
+   },
+   "total": 14,
+   "layer": 3,
+   "route_m": 1541
+  },
+  {
+   "id": "Q1786376",
+   "lat": 38.716,
+   "lon": -9.136,
+   "titles": {
+    "en": "Santa Justa, Lisbon"
+   },
+   "views": {
+    "en": 14
+   },
+   "total": 14,
+   "layer": 3,
+   "route_m": 319
+  },
+  {
+   "id": "Q25430509",
+   "lat": 38.71255,
+   "lon": -9.13147,
+   "titles": {
+    "pt": "Porta de D. Fradique"
+   },
+   "views": {
+    "pt": 13
+   },
+   "total": 13,
+   "layer": 3,
+   "route_m": 47
   },
   {
    "id": "Q25430497",
    "lat": 38.70922,
    "lon": -9.13413,
-   "layer": 3,
-   "total": 12,
-   "views": {
-    "pt": 12
-   },
    "titles": {
     "pt": "Arco Escuro"
    },
+   "views": {
+    "pt": 12
+   },
+   "total": 12,
+   "layer": 3,
    "route_m": 34
+  },
+  {
+   "id": "Q104414224",
+   "lat": 38.72127,
+   "lon": -9.14584,
+   "titles": {
+    "pt": "Embaixada do Canadá em Lisboa"
+   },
+   "views": {
+    "pt": 12
+   },
+   "total": 12,
+   "layer": 3,
+   "route_m": 1350
   },
   {
    "id": "Q1786441",
    "lat": 38.71167,
    "lon": -9.13056,
-   "layer": 3,
-   "total": 11,
-   "views": {
-    "en": 11
-   },
    "titles": {
     "en": "Santiago, Lisbon"
    },
+   "views": {
+    "en": 11
+   },
+   "total": 11,
+   "layer": 3,
    "route_m": 13
+  },
+  {
+   "id": "Q10064",
+   "lat": 38.71054,
+   "lon": -9.1425,
+   "titles": {
+    "es": "Largo do Chiado"
+   },
+   "views": {
+    "es": 11
+   },
+   "total": 11,
+   "layer": 3,
+   "route_m": 552
+  },
+  {
+   "id": "Q943407",
+   "lat": 38.7181,
+   "lon": -9.14895,
+   "titles": {
+    "es": "Jardín Botánico de la Universidad de Lisboa"
+   },
+   "views": {
+    "es": 11
+   },
+   "total": 11,
+   "layer": 3,
+   "route_m": 1421
+  },
+  {
+   "id": "Q3068026",
+   "lat": 38.7158,
+   "lon": -9.12417,
+   "titles": {
+    "es": "Feira da Ladra"
+   },
+   "views": {
+    "es": 11
+   },
+   "total": 11,
+   "layer": 3,
+   "route_m": 632
+  },
+  {
+   "id": "Q10321905",
+   "lat": 38.71037,
+   "lon": -9.13492,
+   "titles": {
+    "pt": "Lápides das Pedras Negras"
+   },
+   "views": {
+    "pt": 10
+   },
+   "total": 10,
+   "layer": 3,
+   "route_m": 111
+  },
+  {
+   "id": "Q432607",
+   "lat": 38.709,
+   "lon": -9.142,
+   "titles": {
+    "en": "Mártires, Lisbon"
+   },
+   "views": {
+    "en": 10
+   },
+   "total": 10,
+   "layer": 3,
+   "route_m": 470
+  },
+  {
+   "id": "Q182737",
+   "lat": 38.7125,
+   "lon": -9.14306,
+   "titles": {
+    "en": "Mercês, Lisbon"
+   },
+   "views": {
+    "en": 10
+   },
+   "total": 10,
+   "layer": 3,
+   "route_m": 703
+  },
+  {
+   "id": "Q1817058",
+   "lat": 38.71222,
+   "lon": -9.14,
+   "titles": {
+    "en": "Sacramento, Lisbon"
+   },
+   "views": {
+    "en": 9
+   },
+   "total": 9,
+   "layer": 3,
+   "route_m": 491
+  },
+  {
+   "id": "Q10276609",
+   "lat": 38.72002,
+   "lon": -9.1304,
+   "titles": {
+    "es": "Estrela d'Ouro"
+   },
+   "views": {
+    "es": 9
+   },
+   "total": 9,
+   "layer": 3,
+   "route_m": 733
+  },
+  {
+   "id": "Q10305546",
+   "lat": 38.72139,
+   "lon": -9.14,
+   "titles": {
+    "pt": "Jardim Braamcamp Freire"
+   },
+   "views": {
+    "pt": 8
+   },
+   "total": 8,
+   "layer": 3,
+   "route_m": 1007
+  },
+  {
+   "id": "Q387982",
+   "lat": 38.71,
+   "lon": -9.13472,
+   "titles": {
+    "en": "Madalena, Lisbon"
+   },
+   "views": {
+    "en": 8
+   },
+   "total": 8,
+   "layer": 3,
+   "route_m": 67
+  },
+  {
+   "id": "Q2171456",
+   "lat": 38.71196,
+   "lon": -9.13964,
+   "titles": {
+    "es": "Rua do Carmo (Lisboa)"
+   },
+   "views": {
+    "es": 8
+   },
+   "total": 8,
+   "layer": 3,
+   "route_m": 449
+  },
+  {
+   "id": "Q279726",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "ca": "Final de la Copa d'Europa de futbol de 1967"
+   },
+   "views": {
+    "ca": 7
+   },
+   "total": 7,
+   "layer": 3,
+   "route_m": 218
+  },
+  {
+   "id": "Q987548",
+   "lat": 38.71594,
+   "lon": -9.13548,
+   "titles": {
+    "ca": "Mouraria"
+   },
+   "views": {
+    "ca": 7
+   },
+   "total": 7,
+   "layer": 3,
+   "route_m": 285
+  },
+  {
+   "id": "Q25430506",
+   "lat": 38.71025,
+   "lon": -9.12957,
+   "titles": {
+    "pt": "Porta de São Pedro"
+   },
+   "views": {
+    "pt": 6
+   },
+   "total": 6,
+   "layer": 3,
+   "route_m": 165
+  },
+  {
+   "id": "Q782854",
+   "lat": 38.72127,
+   "lon": -9.14584,
+   "titles": {
+    "pt": "Embaixada da Austrália em Lisboa"
+   },
+   "views": {
+    "pt": 6
+   },
+   "total": 6,
+   "layer": 3,
+   "route_m": 1350
+  },
+  {
+   "id": "Q9299839",
+   "lat": 38.71009,
+   "lon": -9.14735,
+   "titles": {
+    "es": "Museo de la Farmacia de Santa Catarina (Lisboa)"
+   },
+   "views": {
+    "es": 6
+   },
+   "total": 6,
+   "layer": 3,
+   "route_m": 947
+  },
+  {
+   "id": "Q8261095",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "ca": "Campionat del Món d'hoquei sobre patins de 1947"
+   },
+   "views": {
+    "ca": 6
+   },
+   "total": 6,
+   "layer": 3,
+   "route_m": 218
+  },
+  {
+   "id": "Q27689",
+   "lat": 38.70694,
+   "lon": -9.13528,
+   "titles": {
+    "ca": "Regió de Lisboa"
+   },
+   "views": {
+    "ca": 6
+   },
+   "total": 6,
+   "layer": 3,
+   "route_m": 116
+  },
+  {
+   "id": "Q25430504",
+   "lat": 38.70959,
+   "lon": -9.1296,
+   "titles": {
+    "pt": "Porta do Chafariz de El-Rei"
+   },
+   "views": {
+    "pt": 5
+   },
+   "total": 5,
+   "layer": 3,
+   "route_m": 221
+  },
+  {
+   "id": "Q9630871",
+   "lat": 38.7075,
+   "lon": -9.13923,
+   "titles": {
+    "ca": "Ribeira das Naus"
+   },
+   "views": {
+    "ca": 5
+   },
+   "total": 5,
+   "layer": 3,
+   "route_m": 244
+  },
+  {
+   "id": "Q1064036",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "ca": "Final de la Copa de la UEFA 2005"
+   },
+   "views": {
+    "ca": 5
+   },
+   "total": 5,
+   "layer": 3,
+   "route_m": 218
+  },
+  {
+   "id": "Q10333493",
+   "lat": 38.71318,
+   "lon": -9.14999,
+   "titles": {
+    "es": "Museo Geológico de Lisboa"
+   },
+   "views": {
+    "es": 4
+   },
+   "total": 4,
+   "layer": 3,
+   "route_m": 1265
+  },
+  {
+   "id": "Q517665",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "ca": "Campionats del món de ciclisme en ruta de 2001"
+   },
+   "views": {
+    "ca": 4
+   },
+   "total": 4,
+   "layer": 3,
+   "route_m": 218
+  },
+  {
+   "id": "Q7222162",
+   "lat": 38.71141,
+   "lon": -9.14501,
+   "titles": {
+    "ca": "Set turons de Lisboa"
+   },
+   "views": {
+    "ca": 4
+   },
+   "total": 4,
+   "layer": 3,
+   "route_m": 790
+  },
+  {
+   "id": "Q1092450",
+   "lat": 38.72035,
+   "lon": -9.14654,
+   "titles": {
+    "es": "Cinema São Jorge"
+   },
+   "views": {
+    "es": 3
+   },
+   "total": 3,
+   "layer": 3,
+   "route_m": 1341
+  },
+  {
+   "id": "Q1233796",
+   "lat": 38.71,
+   "lon": -9.14,
+   "titles": {
+    "ca": "Doclisboa"
+   },
+   "views": {
+    "ca": 3
+   },
+   "total": 3,
+   "layer": 3,
+   "route_m": 329
+  },
+  {
+   "id": "Q8778832",
+   "lat": 38.71649,
+   "lon": -9.14989,
+   "titles": {
+    "es": "Esquina Cor de Rosa"
+   },
+   "views": {
+    "es": 2
+   },
+   "total": 2,
+   "layer": 3,
+   "route_m": 1444
+  },
+  {
+   "id": "Q932389",
+   "lat": 38.70804,
+   "lon": -9.13902,
+   "titles": {
+    "ca": "Campionat del Món d'esgrima de 1947"
+   },
+   "views": {
+    "ca": 2
+   },
+   "total": 2,
+   "layer": 3,
+   "route_m": 218
+  },
+  {
+   "id": "Q10288100",
+   "lat": 38.70969,
+   "lon": -9.13691,
+   "titles": {
+    "ca": "Galeries romanes del carrer de la Plata"
+   },
+   "views": {
+    "ca": 1
+   },
+   "total": 1,
+   "layer": 3,
+   "route_m": 112
+  },
+  {
+   "id": "Q66814334",
+   "lat": 38.72049,
+   "lon": -9.14497,
+   "titles": {
+    "ca": "Teatro Tivoli"
+   },
+   "views": {
+    "ca": 0
+   },
+   "total": 0,
+   "layer": 3,
+   "route_m": 1237
   }
  ]
 }

@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-054",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q17616321",
+   "titles": {
+    "ca": "La Pinacoteca"
+   },
+   "layer": 3,
+   "route_m": 528,
+   "lat": 41.39114,
+   "lon": 2.16701
+  },
+  {
+   "id": "Q21903383",
+   "titles": {
+    "ca": "Hotel de les Quatre Nacions"
+   },
+   "layer": 3,
+   "route_m": 528,
+   "lat": 41.37931,
+   "lon": 2.17524
+  },
+  {
+   "id": "Q134435042",
+   "titles": {
+    "ca": "Teatre de la Casa de la Caritat"
+   },
+   "layer": 3,
+   "route_m": 528,
+   "lat": 41.38368,
+   "lon": 2.16559
+  },
+  {
+   "id": "Q1959428",
+   "titles": {
+    "es": "Òmnium Cultural",
+    "en": "Òmnium Cultural"
+   },
+   "layer": 1,
+   "route_m": 529,
+   "lat": 41.3917,
+   "lon": 2.16917
+  },
+  {
+   "id": "Q81100859",
+   "titles": {
+    "ca": "Cases Miquel Elias"
+   },
+   "layer": 3,
+   "route_m": 529,
+   "lat": 41.37912,
+   "lon": 2.17964
+  },
+  {
+   "id": "Q98636644",
+   "titles": {
+    "ca": "Grill Room"
+   },
+   "layer": 3,
+   "route_m": 530,
+   "lat": 41.37924,
+   "lon": 2.17604
+  },
+  {
+   "id": "Q21903369",
+   "titles": {
+    "ca": "Casa Roura i Carnesoltes"
+   },
+   "layer": 3,
+   "route_m": 530,
+   "lat": 41.37924,
+   "lon": 2.17604
+  },
+  {
+   "id": "Q30018920",
+   "titles": {
+    "ca": "Pathé Cinema"
+   },
+   "layer": 3,
+   "route_m": 531,
+   "lat": 41.38969,
+   "lon": 2.16485
+  },
+  {
+   "id": "Q30034759",
+   "titles": {
+    "ca": "Lido Cine"
+   },
+   "layer": 3,
+   "route_m": 531,
+   "lat": 41.38969,
+   "lon": 2.16485
+  },
+  {
+   "id": "Q133830253",
+   "titles": {
+    "ca": "Casa-fàbrica Garriga"
+   },
+   "layer": 3,
+   "route_m": 531,
+   "lat": 41.3893,
+   "lon": 2.17996
+  },
+  {
+   "id": "Q30034931",
+   "titles": {
+    "ca": "Actualidades"
+   },
+   "layer": 3,
+   "route_m": 531,
+   "lat": 41.38969,
+   "lon": 2.16485
+  },
+  {
+   "id": "Q47170809",
+   "titles": {
+    "ca": "Claustre del Col·legi de Sant Àngel"
+   },
+   "layer": 3,
+   "route_m": 532,
+   "lat": 41.37946,
+   "lon": 2.17423
+  },
+  {
+   "id": "Q11906989",
+   "titles": {
+    "es": "Asociación Internacional de Lengua y Literatura Catalanas"
+   },
+   "layer": 3,
+   "route_m": 532,
+   "lat": 41.38149,
+   "lon": 2.16899
+  },
+  {
+   "id": "Q4569267",
+   "titles": {
+    "ca": "Teatre Romea (Barcelona)",
+    "es": "Teatro Romea (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 533,
+   "lat": 41.38056,
+   "lon": 2.17111
+  },
+  {
+   "id": "Q18145171",
+   "titles": {
+    "ca": "Font de Neptú (Barcelona)",
+    "es": "Fuente de Neptuno (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 533,
+   "lat": 41.37911,
+   "lon": 2.17935
+  },
+  {
+   "id": "Q130286825",
+   "titles": {
+    "ca": "Casa Bonaventura Estaper"
+   },
+   "layer": 3,
+   "route_m": 534,
+   "lat": 41.38954,
+   "lon": 2.18035
+  },
+  {
+   "id": "Q11682616",
+   "titles": {
+    "ca": "Fonda Espanya",
+    "es": "Hotel España"
+   },
+   "layer": 2,
+   "route_m": 535,
+   "lat": 41.3799,
+   "lon": 2.1728
+  },
+  {
+   "id": "Q136088721",
+   "titles": {
+    "ca": "Casa-fàbrica Peresteve"
+   },
+   "layer": 3,
+   "route_m": 535,
+   "lat": 41.38935,
+   "lon": 2.17997
+  },
+  {
+   "id": "Q114066788",
+   "titles": {
+    "ca": "Passatge de Sert"
+   },
+   "layer": 2,
+   "route_m": 536,
+   "lat": 41.3891,
+   "lon": 2.17695
+  },
+  {
+   "id": "Q133043308",
+   "titles": {
+    "ca": "Casa-fàbrica Canaleta"
+   },
+   "layer": 3,
+   "route_m": 536,
+   "lat": 41.3891,
+   "lon": 2.17695
+  }
+ ]
+}

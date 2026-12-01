@@ -1,0 +1,57 @@
+{
+ "batch": "bcn-086",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q30348439",
+   "titles": {
+    "ca": "Cine Texas"
+   },
+   "layer": 3,
+   "route_m": 1465,
+   "lat": 41.37666,
+   "lon": 2.15924
+  },
+  {
+   "id": "Q11913831",
+   "titles": {
+    "ca": "Cine Mistral"
+   },
+   "layer": 3,
+   "route_m": 1485,
+   "lat": 41.37656,
+   "lon": 2.15902
+  },
+  {
+   "id": "Q47171092",
+   "titles": {
+    "ca": "Escoles Municipals (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 1488,
+   "lat": 41.37629,
+   "lon": 2.1594
+  },
+  {
+   "id": "Q610740",
+   "titles": {
+    "ca": "Estació de Poble Sec",
+    "en": "Poble Sec station"
+   },
+   "layer": 2,
+   "route_m": 1576,
+   "lat": 41.37472,
+   "lon": 2.16028
+  },
+  {
+   "id": "Q99459646",
+   "titles": {
+    "ca": "Rellotge dels Llums (carrer de Rocafort)"
+   },
+   "layer": 3,
+   "route_m": 1600,
+   "lat": 41.37553,
+   "lon": 2.15853
+  }
+ ]
+}

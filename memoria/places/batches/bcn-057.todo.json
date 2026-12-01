@@ -1,0 +1,210 @@
+{
+ "batch": "bcn-057",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q117843390",
+   "titles": {
+    "ca": "Casa Joan Ribera"
+   },
+   "layer": 3,
+   "route_m": 569,
+   "lat": 41.37895,
+   "lon": 2.17732
+  },
+  {
+   "id": "Q131596959",
+   "titles": {
+    "ca": "Convent de Franciscanes Missioneres"
+   },
+   "layer": 3,
+   "route_m": 571,
+   "lat": 41.38038,
+   "lon": 2.17057
+  },
+  {
+   "id": "Q113467214",
+   "titles": {
+    "ca": "Casa-fàbrica Escuder"
+   },
+   "layer": 3,
+   "route_m": 573,
+   "lat": 41.38934,
+   "lon": 2.17923
+  },
+  {
+   "id": "Q99484788",
+   "titles": {
+    "ca": "Font del Carme (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 579,
+   "lat": 41.38136,
+   "lon": 2.16832
+  },
+  {
+   "id": "Q20106539",
+   "titles": {
+    "en": "Todos Juntos Podemos Parar el SIDA"
+   },
+   "layer": 0,
+   "route_m": 580,
+   "lat": 41.38277,
+   "lon": 2.16602
+  },
+  {
+   "id": "Q629323",
+   "titles": {
+    "en": "Rec Comtal"
+   },
+   "layer": 2,
+   "route_m": 580,
+   "lat": 41.38972,
+   "lon": 2.17972
+  },
+  {
+   "id": "Q47171083",
+   "titles": {
+    "ca": "Gèneres de punt la Torre"
+   },
+   "layer": 2,
+   "route_m": 580,
+   "lat": 41.38488,
+   "lon": 2.16376
+  },
+  {
+   "id": "Q19632118",
+   "titles": {
+    "ca": "Centre Aragonès de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 580,
+   "lat": 41.38409,
+   "lon": 2.16434
+  },
+  {
+   "id": "Q113989824",
+   "titles": {
+    "ca": "Fàbrica de gel Industrias Frigoríficas del Mediterráneo"
+   },
+   "layer": 3,
+   "route_m": 583,
+   "lat": 41.38178,
+   "lon": 2.18881
+  },
+  {
+   "id": "Q131819865",
+   "titles": {
+    "ca": "Casa Pau Maria Tintoré"
+   },
+   "layer": 2,
+   "route_m": 584,
+   "lat": 41.37977,
+   "lon": 2.17185
+  },
+  {
+   "id": "Q117844981",
+   "titles": {
+    "ca": "Església del Sant Esperit (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 584,
+   "lat": 41.37882,
+   "lon": 2.17745
+  },
+  {
+   "id": "Q7583885",
+   "titles": {
+    "ca": "Palau de Justícia de Barcelona",
+    "es": "Palacio de Justicia de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 585,
+   "lat": 41.39065,
+   "lon": 2.1824
+  },
+  {
+   "id": "Q39027839",
+   "titles": {
+    "es": "Fiscalía de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 585,
+   "lat": 41.39065,
+   "lon": 2.1824
+  },
+  {
+   "id": "Q22337853",
+   "titles": {
+    "ca": "Mural G-333"
+   },
+   "layer": 3,
+   "route_m": 585,
+   "lat": 41.38261,
+   "lon": 2.16618
+  },
+  {
+   "id": "Q15089062",
+   "titles": {
+    "es": "Elisava",
+    "en": "ELISAVA"
+   },
+   "layer": 1,
+   "route_m": 586,
+   "lat": 41.37874,
+   "lon": 2.17581
+  },
+  {
+   "id": "Q15735772",
+   "titles": {
+    "es": "Museo del Modernismo Catalán",
+    "en": "Museum of Modernism Barcelona"
+   },
+   "layer": 2,
+   "route_m": 586,
+   "lat": 41.38886,
+   "lon": 2.16354
+  },
+  {
+   "id": "Q117021628",
+   "titles": {
+    "ca": "Casa Jacint Compte"
+   },
+   "layer": 3,
+   "route_m": 586,
+   "lat": 41.38117,
+   "lon": 2.16848
+  },
+  {
+   "id": "Q115916411",
+   "titles": {
+    "ca": "Casa Manuel Girona"
+   },
+   "layer": 2,
+   "route_m": 587,
+   "lat": 41.37866,
+   "lon": 2.17897
+  },
+  {
+   "id": "Q543597",
+   "titles": {
+    "es": "Galería Mayoral",
+    "en": "Mayoral Gallery"
+   },
+   "layer": 2,
+   "route_m": 587,
+   "lat": 41.3895,
+   "lon": 2.16391
+  },
+  {
+   "id": "Q18008292",
+   "titles": {
+    "es": "Teatro Goya"
+   },
+   "layer": 2,
+   "route_m": 588,
+   "lat": 41.3841,
+   "lon": 2.16422
+  }
+ ]
+}

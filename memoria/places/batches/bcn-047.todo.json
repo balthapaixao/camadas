@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-047",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q131511843",
+   "titles": {
+    "ca": "Casa Emili Juncadella"
+   },
+   "layer": 3,
+   "route_m": 431,
+   "lat": 41.38945,
+   "lon": 2.1661
+  },
+  {
+   "id": "Q118118696",
+   "titles": {
+    "ca": "Casa-fàbrica Glòria"
+   },
+   "layer": 3,
+   "route_m": 432,
+   "lat": 41.37994,
+   "lon": 2.18031
+  },
+  {
+   "id": "Q941385",
+   "titles": {
+    "ca": "Ciutat Vella de Barcelona",
+    "en": "Ciutat Vella"
+   },
+   "layer": 1,
+   "route_m": 433,
+   "lat": 41.38083,
+   "lon": 2.17306
+  },
+  {
+   "id": "Q11947853",
+   "titles": {
+    "ca": "Saturno Park"
+   },
+   "layer": 3,
+   "route_m": 433,
+   "lat": 41.38768,
+   "lon": 2.18809
+  },
+  {
+   "id": "Q99509369",
+   "titles": {
+    "ca": "La rosa dels vents"
+   },
+   "layer": 3,
+   "route_m": 434,
+   "lat": 41.38145,
+   "lon": 2.18625
+  },
+  {
+   "id": "Q3826875",
+   "titles": {
+    "ca": "Sant Pere (Ciutat Vella)",
+    "en": "Sant Pere, Barcelona"
+   },
+   "layer": 2,
+   "route_m": 435,
+   "lat": 41.38814,
+   "lon": 2.17682
+  },
+  {
+   "id": "Q8960836",
+   "titles": {
+    "ca": "Fanals de la Plaça Reial",
+    "es": "Farolas de la plaza Real (Barcelona)"
+   },
+   "layer": 1,
+   "route_m": 436,
+   "lat": 41.38016,
+   "lon": 2.17517
+  },
+  {
+   "id": "Q114335481",
+   "titles": {
+    "es": "Banca Arnús"
+   },
+   "layer": 2,
+   "route_m": 436,
+   "lat": 41.38014,
+   "lon": 2.17715
+  },
+  {
+   "id": "Q21903386",
+   "titles": {
+    "ca": "Passatge del Rellotge"
+   },
+   "layer": 3,
+   "route_m": 436,
+   "lat": 41.38014,
+   "lon": 2.17715
+  },
+  {
+   "id": "Q121907111",
+   "titles": {
+    "ca": "Casa Borràs (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 436,
+   "lat": 41.38014,
+   "lon": 2.17715
+  },
+  {
+   "id": "Q124413387",
+   "titles": {
+    "ca": "Capella nova de la Casa de la Misericòrdia"
+   },
+   "layer": 3,
+   "route_m": 436,
+   "lat": 41.38351,
+   "lon": 2.16753
+  },
+  {
+   "id": "Q47166677",
+   "titles": {
+    "ca": "Casa Aleix Noguera"
+   },
+   "layer": 3,
+   "route_m": 437,
+   "lat": 41.38797,
+   "lon": 2.17841
+  },
+  {
+   "id": "Q11939856",
+   "titles": {
+    "ca": "Palau de Mar"
+   },
+   "layer": 2,
+   "route_m": 438,
+   "lat": 41.38094,
+   "lon": 2.18573
+  },
+  {
+   "id": "Q131193968",
+   "titles": {
+    "ca": "Casa-fàbrica Busquets i Partagàs"
+   },
+   "layer": 3,
+   "route_m": 438,
+   "lat": 41.3885,
+   "lon": 2.1804
+  },
+  {
+   "id": "Q3633869",
+   "titles": {
+    "ca": "Fanals-banc del passeig de Gràcia"
+   },
+   "layer": 2,
+   "route_m": 440,
+   "lat": 41.3903,
+   "lon": 2.1672
+  },
+  {
+   "id": "Q61756611",
+   "titles": {
+    "ca": "Bar Glaciar"
+   },
+   "layer": 3,
+   "route_m": 440,
+   "lat": 41.3802,
+   "lon": 2.17476
+  },
+  {
+   "id": "Q3325879",
+   "titles": {
+    "es": "Oxfam Intermón"
+   },
+   "layer": 1,
+   "route_m": 441,
+   "lat": 41.39075,
+   "lon": 2.17182
+  },
+  {
+   "id": "Q11697379",
+   "titles": {
+    "ca": "Palau de les Belles Arts",
+    "es": "Palacio de Bellas Artes de Barcelona",
+    "en": "Palau de les Belles Arts"
+   },
+   "layer": 1,
+   "route_m": 441,
+   "lat": 41.38946,
+   "lon": 2.18362
+  },
+  {
+   "id": "Q113030948",
+   "titles": {
+    "ca": "Aquarama Barcelona"
+   },
+   "layer": 2,
+   "route_m": 441,
+   "lat": 41.38512,
+   "lon": 2.18906
+  },
+  {
+   "id": "Q113081739",
+   "titles": {
+    "ca": "Can Rapau"
+   },
+   "layer": 3,
+   "route_m": 441,
+   "lat": 41.38137,
+   "lon": 2.1714
+  }
+ ]
+}

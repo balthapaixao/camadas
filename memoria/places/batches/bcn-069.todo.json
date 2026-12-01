@@ -1,0 +1,208 @@
+{
+ "batch": "bcn-069",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q116446155",
+   "titles": {
+    "ca": "Casa-fàbrica Tey"
+   },
+   "layer": 3,
+   "route_m": 772,
+   "lat": 41.38175,
+   "lon": 2.16406
+  },
+  {
+   "id": "Q18328090",
+   "titles": {
+    "ca": "Casa Antònia Burés",
+    "es": "Casa Antonia Burés"
+   },
+   "layer": 2,
+   "route_m": 773,
+   "lat": 41.3927,
+   "lon": 2.17539
+  },
+  {
+   "id": "Q114988586",
+   "titles": {
+    "ca": "Casa-fàbrica Olivé"
+   },
+   "layer": 3,
+   "route_m": 777,
+   "lat": 41.37868,
+   "lon": 2.16957
+  },
+  {
+   "id": "Q23862264",
+   "titles": {
+    "ca": "Casa Enric Laplana"
+   },
+   "layer": 3,
+   "route_m": 780,
+   "lat": 41.3919,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47171090",
+   "titles": {
+    "ca": "Fàbrica de cervesa Moritz"
+   },
+   "layer": 3,
+   "route_m": 781,
+   "lat": 41.38231,
+   "lon": 2.16315
+  },
+  {
+   "id": "Q17587720",
+   "titles": {
+    "ca": "Baluard de Migdia"
+   },
+   "layer": 3,
+   "route_m": 782,
+   "lat": 41.38,
+   "lon": 2.19
+  },
+  {
+   "id": "Q47171047",
+   "titles": {
+    "ca": "Muralles modernes de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 782,
+   "lat": 41.38,
+   "lon": 2.19
+  },
+  {
+   "id": "Q18325487",
+   "titles": {
+    "ca": "Casa Martí Ventosa"
+   },
+   "layer": 3,
+   "route_m": 782,
+   "lat": 41.38,
+   "lon": 2.19
+  },
+  {
+   "id": "Q23504147",
+   "titles": {
+    "ca": "Edifici d'habitatges al carrer Sant Miquel, 39 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 782,
+   "lat": 41.38,
+   "lon": 2.19
+  },
+  {
+   "id": "Q23504124",
+   "titles": {
+    "ca": "Edifici d'habitatges al carrer Sant Miquel, 41 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 782,
+   "lat": 41.38,
+   "lon": 2.19
+  },
+  {
+   "id": "Q11944537",
+   "titles": {
+    "es": "Rambla del Raval"
+   },
+   "layer": 2,
+   "route_m": 783,
+   "lat": 41.37872,
+   "lon": 2.16932
+  },
+  {
+   "id": "Q124886873",
+   "titles": {
+    "ca": "Casa Antoni Ramon"
+   },
+   "layer": 3,
+   "route_m": 783,
+   "lat": 41.37794,
+   "lon": 2.1714
+  },
+  {
+   "id": "Q99484793",
+   "titles": {
+    "ca": "Font del carrer Nou de la Rambla"
+   },
+   "layer": 3,
+   "route_m": 785,
+   "lat": 41.37747,
+   "lon": 2.17264
+  },
+  {
+   "id": "Q125096992",
+   "titles": {
+    "ca": "Casa Eudalda Iglésias"
+   },
+   "layer": 3,
+   "route_m": 785,
+   "lat": 41.37747,
+   "lon": 2.17264
+  },
+  {
+   "id": "Q19256058",
+   "titles": {
+    "ca": "Casa Fabra"
+   },
+   "layer": 3,
+   "route_m": 787,
+   "lat": 41.39399,
+   "lon": 2.17155
+  },
+  {
+   "id": "Q47170397",
+   "titles": {
+    "ca": "Casa Joan Ors"
+   },
+   "layer": 3,
+   "route_m": 788,
+   "lat": 41.379,
+   "lon": 2.18906
+  },
+  {
+   "id": "Q6139621",
+   "titles": {
+    "ca": "Teatre CAPSA",
+    "es": "Teatro CAPSA"
+   },
+   "layer": 2,
+   "route_m": 792,
+   "lat": 41.39353,
+   "lon": 2.16633
+  },
+  {
+   "id": "Q81100458",
+   "titles": {
+    "ca": "Casa Felip de Miquel"
+   },
+   "layer": 3,
+   "route_m": 792,
+   "lat": 41.37693,
+   "lon": 2.17755
+  },
+  {
+   "id": "Q119744332",
+   "titles": {
+    "ca": "Casa-fàbrica Domènec Solà"
+   },
+   "layer": 3,
+   "route_m": 792,
+   "lat": 41.38121,
+   "lon": 2.16455
+  },
+  {
+   "id": "Q114996636",
+   "titles": {
+    "ca": "Casa-fàbrica Coy i López"
+   },
+   "layer": 3,
+   "route_m": 794,
+   "lat": 41.37854,
+   "lon": 2.16949
+  }
+ ]
+}

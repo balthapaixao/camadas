@@ -1,0 +1,208 @@
+{
+ "batch": "bcn-067",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q109424479",
+   "titles": {
+    "ca": "Departament de Cultura de la Generalitat de Catalunya",
+    "es": "Consejería de Cultura de la Generalidad de Cataluña"
+   },
+   "layer": 2,
+   "route_m": 740,
+   "lat": 41.37736,
+   "lon": 2.17661
+  },
+  {
+   "id": "Q141133383",
+   "titles": {
+    "ca": "Campus de la Ciutadella"
+   },
+   "layer": 3,
+   "route_m": 740,
+   "lat": 41.3893,
+   "lon": 2.19107
+  },
+  {
+   "id": "Q876794",
+   "titles": {
+    "es": "Museo de Cera de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 742,
+   "lat": 41.37738,
+   "lon": 2.17726
+  },
+  {
+   "id": "Q112180361",
+   "titles": {
+    "ca": "Casa-fàbrica Espalter"
+   },
+   "layer": 3,
+   "route_m": 742,
+   "lat": 41.37852,
+   "lon": 2.17095
+  },
+  {
+   "id": "Q142319486",
+   "titles": {
+    "ca": "Cases Miquel Rusiñol i Josep Cabré"
+   },
+   "layer": 2,
+   "route_m": 743,
+   "lat": 41.38156,
+   "lon": 2.1649
+  },
+  {
+   "id": "Q4727705",
+   "titles": {
+    "en": "Alkimia"
+   },
+   "layer": 3,
+   "route_m": 743,
+   "lat": 41.3827,
+   "lon": 2.1633
+  },
+  {
+   "id": "Q17598779",
+   "titles": {
+    "ca": "Colmado Quílez"
+   },
+   "layer": 3,
+   "route_m": 743,
+   "lat": 41.39109,
+   "lon": 2.16307
+  },
+  {
+   "id": "Q19256272",
+   "titles": {
+    "ca": "Casa Tomàs Roger"
+   },
+   "layer": 3,
+   "route_m": 744,
+   "lat": 41.39192,
+   "lon": 2.17615
+  },
+  {
+   "id": "Q8350449",
+   "titles": {
+    "ca": "Convent de Sant Francesc de Barcelona",
+    "es": "Convento de San Francisco (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 745,
+   "lat": 41.37726,
+   "lon": 2.17867
+  },
+  {
+   "id": "Q23504160",
+   "titles": {
+    "ca": "Edifici d'habitatges al carrer Sant Carles, 7 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 745,
+   "lat": 41.3792,
+   "lon": 2.1886
+  },
+  {
+   "id": "Q121095035",
+   "titles": {
+    "ca": "Casa-fàbrica Guàrdia-Desvalls"
+   },
+   "layer": 3,
+   "route_m": 747,
+   "lat": 41.37744,
+   "lon": 2.17432
+  },
+  {
+   "id": "Q121141588",
+   "titles": {
+    "ca": "Fàbrica d'indianes d'Oleguer Iglésias"
+   },
+   "layer": 3,
+   "route_m": 747,
+   "lat": 41.37741,
+   "lon": 2.1745
+  },
+  {
+   "id": "Q112580121",
+   "titles": {
+    "ca": "Casa-fàbrica Ribes-Xifré"
+   },
+   "layer": 3,
+   "route_m": 748,
+   "lat": 41.37779,
+   "lon": 2.17279
+  },
+  {
+   "id": "Q60166166",
+   "titles": {
+    "ca": "Bar el Pastís"
+   },
+   "layer": 3,
+   "route_m": 749,
+   "lat": 41.37732,
+   "lon": 2.17516
+  },
+  {
+   "id": "Q17603572",
+   "titles": {
+    "ca": "Federació de Mutualitats de Catalunya"
+   },
+   "layer": 3,
+   "route_m": 749,
+   "lat": 41.39372,
+   "lon": 2.17046
+  },
+  {
+   "id": "Q112863359",
+   "titles": {
+    "ca": "Casa-fàbrica Cauhé"
+   },
+   "layer": 3,
+   "route_m": 750,
+   "lat": 41.37962,
+   "lon": 2.16797
+  },
+  {
+   "id": "Q135919407",
+   "titles": {
+    "ca": "Casa-fàbrica Pujadas"
+   },
+   "layer": 3,
+   "route_m": 750,
+   "lat": 41.37899,
+   "lon": 2.16947
+  },
+  {
+   "id": "Q2447148",
+   "titles": {
+    "es": "Museo Tàpies"
+   },
+   "layer": 2,
+   "route_m": 751,
+   "lat": 41.39167,
+   "lon": 2.16361
+  },
+  {
+   "id": "Q30049823",
+   "titles": {
+    "ca": "Cine Florida"
+   },
+   "layer": 3,
+   "route_m": 752,
+   "lat": 41.37832,
+   "lon": 2.1712
+  },
+  {
+   "id": "Q97930208",
+   "titles": {
+    "ca": "Triangle friqui"
+   },
+   "layer": 2,
+   "route_m": 753,
+   "lat": 41.3916,
+   "lon": 2.1799
+  }
+ ]
+}

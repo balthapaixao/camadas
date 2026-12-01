@@ -1,0 +1,212 @@
+{
+ "batch": "bcn-027",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q18006431",
+   "titles": {
+    "en": "Ronda de la Universitat, Barcelona"
+   },
+   "layer": 2,
+   "route_m": 269,
+   "lat": 41.3867,
+   "lon": 2.1669
+  },
+  {
+   "id": "Q81330251",
+   "titles": {
+    "ca": "Casa-fàbrica Vilarasau"
+   },
+   "layer": 3,
+   "route_m": 269,
+   "lat": 41.38649,
+   "lon": 2.18076
+  },
+  {
+   "id": "Q81332046",
+   "titles": {
+    "ca": "Casa Jaume Andarió"
+   },
+   "layer": 3,
+   "route_m": 270,
+   "lat": 41.38656,
+   "lon": 2.17661
+  },
+  {
+   "id": "Q54894590",
+   "titles": {
+    "ca": "Casa Pelegrí Guarch (Capella de Sant Cristòfor)"
+   },
+   "layer": 3,
+   "route_m": 271,
+   "lat": 41.38151,
+   "lon": 2.1791
+  },
+  {
+   "id": "Q81100691",
+   "titles": {
+    "ca": "Casa Francesc Alabau"
+   },
+   "layer": 3,
+   "route_m": 271,
+   "lat": 41.38283,
+   "lon": 2.17207
+  },
+  {
+   "id": "Q18005307",
+   "titles": {
+    "ca": "Palau Centelles"
+   },
+   "layer": 2,
+   "route_m": 272,
+   "lat": 41.38161,
+   "lon": 2.17711
+  },
+  {
+   "id": "Q18156161",
+   "titles": {
+    "ca": "Barcelona a Prim",
+    "es": "Barcelona a Prim"
+   },
+   "layer": 2,
+   "route_m": 273,
+   "lat": 41.38642,
+   "lon": 2.18683
+  },
+  {
+   "id": "Q99509383",
+   "titles": {
+    "ca": "A Francesc Cambó"
+   },
+   "layer": 3,
+   "route_m": 273,
+   "lat": 41.38758,
+   "lon": 2.17429
+  },
+  {
+   "id": "Q16868774",
+   "titles": {
+    "ca": "Palau Reial Menor",
+    "es": "Palacio Real Menor de Barcelona"
+   },
+   "layer": 1,
+   "route_m": 275,
+   "lat": 41.38155,
+   "lon": 2.17816
+  },
+  {
+   "id": "Q21684179",
+   "titles": {
+    "ca": "Baixada de Sant Miquel"
+   },
+   "layer": 3,
+   "route_m": 275,
+   "lat": 41.38156,
+   "lon": 2.17681
+  },
+  {
+   "id": "Q130324765",
+   "titles": {
+    "ca": "Casa Llorenç Milà"
+   },
+   "layer": 3,
+   "route_m": 275,
+   "lat": 41.38154,
+   "lon": 2.17586
+  },
+  {
+   "id": "Q4504596",
+   "titles": {
+    "ca": "Església de Betlem",
+    "es": "Iglesia de Belén (Barcelona)"
+   },
+   "layer": 2,
+   "route_m": 277,
+   "lat": 41.38309,
+   "lon": 2.17125
+  },
+  {
+   "id": "Q3447905",
+   "titles": {
+    "es": "Calle de Ferran"
+   },
+   "layer": 2,
+   "route_m": 277,
+   "lat": 41.38154,
+   "lon": 2.17569
+  },
+  {
+   "id": "Q11912248",
+   "titles": {
+    "ca": "Capella de la Mare de Déu de l'Ajuda"
+   },
+   "layer": 3,
+   "route_m": 279,
+   "lat": 41.38662,
+   "lon": 2.17668
+  },
+  {
+   "id": "Q47166637",
+   "titles": {
+    "ca": "Casa Bruguera"
+   },
+   "layer": 3,
+   "route_m": 280,
+   "lat": 41.38163,
+   "lon": 2.17509
+  },
+  {
+   "id": "Q81331954",
+   "titles": {
+    "ca": "Casa Josep Ravella"
+   },
+   "layer": 3,
+   "route_m": 280,
+   "lat": 41.38712,
+   "lon": 2.17537
+  },
+  {
+   "id": "Q3354707",
+   "titles": {
+    "ca": "Monestir de Jonqueres",
+    "es": "Monasterio de Junqueras"
+   },
+   "layer": 2,
+   "route_m": 281,
+   "lat": 41.38773,
+   "lon": 2.1742
+  },
+  {
+   "id": "Q591874",
+   "titles": {
+    "ca": "Estació de Barceloneta",
+    "en": "Barceloneta station"
+   },
+   "layer": 2,
+   "route_m": 281,
+   "lat": 41.38278,
+   "lon": 2.18528
+  },
+  {
+   "id": "Q2890127",
+   "titles": {
+    "es": "Museo del Chocolate (Barcelona)",
+    "en": "Museu de la Xocolata"
+   },
+   "layer": 2,
+   "route_m": 282,
+   "lat": 41.38743,
+   "lon": 2.18162
+  },
+  {
+   "id": "Q81100441",
+   "titles": {
+    "ca": "Casa Felip Sayrols"
+   },
+   "layer": 3,
+   "route_m": 283,
+   "lat": 41.3813,
+   "lon": 2.18021
+  }
+ ]
+}

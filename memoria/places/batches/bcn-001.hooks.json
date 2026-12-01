@@ -1,0 +1,374 @@
+{
+ "batch": "bcn-001",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q117449602": {
+   "skip": "disappeared building: site now occupied by the COAC headquarters"
+  },
+  "Q98903663": {
+   "title": {
+    "en": "Architects' Association of Catalonia",
+    "pt": "Colégio de Arquitetos da Catalunha",
+    "es": "Colegio de Arquitectos de Cataluña"
+   },
+   "en": {
+    "hook": "This COAC headquarters was designed by Xavier Busquets after a two-round competition. What unusual art wraps the façade frieze?",
+    "more": "Murals based on drawings by Picasso, also used in the foyer. The building splits into a low volume that follows the medieval street line and a tower set back from Plaça Nova."
+   },
+   "pt": {
+    "hook": "Esta sede do COAC foi projetada por Xavier Busquets após um concurso em duas rodadas. Que arte incomum envolve o friso da fachada?",
+    "more": "Murais feitos a partir de desenhos de Picasso, também no saguão. O prédio se divide num volume baixo que segue a trama medieval e numa torre recuada da Plaça Nova."
+   },
+   "es": {
+    "hook": "Esta sede del COAC la diseñó Xavier Busquets tras un concurso a dos rondas. ¿Qué arte inusual envuelve el friso de la fachada?",
+    "more": "Murales a partir de dibujos de Picasso, también en el vestíbulo. El edificio se parte en un volumen bajo que sigue la trama medieval y una torre retirada de la Plaça Nova."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_central_del_Col%C2%B7legi_d%27Arquitectes_de_Catalunya"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q128390631": {
+   "skip": "disappeared building: no visible remains; site covered by later Portal de l'Àngel buildings"
+  },
+  "Q128784072": {
+   "title": {
+    "en": "Palace of the Marquis of Castellbell",
+    "pt": "Palácio do Marquês de Castellbell",
+    "es": "Palacio del Marqués de Castellbell"
+   },
+   "en": {
+    "hook": "In 1768 the viceroy of Peru urged his brother to buy the house next door and enlarge the family palace. Who shaped its Baroque façade?",
+    "more": "Josep Ausich i Mir, the architect later linked to the viceroy's Rambla palace, with sculptures by Carles Grau. Between 1889 and 1890 Bonaventura Pollés remade it as the seat of Foment del Treball Nacional."
+   },
+   "pt": {
+    "hook": "Em 1768 o vice-rei do Peru pediu ao irmão que comprasse a casa vizinha e ampliasse o palácio da família. Quem deu forma à fachada barroca?",
+    "more": "Josep Ausich i Mir, o arquiteto depois ligado ao palácio do vice-rei na Rambla, com esculturas de Carles Grau. Entre 1889 e 1890 Bonaventura Pollés o reformou como sede do Foment del Treball Nacional."
+   },
+   "es": {
+    "hook": "En 1768 el virrey del Perú urgió a su hermano a comprar la casa de al lado y ampliar el palacio familiar. ¿Quién dio forma a la fachada barroca?",
+    "more": "Josep Ausich i Mir, el arquitecto luego ligado al palacio del virrey en la Rambla, con esculturas de Carles Grau. Entre 1889 y 1890 Bonaventura Pollés lo reformó como sede de Foment del Treball Nacional."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Castellbell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q121387531": {
+   "title": {
+    "en": "House at Carrer dels Arcs, 8",
+    "pt": "Casa da Carrer dels Arcs, 8",
+    "es": "Casa del carrer dels Arcs, 8"
+   },
+   "en": {
+    "hook": "This house from the second half of the 16th century keeps a rare mark upstairs. What did someone scratch on a wall in 1698?",
+    "more": "A graffiti of a ship with that date, still in the second floor. The main doorway is round-arched with voussoirs, and the top floor has a loggia of carpanel arches on Tuscan columns."
+   },
+   "pt": {
+    "hook": "Esta casa da segunda metade do século XVI guarda uma marca rara no andar de cima. O que alguém riscrou na parede em 1698?",
+    "more": "Um grafite de um navio com essa data, ainda no segundo piso. O portal principal é de arco pleno adovelado, e o último andar tem uma solana de arcos carpanéis sobre colunas toscanas."
+   },
+   "es": {
+    "hook": "Esta casa de la segunda mitad del siglo XVI guarda una marca rara arriba. ¿Qué rayó alguien en la pared en 1698?",
+    "more": "Un grafiti de un barco con esa fecha, aún en el segundo piso. El portal principal es de medio punto adovelado, y el último piso tiene una solana de arcos carpaneles sobre columnas toscanas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_carrer_dels_Arcs%2C_8_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q119917671": {
+   "title": {
+    "en": "Casa Xavier Calicó",
+    "pt": "Casa Xavier Calicó",
+    "es": "Casa Xavier Calicó"
+   },
+   "en": {
+    "hook": "After Via Laietana was cut through, Xavier Calicó rebuilt on this corner and opened Spain's first numismatic shop. When did he raise the floors?",
+    "more": "He asked for ground-floor shops in 1918 and two more floors in 1920, designed by Josep Domènech i Mansana. The family had traded on Plaça de l'Àngel since Josep Calicó settled there in 1784."
+   },
+   "pt": {
+    "hook": "Depois que a Via Laietana atravessou a zona, Xavier Calicó reconstruiu nesta esquina e abriu a primeira loja de numismática do Estado. Quando ele ergueu os andares?",
+    "more": "Pediu os baixos em 1918 e dois pisos a mais em 1920, projeto de Josep Domènech i Mansana. A família comerciava na Plaça de l'Àngel desde que Josep Calicó se instalou ali em 1784."
+   },
+   "es": {
+    "hook": "Tras el corte de la Via Laietana, Xavier Calicó reconstruyó en esta esquina y abrió el primer establecimiento numismático del Estado. ¿Cuándo levantó los pisos?",
+    "more": "Pidió los bajos en 1918 y dos pisos más en 1920, proyecto de Josep Domènech i Mansana. La familia comerciaba en la plaza de l'Àngel desde que Josep Calicó se instaló allí en 1784."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Xavier_Calic%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living numismatic shop Calicó: verify it still trades here before narrating as open"
+  },
+  "Q115858489": {
+   "skip": "event/festival, not a walkable place"
+  },
+  "Q81330204": {
+   "title": {
+    "en": "Casa Joan Francesc Cortada",
+    "pt": "Casa Joan Francesc Cortada",
+    "es": "Casa Joan Francesc Cortada"
+   },
+   "en": {
+    "hook": "A silversmith's house on Argenteria. In 1805 the city ordered the overhang demolished. Who rebuilt the façade?",
+    "more": "Master builder Josep Fiter, who also rebuilt the neighbour at no. 31. In 1818 a covered passage was added over Carrer d'en Gíriti to link the two houses, under architect Miquel Bosch i Camps."
+   },
+   "pt": {
+    "hook": "Casa de um ourives na Argenteria. Em 1805 a cidade mandou derrubar o beiral. Quem reconstruiu a fachada?",
+    "more": "O mestre de obras Josep Fiter, que também reconstruiu o vizinho no nº 31. Em 1818 acrescentaram um passadiço coberto sobre a Carrer d'en Gíriti para unir as duas casas, sob o arquiteto Miquel Bosch i Camps."
+   },
+   "es": {
+    "hook": "Casa de un platero en Argenteria. En 1805 la ciudad ordenó derribar el voladizo. ¿Quién reconstruyó la fachada?",
+    "more": "El maestro de obras Josep Fiter, que también reconstruyó el vecino del nº 31. En 1818 se añadió un paso cubierto sobre la calle d'en Gíriti para unir ambas casas, bajo el arquitecto Miquel Bosch i Camps."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Francesc_Cortada"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q128784075": {
+   "title": {
+    "en": "Casa Josep Erasme Janer",
+    "pt": "Casa Josep Erasme Janer",
+    "es": "Casa Josep Erasme Janer"
+   },
+   "en": {
+    "hook": "This Portal de l'Àngel house once belonged to the Copons lineage, then to Erasme de Gònima. Who rebuilt it in 1865?",
+    "more": "Josep Erasme de Janer i de Gironella hired architect Josep Simó i Fontcuberta for a new building. Earlier, in 1807, Antoni Ravella had bought the plot at auction and passed it in good faith to Erasme de Gònima."
+   },
+   "pt": {
+    "hook": "Esta casa do Portal de l'Àngel pertenceu aos Copons e depois a Erasme de Gònima. Quem a reconstruiu em 1865?",
+    "more": "Josep Erasme de Janer i de Gironella contratou o arquiteto Josep Simó i Fontcuberta para um prédio novo. Antes, em 1807, Antoni Ravella a comprara em leilão e a passou de boa-fé a Erasme de Gònima."
+   },
+   "es": {
+    "hook": "Esta casa del Portal de l'Àngel perteneció a los Copons y luego a Erasme de Gònima. ¿Quién la reconstruyó en 1865?",
+    "more": "Josep Erasme de Janer i de Gironella encargó al arquitecto Josep Simó i Fontcuberta un edificio nuevo. Antes, en 1807, Antoni Ravella la compró en subasta y la pasó de buena fe a Erasme de Gònima."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Erasme_Janer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131370022": {
+   "title": {
+    "en": "Casa Josep Oriol Estruch",
+    "pt": "Casa Josep Oriol Estruch",
+    "es": "Casa Josep Oriol Estruch"
+   },
+   "en": {
+    "hook": "A Mataró textile merchant bought this Argenteria corner in 1852 and ordered a new warehouse-house. Who was the architect?",
+    "more": "Josep Casademunt, in 1857. Late in 1908 the shop cleared stock to move to Carrer de Fontanella, 12. Later the Hotel La Paz of Ramon Valls opened here; today it is Banys Orientals."
+   },
+   "pt": {
+    "hook": "Um comerciante têxtil de Mataró comprou esta esquina da Argenteria em 1852 e encomendou uma casa-armazém nova. Quem foi o arquiteto?",
+    "more": "Josep Casademunt, em 1857. No fim de 1908 a loja liquidou estoque para mudar para a Carrer de Fontanella, 12. Depois abriu o Hotel La Paz de Ramon Valls; hoje é Banys Orientals."
+   },
+   "es": {
+    "hook": "Un comerciante textil de Mataró compró esta esquina de Argenteria en 1852 y encargó una casa-almacén nueva. ¿Quién fue el arquitecto?",
+    "more": "Josep Casademunt, en 1857. A finales de 1908 la tienda liquidó existencias para trasladarse a la calle de Fontanella, 12. Luego abrió el Hotel La Paz de Ramon Valls; hoy es Banys Orientals."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Oriol_Estruch"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Banys Orientals hotel occupancy: verify before naming the current business"
+  },
+  "Q8203644": {
+   "title": {
+    "en": "Barcelona City Historical Archive",
+    "pt": "Arquivo Histórico da Cidade de Barcelona",
+    "es": "Archivo Histórico de la Ciudad de Barcelona"
+   },
+   "en": {
+    "hook": "City government papers from the mid-1200s to the early 1800s live in the Archdeacon's House. When did the archive move in?",
+    "more": "In 1919 the City Council bought the building and renovated it under Josep Goday. Look for the modernist letterbox by Lluís Domènech i Montaner from the lawyers' college years after 1895."
+   },
+   "pt": {
+    "hook": "Documentos do governo da cidade, de meados do século XIII ao início do XIX, ficam na Casa do Arquidiácono. Quando o arquivo se instalou?",
+    "more": "Em 1919 a Câmara comprou o prédio e o reformou sob Josep Goday. Procure a caixa de correio modernista de Lluís Domènech i Montaner, da época do Colégio de Advogados depois de 1895."
+   },
+   "es": {
+    "hook": "Los papeles del gobierno municipal, desde mediados del siglo XIII hasta el primer tercio del XIX, están en la Casa del Arcediano. ¿Cuándo se instaló el archivo?",
+    "more": "En 1919 el Ayuntamiento compró el edificio y lo reformó bajo Josep Goday. Busca el buzón modernista de Lluís Domènech i Montaner, de la época del Colegio de Abogados tras 1895."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Archivo_Hist%C3%B3rico_de_la_Ciudad_de_Barcelona"
+   ],
+   "confidence": "high"
+  },
+  "Q2041028": {
+   "title": {
+    "en": "Jaume I metro station",
+    "pt": "Estação Jaume I",
+    "es": "Estación Jaume I"
+   },
+   "en": {
+    "hook": "This L4 stop under Via Laietana opened in 1926 as Jaime I on the old Gran Metro. What is odd about its platforms?",
+    "more": "Unlike most downtown stations, both platforms sit on the same level and split the station in two; each is 94 m long. It became wheelchair-accessible on 28 December 2018."
+   },
+   "pt": {
+    "hook": "Esta parada da L4 sob a Via Laietana abriu em 1926 como Jaime I no antigo Gran Metro. O que há de estranho nas plataformas?",
+    "more": "Diferente da maioria das estações do centro, as duas plataformas ficam no mesmo nível e dividem a estação ao meio; cada uma tem 94 m. Ficou acessível a cadeiras de rodas em 28 de dezembro de 2018."
+   },
+   "es": {
+    "hook": "Esta parada de la L4 bajo Via Laietana abrió en 1926 como Jaime I en el antiguo Gran Metro. ¿Qué tiene de raro sus andenes?",
+    "more": "A diferencia de la mayoría de estaciones del centro, ambos andenes están al mismo nivel y parten la estación en dos; cada uno mide 94 m. Se hizo accesible el 28 de diciembre de 2018."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Jaume_I",
+    "https://en.wikipedia.org/wiki/Jaume_I_station"
+   ],
+   "confidence": "high"
+  },
+  "Q81100577": {
+   "title": {
+    "en": "Palau Marimon",
+    "pt": "Palau Marimon",
+    "es": "Palacio Marimon"
+   },
+   "en": {
+    "hook": "This Portal de l'Àngel palace takes its name from the Marimon marquises of Cerdanyola. How far back does the plot go?",
+    "more": "In 1605 Galceran d'Agullana leased houses here to Pere de Reguer, lord of Vilagrassa. A rear alley called Claramunt, from Canuda to Portaferrissa, was suppressed in the early 1700s."
+   },
+   "pt": {
+    "hook": "Este palácio do Portal de l'Àngel leva o nome dos marquês Marimon de Cerdanyola. Até onde vai a história do terreno?",
+    "more": "Em 1605 Galceran d'Agullana estabeleceu casas aqui em enfiteuse a Pere de Reguer, senhor de Vilagrassa. Um beco atrás chamado Claramunt, da Canuda à Portaferrissa, foi suprimido no início do século XVIII."
+   },
+   "es": {
+    "hook": "Este palacio del Portal de l'Àngel toma el nombre de los marqueses Marimon de Cerdanyola. ¿Hasta dónde llega la historia del solar?",
+    "more": "En 1605 Galceran d'Agullana estableció casas aquí en enfiteusis a Pere de Reguer, señor de Vilagrassa. Un callejón trasero llamado Claramunt, de Canuda a Portaferrissa, se suprimió a principios del XVIII."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Marimon"
+   ],
+   "confidence": "medium (single Catalan source; mostly genealogy)"
+  },
+  "Q3571337": {
+   "title": {
+    "en": "Museum of the History of Barcelona",
+    "pt": "Museu de História de Barcelona",
+    "es": "Museo de Historia de Barcelona"
+   },
+   "en": {
+    "hook": "MUHBA opened on Plaça del Rei on 14 April 1943. What discovery under Casa Padellàs made this the right home?",
+    "more": "Foundations work in 1931 uncovered Roman and Visigothic remains across the square. The museum also cares for sites citywide, from Barcino archaeology to medieval and contemporary places."
+   },
+   "pt": {
+    "hook": "O MUHBA abriu na Plaça del Rei em 14 de abril de 1943. Que achado sob a Casa Padellàs mostrou que este era o lugar certo?",
+    "more": "As fundações em 1931 revelaram restos romanos e visigóticos pela praça. O museu também cuida de centros pela cidade, da arqueologia de Bàrcino a lugares medievais e contemporâneos."
+   },
+   "es": {
+    "hook": "El MUHBA abrió en la Plaça del Rei el 14 de abril de 1943. ¿Qué hallazgo bajo la Casa Padellàs mostró que este era el sitio adecuado?",
+    "more": "Las cimentaciones de 1931 sacaron a la luz restos romanos y visigóticos por la plaza. El museo también gestiona centros por la ciudad, de la arqueología de Barcino a lugares medievales y contemporáneos."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_de_Historia_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Museum_of_the_History_of_Barcelona"
+   ],
+   "confidence": "high"
+  },
+  "Q3616686": {
+   "skip": "hypothesis only: no solid archaeological remains to point at; amphitheatre site debated"
+  },
+  "Q81100564": {
+   "title": {
+    "en": "Casa Joan Puig",
+    "pt": "Casa Joan Puig",
+    "es": "Casa Joan Puig"
+   },
+   "en": {
+    "hook": "This Portal de l'Àngel building, now a hotel, sits on land once tied to the counts of Savallà. When was it first leased out?",
+    "more": "In 1618 Francesc de Corbera leased houses on Plaça de Santa Anna to Joan de Boixadors, second count of Savallà. His widow added a neighbouring plot in 1633."
+   },
+   "pt": {
+    "hook": "Este prédio do Portal de l'Àngel, hoje hotel, fica em terreno ligado aos condes de Savallà. Quando foi estabelecido em enfiteuse?",
+    "more": "Em 1618 Francesc de Corbera estabeleceu casas na Plaça de Santa Anna a Joan de Boixadors, segundo conde de Savallà. A viúva acrescentou um lote vizinho em 1633."
+   },
+   "es": {
+    "hook": "Este edificio del Portal de l'Àngel, hoy hotel, se alza sobre tierras ligadas a los condes de Savallà. ¿Cuándo se estableció en enfiteusis?",
+    "more": "En 1618 Francesc de Corbera estableció casas en la plaza de Santa Anna a Joan de Boixadors, segundo conde de Savallà. Su viuda añadió una finca contigua en 1633."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Puig"
+   ],
+   "confidence": "medium (single Catalan source; mostly genealogy)",
+   "validity": "hotel occupancy: verify current use before naming the business"
+  },
+  "Q17581831": {
+   "title": {
+    "en": "Palau Solterra-Barberà",
+    "pt": "Palau Solterra-Barberà",
+    "es": "Palacio Solterra-Barberà"
+   },
+   "en": {
+    "hook": "Also called the palace of the Marquis of Barberà and Manresana. In 1731 who redesigned the joined corner houses?",
+    "more": "Sculptor-architect Pere Costa drew the plans; master builder Antoni Reit, joiner Andreu Molas and smith Francesc Figuerolas rebuilt for a fixed price of 3,000 pounds. The corner plot appears in the 1716 cadastre."
+   },
+   "pt": {
+    "hook": "Também chamado palácio do Marquês de Barberà e da Manresana. Em 1731 quem redesenhou as casas unidas da esquina?",
+    "more": "O escultor-arquiteto Pere Costa fez os planos; o mestre Antoni Reit, o carpinteiro Andreu Molas e o ferreiro Francesc Figuerolas reconstruíram por preço fixo de 3.000 libras. O lote da esquina aparece no cadastro de 1716."
+   },
+   "es": {
+    "hook": "También llamado palacio del Marqués de Barberà y de la Manresana. En 1731, ¿quién rediseñó las casas unidas de la esquina?",
+    "more": "El escultor-arquitecto Pere Costa trazó los planos; el maestro Antoni Reit, el carpintero Andreu Molas y el herrero Francesc Figuerolas reconstruyeron a precio cerrado de 3.000 libras. El solar de la esquina aparece en el catastro de 1716."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Solterra-Barber%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81330213": {
+   "title": {
+    "en": "Casa Josep Bergua",
+    "pt": "Casa Josep Bergua",
+    "es": "Casa Josep Bergua"
+   },
+   "en": {
+    "hook": "Another Argenteria silversmith house. In 1803 the city ordered the overhang down. Who drew the new façade?",
+    "more": "Architect Josep Mas i Vila. The ground floor has a shared wooden lintel over a shop and the passage into Carrer d'en Grunyí, with a timber beam ceiling and a round arch at the far end."
+   },
+   "pt": {
+    "hook": "Outra casa de ourives na Argenteria. Em 1803 a cidade mandou derrubar o beiral. Quem desenhou a nova fachada?",
+    "more": "O arquiteto Josep Mas i Vila. No rés do chão há uma verga de madeira comum a uma loja e à passagem para a Carrer d'en Grunyí, com teto de vigas e um arco de meio ponto no fundo."
+   },
+   "es": {
+    "hook": "Otra casa de platero en Argenteria. En 1803 la ciudad ordenó derribar el voladizo. ¿Quién trazó la nueva fachada?",
+    "more": "El arquitecto Josep Mas i Vila. En la planta baja hay un dintel de madera común a una tienda y al paso hacia la calle d'en Grunyí, con techo de vigas y un arco de medio punto al fondo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Bergua"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1364117": {
+   "skip": "institution (archdiocese), not a walkable place; cathedral already covered elsewhere"
+  },
+  "Q800447": {
+   "title": {
+    "en": "Plaça de Catalunya station",
+    "pt": "Estação Plaça de Catalunya",
+    "es": "Estación Plaza de Cataluña"
+   },
+   "en": {
+    "hook": "This multimodal hub joins metro, FGC and Rodalies under the square. In 2016 which network carried the most passengers here?",
+    "more": "Metro: 17,416,282 entries, ahead of FGC with 12,055,886 and Rodalies with 9,522,000. The first metro arrived in 1924 with the Gran Metro, today's L3."
+   },
+   "pt": {
+    "hook": "Este nó multimodal une metrô, FGC e Rodalies sob a praça. Em 2016 qual rede trouxe mais passageiros aqui?",
+    "more": "O metrô: 17.416.282 entradas, à frente do FGC com 12.055.886 e das Rodalies com 9.522.000. O primeiro metrô chegou em 1924 com o Gran Metro, a atual L3."
+   },
+   "es": {
+    "hook": "Este intercambiador une metro, FGC y Rodalies bajo la plaza. En 2016, ¿qué red trajo más viajeros aquí?",
+    "more": "El metro: 17.416.282 entradas, por delante del FGC con 12.055.886 y Rodalies con 9.522.000. El primer metro llegó en 1924 con el Gran Metro, la actual L3."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Pla%C3%A7a_de_Catalunya"
+   ],
+   "confidence": "medium (single Catalan source; 2016 figures may age)",
+   "validity": "passenger figures from 2016: treat as historical snapshot, not current demand"
+  }
+ }
+}

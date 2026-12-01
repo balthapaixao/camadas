@@ -1,0 +1,209 @@
+{
+ "batch": "bcn-066",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q8206183",
+   "titles": {
+    "ca": "Assemblea de Parlamentaris"
+   },
+   "layer": 2,
+   "route_m": 720,
+   "lat": 41.39,
+   "lon": 2.19
+  },
+  {
+   "id": "Q112960174",
+   "titles": {
+    "ca": "Magatzem Balcells"
+   },
+   "layer": 3,
+   "route_m": 720,
+   "lat": 41.37768,
+   "lon": 2.17436
+  },
+  {
+   "id": "Q17588604",
+   "titles": {
+    "ca": "Caçador de lleons"
+   },
+   "layer": 3,
+   "route_m": 720,
+   "lat": 41.39,
+   "lon": 2.19
+  },
+  {
+   "id": "Q19367823",
+   "titles": {
+    "ca": "Foneria Comas"
+   },
+   "layer": 3,
+   "route_m": 723,
+   "lat": 41.3819,
+   "lon": 2.16473
+  },
+  {
+   "id": "Q47171120",
+   "titles": {
+    "ca": "Restaurant Madrid-Barcelona"
+   },
+   "layer": 3,
+   "route_m": 723,
+   "lat": 41.39256,
+   "lon": 2.16562
+  },
+  {
+   "id": "Q44692942",
+   "titles": {
+    "ca": "Convent de Santa Mònica"
+   },
+   "layer": 3,
+   "route_m": 724,
+   "lat": 41.3775,
+   "lon": 2.1758
+  },
+  {
+   "id": "Q129571472",
+   "titles": {
+    "ca": "Casa Agustí Gil"
+   },
+   "layer": 3,
+   "route_m": 724,
+   "lat": 41.37751,
+   "lon": 2.17792
+  },
+  {
+   "id": "Q136482124",
+   "titles": {
+    "ca": "Casa-fàbrica Ballès"
+   },
+   "layer": 3,
+   "route_m": 724,
+   "lat": 41.37892,
+   "lon": 2.17037
+  },
+  {
+   "id": "Q15817402",
+   "titles": {
+    "ca": "Monument a Rafael Casanova",
+    "es": "A Rafael Casanova"
+   },
+   "layer": 1,
+   "route_m": 725,
+   "lat": 41.39088,
+   "lon": 2.17747
+  },
+  {
+   "id": "Q11939851",
+   "titles": {
+    "ca": "Palau Marc"
+   },
+   "layer": 2,
+   "route_m": 725,
+   "lat": 41.3775,
+   "lon": 2.17667
+  },
+  {
+   "id": "Q20103547",
+   "titles": {
+    "es": "Madame Petit",
+    "en": "Madame Petit"
+   },
+   "layer": 2,
+   "route_m": 725,
+   "lat": 41.37806,
+   "lon": 2.17265
+  },
+  {
+   "id": "Q64124",
+   "titles": {
+    "ca": "Eixample de Barcelona",
+    "en": "Eixample"
+   },
+   "layer": 0,
+   "route_m": 726,
+   "lat": 41.39083,
+   "lon": 2.16306
+  },
+  {
+   "id": "Q19367831",
+   "titles": {
+    "ca": "Casa-fàbrica Soler"
+   },
+   "layer": 3,
+   "route_m": 726,
+   "lat": 41.37879,
+   "lon": 2.17066
+  },
+  {
+   "id": "Q44835798",
+   "titles": {
+    "ca": "Seu de la Banca Crèdit i Docks"
+   },
+   "layer": 3,
+   "route_m": 728,
+   "lat": 41.3775,
+   "lon": 2.1772
+  },
+  {
+   "id": "Q123899196",
+   "titles": {
+    "ca": "Casa Pere Moragas"
+   },
+   "layer": 3,
+   "route_m": 729,
+   "lat": 41.38138,
+   "lon": 2.16547
+  },
+  {
+   "id": "Q140677651",
+   "titles": {
+    "ca": "Casa-fàbrica Gassó i Martí"
+   },
+   "layer": 3,
+   "route_m": 731,
+   "lat": 41.38107,
+   "lon": 2.16593
+  },
+  {
+   "id": "Q24084624",
+   "titles": {
+    "ca": "Trempats de la UPF"
+   },
+   "layer": 2,
+   "route_m": 732,
+   "lat": 41.38978,
+   "lon": 2.19046
+  },
+  {
+   "id": "Q11683292",
+   "titles": {
+    "es": "Instituto de Estudios Humanísticos Miquel Coll Alentorn"
+   },
+   "layer": 3,
+   "route_m": 734,
+   "lat": 41.39209,
+   "lon": 2.18365
+  },
+  {
+   "id": "Q117089759",
+   "titles": {
+    "ca": "Casa Rafael de Llança"
+   },
+   "layer": 3,
+   "route_m": 734,
+   "lat": 41.37841,
+   "lon": 2.17144
+  },
+  {
+   "id": "Q17587411",
+   "titles": {
+    "ca": "Avinguda de Vilanova"
+   },
+   "layer": 3,
+   "route_m": 738,
+   "lat": 41.39168,
+   "lon": 2.18059
+  }
+ ]
+}

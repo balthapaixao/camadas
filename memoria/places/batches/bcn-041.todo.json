@@ -1,0 +1,208 @@
+{
+ "batch": "bcn-041",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q8342061",
+   "titles": {
+    "ca": "Afer Galinsoga"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q87720284",
+   "titles": {
+    "ca": "Epidèmia de febre groga de 1821"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47166142",
+   "titles": {
+    "ca": "Edifici de la Companyia Transmediterrània"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q42895417",
+   "titles": {
+    "ca": "Manifestació «Llibertat presos polítics. Som República»",
+    "es": "Manifestación: Somos República"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q18177036",
+   "titles": {
+    "ca": "Festival de la Cançó Mediterrània"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q47170378",
+   "titles": {
+    "ca": "Casa Vicenç Ferrer"
+   },
+   "layer": 2,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q4894622",
+   "titles": {
+    "ca": "Expominer"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q807910",
+   "titles": {
+    "ca": "Marató de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q2890108",
+   "titles": {
+    "ca": "Disputa de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q2414192",
+   "titles": {
+    "ca": "Tractat de Barcelona (1493)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q8351237",
+   "titles": {
+    "ca": "Cort de Barcelona (1413)",
+    "es": "Corte de Barcelona (1413)"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q113018479",
+   "titles": {
+    "ca": "Casa-fàbrica Abril-Vila"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38799,
+   "lon": 2.17988
+  },
+  {
+   "id": "Q85614721",
+   "titles": {
+    "ca": "Cas I3 Ventures"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q11687494",
+   "titles": {
+    "ca": "L'Alternativa"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q18696593",
+   "titles": {
+    "ca": "Manifestació «Som una nació i tenim el dret de decidir»"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q20103585",
+   "titles": {
+    "ca": "Manifestacions per l'amnistia del febrer de 1976"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q20102416",
+   "titles": {
+    "ca": "080 Barcelona Fashion"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q5861153",
+   "titles": {
+    "ca": "Asian Film Festival Barcelona"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q6024889",
+   "titles": {
+    "ca": "Avalot de les quintes"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  },
+  {
+   "id": "Q5944895",
+   "titles": {
+    "ca": "LOOP Barcelona"
+   },
+   "layer": 3,
+   "route_m": 429,
+   "lat": 41.38,
+   "lon": 2.18
+  }
+ ]
+}

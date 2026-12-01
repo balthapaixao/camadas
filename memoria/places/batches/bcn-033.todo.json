@@ -1,0 +1,207 @@
+{
+ "batch": "bcn-033",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q81100333",
+   "titles": {
+    "ca": "Casa Ferran-Tusquets"
+   },
+   "layer": 3,
+   "route_m": 338,
+   "lat": 41.38075,
+   "lon": 2.18083
+  },
+  {
+   "id": "Q11682430",
+   "titles": {
+    "es": "Hemp Museum Gallery de Barcelona"
+   },
+   "layer": 3,
+   "route_m": 339,
+   "lat": 41.3808,
+   "lon": 2.18013
+  },
+  {
+   "id": "Q46322058",
+   "titles": {
+    "ca": "Palau Marcet"
+   },
+   "layer": 2,
+   "route_m": 340,
+   "lat": 41.3894,
+   "lon": 2.16759
+  },
+  {
+   "id": "Q21903342",
+   "titles": {
+    "ca": "Antic Hotel Europa"
+   },
+   "layer": 3,
+   "route_m": 340,
+   "lat": 41.38138,
+   "lon": 2.17409
+  },
+  {
+   "id": "Q120756670",
+   "titles": {
+    "ca": "Casa Agustí Valentí"
+   },
+   "layer": 3,
+   "route_m": 342,
+   "lat": 41.38763,
+   "lon": 2.17568
+  },
+  {
+   "id": "Q9008664",
+   "titles": {
+    "es": "Instituto-Escuela de la Generalidad de Cataluña"
+   },
+   "layer": 3,
+   "route_m": 342,
+   "lat": 41.38742,
+   "lon": 2.187
+  },
+  {
+   "id": "Q113381993",
+   "titles": {
+    "ca": "Casa Ramon Mas"
+   },
+   "layer": 3,
+   "route_m": 342,
+   "lat": 41.38722,
+   "lon": 2.1804
+  },
+  {
+   "id": "Q106772557",
+   "titles": {
+    "es": "Consulado General de Filipinas en Barcelona",
+    "en": "Consulate General of the Philippines, Barcelona"
+   },
+   "layer": 2,
+   "route_m": 343,
+   "lat": 41.38853,
+   "lon": 2.16653
+  },
+  {
+   "id": "Q20898622",
+   "titles": {
+    "ca": "Palau Mornau"
+   },
+   "layer": 2,
+   "route_m": 343,
+   "lat": 41.38077,
+   "lon": 2.18003
+  },
+  {
+   "id": "Q98636645",
+   "titles": {
+    "ca": "Can Culleretes"
+   },
+   "layer": 2,
+   "route_m": 343,
+   "lat": 41.38123,
+   "lon": 2.17441
+  },
+  {
+   "id": "Q47166652",
+   "titles": {
+    "ca": "Casa del carrer Quintana, 5"
+   },
+   "layer": 3,
+   "route_m": 343,
+   "lat": 41.38123,
+   "lon": 2.17441
+  },
+  {
+   "id": "Q19256203",
+   "titles": {
+    "ca": "Casa Pia Batlló"
+   },
+   "layer": 2,
+   "route_m": 345,
+   "lat": 41.38853,
+   "lon": 2.16651
+  },
+  {
+   "id": "Q120685891",
+   "titles": {
+    "ca": "Casa-fàbrica Lucena"
+   },
+   "layer": 3,
+   "route_m": 345,
+   "lat": 41.38859,
+   "lon": 2.17402
+  },
+  {
+   "id": "Q81330641",
+   "titles": {
+    "ca": "Casa de la Volta de Montanyans"
+   },
+   "layer": 3,
+   "route_m": 345,
+   "lat": 41.38729,
+   "lon": 2.18043
+  },
+  {
+   "id": "Q112254307",
+   "titles": {
+    "ca": "Cereria Gallissà"
+   },
+   "layer": 3,
+   "route_m": 345,
+   "lat": 41.38162,
+   "lon": 2.17331
+  },
+  {
+   "id": "Q47170793",
+   "titles": {
+    "ca": "Palau Dou"
+   },
+   "layer": 2,
+   "route_m": 346,
+   "lat": 41.38721,
+   "lon": 2.17741
+  },
+  {
+   "id": "Q116850590",
+   "titles": {
+    "ca": "Casa-fàbrica Mateu"
+   },
+   "layer": 3,
+   "route_m": 347,
+   "lat": 41.38741,
+   "lon": 2.1764
+  },
+  {
+   "id": "Q21903378",
+   "titles": {
+    "ca": "Palau Bru"
+   },
+   "layer": 2,
+   "route_m": 349,
+   "lat": 41.38062,
+   "lon": 2.18114
+  },
+  {
+   "id": "Q21604356",
+   "titles": {
+    "ca": "Plaça de la Verònica"
+   },
+   "layer": 3,
+   "route_m": 349,
+   "lat": 41.38094,
+   "lon": 2.17735
+  },
+  {
+   "id": "Q81100311",
+   "titles": {
+    "ca": "Casa Ignasi de Puig"
+   },
+   "layer": 2,
+   "route_m": 352,
+   "lat": 41.38129,
+   "lon": 2.17399
+  }
+ ]
+}

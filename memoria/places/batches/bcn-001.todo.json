@@ -1,0 +1,211 @@
+{
+ "batch": "bcn-001",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q117449602",
+   "titles": {
+    "ca": "Casa-fàbrica Traveria"
+   },
+   "layer": 3,
+   "route_m": 0,
+   "lat": 41.38449,
+   "lon": 2.17488
+  },
+  {
+   "id": "Q98903663",
+   "titles": {
+    "ca": "Seu central del Col·legi d'Arquitectes de Catalunya"
+   },
+   "layer": 3,
+   "route_m": 0,
+   "lat": 41.38443,
+   "lon": 2.17505
+  },
+  {
+   "id": "Q128390631",
+   "titles": {
+    "ca": "Casa Gayolà"
+   },
+   "layer": 3,
+   "route_m": 2,
+   "lat": 41.3847,
+   "lon": 2.1744
+  },
+  {
+   "id": "Q128784072",
+   "titles": {
+    "ca": "Palau del Marquès de Castellbell"
+   },
+   "layer": 3,
+   "route_m": 3,
+   "lat": 41.38495,
+   "lon": 2.17375
+  },
+  {
+   "id": "Q121387531",
+   "titles": {
+    "ca": "Casa del carrer dels Arcs, 8 (Barcelona)"
+   },
+   "layer": 3,
+   "route_m": 4,
+   "lat": 41.38462,
+   "lon": 2.17466
+  },
+  {
+   "id": "Q119917671",
+   "titles": {
+    "ca": "Casa Xavier Calicó"
+   },
+   "layer": 3,
+   "route_m": 4,
+   "lat": 41.38406,
+   "lon": 2.17838
+  },
+  {
+   "id": "Q115858489",
+   "titles": {
+    "ca": "Festival d'Arquitectures Model"
+   },
+   "layer": 3,
+   "route_m": 5,
+   "lat": 41.38698,
+   "lon": 2.17005
+  },
+  {
+   "id": "Q81330204",
+   "titles": {
+    "ca": "Casa Joan Francesc Cortada"
+   },
+   "layer": 3,
+   "route_m": 6,
+   "lat": 41.38384,
+   "lon": 2.17984
+  },
+  {
+   "id": "Q128784075",
+   "titles": {
+    "ca": "Casa Josep Erasme Janer"
+   },
+   "layer": 3,
+   "route_m": 8,
+   "lat": 41.38487,
+   "lon": 2.1741
+  },
+  {
+   "id": "Q131370022",
+   "titles": {
+    "ca": "Casa Josep Oriol Estruch"
+   },
+   "layer": 3,
+   "route_m": 8,
+   "lat": 41.3838,
+   "lon": 2.18005
+  },
+  {
+   "id": "Q8203644",
+   "titles": {
+    "es": "Archivo Histórico de la Ciudad de Barcelona"
+   },
+   "layer": 2,
+   "route_m": 10,
+   "lat": 41.3841,
+   "lon": 2.17566
+  },
+  {
+   "id": "Q2041028",
+   "titles": {
+    "ca": "Estació de Jaume I",
+    "en": "Jaume I station"
+   },
+   "layer": 2,
+   "route_m": 10,
+   "lat": 41.38389,
+   "lon": 2.17889
+  },
+  {
+   "id": "Q81100577",
+   "titles": {
+    "ca": "Palau Marimon"
+   },
+   "layer": 2,
+   "route_m": 10,
+   "lat": 41.38474,
+   "lon": 2.17395
+  },
+  {
+   "id": "Q3571337",
+   "titles": {
+    "es": "Museo de Historia de Barcelona",
+    "en": "Museum of the History of Barcelona"
+   },
+   "layer": 1,
+   "route_m": 11,
+   "lat": 41.384,
+   "lon": 2.1775
+  },
+  {
+   "id": "Q3616686",
+   "titles": {
+    "ca": "Amfiteatre i circ romans de Barcelona",
+    "es": "Anfiteatro romano de Barcelona",
+    "en": "Barcelona Roman amphitheatre and circus"
+   },
+   "layer": 2,
+   "route_m": 11,
+   "lat": 41.38361,
+   "lon": 2.18194
+  },
+  {
+   "id": "Q81100564",
+   "titles": {
+    "ca": "Casa Joan Puig"
+   },
+   "layer": 3,
+   "route_m": 11,
+   "lat": 41.38546,
+   "lon": 2.17278
+  },
+  {
+   "id": "Q17581831",
+   "titles": {
+    "ca": "Palau Solterra-Barberà"
+   },
+   "layer": 2,
+   "route_m": 12,
+   "lat": 41.38517,
+   "lon": 2.17339
+  },
+  {
+   "id": "Q81330213",
+   "titles": {
+    "ca": "Casa Josep Bergua"
+   },
+   "layer": 3,
+   "route_m": 12,
+   "lat": 41.38376,
+   "lon": 2.18011
+  },
+  {
+   "id": "Q1364117",
+   "titles": {
+    "es": "Archidiócesis de Barcelona",
+    "en": "Archdiocese of Barcelona"
+   },
+   "layer": 0,
+   "route_m": 14,
+   "lat": 41.38389,
+   "lon": 2.17639
+  },
+  {
+   "id": "Q800447",
+   "titles": {
+    "ca": "Estació de Plaça de Catalunya"
+   },
+   "layer": 2,
+   "route_m": 14,
+   "lat": 41.3869,
+   "lon": 2.17
+  }
+ ]
+}

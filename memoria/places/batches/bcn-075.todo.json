@@ -1,0 +1,207 @@
+{
+ "batch": "bcn-075",
+ "city": "bcn",
+ "places": [
+  {
+   "id": "Q87347409",
+   "titles": {
+    "ca": "4a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q47170510",
+   "titles": {
+    "ca": "Casa Gustau Peyra"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q87743883",
+   "titles": {
+    "ca": "6a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q89118429",
+   "titles": {
+    "ca": "10a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q87717272",
+   "titles": {
+    "ca": "5a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q88103104",
+   "titles": {
+    "ca": "20a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q89036072",
+   "titles": {
+    "ca": "11a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q88969879",
+   "titles": {
+    "ca": "12a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q89193834",
+   "titles": {
+    "ca": "8a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q86840027",
+   "titles": {
+    "ca": "2a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q98637319",
+   "titles": {
+    "ca": "Sector de conservació de l'Eixample"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q87265718",
+   "titles": {
+    "ca": "3a edició dels Premis Sant Jordi de Cinematografia"
+   },
+   "layer": 3,
+   "route_m": 907,
+   "lat": 41.39,
+   "lon": 2.16
+  },
+  {
+   "id": "Q1273818",
+   "titles": {
+    "en": "EADA Business School"
+   },
+   "layer": 1,
+   "route_m": 908,
+   "lat": 41.3879,
+   "lon": 2.1593
+  },
+  {
+   "id": "Q17152407",
+   "titles": {
+    "ca": "Teatre Calderón (Ronda de Sant Antoni)"
+   },
+   "layer": 3,
+   "route_m": 909,
+   "lat": 41.38047,
+   "lon": 2.16354
+  },
+  {
+   "id": "Q23859634",
+   "titles": {
+    "ca": "Queviures Múrria"
+   },
+   "layer": 3,
+   "route_m": 911,
+   "lat": 41.3947,
+   "lon": 2.1664
+  },
+  {
+   "id": "Q4889791",
+   "titles": {
+    "en": "Royal Barcelona Maritime Club"
+   },
+   "layer": 3,
+   "route_m": 913,
+   "lat": 41.3755,
+   "lon": 2.18189
+  },
+  {
+   "id": "Q47170545",
+   "titles": {
+    "ca": "Casa Leandre Bou"
+   },
+   "layer": 3,
+   "route_m": 914,
+   "lat": 41.38994,
+   "lon": 2.15988
+  },
+  {
+   "id": "Q131279538",
+   "titles": {
+    "ca": "Casa-fàbrica Sindreu"
+   },
+   "layer": 3,
+   "route_m": 914,
+   "lat": 41.3786,
+   "lon": 2.1665
+  },
+  {
+   "id": "Q19367820",
+   "titles": {
+    "ca": "Casa-fàbrica Dardé, Cabañes i Oliveras"
+   },
+   "layer": 3,
+   "route_m": 914,
+   "lat": 41.37703,
+   "lon": 2.17031
+  },
+  {
+   "id": "Q2288815",
+   "titles": {
+    "es": "Monumento a Colón (Barcelona)",
+    "en": "Columbus Monument, Barcelona"
+   },
+   "layer": 0,
+   "route_m": 915,
+   "lat": 41.3758,
+   "lon": 2.17776
+  }
+ ]
+}
