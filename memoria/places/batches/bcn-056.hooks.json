@@ -1,0 +1,336 @@
+{
+  "batch": "bcn-056",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q6897186": {
+      "skip": "thin source: one sentence naming a Michelin-starred restaurant, no concrete fact worth telling"
+    },
+    "Q6747848": {
+      "title": {
+        "en": "Mandarin Oriental, Barcelona",
+        "pt": "Mandarin Oriental, Barcelona",
+        "es": "Mandarin Oriental, Barcelona"
+      },
+      "en": {
+        "hook": "This Passeig de Gràcia hotel opened in November 2009 in a mid-20th-century building. Who shaped its interiors?",
+        "more": "Patricia Urquiola. Spanish architects Carlos Ferrater and Joan Trias de Bes also worked on the design; Moments, run by Carme Ruscalleda, is among its restaurants."
+      },
+      "pt": {
+        "hook": "Este hotel no Passeig de Gràcia abriu em novembro de 2009 num prédio de meados do século XX. Quem criou os interiores?",
+        "more": "Patricia Urquiola. Os arquitetos espanhóis Carlos Ferrater e Joan Trias de Bes também participaram do projeto; o Moments, de Carme Ruscalleda, é um dos restaurantes."
+      },
+      "es": {
+        "hook": "Este hotel del Passeig de Gràcia abrió en noviembre de 2009 en un edificio de mediados del siglo XX. ¿Quién diseñó los interiores?",
+        "more": "Patricia Urquiola. Los arquitectos españoles Carlos Ferrater y Joan Trias de Bes también intervinieron; Moments, de Carme Ruscalleda, es uno de sus restaurantes."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mandarin_Oriental%2C_Barcelona"
+      ],
+      "confidence": "medium (single English source)",
+      "validity": "living hotel and restaurants: confirm still operating and Moments still on site before use"
+    },
+    "Q3732859": {
+      "title": {
+        "en": "Escola Massana",
+        "pt": "Escola Massana",
+        "es": "Escuela Massana"
+      },
+      "en": {
+        "hook": "Barcelona's oldest public art school opened in 1929 thanks to a pastry cook's legacy. Who was the founder?",
+        "more": "Agustí Massana i Pujol. Its Gardunya square seat, by Carme Pinós, opened for the 2017–2018 year; the school began in the old Hospital de la Santa Creu."
+      },
+      "pt": {
+        "hook": "A escola pública de arte mais antiga de Barcelona abriu em 1929 graças ao legado de um confeiteiro. Quem foi o fundador?",
+        "more": "Agustí Massana i Pujol. A sede na praça Gardunya, de Carme Pinós, abriu no curso 2017–2018; a escola começou no antigo Hospital de la Santa Creu."
+      },
+      "es": {
+        "hook": "La escuela pública de arte más antigua de Barcelona abrió en 1929 gracias al legado de un pastelero. ¿Quién fue el fundador?",
+        "more": "Agustí Massana i Pujol. Su sede en la plaza Gardunya, de Carme Pinós, se inauguró en el curso 2017–2018; la escuela empezó en el antiguo Hospital de la Santa Creu."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Escuela_Massana"
+      ],
+      "confidence": "medium (single Spanish source)"
+    },
+    "Q11918026": {
+      "skip": "institution: Catalan publishing house founded 1946, not a walkable place"
+    },
+    "Q131674787": {
+      "title": {
+        "en": "Casa-fàbrica Solà-Viñas",
+        "pt": "Casa-fàbrica Solà-Viñas",
+        "es": "Casa-fábrica Solà-Viñas"
+      },
+      "en": {
+        "hook": "At Rec Comtal 12 a house-and-dye works stood outside the city's second defence line in 1697. What happened in the siege?",
+        "more": "The property was damaged when houses were cut down for a cortadura. In 1681 cloth worker Francesc Lleonart of Alella had bought the house and dye works."
+      },
+      "pt": {
+        "hook": "No Rec Comtal 12 uma casa-tinturaria ficou fora da segunda linha de defesa da cidade em 1697. O que aconteceu no cerco?",
+        "more": "A propriedade foi danificada quando casas foram derrubadas para uma cortadura. Em 1681 o paraire Francesc Lleonart, de Alella, tinha comprado a casa e a tinturaria."
+      },
+      "es": {
+        "hook": "En Rec Comtal 12 una casa-tintorería quedó fuera de la segunda línea de defensa de la ciudad en 1697. ¿Qué ocurrió en el sitio?",
+        "more": "La finca resultó dañada cuando se derribaron casas para una cortadura. En 1681 el pelaire Francesc Lleonart, de Alella, había comprado la casa y el tinte."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sol%C3%A0-Vi%C3%B1as"
+      ],
+      "confidence": "medium (single Catalan source; later ownership chain is dense)"
+    },
+    "Q8773483": {
+      "skip": "disappeared bullring: closed 1923, demolished 1940s; site now Torre Mare Nostrum / Gas Natural"
+    },
+    "Q115209643": {
+      "title": {
+        "en": "Casa Ramon Casas i Gatell",
+        "pt": "Casa Ramon Casas i Gatell",
+        "es": "Casa Ramon Casas i Gatell"
+      },
+      "en": {
+        "hook": "Only the façade of this Nou de Sant Francesc house survives after the 2012 school build. Who was born here in 1866?",
+        "more": "Painter Ramon Casas i Carbó. His father, Indiano Ramon Casas i Gatell, rebuilt the house in 1860 to Felip Ubach's plans; a plaque was placed in 2014."
+      },
+      "pt": {
+        "hook": "Só a fachada desta casa da Nou de Sant Francesc restou após a escola de 2012. Quem nasceu aqui em 1866?",
+        "more": "O pintor Ramon Casas i Carbó. O pai, o indiano Ramon Casas i Gatell, reconstruiu a casa em 1860 com projeto de Felip Ubach; uma placa foi colocada em 2014."
+      },
+      "es": {
+        "hook": "Solo queda la fachada de esta casa de Nou de Sant Francesc tras la escuela de 2012. ¿Quién nació aquí en 1866?",
+        "more": "El pintor Ramon Casas i Carbó. Su padre, el indiano Ramon Casas i Gatell, reedificó la casa en 1860 según Felip Ubach; en 2014 se colocó una placa."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Ramon_Casas_i_Gatell"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q124424588": {
+      "title": {
+        "en": "Casa-fàbrica Faura",
+        "pt": "Casa-fàbrica Faura",
+        "es": "Casa-fábrica Faura"
+      },
+      "en": {
+        "hook": "In 1850 Antoni Faura's cotton mill on Sant Pere més Alt had 26 compound looms. How many workers?",
+        "more": "Fifty-one. In 1871 he commissioned master builder Antoni Valls i Galí for a new building on Trafalgar; the Trafalgar side is listed category C."
+      },
+      "pt": {
+        "hook": "Em 1850 a fábrica de algodão de Antoni Faura em Sant Pere més Alt tinha 26 teares compostos. Quantos trabalhadores?",
+        "more": "Cinquenta e um. Em 1871 ele encarregou o mestre de obras Antoni Valls i Galí de um novo prédio na Trafalgar; o lado Trafalgar é categoria C."
+      },
+      "es": {
+        "hook": "En 1850 la fábrica de algodón de Antoni Faura en Sant Pere més Alt tenía 26 telares compuestos. ¿Cuántos trabajadores?",
+        "more": "Cincuenta y uno. En 1871 encargó al maestro de obras Antoni Valls i Galí un edificio nuevo en Trafalgar; el lado Trafalgar es categoría C."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Faura"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q11909311": {
+      "title": {
+        "en": "Episcopal Public Library of Barcelona",
+        "pt": "Biblioteca Pública Episcopal de Barcelona",
+        "es": "Biblioteca Pública Episcopal de Barcelona"
+      },
+      "en": {
+        "hook": "Founded in 1772 inside the Conciliar Seminary, this is Barcelona's oldest preserved public library. How many volumes?",
+        "more": "About 360,507 as of January 2018, with 95 incunabula and 625 manuscripts. Bishop Josep Climent merged the seminary and Jesuit college libraries."
+      },
+      "pt": {
+        "hook": "Fundada em 1772 no Seminário Conciliar, é a biblioteca pública preservada mais antiga de Barcelona. Quantos volumes?",
+        "more": "Cerca de 360.507 em janeiro de 2018, com 95 incunábulos e 625 manuscritos. O bispo Josep Climent fundiu as bibliotecas do seminário e do colégio jesuíta."
+      },
+      "es": {
+        "hook": "Fundada en 1772 en el Seminario Conciliar, es la biblioteca pública conservada más antigua de Barcelona. ¿Cuántos volúmenes?",
+        "more": "Unos 360.507 en enero de 2018, con 95 incunables y 625 manuscritos. El obispo Josep Climent fusionó las bibliotecas del seminario y del colegio jesuita."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Biblioteca_P%C3%BAblica_Episcopal_de_Barcelona",
+        "https://en.wikipedia.org/wiki/Episcopal_Public_Library_of_Barcelona"
+      ],
+      "confidence": "high (es/en)"
+    },
+    "Q11909315": {
+      "skip": "institution annex: Catalan authors' library room inside the Episcopal Public Library, covered separately"
+    },
+    "Q133503159": {
+      "title": {
+        "en": "Cases Joan Güell",
+        "pt": "Cases Joan Güell",
+        "es": "Casas Joan Güell"
+      },
+      "en": {
+        "hook": "Rambla 35–37 are listed category C; number 37 now houses the Centro Galego. Who rebuilt houses here after 1786?",
+        "more": "Merchants Josep Albareda and Joan Batlle, after buying plots and part of the Carmelite college garden opened by Nou de la Rambla."
+      },
+      "pt": {
+        "hook": "Rambla 35–37 são categoria C; o 37 abriga hoje o Centro Galego. Quem reedificou casas aqui depois de 1786?",
+        "more": "Os comerciantes Josep Albareda e Joan Batlle, após comprar solares e parte da horta do colégio carmelita aberta pela Nou de la Rambla."
+      },
+      "es": {
+        "hook": "Rambla 35–37 son categoría C; el 37 alberga hoy el Centro Galego. ¿Quién reedificó casas aquí después de 1786?",
+        "more": "Los comerciantes Josep Albareda y Joan Batlle, tras comprar solares y parte de la huerta del colegio carmelita abierta por Nou de la Rambla."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cases_Joan_G%C3%BCell"
+      ],
+      "confidence": "medium (single Catalan source; article cuts mid-rebuild story)",
+      "validity": "confirm Centro Galego still at Rambla 37 before use"
+    },
+    "Q220013": {
+      "title": {
+        "en": "Barcelona Zoo",
+        "pt": "Zoológico de Barcelona",
+        "es": "Zoológico de Barcelona"
+      },
+      "en": {
+        "hook": "The zoo in Ciutadella Park opened on Mercè day in 1892 with a private menagerie gift. Who donated the animals?",
+        "more": "Lluís Martí i Codolar, from his Horta estate La Granja Vieja. From 1966 to 2003 the star was Snowflake, the only known albino gorilla."
+      },
+      "pt": {
+        "hook": "O zoológico no Parque da Ciutadella abriu no dia da Mercè de 1892 com uma menagerie privada. Quem doou os animais?",
+        "more": "Lluís Martí i Codolar, da fazenda La Granja Vieja em Horta. De 1966 a 2003 a estrela foi Copito de Nieve, o único gorila albino conhecido."
+      },
+      "es": {
+        "hook": "El zoo del parque de la Ciutadella abrió el día de la Mercè de 1892 con una colección privada. ¿Quién donó los animales?",
+        "more": "Lluís Martí i Codolar, de su finca La Granja Vieja en Horta. De 1966 a 2003 la estrella fue Copito de Nieve, el único gorila albino conocido."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Zool%C3%B3gico_de_Barcelona",
+        "https://en.wikipedia.org/wiki/Barcelona_Zoo"
+      ],
+      "confidence": "high (es/en)",
+      "validity": "living attraction: confirm opening status and which animals are still presented before use"
+    },
+    "Q130260810": {
+      "title": {
+        "en": "Casa del Cotó",
+        "pt": "Casa del Cotó",
+        "es": "Casa del Cotó"
+      },
+      "en": {
+        "hook": "Elies Rogent designed this neoclassical house on Gran Via 670 in 1879 for a textile industrialist. Who?",
+        "more": "Miquel Boada i Vilumara. In 1958 the cotton manufacturers' guild enlarged it with Nicolau Rubió i Tudurí; it later became the Cotton House hotel."
+      },
+      "pt": {
+        "hook": "Elies Rogent projetou esta casa neoclássica na Gran Via 670 em 1879 para um industrial têxtil. Quem?",
+        "more": "Miquel Boada i Vilumara. Em 1958 o grêmio dos fabricantes de algodão a ampliou com Nicolau Rubió i Tudurí; depois virou o hotel Cotton House."
+      },
+      "es": {
+        "hook": "Elies Rogent diseñó esta casa neoclásica en Gran Via 670 en 1879 para un industrial textil. ¿Quién?",
+        "more": "Miquel Boada i Vilumara. En 1958 el gremio algodonero la amplió con Nicolau Rubió i Tudurí; luego pasó a ser el hotel Cotton House."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_del_Cot%C3%B3"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "confirm Cotton House hotel still operates here before use"
+    },
+    "Q125029714": {
+      "skip": "disappeared printing works: building on Passatge dels Escudellers gone"
+    },
+    "Q124850731": {
+      "skip": "disappeared palace of the Baró de Peramola: site rebuilt; later Mercè 6 covered separately if listed"
+    },
+    "Q1200925": {
+      "title": {
+        "en": "Library of Catalonia",
+        "pt": "Biblioteca de Catalunha",
+        "es": "Biblioteca de Cataluña"
+      },
+      "en": {
+        "hook": "Catalonia's national library began as the IEC library in 1907 and opened to the public in 1914. Where is its main seat?",
+        "more": "The 15th-century Hospital de la Santa Creu complex, ceded by the city in 2000. It occupies about 8,820 m² and holds roughly three to four million items."
+      },
+      "pt": {
+        "hook": "A biblioteca nacional da Catalunha nasceu como biblioteca do IEC em 1907 e abriu ao público em 1914. Onde fica a sede principal?",
+        "more": "No complexo do Hospital de la Santa Creu do século XV, cedido pela cidade em 2000. Ocupa cerca de 8.820 m² e guarda cerca de três a quatro milhões de peças."
+      },
+      "es": {
+        "hook": "La biblioteca nacional de Cataluña nació como biblioteca del IEC en 1907 y abrió al público en 1914. ¿Dónde está su sede principal?",
+        "more": "En el conjunto del Hospital de la Santa Creu del siglo XV, cedido por el ayuntamiento en 2000. Ocupa unos 8.820 m² y guarda unos tres o cuatro millones de ejemplares."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Biblioteca_de_Catalu%C3%B1a",
+        "https://en.wikipedia.org/wiki/Library_of_Catalonia"
+      ],
+      "confidence": "high (es/en; holdings stated as ~3M in es and nearly 4M in en)"
+    },
+    "Q85693426": {
+      "title": {
+        "en": "Biblioteca Sant Pau - Santa Creu",
+        "pt": "Biblioteca Sant Pau - Santa Creu",
+        "es": "Biblioteca Sant Pau - Santa Creu"
+      },
+      "en": {
+        "hook": "This Raval public library sits in the old Hospital de la Santa Creu block. During Franco's dictatorship staff hid Catalan books here to preserve the language.",
+        "more": "Children's and youth libraries opened in 1940–41; they merged in 1997 after moves into the hospital grounds from 1970. It specialises in Arabic-world and South Asian works."
+      },
+      "pt": {
+        "hook": "Esta biblioteca pública do Raval fica no quarteirão do antigo Hospital de la Santa Creu. Na ditadura franquista, esconderam-se aqui livros em catalão para preservar o idioma.",
+        "more": "Bibliotecas infantil e juvenil abriram em 1940–41; fundiram-se em 1997 após mudarem para o hospital desde 1970. Especializa-se em obras do mundo árabe e do subcontinente indiano."
+      },
+      "es": {
+        "hook": "Esta biblioteca pública del Raval está en la manzana del antiguo Hospital de la Santa Creu. Durante el franquismo se escondieron aquí libros en catalán para preservar el idioma.",
+        "more": "Las bibliotecas infantil y juvenil abrieron en 1940–41; se unieron en 1997 tras trasladarse al hospital desde 1970. Se especializa en obras del mundo árabe y del subcontinente indio."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Biblioteca_Sant_Pau_-_Santa_Creu"
+      ],
+      "confidence": "medium (single Spanish source)",
+      "care": "Franco-era language repression: serious tone, no guessing question, no political side"
+    },
+    "Q131850285": {
+      "title": {
+        "en": "Casa Vicenta Vilaró de Torres",
+        "pt": "Casa Vicenta Vilaró de Torres",
+        "es": "Casa Vicenta Vilaró de Torres"
+      },
+      "en": {
+        "hook": "On Rambla 33 the Café de España opened on 18 January 1864. Who reformed the house in 1882–1883?",
+        "more": "Architect Camil Oliveras, for heiress Vicenta Vilaró i Coll. Glazed ceramic panels and terracotta theatre busts decorate the façade."
+      },
+      "pt": {
+        "hook": "Na Rambla 33 o Café de España abriu em 18 de janeiro de 1864. Quem reformou a casa em 1882–1883?",
+        "more": "O arquiteto Camil Oliveras, para a herdeira Vicenta Vilaró i Coll. Painéis de cerâmica vidrada e bustos de terracota de teatro decoram a fachada."
+      },
+      "es": {
+        "hook": "En la Rambla 33 el Café de España abrió el 18 de enero de 1864. ¿Quién reformó la casa en 1882–1883?",
+        "more": "El arquitecto Camil Oliveras, para la heredera Vicenta Vilaró i Coll. Paneles de cerámica vidriada y bustos de terracota de teatro decoran la fachada."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Vicenta_Vilar%C3%B3_de_Torres"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q114067729": {
+      "title": {
+        "en": "Casa-fàbrica Pons",
+        "pt": "Casa-fàbrica Pons",
+        "es": "Casa-fábrica Pons"
+      },
+      "en": {
+        "hook": "Manresa textile heir Antoni Pons i Enrich rebuilt Sant Pere Més Alt 59 from scratch in 1899. Which architect?",
+        "more": "Eduard Mercader. By marriage he had taken over Gaspar Pla's firm; the Trafalgar side is listed with elements of interest."
+      },
+      "pt": {
+        "hook": "O herdeiro têxtil de Manresa Antoni Pons i Enrich reconstruiu do zero Sant Pere Més Alt 59 em 1899. Qual arquiteto?",
+        "more": "Eduard Mercader. Por casamento passou a dirigir a empresa de Gaspar Pla; o lado Trafalgar está catalogado com elementos de interesse."
+      },
+      "es": {
+        "hook": "El heredero textil de Manresa Antoni Pons i Enrich reedificó de nueva planta Sant Pere Més Alt 59 en 1899. ¿Qué arquitecto?",
+        "more": "Eduard Mercader. Por matrimonio pasó a dirigir la empresa de Gaspar Pla; el lado Trafalgar está catalogado con elementos de interés."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pons"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q124650074": {
+      "skip": "disappeared Casa Sampere: demolished; site rebuilt as Casa-fàbrica Pons"
+    }
+  }
+}

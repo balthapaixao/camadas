@@ -1,0 +1,424 @@
+{
+ "batch": "bcn-060",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q81084271": {
+   "title": {
+    "en": "Casa Antoni de Monasterio",
+    "pt": "Casa Antoni de Monasterio",
+    "es": "Casa Antoni de Monasterio"
+   },
+   "en": {
+    "hook": "At Carme 59 and Roig 25, lawyer Antoni de Monasterio rebuilt this Raval corner in 1850. Who was the architect?",
+    "more": "Oleguer Vilageliu i Castells. To fund the works he and his mother sold a census on Avinyó, Carabassa and Serra for 18,750 pounds."
+   },
+   "pt": {
+    "hook": "No Carme 59 e Roig 25, o advogado Antoni de Monasterio reconstruiu esta esquina do Raval em 1850. Quem foi o arquiteto?",
+    "more": "Oleguer Vilageliu i Castells. Para financiar as obras, ele e a mãe venderam um censo em Avinyó, Carabassa e Serra por 18.750 libras."
+   },
+   "es": {
+    "hook": "En Carme 59 y Roig 25, el abogado Antoni de Monasterio reconstruyó esta esquina del Raval en 1850. ¿Quién fue el arquitecto?",
+    "more": "Oleguer Vilageliu i Castells. Para financiar las obras, él y su madre vendieron un censo en Avinyó, Carabassa y Serra por 18.750 libras."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_de_Monasterio"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124814329": {
+   "title": {
+    "en": "Joan Gualbert Subirà chemical factory",
+    "pt": "Fábrica química de Joan Gualbert Subirà",
+    "es": "Fábrica de productos químicos de Joan Gualbert Subirà"
+   },
+   "en": {
+    "hook": "On Ferlandina and Joaquín Costa, Joan Gualbert Subirà and Ramon Monroig began bleach calcium chloride in 1837. What prize did it win?",
+    "more": "A silver medal at the 1841 Madrid Exhibition. The chemical works stood on the old Ferlandina palace grounds and has since disappeared."
+   },
+   "pt": {
+    "hook": "Na Ferlandina e Joaquín Costa, Joan Gualbert Subirà e Ramon Monroig começaram cloreto de cálcio alvejante em 1837. Que prêmio ganhou?",
+    "more": "Uma medalha de prata na Exposição de Madri de 1841. A fábrica química ficava nos terrenos do antigo palácio Ferlandina e já desapareceu."
+   },
+   "es": {
+    "hook": "En Ferlandina y Joaquín Costa, Joan Gualbert Subirà y Ramon Monroig empezaron cloruro de calcio decolorante en 1837. ¿Qué premio obtuvo?",
+    "more": "Una medalla de plata en la Exposición de Madrid de 1841. La fábrica química ocupaba los terrenos del antiguo palacio Ferlandina y ya desapareció."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_productes_qu%C3%ADmics_de_Joan_Gualbert_Subir%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "factory disappeared: historical site only"
+  },
+  "Q5658141": {
+   "title": {
+    "en": "Teatre Principal",
+    "pt": "Teatre Principal",
+    "es": "Teatro Principal"
+   },
+   "en": {
+    "hook": "On the Rambla, Teatre Principal—once Santa Creu—is Barcelona's oldest theatre, raised 1597–1603. Why did the hospital want it?",
+    "more": "Ticket profits funded Hospital de la Santa Creu, which held a performance monopoly granted in 1579 and made perpetual by Philip II in 1587."
+   },
+   "pt": {
+    "hook": "Na Rambla, o Teatre Principal—antigo Santa Creu—é o teatro mais antigo de Barcelona, erguido em 1597–1603. Por que o hospital o queria?",
+    "more": "Os lucros das bilheterias financiavam o Hospital de la Santa Creu, que tinha monopólio das representações concedido em 1579 e perpetuado por Filipe II em 1587."
+   },
+   "es": {
+    "hook": "En la Rambla, el Teatre Principal—antes Santa Creu—es el teatro más antiguo de Barcelona, alzado en 1597–1603. ¿Por qué lo quería el hospital?",
+    "more": "Los beneficios de las entradas sufragaban el Hospital de la Santa Creu, con monopolio de representaciones otorgado en 1579 y perpetuado por Felipe II en 1587."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Principal_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Principal_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Teatre_Principal_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en; privilege year from ca)",
+   "validity": "closed February 2017: confirm current status before use"
+  },
+  "Q2330791": {
+   "title": {
+    "en": "Casa Lleó i Morera",
+    "pt": "Casa Lleó i Morera",
+    "es": "Casa Lleó Morera"
+   },
+   "en": {
+    "hook": "At Passeig de Gràcia 35, Domènech i Montaner remade this 1864 house for Francesca Morera; finished 10 March 1905. What prize did it alone win on the Block of Discord?",
+    "more": "The City's 1906 artistic buildings award. It shares Illa de la Discòrdia with Gaudí's Batlló and Puig i Cadafalch's Amatller."
+   },
+   "pt": {
+    "hook": "No Passeig de Gràcia 35, Domènech i Montaner reformou esta casa de 1864 para Francesca Morera; acabada em 10 de março de 1905. Que prêmio só ela ganhou na Illa de la Discòrdia?",
+    "more": "O prêmio de edifícios artísticos da Câmara em 1906. Divide a Illa de la Discòrdia com a Batlló de Gaudí e a Amatller de Puig i Cadafalch."
+   },
+   "es": {
+    "hook": "En el Passeig de Gràcia 35, Domènech i Montaner reformó esta casa de 1864 para Francesca Morera; acabada el 10 de marzo de 1905. ¿Qué premio solo ella ganó en la Illa de la Discòrdia?",
+    "more": "El premio de edificios artísticos del Ayuntamiento de 1906. Comparte la Illa de la Discòrdia con la Batlló de Gaudí y la Amatller de Puig i Cadafalch."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Lle%C3%B3_i_Morera",
+    "https://es.wikipedia.org/wiki/Casa_Lle%C3%B3_Morera",
+    "https://en.wikipedia.org/wiki/Casa_Lle%C3%B3_Morera"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q19257186": {
+   "title": {
+    "en": "Passatge de Permanyer",
+    "pt": "Passatge de Permanyer",
+    "es": "Pasaje Permanyer"
+   },
+   "en": {
+    "hook": "Between Pau Claris and Roger de Llúria, this 1864 passage of English-style cottages sits inside a Cerdà block. Who was it named for?",
+    "more": "Jurist Francesc Permanyer i Tuyet (1817–1864), who died that year. Master builder Jeroni Granell designed the front gardens over the green interior."
+   },
+   "pt": {
+    "hook": "Entre Pau Claris e Roger de Llúria, este passage de 1864 com casinhas à inglesa fica dentro de uma quadra Cerdà. Em homenagem a quem?",
+    "more": "Ao jurista Francesc Permanyer i Tuyet (1817–1864), morto naquele ano. O mestre de obras Jeroni Granell desenhou os jardins dianteiros sobre o miolo verde."
+   },
+   "es": {
+    "hook": "Entre Pau Claris y Roger de Llúria, este pasaje de 1864 con casitas a la inglesa queda dentro de una manzana Cerdà. ¿A quién dedica el nombre?",
+    "more": "Al jurisconsulto Francesc Permanyer i Tuyet (1817–1864), muerto ese año. El maestro de obras Jeroni Granell diseñó los jardines delanteros sobre el interior verde."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_de_Permanyer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114689075": {
+   "title": {
+    "en": "Casa-magatzem Roig i Martorell",
+    "pt": "Casa-armazém Roig i Martorell",
+    "es": "Casa-almacén Roig i Martorell"
+   },
+   "en": {
+    "hook": "At Junta de Comerç 18–20, Bonaventura Roig and Esperança Martorell raised the street's first house after a 1860 land swap. By how much did it overshoot the alignment?",
+    "more": "About 40 centimetres past municipal lines; the City ordered demolition that never happened. Warehouses later held Mataró knitwear firm Sala, Baladia i Cia."
+   },
+   "pt": {
+    "hook": "Na Junta de Comerç 18–20, Bonaventura Roig e Esperança Martorell ergueram a primeira casa da rua após permuta em 1860. Quanto ultrapassou o alinhamento?",
+    "more": "Cerca de 40 centímetros além das linhas municipais; a Câmara ordenou demolição que não ocorreu. Depois os depósitos abrigaram a malharia Sala, Baladia i Cia de Mataró."
+   },
+   "es": {
+    "hook": "En Junta de Comerç 18–20, Bonaventura Roig y Esperança Martorell levantaron la primera casa de la calle tras un trueque en 1860. ¿Cuánto rebasó la alineación?",
+    "more": "Unos 40 centímetros más allá de las líneas municipales; el Ayuntamiento ordenó un derribo que no se hizo. Luego los almacenes acogieron la punto Sala, Baladia i Cia de Mataró."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-magatzem_Roig_i_Martorell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11946661": {
+   "title": {
+    "en": "Sala Gaspar",
+    "pt": "Sala Gaspar",
+    "es": "Sala Gaspar"
+   },
+   "en": {
+    "hook": "From 1909 at Consell de Cent 323, Sala Gaspar grew from a frame shop into a vanguard gallery for Picasso, Miró and Tàpies. When did it close?",
+    "more": "In 1996, after a 1988 Creu de Sant Jordi. Kin opened Galeria Joan Gaspar nearby; a plaque marks the old address."
+   },
+   "pt": {
+    "hook": "Desde 1909 no Consell de Cent 323, a Sala Gaspar passou de loja de molduras a galeria de vanguarda com Picasso, Miró e Tàpies. Quando fechou?",
+    "more": "Em 1996, após a Creu de Sant Jordi de 1988. A família abriu a Galeria Joan Gaspar perto; uma placa marca o antigo endereço."
+   },
+   "es": {
+    "hook": "Desde 1909 en Consell de Cent 323, la Sala Gaspar pasó de tienda de marcos a galería de vanguardia con Picasso, Miró y Tàpies. ¿Cuándo cerró?",
+    "more": "En 1996, tras la Creu de Sant Jordi de 1988. La familia abrió la Galería Joan Gaspar cerca; una placa marca la antigua dirección."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Sala_Gaspar"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "gallery closed 1996; plaque only—confirm before use"
+  },
+  "Q80586846": {
+   "title": {
+    "en": "Edifici Ocaso",
+    "pt": "Edifici Ocaso",
+    "es": "Edificio Ocaso"
+   },
+   "en": {
+    "hook": "At Bruc 50 and Gran Via 676, Raimon Duran i Reynals built this block for Fabra i Coats between 1941 and 1944. Who took it later?",
+    "more": "Insurer Ocaso. The façade mixes ashlar banding with a balustrade over three central balconies on the piano nobile."
+   },
+   "pt": {
+    "hook": "No Bruc 50 e Gran Via 676, Raimon Duran i Reynals ergueu este bloco para a Fabra i Coats entre 1941 e 1944. Quem o ocupou depois?",
+    "more": "A seguradora Ocaso. A fachada mistura faixas de cantaria com uma balaustrada sobre três varandas centrais no andar nobre."
+   },
+   "es": {
+    "hook": "En Bruc 50 y Gran Via 676, Raimon Duran i Reynals levantó este bloque para Fabra i Coats entre 1941 y 1944. ¿Quién lo ocupó después?",
+    "more": "La aseguradora Ocaso. La fachada mezcla franjas de sillería con una balaustrada sobre tres balcones centrales en la planta noble."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Ocaso"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q111978945": {
+   "title": {
+    "en": "Xalet del Moro",
+    "pt": "Xalet del Moro",
+    "es": "Chalet del Moro"
+   },
+   "en": {
+    "hook": "At Passatge de la Pau 3, Jaume Brossa designed neo-Arab baths in 1873 for Josepa Alegre; the house is gone since a 1991 link plan. After World War I it became a brothel under this name.",
+    "more": "Reformed in 1898 by Josep Graner, it later turned into a boarding house after prostitution was banned in 1956, then demolished for public housing."
+   },
+   "pt": {
+    "hook": "No Passatge de la Pau 3, Jaume Brossa projetou banhos neoárabes em 1873 para Josepa Alegre; a casa sumiu com um plano de ligação de 1991. Após a Primeira Guerra Mundial virou bordel com este nome.",
+    "more": "Reformado em 1898 por Josep Graner, depois virou pensão quando a prostituição foi proibida em 1956, e foi demolido para habitação pública."
+   },
+   "es": {
+    "hook": "En Passatge de la Pau 3, Jaume Brossa diseñó baños neoárabes en 1873 para Josepa Alegre; la casa desapareció en 1991. Tras la Gran Guerra fue un prostíbulo con este nombre.",
+    "more": "Reformado en 1898 por Josep Graner, luego fue pensión al abolirse la prostitución en 1956, y se derribó para vivienda pública."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Xalet_del_Moro"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "former brothel: factual tone, no titillation",
+   "validity": "demolished 1991: historical site only"
+  },
+  "Q5046069": {
+   "skip": "thin source: street article with nightlife note; serial-killer detail not place-worthy here"
+  },
+  "Q8772503": {
+   "title": {
+    "en": "Edèn Concert",
+    "pt": "Edèn Concert",
+    "es": "Edèn Concert"
+   },
+   "en": {
+    "hook": "At Nou de la Rambla 12, Edèn Concert opened in December 1886 in Andreu Audet's hall, once Café de l'Alegria. When was its heyday?",
+    "more": "The 1910s and 1920s, as a leading Barri Xino music hall for theatre, variety and early cinema. In 1914–15 it briefly ran as Grand Palais Joyeux."
+   },
+   "pt": {
+    "hook": "No Nou de la Rambla 12, o Edèn Concert abriu em dezembro de 1886 na sala de Andreu Audet, antes Café de l'Alegria. Qual foi o auge?",
+    "more": "As décadas de 1910 e 1920, como music-hall destacado do Barri Xino para teatro, variedades e cinema. Em 1914–15 chamou-se brevemente Grand Palais Joyeux."
+   },
+   "es": {
+    "hook": "En Nou de la Rambla 12, el Edèn Concert abrió en diciembre de 1886 en la sala de Andreu Audet, antes Café de l'Alegria. ¿Cuál fue su auge?",
+    "more": "Las décadas de 1910 y 1920, como music-hall destacado del Barri Xino para teatro, variedades y cine. En 1914–15 se llamó brevemente Grand Palais Joyeux."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ed%C3%A8n_Concert"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "historical music hall: confirm building fate before use"
+  },
+  "Q124815749": {
+   "title": {
+    "en": "Casa-fàbrica Carné",
+    "pt": "Casa-fàbrica Carné",
+    "es": "Casa-fábrica Carné"
+   },
+   "en": {
+    "hook": "At Joaquín Costa 24, a gas works for La Propagadora del Gas was planned in 1854 but never built. Who later put a 4 CV steam boiler here?",
+    "more": "Machinist Amadeu Carné i Tort in 1882, after chemist Joan Gualbert Subirà had held a parcel. In 1894 Joan Serra raised two yard floors and three on the street house."
+   },
+   "pt": {
+    "hook": "No Joaquín Costa 24, uma fábrica de gás da Propagadora del Gas foi projetada em 1854, mas não saiu. Quem depois pôs uma caldeira a vapor de 4 CV?",
+    "more": "O maquinista Amadeu Carné i Tort em 1882, após o químico Joan Gualbert Subirà ter tido uma parcela. Em 1894 Joan Serra acrescentou dois andares no pátio e três na casa da rua."
+   },
+   "es": {
+    "hook": "En Joaquín Costa 24, una fábrica de gas de La Propagadora del Gas se proyectó en 1854, pero no se hizo. ¿Quién instaló luego una caldera de vapor de 4 CV?",
+    "more": "El maquinista Amadeu Carné i Tort en 1882, tras poseer una parcela el químico Joan Gualbert Subirà. En 1894 Joan Serra remató dos pisos en el patio y tres en la casa de la calle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Carn%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170395": {
+   "title": {
+    "en": "Casa Almirall",
+    "pt": "Casa Almirall",
+    "es": "Casa Almirall"
+   },
+   "en": {
+    "hook": "At Joaquín Costa 33, Casa Almirall keeps curved Modernista doors and an Italian-marble bar. What cast-iron figure stands beside it?",
+    "more": "A female muse of the 1888 Universal Exhibition. The painted glass signs sit in the curved wooden lintels of both portals."
+   },
+   "pt": {
+    "hook": "No Joaquín Costa 33, a Casa Almirall guarda portas modernistas curvas e um balcão de mármore italiano. Que figura de ferro fundido fica ao lado?",
+    "more": "Uma musa feminina da Exposição Universal de 1888. Os letreiros em vidro pintado ficam nas ombreiras curvas de madeira dos dois portais."
+   },
+   "es": {
+    "hook": "En Joaquín Costa 33, Casa Almirall conserva puertas modernistas curvas y una barra de mármol italiano. ¿Qué figura de hierro fundido hay al lado?",
+    "more": "Una musa femenina de la Exposición Universal de 1888. Los rótulos de vidrio pintado van en los dinteles curvos de madera de ambos portales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Almirall"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living pub: confirm still open before use"
+  },
+  "Q133875242": {
+   "title": {
+    "en": "Sant Pere de les Puel·les",
+    "pt": "Sant Pere de les Puel·les",
+    "es": "San Pedro de las Puellas"
+   },
+   "en": {
+    "hook": "Only the church remains of this Benedictine nunnery on Plaça de Sant Pere, consecrated on 16 June 945. Who founded it?",
+    "more": "Count Sunyer I and Richilda of Toulouse beside an older Saint Saturnin church. First abbess was Adelaide; Almanzor's troops attacked the house in 985."
+   },
+   "pt": {
+    "hook": "Só resta a igreja deste mosteiro beneditino feminino na Plaça de Sant Pere, consagrado em 16 de junho de 945. Quem o fundou?",
+    "more": "O conde Sunyer I e Richilda de Toulouse junto a uma igreja antiga de São Saturnino. A primeira abadessa foi Adelaide; as tropas de Almançor atacaram a casa em 985."
+   },
+   "es": {
+    "hook": "Solo queda la iglesia de este monasterio benedictino femenino en la Plaça de Sant Pere, consagrado el 16 de junio de 945. ¿Quién lo fundó?",
+    "more": "El conde Suñer I y Riquilda de Tolosa junto a una iglesia antigua de San Saturnino. La primera abadesa fue Adelaida; las tropas de Almanzor atacaron la casa en 985."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sant_Pere_de_les_Puel%C2%B7les",
+    "https://es.wikipedia.org/wiki/Monasterio_de_San_Pedro_de_las_Puellas",
+    "https://en.wikipedia.org/wiki/Sant_Pere_de_les_Puelles"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q16185855": {
+   "title": {
+    "en": "A Galceran Marquet",
+    "pt": "A Galceran Marquet",
+    "es": "A Galceran Marquet"
+   },
+   "en": {
+    "hook": "In Plaça del Duc de Medinaceli, this 1851 fountain-column by Francesc Daniel Molina and Damià Campeny honours a 14th-century vice-admiral. What was new about its 18 m shaft?",
+    "more": "It was Barcelona's first ornamental use of iron. Bronze base figures by Josep Anicet Santigosa were cast by Valentí Esparó."
+   },
+   "pt": {
+    "hook": "Na Plaça del Duc de Medinaceli, esta fonte-coluna de 1851 de Francesc Daniel Molina e Damià Campeny homenageia um vice-almirante do século XIV. O que havia de novo no fuste de 18 m?",
+    "more": "Foi o primeiro uso ornamental de ferro em Barcelona. Figuras de bronze na base, de Josep Anicet Santigosa, foram fundidas por Valentí Esparó."
+   },
+   "es": {
+    "hook": "En la Plaça del Duc de Medinaceli, esta fuente-columna de 1851 de Francesc Daniel Molina y Damià Campeny homenajea a un vicealmirante del siglo XIV. ¿Qué novedad tenía el fuste de 18 m?",
+    "more": "Fue el primer uso ornamental del hierro en Barcelona. Figuras de bronce en la base, de Josep Anicet Santigosa, las fundió Valentí Esparó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Galceran_Marquet",
+    "https://es.wikipedia.org/wiki/A_Galceran_Marquet"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q8341599": {
+   "title": {
+    "en": "Casa Fargas",
+    "pt": "Casa Fargas",
+    "es": "Casa Fargas"
+   },
+   "en": {
+    "hook": "At Rambla de Catalunya 47, doctor Miquel Arcàngel Fargas hired Enric Sagnier in 1904 for a calm French-inspired house. Who was born and lived here?",
+    "more": "Politician and economist Ramon Trias i Fargas; a façade plaque marks it. The foundation that bears his name sits on the piano nobile."
+   },
+   "pt": {
+    "hook": "Na Rambla de Catalunya 47, o médico Miquel Arcàngel Fargas contratou Enric Sagnier em 1904 para uma casa serena de inspiração francesa. Quem nasceu e viveu aqui?",
+    "more": "O político e economista Ramon Trias i Fargas; uma placa na fachada o marca. A fundação com o seu nome fica no andar nobre."
+   },
+   "es": {
+    "hook": "En la Rambla de Catalunya 47, el médico Miquel Arcàngel Fargas encargó a Enric Sagnier en 1904 una casa serena de inspiración francesa. ¿Quién nació y vivió aquí?",
+    "more": "El político y economista Ramon Trias i Fargas; una placa en la fachada lo señala. La fundación que lleva su nombre ocupa el piso principal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Fargas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "foundation HQ on piano nobile: confirm current use"
+  },
+  "Q114801942": {
+   "title": {
+    "en": "Casa-fàbrica Boisselot i Bernareggi",
+    "pt": "Casa-fàbrica Boisselot i Bernareggi",
+    "es": "Casa-fábrica Boisselot i Bernareggi"
+   },
+   "en": {
+    "hook": "At Joaquín Costa 22, piano makers Xavier Boisselot and Francesc Bernareggi raised a five-level house-factory from 1857. Who drew the plans?",
+    "more": "Master builder Felip Ubach, who also designed the rear yards and an 1859 3 CV steam engine install. The partnership re-formed as a limited firm in 1862."
+   },
+   "pt": {
+    "hook": "No Joaquín Costa 22, os fabricantes de pianos Xavier Boisselot e Francesc Bernareggi ergueram uma casa-fábrica de cinco níveis a partir de 1857. Quem desenhou?",
+    "more": "O mestre de obras Felip Ubach, que também projetou os pátios e uma máquina a vapor de 3 CV em 1859. A sociedade se reconstituiu como comanditária em 1862."
+   },
+   "es": {
+    "hook": "En Joaquín Costa 22, los fabricantes de pianos Xavier Boisselot y Francesc Bernareggi levantaron una casa-fábrica de cinco niveles desde 1857. ¿Quién trazó el proyecto?",
+    "more": "El maestro de obras Felip Ubach, que también diseñó las naves traseras y una máquina de vapor de 3 CV en 1859. La sociedad se refundó como comanditaria en 1862."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Boisselot_i_Bernareggi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15081105": {
+   "title": {
+    "en": "Casa Ramon Mulleras",
+    "pt": "Casa Ramon Mulleras",
+    "es": "Casa Ramon Mulleras"
+   },
+   "en": {
+    "hook": "At Passeig de Gràcia 37 on the Block of Discord, Enric Sagnier remade this 1868 house in a sober neoclassical vein by 1911. How does it stand out from its neighbours?",
+    "more": "Its restraint contrasts with Batlló, Amatller and Lleó Morera next door. Ramon Mulleras commissioned the remodel of Pau Martorell's original."
+   },
+   "pt": {
+    "hook": "No Passeig de Gràcia 37 na Illa de la Discòrdia, Enric Sagnier reformou esta casa de 1868 em chave neoclássica sóbria até 1911. Como se destaca dos vizinhos?",
+    "more": "A sobriedade contrasta com Batlló, Amatller e Lleó Morera ao lado. Ramon Mulleras encomendou a reforma do original de Pau Martorell."
+   },
+   "es": {
+    "hook": "En el Passeig de Gràcia 37 en la Illa de la Discòrdia, Enric Sagnier reformó esta casa de 1868 en clave neoclásica sobria hacia 1911. ¿Cómo se distingue de sus vecinos?",
+    "more": "Su sobriedad contrasta con Batlló, Amatller y Lleó Morera al lado. Ramon Mulleras encargó la reforma del original de Pau Martorell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ramon_Mulleras",
+    "https://en.wikipedia.org/wiki/Casa_Mulleras"
+   ],
+   "confidence": "high (ca/en)"
+  },
+  "Q131553205": {
+   "skip": "thin source: ownership chain; little on Parera's factory use"
+  },
+  "Q11946470": {
+   "skip": "event: 897 Barcelona raid"
+  }
+ }
+}

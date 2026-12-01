@@ -1,0 +1,280 @@
+{
+  "batch": "bcn-059",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q47166156": {
+      "skip": "thin source: façade description only, no concrete historical fact"
+    },
+    "Q86082463": {
+      "skip": "event: 44th Sant Jordi cinema awards gala 2000, not a place"
+    },
+    "Q83179764": {
+      "skip": "event: 49th Sant Jordi cinema awards gala 2005, not a place"
+    },
+    "Q84316335": {
+      "skip": "event: 47th Sant Jordi cinema awards 2003, not a place"
+    },
+    "Q84716603": {
+      "skip": "event: 46th Sant Jordi cinema awards gala 2002, not a place"
+    },
+    "Q83737368": {
+      "skip": "event: 48th Sant Jordi cinema awards gala 2004, not a place"
+    },
+    "Q98804546": {
+      "title": {
+        "en": "Housing on Carrer del Carme and Carrer d'en Roig",
+        "pt": "Habitação no Carrer del Carme e Carrer d'en Roig",
+        "es": "Vivienda en el Carrer del Carme y Carrer d'en Roig"
+      },
+      "en": {
+        "hook": "Josep Llinàs finished this Raval housing cluster in 1994 as a model for historic-centre flats. How are the blocks arranged?",
+        "more": "Three independent bodies against the party walls: one on the Carme–Roig corner, one deeper on Roig, one set further back. Living rooms sit on the angles for long street views."
+      },
+      "pt": {
+        "hook": "Josep Llinàs concluiu este conjunto de moradias do Raval em 1994 como modelo para o centro histórico. Como os blocos se organizam?",
+        "more": "Três corpos independentes nas paredes-meias: um na esquina Carme–Roig, um mais fundo no Roig, outro mais recuado. As salas ficam nos ângulos para vistas longas da rua."
+      },
+      "es": {
+        "hook": "Josep Llinàs terminó este conjunto de viviendas del Raval en 1994 como modelo para el centro histórico. ¿Cómo se organizan los bloques?",
+        "more": "Tres cuerpos independientes contra las medianeras: uno en la esquina Carme–Roig, uno más al fondo en Roig, otro más retirado. Los estar se sitúan en los ángulos para vistas largas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_del_Carme_i_carrer_d%27en_Roig"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q5338037": {
+      "title": {
+        "en": "Gas Natural Building",
+        "pt": "Edifício Gas Natural",
+        "es": "Edificio Gas Natural"
+      },
+      "en": {
+        "hook": "Torre Mare Nostrum in Barceloneta was designed by Miralles and Tagliabue and inaugurated on 24 January 2008. How tall is the main tower?",
+        "more": "About 86 metres over 20 floors, with lower glazed wings cantilevered from the shaft. Naturgy left for Madrid in 2019; Colonial later bought the tower."
+      },
+      "pt": {
+        "hook": "A Torre Mare Nostrum na Barceloneta foi projetada por Miralles e Tagliabue e inaugurada em 24 de janeiro de 2008. Qual a altura da torre principal?",
+        "more": "Cerca de 86 metros em 20 andares, com alas de vidro em balanço. A Naturgy foi para Madrid em 2019; a Colonial comprou a torre depois."
+      },
+      "es": {
+        "hook": "La Torre Mare Nostrum en la Barceloneta la diseñaron Miralles y Tagliabue y se inauguró el 24 de enero de 2008. ¿Cuánto mide la torre principal?",
+        "more": "Unos 86 metros en 20 plantas, con alas acristaladas en voladizo. Naturgy se fue a Madrid en 2019; Colonial compró después la torre."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_Gas_Natural",
+        "https://es.wikipedia.org/wiki/Edificio_Gas_Natural",
+        "https://en.wikipedia.org/wiki/Gas_Natural_Building"
+      ],
+      "confidence": "high (ca/es/en; ca says 85 m, es/en 86 m; completion 2005 vs inauguration 2008)",
+      "validity": "office tower tenancy changed after 2019 sale: confirm current use before naming a company HQ"
+    },
+    "Q127417959": {
+      "title": {
+        "en": "UPF buildings on the Rambla",
+        "pt": "Edifícios da UPF na Rambla",
+        "es": "Edificios de la UPF en la Rambla"
+      },
+      "en": {
+        "hook": "These Rambla buildings, now ELISAVA's seat, once held the Fonda del Falcon rebuilt in 1879. Who designed that rebuild?",
+        "more": "Architect Juli Marial i Tey for Antònia Argemir. The inn took its name from a 1779 painted sign with a star and falcon; cellars held nineteen billiard tables."
+      },
+      "pt": {
+        "hook": "Estes prédios da Rambla, hoje sede da ELISAVA, abrigaram a Fonda del Falcon reedificada em 1879. Quem projetou a reforma?",
+        "more": "O arquiteto Juli Marial i Tey para Antònia Argemir. A hospedaria veio de um letreiro de 1779 com estrela e falcão; os porões tinham dezenove mesas de bilhar."
+      },
+      "es": {
+        "hook": "Estos edificios de la Rambla, hoy sede de ELISAVA, alojaron la Fonda del Falcon reedificada en 1879. ¿Quién diseñó esa reforma?",
+        "more": "El arquitecto Juli Marial i Tey para Antònia Argemir. La fonda tomó el nombre de un letrero de 1779 con estrella y falcón; los sótanos tenían diecinueve mesas de billar."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edificis_de_la_Universitat_Pompeu_Fabra_a_la_Rambla"
+      ],
+      "confidence": "medium (single Catalan source; article truncated before later history)",
+      "validity": "confirm ELISAVA still occupies these Rambla buildings before use"
+    },
+    "Q597051": {
+      "title": {
+        "en": "Palau Güell",
+        "pt": "Palau Güell",
+        "es": "Palacio Güell"
+      },
+      "en": {
+        "hook": "On Nou de la Rambla, Gaudí built this palace for industrialist Eusebi Güell between 1886 and 1890. When did UNESCO list it?",
+        "more": "In 1984, for its influence on twentieth-century building forms. It belongs to Gaudí's orientalising phase, drawing on Near and Far Eastern and Hispano-Islamic art."
+      },
+      "pt": {
+        "hook": "Na Nou de la Rambla, Gaudí construiu este palácio para o industrial Eusebi Güell entre 1886 e 1890. Quando a UNESCO o listou?",
+        "more": "Em 1984, pela influência nas formas construtivas do século XX. Pertence à fase orientalizante de Gaudí, com arte do Oriente Próximo e Extremo e hispano-islâmica."
+      },
+      "es": {
+        "hook": "En Nou de la Rambla, Gaudí construyó este palacio para el industrial Eusebi Güell entre 1886 y 1890. ¿Cuándo lo declaró la UNESCO?",
+        "more": "En 1984, por su influjo en las formas constructivas del siglo XX. Pertenece a la etapa orientalizante de Gaudí, con arte del Próximo y Extremo Oriente e hispanoislámico."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Palau_G%C3%BCell",
+        "https://es.wikipedia.org/wiki/Palacio_G%C3%BCell"
+      ],
+      "confidence": "high (ca/es)",
+      "validity": "museum-palace: confirm visiting hours before promising entry"
+    },
+    "Q11916452": {
+      "skip": "disappeared cabaret: Cúpula Venus inside Teatre Principal, 1978–1986"
+    },
+    "Q11921491": {
+      "skip": "institution: Faculty of Theology of Catalonia, not a walkable place story"
+    },
+    "Q6034557": {
+      "title": {
+        "en": "Geological Museum of the Barcelona Seminary",
+        "pt": "Museu Geológico do Seminário de Barcelona",
+        "es": "Museo Geológico del Seminario de Barcelona"
+      },
+      "en": {
+        "hook": "Inside the Conciliar Seminary, this museum founded in 1874 specialises in fossil invertebrates. Who was its first director?",
+        "more": "Jaime Almera i Comas. A Natural History Cabinet of 1817 preceded it; from 1885 the museum worked on geological maps of Barcelona province."
+      },
+      "pt": {
+        "hook": "No Seminário Conciliar, este museu fundado em 1874 é especializado em invertebrados fósseis. Quem foi o primeiro diretor?",
+        "more": "Jaime Almera i Comas. Um Gabinete de História Natural de 1817 o antecedeu; desde 1885 o museu trabalhou nos mapas geológicos da província de Barcelona."
+      },
+      "es": {
+        "hook": "En el Seminario Conciliar, este museo fundado en 1874 se especializa en invertebrados fósiles. ¿Quién fue su primer director?",
+        "more": "Jaime Almera i Comas. Un Gabinete de Historia Natural de 1817 lo precedió; desde 1885 el museo elaboró mapas geológicos de la provincia de Barcelona."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_del_Seminario_de_Barcelona",
+        "https://en.wikipedia.org/wiki/Museu_Geol%C3%B2gic_del_Seminari_de_Barcelona"
+      ],
+      "confidence": "high (es/en)",
+      "validity": "confirm museum still open to visitors before use"
+    },
+    "Q128124600": {
+      "title": {
+        "en": "Casa-fàbrica Mestres",
+        "pt": "Casa-fàbrica Mestres",
+        "es": "Casa-fábrica Mestres"
+      },
+      "en": {
+        "hook": "Iron-bed maker Josep Mestres built his factory-house on Joaquín Costa in 1861. Which master builder drew it?",
+        "more": "Felip Ubach, on plots bought that year; Mestres moved the Portaferrissa sales office here in 1867 and raised four floors on number 42 in 1865."
+      },
+      "pt": {
+        "hook": "O fabricante de camas de ferro Josep Mestres ergueu sua casa-fábrica na Joaquín Costa em 1861. Qual mestre de obras a desenhou?",
+        "more": "Felip Ubach, em parcelas compradas naquele ano; Mestres trouxe o escritório da Portaferrissa em 1867 e subiu quatro andares no número 42 em 1865."
+      },
+      "es": {
+        "hook": "El fabricante de camas de hierro Josep Mestres levantó su casa-fábrica en Joaquín Costa en 1861. ¿Qué maestro de obras la dibujó?",
+        "more": "Felip Ubach, en parcelas compradas ese año; Mestres trasladó aquí el despacho de Portaferrissa en 1867 y alzó cuatro pisos en el número 42 en 1865."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Mestres"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q60967600": {
+      "skip": "institution: Asociación Numismática Española, not a walkable place"
+    },
+    "Q127510165": {
+      "title": {
+        "en": "Cases Bertrand",
+        "pt": "Cases Bertrand",
+        "es": "Casas Bertrand"
+      },
+      "en": {
+        "hook": "Enric Sagnier designed these Balmes blocks in 1902–1903 for textile brothers Joan and Josep Bertrand. What museum sits at Balmes 48?",
+        "more": "The Museu del Modernisme Català, in the ground floor. The façades join two bodies under rounded pediments with a richly framed central door."
+      },
+      "pt": {
+        "hook": "Enric Sagnier projetou estes blocos da Balmes em 1902–1903 para os irmãos têxteis Joan e Josep Bertrand. Que museu fica no Balmes 48?",
+        "more": "O Museu del Modernisme Català, no rés do chão. As fachadas juntam dois corpos sob frontões arredondados com porta central ricamente emoldurada."
+      },
+      "es": {
+        "hook": "Enric Sagnier diseñó estos bloques de Balmes en 1902–1903 para los hermanos textiles Joan y Josep Bertrand. ¿Qué museo hay en Balmes 48?",
+        "more": "El Museu del Modernisme Català, en la planta baja. Las fachadas unen dos cuerpos bajo frontones redondeados con una puerta central muy ornamentada."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cases_Bertrand_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "confirm MMCAT still at Balmes 48 before use"
+    },
+    "Q115942029": {
+      "skip": "street naming article: Junta de Comerç street history, not a single landmark story"
+    },
+    "Q57270176": {
+      "title": {
+        "en": "Llibreria Editorial Millà",
+        "pt": "Llibreria Editorial Millà",
+        "es": "Librería Editorial Millà"
+      },
+      "en": {
+        "hook": "This Sant Pau 21 bookshop-archive of theatre texts was founded in 1901 by the Millà brothers. After the Civil War, Catalan books were hidden and walled up in the storeroom until 1946.",
+        "more": "Francesc and Lluís Millà rented and sold plays to companies across Catalonia. Grandson Lluís Millà i Reig restarted Catalan titles in 1946 with El ferrer de tall."
+      },
+      "pt": {
+        "hook": "Esta livraria-arquivo de teatro no Sant Pau 21 foi fundada em 1901 pelos irmãos Millà. Após a Guerra Civil, livros em catalão ficaram escondidos e tapiados no depósito até 1946.",
+        "more": "Francesc e Lluís Millà alugavam e vendiam peças a companhias de toda a Catalunha. O neto Lluís Millà i Reig retomou títulos em catalão em 1946 com El ferrer de tall."
+      },
+      "es": {
+        "hook": "Esta librería-archivo de teatro en Sant Pau 21 la fundaron en 1901 los hermanos Millà. Tras la Guerra Civil, los libros en catalán se ocultaron y tabicaron en el almacén hasta 1946.",
+        "more": "Francesc y Lluís Millà alquilaban y vendían obras a compañías de toda Cataluña. El nieto Lluís Millà i Reig retomó títulos en catalán en 1946 con El ferrer de tall."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Llibreria_Editorial_Mill%C3%A0"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "care": "Franco-era language repression: serious tone, no guessing question, no political side",
+      "validity": "living shop: confirm still open before use"
+    },
+    "Q131850286": {
+      "title": {
+        "en": "Casa Francesc de Llança",
+        "pt": "Casa Francesc de Llança",
+        "es": "Casa Francesc de Llança"
+      },
+      "en": {
+        "hook": "Beside Teatre Principal, this Rambla 31 house of 1859 later took in the Café de las Siete Portas. Who designed the new building?",
+        "more": "Josep Simó i Fontcuberta, for the Llança family. Josep Cuyàs moved the café and a confectionery here around 1861; a cinema, Belio-Graff, arrived in 1904."
+      },
+      "pt": {
+        "hook": "Ao lado do Teatre Principal, esta casa da Rambla 31 de 1859 depois acolheu o Café de las Siete Portas. Quem projetou o prédio novo?",
+        "more": "Josep Simó i Fontcuberta, para a família Llança. Josep Cuyàs trouxe o café e uma confeitaria por volta de 1861; o cinema Belio-Graff chegou em 1904."
+      },
+      "es": {
+        "hook": "Junto al Teatre Principal, esta casa de la Rambla 31 de 1859 acogió luego el Café de las Siete Portas. ¿Quién diseñó el edificio nuevo?",
+        "more": "Josep Simó i Fontcuberta, para la familia Llança. Josep Cuyàs trasladó el café y una confitería hacia 1861; el cinematógrafo Belio-Graff llegó en 1904."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Francesc_de_Llan%C3%A7a"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q19255938": {
+      "title": {
+        "en": "Casa Antònia Puget",
+        "pt": "Casa Antònia Puget",
+        "es": "Casa Antònia Puget"
+      },
+      "en": {
+        "hook": "This stone modernist house on Ausiàs Marc 22 was finished for widow Antònia Puget. Since 2002 its warehouses hold which art space?",
+        "more": "Espais Volart of the Fundació Vila Casas. Roc Cot and Ramon Viñolas are both linked to the design; a sculpted tribune breaks the façade symmetry."
+      },
+      "pt": {
+        "hook": "Esta casa modernista de pedra na Ausiàs Marc 22 foi concluída para a viúva Antònia Puget. Desde 2002 os armazéns abrigam qual espaço de arte?",
+        "more": "Espais Volart da Fundació Vila Casas. Roc Cot e Ramon Viñolas estão ligados ao projeto; uma tribuna esculpida quebra a simetria da fachada."
+      },
+      "es": {
+        "hook": "Esta casa modernista de piedra en Ausiàs Marc 22 se terminó para la viuda Antònia Puget. Desde 2002 sus almacenes acogen ¿qué espacio de arte?",
+        "more": "Espais Volart de la Fundació Vila Casas. Roc Cot y Ramon Viñolas se vinculan al diseño; una tribuna esculpida rompe la simetría de la fachada."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Ant%C3%B2nia_Puget"
+      ],
+      "confidence": "medium (single Catalan source; authorship split between Cot and Viñolas)",
+      "validity": "confirm Espais Volart still here before use"
+    }
+  }
+}
