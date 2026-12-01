@@ -30,11 +30,11 @@ O que **este teste não responde:** se um LLM conversa tão bem quanto você (a 
 | Dia | Onde | O quê | Tempo |
 |---|---|---|---|
 | Qua 2 ou Qui 3, noite | casa | Rodar `python3 scripts/osm_cache.py`, fazer commit e push. Começar o recrutamento **das duas cidades** (seção 4). Preparar o termo de consentimento (1 parágrafo). Ensaiar o papel de guia por telefone com um amigo (15 min). | 1h30 |
-| Sex 4, noite | casa | Simulação de Barcelona com os limites atuais; conferir as âncoras da seção 3. Traçar a rota fixa no mapa. | 45 min |
+| Sex 4, noite | casa | **Folha de curiosidades de Barcelona**: 15–20 fatos de contexto da cidade e do Gòtic/Born, sem endereço (por que as esquinas do Eixample são cortadas, o que é o modernismo, por que o bairro gótico é em parte neogótico…), cada um com fonte e uma frase. Anote quanto tempo levou: isso já mede H1 para a memória da cidade. Depois: simulação de Barcelona com os limites atuais, conferir as âncoras da seção 3 e traçar a rota fixa no mapa. | 2h15 |
 | **Sáb 5**, manhã | Barcelona | **Calibração** (seção 3), em es e en; escolher a voz em Ajustes. Se der tempo: a mesma rota com 2 concorrentes que conversam (ex.: Guidude, Audiala), para ver como é a conversa deles. Ajustar limites e raio; **congelar a versão** (`git tag teste-bcn`). | 3–4h |
 | Sáb 5, tarde · Dom 6 · Ter 8 | Barcelona | **5 sessões** (seção 4), de ~1h15 cada (2 × 20 min + entrevista). Dia 8 é feriado na Espanha e em Portugal (Imaculada Conceição), bom para pegar moradores. | 1h15 por sessão |
 | Seg 7 a Qua 9, noites | casa | Rodar `analisa.py` nos CSVs de Barcelona; transcrever entrevistas. Corrigir só bugs; **não mexer em limites nem no raio** antes de Lisboa. | 2h |
-| Qui 10 | casa | Confirmar os participantes de Lisboa. Conferir `osm/lis.json`. | 30 min |
+| Qui 10 | casa | Confirmar os participantes de Lisboa. Conferir `osm/lis.json`. **Folha de curiosidades de Lisboa** (azulejos, terremoto de 1755 e a Baixa pombalina, calçada portuguesa, Alfama que sobreviveu ao terremoto…), com fonte. | 2h |
 | **Sex 11** | Lisboa | **Calibração** de Lisboa (pt e en). `git tag teste-lis`. | 3h |
 | **Sáb 12 · Dom 13** | Lisboa | **5 sessões.** | 1h15 por sessão |
 | **Seg 14**, noite | casa | Análise conjunta e decisão (seção 6). Registrar no DECISOES.md. | 2h |
@@ -86,9 +86,12 @@ Depois disso, **congele**: os mesmos limites, raio e versão para as 5 sessões 
 - **Narração:** o app sozinho, como está. Você vai uns 10 m atrás, sem interferir.
 - **Conversa:** a pessoa fica numa ligação com você pelo fone; você anda uns 10 m atrás com o app aberto **no seu celular** e faz o papel do guia. Regras para você não virar professor:
   - Quando um ponto disparar, fale **uma frase de gancho + uma pergunta**, usando só o texto que o app mostra. Exemplo: "Essa placa é de 1686 e manda as carruagens darem ré. Por que você acha que Lisboa precisava disso?"
-  - Se a pessoa responder, comente em uma frase e pare. Se pedir "conta mais", leia o texto do app. Se não responder em uns 5 s, siga em frente e não insista.
+  - Se a pessoa responder, comente em uma frase e ofereça até 3 caminhos ("quer saber quem pôs a placa, o que tinha aqui antes, ou seguimos?"). Se pedir "conta mais", leia o texto do app. Se não responder em uns 5 s, siga em frente e não insista.
+  - Tom de **morador local**, uma personalidade só para todos (D13).
+  - **Pergunta livre** (ex.: "por que os prédios são coloridos?"): responda primeiro com a **folha de curiosidades da cidade** (preparo, abaixo) e cite a fonte em poucas palavras. Se não estiver lá, responda com o que você sabe e **diga** que não é de fonte verificada. Anote a pergunta e de onde saiu a resposta (ficha / folha / geral).
+  - Entre um ponto e outro, se passarem mais de 3 minutos sem gancho, pode puxar uma curiosidade da folha que combine com o que se vê.
   - No máximo um gancho a cada 2 minutos, mesmo se o app disparar mais. Escolha o que parecer mais curioso.
-  - Se não souber algo, diga "não sei, não tenho fonte para isso". Não invente.
+  - Nunca apresente como fato algo que você não sabe; "não sei" também é resposta.
 - Anote num papel, por metade: ganchos feitos, perguntas respondidas, "conta mais" pedidos, e momentos em que a pessoa para para olhar algo, ri, comenta, tira o fone ou olha o celular por mais de 10 s.
 - Registro: na metade narração, o app roda no celular da pessoa com o código `B1-n`; na metade conversa, roda no seu, com `B1-c` (assim ficam registrados os pontos que dispararam e os que você usou). Os botões Gostei/Pular da metade conversa são seus: marque "Gostei" quando a pessoa responder com interesse e "Pular" quando ignorar.
 
@@ -119,7 +122,7 @@ Do CSV (`python3 analise/analisa.py dados/*.csv`). As taxas são por pessoa e re
 | **Densidade** | narrações e pontos com texto da camada 3 por 10 min | Responde a H1 (barata): há conteúdo profundo suficiente? |
 | **Confiabilidade** | eventos `fetch` com `fetch_err`; `fetch_via` | Separar "não gostou" de "não carregou". |
 
-Das suas anotações (metade conversa): **taxa de resposta** = perguntas respondidas ÷ ganchos feitos; **"conta mais"** ÷ ganchos.
+Das suas anotações (metade conversa): **taxa de resposta** = perguntas respondidas ÷ ganchos feitos; **"conta mais"** ÷ ganchos; **perguntas livres** por pessoa e, delas, quantas a ficha ou a folha de curiosidades respondeu, contra quantas precisaram de "conhecimento geral". Se a maioria cair no "geral", a memória da cidade precisa ser bem maior do que 20 fatos.
 
 Da entrevista: metade preferida; histórias lembradas por metade e por camada; "usaria de novo"; e-mails deixados.
 
@@ -176,6 +179,7 @@ Da entrevista: metade preferida; histórias lembradas por metade e por camada; "
 - [ ] `osm/lis.json` e `osm/bcn.json` gerados e publicados
 - [x] Diferencial escolhido: conversa (01/12/2026)
 - [ ] Ensaiar o papel de guia por telefone uma vez, com um amigo, antes da primeira sessão
+- [ ] Folhas de curiosidades de Barcelona e Lisboa (15–20 fatos com fonte cada)
 - [ ] Termo de consentimento
 - [ ] 5 + 5 participantes marcados (com 2 reservas em cada cidade)
 - [ ] Fone, carregador portátil, papel para anotações

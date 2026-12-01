@@ -64,3 +64,14 @@ Formato: data · decisão · por quê · como desfazer. Fatos medidos estão mar
 ### D12. Script do cache do OSM refeito
 - A primeira versão fazia uma consulta grande por cidade e não terminava com o Overpass dando 502/504 (01/12/2026, 18h19, na sua máquina).
 - Agora usa 9 blocos por cidade, até 8 tentativas por bloco em 4 servidores, com espera crescente, e uma nova execução retoma de onde parou. Foi testado com um servidor falso que falha uma em cada três chamadas.
+
+### D13. Conceito ajustado depois das conversas com o ChatGPT e do estudo da Lore (01/12/2026, 18h29)
+Suas respostas:
+- **Experiência: híbrida.** O guia puxa assunto (gancho + pergunta), sugere perguntas e responde perguntas livres. Não é o "companheiro livre" que o ChatGPT marcou.
+- **Ambição: validar barato primeiro.** Continua projeto de noites e fins de semana; "startup" só depois do teste. O "B2C / Startup" marcado na tela do ChatGPT não foi adotado como decisão.
+- **Pergunta sem ficha verificada:** responde e avisa que não é de fonte verificada. **E** cada cidade ganha uma **memória de curiosidades**: fatos de contexto sem endereço, não só sobre as partes famosas, para que a maioria dessas perguntas tenha resposta com fonte.
+- **Personalidades** (historiador, local, contador de histórias, família): backlog. No teste, uma só, a de "morador local".
+
+**[Fato]** Escolher o narrador já existe (Pocket Tour Guide, What's That), e se vender como "companheiro que conversa" também (Matzu, Guidude). O estudo da Lore (Bella Goldberg) é uma referência de interface sem pesquisa nem teste com usuários. Dele aproveitamos: histórias perdidas guardadas, perguntas sugeridas, resposta em áudio, espera visível e permissões explicadas.
+
+**Consequência no teste:** antes das sessões, montar à mão uma folha de 15–20 curiosidades por cidade, com fonte. Na metade conversa, anotar cada pergunta livre e se a resposta saiu da ficha, da folha ou de conhecimento geral. Isso mede se a memória da cidade é viável e de que tamanho precisa ser.
