@@ -158,3 +158,17 @@ Balthazar's answers:
 - Places not yet written still play from live Wikipedia (transitional); OSM plaques unchanged.
 - CSV: `src` `mem`, `key` `m:<Wikidata id>`; v1 columns unchanged.
 - Undo: delete `memoria/places/`; the app falls back to live Wikipedia.
+
+### D26. Silent outside the city memory (v3.5)
+- Decision (Balthazar, 23:18): outside the regions the memory covers, the app stays silent instead of reading live Wikipedia.
+- Default: only places with text in `memoria/places/*.hooks.json` are played; OSM plaques and live Wikipedia are off. Status: "Aqui ainda não há histórias na memória da cidade." A testing switch in Ajustes ("Fora da memória, ler Wikipédia e OSM ao vivo") brings the old behaviour back.
+- Consequence: coverage of the memory is now coverage of the product. That is why D27 exists.
+- Undo: default `S.live = true`.
+
+### D27. The city memory is written in parallel batches by any person or AI tool
+- Balthazar asked how to parallelise and whether other AIs (Cursor and others) can collect.
+- `scripts/memory.py` (stdlib): `collect` (all languages, merged by Wikidata; Python port of tools/collect.html), `plan` (batches of 20, nearest to the route first), `sources` (intros of a batch in every language → `memoria/places/sources/<batch>.json`, the only material a writer may use), `check` (schema, three languages, lengths, sources, care rules), `merge`, `status`. Skill `memory-batch` is the procedure.
+- Parallel without conflicts: each batch is its own files (`batches/<batch>.todo.json`, `batches/<batch>.hooks.json`, `sources/<batch>.json`); one PR per batch; only `merge` touches `<city>.hooks.json`, one at a time. A human assigns batches to tools. A different model reviews each batch against its sources file; only a human sets `reviewed`.
+- `handoff.py check` now runs `memory.py check`, so a broken batch cannot reach `main`.
+- Network: `collect` and `sources` need https to *.wikipedia.org (a laptop terminal, Cursor, Codex with internet). The Claude workspace here cannot reach Wikipedia; it writes from sources files others fetched, or collects through the browser.
+- **[Hypothesis]** About 20 places per batch per agent session; the Barcelona box (~1,700 places, many one-sentence Catalan stubs that will end as `skip`) is roughly 85 batches.

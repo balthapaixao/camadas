@@ -13,6 +13,8 @@ head_commit: 81ee0a9
 Balthazar (22:41), after PR #4 was merged: (1) Barcelona without Catalan and (2) layers sinking in a foreign language — "gather as much as you can, centralise it in the memories, take the text from those memories, not straight from the sites, and translate only at the very end"; (3) like/dislike buttons have no function. Asked and answered: Claude writes (no API key), English pivot, test areas first.
 
 ## Done
+- **v3.5 (23:18, Balthazar: silent outside the memory):** only memory places play; live Wikipedia/OSM behind a testing switch in Ajustes; status says there are no stories in the memory here. sim_check covers both (D26).
+- **Parallel memory writing (Balthazar asked how to parallelise with Cursor and other AIs):** `scripts/memory.py` (collect · plan · sources · check · merge · status, stdlib), skill `memory-batch`, `handoff.py check` runs the memory check; app ignores `skip` entries. Tested offline with a mocked Wikipedia (collect → plan → sources → write → check → merge) (D27).
 - **v3.3** like/dislike act: pressed state (✓) per story, confirmation, vibration; one event per story; "Não curti" on the playing story stops it. Queue order untouched (D24).
 - **tools/collect.html**: collects every geotagged Wikipedia article in a test box in all source languages, merges by Wikidata, sums 30-day views, sets per-city layers from the sum, measures distance to the simulated route; download as JSON. Filters events, whole cities/countries, metro lines.
 - **memoria/places/** (new): `lis.json` (15 places along the route, box totals) + `lis.hooks.json` (15 places); `bcn.json` (28 of 84 places within 40 m) + `bcn.hooks.json` (27; Casa Gayolà folded into the Hidroelèctrica text). English hook + more, translated to pt-BR and es, sources and confidence per place; Aljube and Fossar de les Moreres with care notes; Cereria Subirà with a validity note. Not reviewed.
@@ -23,6 +25,8 @@ Balthazar (22:41), after PR #4 was merged: (1) Barcelona without Catalan and (2)
 ## Decisions
 - D24 — reactions act, no queue reordering during the test.
 - D25 — central city memory, English pivot, translation last; Claude writes; test areas first.
+- D26 — silent outside the memory.
+- D27 — memory written in parallel batches by any tool.
 
 ## State after this session
 - Branch `balthazar/reactions-city-memory`, PR open. Pages serves v3.2 until merge.
@@ -31,6 +35,7 @@ Balthazar (22:41), after PR #4 was merged: (1) Barcelona without Catalan and (2)
 - [Measured] Collection on 2026-12-01: Lisbon box 205 places (pt 103, en 113, es 65, ca 30 articles); Barcelona box 1,732 places (ca 1,536, es 407, en 166, pt 19). Thresholds on summed views: Lisbon 1827/1210/146, Barcelona 1062/163/25.
 
 ## Next steps
+0. To start parallel work: on your Mac terminal, `python3 scripts/memory.py collect bcn && python3 scripts/memory.py collect lis && python3 scripts/memory.py plan bcn && python3 scripts/memory.py plan lis`, commit in one PR; then assign batches to tools ("Cursor: bcn-001..003, use skill memory-batch") (balthazar).
 1. Review the 42 texts in `memoria/places/*.hooks.json` (facts, tone, translations); set `"reviewed": true` per file when done (balthazar).
 2. Merge the PR; listen on the phone in all three languages (balthazar).
 3. Write the remaining 57 places along the Barcelona route, then the rest of both boxes (any agent, following the city-memory skill; backlog 14).
@@ -38,6 +43,7 @@ Balthazar (22:41), after PR #4 was merged: (1) Barcelona without Catalan and (2)
 5. Thresholds outside the boxes still per language (D23) — revisit when the memory grows beyond the test areas.
 
 ## Open questions
+- Batch size 20 and order (nearest to the route first): right? (balthazar)
 - Is the English pivot + Claude-written text the right quality bar, or do you want the original sentences kept closer to the sources? (balthazar, after reviewing)
 - Outside the test areas, should the app stay silent instead of reading live Wikipedia? (balthazar)
 - Thresholds per city and language outside the boxes? (balthazar)

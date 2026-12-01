@@ -464,6 +464,7 @@ async function memoryOnly(lat,lon,lang){
     const M=await loadMemory(k); if(!M) continue;
     const [s,w,n,e]=M.box; if(lat<s||lat>n||lon<w||lon>e) continue;
     for(const [id,h] of Object.entries(M.hooks)){
+      if(h.skip) continue; // lugar descartado pelo escritor (fonte fraca, não é lugar…)
       const m=M.facts.get(id); if(m&&dist([lat,lon],[m.lat,m.lon])<=FETCH_RADIUS) out.push(memPoi(m,h,lang));
     }
   }
@@ -476,13 +477,13 @@ async function withMemory(list,lat,lon,lang){
   const out=[], seen=new Set();
   for(const p of list){
     const m=p.qid&&M.facts.get(p.qid);
-    if(m&&M.hooks[p.qid]){ if(!seen.has(p.qid)){ out.push(memPoi(m,M.hooks[p.qid],lang)); seen.add(p.qid) } continue }
+    if(m&&M.hooks[p.qid]&&!M.hooks[p.qid].skip){ if(!seen.has(p.qid)){ out.push(memPoi(m,M.hooks[p.qid],lang)); seen.add(p.qid) } continue }
     if(m){ p.layer=m.layer; p.views=m.total }   // na memória sem texto ainda: só a camada vem da memória
     out.push(p);
   }
   for(const [id,h] of Object.entries(M.hooks)){
     const m=M.facts.get(id);
-    if(!m||seen.has(id)||dist([lat,lon],[m.lat,m.lon])>FETCH_RADIUS) continue;
+    if(h.skip||!m||seen.has(id)||dist([lat,lon],[m.lat,m.lon])>FETCH_RADIUS) continue;
     out.push(memPoi(m,h,lang)); seen.add(id);
   }
   return out;

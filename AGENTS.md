@@ -66,6 +66,8 @@ Use the skill `session-checkpoint`. In short:
 | `osm/` | Static OSM cache — regenerate only with `scripts/osm_cache.py` |
 | `scripts/handoff.py` | `start` · `checkpoint` · `check` · `sync-skills` |
 | `scripts/sim_check.py` | Automated check of both simulated routes (Playwright) |
+| `scripts/memory.py` | City memory pipeline in batches (collect, plan, sources, check, merge) |
+| `memoria/places/` | What the app speaks: `<city>.json` facts, `<city>.hooks.json` text, `batches/`, `sources/` |
 | `.agents/skills/` | Canonical skills (mirrored to `.claude/skills/`, `.github/skills/`) |
 
 ## 8. Commands
@@ -78,6 +80,7 @@ python3 scripts/handoff.py sync-skills    # after editing anything in .agents/sk
 python3 scripts/osm_cache.py              # regenerate OSM cache (needs internet; Overpass is flaky)
 python3 analise/analisa.py dados/*.csv    # analyse field-test logs
 python3 scripts/sim_check.py --shots shots # both simulated routes in headless Chrome (needs playwright)
+python3 scripts/memory.py status           # city memory: collect · plan · sources · check · merge (skill memory-batch)
 ```
 
 There is no build. Verification = `python3 scripts/sim_check.py` (both simulated routes, light and dark, Wikipedia mocked) plus a look on a real phone over HTTPS (see skill `prototype-change`).
@@ -95,3 +98,4 @@ Skills are folders with a `SKILL.md` (open Agent Skills format). Canonical copie
 | `camadas-ui` | Any visual or interaction change to the app (brief, tokens, walking checklist); use with `frontend-design` |
 | `frontend-design` | Generic design process (Anthropic, Apache 2.0, vendored unchanged) |
 | `webapp-testing` | Playwright browser checks (Apache 2.0, vendored unchanged); used by `scripts/sim_check.py` |
+| `memory-batch` | Writing one batch of the city memory (sources → English → pt/es → check → PR); many tools in parallel |
