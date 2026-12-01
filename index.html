@@ -89,6 +89,9 @@ button.icon{width:44px;padding:0;font-size:22px;font-weight:400;flex:none}
 .now .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;flex:none}
 #btnDeeper{background:var(--c,var(--l2));border-color:var(--c,var(--l2));color:#1f2b2a}
 .now .actions .wide{grid-column:1/-1}
+/* v3.3: a reaction stays visible on the story it belongs to. */
+.now .actions button[aria-pressed=true]{border-color:var(--fg);border-width:2px}
+.now .actions button[aria-pressed=true]::before{content:"✓ "}
 
 dialog{border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--fg);width:min(520px,94vw);padding:18px}
 dialog::backdrop{background:rgba(15,22,21,.4)}
@@ -194,7 +197,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.2-2026-12-01";
+const APP_VERSION = "v3.3-2026-12-01";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -270,6 +273,7 @@ const I18N = {
 pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Cidade", language:"Idioma",
   settings:"Ajustes", depth:"Até onde descer", start:"Começar passeio", resume:"Continuar passeio", pause:"Pausar",
   more:"Conta mais", skip:"Pular", like:"Gostei", dislike:"Não curti",
+  liked:"Anotado: você gostou desta.", disliked:"Anotado: esta não.", dislikedNext:"Anotado. Vamos para a próxima.",
   voice:"Voz", voiceTest:"Ouvir a voz", rate:"Velocidade da voz", radius:"Distância para tocar (m)",
   t0:"Ícone a partir de (visitas no mês)", t1:"Conhecido a partir de", t2:"Da cidade a partir de",
   osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)",
@@ -296,6 +300,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
 en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelona", city:"City", language:"Language",
   settings:"Settings", depth:"How deep to go", start:"Start walk", resume:"Continue walk", pause:"Pause",
   more:"Tell me more", skip:"Skip", like:"Like", dislike:"Not for me",
+  liked:"Noted: you liked this one.", disliked:"Noted: not this one.", dislikedNext:"Noted. On to the next one.",
   voice:"Voice", voiceTest:"Play a sample", rate:"Voice speed", radius:"Play within (m)",
   t0:"Icon from (views a month)", t1:"Known from", t2:"City from",
   osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)",
@@ -322,6 +327,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
 es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Ciudad", language:"Idioma",
   settings:"Ajustes", depth:"Hasta dónde bajar", start:"Empezar paseo", resume:"Seguir paseo", pause:"Pausar",
   more:"Cuéntame más", skip:"Saltar", like:"Me gusta", dislike:"No me gusta",
+  liked:"Anotado: te gustó esta.", disliked:"Anotado: esta no.", dislikedNext:"Anotado. Vamos con la siguiente.",
   voice:"Voz", voiceTest:"Escuchar la voz", rate:"Velocidad de la voz", radius:"Distancia para sonar (m)",
   t0:"Icono desde (visitas al mes)", t1:"Conocido desde", t2:"De la ciudad desde",
   osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)",
@@ -709,7 +715,7 @@ function showNow(p,text){
     ?T().srcWiki(T().langName[p.lang]||p.lang,fmt(p.views))
     :T().srcOsm(p.kind);
   const a=document.createElement("a"); a.href=p.url; a.target="_blank"; a.rel="noopener"; a.textContent=T().openSrc; src.appendChild(a);
-  $("btnDeeper").hidden=p.src!=="wiki";
+  $("btnDeeper").hidden=p.src!=="wiki"; markReaction(p);
   $("btnSkip").classList.toggle("wide",p.src!=="wiki");
 }
 
@@ -794,8 +800,23 @@ $("city").onchange=()=>{
   if(v!=="here"){ map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
   $("btnStart").textContent=T().start; S.paused=false; setStatus(""); updateChips();
 };
-$("btnLike").onclick=()=>{if(S.current||lastShown())logEvent("like",S.current||lastShown())};
-$("btnDislike").onclick=()=>{if(S.current||lastShown())logEvent("dislike",S.current||lastShown())};
+// v3.3: as reações agora fazem algo visível (D24). "Gostei" marca a história e confirma.
+// "Não curti" marca e, se a história ainda está tocando, para e passa para a próxima.
+// Não mudam a ordem das próximas histórias: isso enviesaria a comparação entre camadas do teste.
+function react(kind){
+  const p=S.current||lastShown(); if(!p) return;
+  if(p.reaction===kind) return;                    // um toque basta; o segundo não duplica o evento
+  p.reaction=kind; logEvent(kind,p); markReaction(p);
+  navigator.vibrate?.(15);
+  if(kind==="dislike"&&S.current===p){ S.current=null; speechSynthesis.cancel(); setStatus(T().dislikedNext); next() }
+  else setStatus(kind==="like"?T().liked:T().disliked);
+}
+function markReaction(p){
+  $("btnLike").setAttribute("aria-pressed",p?.reaction==="like"?"true":"false");
+  $("btnDislike").setAttribute("aria-pressed",p?.reaction==="dislike"?"true":"false");
+}
+$("btnLike").onclick=()=>react("like");
+$("btnDislike").onclick=()=>react("dislike");
 $("btnSkip").onclick=()=>{const p=S.current; S.current=null; speechSynthesis.cancel(); if(p){logEvent("skip",p); next()}};
 $("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src==="wiki") play(p,"manual",true)};
 function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.values()) if(p.title===t) return p; return null}

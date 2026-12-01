@@ -214,6 +214,18 @@ def run(args):
                     if shots and scheme == "light":
                         page.screenshot(path=str(shots / f"more-{city}-{scheme}.png"))
 
+                # Reactions: "Gostei" marks the story; "Não curti" on a playing story stops it.
+                if scheme == "light":
+                    page.wait_for_function("S.current!==null", timeout=30000)
+                    page.click("#btnLike")
+                    if page.get_attribute("#btnLike", "aria-pressed") != "true":
+                        fails.append(f"{scheme}/{city}: 'Gostei' not shown as pressed")
+                    page.wait_for_function("S.current!==null", timeout=30000)
+                    playing = page.evaluate("S.current.key")
+                    page.click("#btnDislike")
+                    page.wait_for_timeout(200)
+                    if page.evaluate("S.current&&S.current.key") == playing:
+                        fails.append(f"{scheme}/{city}: 'Não curti' did not stop the playing story")
                 page.wait_for_timeout(args.walk * 1000)
                 page.click("#btnStop")
                 page.wait_for_timeout(300)
@@ -239,8 +251,9 @@ def run(args):
                     fails.append(f"{scheme}/{city}: CSV header changed: {header[:12]}")
                 by = lambda t: [e for e in log if e["type"] == t]
                 narrated, finished, skips, deeper = by("narrated"), by("finished"), by("skip"), by("deeper")
-                # Each narrated/deeper ends in finished or skip, except the one cut by Pausar.
-                ended = len(finished) + len(skips)
+                # Each narrated/deeper ends in finished, skip or a dislike that stopped it,
+                # except the one cut by Pausar.
+                ended = len(finished) + len(skips) + len(by("dislike"))
                 started = len(narrated) + len(deeper)
                 if ended < started - 1:
                     fails.append(f"{scheme}/{city}: {started} started, only {ended} finished or skipped")
