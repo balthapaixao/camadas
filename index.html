@@ -167,6 +167,7 @@ const CITIES = {
 const FETCH_RADIUS = 800;    // m, raio da busca
 const WIKI_LIMIT = 200;      // artigos mais próximos por busca (no Gòtic em catalão, 200 cobrem só ~250–450 m)
 const OSM_LIMIT = 500;
+const OSM_RADIUS = 600;     // m; consulta menor que a da Wikipédia porque o Overpass público anda sobrecarregado
 const MIN_REFETCH = 150;     // m; a nova busca acontece antes de sair da área coberta pela anterior
 const RETRY_AFTER_MS = 20000;// espera depois de uma falha, para não martelar as APIs a cada segundo
 const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeout); os outros são espelhos públicos
@@ -182,7 +183,7 @@ const S = {
   lang:"pt", radius:35, rate:1.0, osm:true, simSpeed:6,
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
-  pos:null, lastFetchAt:null, fetching:false, coverage:FETCH_RADIUS, retryAt:0,
+  pos:null,
   session:Math.random().toString(36).slice(2,8),
   pois:new Map(),         // key -> poi
   heard:new Set(), queue:[], current:null,
@@ -276,8 +277,8 @@ async function fetchExtract(poi,sentences=4){
 // ---------- Dados: OpenStreetMap (placas, memoriais, azulejos) ----------
 async function fetchOsm(lat,lon){
   const q=`[out:json][timeout:20];(
-    node(around:${FETCH_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
-    node(around:${FETCH_RADIUS},${lat},${lon})["memorial"="plaque"];
+    node(around:${OSM_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
+    node(around:${OSM_RADIUS},${lat},${lon})["memorial"="plaque"];
   );out body ${OSM_LIMIT};`;
   // Tenta cada servidor com limite de 9 s; a v1 usava só o principal e um limite de 120 nós que,
   // no Gòtic, cortava pontos próximos (o Overpass não ordena por distância).
@@ -300,33 +301,40 @@ async function fetchOsm(lat,lon){
       dist:Math.round(dist([lat,lon],[e.lat,e.lon])),has_text:text?1:0,
       url:`https://www.openstreetmap.org/node/${e.id}`});
   }
+  // Se bateu no limite, os nós vêm em ordem de id e não de distância: refaz a busca mais cedo.
+  out.coverage=(j.elements||[]).length>=OSM_LIMIT?OSM_RADIUS/2:OSM_RADIUS;
   return out;
 }
 
-async function refresh(force){
-  if(!S.pos||S.fetching) return;
-  if(!force&&Date.now()<S.retryAt) return;
+// Cada fonte (Wikipédia, OSM) tem seu próprio ciclo: posição da última busca, raio coberto, espera após falha.
+// Na v2 inicial as duas andavam juntas, e uma falha do Overpass só era refeita ~600 m depois.
+const freshSrc=()=>({at:null,cov:FETCH_RADIUS,retry:0,busy:false,err:""});
+S.fs={wiki:freshSrc(),osm:freshSrc()};
+function resetFetchState(){S.fs={wiki:freshSrc(),osm:freshSrc()}}
+function refresh(force){ refreshSrc("wiki",force); if(S.osm) refreshSrc("osm",force) }
+async function refreshSrc(name,force){
+  const st=S.fs[name];
+  if(!S.pos||st.busy) return;
+  if(!force&&Date.now()<st.retry) return;
   // Busca de novo antes de sair da área que a busca anterior cobriu (que pode ser bem menor que 800 m).
-  if(!force&&S.lastFetchAt&&dist(S.pos,S.lastFetchAt)<Math.max(MIN_REFETCH,S.coverage-200)) return;
-  S.fetching=true; setStatus("Buscando histórias por perto…");
+  if(!force&&st.at&&dist(S.pos,st.at)<Math.max(MIN_REFETCH,st.cov-200)) return;
+  st.busy=true; if(!S.pois.size) setStatus("Buscando histórias por perto…");
   const [lat,lon]=S.pos, t0=performance.now(), lang=S.lang;
-  let n=0; const newByLayer=[0,0,0,0];
-  // Cada fonte entra no mapa assim que chega: o Overpass pode levar 10–20 s e não deve segurar a Wikipédia.
-  const add=list=>{ if(lang!==S.lang) return; for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
-    drawPois(); updateChips(); check() };
-  const results=await Promise.allSettled([fetchWiki(lat,lon,lang).then(r=>(add(r),r)),
-    S.osm?fetchOsm(lat,lon).then(r=>(add(r),r)):Promise.resolve([])]);
-  S.fetching=false;
-  if(lang!==S.lang) return; // trocou de idioma no meio da busca
-  let errs=[], errMsg=[];
-  results.forEach((r,i)=>{ if(r.status!=="fulfilled"){errs.push(i===0?"Wikipédia":"OpenStreetMap"); errMsg.push(String(r.reason?.message||r.reason).slice(0,160))} });
-  const wikiOk=results[0].status==="fulfilled";
-  if(wikiOk){ S.lastFetchAt=[lat,lon]; S.coverage=results[0].value.coverage||FETCH_RADIUS; S.retryAt=0 }
-  else { S.retryAt=Date.now()+RETRY_AFTER_MS }
-  logEvent("fetch",null,{fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
-    fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(S.coverage),fetch_err:errMsg.join(" | ")});
+  let n=0, errMsg=""; const newByLayer=[0,0,0,0];
+  try{
+    const list=await (name==="wiki"?fetchWiki(lat,lon,lang):fetchOsm(lat,lon));
+    if(lang!==S.lang||S.fs[name]!==st) return; // trocou de idioma/cidade no meio da busca
+    for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
+    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err="";
+  }catch(e){
+    if(S.fs[name]!==st) return;
+    errMsg=String(e?.message||e).slice(0,200); st.retry=Date.now()+RETRY_AFTER_MS; st.err=errMsg;
+  }finally{ st.busy=false }
+  logEvent("fetch",null,{fetch_src:name,fetch_ms:Math.round(performance.now()-t0),fetch_new:n,fetch_l0:newByLayer[0],fetch_l1:newByLayer[1],
+    fetch_l2:newByLayer[2],fetch_l3:newByLayer[3],coverage_m:Math.round(st.cov),fetch_err:errMsg});
   drawPois(); updateChips();
-  setStatus(errs.length?`Não consegui carregar ${errs.join(" e ")}. Tento de novo em instantes.`:`${S.pois.size} pontos carregados por perto.`);
+  const failing=Object.entries(S.fs).filter(([k,v])=>v.err&&(k==="wiki"||S.osm)).map(([k])=>k==="wiki"?"Wikipédia":"OpenStreetMap");
+  setStatus(failing.length?`${S.pois.size} pontos. Falhou: ${failing.join(" e ")}. Tento de novo em 20 s.`:`${S.pois.size} pontos carregados por perto.`);
   check();
 }
 
@@ -512,7 +520,7 @@ function stop(){
 $("btnStart").onclick=start; $("btnStop").onclick=stop;
 $("city").onchange=()=>{
   const v=$("city").value; if(S.running) stop();
-  S.pois.clear(); S.heard.clear(); S.lastFetchAt=null; S.retryAt=0; S.coverage=FETCH_RADIUS; poiLayer.clearLayers();
+  S.pois.clear(); S.heard.clear(); resetFetchState(); poiLayer.clearLayers();
   if(v!=="here"){ S.lang=CITIES[v].lang; saveSettings(); map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
   $("btnStart").textContent="Começar passeio"; updateChips();
 };
@@ -534,7 +542,7 @@ $("btnCloseSettings").onclick=()=>{
   S.lang=$("lang").value; S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.simSpeed=+$("simSpeed").value||6;
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
   saveSettings(); $("dlgSettings").close();
-  if(langChanged){S.pois.clear(); S.heard.clear()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
+  if(langChanged){S.pois.clear(); S.heard.clear(); resetFetchState()} else { for(const p of S.pois.values()) if(p.src==="wiki") p.layer=layerFor(p.views) }
   if(meCircle) meCircle.setRadius(S.radius);
   updateChips(); drawPois(); refresh(true); logEvent("settings",null,{radius:S.radius,thresholds:S.thresholds[S.lang].join("/")});
 };
