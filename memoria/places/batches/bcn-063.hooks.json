@@ -1,0 +1,420 @@
+{
+ "batch": "bcn-063",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q506814": {
+   "title": {
+    "en": "Casa Amatller",
+    "pt": "Casa Amatller",
+    "es": "Casa Amatller"
+   },
+   "en": {
+    "hook": "On the Illa de la Discòrdia chocolatier Antoni Amatller had Puig i Cadafalch remodel this house. In which years?",
+    "more": "1898–1900, as an urban Gothic palace with a stepped Dutch-style gable. His daughter Teresa later founded the Institut Amatller here."
+   },
+   "pt": {
+    "hook": "Na Illa de la Discòrdia o chocolateiro Antoni Amatller mandou Puig i Cadafalch reformar esta casa. Em que anos?",
+    "more": "1898–1900, como palácio gótico urbano com empena escalonada de estilo neerlandês. A filha Teresa fundou depois o Institut Amatller aqui."
+   },
+   "es": {
+    "hook": "En la Illa de la Discòrdia el chocolatero Antoni Amatller encargó a Puig i Cadafalch reformar esta casa. ¿En qué años?",
+    "more": "1898–1900, como palacio gótico urbano con piñón escalonado de estilo neerlandés. Su hija Teresa fundó luego aquí el Institut Amatller."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Amatller",
+    "https://es.wikipedia.org/wiki/Casa_Amatller",
+    "https://en.wikipedia.org/wiki/Casa_Amatller"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q47171072": {
+   "title": {
+    "en": "Restaurant Casa Ramonet",
+    "pt": "Restaurante Casa Ramonet",
+    "es": "Restaurante Casa Ramonet"
+   },
+   "en": {
+    "hook": "In Barceloneta this restaurant faces Carrer de la Maquinista in a narrow block. When did Casa Ramonet open as a restaurant?",
+    "more": "1956, after earlier wine storage and a fishermen's tavern. A 1963 interior reform changed the hydraulic mosaic and kitchen."
+   },
+   "pt": {
+    "hook": "Na Barceloneta este restaurante dá para a Carrer de la Maquinista num quarteirão estreito. Quando a Casa Ramonet abriu como restaurante?",
+    "more": "1956, após depósito de vinhos e taberna de pescadores. Uma reforma interior de 1963 mudou o mosaico hidráulico e a cozinha."
+   },
+   "es": {
+    "hook": "En la Barceloneta este restaurante da a Carrer de la Maquinista en una isla estrecha. ¿Cuándo abrió Casa Ramonet como restaurante?",
+    "more": "1956, tras un almacén de vinos y una taberna de pescadores. Una reforma interior de 1963 cambió el mosaico hidráulico y la cocina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Restaurant_Casa_Ramonet"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living restaurant: verify still open under this name"
+  },
+  "Q130260618": {
+   "title": {
+    "en": "Casa Francesc Bosch i Mas",
+    "pt": "Casa Francesc Bosch i Mas",
+    "es": "Casa Francesc Bosch i Mas"
+   },
+   "en": {
+    "hook": "At Carme 76–80 on Joaquín Costa architect Francesc Bosch remodelled his façade in 1772. What did the 2021 restoration uncover?",
+    "more": "Sgraffiti with Masonic motifs from that period. Later Domènec Solà ran the Escudo de Hierro machine workshop here in 1853."
+   },
+   "pt": {
+    "hook": "No Carme 76–80 na Joaquín Costa o arquiteto Francesc Bosch reformou a fachada em 1772. O que a restauração de 2021 revelou?",
+    "more": "Esgrafitos com motivos maçônicos dessa época. Depois Domènec Solà teve aqui a oficina de máquinas Escudo de Hierro em 1853."
+   },
+   "es": {
+    "hook": "En Carme 76–80 en Joaquín Costa el arquitecto Francesc Bosch reformó la fachada en 1772. ¿Qué descubrió la restauración de 2021?",
+    "more": "Esgrafiados con motivos masónicos de esa época. Luego Domènec Solà tuvo aquí el taller de maquinaria Escudo de Hierro en 1853."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Bosch_i_Mas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q129672164": {
+   "title": {
+    "en": "Casa Joan Font i Archer",
+    "pt": "Casa Joan Font i Archer",
+    "es": "Casa Joan Font i Archer"
+   },
+   "en": {
+    "hook": "On Plaça del Duc de Medinaceli 6 Sant Feliu merchant Joan Font bought convent plot 3 in 1848. Who designed the 1851 house?",
+    "more": "Master builder Pau Martorell. The mezzanine later housed Barcelona's CNT union seat."
+   },
+   "pt": {
+    "hook": "Na Plaça del Duc de Medinaceli 6 o mercador de Sant Feliu Joan Font comprou o solar 3 do convento em 1848. Quem projetou a casa de 1851?",
+    "more": "O mestre de obras Pau Martorell. O entressolo depois sediou a CNT de Barcelona."
+   },
+   "es": {
+    "hook": "En Plaça del Duc de Medinaceli 6 el comerciante de Sant Feliu Joan Font compró el solar 3 del convento en 1848. ¿Quién proyectó la casa de 1851?",
+    "more": "El maestro de obras Pau Martorell. El entresuelo alojó después la sede barcelonesa de la CNT."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Font_i_Archer"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "CNT office occupancy: verify before citing current use"
+  },
+  "Q11913830": {
+   "skip": "disappeared/closed: Cine Kursaal / Clavé on Rambla de Catalunya; historic cinema chain, not standing as named"
+  },
+  "Q104846013": {
+   "title": {
+    "en": "Casa dels Lleons",
+    "pt": "Casa dels Lleons",
+    "es": "Casa de los Leones"
+   },
+   "en": {
+    "hook": "In Ciutadella Park Pere Falqués designed this Neo-Mudéjar building in 1894 for big cats. What role does it play at the Zoo today?",
+    "more": "Administrative and management headquarters since a 1924 remodel. Its brick façade uses alternating tones and horseshoe arches."
+   },
+   "pt": {
+    "hook": "No Parc de la Ciutadella Pere Falqués projetou este edifício neomudéjar em 1894 para grandes felinos. Que papel tem no Zoo hoje?",
+    "more": "Sede administrativa e de direção desde a reforma de 1924. A fachada de tijolo usa tons alternados e arcos em ferradura."
+   },
+   "es": {
+    "hook": "En el Parc de la Ciutadella Pere Falqués proyectó este edificio neomudéjar en 1894 para grandes felinos. ¿Qué papel tiene en el Zoo hoy?",
+    "more": "Sede administrativa y de dirección desde la reforma de 1924. Su fachada de ladrillo usa tonos alternos y arcos de herradura."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_dels_Lleons"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81084299": {
+   "title": {
+    "en": "Casa Domínica Juera",
+    "pt": "Casa Domínica Juera",
+    "es": "Casa Domínica Juera"
+   },
+   "en": {
+    "hook": "At Rambla 17 widow Domínica Juera, born in Sant Feliu de Guíxols, invested Cuban capital in a new house. Who designed it, finished by late 1864?",
+    "more": "Master builder Felip Ubach, on a plot of more than 660 m² assembled from three purchases in 1860, for over 250,000 pesetas."
+   },
+   "pt": {
+    "hook": "Na Rambla 17 a viúva Domínica Juera, nascida em Sant Feliu de Guíxols, investiu capital de Cuba numa casa nova. Quem a projetou, pronta no fim de 1864?",
+    "more": "O mestre Felip Ubach, num solar de mais de 660 m² reunido em três compras em 1860, por mais de 250.000 pesetas."
+   },
+   "es": {
+    "hook": "En Rambla 17 la viuda Domínica Juera, nacida en Sant Feliu de Guíxols, invirtió capital de Cuba en una casa nueva. ¿Quién la proyectó, lista a finales de 1864?",
+    "more": "El maestro Felip Ubach, en un solar de más de 660 m² reunido en tres compras en 1860, por más de 250.000 pesetas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dom%C3%ADnica_Juera"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8197339": {
+   "title": {
+    "en": "Amical de Mauthausen",
+    "pt": "Amical de Mauthausen",
+    "es": "Amical de Mauthausen"
+   },
+   "en": {
+    "hook": "Founded clandestinely in 1962 by former deportees, this association defends the memory of about 10,000 Spaniards sent to Nazi camps.",
+    "more": "Legalised in 1978 as Amical de Mauthausen and other camps. Its badge echoes the blue triangle with an S that marked Spanish prisoners as stateless."
+   },
+   "pt": {
+    "hook": "Fundada na clandestinidade em 1962 por antigos deportados, esta associação defende a memória de cerca de 10.000 espanhóis enviados a campos nazistas.",
+    "more": "Legalizada em 1978 como Amical de Mauthausen e outros campos. O emblema ecoa o triângulo azul com S que marcava os prisioneiros espanhóis como apátridas."
+   },
+   "es": {
+    "hook": "Fundada en la clandestinidad en 1962 por antiguos deportados, esta asociación defiende la memoria de unos 10.000 españoles enviados a campos nazis.",
+    "more": "Legalizada en 1978 como Amical de Mauthausen y otros campos. Su emblema recuerda el triángulo azul con S que marcaba a los prisioneros españoles como apátridas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Amical_de_Mauthausen",
+    "https://es.wikipedia.org/wiki/Amical_de_Mauthausen"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "Nazi deportation memory: serious tone, no guessing question, no political side"
+  },
+  "Q112841714": {
+   "title": {
+    "en": "Cases Bach i Morlà",
+    "pt": "Cases Bach i Morlà",
+    "es": "Casas Bach i Morlà"
+   },
+   "en": {
+    "hook": "On Sant Pau and Junta de Comerç this Raval block grew from Morlà's market-garden. What public uses filled the old hort d'en Morlà?",
+    "more": "Public wash-houses and festival tents, notably for El Carme on 16 July. In 1857 Jaume Bach i Morlà bought further plots to build."
+   },
+   "pt": {
+    "hook": "Na Sant Pau e Junta de Comerç este quarteirão do Raval cresceu da horta dos Morlà. Que usos públicos tinha o antigo hort d'en Morlà?",
+    "more": "Lavanderias públicas e tendas de festa, sobretudo no Carme em 16 de julho. Em 1857 Jaume Bach i Morlà comprou mais parcelas para construir."
+   },
+   "es": {
+    "hook": "En Sant Pau y Junta de Comerç esta manzana del Raval creció del huerto de los Morlà. ¿Qué usos públicos tenía el antiguo hort d'en Morlà?",
+    "more": "Lavaderos públicos y carpas de fiesta, sobre todo en el Carme el 16 de julio. En 1857 Jaume Bach i Morlà compró más parcelas para construir."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Bach_i_Morl%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114842563": {
+   "skip": "disappeared: Casa-fàbrica Francesc Aranyó on Sant Rafael 10; building gone"
+  },
+  "Q124623954": {
+   "title": {
+    "en": "Casa Napoleon",
+    "pt": "Casa Napoleon",
+    "es": "Casa Napoleon"
+   },
+   "en": {
+    "hook": "At Rambla 18 photographer Antonio Fernández 'Napoleon' rebuilt his studio-home in 1891–93. What opened here in December 1896?",
+    "more": "Barcelona's first cinematograph, running until 1910. Architect Francesc Rogent designed the Neo-Plateresque façade; today it holds Frontó Colom."
+   },
+   "pt": {
+    "hook": "Na Rambla 18 o fotógrafo Antonio Fernández 'Napoleon' reedificou o estúdio-casa em 1891–93. O que abriu aqui em dezembro de 1896?",
+    "more": "O primeiro cinematógrafo de Barcelona, até 1910. Francesc Rogent projetou a fachada neoplateresca; hoje abriga o Frontó Colom."
+   },
+   "es": {
+    "hook": "En Rambla 18 el fotógrafo Antonio Fernández 'Napoleon' reedificó su estudio-casa en 1891–93. ¿Qué abrió aquí en diciembre de 1896?",
+    "more": "El primer cinematógrafo de Barcelona, hasta 1910. Francesc Rogent proyectó la fachada neoplateresca; hoy aloja el Frontó Colom."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Napoleon"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Frontó Colom sports use: verify current activity"
+  },
+  "Q15623876": {
+   "title": {
+    "en": "Fundació Vila Casas",
+    "pt": "Fundació Vila Casas",
+    "es": "Fundación Vila Casas"
+   },
+   "en": {
+    "hook": "Since 1998 this foundation's HQ has been on the first floor of modernist Casa Felip at Ausiàs Marc 20. Who founded it, and when?",
+    "more": "Pharmaceutical entrepreneur Antoni Vila Casas in 1986, to promote contemporary Catalan art across five exhibition spaces."
+   },
+   "pt": {
+    "hook": "Desde 1998 a sede desta fundação fica no primeiro andar da Casa Felip modernista em Ausiàs Marc 20. Quem a fundou e quando?",
+    "more": "O empresário farmacêutico Antoni Vila Casas em 1986, para promover a arte contemporânea catalã em cinco espaços."
+   },
+   "es": {
+    "hook": "Desde 1998 la sede de esta fundación está en el primer piso de la Casa Felip modernista en Ausiàs Marc 20. ¿Quién la fundó y cuándo?",
+    "more": "El empresario farmacéutico Antoni Vila Casas en 1986, para promover el arte contemporáneo catalán en cinco espacios."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Vila_Casas",
+    "https://en.wikipedia.org/wiki/Fundaci%C3%B3_Vila_Casas"
+   ],
+   "confidence": "high (es/en)"
+  },
+  "Q141727383": {
+   "title": {
+    "en": "Casa Benet Vila",
+    "pt": "Casa Benet Vila",
+    "es": "Casa Benet Vila"
+   },
+   "en": {
+    "hook": "At Ferlandina 20 soap maker Benet Vila built ground floor and four storeys after 1859. What late-19th-century plaque recalls here?",
+    "more": "That the building housed the Sociedad autónoma de mujeres trabajadoras de Barcelona y su Llano. Master builder Narcís Nuet signed the project."
+   },
+   "pt": {
+    "hook": "No Ferlandina 20 o saboeiro Benet Vila ergueu térreo e quatro andares após 1859. Que placa do fim do século XIX lembra aqui?",
+    "more": "Que o edifício sediou a Sociedad autónoma de mujeres trabajadoras de Barcelona y su Llano. O mestre Narcís Nuet assinou o projeto."
+   },
+   "es": {
+    "hook": "En Ferlandina 20 el jabonero Benet Vila alzó planta baja y cuatro pisos tras 1859. ¿Qué placa de finales del XIX recuerda aquí?",
+    "more": "Que el edificio alojó la Sociedad autónoma de mujeres trabajadoras de Barcelona y su Llano. El maestro Narcís Nuet firmó el proyecto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Benet_Vila"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5917209": {
+   "title": {
+    "en": "Institut Balmes",
+    "pt": "Instituto Balmes",
+    "es": "Instituto Balmes"
+   },
+   "en": {
+    "hook": "At Pau Claris 121 this is Barcelona's oldest secondary institute, born as the Provincial Institute. Who gave the 1845–46 inaugural address?",
+    "more": "Manuel Milá y Fontanals, dean of Philosophy, in the church of Betlem on the Rambla. It shared spaces with the University until 1936."
+   },
+   "pt": {
+    "hook": "No Pau Claris 121 este é o instituto de ensino médio mais antigo de Barcelona, nascido como Instituto Provincial. Quem fez o discurso inaugural de 1845–46?",
+    "more": "Manuel Milá y Fontanals, deão de Filosofia, na igreja de Betlem na Rambla. Dividiu espaços com a Universidade até 1936."
+   },
+   "es": {
+    "hook": "En Pau Claris 121 este es el instituto de secundaria más antiguo de Barcelona, nacido como Instituto Provincial. ¿Quién dio el discurso inaugural de 1845–46?",
+    "more": "Manuel Milá y Fontanals, decano de Filosofía, en la iglesia de Belén en la Rambla. Compartió espacios con la Universidad hasta 1936."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Instituto_Balmes"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q23865803": {
+   "title": {
+    "en": "Casa Granell (Gran Via)",
+    "pt": "Casa Granell (Gran Via)",
+    "es": "Casa Granell (Gran Via)"
+   },
+   "en": {
+    "hook": "At Gran Via 582 modernist architect Jeroni Ferran Granell designed this house in 1902 as owner. What closes the right-hand bay?",
+    "more": "A polygonal glass bay window rising through the three lower floors. Stone, ceramic and glass and plant motifs mark the façade."
+   },
+   "pt": {
+    "hook": "Na Gran Via 582 o arquiteto modernista Jeroni Ferran Granell projetou esta casa em 1902 como dono. O que fecha o eixo da direita?",
+    "more": "Uma tribuna poligonal de vidro nos três andares inferiores. Pedra, cerâmica e vidro e motivos vegetais marcam a fachada."
+   },
+   "es": {
+    "hook": "En Gran Via 582 el arquitecto modernista Jeroni Ferran Granell proyectó esta casa en 1902 como propietario. ¿Qué cierra el eje derecho?",
+    "more": "Una tribuna poligonal de vidrio en los tres pisos inferiores. Piedra, cerámica y vidrio y motivos vegetales marcan la fachada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Granell_%28Gran_Via%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q461371": {
+   "title": {
+    "en": "Casa Batlló",
+    "pt": "Casa Batlló",
+    "es": "Casa Batlló"
+   },
+   "en": {
+    "hook": "On the Illa de la Discòrdia textile industrialist Josep Batlló hired Gaudí to remodel this house. In which years did the works run?",
+    "more": "Between 1904 and 1906–07. UNESCO lists it; the colourful broken-tile façade and few straight lines are hallmarks of his naturalist period."
+   },
+   "pt": {
+    "hook": "Na Illa de la Discòrdia o industrial têxtil Josep Batlló contratou Gaudí para reformar esta casa. Em que anos foram as obras?",
+    "more": "Entre 1904 e 1906–07. A UNESCO a lista; a fachada de trencadís colorido e as poucas linhas retas marcam seu período naturalista."
+   },
+   "es": {
+    "hook": "En la Illa de la Discòrdia el industrial textil Josep Batlló encargó a Gaudí reformar esta casa. ¿En qué años fueron las obras?",
+    "more": "Entre 1904 y 1906–07. La UNESCO la lista; la fachada de trencadís colorido y las pocas líneas rectas marcan su periodo naturalista."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "https://es.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "https://pt.wikipedia.org/wiki/Casa_Batll%C3%B3"
+   ],
+   "confidence": "high (ca/es/en/pt)"
+  },
+  "Q129254448": {
+   "title": {
+    "en": "Casa Joan Antoni Tresserra",
+    "pt": "Casa Joan Antoni Tresserra",
+    "es": "Casa Joan Antoni Tresserra"
+   },
+   "en": {
+    "hook": "On Plaça del Duc de Medinaceli 5 Argentine consul Joan Antoni Tresserra ordered a mansion after 1852. Which architect signed it?",
+    "more": "Josep Oriol Mestres. Torredembarra indian Jaume Badia had bought the convent plot in 1848 and granted it to him in emphyteusis."
+   },
+   "pt": {
+    "hook": "Na Plaça del Duc de Medinaceli 5 o cônsul argentino Joan Antoni Tresserra mandou fazer uma mansão após 1852. Qual arquiteto assinou?",
+    "more": "Josep Oriol Mestres. O indiano de Torredembarra Jaume Badia comprara o solar do convento em 1848 e o cedeu em emprazamento."
+   },
+   "es": {
+    "hook": "En Plaça del Duc de Medinaceli 5 el cónsul argentino Joan Antoni Tresserra encargó una mansión tras 1852. ¿Qué arquitecto la firmó?",
+    "more": "Josep Oriol Mestres. El indiano de Torredembarra Jaume Badia había comprado el solar del convento en 1848 y se lo cedió en enfiteusis."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Antoni_Tresserra"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19367822": {
+   "skip": "disappeared: Casa-fàbrica Busqueta-Riera on Robador 24–26; buildings gone"
+  },
+  "Q52696529": {
+   "title": {
+    "en": "Edifici Cedimatexsa",
+    "pt": "Edificio Cedimatexsa",
+    "es": "Edificio Cedimatexsa"
+   },
+   "en": {
+    "hook": "At Rambla de Catalunya 34 this 1896 block, also called Casa Argelich, became a horror film set after REC (2007). About how many shoots has it hosted?",
+    "more": "Almost a hundred. Floors were dwellings until 2004; owner Jaume Argelich Twose then rented it as a standing film location."
+   },
+   "pt": {
+    "hook": "Na Rambla de Catalunya 34 este prédio de 1896, também Casa Argelich, virou set de terror após REC (2007). Cerca de quantas filmagens já hospedou?",
+    "more": "Quase cem. Os andares foram moradias até 2004; o dono Jaume Argelich Twose depois o alugou como plató permanente."
+   },
+   "es": {
+    "hook": "En Rambla de Catalunya 34 este edificio de 1896, también Casa Argelich, se volvió set de terror tras REC (2007). ¿Unas cuántas filmaciones ha alojado?",
+    "more": "Casi un centenar. Los pisos fueron viviendas hasta 2004; el dueño Jaume Argelich Twose luego lo alquiló como plató permanente."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Edificio_Cedimatexsa"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "abandoned film location: verify still used for shoots"
+  },
+  "Q126895995": {
+   "title": {
+    "en": "Casa-fàbrica Julibert",
+    "pt": "Casa-fábrica Julibert",
+    "es": "Casa-fábrica Julibert"
+   },
+   "en": {
+    "hook": "At Guifré 6 copper founder Josep Julibert built this Raval factory-house in 1871. Which architect signed the project?",
+    "more": "Emili Sala i Cortés. The same year engineer Baldomer Sala planned a metal foundry furnace in the inner workshop bay."
+   },
+   "pt": {
+    "hook": "No Guifré 6 o fundidor de cobre Josep Julibert ergueu esta casa-fábrica do Raval em 1871. Qual arquiteto assinou o projeto?",
+    "more": "Emili Sala i Cortés. No mesmo ano o engenheiro Baldomer Sala planejou um forno de fundição na quadra interior."
+   },
+   "es": {
+    "hook": "En Guifré 6 el fundidor de cobre Josep Julibert alzó esta casa-fábrica del Raval en 1871. ¿Qué arquitecto firmó el proyecto?",
+    "more": "Emili Sala i Cortés. Ese mismo año el ingeniero Baldomer Sala proyectó un horno de fundición en la nave interior."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Julibert"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

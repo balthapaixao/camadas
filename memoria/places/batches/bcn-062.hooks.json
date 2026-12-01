@@ -1,0 +1,400 @@
+{
+ "batch": "bcn-062",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q81084279": {
+   "title": {
+    "en": "Casa Bonaventura Barba",
+    "pt": "Casa Bonaventura Barba",
+    "es": "Casa Bonaventura Barba"
+   },
+   "en": {
+    "hook": "At Joaquim Costa 19 butcher Bonaventura Barba hired master builder Pere Puig after taking the plot in emphyteusis. Which year marks the iron grille?",
+    "more": "1857, between lobby and stair landing. Rafael Sabadell had granted him the parcel in 1855; Puig's project followed in 1856."
+   },
+   "pt": {
+    "hook": "No Joaquim Costa 19 o açougueiro Bonaventura Barba contratou o mestre Pere Puig após o emprazamento. Que ano marca a grade de ferro?",
+    "more": "1857, entre o vestíbulo e o patamar. Rafael Sabadell lhe cedeu a parcela em 1855; o projeto de Puig veio em 1856."
+   },
+   "es": {
+    "hook": "En Joaquim Costa 19 el carnicero Bonaventura Barba encargó al maestro Pere Puig tras el enfiteusis. ¿Qué año marca la reja de hierro?",
+    "more": "1857, entre el vestíbulo y el rellano. Rafael Sabadell le otorgó la parcela en 1855; el proyecto de Puig llegó en 1856."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Barba"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112320456": {
+   "title": {
+    "en": "Casa-fàbrica Rogent-Roig",
+    "pt": "Casa-fábrica Rogent-Roig",
+    "es": "Casa-fábrica Rogent-Roig"
+   },
+   "en": {
+    "hook": "At Robador 29–31 tailor Joan Gaudi Mestre built a calico factory on land from the Calced Augustinians. What invention is he linked to?",
+    "more": "Sailors' capes. He sought drying-rack permits in 1783 and by 1797 asked to rebuild part of the houses with ground floor and four storeys."
+   },
+   "pt": {
+    "hook": "No Robador 29–31 o alfaiate Joan Gaudi Mestre fez uma fábrica de indianas em terra dos agostinhos. A que invenção está ligado?",
+    "more": "Capotes de marinheiro. Pediu licença para estendedores em 1783 e em 1797 pediu reedificar parte das casas com térreo e quatro andares."
+   },
+   "es": {
+    "hook": "En Robador 29–31 el sastre Joan Gaudi Mestre hizo una fábrica de indianas en tierra de los agustinos. ¿A qué invento se le liga?",
+    "more": "Capotes de marinero. Pidió permiso para tendederos en 1783 y en 1797 pidió reedificar parte de las casas con planta baja y cuatro pisos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rogent-Roig"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15267038": {
+   "title": {
+    "en": "Plaça del Duc de Medinaceli",
+    "pt": "Plaça del Duc de Medinaceli",
+    "es": "Plaza del Duque de Medinaceli"
+   },
+   "en": {
+    "hook": "This Gothic Quarter square sits on the 13th-century Franciscan convent torn down in 1837. Who laid it out between 1844 and 1849?",
+    "more": "Architect Francesc Daniel Molina, who also designed the central monument finished in 1851 after the duke ceded land for a public square."
+   },
+   "pt": {
+    "hook": "Esta praça do Bairro Gótico ocupa o convento franciscano do século XIII demolido em 1837. Quem a urbanizou entre 1844 e 1849?",
+    "more": "O arquiteto Francesc Daniel Molina, que também projetou o monumento central concluído em 1851 após o duque ceder terreno público."
+   },
+   "es": {
+    "hook": "Esta plaza del Barrio Gótico ocupa el convento franciscano del siglo XIII derribado en 1837. ¿Quién la urbanizó entre 1844 y 1849?",
+    "more": "El arquitecto Francesc Daniel Molina, que también proyectó el monumento central concluido en 1851 tras ceder el duque terreno público."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Duc_de_Medinaceli",
+    "https://es.wikipedia.org/wiki/Plaza_del_Duque_de_Medinaceli",
+    "https://en.wikipedia.org/wiki/Pla%C3%A7a_del_Duc_de_Medinaceli"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q15728944": {
+   "title": {
+    "en": "A Francesc Layret",
+    "pt": "A Francesc Layret",
+    "es": "A Francesc Layret"
+   },
+   "en": {
+    "hook": "On Plaça de Goya this monument honours labour lawyer Francesc Layret, killed on 30 November 1920. Frederic Marès sculpted it; it opened on 20 April 1936.",
+    "more": "Franco authorities dismantled it in 1939 and stored it on Carrer de Wellington; democracy later restored the work to the square."
+   },
+   "pt": {
+    "hook": "Na Plaça de Goya este monumento homenageia o advogado laboralista Francesc Layret, morto em 30 de novembro de 1920. Frederic Marès o esculpiu; inaugurado em 20 de abril de 1936.",
+    "more": "As autoridades franquistas o desmontaram em 1939 e o guardaram na Carrer de Wellington; a democracia depois devolveu a obra à praça."
+   },
+   "es": {
+    "hook": "En Plaça de Goya este monumento honra al abogado laboralista Francesc Layret, asesinado el 30 de noviembre de 1920. Frederic Marès lo esculpió; se inauguró el 20 de abril de 1936.",
+    "more": "Las autoridades franquistas lo desmontaron en 1939 y lo guardaron en Carrer de Wellington; la democracia luego devolvió la obra a la plaza."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Francesc_Layret",
+    "https://es.wikipedia.org/wiki/A_Francesc_Layret"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "political assassination and Franco-era removal: serious tone, no guessing question, no political side"
+  },
+  "Q81100403": {
+   "title": {
+    "en": "Casa Antonio López",
+    "pt": "Casa Antonio López",
+    "es": "Casa Antonio López"
+   },
+   "en": {
+    "hook": "On Plaça del Duc de Medinaceli shipowner Antonio López bought this plot in 1859 and hired Josep Oriol Mestres. When were works finished?",
+    "more": "Summer 1862, for 267,370 pesetas. The house later passed to his daughter Isabel, wife of Eusebi Güell, and housed Compañía Transatlántica."
+   },
+   "pt": {
+    "hook": "Na Plaça del Duc de Medinaceli o armador Antonio López comprou o solar em 1859 e contratou Josep Oriol Mestres. Quando terminaram as obras?",
+    "more": "No verão de 1862, por 267.370 pesetas. A casa passou à filha Isabel, esposa de Eusebi Güell, e sediou a Compañía Transatlántica."
+   },
+   "es": {
+    "hook": "En Plaça del Duc de Medinaceli el naviero Antonio López compró el solar en 1859 y encargó a Josep Oriol Mestres. ¿Cuándo acabaron las obras?",
+    "more": "En el verano de 1862, por 267.370 pesetas. La casa pasó a su hija Isabel, esposa de Eusebi Güell, y alojó la Compañía Transatlántica."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antonio_L%C3%B3pez"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "now a four-star Gargallo hotel: verify current use"
+  },
+  "Q109806993": {
+   "title": {
+    "en": "El Castell",
+    "pt": "El Castell",
+    "es": "El Castell"
+   },
+   "en": {
+    "hook": "In Ciutadella Park this proto-modernista 'castle' by Antoni Maria Gallissà framed Wellington Street for the 1888 Expo. What uses it now?",
+    "more": "Part of the Zoo's educational venue for talks. From 1892 it entered the zoological grounds; only part of the cage structure survives."
+   },
+   "pt": {
+    "hook": "No Parc de la Ciutadella este 'castelo' protomodernista de Antoni Maria Gallissà fechava a Wellington para a Expo de 1888. Que uso tem agora?",
+    "more": "Espaço educativo do Zoo para palestras. Desde 1892 entrou no recinto zoológico; só parte da estrutura da jaula sobrevive."
+   },
+   "es": {
+    "hook": "En el Parc de la Ciutadella este 'castillo' protomodernista de Antoni Maria Gallissà cerraba Wellington para la Expo de 1888. ¿Qué uso tiene ahora?",
+    "more": "Espacio educativo del Zoo para charlas. Desde 1892 entró en el recinto zoológico; solo sobrevive parte de la estructura de la jaula."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/El_Castell_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3042289": {
+   "title": {
+    "en": "Illa de la Discòrdia",
+    "pt": "Illa de la Discòrdia",
+    "es": "Manzana de la Discordia"
+   },
+   "en": {
+    "hook": "On Passeig de Gràcia this block packs rival modernista façades. Which three star houses gave the 'discord' its name?",
+    "more": "Casa Lleó Morera by Domènech i Montaner, Casa Amatller by Puig i Cadafalch and Casa Batlló by Gaudí, with Sagnier and Coquillat nearby."
+   },
+   "pt": {
+    "hook": "No Passeig de Gràcia este quarteirão junta fachadas modernistas rivais. Quais três casas deram nome à 'discórdia'?",
+    "more": "Casa Lleó Morera de Domènech i Montaner, Casa Amatller de Puig i Cadafalch e Casa Batlló de Gaudí, com Sagnier e Coquillat por perto."
+   },
+   "es": {
+    "hook": "En el Passeig de Gràcia esta manzana junta fachadas modernistas rivales. ¿Qué tres casas dieron nombre a la 'discordia'?",
+    "more": "Casa Lleó Morera de Domènech i Montaner, Casa Amatller de Puig i Cadafalch y Casa Batlló de Gaudí, con Sagnier y Coquillat cerca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Illa_de_la_Disc%C3%B2rdia_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Illa_de_la_Disc%C3%B2rdia"
+   ],
+   "confidence": "high (ca/en)"
+  },
+  "Q64587220": {
+   "title": {
+    "en": "Casa Delfina Bonet",
+    "pt": "Casa Delfina Bonet",
+    "es": "Casa Delfina Bonet"
+   },
+   "en": {
+    "hook": "On the Illa de la Discòrdia at Passeig de Gràcia 39 Delfina Bonet remodelled this house in Neo-Baroque style. Which architect, and when?",
+    "more": "Marcel·lià Coquillat in 1915–16. The older building was by Jaume Brossa for Santiago Torruella; today it hosts the Perfume Museum."
+   },
+   "pt": {
+    "hook": "Na Illa de la Discòrdia no Passeig de Gràcia 39 Delfina Bonet reformou esta casa em estilo neobarroco. Qual arquiteto e quando?",
+    "more": "Marcel·lià Coquillat em 1915–16. O edifício antigo era de Jaume Brossa para Santiago Torruella; hoje abriga o Museu do Perfume."
+   },
+   "es": {
+    "hook": "En la Illa de la Discòrdia en Passeig de Gràcia 39 Delfina Bonet reformó esta casa en estilo neobarroco. ¿Qué arquitecto y cuándo?",
+    "more": "Marcel·lià Coquillat en 1915–16. El edificio antiguo era de Jaume Brossa para Santiago Torruella; hoy aloja el Museo del Perfume."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Delfina_Bonet",
+    "https://en.wikipedia.org/wiki/Casa_Bonet_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/en)",
+   "validity": "Perfume Museum occupancy: verify before citing current use"
+  },
+  "Q131928045": {
+   "skip": "disappeared: Casa-fàbrica Portell-Marimon on Hospital 95; building gone"
+  },
+  "Q37513056": {
+   "skip": "disappeared: IMAX Port Vell (1995–2014) at Maremagnum; cinema closed"
+  },
+  "Q47170323": {
+   "title": {
+    "en": "Palau del Marquès d'Alfarràs",
+    "pt": "Palácio do Marquês d'Alfarràs",
+    "es": "Palacio del Marqués de Alfarràs"
+   },
+   "en": {
+    "hook": "On Josep Anselm Clavé and Nou de Sant Francesc the second Marquès d'Alfarràs bought houses from 1765 to assemble this palace. Is it listed?",
+    "more": "Yes, as a local cultural heritage asset. He gathered several adjoining plots once linked to earlier owners on Dormitori de Sant Francesc."
+   },
+   "pt": {
+    "hook": "Na Josep Anselm Clavé e Nou de Sant Francesc o segundo marquês d'Alfarràs comprou casas desde 1765 para montar este palácio. Está catalogado?",
+    "more": "Sim, como bem cultural de interesse local. Ele reuniu parcelas vizinhas ligadas a donos anteriores no Dormitori de Sant Francesc."
+   },
+   "es": {
+    "hook": "En Josep Anselm Clavé y Nou de Sant Francesc el segundo marqués de Alfarràs compró casas desde 1765 para reunir este palacio. ¿Está catalogado?",
+    "more": "Sí, como bien cultural de interés local. Reunió parcelas contiguas ligadas a dueños anteriores en Dormitori de Sant Francesc."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_d%27Alfarr%C3%A0s_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source; article truncated)"
+  },
+  "Q37490509": {
+   "skip": "disappeared/closed: Cine Maremagnum eight-screen complex at Moll d'Espanya; no longer a living cinema story"
+  },
+  "Q114865200": {
+   "title": {
+    "en": "Casa Rabassa i Villavecchia",
+    "pt": "Casa Rabassa i Villavecchia",
+    "es": "Casa Rabassa i Villavecchia"
+   },
+   "en": {
+    "hook": "At Nou de la Rambla 22 Antoni de Ferrater, mayor under Napoleonic occupation in 1811–12, once lived in this house.",
+    "more": "In 1840 Indians Josep Milà de la Roca and Jeroni Rabassa, enriched by the Puerto Rico slave trade, took it under emphyteusis."
+   },
+   "pt": {
+    "hook": "Na Nou de la Rambla 22 viveu Antoni de Ferrater, prefeito na ocupação napoleônica em 1811–12, nesta casa.",
+    "more": "Em 1840 os indianos Josep Milà de la Roca e Jeroni Rabassa, enriquecidos no tráfico de escravos em Porto Rico, a tomaram sob emprazamento."
+   },
+   "es": {
+    "hook": "En Nou de la Rambla 22 vivió Antoni de Ferrater, alcalde bajo ocupación napoleónica en 1811–12, en esta casa.",
+    "more": "En 1840 los indianos Josep Milà de la Roca y Jeroni Rabassa, enriquecidos con el tráfico de esclavos en Puerto Rico, la tomaron en enfiteusis."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rabassa_i_Villavecchia"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "slavery-linked fortune: factual tone, no guessing question, no sensational framing"
+  },
+  "Q81100400": {
+   "title": {
+    "en": "Casa Pere Villoch",
+    "pt": "Casa Pere Villoch",
+    "es": "Casa Pere Villoch"
+   },
+   "en": {
+    "hook": "On Plaça del Duc de Medinaceli 7 Lloret indian Pere Villoch bought convent land in 1848. Which master builder designed his house?",
+    "more": "Francesc Ubach, for a fixed 21,000 Barcelona pounds excluding stucco and terracotta—a contract that later sparked a lawsuit with the heirs."
+   },
+   "pt": {
+    "hook": "Na Plaça del Duc de Medinaceli 7 o indiano de Lloret Pere Villoch comprou terra do convento em 1848. Qual mestre projetou a casa?",
+    "more": "Francesc Ubach, por 21.000 libras barcelonesas sem estuque nem terracota—contrato que depois gerou litígio com os herdeiros."
+   },
+   "es": {
+    "hook": "En Plaça del Duc de Medinaceli 7 el indiano de Lloret Pere Villoch compró tierra del convento en 1848. ¿Qué maestro proyectó la casa?",
+    "more": "Francesc Ubach, por 21.000 libras barcelonesas sin estuco ni terracota—contrato que luego litigaron los herederos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Villoch"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113142175": {
+   "title": {
+    "en": "Casa-fàbrica Lebret",
+    "pt": "Casa-fábrica Lebret",
+    "es": "Casa-fábrica Lebret"
+   },
+   "en": {
+    "hook": "On Nou de la Rambla and Lancaster cotton spinner Simó Lebret built after 1803. How many Spinning Jennies did he run within a year of starting in 1791?",
+    "more": "Thirty, plus a new carding machine he developed. Only the Lancaster 6 building of the complex still stands."
+   },
+   "pt": {
+    "hook": "Na Nou de la Rambla e Lancaster o fiador Simó Lebret construiu após 1803. Quantas Spinning Jennies tinha um ano após começar em 1791?",
+    "more": "Trinta, além de uma carda nova que desenvolveu. Só o edifício de Lancaster 6 do conjunto ainda existe."
+   },
+   "es": {
+    "hook": "En Nou de la Rambla y Lancaster el hilador Simó Lebret construyó tras 1803. ¿Cuántas Spinning Jennies tenía un año después de empezar en 1791?",
+    "more": "Treinta, además de una carda nueva que desarrolló. Solo queda en pie el edificio de Lancaster 6 del conjunto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Lebret"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q23855569": {
+   "title": {
+    "en": "Casa Dolors Calm",
+    "pt": "Casa Dolors Calm",
+    "es": "Casa Dolors Calm"
+   },
+   "en": {
+    "hook": "At Rambla de Catalunya 54 Josep Vilaseca remodelled this 1879 house for Dolors Calm. What did he add in 1902–03?",
+    "more": "The main-façade bay window. Mid-20th-century attic floors cut the sculpted cornice; until 2014 it housed Galeria Joan Prats."
+   },
+   "pt": {
+    "hook": "Na Rambla de Catalunya 54 Josep Vilaseca reformou esta casa de 1879 para Dolors Calm. O que acrescentou em 1902–03?",
+    "more": "A tribuna da fachada principal. Áticos de meados do século XX cortaram a cornija esculpida; até 2014 abrigou a Galeria Joan Prats."
+   },
+   "es": {
+    "hook": "En Rambla de Catalunya 54 Josep Vilaseca reformó esta casa de 1879 para Dolors Calm. ¿Qué añadió en 1902–03?",
+    "more": "La tribuna de la fachada principal. Áticos de mediados del siglo XX mutilaron la cornisa esculpida; hasta 2014 alojó la Galeria Joan Prats."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dolors_Calm"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81084275": {
+   "title": {
+    "en": "Casa Tomàs Paxeras",
+    "pt": "Casa Tomàs Paxeras",
+    "es": "Casa Tomàs Paxeras"
+   },
+   "en": {
+    "hook": "At Hospital 74 on the Roig corner reseller Tomàs Paxeras sought rebuild permits in 1777 and 1795. What façade detail stands out?",
+    "more": "White sgraffiti on a reddish ground, partly covered until 2019. Didac Paxeras finished the fourth floor on Roig in 1830 with Joaquim Tintorer."
+   },
+   "pt": {
+    "hook": "No Hospital 74 na esquina com Roig o revendedor Tomàs Paxeras pediu reedificar em 1777 e 1795. Que detalhe da fachada destaca?",
+    "more": "Esgrafitos brancos sobre fundo avermelhado, parcialmente tapados até 2019. Dídac Paxeras concluiu o quarto andar em Roig em 1830 com Joaquim Tintorer."
+   },
+   "es": {
+    "hook": "En Hospital 74 en la esquina con Roig el revendedor Tomàs Paxeras pidió reedificar en 1777 y 1795. ¿Qué detalle de fachada destaca?",
+    "more": "Esgrafiados blancos sobre fondo rojizo, parcialmente tapados hasta 2019. Dídac Paxeras acabó el cuarto piso en Roig en 1830 con Joaquim Tintorer."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Tom%C3%A0s_Paxeras"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8842368": {
+   "title": {
+    "en": "Wellington | UPF stop",
+    "pt": "Estação Wellington | UPF",
+    "es": "Estación Wellington | UPF"
+   },
+   "en": {
+    "hook": "This Trambesòs stop on Carrer de Wellington serves the UPF Ciutadella campus by the Dipòsit de les Aigües. When did it open?",
+    "more": "14 July 2004 with the T4 extension to Ciutadella | Vila Olímpica. In 2022 UPF was added to the name; T5 and T6 call here since October 2024."
+   },
+   "pt": {
+    "hook": "Esta parada do Trambesòs na Carrer de Wellington serve o campus Ciutadella da UPF junto ao Dipòsit de les Aigües. Quando abriu?",
+    "more": "14 de julho de 2004 com o prolongamento da T4 até Ciutadella | Vila Olímpica. Em 2022 acrescentaram UPF; T5 e T6 param aqui desde outubro de 2024."
+   },
+   "es": {
+    "hook": "Esta parada del Trambesòs en Carrer de Wellington sirve al campus Ciutadella de la UPF junto al Dipòsit de les Aigües. ¿Cuándo abrió?",
+    "more": "14 de julio de 2004 con la prolongación de la T4 hasta Ciutadella | Vila Olímpica. En 2022 se añadió UPF; T5 y T6 paran aquí desde octubre de 2024."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Wellington_-_UPF"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "tram lines: confirm T5/T6 routing still matches October 2024 change"
+  },
+  "Q631075": {
+   "title": {
+    "en": "Arc de Triomf",
+    "pt": "Arc de Triomf",
+    "es": "Arco de Triunfo"
+   },
+   "en": {
+    "hook": "Josep Vilaseca built this brick arch as the main gate to the 1888 Universal Exposition. What civil idea set it apart from military arches?",
+    "more": "It celebrates artistic, scientific and economic progress rather than a battle victory. Sculptors including Llimona and Reynés worked the decoration."
+   },
+   "pt": {
+    "hook": "Josep Vilaseca ergueu este arco de tijolo como porta principal da Exposição Universal de 1888. Que ideia civil o distingue dos arcos militares?",
+    "more": "Celebra o progresso artístico, científico e econômico, não uma vitória de batalha. Escultores como Llimona e Reynés trabalharam a decoração."
+   },
+   "es": {
+    "hook": "Josep Vilaseca alzó este arco de ladrillo como puerta principal de la Exposición Universal de 1888. ¿Qué idea civil lo distingue de arcos militares?",
+    "more": "Celebra el progreso artístico, científico y económico, no una victoria de batalla. Escultores como Llimona y Reynés trabajaron la decoración."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Arc_de_Triomf_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Arco_de_Triunfo_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Arc_de_Triomf"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q143912": {
+   "skip": "generic encyclopaedia article on triumphal arches worldwide, not a Barcelona place"
+  }
+ }
+}
