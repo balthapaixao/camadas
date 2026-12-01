@@ -1,0 +1,128 @@
+{
+  "batch": "bcn-044",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q80586139": {
+      "skip": "event: Fotogramas de Plata 1961 ceremony, not a walkable place"
+    },
+    "Q47166151": {
+      "title": {
+        "en": "Casa Pompeu Sans",
+        "pt": "Casa Pompeu Sans",
+        "es": "Casa Pompeu Sans"
+      },
+      "en": {
+        "hook": "On Plaça de les Olles this house shows a moderate neo-Gothic line by Enric Sagnier. Who commissioned it?",
+        "more": "Industrialist Pompeu Sans. A corner tribune with pinnacles, floral carving and five zoomorphic gargoyles ties the two façades together."
+      },
+      "pt": {
+        "hook": "Na Plaça de les Olles esta casa mostra uma linha neogótica moderada de Enric Sagnier. Quem a encomendou?",
+        "more": "O industrial Pompeu Sans. Uma tribuna de canto com pináculos, relevo floral e cinco gárgulas zoomorfas une as duas fachadas."
+      },
+      "es": {
+        "hook": "En Plaça de les Olles esta casa muestra una línea neogótica moderada de Enric Sagnier. ¿Quién la encargó?",
+        "more": "El industrial Pompeu Sans. Una tribuna de esquina con pináculos, talla floral y cinco gárgolas zoomorfas une las dos fachadas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Pompeu_Sans"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q18015074": {
+      "skip": "event: 1865 Workers' Congress, not a walkable place"
+    },
+    "Q8351234": {
+      "skip": "event: 1377–1378 Catalan Cortes session, not a walkable place"
+    },
+    "Q80115513": {
+      "skip": "event: Fotogramas de Plata 1971 ceremony, not a walkable place"
+    },
+    "Q47166643": {
+      "title": {
+        "en": "Housing on Correu Vell 12–14",
+        "pt": "Habitação no Correu Vell 12–14",
+        "es": "Vivienda en Correu Vell 12–14"
+      },
+      "en": {
+        "hook": "Correu Vell 12–14 joins two unequal bodies: one nods to Gothic, the other is popular fabric. What survives of a blocked window?",
+        "more": "At third-floor height, near the join, a third of a geminate window was later walled and reclad in ashlar, likely altered in the 17th century."
+      },
+      "pt": {
+        "hook": "Correu Vell 12–14 une dois corpos desiguais: um remete ao gótico, o outro é fábrica popular. O que sobra de uma janela tapada?",
+        "more": "Na altura do terceiro piso, junto à junção, um terço de um vão geminado foi depois tapiado e revestido de silharia, provavelmente no século XVII."
+      },
+      "es": {
+        "hook": "Correu Vell 12–14 une dos cuerpos desiguales: uno remite al gótico, el otro es fábrica popular. ¿Qué queda de una ventana tapiada?",
+        "more": "A la altura del tercer piso, junto a la unión, un tercio de un vano geminado se tapió después y se recubrió con sillería, probablemente en el siglo XVII."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Correu_Vell%2C_12-14_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q69152161": {
+      "skip": "event: Fotogramas de Plata 1978 ceremony, not a walkable place"
+    },
+    "Q47166670": {
+      "title": {
+        "en": "Housing on Consolat de Mar 35",
+        "pt": "Habitação no Consolat de Mar 35",
+        "es": "Vivienda en Consolat de Mar 35"
+      },
+      "en": {
+        "hook": "Part of the Voltes dels Pintors, this house rests on a stone-and-timber porch. How old is that porch look?",
+        "more": "Its wood lintels recall 15th-century builds, but the rest of the building does not seem earlier than the 18th century."
+      },
+      "pt": {
+        "hook": "Parte das Voltes dels Pintors, esta casa se apoia num pórtico de pedra e madeira. Quão antiga é essa aparência de pórtico?",
+        "more": "As vergas de madeira lembram construções do século XV, mas o restante do edifício não parece anterior ao século XVIII."
+      },
+      "es": {
+        "hook": "Parte de las Voltes dels Pintors, esta casa se apoya en un porche de piedra y madera. ¿De cuándo es ese aspecto de porche?",
+        "more": "Sus dinteles de madera recuerdan fábricas del siglo XV, pero el resto del edificio no parece anterior al siglo XVIII."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Consolat_de_Mar%2C_35_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q80677234": {
+      "skip": "event: Fotogramas de Plata 1955 ceremony, not a walkable place"
+    },
+    "Q97196090": {
+      "skip": "event: 935 Battle of Barcelona (naval raid), not a walkable place; source also thin"
+    },
+    "Q88385887": {
+      "skip": "event: 23rd Sant Jordi Cinema Awards (1979), not a walkable place"
+    },
+    "Q80681822": {
+      "skip": "event: Fotogramas de Plata 1954 ceremony, not a walkable place"
+    },
+    "Q8351241": {
+      "skip": "event: 1436–1437 Catalan Cortes session, not a walkable place"
+    },
+    "Q89195336": {
+      "skip": "event: 7th Sant Jordi Cinema Awards (1963), not a walkable place"
+    },
+    "Q1277253": {
+      "skip": "event: 1529 Catalan Cortes under Charles I, not a walkable place"
+    },
+    "Q88478166": {
+      "skip": "event: 24th Sant Jordi Cinema Awards (1980), not a walkable place"
+    },
+    "Q80675504": {
+      "skip": "event: Fotogramas de Plata 1956 ceremony, not a walkable place"
+    },
+    "Q80117167": {
+      "skip": "event: Fotogramas de Plata 1970 ceremony, not a walkable place"
+    },
+    "Q55830580": {
+      "skip": "event: World Social Forum of Transformative Economies, not a walkable place"
+    },
+    "Q90154008": {
+      "skip": "event: 1st Barcelona Cinema Awards (2002), not a walkable place"
+    }
+  }
+}
