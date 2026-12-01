@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-01 18:00 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-01-1800_balthazar_claude_handoff-kit.md`
+Last updated: 2026-12-01 18:07 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-01-1807_balthazar_claude_enable-pr-check.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -14,12 +14,12 @@ Field prototype + 2-week field test (2026-12-02 → 2026-12-13, decision on 2026
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/handoff-kit` | balthazar | AGENTS.md, handoff protocol, skills, `scripts/handoff.py`, docs in English | PR open, needs review |
+| `balthazar/enable-pr-check` | balthazar | Activate `.github/workflows/handoff-check.yml` | local only — push and open PR |
 
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Review and merge the handoff-kit PR; add the partner as GitHub collaborator; enable the PR check (`git mv scripts/ci/handoff-check.yml .github/workflows/`, push from your Mac) | balthazar | now |
+| 1 | Push `balthazar/enable-pr-check`, open PR, check the `handoff-check` job is green, merge; add the partner as GitHub collaborator if not done; optionally protect `main` (Settings → Branches) so nobody pushes to it directly | balthazar | now |
 | 2 | Partner: first session = run `python3 scripts/handoff.py start`, read this file, write a short checkpoint introducing their tools | partner | after 1 |
 | 3 | Recruit 5 + 5 field-test participants (Barcelona, Lisbon) | balthazar | from 2026-12-02 |
 | 4 | Barcelona calibration walk (anchors, radius, voice) and freeze `git tag teste-bcn` | balthazar | 2026-12-05 |
