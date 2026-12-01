@@ -28,6 +28,7 @@ osm/{lis,bcn}.json         static OSM cache for the test areas (generated)
 memoria/{bcn,lis}.md       city curiosity memory (Portuguese content)
 scripts/osm_cache.py       regenerates osm/*.json (run locally; Overpass is flaky)
 scripts/handoff.py         session start/checkpoint/check/sync-skills (stdlib only)
+scripts/ci/handoff-check.yml  read-only PR check; a human moves it to .github/workflows/ to enable it
 analise/analisa.py         analyses exported CSVs against the test criteria
 ```
 
