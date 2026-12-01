@@ -1,0 +1,294 @@
+{
+ "batch": "bcn-038",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q47166638": {
+   "title": {
+    "en": "Casa Evarist Arnús",
+    "pt": "Casa Evarist Arnús",
+    "es": "Casa Evarist Arnús"
+   },
+   "en": {
+    "hook": "At Avinyó 42 the lintel still shows the initials E.A. and the year 1859. Who commissioned the house?",
+    "more": "Stockbroker Evarist Arnús i Ferrer, who paid 30,000 duros in 1858. Josep Oriol Mestres designed it with master builder Josep Nolla; a Tuscan-column hall leads to an arcaded courtyard."
+   },
+   "pt": {
+    "hook": "No Avinyó 42 a verga ainda mostra as iniciais E.A. e o ano 1859. Quem encomendou a casa?",
+    "more": "O corretor Evarist Arnús i Ferrer, que pagou 30.000 duros em 1858. Josep Oriol Mestres projetou com o mestre Josep Nolla; um vestíbulo de colunas toscanas leva a um pátio com arcadas."
+   },
+   "es": {
+    "hook": "En Avinyó 42 el dintel aún muestra las iniciales E.A. y el año 1859. ¿Quién encargó la casa?",
+    "more": "El corredor Evarist Arnús i Ferrer, que pagó 30.000 duros en 1858. Josep Oriol Mestres la diseñó con el maestro Josep Nolla; un vestíbulo de columnas toscanas lleva a un patio con arcos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Evarist_Arn%C3%BAs"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81332064": {
+   "skip": "thin source: Inquisition secretaries' family succession, little street-facing story"
+  },
+  "Q16620211": {
+   "title": {
+    "en": "Plaça de George Orwell",
+    "pt": "Plaça de George Orwell",
+    "es": "Plaza de George Orwell"
+   },
+   "en": {
+    "hook": "This hard granite square opened in 1990 after a block was cleared. What did locals call it before 1996?",
+    "more": "Plaça del Tripi, for Leandre Cristòfol's surreal monument and the nightlife. In 2001 it became Barcelona's first public space with round-the-clock municipal CCTV."
+   },
+   "pt": {
+    "hook": "Esta praça dura de granito abriu em 1990 após derrubar um quarteirão. Como o povo a chamava antes de 1996?",
+    "more": "Plaça del Tripi, pelo monumento surreal de Leandre Cristòfol e a noite do bairro. Em 2001 foi o primeiro espaço público de Barcelona com câmeras municipais 24 horas."
+   },
+   "es": {
+    "hook": "Esta plaza dura de granito abrió en 1990 tras derribar una manzana. ¿Cómo la llamaba la gente antes de 1996?",
+    "more": "Plaza del Tripi, por el monumento surreal de Leandre Cristòfol y la noche del barrio. En 2001 fue el primer espacio público de Barcelona con cámaras municipales las 24 horas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_George_Orwell",
+    "https://es.wikipedia.org/wiki/Plaza_de_George_Orwell"
+   ],
+   "confidence": "high (ca/es agree on 1989–90 opening, popular name and 2001 cameras)"
+  },
+  "Q24341266": {
+   "title": {
+    "en": "Cafè de l'Òpera",
+    "pt": "Cafè de l'Òpera",
+    "es": "Café de la Ópera"
+   },
+   "en": {
+    "hook": "Opposite the Liceu, a Noucentista café fills the ground floor toward Carrer Aroles. Who designed the building?",
+    "more": "Master builder Ramon Ribera i Rodríguez, in 1882–83. Wood frames, marble socles and cast-iron columns inside mark the listed café facing the Rambla."
+   },
+   "pt": {
+    "hook": "Em frente ao Liceu, um café noucentista ocupa o térreo até o Carrer Aroles. Quem projetou o prédio?",
+    "more": "O mestre de obras Ramon Ribera i Rodríguez, em 1882–83. Estruturas de madeira, socos de mármore e colunas de ferro fundido marcam o café catalogado na Rambla."
+   },
+   "es": {
+    "hook": "Frente al Liceu, un café noucentista ocupa la planta baja hacia la calle Aroles. ¿Quién diseñó el edificio?",
+    "more": "El maestro de obras Ramon Ribera i Rodríguez, en 1882–83. Estructuras de madera, zócalos de mármol y columnas de hierro fundido marcan el café catalogado en la Rambla."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Caf%C3%A8_de_l%27%C3%92pera"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café: confirm Cafè de l'Òpera is still open opposite the Liceu before use"
+  },
+  "Q81332080": {
+   "skip": "thin source: 17th-century emphyteusis chain for Fontserè house-factory"
+  },
+  "Q11927198": {
+   "skip": "disappeared: Jardí Espanyol / Teatro Español summer theatre on Passeig de Gràcia, closed 1900"
+  },
+  "Q113301499": {
+   "skip": "mostly disappeared: Pellaires guild house on Portal Nou demolished c.1990; only Comerç 26 survives"
+  },
+  "Q24345199": {
+   "title": {
+    "en": "Farmàcia Vilardell",
+    "pt": "Farmàcia Vilardell",
+    "es": "Farmacia Vilardell"
+   },
+   "en": {
+    "hook": "This Pau Claris–Gran Via corner was a pharmacy from 1896. Where did its Modernista furniture go in 2004?",
+    "more": "Donated to Concordia Farmacèutica and moved to the University of Barcelona Science Park for a future Catalan Pharmacy Museum. The shop became a bank branch after Clara Vilardell retired."
+   },
+   "pt": {
+    "hook": "Esta esquina Pau Claris–Gran Via foi farmácia desde 1896. Para onde foi o mobiliário modernista em 2004?",
+    "more": "Doado à Concordia Farmacèutica e levado ao Parque Científico da Universidade de Barcelona para um futuro Museu da Farmácia Catalã. Após a aposentadoria de Clara Vilardell, virou agência bancária."
+   },
+   "es": {
+    "hook": "Esta esquina Pau Claris–Gran Via fue farmacia desde 1896. ¿Adónde fue el mobiliario modernista en 2004?",
+    "more": "Donado a Concordia Farmacèutica y trasladado al Parque Científico de la Universidad de Barcelona para un futuro Museo de la Farmacia Catalana. Tras jubilarse Clara Vilardell, pasó a ser banco."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Vilardell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "former pharmacy: confirm current ground-floor use before naming a bank"
+  },
+  "Q118346993": {
+   "skip": "thin source: ownership and demolished bridge over Carabassa"
+  },
+  "Q117866410": {
+   "title": {
+    "en": "Casa del Comte del Fonollar",
+    "pt": "Casa del Comte del Fonollar",
+    "es": "Casa del Conde del Fonollar"
+   },
+   "en": {
+    "hook": "At Avinyó and Gignàs, a count rebuilt the house after Carrer de Milans opened. How much did the 1861 works cost?",
+    "more": "20,500 duros, to Felip Ubach's project. In 1867 the count sold it to five-year-old Salvador Samà for 59,000 duros, mostly to clear debts."
+   },
+   "pt": {
+    "hook": "Na Avinyó com Gignàs, um conde reedificou a casa após abrir o Carrer de Milans. Quanto custaram as obras de 1861?",
+    "more": "20.500 duros, com projeto de Felip Ubach. Em 1867 o conde vendeu a Salvador Samà, de cinco anos, por 59.000 duros, em grande parte para pagar dívidas."
+   },
+   "es": {
+    "hook": "En Avinyó con Gignàs, un conde reedificó la casa tras abrir la calle de Milans. ¿Cuánto costaron las obras de 1861?",
+    "more": "20.500 duros, con proyecto de Felip Ubach. En 1867 el conde la vendió al niño Salvador Samà, de cinco años, por 59.000 duros, en gran parte para saldar deudas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Comte_del_Fonollar_%28Gign%C3%A0s%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q22043173": {
+   "title": {
+    "en": "Casa Joan Gabriel",
+    "pt": "Casa Joan Gabriel",
+    "es": "Casa Joan Gabriel"
+   },
+   "en": {
+    "hook": "Avinyó 44 now houses Espai Ferrer i Guàrdia. Who rebuilt the Carabassa side in 1772?",
+    "more": "Lawyer Joan Gabriel, after marrying Maria Francesca Parés. A bridge once crossed Carabassa; his son sought leave to rebuild it in 1824 when it was in poor repair."
+   },
+   "pt": {
+    "hook": "O Avinyó 44 hoje abriga o Espai Ferrer i Guàrdia. Quem reconstruiu o lado Carabassa em 1772?",
+    "more": "O advogado Joan Gabriel, após casar com Maria Francesca Parés. Um ponte cruzava o Carabassa; o filho pediu licença para reedificá-la em 1824, em mau estado."
+   },
+   "es": {
+    "hook": "Avinyó 44 aloja hoy el Espai Ferrer i Guàrdia. ¿Quién reconstruyó el lado Carabassa en 1772?",
+    "more": "El abogado Joan Gabriel, tras casarse con Maria Francesca Parés. Un puente cruzaba Carabassa; su hijo pidió permiso para reedificarlo en 1824, en mal estado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Gabriel"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "cultural venue: confirm Espai Ferrer i Guàrdia still occupies the building before use"
+  },
+  "Q47171058": {
+   "title": {
+    "en": "Magatzems Serra i Balet",
+    "pt": "Armazéns Serra i Balet",
+    "es": "Almacenes Serra i Balet"
+   },
+   "en": {
+    "hook": "On Ortigosa, four parallel Modernista warehouse naves face the street. Who bought them in 1927?",
+    "more": "Manufactures Serra i Balet. Ignasi Coll of the match company had the sheds built in 1904 to Josep Graner's design; the original plan called for five naves."
+   },
+   "pt": {
+    "hook": "Na Ortigosa, quatro naves modernistas paralelas dão para a rua. Quem as comprou em 1927?",
+    "more": "Manufactures Serra i Balet. Ignasi Coll, da companhia de fósforos, mandou construir os galpões em 1904 com projeto de Josep Graner; o plano original previa cinco naves."
+   },
+   "es": {
+    "hook": "En Ortigosa, cuatro naves modernistas paralelas dan a la calle. ¿Quién las compró en 1927?",
+    "more": "Manufactures Serra i Balet. Ignasi Coll, de la compañía de fósforos, hizo construir las naves en 1904 con proyecto de Josep Graner; el plan original preveía cinco."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Magatzems_Serra_i_Balet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11923332": {
+   "skip": "disappeared: Bonaplata steam factory El Vapor on Tallers; site history, building gone"
+  },
+  "Q5755362": {
+   "title": {
+    "en": "Col·legi de Sant Guillem d'Aquitània",
+    "pt": "Colégio de Sant Guillem d'Aquitània",
+    "es": "Colegio de Sant Guillem d'Aquitània"
+   },
+   "en": {
+    "hook": "At Elisabets 12–14 a former Augustinian college now hosts a research centre. Which centre since 1988?",
+    "more": "CIDOB. Founded by shod Augustinians in 1587, the building passed through Misericòrdia, a girls' school, the Women's Culture Institute, and the Theatre Institute."
+   },
+   "pt": {
+    "hook": "No Elisabets 12–14, um antigo colégio agostiniano hoje abriga um centro de pesquisa. Qual centro desde 1988?",
+    "more": "O CIDOB. Fundado pelos agostinianos calçados em 1587, o prédio passou pela Misericòrdia, uma escola de meninas, o Institut de Cultura de la Dona e o Institut del Teatre."
+   },
+   "es": {
+    "hook": "En Elisabets 12–14, un antiguo colegio agustino aloja hoy un centro de investigación. ¿Qué centro desde 1988?",
+    "more": "CIDOB. Fundado por agustinos calzados en 1587, el edificio pasó por Misericòrdia, una escuela de niñas, el Institut de Cultura de la Dona y el Institut del Teatre."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Col%C2%B7legi_de_Sant_Guillem_d%27Aquit%C3%A0nia"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "institution occupant: confirm CIDOB still occupies Elisabets 12–14 before use"
+  },
+  "Q11939202": {
+   "skip": "institution: Obra del Ballet Popular federation, not a walkable place story"
+  },
+  "Q81100290": {
+   "skip": "thin source: Mallorcan succession and 1804 height dispute, little crisp hook"
+  },
+  "Q81084267": {
+   "title": {
+    "en": "Casa Pau Vilaregut",
+    "pt": "Casa Pau Vilaregut",
+    "es": "Casa Pau Vilaregut"
+   },
+   "en": {
+    "hook": "A plaque on Carme marks the Ateneu Enciclopèdic Popular, founded in 1903. What years does the plaque cite?",
+    "more": "1903–1983, the 80th anniversary tribute. Only this house survives of the larger Verthamon–Vilaregut house-factory block toward Pintor Fortuny."
+   },
+   "pt": {
+    "hook": "Uma placa no Carme marca o Ateneu Enciclopèdic Popular, fundado em 1903. Que anos a placa cita?",
+    "more": "1903–1983, homenagem ao 80º aniversário. Só esta casa sobrevive do conjunto Verthamon–Vilaregut em direção a Pintor Fortuny."
+   },
+   "es": {
+    "hook": "Una placa en Carme recuerda el Ateneu Enciclopèdic Popular, fundado en 1903. ¿Qué años cita la placa?",
+    "more": "1903–1983, homenaje al 80.º aniversario. Solo sobrevive esta casa del conjunto Verthamon–Vilaregut hacia Pintor Fortuny."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Verthamon-Vilaregut"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903363": {
+   "title": {
+    "en": "Casa Antoni Sala i Brugués",
+    "pt": "Casa Antoni Sala i Brugués",
+    "es": "Casa Antoni Sala i Brugués"
+   },
+   "en": {
+    "hook": "Avinyó 58 rose on the old Fontana d'Or inn plot. Who was the architect of the 1845 rebuild?",
+    "more": "Francesc Daniel Molina. Antoni Sala bought the southern half from Rosa Bergnes de las Casas and later enlarged toward Carabassa in 1860 with Felip Ubach."
+   },
+   "pt": {
+    "hook": "O Avinyó 58 subiu no antigo lote da hospedaria Fontana d'Or. Quem foi o arquiteto da reedificação de 1845?",
+    "more": "Francesc Daniel Molina. Antoni Sala comprou a metade sul de Rosa Bergnes de las Casas e depois ampliou rumo a Carabassa em 1860 com Felip Ubach."
+   },
+   "es": {
+    "hook": "Avinyó 58 se alzó sobre el solar de la fonda Fontana d'Or. ¿Quién fue el arquitecto de la reedificación de 1845?",
+    "more": "Francesc Daniel Molina. Antoni Sala compró la mitad sur a Rosa Bergnes de las Casas y luego amplió hacia Carabassa en 1860 con Felip Ubach."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_Sala_i_Brugu%C3%A9s"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q23817658": {
+   "title": {
+    "en": "Farmàcia Padrell",
+    "pt": "Farmàcia Padrell",
+    "es": "Farmacia Padrell"
+   },
+   "en": {
+    "hook": "At Sant Pere Més Baix 52 a stained-glass tympanum still reads Founded in 1561. Why did the pharmacy move here?",
+    "more": "After 1714 much of La Ribera was cleared for the Ciutadella. In 1894 Miquel Escuder had Joan Espinagosa make a pioneering printed-glass window of medicinal plants."
+   },
+   "pt": {
+    "hook": "No Sant Pere Més Baix 52 um tímpano de vitral ainda diz Fundada em 1561. Por que a farmácia veio para cá?",
+    "more": "Após 1714 grande parte da Ribera foi derrubada para a Ciutadella. Em 1894 Miquel Escuder mandou Joan Espinagosa fazer um vitral pioneiro de vidro impresso com plantas medicinais."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Baix 52 un tímpano de vidriera aún dice Fundada en 1561. ¿Por qué se trasladó aquí la farmacia?",
+    "more": "Tras 1714 gran parte de la Ribera se derribó para la Ciudadela. En 1894 Miquel Escuder encargó a Joan Espinagosa una vidriera pionera de vidrio impreso con plantas medicinales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Padrell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living pharmacy: confirm Farmàcia Padrell is still open before use"
+  },
+  "Q113077026": {
+   "skip": "disappeared: Casa del timbaler on Pou de la Figuera / Serra Xic, demolished in the 1990s"
+  }
+ }
+}
