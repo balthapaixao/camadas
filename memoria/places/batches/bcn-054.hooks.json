@@ -1,0 +1,318 @@
+{
+ "batch": "bcn-054",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q17616321": {
+   "skip": "disappeared: La Pinacoteca gallery closed in 2004; no longer a living place"
+  },
+  "Q21903383": {
+   "title": {
+    "en": "Hotel de les Quatre Nacions",
+    "pt": "Hotel de les Quatre Nacions",
+    "es": "Hotel de las Cuatro Naciones"
+   },
+   "en": {
+    "hook": "The Bacardí family turned this Rambla block into an inn and, in 1854, opened a covered passage. Who designed that Passatge de Bacardí?",
+    "more": "Architect Francesc Daniel Molina, who also rebuilt number 38 in 1848. Shops soon lined the walk to Plaça Reial."
+   },
+   "pt": {
+    "hook": "A família Bacardí transformou este quarteirão da Rambla em hospedaria e, em 1854, abriu um passadiço coberto. Quem projetou o Passatge de Bacardí?",
+    "more": "O arquiteto Francesc Daniel Molina, que também reedificou o número 38 em 1848. Lojas logo alinharam o caminho até a Plaça Reial."
+   },
+   "es": {
+    "hook": "La familia Bacardí convirtió esta manzana de la Rambla en fonda y, en 1854, abrió un pasaje cubierto. ¿Quién diseñó el Passatge de Bacardí?",
+    "more": "El arquitecto Francesc Daniel Molina, que también reedificó el número 38 en 1848. Tiendas pronto alinearon el paso hacia la Plaça Reial."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hotel_de_les_Quatre_Nacions"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel and passage shops change: verify current names before use"
+  },
+  "Q134435042": {
+   "title": {
+    "en": "Theatre of the Casa de la Caritat",
+    "pt": "Teatro da Casa de la Caritat",
+    "es": "Teatro de la Casa de la Caritat"
+   },
+   "en": {
+    "hook": "Josep Goday designed this Valldonzella theatre in 1912 for two thousand seats. What uses the brick halls today?",
+    "more": "CCCB talks and festival events. From 1968 it held Club de Judo Sant Jordi before a 2011 restoration by Martínez Lapeña and Torres."
+   },
+   "pt": {
+    "hook": "Josep Goday projetou este teatro de Valldonzella em 1912 para duas mil pessoas. Que uso têm as salas de tijolo hoje?",
+    "more": "Palestras e festivais do CCCB. Desde 1968 abrigou o Club de Judo Sant Jordi antes da restauração de 2011 por Martínez Lapeña e Torres."
+   },
+   "es": {
+    "hook": "Josep Goday diseñó este teatro de Valldonzella en 1912 para dos mil localidades. ¿Qué uso tienen las salas de ladrillo hoy?",
+    "more": "Charlas y festivales del CCCB. Desde 1968 alojó el Club de Judo Sant Jordi antes de la restauración de 2011 de Martínez Lapeña y Torres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_de_la_Casa_de_la_Caritat"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "CCCB programming and access change: verify before use"
+  },
+  "Q1959428": {
+   "skip": "institution: Òmnium Cultural association; political role beyond a single place story"
+  },
+  "Q81100859": {
+   "title": {
+    "en": "Cases Miquel Elias",
+    "pt": "Cases Miquel Elias",
+    "es": "Casas Miquel Elias"
+   },
+   "en": {
+    "hook": "Paper maker Miquel Elias rebuilt Mercè 8–12 from the 1820s with architects Ginesi, Vila, Vilar and Nolla. What sits in numbers 10–12 now?",
+    "more": "The rectorate of Pompeu Fabra University. Elias died in 1841 before seeing number 12 finished."
+   },
+   "pt": {
+    "hook": "O fabricante de papel Miquel Elias reedificou Mercè 8–12 a partir dos anos 1820 com Ginesi, Vila, Vilar e Nolla. O que há nos números 10–12 agora?",
+    "more": "O reitorado da Universitat Pompeu Fabra. Elias morreu em 1841 sem ver o número 12 acabado."
+   },
+   "es": {
+    "hook": "El fabricante de papel Miquel Elias reedificó Mercè 8–12 desde los años 1820 con Ginesi, Vila, Vilar y Nolla. ¿Qué hay en los números 10–12 ahora?",
+    "more": "El rectorado de la Universitat Pompeu Fabra. Elias murió en 1841 sin ver acabado el número 12."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Miquel_Elias"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "UPF rectorate occupancy may change: verify before naming"
+  },
+  "Q98636644": {
+   "title": {
+    "en": "Grill Room",
+    "pt": "Grill Room",
+    "es": "Grill Room"
+   },
+   "en": {
+    "hook": "In 1902 Turin salesman Flaminio Mezzalama opened Petit Torino on Escudellers to push Martini vermouth. Who decorated the café?",
+    "more": "Ricard de Capmany i Roura, with artisans for tapestry, sculpture, wood, marble and stained glass. It became Grill Room in 1916."
+   },
+   "pt": {
+    "hook": "Em 1902 o torinês Flaminio Mezzalama abriu o Petit Torino em Escudellers para lançar o vermute Martini. Quem decorou o café?",
+    "more": "Ricard de Capmany i Roura, com artesãos de tapeçaria, escultura, madeira, mármore e vitral. Passou a Grill Room em 1916."
+   },
+   "es": {
+    "hook": "En 1902 el torinés Flaminio Mezzalama abrió el Petit Torino en Escudellers para introducir el vermut Martini. ¿Quién decoró el café?",
+    "more": "Ricard de Capmany i Roura, con artesanos de tapicería, escultura, madera, mármol y vidriera. Pasó a Grill Room en 1916."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Grill_Room"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café/restaurant: verify still open under this name before use"
+  },
+  "Q21903369": {
+   "title": {
+    "en": "Casa Roura i Carnesoltes",
+    "pt": "Casa Roura i Carnesoltes",
+    "es": "Casa Roura i Carnesoltes"
+   },
+   "en": {
+    "hook": "Indiano Fèlix Carnesoltes and son-in-law Esteve Roura rebuilt Escudellers 8 from 1848. Who later designed the attic?",
+    "more": "Lluís Domènech i Montaner in 1893, for Francesca Roura. The façade stucco of 1892 was likely by her son Ricard de Capmany."
+   },
+   "pt": {
+    "hook": "O indiano Fèlix Carnesoltes e o genro Esteve Roura reedificaram Escudellers 8 a partir de 1848. Quem depois projetou o ático?",
+    "more": "Lluís Domènech i Montaner em 1893, para Francesca Roura. O estuque da fachada de 1892 foi provavelmente do filho Ricard de Capmany."
+   },
+   "es": {
+    "hook": "El indiano Fèlix Carnesoltes y el yerno Esteve Roura reedificaron Escudellers 8 desde 1848. ¿Quién diseñó luego el ático?",
+    "more": "Lluís Domènech i Montaner en 1893, para Francesca Roura. El estuco de la fachada de 1892 fue probablemente de su hijo Ricard de Capmany."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Roura_i_Carnesoltes"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q30018920": {
+   "skip": "disappeared/event chain: Pathé Cinema (1922) later renamed; venue story fragmented across later cinemas"
+  },
+  "Q30034759": {
+   "skip": "disappeared: Lido Cine closed January 1933; same Rambla Catalunya venue chain"
+  },
+  "Q133830253": {
+   "title": {
+    "en": "Casa-fàbrica Garriga",
+    "pt": "Casa-fàbrica Garriga",
+    "es": "Casa-fábrica Garriga"
+   },
+   "en": {
+    "hook": "In 1851 silk weaver Josep Garriga bought half a Rec Comtal estate at auction and built number 6. Who was the master builder?",
+    "more": "Felip Ubach, who also did Cortines 15 in 1861. By 1863 Garriga shared the sheds with Josep Bover's wool and cotton mill."
+   },
+   "pt": {
+    "hook": "Em 1851 o tecelão de seda Josep Garriga comprou metade de uma finca do Rec Comtal em leilão e ergueu o número 6. Quem foi o mestre de obras?",
+    "more": "Felip Ubach, que também fez Cortines 15 em 1861. Em 1863 Garriga compartilhava as naves com a fábrica de Josep Bover."
+   },
+   "es": {
+    "hook": "En 1851 el tejedor de seda Josep Garriga compró media finca del Rec Comtal en subasta y levantó el número 6. ¿Quién fue el maestro de obras?",
+    "more": "Felip Ubach, que también hizo Cortines 15 en 1861. En 1863 Garriga compartía las naves con la fábrica de Josep Bover."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Garriga"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q30034931": {
+   "skip": "disappeared: Actualidades cinema closed mid-1939 and reopened as Alcázar; not a standing named place"
+  },
+  "Q47170809": {
+   "title": {
+    "en": "Cloister of the College of Sant Àngel",
+    "pt": "Claustro do Colégio de Sant Àngel",
+    "es": "Claustro del Colegio de Sant Àngel"
+   },
+   "en": {
+    "hook": "Carmelites opened a college chapel on the Rambla in 1593 after buying a house three years earlier. What occupies the cloister now?",
+    "more": "The Ciutat Vella Guardia Urbana barracks. Carrer Nou de la Rambla cut through the college grounds from 1785."
+   },
+   "pt": {
+    "hook": "Os carmelitas abriram uma capela de colégio na Rambla em 1593 após comprar uma casa três anos antes. O que ocupa o claustro agora?",
+    "more": "A caserna da Guàrdia Urbana de Ciutat Vella. O Carrer Nou de la Rambla cortou os terrenos do colégio a partir de 1785."
+   },
+   "es": {
+    "hook": "Los carmelitas abrieron una capilla de colegio en la Rambla en 1593 tras comprar una casa tres años antes. ¿Qué ocupa el claustro ahora?",
+    "more": "El cuartel de la Guàrdia Urbana de Ciutat Vella. El carrer Nou de la Rambla cortó los terrenos del colegio desde 1785."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Claustre_del_Col%C2%B7legi_de_Sant_%C3%80ngel"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "police barracks use may change: verify access and naming before use"
+  },
+  "Q11906989": {
+   "skip": "institution: International Association of Catalan Language and Literature"
+  },
+  "Q4569267": {
+   "title": {
+    "en": "Teatre Romea",
+    "pt": "Teatre Romea",
+    "es": "Teatro Romea"
+   },
+   "en": {
+    "hook": "Opened in 1863 on Carrer de l'Hospital as Teatre Català, this house later took the name of actor Julián Romea. What language did it favour?",
+    "more": "Catalan plays for popular and petit-bourgeois audiences. Frederic Soler co-ran it from 1870 to 1895; it won the Creu de Sant Jordi in 2015."
+   },
+   "pt": {
+    "hook": "Aberto em 1863 no Carrer de l'Hospital como Teatre Català, este teatro depois tomou o nome do ator Julián Romea. Que língua privilegiava?",
+    "more": "Peças em catalão para público popular e pequena burguesia. Frederic Soler o co-dirigiu de 1870 a 1895; ganhou a Creu de Sant Jordi em 2015."
+   },
+   "es": {
+    "hook": "Abierto en 1863 en el carrer de l'Hospital como Teatre Català, este local luego tomó el nombre del actor Julián Romea. ¿Qué lengua favorecía?",
+    "more": "Obras en catalán para público popular y pequeña burguesía. Frederic Soler lo co-dirigió de 1870 a 1895; recibió la Creu de Sant Jordi en 2015."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Romea_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Romea_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "working theatre: verify programme and opening before use"
+  },
+  "Q18145171": {
+   "title": {
+    "en": "Fountain of Neptune",
+    "pt": "Fonte de Netuno",
+    "es": "Fuente de Neptuno"
+   },
+   "en": {
+    "hook": "Adrià Ferran's Neptune fountain was unveiled on the Barceloneta quay on 14 April 1826. When did it reach Plaça de la Mercè?",
+    "more": "6 February 1983, after moves to Montjuïc and storage. Celdoni Guixà later carved the sphinxes at Neptune's feet."
+   },
+   "pt": {
+    "hook": "A fonte de Netuno de Adrià Ferran foi inaugurada no cais da Barceloneta em 14 de abril de 1826. Quando chegou à Plaça de la Mercè?",
+    "more": "Em 6 de fevereiro de 1983, após passagens por Montjuïc e depósito. Celdoni Guixà depois esculpiu as esfinges aos pés de Netuno."
+   },
+   "es": {
+    "hook": "La fuente de Neptuno de Adrià Ferran se inauguró en el muelle de la Barceloneta el 14 de abril de 1826. ¿Cuándo llegó a la Plaça de la Mercè?",
+    "more": "El 6 de febrero de 1983, tras pases por Montjuïc y almacén. Celdoni Guixà talló luego las esfinges a los pies de Neptuno."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Nept%C3%BA_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Fuente_de_Neptuno_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q130286825": {
+   "title": {
+    "en": "Casa Bonaventura Estaper",
+    "pt": "Casa Bonaventura Estaper",
+    "es": "Casa Bonaventura Estaper"
+   },
+   "en": {
+    "hook": "In 1796 mule-hirer Bonaventura Estaper took a Cortines plot in emphyteusis from calico partners Anglí and Sabater. What did he add at once?",
+    "more": "Two extra floors and a remodelled façade, matching Pau Pi's works on the Rec Comtal side of the old mill grounds."
+   },
+   "pt": {
+    "hook": "Em 1796 o alugador de mulas Bonaventura Estaper tomou em enfiteuse um solar em Cortines dos sócios de indianas Anglí e Sabater. O que acrescentou logo?",
+    "more": "Dois andares e uma fachada reformada, em paralelo às obras de Pau Pi no lado Rec Comtal do antigo terreno fabril."
+   },
+   "es": {
+    "hook": "En 1796 el alquilador de mulas Bonaventura Estaper tomó en enfiteusis un solar en Cortines de los socios de indianas Anglí y Sabater. ¿Qué añadió de inmediato?",
+    "more": "Dos pisos y una fachada reformada, en paralelo a las obras de Pau Pi en el lado Rec Comtal del antiguo solar fabril."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Estaper"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11682616": {
+   "title": {
+    "en": "Fonda Espanya",
+    "pt": "Fonda Espanya",
+    "es": "Hotel España"
+   },
+   "en": {
+    "hook": "Fonda de España opened on Sant Pau on 1 January 1859. Who later gave the dining rooms their Modernista décor?",
+    "more": "Architect Lluís Domènech i Montaner, with artists such as Eusebi Arnau and Ramon Casas. The house had been rebuilt by Josep Buxareu."
+   },
+   "pt": {
+    "hook": "A Fonda de España abriu em Sant Pau em 1 de janeiro de 1859. Quem depois deu aos salões a decoração modernista?",
+    "more": "O arquiteto Lluís Domènech i Montaner, com artistas como Eusebi Arnau e Ramon Casas. A casa havia sido reedificada por Josep Buxareu."
+   },
+   "es": {
+    "hook": "La Fonda de España abrió en Sant Pau el 1 de enero de 1859. ¿Quién dio luego a los comedores su decoración modernista?",
+    "more": "El arquitecto Lluís Domènech i Montaner, con artistas como Eusebi Arnau y Ramon Casas. La casa la había reedificado Josep Buxareu."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Fonda_Espanya",
+    "https://es.wikipedia.org/wiki/Hotel_Espa%C3%B1a"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "operating hotel: verify still open as Hotel Espanya before use"
+  },
+  "Q136088721": {
+   "skip": "disappeared: Casa-fàbrica Peresteve; site sold in 1851 and rebuilt by later owners"
+  },
+  "Q114066788": {
+   "title": {
+    "en": "Passatge de Sert",
+    "pt": "Passatge de Sert",
+    "es": "Pasaje de Sert"
+   },
+   "en": {
+    "hook": "Blanket maker Bonaventura Solà built an island mill between Sant Pere Més Alt and Trafalgar in the 1860s. Which in-laws joined the firm?",
+    "more": "The Sert brothers Domènec and Josep. Master builders Jeroni Granell and Narcís Nuet raised the factory and street houses."
+   },
+   "pt": {
+    "hook": "O fabricante de mantas Bonaventura Solà ergueu uma fábrica no interior da ilha entre Sant Pere Més Alt e Trafalgar nos anos 1860. Que cunhados entraram na firma?",
+    "more": "Os irmãos Sert Domènec e Josep. Os mestres Jeroni Granell e Narcís Nuet levantaram a fábrica e as casas da rua."
+   },
+   "es": {
+    "hook": "El fabricante de mantas Bonaventura Solà levantó una fábrica en el interior de manzana entre Sant Pere Més Alt y Trafalgar en los años 1860. ¿Qué cuñados entraron en la firma?",
+    "more": "Los hermanos Sert Domènec y Josep. Los maestros Jeroni Granell y Narcís Nuet levantaron la fábrica y las casas de la calle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_de_Sert"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q133043308": {
+   "skip": "disappeared: Casa-fàbrica Canaleta; Passatge de Sert now occupies the site"
+  }
+ }
+}

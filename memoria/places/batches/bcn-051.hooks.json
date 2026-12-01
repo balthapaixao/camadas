@@ -1,0 +1,401 @@
+{
+ "batch": "bcn-051",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q124422810": {
+   "title": {
+    "en": "Casa-fàbrica Morull-Vilaró",
+    "pt": "Casa-fàbrica Morull-Vilaró",
+    "es": "Casa-fábrica Morull-Vilaró"
+   },
+   "en": {
+    "hook": "In 1852 textile maker Agustí Vilaró bought this Sant Pere Més Alt plot for 10,510 duros. Who remade it for him?",
+    "more": "Architect Josep Oriol i Bernadet. Son-in-law Josep Morull later put a weaving mill here; Carles Gauran built a new yard in 1859."
+   },
+   "pt": {
+    "hook": "Em 1852 o fabricante têxtil Agustí Vilaró comprou este solar em Sant Pere Més Alt por 10.510 duros. Quem o reformou?",
+    "more": "O arquiteto Josep Oriol i Bernadet. O genro Josep Morull depois instalou uma tecelagem; Carles Gauran ergueu uma nova quadra em 1859."
+   },
+   "es": {
+    "hook": "En 1852 el fabricante textil Agustí Vilaró compró este solar en Sant Pere Més Alt por 10.510 duros. ¿Quién lo reformó?",
+    "more": "El arquitecto Josep Oriol i Bernadet. El yerno Josep Morull luego instaló una tejeduría; Carles Gauran levantó una nueva nave en 1859."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Morull-Vilar%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1067140": {
+   "title": {
+    "en": "Barcelona Museum of Contemporary Art",
+    "pt": "Museu de Arte Contemporânea de Barcelona",
+    "es": "Museo de Arte Contemporáneo de Barcelona"
+   },
+   "en": {
+    "hook": "MACBA opened to the public on 28 November 1995 in Plaça dels Àngels, El Raval. Who designed the building?",
+    "more": "Richard Meier and Partners, recommended by the City Council in 1986. A 1987 foundation and 1988 consortium pushed the museum forward."
+   },
+   "pt": {
+    "hook": "O MACBA abriu ao público em 28 de novembro de 1995 na Plaça dels Àngels, no Raval. Quem projetou o edifício?",
+    "more": "Richard Meier and Partners, recomendados pela Câmara em 1986. Uma fundação de 1987 e um consórcio de 1988 impulsionaram o museu."
+   },
+   "es": {
+    "hook": "El MACBA abrió al público el 28 de noviembre de 1995 en la Plaça dels Àngels, en El Raval. ¿Quién diseñó el edificio?",
+    "more": "Richard Meier and Partners, recomendados por el Ayuntamiento en 1986. Una fundación de 1987 y un consorcio de 1988 impulsaron el museo."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barcelona_Museum_of_Contemporary_Art",
+    "https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_Barcelona"
+   ],
+   "confidence": "high (en/es)",
+   "validity": "museum director and programme change: confirm current opening before use"
+  },
+  "Q133290055": {
+   "skip": "disappeared: former Canals calico house-factory at Portal Nou; site no longer standing"
+  },
+  "Q113500864": {
+   "skip": "disappeared: Joan Rull calico factory; Carrer d'en Rull opened on its site"
+  },
+  "Q83819": {
+   "skip": "institution: Ferrocarrils de la Generalitat de Catalunya company, not a single walkable place story"
+  },
+  "Q2037732": {
+   "title": {
+    "en": "Basilica of Our Lady of Mercy",
+    "pt": "Basílica de Nossa Senhora da Mercê",
+    "es": "Basílica de la Merced"
+   },
+   "en": {
+    "hook": "This Baroque church on Plaça de la Mercè rose between 1765 and 1775. Who designed it?",
+    "more": "Catalan architect Josep Mas i Dordal, replacing a Gothic temple. Our Lady of Mercy has been Barcelona's patron since 1687."
+   },
+   "pt": {
+    "hook": "Esta igreja barroca na Plaça de la Mercè foi erguida entre 1765 e 1775. Quem a projetou?",
+    "more": "O arquiteto catalão Josep Mas i Dordal, no lugar de um templo gótico. Nossa Senhora da Mercê é padroeira de Barcelona desde 1687."
+   },
+   "es": {
+    "hook": "Esta iglesia barroca en la Plaça de la Mercè se levantó entre 1765 y 1775. ¿Quién la diseñó?",
+    "more": "El arquitecto catalán Josep Mas i Dordal, en sustitución de un templo gótico. La Virgen de la Merced es patrona de Barcelona desde 1687."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Merc%C3%A8",
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Merced_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Mercy"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q26821310": {
+   "title": {
+    "en": "Casa Rodolf Juncadella",
+    "pt": "Casa Rodolf Juncadella",
+    "es": "Casa Juncadella"
+   },
+   "en": {
+    "hook": "Textile maker Rodolf Juncadella had this Rambla de Catalunya 33 house built from 1888 to 1890. Who was the architect?",
+    "more": "Enric Sagnier, early in his career. It was among the first Barcelona houses featured in London's Academy Architecture review."
+   },
+   "pt": {
+    "hook": "O fabricante têxtil Rodolf Juncadella mandou construir esta casa na Rambla de Catalunya 33 entre 1888 e 1890. Quem foi o arquiteto?",
+    "more": "Enric Sagnier, no início da carreira. Foi uma das primeiras casas de Barcelona publicadas na revista Academy Architecture de Londres."
+   },
+   "es": {
+    "hook": "El fabricante textil Rodolf Juncadella mandó construir esta casa en Rambla de Catalunya 33 entre 1888 y 1890. ¿Quién fue el arquitecto?",
+    "more": "Enric Sagnier, al inicio de su carrera. Fue una de las primeras casas de Barcelona difundidas en la revista Academy Architecture de Londres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rodolf_Juncadella",
+    "https://es.wikipedia.org/wiki/Casa_Juncadella"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q115864203": {
+   "title": {
+    "en": "Casa Josep Ribes i Margarit",
+    "pt": "Casa Josep Ribes i Margarit",
+    "es": "Casa Josep Ribes i Margarit"
+   },
+   "en": {
+    "hook": "On Sant Pere Més Baix 82 a master builder's son asked in 1795 to rebuild with four floors. Who was he?",
+    "more": "Josep Ribes i Margarit. The stone ground floor and frames still mark the house; later generations of Ribes lived here."
+   },
+   "pt": {
+    "hook": "No Sant Pere Més Baix 82 o filho de um mestre de obras pediu em 1795 para reedificar com quatro andares. Quem foi?",
+    "more": "Josep Ribes i Margarit. O rés do chão e os enquadramentos em pedra ainda marcam a casa; gerações Ribes moraram aqui."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Baix 82 el hijo de un maestro de obras pidió en 1795 reedificar con cuatro pisos. ¿Quién fue?",
+    "more": "Josep Ribes i Margarit. La planta baja y los enmarcamientos de piedra aún marcan la casa; generaciones Ribes vivieron aquí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Ribes_i_Margarit"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q125165996": {
+   "title": {
+    "en": "Casa Víctor Blajot",
+    "pt": "Casa Víctor Blajot",
+    "es": "Casa Víctor Blajot"
+   },
+   "en": {
+    "hook": "Banker Víctor Blajot had this Passeig de Gràcia 32 corner designed in 1871. Which master builder drew it?",
+    "more": "Rafael Guastavino, though Antoni Serra i Pujals signed the permit plans. Tailor Gales later hid a Rossend Nobas frieze on the ground floor."
+   },
+   "pt": {
+    "hook": "O banqueiro Víctor Blajot mandou projetar esta esquina do Passeig de Gràcia 32 em 1871. Qual mestre de obras a desenhou?",
+    "more": "Rafael Guastavino, embora Antoni Serra i Pujals assinasse os planos. A sastreria Gales depois ocultou um friso de Rossend Nobas no rés do chão."
+   },
+   "es": {
+    "hook": "El banquero Víctor Blajot mandó proyectar esta esquina del Passeig de Gràcia 32 en 1871. ¿Qué maestro de obras la dibujó?",
+    "more": "Rafael Guastavino, aunque Antoni Serra i Pujals firmó los planos. La sastrería Gales luego ocultó un friso de Rossend Nobas en la planta baja."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_V%C3%ADctor_Blajot"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "ground-floor shop (Gales) may change: verify before naming the tailor"
+  },
+  "Q81332087": {
+   "title": {
+    "en": "Casa Gaietà Ordeix",
+    "pt": "Casa Gaietà Ordeix",
+    "es": "Casa Gaietà Ordeix"
+   },
+   "en": {
+    "hook": "After marrying into the Ivern line, Gaietà Ordeix had Sant Pere Més Baix 61 remodelled in 1865. Who did the work?",
+    "more": "Master builders Pau Martorell and Josep Comas i d'Argemir opened a stair door and redistributed the interior."
+   },
+   "pt": {
+    "hook": "Após casar-se na linhagem Ivern, Gaietà Ordeix mandou reformar Sant Pere Més Baix 61 em 1865. Quem fez a obra?",
+    "more": "Os mestres de obras Pau Martorell e Josep Comas i d'Argemir abriram uma porta de escada e redistribuíram o interior."
+   },
+   "es": {
+    "hook": "Tras casarse en la línea Ivern, Gaietà Ordeix mandó reformar Sant Pere Més Baix 61 en 1865. ¿Quién hizo la obra?",
+    "more": "Los maestros de obras Pau Martorell y Josep Comas i d'Argemir abrieron una puerta de escalera y redistribuyeron el interior."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Gaiet%C3%A0_Ordeix"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99509283": {
+   "title": {
+    "en": "Mammoth sculpture",
+    "pt": "Escultura do mamute",
+    "es": "Escultura del mamut"
+   },
+   "en": {
+    "hook": "Near the Cascada in Ciutadella Park stands a life-size mammoth in painted reinforced concrete. When was it unveiled?",
+    "more": "12 December 1907, by sculptor Miquel Dalmau. It was the only one of twelve extinct animals planned for the park."
+   },
+   "pt": {
+    "hook": "Perto da Cascada no Parc de la Ciutadella há um mamute em tamanho natural de concreto armado pintado. Quando foi inaugurado?",
+    "more": "Em 12 de dezembro de 1907, pelo escultor Miquel Dalmau. Foi o único dos doze animais extintos planejados para o parque."
+   },
+   "es": {
+    "hook": "Cerca de la Cascada del Parc de la Ciutadella hay un mamut a escala natural de hormigón armado pintado. ¿Cuándo se inauguró?",
+    "more": "El 12 de diciembre de 1907, por el escultor Miquel Dalmau. Fue el único de los doce animales extinguidos previstos para el parque."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mamut_%28escultura%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q44842633": {
+   "title": {
+    "en": "College of Surgery building",
+    "pt": "Edifício do Colégio de Cirurgia",
+    "es": "Edificio del Colegio de Cirugía"
+   },
+   "en": {
+    "hook": "Barcelona's Royal College of Surgery was founded by royal order in 1760 under surgeon Pere Virgili. Who designed the seat?",
+    "more": "Madrid architect Ventura Rodríguez in 1761. Built 1762–1764, it has housed the Royal Academy of Medicine of Catalonia since 1929."
+   },
+   "pt": {
+    "hook": "O Real Colégio de Cirurgia de Barcelona foi fundado por ordem real em 1760 sob o cirurgião Pere Virgili. Quem projetou a sede?",
+    "more": "O arquiteto madrileño Ventura Rodríguez em 1761. Construído em 1762–1764, abriga a Real Academia de Medicina da Catalunha desde 1929."
+   },
+   "es": {
+    "hook": "El Real Colegio de Cirugía de Barcelona se fundó por real orden en 1760 bajo el cirujano Pere Virgili. ¿Quién diseñó la sede?",
+    "more": "El arquitecto madrileño Ventura Rodríguez en 1761. Construido en 1762–1764, alberga la Real Academia de Medicina de Cataluña desde 1929."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_del_Col%C2%B7legi_de_Cirurgia"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99484778": {
+   "title": {
+    "en": "Monument to Alexander Fleming",
+    "pt": "Monumento a Alexander Fleming",
+    "es": "Monumento a Alexander Fleming"
+   },
+   "en": {
+    "hook": "Behind the College of Surgery a bust honours the discoverer of penicillin. When was it unveiled?",
+    "more": "26 January 1956, by Josep Manuel Benedicto. The Academy of Medicine asked to keep it at its seat instead of on the Rambla."
+   },
+   "pt": {
+    "hook": "Atrás do Colégio de Cirurgia um busto homenageia o descobridor da penicilina. Quando foi inaugurado?",
+    "more": "Em 26 de janeiro de 1956, por Josep Manuel Benedicto. A Academia de Medicina pediu tê-lo na sede em vez de na Rambla."
+   },
+   "es": {
+    "hook": "Detrás del Colegio de Cirugía un busto homenajea al descubridor de la penicilina. ¿Cuándo se inauguró?",
+    "more": "El 26 de enero de 1956, por Josep Manuel Benedicto. La Academia de Medicina pidió tenerlo en su sede en lugar de en la Rambla."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Alexander_Fleming"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1046405": {
+   "title": {
+    "en": "Casa Calvet",
+    "pt": "Casa Calvet",
+    "es": "Casa Calvet"
+   },
+   "en": {
+    "hook": "Gaudí designed this Casp 48 house for a textile firm between 1898 and 1900. What city prize did it win?",
+    "more": "The 1900 municipal award for best building of the year. Shop and basement held the business; upper floors were homes."
+   },
+   "pt": {
+    "hook": "Gaudí projetou esta casa no Casp 48 para uma firma têxtil entre 1898 e 1900. Que prêmio municipal ela ganhou?",
+    "more": "O prêmio de 1900 ao melhor edifício do ano. O comércio e o porão abrigavam o negócio; os andares altos eram moradias."
+   },
+   "es": {
+    "hook": "Gaudí diseñó esta casa en Casp 48 para una firma textil entre 1898 y 1900. ¿Qué premio municipal ganó?",
+    "more": "El premio de 1900 al mejor edificio del año. El comercio y el sótano alojaban el negocio; los pisos altos eran viviendas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Calvet",
+    "https://es.wikipedia.org/wiki/Casa_Calvet",
+    "https://en.wikipedia.org/wiki/Casa_Calvet"
+   ],
+   "confidence": "high (ca/es/en/pt)"
+  },
+  "Q26722833": {
+   "title": {
+    "en": "Santa Maria de Montalegre",
+    "pt": "Santa Maria de Montalegre",
+    "es": "Iglesia de Santa María de Montalegre"
+   },
+   "en": {
+    "hook": "This Raval church beside the Casa de la Caritat was designed by August Font i Carreras and opened for worship a year after works began in 1901.",
+    "more": "Antoni Rigalt reused glass from the old temple in 1902. In the Civil War the church was damaged and used as hospital and store."
+   },
+   "pt": {
+    "hook": "Esta igreja do Raval junto à Casa de la Caritat foi projetada por August Font i Carreras e abriu ao culto um ano após o início das obras em 1901.",
+    "more": "Antoni Rigalt reusou vidros do templo antigo em 1902. Na Guerra Civil a igreja sofreu danos e serviu de hospital e depósito."
+   },
+   "es": {
+    "hook": "Esta iglesia del Raval junto a la Casa de la Caritat la diseñó August Font i Carreras y abrió al culto un año después de empezar las obras en 1901.",
+    "more": "Antoni Rigalt reutilizó vidrios del templo antiguo en 1902. En la Guerra Civil la iglesia sufrió daños y sirvió de hospital y almacén."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Santa_Maria_de_Montalegre",
+    "https://es.wikipedia.org/wiki/Iglesia_de_Santa_Mar%C3%ADa_de_Montalegre"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "Civil War damage and reuse: serious tone, no guessing question, no political side"
+  },
+  "Q47170736": {
+   "title": {
+    "en": "Convent of Mercy",
+    "pt": "Convento da Mercê",
+    "es": "Convento de la Merced"
+   },
+   "en": {
+    "hook": "The Mercedarian convent by the sea was disentailed in the 19th century. What occupies the surviving cloister block today?",
+    "more": "The Capitanía General of the Fourth Military Region, on the island between Passeig de Colom and Carrer de la Mercè."
+   },
+   "pt": {
+    "hook": "O convento mercedário junto ao mar foi desamortizado no século XIX. O que ocupa hoje o bloco conventual restante?",
+    "more": "A Capitanía General da Quarta Região Militar, na ilha entre o Passeig de Colom e o Carrer de la Mercè."
+   },
+   "es": {
+    "hook": "El convento mercedario junto al mar se desamortizó en el siglo XIX. ¿Qué ocupa hoy el bloque conventual restante?",
+    "more": "La Capitanía General de la Cuarta Región Militar, en la manzana entre el paseo de Colom y la calle de la Mercè."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Convent_de_la_Merc%C3%A8_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Capitan%C3%ADa_General_de_Catalu%C3%B1a"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "military occupancy and naming may change: verify current use before speaking"
+  },
+  "Q1651038": {
+   "title": {
+    "en": "Maians island",
+    "pt": "Ilha de Maians",
+    "es": "Isla de Maians"
+   },
+   "en": {
+    "hook": "A sandbank once lay about a hundred metres off Barcelona's shore. What harbour work folded it into the city?",
+    "more": "The first port mole, begun 20 September 1477 under Joan II. Retained sand helped birth the Barceloneta neighbourhood."
+   },
+   "pt": {
+    "hook": "Um banco de areia ficava a cerca de cem metros da costa de Barcelona. Que obra portuária o integrou à cidade?",
+    "more": "O primeiro molhe do porto, iniciado em 20 de setembro de 1477 sob Joan II. A areia retida ajudou a nascer a Barceloneta."
+   },
+   "es": {
+    "hook": "Un banco de arena quedaba a unos cien metros de la costa de Barcelona. ¿Qué obra portuaria lo integró a la ciudad?",
+    "more": "El primer muelle del puerto, empezado el 20 de septiembre de 1477 bajo Joan II. La arena retenida ayudó a nacer la Barceloneta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Maians_%28illa%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2937345": {
+   "skip": "institution/office: Capità general de Catalunya is a historical post, not a place; building covered by Convent de la Mercè"
+  },
+  "Q124431081": {
+   "title": {
+    "en": "Casa-fàbrica Tirigall-Ballver",
+    "pt": "Casa-fàbrica Tirigall-Ballver",
+    "es": "Casa-fábrica Tirigall-Ballver"
+   },
+   "en": {
+    "hook": "Calico maker Josep Tirigall asked in 1798 to turn a window into a doorway at Sant Pere Més Alt 41. What museum sits here now?",
+    "more": "The Museu Banksy. After Tirigall's heirs defaulted, the property was seized and put up for auction in the 1860s."
+   },
+   "pt": {
+    "hook": "O fabricante de indianas Josep Tirigall pediu em 1798 para transformar uma janela em portal no Sant Pere Més Alt 41. Que museu há aqui agora?",
+    "more": "O Museu Banksy. Após inadimplência dos herdeiros Tirigall, a propriedade foi embargada e levada a leilão nos anos 1860."
+   },
+   "es": {
+    "hook": "El fabricante de indianas Josep Tirigall pidió en 1798 convertir una ventana en portal en Sant Pere Més Alt 41. ¿Qué museo hay ahora?",
+    "more": "El Museu Banksy. Tras impagos de los herederos Tirigall, la finca fue embargada y subastada en los años 1860."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Tirigall-Ballver"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Museu Banksy tenancy may change: confirm current occupant before use"
+  },
+  "Q28710783": {
+   "title": {
+    "en": "Casa Felip de Riquer",
+    "pt": "Casa Felip de Riquer",
+    "es": "Casa Felip de Riquer"
+   },
+   "en": {
+    "hook": "In 1772 the 4th Marquis of Benavent rebuilt Escudellers 12 with two floors. Who directed the works?",
+    "more": "Architect Joan Garrido i Bertran, with master builder Joan Oliver. Painter Manuel Tramulles decorated it in 1774–1775."
+   },
+   "pt": {
+    "hook": "Em 1772 o 4.º marquês de Benavent reedificou Escudellers 12 com dois andares. Quem dirigiu as obras?",
+    "more": "O arquiteto Joan Garrido i Bertran, com o mestre de obras Joan Oliver. O pintor Manuel Tramulles decorou em 1774–1775."
+   },
+   "es": {
+    "hook": "En 1772 el 4.º marqués de Benavent reedificó Escudellers 12 con dos pisos. ¿Quién dirigió las obras?",
+    "more": "El arquitecto Joan Garrido i Bertran, con el maestro de obras Joan Oliver. El pintor Manuel Tramulles decoró en 1774–1775."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Felip_de_Riquer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

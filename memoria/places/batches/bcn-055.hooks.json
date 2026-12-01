@@ -1,0 +1,355 @@
+{
+ "batch": "bcn-055",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q6510727": {
+   "title": {
+    "en": "Church of Sant Agustí Nou",
+    "pt": "Igreja de Sant Agustí Nou",
+    "es": "Iglesia de San Agustín Nuevo"
+   },
+   "en": {
+    "hook": "After the Ciutadella wrecked Sant Agustí Vell, Philip V granted the Augustinians a Raval site in 1727. When was the first stone laid?",
+    "more": "12 December 1728. Pere Costa designed the main façade in 1748; the community moved in on 30 December 1750."
+   },
+   "pt": {
+    "hook": "Após a Ciutadella arruinar Sant Agustí Vell, Filipe V cedeu aos agostinhos um solar no Raval em 1727. Quando se colocou a primeira pedra?",
+    "more": "Em 12 de dezembro de 1728. Pere Costa projetou a fachada principal em 1748; a comunidade mudou-se em 30 de dezembro de 1750."
+   },
+   "es": {
+    "hook": "Tras arruinar la Ciutadella Sant Agustí Vell, Felipe V cedió a los agustinos un solar en el Raval en 1727. ¿Cuándo se puso la primera piedra?",
+    "more": "El 12 de diciembre de 1728. Pere Costa diseñó la fachada principal en 1748; la comunidad se trasladó el 30 de diciembre de 1750."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Agust%C3%AD_Nou",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Agust%C3%ADn_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q20106696": {
+   "title": {
+    "en": "Carrer de la Unió",
+    "pt": "Carrer de la Unió",
+    "es": "Calle de la Unión"
+   },
+   "en": {
+    "hook": "This short street was cut around 1836–1840 to join Marquès de Barberà with Rambla dels Caputxins. Whom does a municipal note say it honours?",
+    "more": "Luis Fermín de Carvajal, Conde de la Unión, former captain general—not a vague wish for civic harmony, as later writers guessed."
+   },
+   "pt": {
+    "hook": "Esta rua curta foi aberta por volta de 1836–1840 para unir Marquès de Barberà à Rambla dels Caputxins. A quem um documento municipal diz homenagear?",
+    "more": "Luis Fermín de Carvajal, Conde de la Unión, ex-capitão-geral—não um desejo vago de harmonia cívica, como escritores posteriores imaginaram."
+   },
+   "es": {
+    "hook": "Esta calle corta se abrió hacia 1836–1840 para unir Marquès de Barberà con Rambla dels Caputxins. ¿A quién dice honrar una nota municipal?",
+    "more": "Luis Fermín de Carvajal, Conde de la Unión, excapitán general—no un vago deseo de armonía cívica, como conjeturaron escritores posteriores."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_la_Uni%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q133828813": {
+   "title": {
+    "en": "Casa-fàbrica Massana",
+    "pt": "Casa-fàbrica Massana",
+    "es": "Casa-fábrica Massana"
+   },
+   "en": {
+    "hook": "In 1851 cotton weaver Agustí Massana bought the eastern half of the Peresteve estate and built Rec Comtal 8. Who drew the house?",
+    "more": "Master builder Benet Serra. The firm later traded as Widow and Son of Agustí Massana, making table linen and cotton goods."
+   },
+   "pt": {
+    "hook": "Em 1851 o tecelão de algodão Agustí Massana comprou a metade leste da finca Peresteve e ergueu Rec Comtal 8. Quem desenhou a casa?",
+    "more": "O mestre de obras Benet Serra. A firma depois negociou como Viúva e Filho de Agustí Massana, fazendo toalhas e tecidos de algodão."
+   },
+   "es": {
+    "hook": "En 1851 el tejedor de algodón Agustí Massana compró la mitad este de la finca Peresteve y levantó Rec Comtal 8. ¿Quién dibujó la casa?",
+    "more": "El maestro de obras Benet Serra. La firma luego operó como Viuda e Hijo de Agustí Massana, haciendo mantelería y tejidos de algodón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Massana"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q111530740": {
+   "skip": "disappeared: Alcázar Español closed December 1932 and became Cinema Broadway"
+  },
+  "Q81084294": {
+   "title": {
+    "en": "Casa Fradera",
+    "pt": "Casa Fradera",
+    "es": "Casa Fradera"
+   },
+   "en": {
+    "hook": "Hardware dealer Llorenç Fradera bought this Rambla and Nou de la Rambla corner in 1860. Who remodelled the façades?",
+    "more": "Master builder Pere Casany, who also worked on neighbour Joan Güell's house. Earlier owners included the Marquis of Aguilar."
+   },
+   "pt": {
+    "hook": "O quincalheiro Llorenç Fradera comprou esta esquina da Rambla com Nou de la Rambla em 1860. Quem remodelou as fachadas?",
+    "more": "O mestre de obras Pere Casany, que também trabalhou na casa vizinha de Joan Güell. Proprietários anteriores incluem o marquês d'Aguilar."
+   },
+   "es": {
+    "hook": "El quinquillero Llorenç Fradera compró esta esquina de la Rambla con Nou de la Rambla en 1860. ¿Quién remodeló las fachadas?",
+    "more": "El maestro de obras Pere Casany, que también trabajó en la casa vecina de Joan Güell. Propietarios anteriores incluyen al marqués d'Aguilar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Fradera"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99484670": {
+   "title": {
+    "en": "Cross of the Hospital de la Santa Creu",
+    "pt": "Cruz do Hospital de la Santa Creu",
+    "es": "Cruz del Hospital de la Santa Creu"
+   },
+   "en": {
+    "hook": "A 1691 bequest by physician Onofre Estadella paid sculptor Bernat Vilar to remake the Santa Creu courtyard cross with a Solomonic column.",
+    "more": "The shaft is white and pink marble. Damaged in 1936 during the Civil War, an exact copy was unveiled on 29 July 1939."
+   },
+   "pt": {
+    "hook": "Um legado de 1691 do médico Onofre Estadella pagou ao escultor Bernat Vilar a reforma da cruz do pátio de Santa Creu com coluna salomônica.",
+    "more": "O fuste é de mármore branco e rosado. Danificada em 1936 na Guerra Civil, uma cópia exata foi inaugurada em 29 de julho de 1939."
+   },
+   "es": {
+    "hook": "Un legado de 1691 del médico Onofre Estadella pagó al escultor Bernat Vilar la reforma de la cruz del patio de Santa Creu con columna salomónica.",
+    "more": "El fuste es de mármol blanco y rosado. Dañada en 1936 durante la Guerra Civil, una copia exacta se inauguró el 29 de julio de 1939."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Creu_de_l%27Hospital_de_la_Santa_Creu"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Civil War damage in 1936: serious tone, no guessing question, no political side"
+  },
+  "Q130286824": {
+   "title": {
+    "en": "Casa-fàbrica Sala-Nadal",
+    "pt": "Casa-fàbrica Sala-Nadal",
+    "es": "Casa-fábrica Sala-Nadal"
+   },
+   "en": {
+    "hook": "Esparto weaver Jacint Esteve and glassmakers founded a short-lived calico firm here in 1736. What hotel occupies the complex now?",
+    "more": "Hotel Catalònia Born. Josep Sala later joined Bernat Glòria's company, then left in secret for another partnership."
+   },
+   "pt": {
+    "hook": "O tecelão de esparto Jacint Esteve e vidreiros fundaram aqui uma firma de indianas de curta vida em 1736. Que hotel ocupa o conjunto agora?",
+    "more": "Hotel Catalònia Born. Josep Sala depois entrou na companhia de Bernat Glòria e saiu em segredo para outra sociedade."
+   },
+   "es": {
+    "hook": "El tejedor de esparto Jacint Esteve y vidrieros fundaron aquí una firma de indianas de corta vida en 1736. ¿Qué hotel ocupa el conjunto ahora?",
+    "more": "Hotel Catalònia Born. Josep Sala luego entró en la compañía de Bernat Glòria y salió en secreto hacia otra sociedad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sala-Nadal"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Hotel Catalònia Born occupancy may change: verify before naming"
+  },
+  "Q124411877": {
+   "skip": "disappeared: Casa-fàbrica Francesc Ribas; only a later Sant Pere Mitjà dwelling remains"
+  },
+  "Q123943424": {
+   "title": {
+    "en": "Casa Ramon de Càrcer",
+    "pt": "Casa Ramon de Càrcer",
+    "es": "Casa Ramon de Càrcer"
+   },
+   "en": {
+    "hook": "In 1847 Ramon de Càrcer asked to demolish and rebuild Escudellers 6. Who signed the new project?",
+    "more": "Architect Joan Soler i Mestres. His grandfather Marià had already altered doors and balconies in the 1780s."
+   },
+   "pt": {
+    "hook": "Em 1847 Ramon de Càrcer pediu para demolir e reedificar Escudellers 6. Quem assinou o novo projeto?",
+    "more": "O arquiteto Joan Soler i Mestres. O avô Marià já tinha alterado portas e varandas nos anos 1780."
+   },
+   "es": {
+    "hook": "En 1847 Ramon de Càrcer pidió derribar y reedificar Escudellers 6. ¿Quién firmó el nuevo proyecto?",
+    "more": "El arquitecto Joan Soler i Mestres. Su abuelo Marià ya había alterado puertas y balcones en los años 1780."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ramon_de_C%C3%A0rcer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47171111": {
+   "title": {
+    "en": "Former Banco Hispano Americano",
+    "pt": "Antigo Banco Hispano Americano",
+    "es": "Antiguo Banco Hispano Americano"
+   },
+   "en": {
+    "hook": "The Círculo Ecuestre opened a monumental Passeig de Gràcia seat here in 1926 after an international contest. What hotel arrived in 2009?",
+    "more": "Hotel Mandarin Oriental, in a 1950s rebuild of the site. King Alfons XIII inaugurated the clubhouse on 26 October 1926."
+   },
+   "pt": {
+    "hook": "O Círculo Ecuestre abriu aqui uma sede monumental no Passeig de Gràcia em 1926 após um concurso internacional. Que hotel chegou em 2009?",
+    "more": "O Hotel Mandarin Oriental, num edifício reconstruído nos anos 1950. O rei Alfons XIII inaugurou o clube em 26 de outubro de 1926."
+   },
+   "es": {
+    "hook": "El Círculo Ecuestre abrió aquí una sede monumental en el Passeig de Gràcia en 1926 tras un concurso internacional. ¿Qué hotel llegó en 2009?",
+    "more": "El Hotel Mandarin Oriental, en un edificio reconstruido en los años 1950. El rey Alfons XIII inauguró el club el 26 de octubre de 1926."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Antic_Banco_Hispano_Americano"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Mandarin Oriental hotel brand may change: verify current operator before use"
+  },
+  "Q21903368": {
+   "title": {
+    "en": "Casa Pau de Barnola",
+    "pt": "Casa Pau de Barnola",
+    "es": "Casa Pau de Barnola"
+   },
+   "en": {
+    "hook": "Pau de Barnola built Escudellers 9 from scratch in 1847 and soon added numbers 7 and 5. Who drew the first house?",
+    "more": "Master builder Antoni Blanch. Joan Soler i Cortina and Pau Martorell signed the later extensions of 1852 and 1857."
+   },
+   "pt": {
+    "hook": "Pau de Barnola construiu Escudellers 9 do zero em 1847 e logo acrescentou os números 7 e 5. Quem desenhou a primeira casa?",
+    "more": "O mestre de obras Antoni Blanch. Joan Soler i Cortina e Pau Martorell assinaram as ampliações de 1852 e 1857."
+   },
+   "es": {
+    "hook": "Pau de Barnola construyó Escudellers 9 de nueva planta en 1847 y pronto añadió los números 7 y 5. ¿Quién dibujó la primera casa?",
+    "more": "El maestro de obras Antoni Blanch. Joan Soler i Cortina y Pau Martorell firmaron las ampliaciones de 1852 y 1857."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_de_Barnola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124407186": {
+   "title": {
+    "en": "Casa-fàbrica Bonaplata",
+    "pt": "Casa-fàbrica Bonaplata",
+    "es": "Casa-fábrica Bonaplata"
+   },
+   "en": {
+    "hook": "This thousand-square-metre Sant Pere parcel once held a calico print works between Més Baix and Mitjà. Who assembled the plot in the 1700s?",
+    "more": "The Just family of clothiers, buying towards the Rec Comtal from 1661 and adding neighbours through 1765 under Francesc Just."
+   },
+   "pt": {
+    "hook": "Este solar de mais de mil m² em Sant Pere já abrigou uma fábrica de indianas entre Més Baix e Mitjà. Quem reuniu a parcela no século XVIII?",
+    "more": "A família Just de paraires, comprando rumo ao Rec Comtal desde 1661 e somando vizinhos até 1765 sob Francesc Just."
+   },
+   "es": {
+    "hook": "Este solar de más de mil m² en Sant Pere alojó una fábrica de indianas entre Més Baix y Mitjà. ¿Quién reunió la parcela en el siglo XVIII?",
+    "more": "La familia Just de paraires, comprando hacia el Rec Comtal desde 1661 y sumando vecinos hasta 1765 bajo Francesc Just."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Bonaplata"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112874409": {
+   "skip": "mostly disappeared: Casa-fàbrica Tresserras; only a façade fragment survives on Nou de Sant Francesc"
+  },
+  "Q124647091": {
+   "skip": "disappeared: Formentí-Ortells calico factory; buildings gone"
+  },
+  "Q15144030": {
+   "title": {
+    "en": "Cascada of Ciutadella Park",
+    "pt": "Cascata do Parc de la Ciutadella",
+    "es": "Cascada del Parque de la Ciudadela"
+   },
+   "en": {
+    "hook": "The monumental Cascada rose between 1875 and 1888 to Josep Fontserè's design. Who handled the waterworks as a young student?",
+    "more": "Antoni Gaudí, who also shaped an artificial grotto under the ensemble. Sculpture was added for the 1888 Exposition."
+   },
+   "pt": {
+    "hook": "A Cascada monumental foi erguida entre 1875 e 1888 segundo o desenho de Josep Fontserè. Quem cuidou da hidráulica ainda estudante?",
+    "more": "Antoni Gaudí, que também modelou uma gruta artificial sob o conjunto. A escultura veio para a Exposição de 1888."
+   },
+   "es": {
+    "hook": "La Cascada monumental se levantó entre 1875 y 1888 según el diseño de Josep Fontserè. ¿Quién hizo la hidráulica aún estudiante?",
+    "more": "Antoni Gaudí, que también modeló una gruta artificial bajo el conjunto. La escultura se añadió para la Exposición de 1888."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cascada_del_Parc_de_la_Ciutadella",
+    "https://es.wikipedia.org/wiki/Cascada_del_Parque_de_la_Ciudadela"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q26776970": {
+   "title": {
+    "en": "FCC headquarters building",
+    "pt": "Sede da Fomento de Construcciones y Contratas",
+    "es": "Sede de Fomento de Construcciones y Contratas"
+   },
+   "en": {
+    "hook": "Jaume Torres i Grau designed this Balmes office block in 1924 for Foment d'Obres i Construccions. What prize did it win in 1925?",
+    "more": "The City's artistic buildings contest; a commemorative plaque remains. It is a clear example of classicist Noucentisme."
+   },
+   "pt": {
+    "hook": "Jaume Torres i Grau projetou este bloco de escritórios na Balmes em 1924 para a Foment d'Obres i Construccions. Que prêmio ganhou em 1925?",
+    "more": "O concurso municipal de edifícios artísticos; ainda há uma placa. É um exemplo claro do Noucentisme classicista."
+   },
+   "es": {
+    "hook": "Jaume Torres i Grau diseñó este bloque de oficinas en Balmes en 1924 para Foment d'Obres i Construccions. ¿Qué premio ganó en 1925?",
+    "more": "El concurso municipal de edificios artísticos; queda una placa. Es un claro ejemplo del Noucentisme clasicista."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_de_Fomento_de_Construcciones_y_Contratas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "office tenants change: verify current occupants before naming companies"
+  },
+  "Q3047573": {
+   "skip": "institution: Edicions 62 publishing house"
+  },
+  "Q8242922": {
+   "skip": "neighbourhood: Barri de la Mercè / Barri de Mar is a whole district, not a single place"
+  },
+  "Q107689443": {
+   "title": {
+    "en": "Carrer de l'Hospital",
+    "pt": "Carrer de l'Hospital",
+    "es": "Calle del Hospital"
+   },
+   "en": {
+    "hook": "This Raval street takes its name from the great Hospital de la Santa Creu founded in the 15th century. When did care leave the complex?",
+    "more": "In 1926. The Romea theatre opened here in 1863 on the former Sant Agustí convent grounds; the street also holds Hotel Sant Agustí."
+   },
+   "pt": {
+    "hook": "Esta rua do Raval deve o nome ao grande Hospital de la Santa Creu fundado no século XV. Quando o atendimento saiu do conjunto?",
+    "more": "Em 1926. O Teatre Romea abriu aqui em 1863 no solar do antigo convento de Sant Agustí; a rua também tem o Hotel Sant Agustí."
+   },
+   "es": {
+    "hook": "Esta calle del Raval debe su nombre al gran Hospital de la Santa Creu fundado en el siglo XV. ¿Cuándo dejó el complejo la atención sanitaria?",
+    "more": "En 1926. El Teatro Romea abrió aquí en 1863 en el solar del antiguo convento de Sant Agustí; la calle también aloja el Hotel Sant Agustí."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_Hospital_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q678668": {
+   "title": {
+    "en": "Universitat metro station",
+    "pt": "Estação de metro Universitat",
+    "es": "Estación de metro Universitat"
+   },
+   "en": {
+    "hook": "Universitat on metro L1 opened in 1926 as part of the first Ferrocarril Metropolità Transversal stretch. When did L2 arrive?",
+    "more": "In 1995, when the station was also adapted for reduced mobility. L1 platforms sit one above the other for lack of space."
+   },
+   "pt": {
+    "hook": "Universitat na L1 do metrô abriu em 1926 no primeiro trecho do Ferrocarril Metropolità Transversal. Quando chegou a L2?",
+    "more": "Em 1995, quando a estação também foi adaptada para mobilidade reduzida. As plataformas da L1 ficam uma sobre a outra por falta de espaço."
+   },
+   "es": {
+    "hook": "Universitat en la L1 del metro abrió en 1926 en el primer tramo del Ferrocarril Metropolità Transversal. ¿Cuándo llegó la L2?",
+    "more": "En 1995, cuando la estación también se adaptó a movilidad reducida. Los andenes de la L1 están uno sobre otro por falta de espacio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_d%27Universitat"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "metro access and layout can change: verify current lines and exits before use"
+  }
+ }
+}
