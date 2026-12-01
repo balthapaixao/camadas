@@ -487,11 +487,17 @@ async function next(){
 async function playNow(p,trigger){
   S.current=null; speechSynthesis.cancel(); S.queue=S.queue.filter(q=>q.key!==p.key); await play(p,trigger);
 }
-// Corta o texto no fim de uma frase, até max caracteres.
+// Gancho curto: frases inteiras até max caracteres. Se a primeira frase já passa disso (comum na
+// Wikipédia, que abre com uma definição longa), corta na última vírgula e fecha com ponto.
+// Devolve o texto e quantos caracteres da fonte foram usados, para "Conta mais" continuar dali.
 function clip(text,max){
-  if(text.length<=max) return text;
-  const cut=text.slice(0,max), end=Math.max(cut.lastIndexOf(". "),cut.lastIndexOf("! "),cut.lastIndexOf("? "));
-  return end>60?cut.slice(0,end+1):cut.replace(/\s+\S*$/,"")+"…";
+  if(text.length<=max) return {text,used:text.length};
+  const cut=text.slice(0,max);
+  const end=Math.max(cut.lastIndexOf(". "),cut.lastIndexOf("! "),cut.lastIndexOf("? "));
+  if(end>60) return {text:cut.slice(0,end+1),used:end+1};
+  const comma=cut.lastIndexOf(", ");
+  if(comma>80) return {text:cut.slice(0,comma)+".",used:comma+1};
+  const sp=cut.lastIndexOf(" "); return {text:cut.slice(0,sp)+"…",used:sp};
 }
 async function play(p,trigger,deeper){
   // v3: cada fala tem um número; o fim de uma fala cancelada (ex.: "Conta mais" no meio do gancho)
@@ -504,13 +510,14 @@ async function play(p,trigger,deeper){
     text=p.text||"";
     if(p.src==="wiki"){ try{ text=await fetchExtract(p,HOOK_SENTENCES)||p.desc }catch(e){ text=p.desc||"" } }
     if(!text) text=p.kind?`${p.kind} sem texto registrado.`:"";
-    text=clip(text,HOOK_MAX_CHARS); p.hook=text; spoken=`${p.title}. ${text}`;
+    const c=clip(text,HOOK_MAX_CHARS); text=c.text; p.hook=text; p.hookUsed=c.used;
+    spoken=`${p.title}. ${text}`;
     if(p.src==="wiki"&&!S.cueDone){ spoken+=" Quer mais? Toque em Conta mais."; S.cueDone=true; extra.cue=1 }
   } else {
     let full="";
     try{ full=await fetchExtract(p,MORE_SENTENCES) }catch(e){}
-    const hook=(p.hook||"").replace(/…$/,"");
-    let rest=full.startsWith(hook)?full.slice(hook.length).trim():full;
+    let rest=full.slice(p.hookUsed||0).replace(/^[\s,;:.]+/,"").trim();
+    if(rest) rest=rest[0].toUpperCase()+rest.slice(1);
     if(rest.length<20) rest="A fonte não traz mais nada sobre este lugar.";
     text=(p.hook?p.hook+"\n\n":"")+rest; spoken=rest;
   }
