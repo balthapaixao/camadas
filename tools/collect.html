@@ -35,16 +35,18 @@ const ANCHORS = {
 };
 const SKIP_TYPES=/^(city|adm|country|state|region|continent|globe|railwaystation)/;
 const NOT_PLACE=/^(L\d+ |Línia \d|Línea \d|Line \d|Linha |Metro de|Metro of|Metropolitano|Bombardeig|Bombardeo|Bombing of|Bombardeamento)/i;
+// Whole cities, regions, countries and events that some languages geotag without a type.
+const NOT_PLACE_TITLE=/^(Portugal|Lisboa|Lisbon|Lisbonne|Barcelona|Barcelone|Catalunya|Cataluña|Catalonia|Espanya|España|Spain|Espanha)$|regic|derail|descarril|atentado|atemptat|attack|massacre|massacr|incêndio|incendio|incendi |fire of|terramoto|terremoto|earthquake/i;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const out=t=>{document.getElementById("out").textContent=t};
 let last=null;
 
-async function api(lang,params,tries=4){
+async function api(lang,params,tries=7){
   const u=new URL(`https://${lang}.wikipedia.org/w/api.php`);
   for(const [k,v] of Object.entries({format:"json",formatversion:2,origin:"*",maxlag:5,...params})) u.searchParams.set(k,v);
   for(let i=0;i<tries;i++){
     try{ const r=await fetch(u); const j=await r.json(); if(!j.error) return j; }catch(e){}
-    await sleep(800*(i+1));
+    await sleep(1500*(i+1)); // Wikipedia search answers "too busy" in bursts
   }
   throw new Error(`api ${lang} ${JSON.stringify(params).slice(0,80)}`);
 }
@@ -74,7 +76,7 @@ async function collect(cityKey,{log=out}={}){
         if(g.type&&SKIP_TYPES.test(g.type)) continue;
         if(g.dim&&g.dim>=10000) continue;
         if(g.type==="event") continue; // events (accidents, attacks, regicide) are not places; they belong in memoria/<city>.md with care notes
-        if(NOT_PLACE.test(g.title)) continue;
+        if(NOT_PLACE.test(g.title)||NOT_PLACE_TITLE.test(g.title)) continue;
         pages.set(g.pageid,{pageid:g.pageid,title:g.title,lat:g.lat,lon:g.lon,type:g.type||""});
       }
       log(`${C.name}: ${lang} ${pages.size} articles…`);
