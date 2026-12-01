@@ -1,0 +1,395 @@
+{
+ "batch": "bcn-022",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q8262593": {
+   "title": {
+    "en": "Capella d'en Marcús",
+    "pt": "Capela d'en Marcús",
+    "es": "Capilla de Marcús"
+   },
+   "en": {
+    "hook": "This Romanesque corner chapel on Carders once sat with a travellers' hostel and poor hospital. Who funded the works?",
+    "more": "Burgher Bernat Marcús. The bishop authorised it in 1147; building seems to have run from 1166 to 1188. It later housed the confraternity of horse and foot couriers, an early postal body."
+   },
+   "pt": {
+    "hook": "Esta capela românica na esquina dos Carders ficava com albergue de viajantes e hospital de pobres. Quem financiou as obras?",
+    "more": "O burguês Bernat Marcús. O bispo autorizou em 1147; as obras teriam corrido de 1166 a 1188. Depois sediou a confraria dos correios a cavalo e a pé, organização postal precoce."
+   },
+   "es": {
+    "hook": "Esta capilla románica en la esquina de Carders iba con un albergue de viajeros y hospital de pobres. ¿Quién sufragó las obras?",
+    "more": "El burgués Bernat Marcús. El obispo autorizó en 1147; las obras parecen ir de 1166 a 1188. Luego sedió la cofradía de correos a caballo y a pie, organización postal temprana."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Capella_d%27en_Marc%C3%BAs",
+    "https://en.wikipedia.org/wiki/Marc%C3%B9s_Chapel"
+   ],
+   "confidence": "high"
+  },
+  "Q5654151": {
+   "title": {
+    "en": "Monument to Antonio López",
+    "pt": "Monumento a Antonio López",
+    "es": "Monumento a Antonio López"
+   },
+   "en": {
+    "hook": "Before the Llotja, a pedestal once carried a statue of shipping magnate Antonio López y López, first Marquis of Comillas, inaugurated in 1884.",
+    "more": "Josep Oriol Mestres designed the base; Venanci Vallmitjana and others sculpted the first figure. Destroyed in the Civil War and remade by Frederic Marès in the 1940s, the statue was removed in 2018 over López's slave-trading past."
+   },
+   "pt": {
+    "hook": "Diante da Llotja, um pedestal já sustentou a estátua do magnata Antonio López y López, primeiro marquês de Comillas, inaugurada em 1884.",
+    "more": "Josep Oriol Mestres desenhou a base; Venanci Vallmitjana e outros fizeram a figura inicial. Destruída na Guerra Civil e refeita por Frederic Marès nos anos 1940, a estátua foi retirada em 2018 pelo passado esclavagista de López."
+   },
+   "es": {
+    "hook": "Ante la Llotja, un pedestal sostuvo la estatua del magnate Antonio López y López, primer marqués de Comillas, inaugurada en 1884.",
+    "more": "Josep Oriol Mestres diseñó la base; Venanci Vallmitjana y otros esculpieron la figura primera. Destruida en la Guerra Civil y rehecha por Frederic Marès en los años 1940, la estatua se retiró en 2018 por el pasado esclavista de López."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Monument_a_Antonio_L%C3%B3pez",
+    "https://es.wikipedia.org/wiki/A_L%C3%B3pez_y_L%C3%B3pez"
+   ],
+   "confidence": "high",
+   "care": "Serious tone on slavery and public memory; state the removal as fact without a quiz or partisan framing."
+  },
+  "Q25434170": {
+   "skip": "disappeared convent; site is today's Plaça d'Idrissa Diallo"
+  },
+  "Q130533206": {
+   "title": {
+    "en": "Casa Carles Ramon",
+    "pt": "Casa Carles Ramon",
+    "es": "Casa Carles Ramon"
+   },
+   "en": {
+    "hook": "This Via Laietana corner block rises seven storeys with a mansard top. Who projected it in 1932?",
+    "more": "Architect Antoni Millàs i Figuerola. Balconies stack on vertical axes, continuous on the corner; the second and sixth floors use balustrades, the rest metal rails."
+   },
+   "pt": {
+    "hook": "Este quarteirão de esquina na Via Laietana sobe sete andares com mansarda no topo. Quem o projetou em 1932?",
+    "more": "O arquiteto Antoni Millàs i Figuerola. As varandas alinham-se em eixos verticais, contínuas na esquina; o segundo e o sexto usam balaustradas, o resto grades metálicas."
+   },
+   "es": {
+    "hook": "Esta manzana de esquina en Via Laietana sube siete pisos con mansarda arriba. ¿Quién la proyectó en 1932?",
+    "more": "El arquitecto Antoni Millàs i Figuerola. Los balcones se alinean en ejes verticales, corridos en la esquina; el segundo y el sexto usan balaustradas, el resto barandillas metálicas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Carles_Ramon"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100349": {
+   "title": {
+    "en": "Casa Timoteu Capella",
+    "pt": "Casa Timoteu Capella",
+    "es": "Casa Timoteu Capella"
+   },
+   "en": {
+    "hook": "On Carrer del Call a merchant rebuilt an old house in 1848 as a wedding gift. Who paid the 11,500-pound contract?",
+    "more": "Timoteu Capella i Sabadell, after father Pau Capella leased the plot and hired master Domènec Jovell to demolish and rebuild. The lost project drawings have not survived."
+   },
+   "pt": {
+    "hook": "No Carrer del Call um comerciante reconstruiu uma casa antiga em 1848 como presente de casamento. Quem pagou o contrato de 11.500 libras?",
+    "more": "Timoteu Capella i Sabadell, depois que o pai Pau Capella tomou o lote em enfiteuse e contratou o mestre Domènec Jovell para derrubar e reconstruir. O projeto não sobreviveu."
+   },
+   "es": {
+    "hook": "En el carrer del Call un comerciante reedificó una casa antigua en 1848 como regalo de boda. ¿Quién pagó el contrato de 11.500 libras?",
+    "more": "Timoteu Capella i Sabadell, tras tomar el padre Pau Capella el solar en enfiteusis y contratar al maestro Domènec Jovell para derribar y reconstruir. El proyecto no se conserva."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Timoteu_Capella"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5101816": {
+   "title": {
+    "en": "Teatre Tívoli",
+    "pt": "Teatre Tívoli",
+    "es": "Teatro Tívoli"
+   },
+   "en": {
+    "hook": "One of the city's largest theatres sits on Carrer de Casp. Where did the Tívoli name begin before this hall?",
+    "more": "In the Jardines del Tívoli opened on Passeig de Gràcia in 1849, still outside the walls. A wooden summer theatre is attested from 1869; a covered brick theatre went up in 1880."
+   },
+   "pt": {
+    "hook": "Um dos maiores teatros da cidade fica na Carrer de Casp. Onde nasceu o nome Tívoli antes desta sala?",
+    "more": "Nos Jardines del Tívoli abertos no Passeig de Gràcia em 1849, ainda fora das muralhas. Há notícia de um teatro de verão de madeira desde 1869; um teatro de obra coberto subiu em 1880."
+   },
+   "es": {
+    "hook": "Uno de los teatros más grandes de la ciudad está en el carrer de Casp. ¿Dónde nació el nombre Tívoli antes de esta sala?",
+    "more": "En los Jardines del Tívoli abiertos en el Paseo de Gracia en 1849, aún fuera de las murallas. Hay constancia de un teatro de verano de madera desde 1869; un teatro de obra cubierto se alzó en 1880."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_T%C3%ADvoli_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_T%C3%ADvoli_%28Barcelona%29"
+   ],
+   "confidence": "high",
+   "validity": "working theatre: verify current programme before claiming shows tonight"
+  },
+  "Q109578291": {
+   "title": {
+    "en": "Casa Jaume Rusiñol",
+    "pt": "Casa Jaume Rusiñol",
+    "es": "Casa Jaume Rusiñol"
+   },
+   "en": {
+    "hook": "On Carrer de la Princesa this corner later held the Manlleu textile maker Jaume Rusiñol's office. Whose sons grew up linked to the house?",
+    "more": "Santiago Rusiñol i Prats and Albert Rusiñol i Prats, baptized after the grandparents. Jaume bought from Josep Sanmartí i Carlos in 1867; earlier Jeroni Granell i Barrera had enlarged the building."
+   },
+   "pt": {
+    "hook": "Nesta esquina da Carrer de la Princesa ficou o escritório do tecelão de Manlleu Jaume Rusiñol. Que filhos cresceram ligados à casa?",
+    "more": "Santiago Rusiñol i Prats e Albert Rusiñol i Prats, batizados com os nomes dos avós. Jaume comprou de Josep Sanmartí i Carlos em 1867; antes Jeroni Granell i Barrera ampliara o prédio."
+   },
+   "es": {
+    "hook": "En esta esquina del carrer de la Princesa estuvo el despacho del fabricante de Manlleu Jaume Rusiñol. ¿Qué hijos crecieron ligados a la casa?",
+    "more": "Santiago Rusiñol i Prats y Albert Rusiñol i Prats, bautizados con los nombres de los abuelos. Jaume compró a Josep Sanmartí i Carlos en 1867; antes Jeroni Granell i Barrera había ampliado el edificio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Jaume_Rusi%C3%B1ol"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q126088791": {
+   "title": {
+    "en": "Casa Artur Bulbena",
+    "pt": "Casa Artur Bulbena",
+    "es": "Casa Artur Bulbena"
+   },
+   "en": {
+    "hook": "This Beaux-Arts-tinged block on Via Laietana has five vertical window axes and a mansard attic. Who designed it in 1922?",
+    "more": "Architect Josep Maria Jordan, for merchant Artur Bulbena i Tusell. Ground floor holds a round-arched central door and two wide flat lintels."
+   },
+   "pt": {
+    "hook": "Este bloco de ar Beaux-Arts na Via Laietana tem cinco eixos de janelas e sótão com mansarda. Quem o projetou em 1922?",
+    "more": "O arquiteto Josep Maria Jordan, para o comerciante Artur Bulbena i Tusell. No rés do chão há porta central de arco pleno e duas grandes vergas retas."
+   },
+   "es": {
+    "hook": "Este bloque de aire Beaux Arts en Via Laietana tiene cinco ejes de ventanas y ático con mansarda. ¿Quién lo diseñó en 1922?",
+    "more": "El arquitecto Josep Maria Jordan, para el comerciante Artur Bulbena i Tusell. En planta baja hay puerta central de medio punto y dos grandes dinteles planos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Artur_Bulbena"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q141175918": {
+   "title": {
+    "en": "Josep Buch indianes factory",
+    "pt": "Fábrica de indianas Josep Buch",
+    "es": "Fábrica de indianas Josep Buch"
+   },
+   "en": {
+    "hook": "In 1763 a five-year indianes company formed with 7,000 pounds of capital. Which street still keeps a surviving piece?",
+    "more": "Carrer de les Moles 36; the Torrent de Jonqueres works (now Via Laietana 69) are gone. Partners included braid-maker Josep Buch and silk weaver Manuel Armengol under the Sant Gaietà name."
+   },
+   "pt": {
+    "hook": "Em 1763 uma companhia de indianas de cinco anos formou-se com 7.000 libras de capital. Que rua ainda guarda um pedaço sobrevivente?",
+    "more": "Carrer de les Moles 36; as obras do Torrent de Jonqueres (hoje Via Laietana 69) sumiram. Sócios incluíam o galoneiro Josep Buch e o tecelão de seda Manuel Armengol, sob o nome Sant Gaietà."
+   },
+   "es": {
+    "hook": "En 1763 una compañía de indianas a cinco años se formó con 7.000 libras de capital. ¿Qué calle conserva aún un fragmento?",
+    "more": "Carrer de les Moles 36; las obras del Torrent de Jonqueres (hoy Via Laietana 69) desaparecieron. Socios incluían al galonero Josep Buch y al tejedor de seda Manuel Armengol, bajo el nombre Sant Gaietà."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_d%27indianes_de_Josep_Buch%2C_Armengol_i_Cia"
+   ],
+   "confidence": "medium (single Catalan source; only Moles fragment survives)"
+  },
+  "Q21568918": {
+   "title": {
+    "en": "Casa Dorotea Plassa",
+    "pt": "Casa Dorotea Plassa",
+    "es": "Casa Dorotea Plassa"
+   },
+   "en": {
+    "hook": "A tavern-keeper rebuilt this Bonsuccés house in 1775 on former convent land. Who added the fourth floor in 1861?",
+    "more": "Descendant Dorotea Plassa, with architect Josep Simó i Fontcuberta. Ground floor still shows the old Esterería Prat shop sign and a projecting display window."
+   },
+   "pt": {
+    "hook": "Um taberneiro reconstruiu esta casa do Bonsuccés em 1775 em terreno de antigo convento. Quem acrescentou o quarto andar em 1861?",
+    "more": "A descendente Dorotea Plassa, com o arquiteto Josep Simó i Fontcuberta. No rés do chão ainda se vê o antigo letreiro Esterería Prat e a vitrine avançada."
+   },
+   "es": {
+    "hook": "Un tabernero reedificó esta casa de Bonsuccés en 1775 sobre suelo de un antiguo convento. ¿Quién añadió el cuarto piso en 1861?",
+    "more": "La descendiente Dorotea Plassa, con el arquitecto Josep Simó i Fontcuberta. En planta baja aún se ve el viejo rótulo Esterería Prat y el escaparate avanzado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dorotea_Plassa"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q121029393": {
+   "skip": "thin source: mostly genealogy, little concrete street story"
+  },
+  "Q131388918": {
+   "title": {
+    "en": "Cases Marcel·lí Girona",
+    "pt": "Cases Marcel·lí Girona",
+    "es": "Cases Marcel·lí Girona"
+   },
+   "en": {
+    "hook": "In 1884 Marcel·lí Girona opened an early stretch of what became Via Laietana on a former convent plot. Who designed the flanking houses?",
+    "more": "Architect Antoni Rovira i Rabassa, around Passatge del Pont de la Parra. When the avenue opened fully toward 1913 the odd-numbered side was demolished; even numbers remain."
+   },
+   "pt": {
+    "hook": "Em 1884 Marcel·lí Girona abriu um trecho precoce do que seria a Via Laietana no solar de um convento. Quem projetou as casas laterais?",
+    "more": "O arquiteto Antoni Rovira i Rabassa, em torno do Passatge del Pont de la Parra. Com a avenida definitiva por volta de 1913, o lado ímpar caiu; os pares restaram."
+   },
+   "es": {
+    "hook": "En 1884 Marcel·lí Girona abrió un tramo temprano de la futura Via Laietana en el solar de un convento. ¿Quién diseñó las casas laterales?",
+    "more": "El arquitecto Antoni Rovira i Rabassa, en torno al Passatge del Pont de la Parra. Al abrirse la avenida hacia 1913 se derribó el lado impar; quedan los pares."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Marcel%C2%B7l%C3%AD_Girona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170753": {
+   "title": {
+    "en": "Palau Fivaller",
+    "pt": "Palau Fivaller",
+    "es": "Palacio Fivaller"
+   },
+   "en": {
+    "hook": "Also called the palace of the Count of Darnius, this casal has housed the Institut Agrícola Català de Sant Isidre since which year?",
+    "more": "Since 1932. The house was damaged in the 1713–1714 siege; Serafina de Còdol then hired joiner Francesc Estruch and master Josep Sors for repairs."
+   },
+   "pt": {
+    "hook": "Também chamado palácio do Conde de Darnius, este casal abriga o Institut Agrícola Català de Sant Isidre desde que ano?",
+    "more": "Desde 1932. A casa sofreu no cerco de 1713–1714; Serafina de Còdol então contratou o carpinteiro Francesc Estruch e o mestre Josep Sors para os reparos."
+   },
+   "es": {
+    "hook": "También llamado palacio del Conde de Darnius, este casal alberga el Institut Agrícola Català de Sant Isidre desde qué año?",
+    "more": "Desde 1932. La casa sufrió en el sitio de 1713–1714; Serafina de Còdol encargó entonces al carpintero Francesc Estruch y al maestro Josep Sors las reparaciones."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Fivaller"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11008618": {
+   "skip": "disappeared church: demolished in 1868 for City Hall expansion"
+  },
+  "Q2890004": {
+   "title": {
+    "en": "Porxos d'en Xifré",
+    "pt": "Porxos d'en Xifré",
+    "es": "Porches de Xifré"
+   },
+   "en": {
+    "hook": "Facing the Llotja, this whole island of porched houses rose after the sea wall came down. Who bought every plot in 1835–36?",
+    "more": "Indianos magnate Josep Xifré i Casas, at Crown auctions. Architects Josep Buxareu and Francesc Vila signed the block plans; building ran 1836–1840 under engineer Josep Massanès's Pla de Palau scheme."
+   },
+   "pt": {
+    "hook": "De frente à Llotja, esta ilha inteira de casas com pórtico subiu após a queda da muralha do mar. Quem comprou todos os lotes em 1835–36?",
+    "more": "O magnata indiano Josep Xifré i Casas, nos leilões da Coroa. Os arquitetos Josep Buxareu e Francesc Vila assinaram as plantas; a obra foi de 1836 a 1840 no plano de Josep Massanès para o Pla de Palau."
+   },
+   "es": {
+    "hook": "Frente a la Llotja, toda esta isla de casas con porche se alzó tras derribar la muralla de mar. ¿Quién compró todos los solares en 1835–36?",
+    "more": "El magnate indiano Josep Xifré i Casas, en subastas de la Corona. Los arquitectos Josep Buxareu y Francesc Vila firmaron los planos; la obra fue de 1836 a 1840 bajo el plan de Josep Massanès para el Pla de Palau."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Porxos_d%27en_Xifr%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q9035018": {
+   "title": {
+    "en": "LGBT repression memorial",
+    "pt": "Memorial LGBT reprimido",
+    "es": "Monumento a gais, lesbianas y transexuales represaliados"
+   },
+   "en": {
+    "hook": "In Parc de la Ciutadella an inverted triangle of Montjuïc stone lies flat on a flowerbed, inaugurated on 21 March 2011 by the City Council.",
+    "more": "Municipal Parks designed it; a pink metal rim edges a triangle with a four-metre base and three-metre sides. The form recalls the mark forced on homosexual prisoners in Nazi camps, later reclaimed by LGBT movements."
+   },
+   "pt": {
+    "hook": "No Parc de la Ciutadella um triângulo invertido de pedra de Montjuïc repousa num canteiro, inaugurado em 21 de março de 2011 pela Câmara.",
+    "more": "Os Parques Municipais desenharam-no; uma orla metálica rosa envolve um triângulo de base de quatro metros e lados de três. A forma evoca a marca imposta a prisioneiros homossexuais nos campos nazistas, depois reivindicada pelo movimento LGBT."
+   },
+   "es": {
+    "hook": "En el Parc de la Ciutadella un triángulo invertido de piedra de Montjuïc yace en un parterre, inaugurado el 21 de marzo de 2011 por el Ayuntamiento.",
+    "more": "Parques y Jardines lo diseñó; un ribete metálico rosa bordea un triángulo de base de cuatro metros y lados de tres. La forma evoca la marca impuesta a prisioneros homosexuales en los campos nazis, luego reivindicada por el movimiento LGBT."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Monumento_en_memoria_de_los_gais%2C_lesbianas_y_personas_transexuales_represaliadas"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "care": "Serious memorial tone; no question, no political side-taking; do not turn repression into a quiz."
+  },
+  "Q122973627": {
+   "title": {
+    "en": "Casa Vilardell",
+    "pt": "Casa Vilardell",
+    "es": "Casa Vilardell"
+   },
+   "en": {
+    "hook": "This noucentista corner on Via Laietana now holds Hotel Ohla. Who drew the 1926 project for the Salas-Bulbena couple?",
+    "more": "Architect Joan A. Roig. After an Eusebi Bona remodel, Casa Vilardell stores opened on the lower floors on 21 September 1928, for the Mercè feast; the shop closed in the 1970s."
+   },
+   "pt": {
+    "hook": "Este canto noucentista na Via Laietana hoje abriga o Hotel Ohla. Quem desenhou o projeto de 1926 para o casal Salas-Bulbena?",
+    "more": "O arquiteto Joan A. Roig. Após reforma de Eusebi Bona, os armazéns Casa Vilardell abriram nos andares baixos em 21 de setembro de 1928, na Mercè; a loja fechou nos anos 1970."
+   },
+   "es": {
+    "hook": "Este rincón noucentista de Via Laietana aloja hoy el Hotel Ohla. ¿Quién trazó el proyecto de 1926 para el matrimonio Salas-Bulbena?",
+    "more": "El arquitecto Joan A. Roig. Tras una reforma de Eusebi Bona, los almacenes Casa Vilardell abrieron en los bajos el 21 de septiembre de 1928, por la Mercè; la tienda cerró en los años 1970."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Vilardell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Hotel Ohla occupancy: verify before naming the current hotel"
+  },
+  "Q21684181": {
+   "title": {
+    "en": "Carrer del Cometa",
+    "pt": "Carrer del Cometa",
+    "es": "Carrer del Cometa"
+   },
+   "en": {
+    "hook": "Neighbours say this street takes its name from a Sunday card game once played here. What did Joan Amades write about that?",
+    "more": "That locals excelled at the Cometa game until people named the street after it. Others link the name to Halley's Comet; by 1736 it was already Carrer de la Cometa."
+   },
+   "pt": {
+    "hook": "Vizinhos dizem que esta rua leva o nome de um jogo de cartas de domingo que se jogava aqui. O que Joan Amades escreveu sobre isso?",
+    "more": "Que os moradores se destacavam no jogo Cometa até a gente batizar a rua. Outros ligam o nome ao cometa Halley; em 1736 já era Carrer de la Cometa."
+   },
+   "es": {
+    "hook": "Los vecinos dicen que esta calle toma el nombre de un juego de cartas dominical que se jugaba aquí. ¿Qué escribió Joan Amades sobre eso?",
+    "more": "Que los vecinos destacaban en el juego del Cometa hasta que la gente nombró la calle. Otros lo ligan al cometa Halley; en 1736 ya era Carrer de la Cometa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Cometa"
+   ],
+   "confidence": "medium (single Catalan source; folk etymology)"
+  },
+  "Q115571122": {
+   "skip": "municipal sports centre: facilities list, thin story for a walking hook"
+  },
+  "Q23857223": {
+   "title": {
+    "en": "Cases Rocamora",
+    "pt": "Cases Rocamora",
+    "es": "Casas Rocamora"
+   },
+   "en": {
+    "hook": "On Passeig de Gràcia and Casp, candle-maker Antoni Rocamora bought three plots that included café and theatre entrances. When did he seek building leave?",
+    "more": "In 1914, for three houses by architect Joaquim Bassegoda. Between 1863 and 1883 the Prado Catalán stood here; Café and Teatre Novedades arrived in 1884."
+   },
+   "pt": {
+    "hook": "No Passeig de Gràcia com Casp, o cerieiro Antoni Rocamora comprou três lotes que incluíam entradas de café e teatro. Quando pediu licença para construir?",
+    "more": "Em 1914, para três casas do arquiteto Joaquim Bassegoda. Entre 1863 e 1883 esteve aqui o Prado Catalán; o Café e o Teatre Novedades chegaram em 1884."
+   },
+   "es": {
+    "hook": "En el Passeig de Gràcia con Casp, el cerero Antoni Rocamora compró tres parcelas que incluían entradas de café y teatro. ¿Cuándo pidió licencia para construir?",
+    "more": "En 1914, para tres casas del arquitecto Joaquim Bassegoda. Entre 1863 y 1883 estuvo aquí el Prado Catalán; el Café y el Teatre Novedades llegaron en 1884."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Rocamora"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

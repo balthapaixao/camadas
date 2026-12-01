@@ -1,0 +1,377 @@
+{
+ "batch": "bcn-021",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q17043321": {
+   "skip": "closed museum (October 2016); no longer a walkable attraction under this name"
+  },
+  "Q115775077": {
+   "skip": "disappeared building: Rambla house demolished"
+  },
+  "Q19848811": {
+   "title": {
+    "en": "Carrer de la Princesa",
+    "pt": "Carrer de la Princesa",
+    "es": "Carrer de la Princesa"
+   },
+   "en": {
+    "hook": "This street links Via Laietana to Passeig de Picasso and continues the axis toward La Rambla. Who was it named for?",
+    "more": "Infanta Isabel de Borbón y Borbón, daughter of Isabel II and princess of Asturias, born in 1851, two years before the street opened. In 1932 it was briefly Pablo Iglesias; the old name returned in 1939."
+   },
+   "pt": {
+    "hook": "Esta rua liga a Via Laietana ao Passeig de Picasso e continua o eixo até a Rambla. Em homenagem a quem recebeu o nome?",
+    "more": "A infanta Isabel de Borbón y Borbón, filha de Isabel II e princesa das Astúrias, nascida em 1851, dois anos antes da inauguração. Em 1932 foi brevemente Pablo Iglesias; o nome antigo voltou em 1939."
+   },
+   "es": {
+    "hook": "Esta calle une Via Laietana con el Passeig de Picasso y sigue el eje hacia La Rambla. ¿En honor a quién se nombró?",
+    "more": "La infanta Isabel de Borbón y Borbón, hija de Isabel II y princesa de Asturias, nacida en 1851, dos años antes de la inauguración. En 1932 fue brevemente Pablo Iglesias; el nombre antiguo volvió en 1939."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_la_Princesa_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q21903367": {
+   "title": {
+    "en": "Casa Josep Molleras",
+    "pt": "Casa Josep Molleras",
+    "es": "Casa Josep Molleras"
+   },
+   "en": {
+    "hook": "When Carrer de Ferran was cut through, the city expropriated part of this house in 1847. Who designed the new Ferran front?",
+    "more": "Architect Miquel Garriga i Roca; the new body finished in 1852, a date still on an interior lobby door. In 1881 Josep Marimon i Cot remade the ground floor with cast-iron structure to join the Call building."
+   },
+   "pt": {
+    "hook": "Quando abriram a Carrer de Ferran, a cidade expropriou parte desta casa em 1847. Quem projetou a nova fachada para Ferran?",
+    "more": "O arquiteto Miquel Garriga i Roca; o corpo novo terminou em 1852, data ainda numa porta do vestíbulo. Em 1881 Josep Marimon i Cot reformou o rés do chão com estrutura de ferro fundido para unir o prédio do Call."
+   },
+   "es": {
+    "hook": "Al abrir el carrer de Ferran, la ciudad expropió parte de esta casa en 1847. ¿Quién diseñó el nuevo frente a Ferran?",
+    "more": "El arquitecto Miquel Garriga i Roca; el cuerpo nuevo acabó en 1852, fecha aún en una puerta del vestíbulo. En 1881 Josep Marimon i Cot reformó la planta baja con estructura de fundición para unir el edificio del Call."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Molleras"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3756831": {
+   "title": {
+    "en": "Call of Barcelona",
+    "pt": "Call de Barcelona",
+    "es": "Call de Barcelona"
+   },
+   "en": {
+    "hook": "This Gothic Quarter sector was the heart of Barcelona's Jewish community from the 7th to the 14th century, among the peninsula's most important aljamas.",
+    "more": "In Catalan, call points to a little street or alley, later the Jewish street grid. An old synagogue has been found here and is open to the public. The 1391 antisemitic assault forced conversions and killed many."
+   },
+   "pt": {
+    "hook": "Este setor do Bairro Gótico foi o coração da comunidade judaica de Barcelona do século VII ao XIV, uma das aljamas mais importantes da península.",
+    "more": "Em catalão, call aponta a um beco ou rua estreita, depois ao conjunto judaico. Aqui acharam uma sinagoga antiga, aberta ao público. O assalto antissemita de 1391 forçou conversões e matou muita gente."
+   },
+   "es": {
+    "hook": "Este sector del Barrio Gótico fue el corazón de la comunidad judía de Barcelona del siglo VII al XIV, una de las aljamas más importantes de la península.",
+    "more": "En catalán, call remite a un callejón, luego al conjunto de calles judías. Aquí se halló una antigua sinagoga, abierta al público. El asalto antisemita de 1391 forzó conversiones y mató a muchos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Call_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Barrio_jud%C3%ADo_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Jewish_quarter_%28Barcelona%29"
+   ],
+   "confidence": "high",
+   "care": "Serious tone on the 1391 assault and forced conversions; no guessing game, no political framing."
+  },
+  "Q128789927": {
+   "skip": "disappeared building: site now later housing blocks"
+  },
+  "Q126088778": {
+   "title": {
+    "en": "Casa Joan Güell i Baucells",
+    "pt": "Casa Joan Güell i Baucells",
+    "es": "Casa Joan Güell i Baucells"
+   },
+   "en": {
+    "hook": "On Plaça de Sant Josep Oriol this house was leased in emphyteusis in 1724 to notary Bonaventura Olzina. Who rebuilt it in 1858?",
+    "more": "Master builder Josep Calçada, for Joan Güell i Baucells. Earlier, in 1833, procurator Joan Puiggarí bought it from Manuel Olzina and had it remodelled."
+   },
+   "pt": {
+    "hook": "Nesta casa da Plaça de Sant Josep Oriol, em 1724 a finca foi dada em enfiteuse ao notário Bonaventura Olzina. Quem a reconstruiu em 1858?",
+    "more": "O mestre de obras Josep Calçada, para Joan Güell i Baucells. Antes, em 1833, o procurador Joan Puiggarí a comprou de Manuel Olzina e a reformou."
+   },
+   "es": {
+    "hook": "En esta casa de la Plaça de Sant Josep Oriol, en 1724 la finca se estableció en enfiteusis al notario Bonaventura Olzina. ¿Quién la reedificó en 1858?",
+    "more": "El maestro de obras Josep Calçada, para Joan Güell i Baucells. Antes, en 1833, el procurador Joan Puiggarí la compró a Manuel Olzina y la reformó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_G%C3%BCell_i_Baucells"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11916426": {
+   "title": {
+    "en": "Círcol Maldà",
+    "pt": "Círcol Maldà",
+    "es": "Círculo Maldá"
+   },
+   "en": {
+    "hook": "Inside Palau Maldà on Carrer del Pi, a tiny hall hosts concerts and intimate theatre. Who turned a palace room into this stage?",
+    "more": "Musician Alfonso Vilallonga, heir of the barons of Maldà, in the mid-1980s. The room holds about 70 people and keeps aristocratic salon décor."
+   },
+   "pt": {
+    "hook": "Dentro do Palau Maldà na Carrer del Pi, uma sala miúda acolhe concertos e teatro íntimo. Quem transformou um cômodo do palácio neste palco?",
+    "more": "O músico Alfonso Vilallonga, herdeiro dos barões de Maldà, em meados dos anos 1980. Cabe cerca de 70 pessoas e mantém a decoração de salão aristocrático."
+   },
+   "es": {
+    "hook": "Dentro del Palau Maldà en el carrer del Pi, una sala diminuta acoge conciertos y teatro íntimo. ¿Quién convirtió una estancia del palacio en este escenario?",
+    "more": "El músico Alfonso Vilallonga, heredero de los barones de Maldà, a mediados de los años 1980. Cabe unas 70 personas y conserva la decoración de salón aristocrático."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/C%C3%ADrculo_Mald%C3%A1"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living theatre programme: verify it still stages shows here before narrating as open"
+  },
+  "Q19257198": {
+   "title": {
+    "en": "Paviments Escofet",
+    "pt": "Paviments Escofet",
+    "es": "Paviments Escofet"
+   },
+   "en": {
+    "hook": "The shopfront on Ronda de la Universitat still shows Escofet's artificial-stone panels. When did the firm leave this address?",
+    "more": "In 2009; soon after an organic-products shop moved in, keeping Josep Pascó's exterior. Escofet had made hydraulic cement tiles since 1886; this showroom décor arrived from an earlier site in 1920."
+   },
+   "pt": {
+    "hook": "A fachada na Ronda de la Universitat ainda mostra os painéis de pedra artificial da Escofet. Quando a empresa saiu deste endereço?",
+    "more": "Em 2009; pouco depois entrou uma loja de produtos ecológicos, mantendo o exterior de Josep Pascó. A Escofet fazia ladrilhos hidráulicos desde 1886; esta decoração veio de um local anterior em 1920."
+   },
+   "es": {
+    "hook": "El escaparate de la Ronda de la Universitat aún muestra los paneles de piedra artificial de Escofet. ¿Cuándo dejó la empresa esta dirección?",
+    "more": "En 2009; poco después se instaló una tienda de productos ecológicos, conservando el exterior de Josep Pascó. Escofet hacía pavimentos hidráulicos desde 1886; esta decoración llegó de un local anterior en 1920."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Paviments_Escofet"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "current tenant after Escofet left in 2009: verify before naming the present shop"
+  },
+  "Q99509439": {
+   "title": {
+    "en": "Monument to Santiago Rusiñol",
+    "pt": "Monumento a Santiago Rusiñol",
+    "es": "Monumento a Santiago Rusiñol"
+   },
+   "en": {
+    "hook": "On Placeta de la Puntual a bust remembers painter-writer Santiago Rusiñol. Who sculpted it, and when was it finally unveiled?",
+    "more": "Friend Enric Clarasó made the bust; official delay held the inauguration to 1935. It first stood on Avinguda de l'Estadi at Montjuïc, was removed for the 1992 Olympics works, then resettled here in 1995–96."
+   },
+   "pt": {
+    "hook": "Na Placeta de la Puntual um busto lembra o pintor-escritor Santiago Rusiñol. Quem o esculpiu, e quando enfim foi inaugurado?",
+    "more": "O amigo Enric Clarasó fez o busto; a demora oficial atrasou a inauguração até 1935. Primeiro ficou na Avinguda de l'Estadi em Montjuïc, saiu pelas obras de 1992 e foi recolocada aqui em 1995–96."
+   },
+   "es": {
+    "hook": "En la Placeta de la Puntual un busto recuerda al pintor-escritor Santiago Rusiñol. ¿Quién lo esculpió, y cuándo se inauguró al fin?",
+    "more": "El amigo Enric Clarasó hizo el busto; la demora oficial retrasó la inauguración hasta 1935. Primero estuvo en la Avinguda de l'Estadi de Montjuïc, se retiró por las obras de 1992 y se reubicó aquí en 1995–96."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Santiago_Rusi%C3%B1ol"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q44611470": {
+   "title": {
+    "en": "Building of the Royal Academy of Sciences and Arts",
+    "pt": "Edifício da Real Academia de Ciências e Artes",
+    "es": "Edificio de la Real Academia de Ciencias y Artes"
+   },
+   "en": {
+    "hook": "On La Rambla this academy building, catalogued as a national cultural asset, now shares the site with Teatre Poliorama. When did RACAB first settle here?",
+    "more": "In 1786 it took the northern part of the former Jesuit Col·legi de Cordelles in emphyteusis. After that college was demolished, president Julián Casaña asked in 1878 for a reform by Josep Oriol Mestres."
+   },
+   "pt": {
+    "hook": "Nesta Rambla o prédio da academia, bem de interesse nacional, hoje divide o sítio com o Teatre Poliorama. Quando a RACAB se instalou aqui?",
+    "more": "Em 1786 obteve em enfiteuse a parte norte do antigo Col·legi de Cordelles dos jesuítas. Depois do derrube, o presidente Julián Casaña pediu em 1878 a reforma a Josep Oriol Mestres."
+   },
+   "es": {
+    "hook": "En La Rambla este edificio de la academia, bien de interés nacional, comparte el solar con el Teatre Poliorama. ¿Cuándo se instaló aquí la RACAB?",
+    "more": "En 1786 obtuvo en enfiteusis la parte norte del antiguo Col·legi de Cordelles jesuita. Tras el derribo, el presidente Julián Casaña pidió en 1878 la reforma a Josep Oriol Mestres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_de_la_Reial_Acad%C3%A8mia_de_Ci%C3%A8ncies_i_Arts_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Teatre Poliorama occupancy: verify before naming current theatre use"
+  },
+  "Q11163699": {
+   "title": {
+    "en": "Pla de Palau",
+    "pt": "Pla de Palau",
+    "es": "Pla de Palau"
+   },
+   "en": {
+    "hook": "This waterfront square was a medieval trade hub and, from the 18th century, a new political centre. What grain porch did the Consell de Cent build here?",
+    "more": "The porxo del forment between 1387 and 1389, later turned into the Hala dels Draps. The square grew from beach fill toward the islets of Maians and Puig de les Falzies."
+   },
+   "pt": {
+    "hook": "Esta praça à beira-mar foi eixo comercial medieval e, a partir do século XVIII, novo centro político. Que alpendre de cereal o Consell de Cent ergueu aqui?",
+    "more": "O porxo del forment entre 1387 e 1389, depois virado Hala dels Draps. A praça nasceu do aterramento da praia rumo aos ilhotes de Maians e Puig de les Falzies."
+   },
+   "es": {
+    "hook": "Esta plaza marítima fue eje comercial medieval y, desde el siglo XVIII, nuevo centro político. ¿Qué porche del grano construyó aquí el Consell de Cent?",
+    "more": "El porxo del forment entre 1387 y 1389, luego convertido en la Hala dels Draps. La plaza nació del ensanche de la playa hacia los islotes de Maians y Puig de les Falzies."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla_de_Palau_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q9082183": {
+   "title": {
+    "en": "Teatre Novedades",
+    "pt": "Teatre Novedades",
+    "es": "Teatro Novedades"
+   },
+   "en": {
+    "hook": "On Carrer de Casp this hall seated about 1,600, just behind the Liceu and Tívoli. When did the Novedades finally close?",
+    "more": "On 1 May 2006, after a 1992 return to theatre following years as a cinema. Opened in 1869, it was among the city's busiest stages until the Civil War."
+   },
+   "pt": {
+    "hook": "Na Carrer de Casp esta sala cabia cerca de 1.600 pessoas, só atrás do Liceu e do Tívoli. Quando o Novedades fechou de vez?",
+    "more": "Em 1 de maio de 2006, depois de voltar ao teatro em 1992 tras anos de cinema. Aberto em 1869, foi um dos palcos mais ativos até a Guerra Civil."
+   },
+   "es": {
+    "hook": "En el carrer de Casp esta sala cabía unas 1.600 personas, solo detrás del Liceu y el Tívoli. ¿Cuándo cerró definitivamente el Novedades?",
+    "more": "El 1 de mayo de 2006, tras volver al teatro en 1992 después de años de cine. Abierto en 1869, fue uno de los escenarios más activos hasta la Guerra Civil."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Novedades_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Novedades_%28Barcelona%29"
+   ],
+   "confidence": "high",
+   "validity": "theatre closed 2006: narrate as former house, not a working venue"
+  },
+  "Q122948343": {
+   "title": {
+    "en": "Cases Jeroni Rabassa",
+    "pt": "Cases Jeroni Rabassa",
+    "es": "Cases Jeroni Rabassa"
+   },
+   "en": {
+    "hook": "This whole block between Ferran and Plaça de Sant Jaume rose after the street was prolonged. Who bought the cleared plots in 1845?",
+    "more": "Jeroni Rabassa of Calella, settled in Puerto Rico, with his mother-in-law Isabel Maria Alfonso. Master builder Antoni Valls i Galí designed a double housing block for them."
+   },
+   "pt": {
+    "hook": "Este quarteirão entre Ferran e a Plaça de Sant Jaume nasceu após o prolongamento da rua. Quem comprou os lotes limpos em 1845?",
+    "more": "Jeroni Rabassa, de Calella, estabelecido em Porto Rico, com a sogra Isabel Maria Alfonso. O mestre Antoni Valls i Galí projetou um bloco duplo de moradias."
+   },
+   "es": {
+    "hook": "Esta manzana entre Ferran y la Plaça de Sant Jaume surgió tras el alargamiento de la calle. ¿Quién compró los solares liberados en 1845?",
+    "more": "Jeroni Rabassa, de Calella, establecido en Puerto Rico, con su suegra Isabel Maria Alfonso. El maestro Antoni Valls i Galí diseñó un bloque doble de viviendas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Jeroni_Rabassa"
+   ],
+   "confidence": "medium (single Catalan source; colonial trade background left out of spoken text)"
+  },
+  "Q131158456": {
+   "skip": "disappeared Renaissance house; site redeveloped around Plaça de Sant Jaume"
+  },
+  "Q21903365": {
+   "title": {
+    "en": "Impremta Cormellas",
+    "pt": "Impremta Cormellas",
+    "es": "Imprenta Cormellas"
+   },
+   "en": {
+    "hook": "At Call 14 a printing house bought in 1591 for 25,000 Barcelona pounds. What literary visit do some authors place here?",
+    "more": "Cervantes in the summer of 1610, described in chapter LXII of the second part of Don Quixote, as the story is told. Sebastià de Cormellas had married the widow of printer Humbert Gotard in 1589."
+   },
+   "pt": {
+    "hook": "No Call 14 uma tipografia comprada em 1591 por 25.000 libras barcelonesas. Que visita literária alguns autores situam aqui?",
+    "more": "Cervantes no verão de 1610, descrita no capítulo LXII da segunda parte de Dom Quixote, segundo se conta. Sebastià de Cormellas casara-se em 1589 com a viúva do impressor Humbert Gotard."
+   },
+   "es": {
+    "hook": "En el Call 14 una imprenta comprada en 1591 por 25.000 libras barcelonesas. ¿Qué visita literaria sitúan aquí algunos autores?",
+    "more": "Cervantes en el verano de 1610, descrita en el capítulo LXII de la segunda parte del Quijote, según se cuenta. Sebastià de Cormellas se había casado en 1589 con la viuda del impresor Humbert Gotard."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Impremta_Cormellas"
+   ],
+   "confidence": "medium (single Catalan source; Cervantes link attributed as tradition)"
+  },
+  "Q131193058": {
+   "title": {
+    "en": "Cases Urbà Partagàs",
+    "pt": "Cases Urbà Partagàs",
+    "es": "Cases Urbà Partagàs"
+   },
+   "en": {
+    "hook": "Opening Carrer de la Princesa cut into the Partagàs tanner houses. Who hired the 1854 remodel facing Assaonadors?",
+    "more": "Urbà Partagàs i Ramon, after his father died in 1853, hired architect Fèlix Ribes i Solà for Princesa 45. In 1856 he did the same at Princesa 40, where chandler Josep Salvadó later fitted shop windows."
+   },
+   "pt": {
+    "hook": "A abertura da Carrer de la Princesa cortou as casas dos curtidoras Partagàs. Quem encomendou a reforma de 1854 de frente aos Assaonadors?",
+    "more": "Urbà Partagàs i Ramon, após a morte do pai em 1853, contratou o arquiteto Fèlix Ribes i Solà para Princesa 45. Em 1856 fez o mesmo em Princesa 40, onde o cerieiro Josep Salvadó depois pôs vitrines."
+   },
+   "es": {
+    "hook": "La apertura del carrer de la Princesa cortó las casas de los curtidores Partagàs. ¿Quién encargó la reforma de 1854 frente a Assaonadors?",
+    "more": "Urbà Partagàs i Ramon, tras la muerte de su padre en 1853, encargó al arquitecto Fèlix Ribes i Solà Princesa 45. En 1856 hizo lo mismo en Princesa 40, donde el cerero Josep Salvadó instaló después escaparates."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Urb%C3%A0_Partag%C3%A0s"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q9066994": {
+   "skip": "institution (academy organisation); building covered as Q44611470"
+  },
+  "Q47170327": {
+   "title": {
+    "en": "Palau Llar",
+    "pt": "Palau Llar",
+    "es": "Palacio Llar"
+   },
+   "en": {
+    "hook": "Also called Casa Barnola on Carrer del Pi. In 1773 who rebuilt it for the widowed countess of Llar?",
+    "more": "Architect-master builder Josep Ausich i Mir with joiner Francesc Anglada, for Maria Teresa de Llar i de Verthamon. The plot had been leased in emphyteusis in 1661 to Joan Baptista de Planella-Cruïlles."
+   },
+   "pt": {
+    "hook": "Também chamada Casa Barnola na Carrer del Pi. Em 1773 quem a reconstruiu para a viúva condessa de Llar?",
+    "more": "O arquiteto-mestre Josep Ausich i Mir com o carpinteiro Francesc Anglada, para Maria Teresa de Llar i de Verthamon. O lote fora dado em enfiteuse em 1661 a Joan Baptista de Planella-Cruïlles."
+   },
+   "es": {
+    "hook": "También llamada Casa Barnola en el carrer del Pi. En 1773, ¿quién la reconstruyó para la viuda condesa de Llar?",
+    "more": "El arquitecto-maestro Josep Ausich i Mir con el carpintero Francesc Anglada, para Maria Teresa de Llar i de Verthamon. El solar se había establecido en enfiteusis en 1661 a Joan Baptista de Planella-Cruïlles."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Llar"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2309299": {
+   "title": {
+    "en": "Barcelona City Hall",
+    "pt": "Casa de la Ciutat",
+    "es": "Casa de la Ciudad"
+   },
+   "en": {
+    "hook": "City Hall faces the Generalitat across Plaça de Sant Jaume. Who designed the Gothic façade on Carrer de la Ciutat?",
+    "more": "Arnau Bargués in 1399; it was the main front until Josep Mas i Vila's neoclassical façade on the square in 1847. The Gothic-Renaissance courtyard dates from 1391."
+   },
+   "pt": {
+    "hook": "A Casa de la Ciutat fica de frente à Generalitat na Plaça de Sant Jaume. Quem desenhou a fachada gótica da Carrer de la Ciutat?",
+    "more": "Arnau Bargués em 1399; foi a principal até a fachada neoclássica de Josep Mas i Vila na praça, em 1847. O pátio gótico-renascentista data de 1391."
+   },
+   "es": {
+    "hook": "La Casa de la Ciudad mira a la Generalitat en la Plaça de Sant Jaume. ¿Quién diseñó la fachada gótica del carrer de la Ciutat?",
+    "more": "Arnau Bargués en 1399; fue la principal hasta la fachada neoclásica de Josep Mas i Vila en la plaza, en 1847. El patio gótico-renacentista data de 1391."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_la_Ciutat_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Barcelona_City_Hall"
+   ],
+   "confidence": "high"
+  }
+ }
+}
