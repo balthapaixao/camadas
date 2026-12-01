@@ -1,0 +1,1389 @@
+{
+"source": "© OpenStreetMap contributors, ODbL. Via Overpass overpass-api.de",
+"osm_base": "2026-12-01T17:20:05Z",
+"box": [
+38.7,
+-9.15,
+38.722,
+-9.12
+],
+"generated": "2026-12-01T17:22:03+00:00",
+"elements": [
+{
+"id": 1131437414,
+"lat": 38.720552,
+"lon": -9.140023,
+"tags": {
+"description": "José Tomás de Sousa Martins (1843-1897),foi um distinto médico,cientista,investigador,professor e escritor da 2ª metade do séc. XIX.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Doutor Sousa Martins"
+}
+},
+{
+"id": 1135629310,
+"lat": 38.714835,
+"lon": -9.139017,
+"tags": {
+"description": "Tributo da cidade de Lisboa às vítimas da intolerância e do fanatismo religioso resultantes do massacre judaico de 1506. No fi",
+"historic": "memorial",
+"memorial": "inscription;sculpture",
+"name": "Memorial às Vítimas do Massacre Judaico de 1506",
+"name:pt": "Memorial às Vítimas do Massacre Judaico de 1506"
+}
+},
+{
+"id": 1600208694,
+"lat": 38.7105,
+"lon": -9.14222,
+"tags": {
+"description": "António Ribeiro, mais conhecido por \"Chiado\", era natural de Évora. Depois de abandonar a Ordem dos Franciscanos veio residir para Lisboa, onde mostrou ser um poeta repentista, improvisador, actor e ventríloquo.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Chiado (António Ribeiro)",
+"wikidata": "Q130283945"
+}
+},
+{
+"id": 1600208696,
+"lat": 38.710624,
+"lon": -9.142108,
+"tags": {
+"description": "Este grande escritor e poeta do séc. XX encontra-se imortalizado numa estátua de bronze, que o recorda sentado familiarmente numa mesa do Café A Brasileira, ao Chiado, onde muitas vezes escrevia os seus textos e filosofava com os seus amigos.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Fernando Pessoa",
+"wikidata": "Q133501412"
+}
+},
+{
+"id": 1801821472,
+"lat": 38.711729,
+"lon": -9.130286,
+"tags": {
+"description": "Monumento constituído por um busto de bronze, modelado e cinzelado pelo escultor Costa Motta (sobrinho), colocado sobre um plinto de pedra lioz, mandado erigir, por iniciativa da Comissão Administrativa do Município de Lisboa, em homenagem a este hist",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Júlio de Castilho"
+}
+},
+{
+"id": 1801847566,
+"lat": 38.712229,
+"lon": -9.130221,
+"tags": {
+"description": "A lenda diz que os restos mortais de São Vicente, santo mártir espanhol supliciado no ano de 304, conseguidos por D. Afonso Henriques e sepultados na Sé de Lisboa, em 1176, foram trazidos numa barca vigiada por dois corvos.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "S. Vicente"
+}
+},
+{
+"id": 2502863431,
+"lat": 38.712234,
+"lon": -9.123876,
+"tags": {
+"historic": "memorial"
+}
+},
+{
+"id": 2502863443,
+"lat": 38.712699,
+"lon": -9.12488,
+"tags": {
+"description": "D. Manuel I (1469-1521), O Venturoso, 14º rei de Portugal, reinou durante 26 anos, entre o final do séc. XV e o início do séc. XVI, época de grande actividade marítima portuguesa pelo mundo.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "D. Manuel I"
+}
+},
+{
+"id": 3101150290,
+"lat": 38.714484,
+"lon": -9.13528,
+"tags": {
+"historic": "memorial",
+"memorial": "bust"
+}
+},
+{
+"id": 4258535694,
+"lat": 38.707084,
+"lon": -9.146731,
+"tags": {
+"description": "Executado pelo escultor italiano Giovanni Ciniselli, com base arquitectónica de Germano José de Sales, foi financiado por subscrição pública e inaugurado, em 1884, na Praça D. Luís I.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Marquês Sá da Bandeira"
+}
+},
+{
+"id": 4361897289,
+"lat": 38.709975,
+"lon": -9.137042,
+"tags": {
+"description": "Um pequeno museu que revela a riqueza arqueológica que existe sob a Baixa Pombalina,pondo à vista vestígios de diversas épocas,mas principalmente romanos.No local foram encontrados vestígios das primeiras habitações da cidade ibero-púnica...",
+"historic": "archaeological_site",
+"name": "Núcleo Arqueológico da Rua dos Correeiros (BCP)"
+}
+},
+{
+"id": 4845258130,
+"lat": 38.711427,
+"lon": -9.142589,
+"tags": {
+"historic": "archaeological_site",
+"name": "Muralha Fernandina",
+"wikidata": "Q25430529",
+"wikipedia": "pt:Muralhas fernandinas de Lisboa"
+}
+},
+{
+"id": 4862612326,
+"lat": 38.7199,
+"lon": -9.145034,
+"tags": {
+"description": "Chopin foi um virtuoso pianista e um dos mais notáveis compositores do romantismo musical da primeira metade do séc. XIX.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Chopin"
+}
+},
+{
+"id": 4862612327,
+"lat": 38.718701,
+"lon": -9.143988,
+"tags": {
+"description": "Figura importante da emancipação da América Latina. O monumento, erguido com a colaboração da CML, obra do escultor Arturo R. Aguilero.",
+"historic": "memorial",
+"memorial": "inscription;statue",
+"name": "Simón Bolivar"
+}
+},
+{
+"id": 4862637041,
+"lat": 38.71579,
+"lon": -9.148779,
+"tags": {
+"description": "Escultura do Mestre Lagoa Henriques, em memória do 1º centenário da morte de Antero de Quental, inaugurada em 11 de Setembro de 1991, no Jardim França Borges, ao Príncipe Real.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Memorial a Antero de Quental"
+}
+},
+{
+"id": 4862637042,
+"lat": 38.716536,
+"lon": -9.148763,
+"tags": {
+"description": "Monumento inaugurado em 15 de Junho de 1950, na Praça do Príncipe Real, constituído por um busto de bronze, modelado pelo escultor Francisco dos Santos, em homenagem a este arqueólogo e escritor.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Sousa Viterbo"
+}
+},
+{
+"id": 4898960806,
+"lat": 38.708748,
+"lon": -9.138594,
+"tags": {
+"historic": "archaeological_site",
+"name": "Núcleo Museológico da Muralha de D. Dinis"
+}
+},
+{
+"id": 5457844730,
+"lat": 38.712027,
+"lon": -9.140873,
+"tags": {
+"description": "Esta marca circular em cantaria traduz uma homenagem prestada pela cidade de Lisboa ao Capitão Salgueiro Maia, lembrando o 25 de Abril de 1974 e o papel determinante desempenhado por esta figura crucial na \"Revolução dos Cravos\".",
+"historic": "memorial",
+"inscription": "A Salgueiro Maia lembrando o 25 de Abril de 1974\nHomenagem da Cidade de Lisboa\nCML 1992",
+"memorial": "plaque",
+"name": "Salgueiro Maia (25 de Abril de 1992)"
+}
+},
+{
+"id": 5457844741,
+"lat": 38.715355,
+"lon": -9.14401,
+"tags": {
+"description": "Busto decorativo de Pedro Álvares Cabral, navegador e descobridor do Brasil.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Pedro Álvares Cabral"
+}
+},
+{
+"id": 5457844744,
+"lat": 38.71872,
+"lon": -9.141184,
+"tags": {
+"description": "José Viana da Mota (1868-1948), virtuoso pianista, intérprete, compositor e professor, foi um dos vultos do panorama artístico português da primeira metade do séc. XX, tendo alcançado igual reconhecimento no estrangeiro.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Viana da Mota"
+}
+},
+{
+"id": 5457844748,
+"lat": 38.712161,
+"lon": -9.124821,
+"tags": {
+"description": "José Luís Morais foi um dos fundadores da Associação Protectora da Primeira Infância de Lisboa.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "José Luís Morais"
+}
+},
+{
+"id": 5457844754,
+"lat": 38.715452,
+"lon": -9.144216,
+"tags": {
+"description": "Busto decorativo de Afonso de Albuquerque, Vice-Rei da Índia entre 1508 e 1515.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Afonso de Albuquerque"
+}
+},
+{
+"id": 5457844778,
+"lat": 38.715042,
+"lon": -9.144012,
+"tags": {
+"description": "Busto decorativo de Mengs, pintor alemão do séc. XVIII, data de 1925.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Mengs"
+}
+},
+{
+"id": 5457844779,
+"lat": 38.71467,
+"lon": -9.138911,
+"tags": {
+"description": "Escultura, proposta pelo Patriarcado e executada pelo arq. Segismundo Pinto.",
+"historic": "memorial",
+"memorial": "inscription;sculpture",
+"name": "Memorial às Vítimas da Intolerância"
+}
+},
+{
+"id": 5457844783,
+"lat": 38.71553,
+"lon": -9.144345,
+"tags": {
+"description": "Busto decorativo de João de Barros, um dos grandes nomes da historiografia portuguesa.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "João de Barros"
+}
+},
+{
+"id": 5457844787,
+"lat": 38.712195,
+"lon": -9.133394,
+"tags": {
+"description": "O monumento ao 1º Rei de Portugal é composto por uma estátua de bronze, com 6,5 m de altura, assente sobre plinto cilíndrico de pedra. A estátua é uma réplica da que foi executada por Soares dos Reis, em 1887.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Dom Afonso Henriques"
+}
+},
+{
+"id": 5457844788,
+"lat": 38.719569,
+"lon": -9.141093,
+"tags": {
+"description": "Manuel Cordo Boullosa, galego e ilustre sócio da Xuventude de Galícia, doou o palacete oitocentista, onde esta instituição se encontra instalada desde 1988.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Manuel Cordo Boullosa"
+}
+},
+{
+"id": 5457844800,
+"lat": 38.708932,
+"lon": -9.140104,
+"tags": {
+"description": "Fausto Queirós Guedes, Visconde de Valmor (1837-1898), foi diplomata, par do reino e reconhecido como protector dos artistas.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Visconde de Valmor"
+}
+},
+{
+"id": 5457844804,
+"lat": 38.717016,
+"lon": -9.142518,
+"tags": {
+"description": "O monumento é composto por pedestal em pedra onde assenta o busto do escritor, Manuel Pinheiro Chagas, de semblante romântico e simplicidade na composição, acompanhado, na sua base, por uma figura das suas obras mais conhecidas, a Morgadinha.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Pinheiro Chagas"
+}
+},
+{
+"id": 5457844814,
+"lat": 38.716367,
+"lon": -9.135163,
+"tags": {
+"description": "Este monumento de homenagem à Mouraria como berço do Fado trata-se de um bloco de mármore com cerca de 1 metro e meio de altura, que apresenta uma guitarra portuguesa esculpida.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Mouraria - Berço do Fado"
+}
+},
+{
+"id": 5457851232,
+"lat": 38.715405,
+"lon": -9.14404,
+"tags": {
+"description": "Busto decorativo de Luís Vaz de Camões, grande poeta português do séc. XVI.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Luís Vaz de Camões"
+}
+},
+{
+"id": 5457851237,
+"lat": 38.719924,
+"lon": -9.147029,
+"tags": {
+"description": "Jean Monnet (1888-1979), estadista e precursor do ideal europeu, tal como se pode ler na inscrição gravada no monumento em sua homenagem.",
+"historic": "memorial",
+"memorial": "bust;inscription",
+"name": "Jean Monnet"
+}
+},
+{
+"id": 5457851239,
+"lat": 38.710574,
+"lon": -9.143478,
+"tags": {
+"description": "Luís Vaz de Camões (1524-1580), grande poeta português do séc. XVI, autor de uma das obras mais importantes da língua portuguesa: Os Lusíadas.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Luís de Camões",
+"wikidata": "Q10332143",
+"wikipedia": "en:Camões Monument"
+}
+},
+{
+"id": 5457851258,
+"lat": 38.715215,
+"lon": -9.144071,
+"tags": {
+"description": "Busto decorativo de João de Castro, 14º Governador e 4º Vice-Rei da Índia.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "D. João de Castro"
+}
+},
+{
+"id": 5457851274,
+"lat": 38.713242,
+"lon": -9.123321,
+"tags": {
+"description": "Grupo escultórico de bronze assente sobre base de granito, inaugurado em frente à Estação de Sta. Apolónia, local de onde partiram, para a Europa, inúmeros emigrantes.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Emigrante Português"
+}
+},
+{
+"id": 5457851295,
+"lat": 38.70658,
+"lon": -9.141317,
+"tags": {
+"description": "Marco comemorativo da participação do Navio-Escola Sagres nas celebrações do 450º Aniversário da chegada do navegador francês Jacques Cartier à Nova França, em 1534.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Comemoração do Navio-Escola Sagres"
+}
+},
+{
+"id": 5457851306,
+"lat": 38.71439,
+"lon": -9.13522,
+"tags": {
+"description": "Afonso Lopes Vieira (1878-1946), poeta e pensador, encontra-se homenageado através do seu busto de bronze assente sobre pedestal em pedra, com a inscrição do seu nome.",
+"historic": "memorial",
+"memorial": "bust;inscription",
+"name": "Afonso Lopes Vieira"
+}
+},
+{
+"id": 5457851308,
+"lat": 38.714736,
+"lon": -9.140382,
+"tags": {
+"description": "D. João da Câmara (1852-1908),poeta e dramaturgo, estreou-se como autor, no Teatro D. Maria II.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Dom João da Câmara"
+}
+},
+{
+"id": 5457851312,
+"lat": 38.715,
+"lon": -9.141351,
+"tags": {
+"description": "O Monumento ao Calceteiro é uma obra de homenagem a esta figura típica de Lisboa na execução da sua arte, a tão conhecida calçada artística portuguesa.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Homenagem ao Calceteiro de Lisboa"
+}
+},
+{
+"id": 5457851318,
+"lat": 38.715244,
+"lon": -9.144155,
+"tags": {
+"description": "Busto decorativo de Vasco da Gama, navegador que descobriu o caminho marítimo para a Índia.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Vasco da Gama"
+}
+},
+{
+"id": 5457851346,
+"lat": 38.708127,
+"lon": -9.13881,
+"tags": {
+"description": "O tímpano dos Paços do Concelho, na Praça do Município, surge decorado pelas armas da cidade de Lisboa ao centro, ladeadas pelas figuras alegóricas da Liberdade e do \"Amor Pátrio\", entre outras.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Tímpano dos Paços do Concelho"
+}
+},
+{
+"id": 5457851351,
+"lat": 38.708725,
+"lon": -9.132352,
+"tags": {
+"description": "O monumento em Homenagem a José Saramago, executado em Junho de 2011, pelo escultor David de Almeida, foi inaugurado em 18 de Junho de 2011, exactamente um ano após a morte do escritor.",
+"historic": "memorial",
+"inscription": "José Saramago 1922 - 2010 / Mas Não Subiu Para As Estrelas Se À Terra Pertencia",
+"memorial": "plaque"
+}
+},
+{
+"id": 5457851354,
+"lat": 38.716601,
+"lon": -9.131546,
+"tags": {
+"description": "Busto em bronze de Sophia de Mello Breyner Andresen (1919-2004) assente sobre plinto em moleanos amaciado.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Sophia de Mello Breyner Andresen"
+}
+},
+{
+"id": 5457851362,
+"lat": 38.710393,
+"lon": -9.134897,
+"tags": {
+"description": "Estas quatro lápides, conhecidas como Lápides das Pedras Negras, apresentam inscrições romanas, sendo duas delas dedicadas aos deuses Mercúrio e Cibele. Integradas na fachada de um edifício do séc. XVIII, que sofreu modificações do séc. XIX.",
+"historic": "memorial",
+"memorial": "plaque;inscription",
+"name": "Lápides das Pedras Negras",
+"wikidata": "Q10321905"
+}
+},
+{
+"id": 5457851363,
+"lat": 38.717861,
+"lon": -9.14543,
+"tags": {
+"description": "Compositor musical e pintor, autor da música do Hino Nacional, foi homenageado com um busto de bronze sobre pedestal em pedra.",
+"historic": "memorial",
+"inscription": "Alfredo Keil 1850-1917 Músico Pintor e Poeta",
+"memorial": "bust",
+"name": "Alfredo Keil"
+}
+},
+{
+"id": 5457851371,
+"lat": 38.714871,
+"lon": -9.144228,
+"tags": {
+"description": "Localizado no Jardim de São Pedro de Alcântara foi erguido, em 1904, em memória do jornalista e escritor Eduardo Coelho (nascido em 1835), fundador do \"Diário de Notícias\", em 1863.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Eduardo Coelho"
+}
+},
+{
+"id": 5457851375,
+"lat": 38.713361,
+"lon": -9.123971,
+"tags": {
+"description": "A rematar a porta do Museu Militar, voltada para o Largo dos Caminhos de Ferro, surge uma alegoria à Pátria, representada por uma figura feminina, que empunha uma espada na mão direita e uma bandeira na mão esquerda, ladeada pelos filhos.",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "A Pátria"
+}
+},
+{
+"id": 5457851378,
+"lat": 38.715379,
+"lon": -9.144236,
+"tags": {
+"description": "Busto decorativo de D. Manuel I (1469-1521), \"O Venturoso\", 14º rei de Portugal.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "D. Manuel I"
+}
+},
+{
+"id": 5457851381,
+"lat": 38.712744,
+"lon": -9.133593,
+"tags": {
+"description": "D. Manuel I (1469-1521), \"O Venturoso\", 14º rei de Portugal, reinou durante 26 anos, entre o final do séc. XV e o início do séc. XVI, época de grande actividade marítima portuguesa pelo mundo.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Dom Manuel I"
+}
+},
+{
+"id": 5457851388,
+"lat": 38.712228,
+"lon": -9.124877,
+"tags": {
+"description": "Rodrigo António Aboim de Ascensão (1859-1930), oficial do exército, foi um dos fundadores da Associação Protectora da Primeira Infância de Lisboa, assim como benemérito de várias instituições de beneficência.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Coronel Aboim Ascensão"
+}
+},
+{
+"id": 5457851392,
+"lat": 38.713172,
+"lon": -9.143144,
+"tags": {
+"description": "Estátua de homenagem aos cauteleiros, obra de Fernanda de Assis, foi inaugurada, no Largo Trindade Coelho, junto à Santa Casa da Misericórdia de Lisboa, em 18 de Novembro de 1987, no dia em que a Lotaria Nacional comemorava 204 anos.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "O Cauteleiro"
+}
+},
+{
+"id": 5457851394,
+"lat": 38.709728,
+"lon": -9.133909,
+"tags": {
+"description": "Busto em bronze da autoria de Teixeira Lopes, assente sobre plinto de pedra, em homenagem ao actor de teatro Augusto Rosa, nascido em Lisboa, em 1852, no seio de uma família de grandes actores teatrais.",
+"historic": "memorial",
+"memorial": "bust",
+"name": "Augusto Rosa"
+}
+},
+{
+"id": 5580201318,
+"lat": 38.7137,
+"lon": -9.130365,
+"tags": {
+"description": "Lisboa First Traffic Signal",
+"historic": "memorial",
+"inscription": "Ano de 1686 Sua Magestade ordena que os coches, seges e liteiras que vierem da portaria do Salvador recuem para a mesma Rua.",
+"memorial": "plaque"
+}
+},
+{
+"id": 5651437976,
+"lat": 38.710481,
+"lon": -9.143299,
+"tags": {
+"description": "Quando da construção de um parque de estacionamento subterrâneo na Praça Luís de Camões foram postas a descoberto as ruínas dos Casebres do Loreto (séc. XIX) e as estruturas do Palácio do Marquês de Marialva (meados do séc. XVII).",
+"historic": "archaeological_site"
+}
+},
+{
+"id": 5651521604,
+"lat": 38.709746,
+"lon": -9.136666,
+"tags": {
+"description": "Esta estrutura romana, descoberta no subsolo da Baixa de Lisboa, em 1771, na sequência do Terramoto de 1755 e posterior reconstrução da cidade, tem sido objecto, ao longo do tempo, de múltiplas interpretações quanto à sua função original.",
+"historic": "archaeological_site",
+"name": "Galerias Romanas",
+"wikidata": "Q10288100",
+"wikipedia": "pt:Galerias Romanas da Rua da Prata"
+}
+},
+{
+"id": 5651537978,
+"lat": 38.709849,
+"lon": -9.132214,
+"tags": {
+"description": "Classificada como Monumento Nacional,é também conhecida por Igreja de Sta. Maria Maior.Edificada após a reconquista da cidade aos mouros,em 1147,foi construída sobre uma antiga mesquita muçulmana,num esquema idêntico ao da Sé de Coimbra.",
+"historic": "archaeological_site"
+}
+},
+{
+"id": 5651594396,
+"lat": 38.71232,
+"lon": -9.132859,
+"tags": {
+"description": "O Núcleo Arqueológico do Castelo de São Jorge, inaugurado em Março de 2010, é o resultado das investigações arqueológicas, que decorreram desde 1996, acabando por pôr a descoberto um importante conjunto de ruínas, as quais traduzem um valioso c",
+"historic": "archaeological_site",
+"name": "Núcleo Arqueológico do Castelo de São Jorge"
+}
+},
+{
+"id": 5672913428,
+"lat": 38.713354,
+"lon": -9.143182,
+"tags": {
+"description": "Estátua do Padre António Vieira (1608-1697), membro da Companhia de Jesus, junto à Igreja/Museu de São Roque, antiga casa-mãe dos jesuítas.",
+"historic": "memorial",
+"memorial": "statue",
+"name": "Padre António Vieira",
+"wikidata": "Q99482246"
+}
+},
+{
+"id": 5672913435,
+"lat": 38.715972,
+"lon": -9.14845,
+"tags": {
+"description": "O Monumento de homenagem às vítimas de homofobia, inaugurado no Jardim França Borges ao Príncipe Real, em 17 de Junho de 2017, antecedendo a Marcha do Orgulho LGBT de Lisboa.",
+"historic": "memorial",
+"memorial": "sculpture;plaque",
+"name": "Monumento de homenagem às vítimas de homofobia"
+}
+},
+{
+"id": 6220590230,
+"lat": 38.718523,
+"lon": -9.1394,
+"tags": {
+"historic": "memorial",
+"inscription": "Foi aqui a ermida de Sant'Ana onde estiveram enterrados os ossos de Luís de Camões durante os anos de 1595 a 1737 depois transladados sem segura identificação para a Igreja de Sta. Maria de Belém...",
+"memorial": "plaque",
+"name": "Luís de Camões (1972-1974)"
+}
+},
+{
+"id": 6220668933,
+"lat": 38.721067,
+"lon": -9.140294,
+"tags": {
+"description": "Laje de pedra que é apoiada num cavalete em tubo quadrado metalizado",
+"historic": "memorial",
+"inscription": "Em 18 de Outubro de 1817 foram supliciados neste campo por defenderem a liberdade e a integridade da Pátria os heróicos companheiros do General Gomes Freire de Andrade cujos nomes se recordam a posteridade José Joaquim...",
+"memorial": "plaque",
+"name": "Mártires da Pátria (Março de 1994)",
+"wikidata": "Q9678396",
+"wikipedia": "pt:Campo dos Mártires da Pátria"
+}
+},
+{
+"id": 6221445527,
+"lat": 38.716704,
+"lon": -9.138307,
+"tags": {
+"description": "Duas placas",
+"historic": "memorial",
+"inscription": "a 23 de Julho de 1920 aqui nasceu AMÁLIA RODRIGUES. Homenagem da Câmara Municipal de Lisboa. 23 de Julho de 1997",
+"memorial": "plaque",
+"name": "Amália Rodrigues (1997)"
+}
+},
+{
+"id": 6221472350,
+"lat": 38.711595,
+"lon": -9.133733,
+"tags": {
+"historic": "memorial",
+"inscription": "Dr. Artur de Oliveira Ramos 1898-1969. Nesta casa dirigiu o Refúgio da Tutoria da Infância de 1927 a 1968",
+"memorial": "plaque",
+"name": "Artur de Oliveira Ramos (18 de Dezembro de 1998)"
+}
+},
+{
+"id": 6221484987,
+"lat": 38.710772,
+"lon": -9.132813,
+"tags": {
+"historic": "memorial",
+"inscription": "Nesta casa viveu e morreu José Carlos Ary dos Santos. N. 1937 – F.1984. Poeta de Lisboa e do seu Povo de Portugal e de Abril.",
+"memorial": "plaque",
+"name": "Ary dos Santos"
+}
+},
+{
+"id": 6221513198,
+"lat": 38.717508,
+"lon": -9.143851,
+"tags": {
+"historic": "memorial",
+"inscription": "Neste prédio nasceu o pintor Carlos Botelho (1899-1982) - Câmara Municipal de Lisboa – 1999",
+"memorial": "plaque",
+"name": "Carlos Botelho (22 de Abril de 1999)"
+}
+},
+{
+"id": 6221536271,
+"lat": 38.713158,
+"lon": -9.139669,
+"tags": {
+"historic": "memorial",
+"inscription": "Neste prédio viveu e iniciou a sua vida literária o grande escritor EÇA DE QUEIROZ. Homenagem do Círculo Eça de Queiroz e da Sociedade de Escritores e Compositores Teatrais Portugueses - (1866-1966)",
+"memorial": "plaque",
+"name": "Eça de Queiroz (1969)"
+}
+},
+{
+"id": 6221537219,
+"lat": 38.71003,
+"lon": -9.141811,
+"tags": {
+"historic": "memorial",
+"inscription": "No 4º andar desta casa nasceu em 13 de Junho de 1888 o Poeta Fernando Pessoa.",
+"memorial": "plaque",
+"name": "Fernando Pessoa (1888-1935) (1958)"
+}
+},
+{
+"id": 6222413085,
+"lat": 38.711117,
+"lon": -9.149188,
+"tags": {
+"historic": "memorial",
+"inscription": "Nesta casa nasceu, viveu e trabalhou Helena Vaz da Silva (1939-2002) Invulgar Jornalista, Lutadora pela Cultura Lisboeta apaixonada, C.M.L. - 2006",
+"memorial": "plaque",
+"name": "Helena Vaz da Silva (3 de Julho de 2006)"
+}
+},
+{
+"id": 6222422811,
+"lat": 38.714848,
+"lon": -9.139084,
+"tags": {
+"historic": "memorial",
+"inscription": "Tributo da Cidade de Lisboa às Vítimas do Massacre Judaico de 19 de Abril de 1506. 19 de Abril de 2008. C.M.L.",
+"memorial": "plaque",
+"name": "Homenagem às Vítimas do Massacre dos Judeus em Lisboa (19 de Abril de 2008)"
+}
+},
+{
+"id": 6222495784,
+"lat": 38.7096,
+"lon": -9.137096,
+"tags": {
+"historic": "memorial",
+"inscription": "No 3º andar deste prédio nasceu em 10 de Maio de 1890 o Poeta e Contista MÁRIO DE SÁ CARNEIRO",
+"memorial": "plaque",
+"name": "Mário de Sá Carneiro"
+}
+},
+{
+"id": 6222514266,
+"lat": 38.713107,
+"lon": -9.147624,
+"tags": {
+"historic": "memorial",
+"inscription": "Nesta casa nasceu aos 13 de Maio de 1699 Sebastião José de Carvalho e Melo Marquez de Pombal, a quem a cidade de Lisboa deveu a sua reedificação depois do terramoto de 1755, consagrando por este facto a sua memória. A Vereação de 1923",
+"memorial": "plaque",
+"name": "Marquês de Pombal (1923)"
+}
+},
+{
+"id": 6222610591,
+"lat": 38.708012,
+"lon": -9.137794,
+"tags": {
+"historic": "memorial",
+"inscription": "Neste local, a 1 de Fevereiro de 1908, morreram pela pátria S. M. El-Rei Dom Carlos I e o Príncipe Real Dom Luís Filipe",
+"memorial": "plaque",
+"name": "Regicídio do Rei Dom Carlos I"
+}
+},
+{
+"id": 6236353427,
+"lat": 38.710049,
+"lon": -9.145222,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Pintora Maria Helena Vieira da Silva"
+}
+},
+{
+"id": 6237963964,
+"lat": 38.710761,
+"lon": -9.132782,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Alexandre Delgado O'Neill (fotógrafo)"
+}
+},
+{
+"id": 6237963965,
+"lat": 38.710764,
+"lon": -9.132791,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Alexandre O'Neill (escritor)"
+}
+},
+{
+"id": 6237981725,
+"lat": 38.711232,
+"lon": -9.134106,
+"tags": {
+"historic": "memorial",
+"inscription": "Utilidade do Publico. Anno de 1815",
+"memorial": "plaque"
+}
+},
+{
+"id": 6238013202,
+"lat": 38.709848,
+"lon": -9.136419,
+"tags": {
+"historic": "memorial",
+"inscription": "3ª Divisão do Lado Occidental",
+"memorial": "plaque",
+"name": "3ª Divisão do Lado Occidental"
+}
+},
+{
+"id": 6238025401,
+"lat": 38.711137,
+"lon": -9.140326,
+"tags": {
+"historic": "memorial",
+"inscription": "Bemdito, e Louvado Seja o Santissimo Sacramento da Eucharestia. Que He, Nosso Senhor Jezus Christo, Deus, e Homen Verdadeiro, Filho da Virgem Maria",
+"memorial": "plaque",
+"name": "Oração Eucarística"
+}
+},
+{
+"id": 6238034644,
+"lat": 38.711581,
+"lon": -9.139569,
+"tags": {
+"historic": "memorial",
+"inscription": "A Câmara Municipal de Lisboa Assinala os 25 Anos do Incêndio do Chiado e Presta Homenagem a Quantos Se Distinguiram na Defesa da Sua Cidade",
+"memorial": "plaque",
+"name": "Incêndio do Chiado (25 de Agosto de 2013)"
+}
+},
+{
+"id": 6238161975,
+"lat": 38.709681,
+"lon": -9.141756,
+"tags": {
+"historic": "memorial",
+"inscription": "Carlotae/Brasiliae Principi/Quod Felicem Statum Rei P./Regia Prole Confirmarit/Theat. Auspicato Exte/Auct. Did. Ign. P. Maniq. P. P./Ol'/ siponenses Cives/Solic. Amore et longa Fide/Erga. Domum Aug. Probati/In. Mon. Publicae Laetitiae/ C/Anno MDCCXCIII",
+"memorial": "plaque",
+"name": "Carlotae"
+}
+},
+{
+"id": 6253582379,
+"lat": 38.713508,
+"lon": -9.130791,
+"tags": {
+"description": "Feito em calçada portuguesa",
+"historic": "memorial",
+"memorial": "memorial",
+"name": "Homenagem a Amália Rodrigues",
+"wikidata": "Q121309740"
+}
+},
+{
+"id": 6263545396,
+"lat": 38.71131,
+"lon": -9.12812,
+"tags": {
+"historic": "memorial",
+"inscription": "Êste Chafariz mandou a Câmara desta Cidade reformar no ano de 1622, sendo presidente dela João Furtado de Mendonça do Conselho de Sua Majestade (…) o qual se reformou com o dinheiro do real d’água",
+"memorial": "plaque",
+"name": "Chafariz de Dentro (Séc. XIII-XX)"
+}
+},
+{
+"id": 6263604707,
+"lat": 38.71152,
+"lon": -9.12769,
+"tags": {
+"description": "Monumento Nacional (Portal) e Imóvel de Interesse Público Edifício).",
+"historic": "memorial",
+"inscription": "A história desta Ermida está ligada aos pescadores de Alfama e ao culto do Espírito Santo. No seu interior destacam-se os Azulejos (Séc. XVII-XVIII) e as pinturas (Séc. XVI) atribuídas à Escola de Gregório Lopes",
+"memorial": "plaque",
+"name": "Ermida de Nossa Senhora dos Remédios ( Séc. XVI-XVIII)"
+}
+},
+{
+"id": 6263641871,
+"lat": 38.713638,
+"lon": -9.124981,
+"tags": {
+"historic": "memorial",
+"inscription": "AETERNIT SACR IMMACULATISSIMAE CONCEPTIONI MARIAE JOAN IV PORTUGAL REX VNA CVM GENERAL COMIT IIS SE ET REGNA SVA SVB ANNO CENSV TRIBVTA RIA PVBLICE VOVIT ATQVE DEIPARAM IN IMPERII... ANN CHRISTI 1646 IMPERII SVI 6 //",
+"memorial": "plaque",
+"name": "Homenagem a Nossa Senhora da Conceição"
+}
+},
+{
+"id": 6263702466,
+"lat": 38.710313,
+"lon": -9.146497,
+"tags": {
+"historic": "memorial",
+"inscription": "BZa Sta Ma / No 946",
+"memorial": "plaque",
+"name": "BZa Sta Ma"
+}
+},
+{
+"id": 6263895842,
+"lat": 38.71223,
+"lon": -9.14494,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "E ADB DES"
+}
+},
+{
+"id": 6263915516,
+"lat": 38.714126,
+"lon": -9.145252,
+"tags": {
+"historic": "memorial",
+"inscription": "A Virgem Maria / Nossa Sinhora / Foi Concebida / Cem Pecado / Oiginal",
+"memorial": "plaque",
+"name": "A Virgem Maria"
+}
+},
+{
+"id": 6263945187,
+"lat": 38.710303,
+"lon": -9.131689,
+"tags": {
+"historic": "memorial",
+"inscription": "Cazas para a habitação dos Merceeiros do Snr Rey D. Afonso IV e Merceeiras da Snrª Raynha D Beatris sua mulher Novvamte edificadas pelo favor e ordem da Raynha fidelissima D Maria I nossa senhora em o Anno de MDCCLXXXV sendo Provedor D. Caetano de Noronha",
+"memorial": "plaque",
+"name": "Cazas para a Habitação dos Mercieiros"
+}
+},
+{
+"id": 6263950192,
+"lat": 38.711296,
+"lon": -9.144515,
+"tags": {
+"historic": "memorial",
+"inscription": "SEE",
+"memorial": "plaque",
+"name": "SEE"
+}
+},
+{
+"id": 6263957708,
+"lat": 38.712035,
+"lon": -9.144575,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 6263969386,
+"lat": 38.711569,
+"lon": -9.144478,
+"tags": {
+"historic": "memorial",
+"inscription": "SEE",
+"memorial": "plaque",
+"name": "SEE"
+}
+},
+{
+"id": 6264307065,
+"lat": 38.710522,
+"lon": -9.149475,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Registo de azulejos com a Sagrada Família no regresso do Egito/São Marçal"
+}
+},
+{
+"id": 6265686259,
+"lat": 38.714342,
+"lon": -9.145351,
+"tags": {
+"historic": "memorial",
+"inscription": "S. MARCAL",
+"memorial": "plaque",
+"name": "Registo de azulejos com São Marçal"
+}
+},
+{
+"id": 6265695194,
+"lat": 38.712037,
+"lon": -9.129276,
+"tags": {
+"historic": "memorial",
+"inscription": "S. / MARÇAL / anno / de 1737.",
+"memorial": "plaque",
+"name": "Registo de azulejos com São Marçal"
+}
+},
+{
+"id": 6265711818,
+"lat": 38.711378,
+"lon": -9.144082,
+"tags": {
+"historic": "memorial",
+"inscription": "P.N.A.M",
+"memorial": "plaque",
+"name": "Registo de azulejos de Alminhas"
+}
+},
+{
+"id": 6265740173,
+"lat": 38.712845,
+"lon": -9.125737,
+"tags": {
+"historic": "memorial",
+"inscription": "1757",
+"memorial": "plaque",
+"name": "Registo votivo da Sagrada Família no Regresso do Egipto"
+}
+},
+{
+"id": 6265756140,
+"lat": 38.713075,
+"lon": -9.125836,
+"tags": {
+"historic": "memorial",
+"inscription": "ANNO/DE 1749",
+"memorial": "plaque",
+"name": "Registo votivo de São Marçal e Santo António com o Menino"
+}
+},
+{
+"id": 6265812802,
+"lat": 38.711768,
+"lon": -9.130379,
+"tags": {
+"historic": "memorial",
+"inscription": "TERREIRO DO PAÇO / .NOS COMEÇOS DO SECVLO XVIII.",
+"memorial": "plaque",
+"name": "Painel de Azulejos \"Terreiro do Paço\""
+}
+},
+{
+"id": 6265812803,
+"lat": 38.711857,
+"lon": -9.130216,
+"tags": {
+"historic": "memorial",
+"inscription": "CONQVISTA DE LISBOA EM 1147 / Qvando os movros fechavam a porta do castello precipi- / tadamente, Martim Moniz, portvgvez destemido, atravessov- / se n'ella para dar passagem, morrendo gloriosamente",
+"memorial": "plaque",
+"name": "Painel de Azulejos \"Conquista de Lisboa\""
+}
+},
+{
+"id": 6289264155,
+"lat": 38.715519,
+"lon": -9.135619,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Lápide da Cerca Fernandina"
+}
+},
+{
+"id": 6349015333,
+"lat": 38.711535,
+"lon": -9.129367,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Pátio da Parreirinha Bêco da Cardosa"
+}
+},
+{
+"id": 6378555984,
+"lat": 38.716939,
+"lon": -9.138667,
+"tags": {
+"historic": "memorial",
+"inscription": "Nesta casa, segundo a tradição documental, falleceu em 10 de julho de 1580, Luiz de Camões\nO actual proprietario Manoel José Correia, mandou pôr ésta lapide em 1867.",
+"memorial": "plaque",
+"name": "Casa onde faleceu Luiz de Camões segundo a tradição documental (10 de Junho de 1580)"
+}
+},
+{
+"id": 6909910380,
+"lat": 38.719129,
+"lon": -9.132834,
+"tags": {
+"historic": "wayside_shrine"
+}
+},
+{
+"id": 7146676892,
+"lat": 38.712607,
+"lon": -9.147046,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "José Gomes Ferreira"
+}
+},
+{
+"id": 7146676893,
+"lat": 38.712607,
+"lon": -9.147033,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Ofélia Marques"
+}
+},
+{
+"id": 7146676894,
+"lat": 38.712606,
+"lon": -9.146917,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Fernanda de Castro"
+}
+},
+{
+"id": 7146676895,
+"lat": 38.712606,
+"lon": -9.146909,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Bernardo Marques"
+}
+},
+{
+"id": 7299449230,
+"lat": 38.711548,
+"lon": -9.147544,
+"tags": {
+"historic": "memorial",
+"inscription": "Aos 21 de Dezembro de 1805 / falleceu nesta casa / o poeta / Manoel Maria de Barbosa du Bocage",
+"memorial": "plaque",
+"name": "Barbosa du Bocage"
+}
+},
+{
+"id": 9095957377,
+"lat": 38.708683,
+"lon": -9.132862,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Largo José Saramago"
+}
+},
+{
+"id": 9348853350,
+"lat": 38.710751,
+"lon": -9.140016,
+"tags": {
+"historic": "memorial",
+"inscription": "Nos 25 anos do assassinato de ALCINDO MONTEIRO (1967-1995) neste local, a cidade de Lisboa reafirmou o seu dever de memória e justiça e o seu compromisso com o combate ao racismo e ao fascismo sob todas as suas formas.1 de outubro 2020",
+"memorial": "plaque",
+"name": "Alcindo Monteiro"
+}
+},
+{
+"id": 9348889187,
+"lat": 38.713797,
+"lon": -9.123156,
+"tags": {
+"historic": "memorial",
+"inscription": "No dia 16 de Maio de 1958.\nHumberto Delgado chegou do Porto a esta estação. \nEsperavam-no milhares de pessoas, que foram vítimas da repressão do regime salazarista.\nHomenagem da Cidade de Lisboa ao General Sem Medo e a todos os que lutaram pela Liberdade",
+"memorial": "plaque",
+"name": "Humberto Delgado"
+}
+},
+{
+"id": 11048844423,
+"lat": 38.718043,
+"lon": -9.145511,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 11167642668,
+"lat": 38.711116,
+"lon": -9.128083,
+"tags": {
+"historic": "memorial",
+"inscription": "map + history",
+"memorial": "plaque"
+}
+},
+{
+"id": 11261681549,
+"lat": 38.715167,
+"lon": -9.144196,
+"tags": {
+"historic": "memorial",
+"inscription": "Jean Moulin Lisboa 1941",
+"memorial": "plaque",
+"name": "Jean Moulin"
+}
+},
+{
+"id": 11894606495,
+"lat": 38.7098,
+"lon": -9.13698,
+"tags": {
+"historic": "archaeological_site",
+"name": "Núcleo Arqueológico da rua dos corrieiros"
+}
+},
+{
+"id": 12704640280,
+"lat": 38.71582,
+"lon": -9.134592,
+"tags": {
+"description": "chanteuse de fado ( 1924-2003)",
+"historic": "memorial",
+"name": "Maria argentine pires dos santos"
+}
+},
+{
+"id": 12704681184,
+"lat": 38.716182,
+"lon": -9.134908,
+"tags": {
+"historic": "memorial",
+"name": "Fabia Loreti"
+}
+},
+{
+"id": 12706096126,
+"lat": 38.716239,
+"lon": -9.134563,
+"tags": {
+"historic": "memorial",
+"inscription": "Nesta casa viveu \nMaria Severa Onofriana \nconsiderada na época a expressão \nsublime do fado\nFaleceu em 30-11-1846 com 26 anos de idade\nLisboa 3-6-89",
+"memorial": "plaque",
+"name": "Maria Severa Onofriana"
+}
+},
+{
+"id": 12876241947,
+"lat": 38.714168,
+"lon": -9.141199,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Sidónio Pais"
+}
+},
+{
+"id": 12954810701,
+"lat": 38.712788,
+"lon": -9.139556,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Celeste dos Cravos"
+}
+},
+{
+"id": 12960111430,
+"lat": 38.712734,
+"lon": -9.1377,
+"tags": {
+"historic": "memorial",
+"inscription": "Entre 1913 e 1915, Fernando Pessoa foi correspondente estrangeiro no escritório Lavado, Pinto e Cª Lda.(1º Dto)",
+"memorial": "plaque"
+}
+},
+{
+"id": 13002796134,
+"lat": 38.712299,
+"lon": -9.13784,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 13002796178,
+"lat": 38.71185,
+"lon": -9.137514,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 13025317406,
+"lat": 38.714157,
+"lon": -9.122756,
+"tags": {
+"historic": "memorial",
+"inscription": "Só é Vencido quem desiste de lutar;Comboio da Liberdade",
+"memorial": "plaque",
+"name": "Da Mordaça à Liberdade"
+}
+},
+{
+"id": 13045218912,
+"lat": 38.719013,
+"lon": -9.14429,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Bernardo O'Higgins"
+}
+},
+{
+"id": 13058094452,
+"lat": 38.715601,
+"lon": -9.136528,
+"tags": {
+"historic": "memorial",
+"inscription": "Fidalgo e capitão do exército de Afonso Henriques, autor de feitos notáveis na Batalha de Ourique, teve acção preponderante na conquista de Lisboa em 1147.",
+"memorial": "plaque",
+"name": "Placa Memorial do Martim Moniz",
+"name:en": "Memorial Plaque of Martim Moniz"
+}
+},
+{
+"id": 13115625242,
+"lat": 38.710754,
+"lon": -9.128604,
+"tags": {
+"historic": "archaeological_site",
+"name": "Alcaçarias do Duque",
+"wikidata": "Q113304222"
+}
+},
+{
+"id": 14195770394,
+"lat": 38.71513,
+"lon": -9.143584,
+"tags": {
+"historic": "memorial",
+"memorial": "memorial",
+"name": "Memorial às vítimas do Elevador da Glória"
+}
+}
+]
+}

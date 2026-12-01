@@ -1,0 +1,1809 @@
+{
+"source": "© OpenStreetMap contributors, ODbL. Via Overpass maps.mail.ru",
+"osm_base": "2026-12-01T17:21:04Z",
+"box": [
+41.374,
+2.158,
+41.396,
+2.192
+],
+"generated": "2026-12-01T17:22:19+00:00",
+"elements": [
+{
+"id": 312888956,
+"lat": 41.38639,
+"lon": 2.186795,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Barcelona a Prim",
+"name:ca": "Barcelona a Prim",
+"wikidata": "Q18156161",
+"wikipedia": "ca:Barcelona a Prim"
+}
+},
+{
+"id": 438426043,
+"lat": 41.382033,
+"lon": 2.177009,
+"tags": {
+"historic": "monument",
+"name": "Homenatge als castellers",
+"name:ca": "Homenatge als castellers",
+"wikidata": "Q11926010",
+"wikipedia": "ca:Homenatge als castellers"
+}
+},
+{
+"id": 2269130820,
+"lat": 41.394887,
+"lon": 2.175562,
+"tags": {
+"historic": "monument",
+"name": "Monument a Bartomeu Robert",
+"name:ca": "Monument a Bartomeu Robert",
+"wikidata": "Q15726782",
+"wikipedia": "ca:Monument al Doctor Robert"
+}
+},
+{
+"id": 2532357885,
+"lat": 41.384446,
+"lon": 2.17776,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Ramon Berenguer III el Gran",
+"name:ca": "Ramon Berenguer III el Gran",
+"name:es": "Ramon Berengver III"
+}
+},
+{
+"id": 2543021398,
+"lat": 41.383576,
+"lon": 2.175785,
+"tags": {
+"historic": "memorial",
+"memorial": "war_memorial",
+"name": "Monument als Herois de 1809",
+"name:ca": "Monument als Herois del 1809",
+"wikidata": "Q11937554",
+"wikipedia": "ca:Monument als Herois del 1809"
+}
+},
+{
+"id": 2764476476,
+"lat": 41.388045,
+"lon": 2.166254,
+"tags": {
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "A les víctimes dels bombardeigs de 1938"
+}
+},
+{
+"id": 2785706014,
+"lat": 41.382811,
+"lon": 2.183495,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Font del Geni català",
+"name:ca": "Font del Geni català",
+"wikidata": "Q11922474",
+"wikipedia": "ca:Font del Geni Català"
+}
+},
+{
+"id": 2785706050,
+"lat": 41.388673,
+"lon": 2.16728,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "A Joan Güell i Ferrer",
+"name:ca": "A Joan Güell i Ferrer",
+"wikidata": "Q16089609",
+"wikipedia": "ca:A Joan Güell i Ferrer"
+}
+},
+{
+"id": 2862614076,
+"lat": 41.386148,
+"lon": 2.186273,
+"tags": {
+"historic": "memorial",
+"inscription": "En memòria dels gais, les lesbianes i les persones transsexuals que han patit persecució i repressió al llarg de la història. Barcelona 2011.",
+"name": "Triangle rosa",
+"wikidata": "Q9035018",
+"wikipedia": "es:Monumento en memoria de los gais, lesbianas y personas transexuales represaliadas"
+}
+},
+{
+"id": 3045464831,
+"lat": 41.376368,
+"lon": 2.187556,
+"tags": {
+"historic": "monument",
+"name": "Crescendo appare",
+"wikidata": "Q99509371",
+"wikipedia": "ca:Crescendo appare"
+}
+},
+{
+"id": 3448169494,
+"lat": 41.383725,
+"lon": 2.182343,
+"tags": {
+"historic": "memorial",
+"inscription": "Als morts en defensa de les llibertats i constitucions de Catalunya en el setge de Barcelona (1713-1714)",
+"inscription:es": "A los que murieron en defensa de las libertades y constituciones de Cataluña en el sitio de Barcelona (1713-1714)",
+"memorial": "war_memorial",
+"name": "Memorial 1714",
+"name:ca": "Memorial 1714"
+}
+},
+{
+"id": 3497111186,
+"lat": 41.37658,
+"lon": 2.167469,
+"tags": {
+"historic": "archaeological_site",
+"name": "Reina Amàlia"
+}
+},
+{
+"id": 3798221693,
+"lat": 41.391405,
+"lon": 2.179787,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "A Lluís Companys",
+"name:ca": "A Lluís Companys"
+}
+},
+{
+"id": 4210487227,
+"lat": 41.390892,
+"lon": 2.177471,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Monument a Rafael Casanova",
+"name:ca": "Monument a Rafael Casanova",
+"name:en": "Monument to Rafael Casanova",
+"name:es": "Monumento a Rafael Casanova",
+"wikidata": "Q15817402",
+"wikipedia": "ca:Monument a Rafael Casanova"
+}
+},
+{
+"id": 4232407089,
+"lat": 41.382365,
+"lon": 2.184044,
+"tags": {
+"historic": "monument",
+"name": "Monument Barcelona al general Moragues. 1672 – 1715. Heroi i màrtir de Catalunya"
+}
+},
+{
+"id": 4234485153,
+"lat": 41.374949,
+"lon": 2.176759,
+"tags": {
+"historic": "monument",
+"name": "Monument a Lepanto",
+"name:ca": "Monument a Lepanto",
+"name:en": "Español",
+"name:es": "Monumento a Lepanto"
+}
+},
+{
+"id": 4399074134,
+"lat": 41.389218,
+"lon": 2.190988,
+"tags": {
+"description": "Memorial en homenatge als professors de la Universitat Catalana depurats i separats l'any 1939",
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Memorial als professors de la Universitat Catalana 1939"
+}
+},
+{
+"id": 4413513629,
+"lat": 41.387441,
+"lon": 2.174329,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "A Francesc Cambó"
+}
+},
+{
+"id": 4413519109,
+"lat": 41.381996,
+"lon": 2.185824,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "Al General Moragues"
+}
+},
+{
+"id": 4475257011,
+"lat": 41.389027,
+"lon": 2.183319,
+"tags": {
+"historic": "monument",
+"name": "Monument a Rius i Taulet",
+"name:ca": "Monument a Rius i Taulet",
+"wikidata": "Q11937550",
+"wikipedia": "ca:Monument a Rius i Taulet"
+}
+},
+{
+"id": 4707010317,
+"lat": 41.38375,
+"lon": 2.163557,
+"tags": {
+"historic": "memorial",
+"inscription": "Francesc Layret / 1880-1920",
+"memorial": "statue",
+"name": "Francesc Layret",
+"wikidata": "Q15728944",
+"wikipedia": "es:A Francesc Layret"
+}
+},
+{
+"id": 4940141942,
+"lat": 41.374404,
+"lon": 2.189818,
+"tags": {
+"historic": "memorial",
+"inscription": "\"La visió del Mediterrani constitueix per a mi una necessitat\" Antoni Gaudí",
+"memorial": "plaque"
+}
+},
+{
+"id": 4968767419,
+"lat": 41.391412,
+"lon": 2.181393,
+"tags": {
+"historic": "monument",
+"name": "a Pere Vila Codina",
+"wikidata": "Q99509343"
+}
+},
+{
+"id": 5161209621,
+"lat": 41.382875,
+"lon": 2.175102,
+"tags": {
+"historic": "memorial",
+"name:en": "Saint Ulala"
+}
+},
+{
+"id": 5334829694,
+"lat": 41.378569,
+"lon": 2.191973,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Escola del Mar i el seu llegat pedagògic",
+"name:ca": "Escola del Mar i el seu llegat pedagògic"
+}
+},
+{
+"id": 5504881721,
+"lat": 41.392558,
+"lon": 2.161492,
+"tags": {
+"historic": "memorial",
+"inscription": "A Joan Junceda",
+"memorial": "stele"
+}
+},
+{
+"id": 5560085664,
+"lat": 41.388486,
+"lon": 2.187822,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Francesc Carreras i Candi",
+"name:ca": "Francesc Carreras i Candi",
+"wikidata": "Q99509285"
+}
+},
+{
+"id": 5560153433,
+"lat": 41.388335,
+"lon": 2.187488,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Als Voluntaris Catalans",
+"name:ca": "Als Voluntaris Catalans"
+}
+},
+{
+"id": 5564590363,
+"lat": 41.388401,
+"lon": 2.187894,
+"tags": {
+"historic": "memorial",
+"inscription": "Dedicat a la memòria i el llegat de Václav Havel i a la causa dels drets humans i de la llibertat arreu del món",
+"memorial": "plaque",
+"name": "Espai Václav Havel",
+"name:ca": "Espai Václav Havel",
+"wikidata": "Q52005701"
+}
+},
+{
+"id": 5825986620,
+"lat": 41.381623,
+"lon": 2.169584,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Barcelona a Sir Alexander Fleming"
+}
+},
+{
+"id": 5916976377,
+"lat": 41.394987,
+"lon": 2.191584,
+"tags": {
+"historic": "building",
+"name": "Casa Antònia Serra i Mas"
+}
+},
+{
+"id": 6316973178,
+"lat": 41.381058,
+"lon": 2.173388,
+"tags": {
+"historic": "memorial",
+"name": "Memorial homenatge a les víctimes del 17A"
+}
+},
+{
+"id": 6844915718,
+"lat": 41.38418,
+"lon": 2.168834,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "El torn de la Casa de la Maternitat"
+}
+},
+{
+"id": 6869496361,
+"lat": 41.386382,
+"lon": 2.175383,
+"tags": {
+"memorial": "plaque",
+"name": "El 43 de la Via Laietana. Memòria de la represió"
+}
+},
+{
+"id": 7056789189,
+"lat": 41.386105,
+"lon": 2.179099,
+"tags": {
+"historic": "archaeological_site",
+"name": "Espai Santa Caterina",
+"name:ca": "Espai Santa Caterina"
+}
+},
+{
+"id": 7122766608,
+"lat": 41.384906,
+"lon": 2.166625,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "La bomba a la revista \" El Papus\""
+}
+},
+{
+"id": 7198104409,
+"lat": 41.391596,
+"lon": 2.170725,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "President Lluís Companys",
+"name:ca": "President Lluís Companys"
+}
+},
+{
+"id": 7240986323,
+"lat": 41.380711,
+"lon": 2.171625,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Al actor Iscle Soler"
+}
+},
+{
+"id": 8148381317,
+"lat": 41.376372,
+"lon": 2.166367,
+"tags": {
+"historic": "monument",
+"name": "Josep Maria Folch i Torres"
+}
+},
+{
+"id": 8148381319,
+"lat": 41.376451,
+"lon": 2.166263,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "La presò de Reina Amàlia"
+}
+},
+{
+"id": 8201624129,
+"lat": 41.381831,
+"lon": 2.181894,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Història d'aquesta plaça",
+"name:ca": "Història d'aquesta plaça"
+}
+},
+{
+"id": 8201629616,
+"lat": 41.381945,
+"lon": 2.183009,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Les Bullangues"
+}
+},
+{
+"id": 8201671802,
+"lat": 41.383277,
+"lon": 2.175131,
+"tags": {
+"historic": "memorial",
+"inscription": "En memòria de les víctimes del bombardeig de Sant Felip Neri\n\nAquí varen morir 42 persones - la majoria infants - per l'acció de l'aviació franquista el 30 de gener de 1938",
+"memorial": "plaque",
+"name": "El bombardeig de la plaça"
+}
+},
+{
+"id": 8201678227,
+"lat": 41.378548,
+"lon": 2.167758,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "La Sal Bar-bilioteca feminista i edicions de les dones"
+}
+},
+{
+"id": 8263475317,
+"lat": 41.390402,
+"lon": 2.164126,
+"tags": {
+"historic": "memorial",
+"inscription": "Ramon Trias i Fargas",
+"memorial": "plaque",
+"name": "Ramon Trias i Fargas"
+}
+},
+{
+"id": 8359984917,
+"lat": 41.387802,
+"lon": 2.180604,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Rebomboris del pa",
+"name:ca": "Rebomboris del pa"
+}
+},
+{
+"id": 8650401437,
+"lat": 41.387849,
+"lon": 2.164732,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Francesc Layret: la lluita contra la injustícia social"
+}
+},
+{
+"id": 8972801285,
+"lat": 41.380275,
+"lon": 2.180586,
+"tags": {
+"description": "During the restoration of the building, archaeologists discovered part of the dock of the city of Barcino dating from the first century A.D., which remains underneath the hotel.",
+"historic": "archaeological_site",
+"name:en": "Dock of Barcino"
+}
+},
+{
+"id": 9042452917,
+"lat": 41.391257,
+"lon": 2.180751,
+"tags": {
+"historic": "monument",
+"name": "Pau Claris",
+"name:ca": "Pau Claris"
+}
+},
+{
+"id": 9163326038,
+"lat": 41.389228,
+"lon": 2.185661,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Pepita Texidor",
+"name:ca": "Pepita Texidor",
+"wikidata": "Q99509273"
+}
+},
+{
+"id": 9781298915,
+"lat": 41.382889,
+"lon": 2.179965,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Baixeras: una escola simbòlica i monumental"
+}
+},
+{
+"id": 9787454419,
+"lat": 41.386766,
+"lon": 2.162733,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Gotthold Ephraim Lessing"
+}
+},
+{
+"id": 9819184718,
+"lat": 41.388942,
+"lon": 2.190589,
+"tags": {
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "A Ramon Llull"
+}
+},
+{
+"id": 9867474517,
+"lat": 41.387753,
+"lon": 2.186315,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "Los niños de Barcelona a la campaña benéfica de Radio Nacional de España"
+}
+},
+{
+"id": 9868026130,
+"lat": 41.388793,
+"lon": 2.184708,
+"tags": {
+"historic": "monument",
+"name": "Estàtua de Bonaventura Carles Aribau",
+"name:ca": "Estàtua de Bonaventura Carles Aribau"
+}
+},
+{
+"id": 10196518253,
+"lat": 41.389588,
+"lon": 2.185605,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Lleó Fontova",
+"name:ca": "Lleó Fontova",
+"wikidata": "Q99509277"
+}
+},
+{
+"id": 10196549892,
+"lat": 41.38572,
+"lon": 2.180062,
+"tags": {
+"historic": "monument",
+"name": "Sant Joan Baptista, patró del gremi d'Assaonadors",
+"name:ca": "Sant Joan Baptista, patró del gremi d'Assaonadors"
+}
+},
+{
+"id": 10196701662,
+"lat": 41.383245,
+"lon": 2.172462,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Lluís Millà i Reig"
+}
+},
+{
+"id": 10294699509,
+"lat": 41.379753,
+"lon": 2.188359,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Frrdinand-Marie de Lesseps"
+}
+},
+{
+"id": 10294748709,
+"lat": 41.377299,
+"lon": 2.191316,
+"tags": {
+"historic": "memorial",
+"inscription": "En commemoració del 75è aniversari de la inauguració de l'Escola del Mar",
+"memorial": "plaque"
+}
+},
+{
+"id": 10555364978,
+"lat": 41.388589,
+"lon": 2.185067,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Joan Maragall",
+"name:ca": "Joan Maragall",
+"wikidata": "Q99509266"
+}
+},
+{
+"id": 10555366264,
+"lat": 41.388752,
+"lon": 2.1857,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Marià Aguiló",
+"name:ca": "Marià Aguiló",
+"wikidata": "Q99509270"
+}
+},
+{
+"id": 10555538830,
+"lat": 41.385922,
+"lon": 2.186709,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Manel Milà i Fontanals",
+"name:ca": "Manel Milà i Fontanals",
+"wikidata": "Q99509291"
+}
+},
+{
+"id": 10556792631,
+"lat": 41.388908,
+"lon": 2.185137,
+"tags": {
+"historic": "memorial",
+"memorial": "statue",
+"name": "Víctor Balaguer",
+"name:ca": "Víctor Balaguer",
+"wikidata": "Q99509263"
+}
+},
+{
+"id": 10595855014,
+"lat": 41.388122,
+"lon": 2.186175,
+"tags": {
+"historic": "memorial",
+"memorial": "bust",
+"name": "Teodor Llorente",
+"name:ca": "Teodor Llorente",
+"wikidata": "Q99509340"
+}
+},
+{
+"id": 10605699308,
+"lat": 41.38264,
+"lon": 2.171715,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "A Mary Santpere i Hernàez"
+}
+},
+{
+"id": 10613753105,
+"lat": 41.377593,
+"lon": 2.189386,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Emília Llorea Martin \"Emiliona\""
+}
+},
+{
+"id": 10690177705,
+"lat": 41.395617,
+"lon": 2.16752,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Josep Palau i Fabré"
+}
+},
+{
+"id": 10758452606,
+"lat": 41.381305,
+"lon": 2.168218,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "En memòria de les víctimes dels bombardejos comesos per l'aviació feixista italiana, aliada de l'exércit franquista, al març de 1938 a Barcelona"
+}
+},
+{
+"id": 10819247675,
+"lat": 41.377742,
+"lon": 2.191511,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "L'Escola del Mar i el seu llegat pedagògic"
+}
+},
+{
+"id": 10831391507,
+"lat": 41.387617,
+"lon": 2.180596,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "En record de la nostra Marieta de l'Ull Viu"
+}
+},
+{
+"id": 10831413805,
+"lat": 41.38767,
+"lon": 2.181012,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Baró Istardipé"
+}
+},
+{
+"id": 10831424105,
+"lat": 41.385113,
+"lon": 2.18021,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Llibreria Almirall"
+}
+},
+{
+"id": 10831429008,
+"lat": 41.382956,
+"lon": 2.170998,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Granja M. Viader"
+}
+},
+{
+"id": 10831439005,
+"lat": 41.38188,
+"lon": 2.175504,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Obach"
+}
+},
+{
+"id": 10885844705,
+"lat": 41.384461,
+"lon": 2.185605,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Exposicion commemorativa del Seisquicentenario del Ferrocarril en España"
+}
+},
+{
+"id": 10892604394,
+"lat": 41.382574,
+"lon": 2.173276,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Àngel Guimerà"
+}
+},
+{
+"id": 10892610368,
+"lat": 41.383105,
+"lon": 2.172623,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Sr. Dalmau"
+}
+},
+{
+"id": 10892613242,
+"lat": 41.385751,
+"lon": 2.173691,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Cercle Artistic de Sant lluc",
+"wikidata": "Q113663728"
+}
+},
+{
+"id": 10892613243,
+"lat": 41.386197,
+"lon": 2.172521,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Eugenio d'Ors"
+}
+},
+{
+"id": 10892613352,
+"lat": 41.384611,
+"lon": 2.171776,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Miguel de los Santos Oliver"
+}
+},
+{
+"id": 10892613898,
+"lat": 41.381991,
+"lon": 2.17433,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "José Mestres"
+}
+},
+{
+"id": 10892617260,
+"lat": 41.388711,
+"lon": 2.178482,
+"tags": {
+"historic": "wayside_shrine"
+}
+},
+{
+"id": 10892626222,
+"lat": 41.388923,
+"lon": 2.178683,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Casa de Postas"
+}
+},
+{
+"id": 10892639031,
+"lat": 41.385931,
+"lon": 2.174335,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Eugenio d'Ors"
+}
+},
+{
+"id": 10892641562,
+"lat": 41.381648,
+"lon": 2.169549,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Los Matarifes Municipales de Barcelona a la memória de Sir Alexander Fleming"
+}
+},
+{
+"id": 10892643945,
+"lat": 41.38272,
+"lon": 2.173039,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Sala Parés"
+}
+},
+{
+"id": 10892661305,
+"lat": 41.382387,
+"lon": 2.173423,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Ramón Bech i Taberner"
+}
+},
+{
+"id": 10892663787,
+"lat": 41.382483,
+"lon": 2.173858,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Àngel Guimerà"
+}
+},
+{
+"id": 10892665285,
+"lat": 41.381808,
+"lon": 2.174223,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "En memòria d'aquells que van donar la vida en defensa dels seus ideals"
+}
+},
+{
+"id": 10892726257,
+"lat": 41.381548,
+"lon": 2.169424,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Santiago Ramón y Cajal"
+}
+},
+{
+"id": 10945021608,
+"lat": 41.388608,
+"lon": 2.172167,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Casa Teixidor"
+}
+},
+{
+"id": 10945022007,
+"lat": 41.390726,
+"lon": 2.167224,
+"tags": {
+"historic": "memorial",
+"memorial": "sculpture",
+"name": "Gales"
+}
+},
+{
+"id": 10967377405,
+"lat": 41.374773,
+"lon": 2.170221,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Carles Saldaña i Beut ·Alady\""
+}
+},
+{
+"id": 10967441805,
+"lat": 41.374103,
+"lon": 2.159688,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Juan Sebastian de Elcano"
+}
+},
+{
+"id": 10967458105,
+"lat": 41.374307,
+"lon": 2.162717,
+"tags": {
+"historic": "memorial",
+"name": "Manuel Ausensi i Albalat"
+}
+},
+{
+"id": 10982166105,
+"lat": 41.384533,
+"lon": 2.170442,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Farmàcia Nadal"
+}
+},
+{
+"id": 11279184969,
+"lat": 41.385179,
+"lon": 2.169964,
+"tags": {
+"historic": "memorial",
+"name": "Josep Sunyol i Garriga"
+}
+},
+{
+"id": 11348040170,
+"lat": 41.384091,
+"lon": 2.174421,
+"tags": {
+"historic": "memorial",
+"name": "Estamperia San José"
+}
+},
+{
+"id": 11350472369,
+"lat": 41.380224,
+"lon": 2.189213,
+"tags": {
+"historic": "memorial",
+"name": "Centenari Mercat de la Barceloneta 1887-1987"
+}
+},
+{
+"id": 11379297351,
+"lat": 41.385482,
+"lon": 2.174679,
+"tags": {
+"description:es": "Dos de los pilares del acueducto romano, en un edificio del siglo XVIII.",
+"historic": "archaeological_site",
+"name": "Aquaeductus Romanus",
+"name:ca": "Aqüeducte Romà",
+"name:es": "Acuaducto romano"
+}
+},
+{
+"id": 11379353822,
+"lat": 41.382015,
+"lon": 2.179772,
+"tags": {
+"historic": "archaeological_site",
+"name": "Torre Romana"
+}
+},
+{
+"id": 11478665534,
+"lat": 41.395006,
+"lon": 2.185376,
+"tags": {
+"historic": "memorial",
+"memorial": "bust"
+}
+},
+{
+"id": 11479307126,
+"lat": 41.379284,
+"lon": 2.180175,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Las Fuerzas Armadas, a sus víctimas del terrorismo en Barcelona"
+}
+},
+{
+"id": 11505342469,
+"lat": 41.381467,
+"lon": 2.179133,
+"tags": {
+"historic": "memorial",
+"name": "Anna Murià i Romaní"
+}
+},
+{
+"id": 11505342470,
+"lat": 41.383127,
+"lon": 2.1767,
+"tags": {
+"historic": "memorial",
+"name": "Antigua Cereria Luis Codina"
+}
+},
+{
+"id": 11715937870,
+"lat": 41.380628,
+"lon": 2.18545,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Aviadors de la República"
+}
+},
+{
+"id": 11813333169,
+"lat": 41.383612,
+"lon": 2.173981,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Xocolateria Fargas"
+}
+},
+{
+"id": 12112139301,
+"lat": 41.380505,
+"lon": 2.180077,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Llauneria Aquil-li Maggi"
+}
+},
+{
+"id": 12189718815,
+"lat": 41.384125,
+"lon": 2.164222,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Federico Garcia Lorca"
+}
+},
+{
+"id": 12254607301,
+"lat": 41.379582,
+"lon": 2.191514,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Hilari Salvadó i Castell"
+}
+},
+{
+"id": 12265657001,
+"lat": 41.37739,
+"lon": 2.176181,
+"tags": {
+"historic": "memorial",
+"name": "Ka manufestació gai de la Rambla de 1977"
+}
+},
+{
+"id": 12265822901,
+"lat": 41.386049,
+"lon": 2.168104,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Hotel Regina"
+}
+},
+{
+"id": 12306752701,
+"lat": 41.384882,
+"lon": 2.171006,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Mercedes Núñez Targa"
+}
+},
+{
+"id": 12336694001,
+"lat": 41.378724,
+"lon": 2.176005,
+"tags": {
+"historic": "memorial",
+"name": "Andreu Nin"
+}
+},
+{
+"id": 12627974202,
+"lat": 41.38107,
+"lon": 2.177324,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Casal de la Pau"
+}
+},
+{
+"id": 12627994101,
+"lat": 41.382459,
+"lon": 2.168809,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Marià Manent i Cisa"
+}
+},
+{
+"id": 12627998602,
+"lat": 41.382956,
+"lon": 2.167892,
+"tags": {
+"historic": "memorial",
+"name": "Caritat per los pobres del hospital de Nostra Senyora dela Ynfans Orfans"
+}
+},
+{
+"id": 12690385001,
+"lat": 41.378958,
+"lon": 2.168414,
+"tags": {
+"historic": "memorial",
+"inscription": "Lluís Gassó i Carbonell",
+"memorial": "plaque",
+"name": "Lluis Gassó i Carbonell"
+}
+},
+{
+"id": 12690385002,
+"lat": 41.381627,
+"lon": 2.167492,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Josep Anselm Clavé"
+}
+},
+{
+"id": 12690388902,
+"lat": 41.382058,
+"lon": 2.167631,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "En memòria de les víctimes de la Guerra Civil"
+}
+},
+{
+"id": 12894334301,
+"lat": 41.379506,
+"lon": 2.16618,
+"tags": {
+"historic": "memorial",
+"name": "En commemoració del Dia Internacional de la Llengua Materna.    Shaheed Minar o Monument dels Màrtirs."
+}
+},
+{
+"id": 12987712502,
+"lat": 41.381812,
+"lon": 2.181865,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Les Bullangues"
+}
+},
+{
+"id": 13182211007,
+"lat": 41.381986,
+"lon": 2.185735,
+"tags": {
+"historic": "memorial",
+"name": "Sols de Fil - Paul Celain"
+}
+},
+{
+"id": 13238501023,
+"lat": 41.379745,
+"lon": 2.187904,
+"tags": {
+"historic": "memorial",
+"inscription": "Glòria a Clavé",
+"memorial": "plaque"
+}
+},
+{
+"id": 13240373529,
+"lat": 41.385945,
+"lon": 2.160546,
+"tags": {
+"historic": "memorial",
+"inscription": "Santiago Rusiñol i Enric Clarasó",
+"memorial": "plaque"
+}
+},
+{
+"id": 13241036305,
+"lat": 41.37684,
+"lon": 2.177242,
+"tags": {
+"historic": "memorial",
+"inscription": "Antiga Foneria de Canons S.XVII",
+"memorial": "plaque"
+}
+},
+{
+"id": 13277145541,
+"lat": 41.375217,
+"lon": 2.177852,
+"tags": {
+"historic": "memorial",
+"inscription": "In memory of the membets of the US Navy",
+"memorial": "sculpture"
+}
+},
+{
+"id": 13282172222,
+"lat": 41.385989,
+"lon": 2.175865,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Lyceum Club de Barcelona"
+}
+},
+{
+"id": 13282173004,
+"lat": 41.383445,
+"lon": 2.171226,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Edifici \"Compañía General de Tabacos de Filipinas\", 1880"
+}
+},
+{
+"id": 13282173211,
+"lat": 41.386065,
+"lon": 2.167274,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Jaume Balmes y su Calle"
+}
+},
+{
+"id": 13282173214,
+"lat": 41.384329,
+"lon": 2.171108,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Andreu Nin"
+}
+},
+{
+"id": 13288705368,
+"lat": 41.380615,
+"lon": 2.167363,
+"tags": {
+"historic": "memorial",
+"inscription": "Farmàcia del Carme",
+"memorial": "plaque"
+}
+},
+{
+"id": 13288759678,
+"lat": 41.382385,
+"lon": 2.164176,
+"tags": {
+"historic": "memorial",
+"inscription": "La Paloma",
+"memorial": "plaque"
+}
+},
+{
+"id": 13316212878,
+"lat": 41.389186,
+"lon": 2.178282,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "José Sazatornil \"Saza\""
+}
+},
+{
+"id": 13339828463,
+"lat": 41.392505,
+"lon": 2.187972,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué VICENÇ VIDRIER GIMÉNEZ nascut 1900 exiliat 1939 deportat 1941 Mauthausen assassinat 21-1-1942",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 13339873954,
+"lat": 41.389011,
+"lon": 2.179598,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué RAMON GARCÍA CÁNOVAS nascut 1918 exiliat 1939 deportat 1941 Mauthausen assassinat 16-11-1941 Gusen",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 13339888442,
+"lat": 41.38429,
+"lon": 2.164929,
+"tags": {
+"historic": "memorial",
+"inscription": "Dispensari Central Antituberculós",
+"memorial": "plaque"
+}
+},
+{
+"id": 13339898616,
+"lat": 41.383569,
+"lon": 2.164984,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOSEP SUGRAÑES nascut 1919 exiliat 1939 deportat 1940 Mauthausen alliberat Sankt Lambrecht",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 13339908433,
+"lat": 41.384854,
+"lon": 2.170982,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué MERCEDES NÚÑEZ TARGA nascuda 1911 exiliada 1942 deportada 1944 Ravensbrük alliberada",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 13339930267,
+"lat": 41.381642,
+"lon": 2.164346,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué ELISEU VILLALBA NEBOT nascut 1905 exiliat 1939 deportat 1941 Mauthausen alliberat",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 13383622420,
+"lat": 41.391013,
+"lon": 2.171484,
+"tags": {
+"historic": "memorial",
+"inscription": "A Barcelona visqué SECUNDINA BARCELÓ MIRAMBELL nascuda1910 exiliada 1939 deportada 1944 Ravensbrück alliberada",
+"memorial": "stolperstein",
+"name": "Secundina Barceló Mirambell"
+}
+},
+{
+"id": 13383635444,
+"lat": 41.38838,
+"lon": 2.160091,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOAN FARRÉ REBOLA nascut 1904 exiliat 1939 deportat 1941 Mauthausen alliberat Ebensee",
+"memorial": "stolperstein",
+"name": "Joan Farré Rebola"
+}
+},
+{
+"id": 13383656222,
+"lat": 41.38885,
+"lon": 2.158871,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOSEP MIRET MUSTÉ nascut 1907 exiliat 1939 deportat 1943 Mauthausen assassinat 17.11.1944 Floridsdorf",
+"memorial": "stolperstein",
+"name": "Josep Miret Musté"
+}
+},
+{
+"id": 13388108868,
+"lat": 41.377609,
+"lon": 2.170172,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí Visqué JOAQUÍN PASTOR BLANCO nascut 1900 exiliat 1939 deportat 1940 Mauthausen assassinat 4.1.1943 Gusen",
+"memorial": "stolperstein",
+"name": "Joaquín Pastor Blanco"
+}
+},
+{
+"id": 13388155091,
+"lat": 41.377631,
+"lon": 2.175686,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué NARCÍS GIBERT GALTÉS nascut 1907 exiliat 1939 deportat 1941 Dachau assassinat 21.2.1942",
+"memorial": "stolperstein",
+"name": "Narcís Gibert Galtés"
+}
+},
+{
+"id": 13388190539,
+"lat": 41.380414,
+"lon": 2.1704,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí Visqué EUGÈNIA ÀNGEL nascuda 1920 internada Drancy assassinada 23.9.1942 Auschwitz",
+"memorial": "stolperstein",
+"name": "Eugènia Àngel Grumbert"
+}
+},
+{
+"id": 13388190638,
+"lat": 41.378632,
+"lon": 2.169856,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí viqué JAIME AYALA SÁNCHEZ nascut 1918 exiliat 1939 deportat 1941 Mauthausen assassinat 25.3.1942 Gusen",
+"memorial": "stolperstein",
+"name": "Jaime Ayala Sánchez"
+}
+},
+{
+"id": 13388213765,
+"lat": 41.381256,
+"lon": 2.172274,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué MARIANO CARILLA ALBALÁ nascut 1892 exiliat 1939 deportat 1941 Mauthausen assassinat 24.9.1941 Hartheim",
+"memorial": "stolperstein",
+"name": "Mariano Carilla Albalá"
+}
+},
+{
+"id": 13388278133,
+"lat": 41.380481,
+"lon": 2.174837,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOAN RABADÀ LAGÜENS nascut 1916 exiliat 1939 deportat 1941 Mauthausen alliberat",
+"memorial": "stolperstein",
+"name": "JOAN RABADÀ LAGÜENS"
+}
+},
+{
+"id": 13388461492,
+"lat": 41.38278,
+"lon": 2.176842,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué MHP LLUÍS COMPANYS JOVER nascut 1882 exiliat 1939 arrestat 1940 França afusellat 15.10.1940 Barcelona",
+"memorial": "stolperstein",
+"name": "Lluís Companys Jover",
+"name:ca": "Lluís Companys Jover"
+}
+},
+{
+"id": 13391014517,
+"lat": 41.380594,
+"lon": 2.171048,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque",
+"name": "Teatre Romea"
+}
+},
+{
+"id": 13431481818,
+"lat": 41.389542,
+"lon": 2.163729,
+"tags": {
+"historic": "memorial",
+"inscription": "Antiga Sala Gaspar",
+"memorial": "plaque",
+"name": "Antiga Lala Gaspar"
+}
+},
+{
+"id": 13586315501,
+"lat": 41.383346,
+"lon": 2.181986,
+"tags": {
+"historic": "memorial",
+"name": "La goleta de El Barco"
+}
+},
+{
+"id": 13681066559,
+"lat": 41.374359,
+"lon": 2.171534,
+"tags": {
+"historic": "memorial",
+"inscription": "En memòria i honor de les treballadores i treballadors de La Canadenca",
+"memorial": "plaque"
+}
+},
+{
+"id": 13713145033,
+"lat": 41.378001,
+"lon": 2.171422,
+"tags": {
+"historic": "memorial",
+"inscription": "Carmen Brau Gou \"Carmen de Mairena\"",
+"memorial": "plaque"
+}
+},
+{
+"id": 13816742445,
+"lat": 41.389871,
+"lon": 2.189395,
+"tags": {
+"historic": "memorial",
+"inscription": "Laboratori Microbiològic Municipal",
+"memorial": "plaque"
+}
+},
+{
+"id": 13903611353,
+"lat": 41.377636,
+"lon": 2.189361,
+"tags": {
+"historic": "memorial",
+"inscription": "Emiliona Llorca Martin \"Emiliona\"",
+"memorial": "plaque"
+}
+},
+{
+"id": 13903654012,
+"lat": 41.379857,
+"lon": 2.188312,
+"tags": {
+"historic": "memorial",
+"inscription": "Pau Caldés i Claret",
+"memorial": "plaque"
+}
+},
+{
+"id": 13922170247,
+"lat": 41.378218,
+"lon": 2.173341,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 13964402252,
+"lat": 41.39393,
+"lon": 2.174366,
+"tags": {
+"historic": "memorial",
+"inscription": "En el centenari de la mort d'Antoni Gaudí (1852-1926)",
+"memorial": "plaque"
+}
+},
+{
+"id": 14068976215,
+"lat": 41.37812,
+"lon": 2.167342,
+"tags": {
+"historic": "memorial",
+"name": "Teresa Claramunt Creus"
+}
+},
+{
+"id": 14076145520,
+"lat": 41.381012,
+"lon": 2.179936,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOSEP LLOPART SOLA nascut 1900 exiliat 1939 deportat 1941 Mauthausen assassinat 20.11.1941 Gusen",
+"memorial": "stolperstein",
+"name": "Josep Llopart Sola"
+}
+},
+{
+"id": 14089132316,
+"lat": 41.377545,
+"lon": 2.178908,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué HONORATO CORTÉS QUILES nascut 1897 exiliat 1939 frança deportat 1940 Mauthausen alliberat",
+"memorial": "stolperstein",
+"name": "Honorato Cortés Quiles"
+}
+},
+{
+"id": 14178099701,
+"lat": 41.394571,
+"lon": 2.16728,
+"tags": {
+"historic": "monument",
+"name": "Claustre Basílica de la Puríssima Concepció"
+}
+},
+{
+"id": 14245048835,
+"lat": 41.384005,
+"lon": 2.174116,
+"tags": {
+"historic": "memorial",
+"inscription": "AAVV i comerciants Portaferrisa Cucurella i Boters. Octubre 1995",
+"memorial": "plaque"
+}
+},
+{
+"id": 14292331641,
+"lat": 41.378096,
+"lon": 2.167279,
+"tags": {
+"historic": "memorial",
+"inscription": "19",
+"memorial": "stolperstein"
+}
+},
+{
+"id": 14292532746,
+"lat": 41.378096,
+"lon": 2.167279,
+"tags": {
+"historic": "memorial",
+"inscription": "Aquí visqué JOSÉ MARTÍNEz LÓPEZ nascut 1905 exiliat 1939 França deportat 1940 Mauthausen assassinat 17.7.1942",
+"memorial": "stolperstein",
+"name": "José Martínez López"
+}
+},
+{
+"id": 14298940763,
+"lat": 41.395016,
+"lon": 2.171064,
+"tags": {
+"historic": "memorial",
+"inscription": "Detenció de Salvador Puig Antich (1973)",
+"memorial": "plaque"
+}
+},
+{
+"id": 14308634614,
+"lat": 41.388809,
+"lon": 2.177248,
+"tags": {
+"historic": "memorial",
+"inscription": "En esta casa nació el 21 de diciembre de 1874 el pintor José Mª Sert. El ayuntamiento de la ciudad en el día del sello de 1966, dedicado al artista. 23•III•66",
+"memorial": "plaque"
+}
+},
+{
+"id": 14317926941,
+"lat": 41.38298,
+"lon": 2.169137,
+"tags": {
+"historic": "memorial",
+"memorial": "plaque"
+}
+},
+{
+"id": 14324924914,
+"lat": 41.393883,
+"lon": 2.173105,
+"tags": {
+"historic": "memorial",
+"inscription": "A Jaume Perich",
+"memorial": "plaque"
+}
+},
+{
+"id": 14356184715,
+"lat": 41.388739,
+"lon": 2.172658,
+"tags": {
+"historic": "memorial",
+"inscription": "URQUINAONA, la plaça del treball precari",
+"memorial": "plaque"
+}
+},
+{
+"id": 14356266867,
+"lat": 41.378947,
+"lon": 2.165895,
+"tags": {
+"historic": "memorial",
+"inscription": "Manuel Vázquez Montalban va neixer en aquesta casa",
+"memorial": "plaque"
+}
+}
+]
+}
