@@ -279,11 +279,11 @@ async function fetchOsm(lat,lon){
     node(around:${FETCH_RADIUS},${lat},${lon})["historic"~"^(memorial|plaque|monument|wayside_shrine|tile|ruins|archaeological_site|building)$"];
     node(around:${FETCH_RADIUS},${lat},${lon})["memorial"="plaque"];
   );out body ${OSM_LIMIT};`;
-  // Tenta cada servidor com limite de 15 s; a v1 usava só o principal e um limite de 120 nós que,
+  // Tenta cada servidor com limite de 9 s; a v1 usava só o principal e um limite de 120 nós que,
   // no Gòtic, cortava pontos próximos (o Overpass não ordena por distância).
   let j=null, errs=[];
   for(const ep of OVERPASS_ENDPOINTS){
-    const ac=new AbortController(); const tm=setTimeout(()=>ac.abort(),15000);
+    const ac=new AbortController(); const tm=setTimeout(()=>ac.abort(),9000);
     try{ j=await getJson(ep,{method:"POST",body:new URLSearchParams({data:q}),signal:ac.signal},1); clearTimeout(tm); break }
     catch(e){ clearTimeout(tm); errs.push(ep.split("/")[2]+": "+e.message) }
   }
@@ -310,12 +310,16 @@ async function refresh(force){
   if(!force&&S.lastFetchAt&&dist(S.pos,S.lastFetchAt)<Math.max(MIN_REFETCH,S.coverage-200)) return;
   S.fetching=true; setStatus("Buscando histórias por perto…");
   const [lat,lon]=S.pos, t0=performance.now(), lang=S.lang;
-  const results=await Promise.allSettled([fetchWiki(lat,lon,lang),S.osm?fetchOsm(lat,lon):Promise.resolve([])]);
+  let n=0; const newByLayer=[0,0,0,0];
+  // Cada fonte entra no mapa assim que chega: o Overpass pode levar 10–20 s e não deve segurar a Wikipédia.
+  const add=list=>{ if(lang!==S.lang) return; for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
+    drawPois(); updateChips(); check() };
+  const results=await Promise.allSettled([fetchWiki(lat,lon,lang).then(r=>(add(r),r)),
+    S.osm?fetchOsm(lat,lon).then(r=>(add(r),r)):Promise.resolve([])]);
   S.fetching=false;
   if(lang!==S.lang) return; // trocou de idioma no meio da busca
-  let n=0, errs=[], errMsg=[]; const newByLayer=[0,0,0,0];
-  results.forEach((r,i)=>{ if(r.status==="fulfilled"){for(const p of r.value){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}}
-    else {errs.push(i===0?"Wikipédia":"OpenStreetMap"); errMsg.push(String(r.reason?.message||r.reason).slice(0,160))} });
+  let errs=[], errMsg=[];
+  results.forEach((r,i)=>{ if(r.status!=="fulfilled"){errs.push(i===0?"Wikipédia":"OpenStreetMap"); errMsg.push(String(r.reason?.message||r.reason).slice(0,160))} });
   const wikiOk=results[0].status==="fulfilled";
   if(wikiOk){ S.lastFetchAt=[lat,lon]; S.coverage=results[0].value.coverage||FETCH_RADIUS; S.retryAt=0 }
   else { S.retryAt=Date.now()+RETRY_AFTER_MS }
