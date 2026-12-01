@@ -76,7 +76,7 @@ h1{font-size:19px;font-weight:700;margin:0 4px 0 0;letter-spacing:-.01em}
 .now[hidden]{display:none}
 .where{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
 /* The gauge: four bars, filled down to the story's layer. The one moving part. */
-.gauge{display:inline-grid;grid-template-rows:repeat(4,4px);gap:2px;width:22px;flex:none}
+.gauge{display:inline-grid;grid-template-rows:repeat(4,5px);gap:2px;width:26px;flex:none}
 .gauge i{display:block;border-radius:2px;background:var(--line);transition:background .4s ease}
 .gauge i.on{background:var(--c)}
 .now h2{font-size:21px;line-height:1.2;font-weight:700;margin:0;text-wrap:balance}
@@ -218,7 +218,7 @@ const OVERPASS_ENDPOINTS = [ // o principal estava instável no teste (502/timeo
 ];
 // Tipos de artigo geolocalizado que não são "lugar" (a cidade inteira, a região, o país)
 // v3: a story starts with a short hook; "Conta mais" plays the rest (docs/DECISIONS.md, D20).
-const HOOK_SENTENCES = 2, HOOK_MAX_CHARS = 260, MORE_SENTENCES = 8;
+const HOOK_SENTENCES = 2, HOOK_MAX_CHARS = 260, MORE_SENTENCES = 12, MORE_MAX_CHARS = 320;
 const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railwaystation)/; // estações de metrô enchiam a fila no Gòtic
 
 // ---------- Estado ----------
@@ -510,16 +510,22 @@ async function play(p,trigger,deeper){
     text=p.text||"";
     if(p.src==="wiki"){ try{ text=await fetchExtract(p,HOOK_SENTENCES)||p.desc }catch(e){ text=p.desc||"" } }
     if(!text) text=p.kind?`${p.kind} sem texto registrado.`:"";
-    const c=clip(text,HOOK_MAX_CHARS); text=c.text; p.hook=text; p.hookUsed=c.used;
+    const c=clip(text,HOOK_MAX_CHARS); text=c.text; p.hook=text; p.hookUsed=c.used; p.shown=text; p.parts=0; p.full=null;
     spoken=`${p.title}. ${text}`;
     if(p.src==="wiki"&&!S.cueDone){ spoken+=" Quer mais? Toque em Conta mais."; S.cueDone=true; extra.cue=1 }
   } else {
-    let full="";
-    try{ full=await fetchExtract(p,MORE_SENTENCES) }catch(e){}
-    let rest=full.slice(p.hookUsed||0).replace(/^[\s,;:.]+/,"").trim();
-    if(rest) rest=rest[0].toUpperCase()+rest.slice(1);
-    if(rest.length<20) rest="A fonte não traz mais nada sobre este lugar.";
-    text=(p.hook?p.hook+"\n\n":"")+rest; spoken=rest;
+    // Cada "Conta mais" toca o próximo trecho curto (até 320 caracteres), não o artigo inteiro.
+    if(p.full==null){ try{ p.full=await fetchExtract(p,MORE_SENTENCES) }catch(e){ p.full="" } }
+    p.shown=p.shown||p.hook||"";
+    let rest=(p.full||"").slice(p.hookUsed||0).replace(/^[\s,;:.]+/,"").trim();
+    let part="";
+    if(rest.length>=20){
+      rest=rest[0].toUpperCase()+rest.slice(1);
+      const c=clip(rest,MORE_MAX_CHARS); part=c.text;
+      p.hookUsed=(p.full.length-rest.length)+c.used;  // avança o cursor na fonte
+      p.shown+=" "+part; extra.part=++p.parts;
+    } else part="Isso é tudo o que a fonte diz sobre este lugar.";
+    text=p.shown; spoken=part;
   }
   if(id!==S.playId) return; // outra história começou enquanto buscava o texto
   showNow(p,text);
@@ -581,7 +587,7 @@ function showNow(p,text){
   [...$("nowGauge").children].forEach((bar,k)=>bar.classList.toggle("on",k<=p.layer));
   const d=S.pos?Math.round(dist(S.pos,[p.lat,p.lon])):null;
   $("nowBadge").textContent=LAYERS[p.layer].name+(d!=null?`, a ${d} m`:"");
-  $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=0;
+  $("nowTitle").textContent=p.title; $("nowText").textContent=text; $("nowText").scrollTop=(p.parts?$("nowText").scrollHeight:0);
   const src=$("nowSrc"); src.textContent=p.src==="wiki"
     ?`Wikipédia em ${({pt:"português",es:"espanhol",ca:"catalão",en:"inglês"})[p.lang]||p.lang}, ${p.views.toLocaleString("pt-BR")} visitas no mês. `
     :`OpenStreetMap, ${p.kind}. `;
