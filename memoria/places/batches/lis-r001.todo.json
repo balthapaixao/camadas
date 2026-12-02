@@ -1,0 +1,474 @@
+{
+ "batch": "lis-r001",
+ "city": "lis",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q985517",
+   "walk_m": 3,
+   "layer": 0,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Alfama",
+     "pt": "Alfama",
+     "es": "Alfama"
+    },
+    "en": {
+     "hook": "Alfama is Lisbon's oldest neighbourhood, and its name comes from Arabic. Any idea what it means?",
+     "more": "Al-ḥamma means hot springs, from the same root as hammam. The district runs down the slope from the castle to the Tagus and is known for its fado houses."
+    },
+    "pt": {
+     "hook": "A Alfama é o bairro mais antigo de Lisboa, e o nome vem do árabe. Tem ideia do que significa?",
+     "more": "Al-ḥamma quer dizer fontes de água quente, da mesma raiz de hammam. O bairro desce a encosta do castelo até o Tejo e é conhecido pelas casas de fado."
+    },
+    "es": {
+     "hook": "La Alfama es el barrio más antiguo de Lisboa, y su nombre viene del árabe. ¿Sabes qué significa?",
+     "more": "Al-ḥamma quiere decir aguas termales, de la misma raíz que hammam. El barrio baja por la ladera desde el castillo hasta el Tajo y es conocido por sus casas de fado."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Alfama"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q17389986",
+   "walk_m": 3,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Aljube Prison",
+     "pt": "Cadeia do Aljube",
+     "es": "Cárcel del Aljube"
+    },
+    "en": {
+     "hook": "This building was a prison for centuries. From 1928 to 1965 it held political prisoners of the dictatorship, Mário Soares among them.",
+     "more": "Before that it held people sentenced by the Church courts, until 1820, and then women accused of common crimes. Since 2015 it has been a museum."
+    },
+    "pt": {
+     "hook": "Este prédio foi prisão por séculos. De 1928 a 1965, guardou presos políticos da ditadura, entre eles Mário Soares.",
+     "more": "Antes, recebia condenados dos tribunais da Igreja, até 1820, e depois mulheres acusadas de crimes comuns. Desde 2015 é um museu."
+    },
+    "es": {
+     "hook": "Este edificio fue cárcel durante siglos. De 1928 a 1965 encerró a presos políticos de la dictadura, entre ellos Mário Soares.",
+     "more": "Antes recibía a condenados por los tribunales de la Iglesia, hasta 1820, y después a mujeres acusadas de delitos comunes. Desde 2015 es un museo."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cadeia_do_Aljube"
+    ],
+    "confidence": "high",
+    "care": "political repression: serious tone, no guessing question"
+   }
+  },
+  {
+   "id": "Q6837314",
+   "walk_m": 4,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Santa Luzia viewpoint",
+     "pt": "Miradouro de Santa Luzia",
+     "es": "Mirador de Santa Lucía"
+    },
+    "en": {
+     "hook": "From this viewpoint you see Alfama and the Tagus. Can you find the dome of the National Pantheon?",
+     "more": "On the south wall there are two tile panels: one shows Praça do Comércio before the 1755 earthquake, the other Christians getting ready to attack the castle."
+    },
+    "pt": {
+     "hook": "Deste miradouro se vê a Alfama e o Tejo. Consegue achar a cúpula do Panteão Nacional?",
+     "more": "Na parede sul há dois painéis de azulejo: um mostra a Praça do Comércio antes do terremoto de 1755; o outro, cristãos se preparando para atacar o castelo."
+    },
+    "es": {
+     "hook": "Desde este mirador se ven la Alfama y el Tajo. ¿Encuentras la cúpula del Panteón Nacional?",
+     "more": "En la pared sur hay dos paneles de azulejos: uno muestra la Plaza del Comercio antes del terremoto de 1755; el otro, a cristianos preparándose para atacar el castillo."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Mirador_de_Santa_Luc%C3%ADa"
+    ],
+    "confidence": "medium (single source)"
+   }
+  },
+  {
+   "id": "Q999002",
+   "walk_m": 5,
+   "layer": 0,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Praça do Comércio",
+     "pt": "Praça do Comércio",
+     "es": "Praça do Comércio"
+    },
+    "en": {
+     "hook": "Lisboans still call this square Terreiro do Paço, the palace yard: the kings lived here for about two centuries. Can you count the arches around it?",
+     "more": "There are 79. In 1511 King Manuel I moved his residence here from the castle. The square covers about 36,000 square metres, one of the largest in Europe."
+    },
+    "pt": {
+     "hook": "Os lisboetas ainda chamam esta praça de Terreiro do Paço: os reis moraram aqui por cerca de dois séculos. Dá para contar os arcos em volta?",
+     "more": "São 79. Em 1511, o rei D. Manuel I trocou o castelo por este lugar. A praça tem cerca de 36 mil metros quadrados, uma das maiores da Europa."
+    },
+    "es": {
+     "hook": "Los lisboetas aún llaman a esta plaza Terreiro do Paço: los reyes vivieron aquí unos dos siglos. ¿Puedes contar los arcos que la rodean?",
+     "more": "Son 79. En 1511, el rey Manuel I cambió el castillo por este lugar. La plaza mide unos 36 000 metros cuadrados, una de las mayores de Europa."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Pra%C3%A7a_do_Com%C3%A9rcio"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q18476235",
+   "walk_m": 5,
+   "layer": 2,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Statue of King José I",
+     "pt": "Estátua equestre de D. José I",
+     "es": "Estatua ecuestre de José I"
+    },
+    "en": {
+     "hook": "This king on horseback was a first: Portugal's first equestrian statue, and its first public statue of a living person. Who do you think it is?",
+     "more": "King José I. The statue was part of the plan to rebuild this square after the 1755 earthquake. Joaquim Machado de Castro made it, and it was cast in a single pour."
+    },
+    "pt": {
+     "hook": "Este rei a cavalo foi pioneiro: é a primeira estátua equestre feita em Portugal e a primeira estátua pública de uma pessoa viva no país. Quem você acha que é?",
+     "more": "O rei D. José I. A estátua fez parte do plano de reconstrução da praça depois do terremoto de 1755. É de Joaquim Machado de Castro e foi fundida de uma só vez."
+    },
+    "es": {
+     "hook": "Este rey a caballo fue pionero: es la primera estatua ecuestre hecha en Portugal y la primera estatua pública de una persona viva en el país. ¿Quién crees que es?",
+     "more": "El rey José I. La estatua formó parte del plan de reconstrucción de la plaza tras el terremoto de 1755. Es de Joaquim Machado de Castro y se fundió de una sola vez."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Statue_of_Jos%C3%A9_I_of_Portugal"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q636780",
+   "walk_m": 10,
+   "layer": 0,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "São Jorge Castle",
+     "pt": "Castelo de São Jorge",
+     "es": "Castillo de San Jorge"
+    },
+    "en": {
+     "hook": "This hill has been fortified since the 2nd century BC. Who do you think held it before the Portuguese?",
+     "more": "Phoenicians, Carthaginians, Romans and Moors, one after another. The Portuguese took it in the siege of 1147. People already lived on the hill in the 8th century BC."
+    },
+    "pt": {
+     "hook": "Este morro tem fortificações desde o século II a.C. Quem você acha que esteve aqui antes dos portugueses?",
+     "more": "Fenícios, cartagineses, romanos e mouros, um depois do outro. Os portugueses o tomaram no cerco de 1147. Já havia gente morando no morro no século VIII a.C."
+    },
+    "es": {
+     "hook": "Esta colina tiene fortificaciones desde el siglo II a. C. ¿Quién crees que estuvo aquí antes que los portugueses?",
+     "more": "Fenicios, cartagineses, romanos y moros, uno tras otro. Los portugueses la tomaron en el asedio de 1147. Ya vivía gente en la colina en el siglo VIII a. C."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q1786441",
+   "walk_m": 13,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Santiago",
+     "pt": "Santiago",
+     "es": "Santiago"
+    },
+    "en": {
+     "hook": "You are in Santiago, one of the oldest settled parts of Lisbon, lived in since Roman times. It stopped being a parish in 2012. Know which one replaced it?",
+     "more": "Santa Maria Maior, created in the 2012 reform of the city's parishes. Records of the old parish go back to 1299."
+    },
+    "pt": {
+     "hook": "Você está em Santiago, uma das áreas mais antigas de Lisboa, habitada desde a época romana. Deixou de ser freguesia em 2012. Sabe qual ficou no lugar?",
+     "more": "Santa Maria Maior, criada na reforma das freguesias de 2012. Os registros da antiga freguesia vão até 1299."
+    },
+    "es": {
+     "hook": "Estás en Santiago, una de las zonas más antiguas de Lisboa, habitada desde época romana. Dejó de ser parroquia en 2012. ¿Sabes cuál la sustituyó?",
+     "more": "Santa María Mayor, creada en la reforma de las parroquias de 2012. Los registros de la antigua parroquia se remontan a 1299."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Santiago,_Lisbon"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q7232693",
+   "walk_m": 15,
+   "layer": 2,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Supreme Court of Justice",
+     "pt": "Supremo Tribunal de Justiça",
+     "es": "Supremo Tribunal de Justicia"
+    },
+    "en": {
+     "hook": "Portugal's Supreme Court of Justice sits in the north wing of this square. Its judges have a title of their own. Can you guess it?",
+     "more": "Counsellors, conselheiros. The court can try the President of the Republic, the President of Parliament and the Prime Minister for crimes committed in office."
+    },
+    "pt": {
+     "hook": "O Supremo Tribunal de Justiça funciona na ala norte desta praça. Os juízes de lá têm um título próprio. Arrisca qual é?",
+     "more": "Conselheiros. O tribunal pode julgar o Presidente da República, o Presidente da Assembleia da República e o primeiro-ministro por crimes cometidos no cargo."
+    },
+    "es": {
+     "hook": "El Supremo Tribunal de Justicia de Portugal está en el ala norte de esta plaza. Sus jueces tienen un título propio. ¿Te atreves a adivinarlo?",
+     "more": "Consejeros. El tribunal puede juzgar al Presidente de la República, al Presidente de la Asamblea de la República y al primer ministro por delitos cometidos en el cargo."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Supreme_Court_of_Justice_(Portugal)"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q25444334",
+   "walk_m": 16,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Sun Gate",
+     "pt": "Porta do Sol",
+     "es": "Puerta del Sol de Lisboa"
+    },
+    "en": {
+     "hook": "A city gate stood here, the Porta do Sol, the Sun Gate of the old Moorish wall. Guess what was still lying in the churchyard next door in the 1700s?",
+     "more": "A large stone ball which, as the story was told, the Moors had fired at the troops of Afonso Henriques. The 1755 earthquake ruined the wall at this gate."
+    },
+    "pt": {
+     "hook": "Aqui ficava uma porta da cidade, a Porta do Sol, na antiga cerca moura. Adivinha o que ainda estava no adro da igreja ao lado no século XVIII?",
+     "more": "Uma grande bala de pedra que, segundo se contava, os mouros tinham disparado contra as tropas de D. Afonso Henriques. O terremoto de 1755 arruinou o muro desta porta."
+    },
+    "es": {
+     "hook": "Aquí había una puerta de la ciudad, la Porta do Sol, en la antigua muralla árabe. ¿Adivinas qué seguía en el atrio de la iglesia de al lado en el siglo XVIII?",
+     "more": "Una gran bala de piedra que, según se contaba, los moros habían disparado contra las tropas de Afonso Henriques. El terremoto de 1755 arruinó el muro de esta puerta."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Porta_do_Sol_(Lisboa)"
+    ],
+    "confidence": "medium (the stone ball is a story told by the source)"
+   }
+  },
+  {
+   "id": "Q5994160",
+   "walk_m": 18,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Church of Santa Luzia",
+     "pt": "Igreja de Santa Luzia",
+     "es": "Iglesia de Santa Lucía"
+    },
+    "en": {
+     "hook": "Everyone calls this church Santa Luzia, but its old name is São Brás, of the Order of Malta. Notice anything odd about where its bell tower stands?",
+     "more": "It was built on top of the old Moorish city wall, between two ancient towers. The church is a National Monument, next to the viewpoint that shares its name."
+    },
+    "pt": {
+     "hook": "Todo mundo chama esta igreja de Santa Luzia, mas o nome antigo é São Brás, da Ordem de Malta. Repare onde fica o campanário: nota algo curioso?",
+     "more": "Ele foi construído em cima da antiga cerca moura da cidade, entre duas torres antigas. A igreja é Monumento Nacional, ao lado do miradouro que leva o mesmo nome."
+    },
+    "es": {
+     "hook": "Todos llaman a esta iglesia Santa Lucía, pero su nombre antiguo es San Blas, de la Orden de Malta. Fíjate dónde está el campanario: ¿notas algo curioso?",
+     "more": "Se construyó sobre la antigua muralla árabe de la ciudad, entre dos torres antiguas. La iglesia es Monumento Nacional, junto al mirador del mismo nombre."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Igreja_de_Santa_Luzia_(Lisbon)",
+     "https://pt.wikipedia.org/wiki/Porta_do_Sol_(Lisboa)"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q637590",
+   "walk_m": 22,
+   "layer": 0,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Rua Augusta Arch",
+     "pt": "Arco da Rua Augusta",
+     "es": "Arco de la Rua Augusta"
+    },
+    "en": {
+     "hook": "This arch celebrates Lisbon rebuilt after the 1755 earthquake. Look up: who is crowning whom at the top?",
+     "more": "It is Glory rewarding Valour and Genius, by the French sculptor Célestin Anatole Calmels. Below, six columns, some 11 metres high, and statues of figures from Portugal's history."
+    },
+    "pt": {
+     "hook": "Este arco celebra a Lisboa reconstruída depois do terremoto de 1755. Olhe para o alto: quem está coroando quem?",
+     "more": "É a Glória premiando o Valor e o Gênio, do escultor francês Célestin Anatole Calmels. Embaixo, seis colunas, algumas com 11 metros, e estátuas de figuras da história portuguesa."
+    },
+    "es": {
+     "hook": "Este arco celebra la Lisboa reconstruida tras el terremoto de 1755. Mira arriba: ¿quién corona a quién?",
+     "more": "Es la Gloria premiando al Valor y al Genio, del escultor francés Célestin Anatole Calmels. Debajo, seis columnas, algunas de 11 metros, y estatuas de figuras de la historia portuguesa."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rua_Augusta_Arch"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q432290",
+   "walk_m": 25,
+   "layer": 0,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Lisbon Cathedral",
+     "pt": "Sé de Lisboa",
+     "es": "Catedral de Lisboa"
+    },
+    "en": {
+     "hook": "This is the oldest church in Lisbon, begun in 1147, the year the city was taken from the Moors. How many styles can you spot on it?",
+     "more": "It survived several earthquakes and was rebuilt and restored many times, so its styles mix. It has been a National Monument since 1910."
+    },
+    "pt": {
+     "hook": "Esta é a igreja mais antiga de Lisboa, começada em 1147, o ano em que a cidade foi tomada dos mouros. Quantos estilos você consegue ver nela?",
+     "more": "Ela sobreviveu a vários terremotos e foi refeita e restaurada muitas vezes; por isso os estilos se misturam. É Monumento Nacional desde 1910."
+    },
+    "es": {
+     "hook": "Esta es la iglesia más antigua de Lisboa, empezada en 1147, el año en que la ciudad fue tomada a los moros. ¿Cuántos estilos ves en ella?",
+     "more": "Sobrevivió a varios terremotos y fue reformada y restaurada muchas veces; por eso se mezclan los estilos. Es Monumento Nacional desde 1910."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+     "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q2976487",
+   "walk_m": 28,
+   "layer": 1,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Church of Saint Anthony",
+     "pt": "Igreja de Santo António",
+     "es": "Iglesia de San Antonio"
+    },
+    "en": {
+     "hook": "Tradition says Saint Anthony was born right where this church stands, in 1195. Do you know his birth name?",
+     "more": "Fernando de Bulhões, from a wealthy Lisbon family. He joined the Franciscans in Coimbra in 1220 and took the name António. The church is a National Monument."
+    },
+    "pt": {
+     "hook": "Diz a tradição que Santo Antônio nasceu exatamente onde fica esta igreja, em 1195. Sabe qual era o nome dele de batismo?",
+     "more": "Fernando de Bulhões, de uma família rica de Lisboa. Entrou para os franciscanos em Coimbra em 1220 e adotou o nome António. A igreja é Monumento Nacional."
+    },
+    "es": {
+     "hook": "La tradición dice que San Antonio nació justo donde está esta iglesia, en 1195. ¿Sabes cómo se llamaba de nacimiento?",
+     "more": "Fernando de Bulhões, de una familia rica de Lisboa. Entró en los franciscanos en Coímbra en 1220 y tomó el nombre de Antonio. La iglesia es Monumento Nacional."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Church_of_Saint_Anthony_of_Lisbon"
+    ],
+    "confidence": "medium (birthplace is tradition)"
+   }
+  },
+  {
+   "id": "Q17118523",
+   "walk_m": 34,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Church of Santiago",
+     "pt": "Igreja de Santiago",
+     "es": "Iglesia de Santiago"
+    },
+    "en": {
+     "hook": "The first known mention of this church dates from 1160. It is dedicated to Saint James, a saint much loved in the north of the Iberian peninsula.",
+     "more": "It is also called the Church of São Tiago and São Martinho, sits between the castle and the Santa Luzia viewpoint, and has been listed as a property of public interest since 1996."
+    },
+    "pt": {
+     "hook": "A primeira menção conhecida a esta igreja é de 1160. Ela é dedicada a São Tiago, santo muito querido no norte da península.",
+     "more": "Também se chama Igreja de São Tiago e São Martinho, fica entre o castelo e o Miradouro de Santa Luzia e é Imóvel de Interesse Público desde 1996."
+    },
+    "es": {
+     "hook": "La primera mención conocida de esta iglesia es de 1160. Está dedicada a Santiago, un santo muy querido en el norte de la península.",
+     "more": "También se llama Iglesia de São Tiago y São Martinho, está entre el castillo y el mirador de Santa Lucía y es Inmueble de Interés Público desde 1996."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Igreja_de_Santiago_(Lisboa)"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q25430497",
+   "walk_m": 34,
+   "layer": 3,
+   "sources_file": null,
+   "current": {
+    "title": {
+     "en": "Arco Escuro",
+     "pt": "Arco Escuro",
+     "es": "Arco Escuro"
+    },
+    "en": {
+     "hook": "This passage is the Arco Escuro, the Dark Arch. It was once the Sea Gate of the old Moorish city wall.",
+     "more": "It stands on Rua dos Bacalhoeiros, the street of the cod merchants, opposite the side door of the Conceição Velha church. It was also called the postern of Rua das Canastras."
+    },
+    "pt": {
+     "hook": "Esta passagem é o Arco Escuro. Antes, era a Porta do Mar da antiga cerca moura.",
+     "more": "Fica na Rua dos Bacalhoeiros, em frente à porta lateral da Igreja da Conceição Velha. Também era chamada de Postigo da Rua das Canastras."
+    },
+    "es": {
+     "hook": "Este paso es el Arco Escuro, el arco oscuro. Antes era la Puerta del Mar de la antigua muralla árabe.",
+     "more": "Está en la Rua dos Bacalhoeiros, la calle de los bacaladeros, frente a la puerta lateral de la iglesia de la Conceição Velha. También se llamaba Postigo da Rua das Canastras."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Arco_Escuro"
+    ],
+    "confidence": "medium (single source)"
+   }
+  },
+  {
+   "id": "Q25430509",
+   "walk_m": 47,
+   "layer": 3,
+   "sources_file": "lis-001.json",
+   "current": {
+    "title": {
+     "en": "Porta de D. Fradique",
+     "pt": "Porta de D. Fradique",
+     "es": "Puerta de D. Fradique"
+    },
+    "en": {
+     "hook": "This gate in the Moorish wall opens onto Chão da Feira by the castle. For how long was it blocked up?",
+     "more": "At least since the 18th century it was filled with stone and lime, with a drain cut through for water from the Soldiers' Hospital. It still sits in the castle wall by Pátio de D. Fradique."
+    },
+    "pt": {
+     "hook": "Esta porta da cerca moura abre para o Chão da Feira junto ao castelo. Durante quanto tempo ficou tapada?",
+     "more": "Pelo menos desde o século XVIII estava entulhada de pedra e cal, com um cano para as águas do Hospital dos Soldados. Ainda se insere na muralha do castelo, junto ao Pátio de D. Fradique."
+    },
+    "es": {
+     "hook": "Esta puerta de la muralla árabe abre al Chão da Feira junto al castillo. ¿Durante cuánto tiempo estuvo tapiada?",
+     "more": "Al menos desde el siglo XVIII estaba rellena de piedra y cal, con un canal para las aguas del Hospital de los Soldados. Sigue en el muro del castillo, junto al Pátio de D. Fradique."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Porta_de_D._Fradique"
+    ],
+    "confidence": "medium (single Portuguese source)"
+   }
+  }
+ ]
+}

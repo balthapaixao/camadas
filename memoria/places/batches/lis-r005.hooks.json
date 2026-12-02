@@ -1,0 +1,409 @@
+{
+ "batch": "lis-r005",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q1470414": {
+   "title": {
+    "en": "Carmo Convent",
+    "pt": "Convento do Carmo",
+    "es": "Convento do Carmo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1389 Nuno Álvares Pereira founded this convent to celebrate the victory at Aljubarrota, which secured Portugal's independence. Its church was the greatest Gothic church in the capital.",
+    "more": "The 1755 earthquake left it in ruins, and it was never rebuilt. Its roofless arches are the clearest trace of the earthquake still visible in the old city."
+   },
+   "pt": {
+    "hook": "Em 1389 Nuno Álvares Pereira fundou este convento para celebrar a vitória de Aljubarrota, que garantiu a independência de Portugal. A igreja foi a principal igreja gótica da capital.",
+    "more": "O terremoto de 1755 a deixou em ruínas, e ela nunca foi reconstruída. Os arcos sem teto são o sinal mais visível do terremoto que ainda resta na cidade velha."
+   },
+   "es": {
+    "hook": "En 1389 Nuno Álvares Pereira fundó este convento para celebrar la victoria de Aljubarrota, que aseguró la independencia de Portugal. Su iglesia fue la principal iglesia gótica de la capital.",
+    "more": "El terremoto de 1755 la dejó en ruinas, y nunca se reconstruyó. Sus arcos sin techo son la huella más visible del terremoto que queda en la ciudad vieja."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Convento_do_Carmo_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Carmo_Convent",
+    "https://es.wikipedia.org/wiki/Convento_do_Carmo_%28Lisboa%29"
+   ],
+   "confidence": "high"
+  },
+  "Q1146790": {
+   "title": {
+    "en": "Carmo Archaeological Museum",
+    "pt": "Museu Arqueológico do Carmo",
+    "es": "Museo Arqueológico do Carmo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A museum was set up inside these ruins in 1864. Its founder, Joaquim Possidónio da Silva, wanted to save the national heritage that was being lost.",
+    "more": "With the religious orders dissolved, and after the French invasions and the wars, many treasures were falling apart. Among the pieces here today are pre-Columbian pottery and two mummies."
+   },
+   "pt": {
+    "hook": "Em 1864 foi criado um museu dentro destas ruínas. O fundador, Joaquim Possidónio da Silva, queria salvar o patrimônio nacional que estava se perdendo.",
+    "more": "Com o fim das ordens religiosas, as invasões francesas e as guerras, muitos tesouros estavam se deteriorando. Entre as peças daqui hoje há cerâmica pré-colombiana e duas múmias."
+   },
+   "es": {
+    "hook": "En 1864 se creó un museo dentro de estas ruinas. Su fundador, Joaquim Possidónio da Silva, quería salvar el patrimonio nacional que se estaba perdiendo.",
+    "more": "Con el fin de las órdenes religiosas, las invasiones francesas y las guerras, muchos tesoros se estaban deteriorando. Entre las piezas de hoy hay cerámica precolombina y dos momias."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_do_Carmo"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "museum in the Carmo ruins: verify opening hours before narrating a visit"
+  },
+  "Q10316373": {
+   "title": {
+    "en": "Largo do Carmo",
+    "pt": "Largo do Carmo",
+    "es": "Largo do Carmo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the twenty-fifth of April 1974, the dictatorship's head of government, Marcello Caetano, took refuge in the barracks on this square. That day the regime surrendered here.",
+    "more": "An inscription on the ground honours Salgueiro Maia. Around you are the jacarandas, the Carmo ruins and a fountain from 1771."
+   },
+   "pt": {
+    "hook": "Em 25 de abril de 1974, o chefe do governo da ditadura, Marcello Caetano, se refugiou no quartel deste largo. Foi aqui que o regime se rendeu naquele dia.",
+    "more": "Uma inscrição no chão homenageia Salgueiro Maia. Em volta estão os jacarandás, as ruínas do Carmo e um chafariz de 1771."
+   },
+   "es": {
+    "hook": "El 25 de abril de 1974, el jefe del gobierno de la dictadura, Marcello Caetano, se refugió en el cuartel de esta plaza. Aquí se rindió el régimen aquel día.",
+    "more": "Una inscripción en el suelo homenajea a Salgueiro Maia. Alrededor están los jacarandás, las ruinas del Carmo y una fuente de 1771."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Largo_do_Carmo_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "care": "25 April 1974: neutral, factual tone, no political side"
+  },
+  "Q1549270": {
+   "title": {
+    "en": "Rossio",
+    "pt": "Praça D. Pedro IV",
+    "es": "Plaza Pedro IV"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This square has been one of the hearts of Lisbon since the Middle Ages. In Roman times there was a race track here.",
+    "more": "It has seen popular revolts and celebrations, bullfights, and executions under the Inquisition. Its official name honours King Pedro the Fourth, but everyone calls it Rossio."
+   },
+   "pt": {
+    "hook": "Esta praça é um dos corações de Lisboa desde a Idade Média. Na época romana havia aqui um hipódromo.",
+    "more": "Ela viu revoltas e festas populares, touradas e execuções da Inquisição. O nome oficial homenageia o rei Dom Pedro Quarto, mas todo mundo a chama de Rossio."
+   },
+   "es": {
+    "hook": "Esta plaza es uno de los corazones de Lisboa desde la Edad Media. En época romana hubo aquí un circo para carreras.",
+    "more": "Ha visto revueltas y fiestas populares, corridas de toros y autos de fe de la Inquisición. Su nombre oficial honra al rey Pedro Cuarto, pero todos la llaman Rossio."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pra%C3%A7a_D._Pedro_IV",
+    "https://en.wikipedia.org/wiki/Rossio",
+    "https://es.wikipedia.org/wiki/Plaza_Pedro_IV"
+   ],
+   "confidence": "high"
+  },
+  "Q5150196": {
+   "title": {
+    "en": "Column of Pedro IV",
+    "pt": "Estátua de D. Pedro IV",
+    "es": "Columna de Pedro IV"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The bronze king at the top is Pedro the Fourth, who was also Pedro the First, emperor of Brazil. In his right hand he holds the Constitutional Charter he granted in 1826.",
+    "more": "The monument was unveiled on the twenty-ninth of April 1870, the charter's anniversary. In 1821 a monument to the Constitution stood here, but King João the Sixth had it pulled down two years later."
+   },
+   "pt": {
+    "hook": "O rei de bronze lá no alto é Dom Pedro Quarto, que no Brasil foi Dom Pedro Primeiro. Na mão direita ele segura a Carta Constitucional que outorgou em 1826.",
+    "more": "O monumento foi inaugurado em 29 de abril de 1870, no aniversário da Carta. Em 1821 houve aqui um monumento à Constituição, mas Dom João Sexto o mandou derrubar dois anos depois."
+   },
+   "es": {
+    "hook": "El rey de bronce de arriba es Pedro Cuarto, que en Brasil fue el emperador Pedro Primero. En la mano derecha sostiene la Carta Constitucional que otorgó en 1826.",
+    "more": "El monumento se inauguró el 29 de abril de 1870, en el aniversario de la Carta. En 1821 hubo aquí un monumento a la Constitución, pero João Sexto lo mandó derribar dos años después."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Est%C3%A1tua_de_D._Pedro_IV",
+    "https://en.wikipedia.org/wiki/Column_of_Pedro_IV"
+   ],
+   "confidence": "high"
+  },
+  "Q1601019": {
+   "title": {
+    "en": "Church of Santa Engrácia",
+    "pt": "Igreja de Santa Engrácia",
+    "es": "Iglesia de Santa Engrácia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Work on this church dragged on for so long that the Portuguese still say obras de Santa Engrácia for any job that never ends.",
+    "more": "The rebuilding began in 1682 and was only finished in 1966, when the church opened as the National Pantheon. The great dome on top is modern."
+   },
+   "pt": {
+    "hook": "A obra desta igreja demorou tanto que os portugueses ainda dizem obras de Santa Engrácia para qualquer trabalho que nunca acaba.",
+    "more": "A reconstrução começou em 1682 e só terminou em 1966, quando ela abriu como Panteão Nacional. A grande cúpula lá em cima é moderna."
+   },
+   "es": {
+    "hook": "Las obras de esta iglesia se alargaron tanto que los portugueses aún dicen obras de Santa Engrácia de cualquier trabajo que nunca acaba.",
+    "more": "La reconstrucción empezó en 1682 y no terminó hasta 1966, cuando abrió como Panteón Nacional. La gran cúpula de arriba es moderna."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_Santa_Engr%C3%A1cia",
+    "https://en.wikipedia.org/wiki/Church_of_Santa_Engr%C3%A1cia",
+    "https://es.wikipedia.org/wiki/Pante%C3%B3n_Nacional_de_Portugal"
+   ],
+   "confidence": "high"
+  },
+  "Q2547006": {
+   "title": {
+    "en": "Café A Brasileira",
+    "pt": "Café A Brasileira",
+    "es": "Café A Brasileira"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This café opened in 1905 to sell real Brazilian coffee, from Minas Gerais. It also sold oil, flour, tea and wine.",
+    "more": "In the 1920s it became the meeting place of Lisbon's writers and artists, Fernando Pessoa among them. His bronze statue sits outside at a table."
+   },
+   "pt": {
+    "hook": "Este café abriu em 1905 para vender o verdadeiro café brasileiro, de Minas Gerais. Também vendia azeite, farinha, chá e vinho.",
+    "more": "Nos anos 1920 virou ponto de encontro de escritores e artistas de Lisboa, entre eles Fernando Pessoa. A estátua de bronze dele está lá fora, sentada a uma mesa."
+   },
+   "es": {
+    "hook": "Este café abrió en 1905 para vender el auténtico café brasileño, de Minas Gerais. También vendía aceite, harina, té y vino.",
+    "more": "En los años veinte se convirtió en punto de encuentro de escritores y artistas de Lisboa, entre ellos Fernando Pessoa. Su estatua de bronce está fuera, sentada a una mesa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira",
+    "https://es.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira"
+   ],
+   "confidence": "high",
+   "validity": "living café: verify it still operates on Rua Garrett before narrating as open"
+  },
+  "Q133501412": {
+   "title": {
+    "en": "Statue of Fernando Pessoa",
+    "pt": "Estátua de Fernando Pessoa",
+    "es": "Estatua de Fernando Pessoa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The bronze man at the café table is Fernando Pessoa, one of the greatest poets in the Portuguese language.",
+    "more": "Lagoa Henriques made the statue, and it was unveiled on the thirteenth of June 1988, a hundred years after Pessoa was born. The chair across the table from him is empty."
+   },
+   "pt": {
+    "hook": "O homem de bronze à mesa do café é Fernando Pessoa, um dos maiores poetas da língua portuguesa.",
+    "more": "A estátua é de Lagoa Henriques e foi inaugurada em 13 de junho de 1988, cem anos depois do nascimento de Pessoa. A cadeira do outro lado da mesa está vazia."
+   },
+   "es": {
+    "hook": "El hombre de bronce en la mesa del café es Fernando Pessoa, uno de los mayores poetas en lengua portuguesa.",
+    "more": "La estatua es de Lagoa Henriques y se inauguró el 13 de junio de 1988, cien años después del nacimiento de Pessoa. La silla al otro lado de la mesa está vacía."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Fernando_Pessoa"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q601430": {
+   "title": {
+    "en": "Chiado",
+    "pt": "Chiado",
+    "es": "Chiado"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the twenty-fifth of August 1988 a great fire struck this district. The architect Álvaro Siza Vieira led its rebuilding.",
+    "more": "Today it is full of shops, theatres and museums again. Its name is linked to a sixteenth-century poet, António Ribeiro, nicknamed the Chiado."
+   },
+   "pt": {
+    "hook": "Em 25 de agosto de 1988 um grande incêndio atingiu este bairro. O arquiteto Álvaro Siza Vieira comandou a reconstrução.",
+    "more": "Hoje ele voltou a ser cheio de lojas, teatros e museus. O nome está ligado a um poeta do século dezesseis, António Ribeiro, apelidado de Chiado."
+   },
+   "es": {
+    "hook": "El 25 de agosto de 1988 un gran incendio golpeó este barrio. El arquitecto Álvaro Siza Vieira dirigió su reconstrucción.",
+    "more": "Hoy vuelve a estar lleno de tiendas, teatros y museos. Su nombre está ligado a un poeta del siglo dieciséis, António Ribeiro, apodado el Chiado."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chiado",
+    "https://ca.wikipedia.org/wiki/Chiado"
+   ],
+   "confidence": "high"
+  },
+  "Q130283945": {
+   "title": {
+    "en": "Statue of António Ribeiro Chiado",
+    "pt": "Estátua de António Ribeiro Chiado",
+    "es": "Estatua de António Ribeiro Chiado"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This bronze man, caught in mid-conversation, is António Ribeiro, a sixteenth-century poet nicknamed the Chiado. The whole neighbourhood took his nickname.",
+    "more": "The statue is by António Augusto da Costa Motta and was unveiled on the eighteenth of December 1925, on a limestone pedestal."
+   },
+   "pt": {
+    "hook": "Este homem de bronze, parado no meio de uma conversa, é António Ribeiro, poeta do século dezesseis apelidado de Chiado. O bairro inteiro ficou com o apelido dele.",
+    "more": "A estátua é de António Augusto da Costa Motta e foi inaugurada em 18 de dezembro de 1925, sobre um pedestal de calcário."
+   },
+   "es": {
+    "hook": "Este hombre de bronce, en plena conversación, es António Ribeiro, un poeta del siglo dieciséis apodado el Chiado. Todo el barrio se quedó con su apodo.",
+    "more": "La estatua es de António Augusto da Costa Motta y se inauguró el 18 de diciembre de 1925, sobre un pedestal de piedra caliza."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Ant%C3%B3nio_Ribeiro_Chiado"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q10328802": {
+   "title": {
+    "en": "Mercado de Santa Clara",
+    "pt": "Mercado de Santa Clara",
+    "es": "Mercado de Santa Clara"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was one of the first buildings in Portugal made of iron and glass, the new materials of the late nineteenth century. It opened as a market on the seventh of October 1877.",
+    "more": "It was designed by Emiliano Augusto de Bettencourt, an architect of the public works ministry. The floor slopes gently so the water would drain away."
+   },
+   "pt": {
+    "hook": "Este foi um dos primeiros prédios de Portugal feitos de ferro e vidro, os materiais novos do fim do século dezenove. Abriu como mercado em 7 de outubro de 1877.",
+    "more": "O projeto é de Emiliano Augusto de Bettencourt, arquiteto do ministério das obras públicas. O piso tem uma leve inclinação para a água escorrer."
+   },
+   "es": {
+    "hook": "Fue uno de los primeros edificios de Portugal hechos de hierro y vidrio, los materiales nuevos de finales del siglo diecinueve. Abrió como mercado el 7 de octubre de 1877.",
+    "more": "Lo proyectó Emiliano Augusto de Bettencourt, arquitecto del ministerio de obras públicas. El suelo tiene una ligera pendiente para que el agua escurra."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Mercado_de_Santa_Clara"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living market building: verify current market use and hours before narrating as open"
+  },
+  "Q141549595": {
+   "title": {
+    "en": "National Pantheon",
+    "pt": "Panteão Nacional",
+    "es": "Panteón Nacional"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Portugal's National Pantheon was created in 1836, to honour those who served the country. But for a long time it had to live elsewhere.",
+    "more": "Until this church was finished, it was housed in the Jerónimos Monastery. It moved here on the first of December 1966."
+   },
+   "pt": {
+    "hook": "O Panteão Nacional foi criado em 1836, para homenagear quem serviu o país. Mas por muito tempo ele morou em outro lugar.",
+    "more": "Até esta igreja ficar pronta, ele funcionou no Mosteiro dos Jerónimos. Mudou para cá em primeiro de dezembro de 1966."
+   },
+   "es": {
+    "hook": "El Panteón Nacional de Portugal se creó en 1836, para honrar a quienes sirvieron al país. Pero durante mucho tiempo estuvo en otro lugar.",
+    "more": "Hasta que se terminó esta iglesia, estuvo en el monasterio de los Jerónimos. Se trasladó aquí el uno de diciembre de 1966."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pante%C3%A3o_Nacional"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "monument-museum: verify opening hours; same building as Santa Engrácia"
+  },
+  "Q10064": {
+   "title": {
+    "en": "Largo do Chiado",
+    "pt": "Largo do Chiado",
+    "es": "Largo do Chiado"
+   },
+   "style": 2,
+   "en": {
+    "hook": "At the west end of this square stood the towers of the Santa Catarina gate, part of the wall King Fernando built between 1373 and 1375.",
+    "more": "The towers were pulled down in the early eighteenth century. Where they stood, there are now two churches, Loreto and Encarnação."
+   },
+   "pt": {
+    "hook": "No lado oeste deste largo ficavam as torres da Porta de Santa Catarina, parte da muralha que o rei Dom Fernando ergueu entre 1373 e 1375.",
+    "more": "As torres foram derrubadas no começo do século dezoito. No lugar delas hoje há duas igrejas, a do Loreto e a da Encarnação."
+   },
+   "es": {
+    "hook": "En el extremo oeste de esta plaza estaban las torres de la Puerta de Santa Catarina, parte de la muralla que el rey Fernando levantó entre 1373 y 1375.",
+    "more": "Las torres se derribaron a principios del siglo dieciocho. Donde estaban hay hoy dos iglesias, la del Loreto y la de la Encarnação."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Largo_do_Chiado"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q116125": {
+   "title": {
+    "en": "D. Maria II National Theatre",
+    "pt": "Teatro Nacional D. Maria II",
+    "es": "Teatro Nacional Doña María II"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This theatre stands where the Estaus Palace once was, built around 1450 to lodge foreign dignitaries. In the sixteenth century the palace became the seat of the Inquisition.",
+    "more": "The palace burned in 1836, and this theatre, named after Queen Maria the Second, was built here between 1842 and 1846. It is one of the most prestigious stages in Portugal."
+   },
+   "pt": {
+    "hook": "Este teatro fica onde era o Palácio dos Estaus, erguido por volta de 1450 para hospedar dignitários estrangeiros. No século dezesseis, o palácio virou a sede da Inquisição.",
+    "more": "O palácio pegou fogo em 1836, e este teatro, com o nome da rainha Dona Maria Segunda, foi construído aqui entre 1842 e 1846. É um dos palcos de maior prestígio de Portugal."
+   },
+   "es": {
+    "hook": "Este teatro está donde estuvo el Palacio de los Estaus, levantado hacia 1450 para alojar a dignatarios extranjeros. En el siglo dieciséis el palacio fue sede de la Inquisición.",
+    "more": "El palacio ardió en 1836, y este teatro, con el nombre de la reina María Segunda, se construyó aquí entre 1842 y 1846. Es uno de los escenarios más prestigiosos de Portugal."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/D._Maria_II_National_Theatre",
+    "https://es.wikipedia.org/wiki/Teatro_Nacional_Do%C3%B1a_Mar%C3%ADa_II"
+   ],
+   "confidence": "high",
+   "validity": "working national theatre: verify programme before promising a performance"
+  },
+  "Q6813351": {
+   "title": {
+    "en": "Senhora do Monte viewpoint",
+    "pt": "Miradouro da Senhora do Monte",
+    "es": "Mirador de la Senhora do Monte"
+   },
+   "style": 2,
+   "en": {
+    "hook": "From this viewpoint you look south to the castle, part of the Baixa and the Tagus, and west all the way to the Monsanto forest.",
+    "more": "Beside it stands the small, old chapel of Our Lady of the Mount. Tradition says Afonso Henriques camped on this hill during the siege of Lisbon."
+   },
+   "pt": {
+    "hook": "Deste miradouro se vê, ao sul, o castelo, parte da Baixa e o Tejo, e, a oeste, até a mata de Monsanto.",
+    "more": "Ao lado fica a pequena e antiga Ermida de Nossa Senhora do Monte. Diz a tradição que Dom Afonso Henriques acampou neste morro durante o cerco de Lisboa."
+   },
+   "es": {
+    "hook": "Desde este mirador se ve, al sur, el castillo, parte de la Baixa y el Tajo, y al oeste, hasta el bosque de Monsanto.",
+    "more": "Al lado está la pequeña y antigua ermita de Nuestra Señora del Monte. Cuenta la tradición que Afonso Henriques acampó en esta colina durante el asedio de Lisboa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Miradouro_da_Senhora_do_Monte"
+   ],
+   "confidence": "medium (single Portuguese source; camp told as tradition)"
+  },
+  "Q9870835": {
+   "title": {
+    "en": "Convent of the Incarnation",
+    "pt": "Convento da Encarnação",
+    "es": "Convento de la Encarnación"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This convent was built in 1630, in the reign of Philip the Second of Portugal, on land that had belonged to Aleixo de Meneses.",
+    "more": "It belonged to the noble nuns of the Order of Avis, and it was damaged by fire in 1734. Since 1996 it has been a protected building."
+   },
+   "pt": {
+    "hook": "Este convento foi construído em 1630, no reinado de Filipe Segundo de Portugal, em terras que tinham sido de Aleixo de Meneses.",
+    "more": "Pertencia às comendadeiras da Ordem de Avis, e foi danificado por um incêndio em 1734. Desde 1996 é um imóvel protegido."
+   },
+   "es": {
+    "hook": "Este convento se construyó en 1630, en el reinado de Felipe Segundo de Portugal, en tierras que habían sido de Aleixo de Meneses.",
+    "more": "Era de las comendadoras de la Orden de Avis, y un incendio lo dañó en 1734. Desde 1996 es un edificio protegido."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Convent_of_the_Incarnation_%28Lisbon%29"
+   ],
+   "confidence": "medium (single English source)"
+  }
+ }
+}

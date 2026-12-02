@@ -261,9 +261,11 @@ def check_hooks(path, facts_ids, seen):
     d = load(path)
     if not isinstance(d, dict) or not isinstance(d.get("places"), dict):
         return [f"{path.name}: needs an object with 'places'"]
+    rewrite = re.search(r"-r\d+\.hooks\.json$", path.name) is not None
     for pid, h in d["places"].items():
         where = f"{path.name} {pid}"
-        if pid in seen: errs.append(f"{where}: also in {seen[pid]}")
+        # a rewrite batch replaces an entry of the city's main file (merge requires it there); only batch-to-batch overlap is an error
+        if pid in seen and not (rewrite and "-" not in seen[pid]): errs.append(f"{where}: also in {seen[pid]}")
         seen[pid] = path.name
         if facts_ids is not None and pid not in facts_ids: errs.append(f"{where}: not in the city's places file")
         if h.get("skip"):
