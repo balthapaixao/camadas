@@ -1,0 +1,189 @@
+{
+ "batch": "bcn-018",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q3816017": {
+   "skip": "event: 2012 Copa del Rey basketball, not a walkable place"
+  },
+  "Q141130509": {
+   "skip": "event: Gran Premi Pasqua race, not a walkable place"
+  },
+  "Q21104122": {
+   "skip": "event: Correbarri neighbourhood race, not a walkable place"
+  },
+  "Q8261104": {
+   "skip": "event: 1954 roller hockey World Championship, not a walkable place"
+  },
+  "Q810322": {
+   "skip": "event: 1997 EuroBasket, not a walkable place"
+  },
+  "Q141145154": {
+   "skip": "event: 2014 Spanish women's water polo Super Cup, not a walkable place"
+  },
+  "Q140984511": {
+   "skip": "event: 2013 Spanish women's water polo Super Cup, not a walkable place"
+  },
+  "Q20106977": {
+   "skip": "event: water polo at the 2003 World Championships, not a walkable place"
+  },
+  "Q3566648": {
+   "skip": "event: water polo at the 2013 World Championships, not a walkable place"
+  },
+  "Q3838459": {
+   "skip": "event: 2013 Comte de Godó tennis tournament, not a walkable place"
+  },
+  "Q28439831": {
+   "skip": "event: 2016 women's European water polo Super Cup, not a walkable place"
+  },
+  "Q139997373": {
+   "skip": "event: 1990 Spanish women's water polo championship, not a walkable place"
+  },
+  "Q119294666": {
+   "title": {
+    "en": "Passatge de Magarola",
+    "pt": "Passatge de Magarola",
+    "es": "Pasaje de Magarola"
+   },
+   "en": {
+    "hook": "The Magarola palace garden became a covered passage of houses in 1865. Who paid 54,000 duros for the works?",
+    "more": "Heir Víctor de Magarola, hiring builder Domènec Sitjas to plans by master builder Narcís Nuet. The site once held Montserrat's city procura, then Carmelites, before the Magarola rebuild of 1755."
+   },
+   "pt": {
+    "hook": "O jardim do palácio Magarola virou um passadiço de casas em 1865. Quem pagou 54.000 duros pelas obras?",
+    "more": "O herdeiro Víctor de Magarola, contratando o construtor Domènec Sitjas no projeto do mestre de obras Narcís Nuet. O sítio já fora a procura de Montserrat na cidade e depois dos carmelitas, antes da reconstrução Magarola de 1755."
+   },
+   "es": {
+    "hook": "El jardín del palacio Magarola se convirtió en un pasaje de casas en 1865. ¿Quién pagó 54.000 duros por las obras?",
+    "more": "El heredero Víctor de Magarola, contratando al constructor Domènec Sitjas según el proyecto del maestro de obras Narcís Nuet. El solar fue la procura de Montserrat en la ciudad y luego de los carmelitas, antes de la reedificación Magarola de 1755."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_de_Magarola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100450": {
+   "title": {
+    "en": "Cases Pere Molins and Francesc Malzac",
+    "pt": "Cases Pere Molins e Francesc Malzac",
+    "es": "Casas Pere Molins y Francesc Malzac"
+   },
+   "en": {
+    "hook": "Rebuilding no. 10 on Carrer del Pi in 1851 damaged the neighbour. Who then rebuilt no. 8 from scratch?",
+    "more": "Textile maker Francesc Malzac, to plans by Antoni Rovira i Trias in 1852. No. 10 had been rebuilt for promoter Pere Molins by architect Joan Nolla i Cortès."
+   },
+   "pt": {
+    "hook": "A reconstrução do nº 10 da Carrer del Pi em 1851 danificou o vizinho. Quem então reconstruiu o nº 8 do zero?",
+    "more": "O fabricante têxtil Francesc Malzac, no projeto de Antoni Rovira i Trias em 1852. O nº 10 fora reconstruído para o promotor Pere Molins pelo arquiteto Joan Nolla i Cortès."
+   },
+   "es": {
+    "hook": "La reconstrucción del nº 10 del carrer del Pi en 1851 dañó al vecino. ¿Quién reedificó entonces el nº 8 de nueva planta?",
+    "more": "El fabricante textil Francesc Malzac, según el proyecto de Antoni Rovira i Trias en 1852. El nº 10 lo había reconstruido para el promotor Pere Molins el arquitecto Joan Nolla i Cortès."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Pere_Molins_i_Francesc_Malzac"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3129773": {
+   "skip": "institution: Barcelona city council as administration, not a building story; Casa de la Ciutat sculptures covered separately"
+  },
+  "Q127159336": {
+   "skip": "thin source: mostly family genealogy, little concrete street-facing fact"
+  },
+  "Q134064594": {
+   "title": {
+    "en": "Casa Pere Oms",
+    "pt": "Casa Pere Oms",
+    "es": "Casa Pere Oms"
+   },
+   "en": {
+    "hook": "A 1798 rebuild on Call and Salomó ben Adret stalled until a shopkeeper bought the seized plot. Who finished no. 19 in 1824?",
+    "more": "Pere Oms i Farràs, with master builder Jeroni Vidal. Earlier architect Josep Alier i Faneca had only completed the corner for tavern-keeper Antoni Batlle."
+   },
+   "pt": {
+    "hook": "Uma reconstrução de 1798 no Call e Salomó ben Adret parou até um comerciante comprar o lote penhorado. Quem concluiu o nº 19 em 1824?",
+    "more": "Pere Oms i Farràs, com o mestre de obras Jeroni Vidal. Antes o arquiteto Josep Alier i Faneca só terminara a esquina para o tavernário Antoni Batlle."
+   },
+   "es": {
+    "hook": "Una reedificación de 1798 en Call y Salomó ben Adret se quedó a medias hasta que un tendero compró el solar embargado. ¿Quién terminó el nº 19 en 1824?",
+    "more": "Pere Oms i Farràs, con el maestro de obras Jeroni Vidal. Antes el arquitecto Josep Alier i Faneca solo había completado la esquina para el tabernero Antoni Batlle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Oms"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170813": {
+   "title": {
+    "en": "Casa Pere Bernis",
+    "pt": "Casa Pere Bernis",
+    "es": "Casa Pere Bernis"
+   },
+   "en": {
+    "hook": "On the Rambla–Tallers corner, Pere Bernis asked in 1851 to demolish and rebuild. Who drew the house that became a hotel in 1926?",
+    "more": "Master builder Narcís Nuet. The ground floor is a portico of round arches on a rusticated base; upper balconies shrink as the floors rise."
+   },
+   "pt": {
+    "hook": "Na esquina Rambla–Tallers, Pere Bernis pediu em 1851 para demolir e reconstruir. Quem projetou a casa que virou hotel em 1926?",
+    "more": "O mestre de obras Narcís Nuet. O rés do chão é um pórtico de arcos de volta perfeita sobre base almofadada; os balcões diminuem conforme sobem os andares."
+   },
+   "es": {
+    "hook": "En la esquina Rambla–Tallers, Pere Bernis pidió en 1851 derribar y reedificar. ¿Quién trazó la casa que se convirtió en hotel en 1926?",
+    "more": "El maestro de obras Narcís Nuet. La planta baja es un pórtico de arcos de medio punto sobre basamento almohadillado; los balcones se achican conforme se sube."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Bernis"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Hotel Lloret: verify the hotel still operates here before narrating as open"
+  },
+  "Q1607260": {
+   "title": {
+    "en": "Femme",
+    "pt": "Femme",
+    "es": "Femme"
+   },
+   "en": {
+    "hook": "Joan Miró cast this bronze woman at Fundició Parellada and gave it to the city shortly before he died. In which year?",
+    "more": "1983, after making it in 1981. It stands in the Casa de la Ciutat vestibule: a conical body with curved arm-stubs, a seed-shaped hollow in the belly and a lunar scar on the face."
+   },
+   "pt": {
+    "hook": "Joan Miró fundiu esta mulher de bronze na Fundició Parellada e a deu à cidade pouco antes de morrer. Em que ano?",
+    "more": "Em 1983, após fazê-la em 1981. Fica no vestíbulo da Casa de la Ciutat: corpo cônico com apêndices curvos no lugar dos braços, oco em forma de semente no ventre e cicatriz lunar no rosto."
+   },
+   "es": {
+    "hook": "Joan Miró fundió esta mujer de bronce en la Fundició Parellada y la ofreció a la ciudad poco antes de morir. ¿En qué año?",
+    "more": "En 1983, tras realizarla en 1981. Está en el vestíbulo de la Casa de la Ciutat: cuerpo cónico con apéndices curvos en lugar de brazos, hueco en forma de semilla en el vientre y cicatriz lunar en la cara."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Femme_%28escultura%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q6157296": {
+   "title": {
+    "en": "Urà",
+    "pt": "Urà",
+    "es": "Urano"
+   },
+   "en": {
+    "hook": "Pau Gargallo turned a circus sketch into a winged horse with an armillary sphere. When did he finish Urà?",
+    "more": "In 1933, in his last months. A ballerina on horseback became a nude male on Pegasus; one cast stands in the Casa de la Ciutat."
+   },
+   "pt": {
+    "hook": "Pau Gargallo transformou um esboço de circo num cavalo alado com esfera armilar. Quando terminou o Urà?",
+    "more": "Em 1933, nos últimos meses de vida. Uma bailarina a cavalo virou um homem nu sobre Pégaso; uma cópia está na Casa de la Ciutat."
+   },
+   "es": {
+    "hook": "Pau Gargallo convirtió un boceto de circo en un caballo alado con esfera armilar. ¿Cuándo terminó Urà?",
+    "more": "En 1933, en sus últimos meses. Una bailarina a caballo pasó a ser un varón desnudo sobre Pegaso; una copia está en la Casa de la Ciutat."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ur%C3%A0_%28Pau_Gargallo%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "batch": "bcn-016",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q19949713": {
+   "skip": "event/festival: crime-fiction festival, not a walkable place"
+  },
+  "Q20021498": {
+   "skip": "event: World Padel Tour circuit, not a walkable place"
+  },
+  "Q16773538": {
+   "skip": "event: under-10 water polo championship, not a walkable place"
+  },
+  "Q63714": {
+   "skip": "event: 1955 Mediterranean Games, not a walkable place"
+  },
+  "Q807924": {
+   "skip": "event: Barcelona World Race sailing race, not a walkable place"
+  },
+  "Q116220817": {
+   "title": {
+    "en": "Casa Lluís Guarro",
+    "pt": "Casa Lluís Guarro",
+    "es": "Casa Lluís Guarro"
+   },
+   "en": {
+    "hook": "Paper maker Lluís Guarro hired Josep Puig i Cadafalch for this Via Laietana office block. When was it designed?",
+    "more": "In 1922. Ground-floor columns hold a classical entablature over shop windows; the mezzanine opens in five round arches, and the entrance is thick with Baroque-inspired volutes and garlands."
+   },
+   "pt": {
+    "hook": "O fabricante de papel Lluís Guarro contratou Josep Puig i Cadafalch para este bloco de escritórios na Via Laietana. Quando foi projetado?",
+    "more": "Em 1922. Colunas do rés do chão sustentam um entablamento clássico sobre as vitrines; o mezanino abre cinco arcos de volta perfeita, e a entrada é rica em volutas e guirlandas de inspiração barroca."
+   },
+   "es": {
+    "hook": "El fabricante de papel Lluís Guarro encargó a Josep Puig i Cadafalch este bloque de oficinas de Via Laietana. ¿Cuándo se proyectó?",
+    "more": "En 1922. Columnas de la planta baja sostienen un entablamento clásico sobre los escaparates; el entresuelo abre cinco arcos de medio punto, y la entrada se adorna con volutas y guirnaldas de inspiración barroca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Llu%C3%ADs_Guarro"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2538994": {
+   "skip": "event: Ciutat de Barcelona tennis tournament, not a walkable place"
+  },
+  "Q117304978": {
+   "skip": "event: Queens League football competition, not a walkable place"
+  },
+  "Q47166654": {
+   "title": {
+    "en": "Casa-fàbrica Costa i Ponces",
+    "pt": "Casa-fábrica Costa i Ponces",
+    "es": "Casa-fábrica Costa i Ponces"
+   },
+   "en": {
+    "hook": "A medieval Call house was remade for a gas-and-electric lamp firm. Which Modernista architect led the 1889–1890 reform?",
+    "more": "Antoni Maria Gallissà, artistic director of Costa i Ponces. After his 1903 death Enric Sagnier took that role. Blinded medieval twin windows still show in the irregular façade."
+   },
+   "pt": {
+    "hook": "Uma casa medieval do Call foi reformada para uma firma de lampiões a gás e elétricos. Qual arquiteto modernista liderou a reforma de 1889–1890?",
+    "more": "Antoni Maria Gallissà, diretor artístico da Costa i Ponces. Após sua morte em 1903, Enric Sagnier assumiu o cargo. Janelas geminadas medievais cegadas ainda se veem na fachada irregular."
+   },
+   "es": {
+    "hook": "Una casa medieval del Call se reformó para una firma de lámparas de gas y eléctricas. ¿Qué arquitecto modernista dirigió la reforma de 1889–1890?",
+    "more": "Antoni Maria Gallissà, director artístico de Costa i Ponces. Tras su muerte en 1903, Enric Sagnier tomó el cargo. Ventanas geminadas medievales cegadas aún se ven en la fachada irregular."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Costa_i_Ponces"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8352736": {
+   "skip": "event: El Corte Inglés running race, not a walkable place"
+  },
+  "Q5939148": {
+   "skip": "event: 1454–1458 Corts of Barcelona, not a walkable place"
+  },
+  "Q39494149": {
+   "skip": "administrative district: electoral district of Barcelona, not a walkable place"
+  },
+  "Q116731732": {
+   "title": {
+    "en": "Pastisseria Brunells",
+    "pt": "Pastelaria Brunells",
+    "es": "Pastelería Brunells"
+   },
+   "en": {
+    "hook": "A wood-fired oven from the 1864 bakery of Joan Mans still sits inside this Princesa–Montcada pastry shop. When did Brunells reopen?",
+    "more": "In 2020, after closing in 2018, under Lluís Estrada and Joan Guasch of Pastisseria Canal with Salvador Sans of Cafés El Magnífico. The marble floor still bears the shop name."
+   },
+   "pt": {
+    "hook": "Um forno a lenha da padaria de 1864 de Joan Mans ainda fica nesta pastelaria Princesa–Montcada. Quando a Brunells reabriu?",
+    "more": "Em 2020, após fechar em 2018, com Lluís Estrada e Joan Guasch da Pastisseria Canal e Salvador Sans dos Cafés El Magnífico. O piso de mármore ainda traz o nome gravado."
+   },
+   "es": {
+    "hook": "Un horno de leña de la panadería de 1864 de Joan Mans sigue dentro de esta pastelería de Princesa–Montcada. ¿Cuándo reabrió Brunells?",
+    "more": "En 2020, tras cerrar en 2018, de la mano de Lluís Estrada y Joan Guasch de Pastisseria Canal con Salvador Sans de Cafés El Magnífico. El suelo de mármol aún lleva el nombre grabado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pastisseria_Brunells"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living pastry shop: verify it is still open under the Canal–Magnífico partnership before narrating as open"
+  },
+  "Q669501": {
+   "skip": "event: 1989 UEFA Super Cup, not a walkable place"
+  },
+  "Q1277271": {
+   "skip": "event: 1519–1520 Corts of Barcelona, not a walkable place"
+  },
+  "Q8351226": {
+   "skip": "event: 1364–1365 Corts itinerant sessions, not a walkable place"
+  },
+  "Q21030981": {
+   "skip": "event: Barcelona Half Marathon, not a walkable place"
+  },
+  "Q20104006": {
+   "skip": "event: Sants–Hostafrancs–la Bordeta chess open, not a walkable place"
+  },
+  "Q2108532": {
+   "skip": "event: 1984 UCI Road World Championships, not a walkable place"
+  },
+  "Q117536162": {
+   "title": {
+    "en": "Casa del Marquès de Castellbell",
+    "pt": "Casa do Marquês de Castellbell",
+    "es": "Casa del Marqués de Castellbell"
+   },
+   "en": {
+    "hook": "Notary Francesc Lentisclà bought a Montcada house in 1654 for 3,000 pounds. Which academy settled here in 1729?",
+    "more": "The Acadèmia Literària de Barcelona, under Fèlix d'Amat i Lentisclà. The family later joined neighbouring houses; the line passed to the marquises of Castellbell."
+   },
+   "pt": {
+    "hook": "O notário Francesc Lentisclà comprou uma casa na Montcada em 1654 por 3.000 libras. Qual academia se instalou aqui em 1729?",
+    "more": "A Acadèmia Literària de Barcelona, sob Fèlix d'Amat i Lentisclà. A família depois uniu casas vizinhas; a linhagem passou aos marqueses de Castellbell."
+   },
+   "es": {
+    "hook": "El notario Francesc Lentisclà compró una casa en Montcada en 1654 por 3.000 libras. ¿Qué academia se instaló aquí en 1729?",
+    "more": "La Acadèmia Literària de Barcelona, bajo Fèlix d'Amat i Lentisclà. La familia luego unió casas vecinas; la línea pasó a los marqueses de Castellbell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Marqu%C3%A8s_de_Castellbell_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
