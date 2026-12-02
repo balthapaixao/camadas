@@ -1,0 +1,391 @@
+{
+ "batch": "bcn-027",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q18006431": {
+   "title": {
+    "en": "Ronda de la Universitat",
+    "pt": "Ronda de la Universitat",
+    "es": "Ronda de la Universitat"
+   },
+   "en": {
+    "hook": "This Eixample avenue links Plaça de Catalunya to Plaça Universitat along the old wall line. When was it paved?",
+    "more": "In 1872. It takes its name from the University of Barcelona's main building on Plaça Universitat; before 1989 the official name was in Spanish, Universidad."
+   },
+   "pt": {
+    "hook": "Esta avenida do Eixample liga a Plaça de Catalunya à Plaça Universitat sobre a linha da antiga muralha. Quando foi pavimentada?",
+    "more": "Em 1872. O nome vem do prédio principal da Universidade de Barcelona na Plaça Universitat; antes de 1989 o nome oficial era em espanhol, Universidad."
+   },
+   "es": {
+    "hook": "Esta avenida del Eixample une la Plaça de Catalunya con la Plaça Universitat sobre la línea de la antigua muralla. ¿Cuándo se pavimentó?",
+    "more": "En 1872. Toma el nombre del edificio principal de la Universidad de Barcelona en la Plaça Universitat; antes de 1989 el nombre oficial era en español, Universidad."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ronda_de_la_Universitat%2C_Barcelona"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q81330251": {
+   "title": {
+    "en": "Casa-fàbrica Vilarasau",
+    "pt": "Casa-fábrica Vilarasau",
+    "es": "Casa-fábrica Vilarasau"
+   },
+   "en": {
+    "hook": "On Carrer de la Blanqueria a likely 16th-century house held a tannery. Who ran the leather business here in the mid-1800s?",
+    "more": "Blanquer Jaume Vilarasau i Ros; in 1870 he formed Jaume Vilarasau i Fills. The narrow façade keeps a voussoired round portal and one balcony per floor."
+   },
+   "pt": {
+    "hook": "Na Carrer de la Blanqueria uma casa talvez do século XVI abrigou uma curtume. Quem tocava o negócio de couro aqui em meados do século XIX?",
+    "more": "O blanquer Jaume Vilarasau i Ros; em 1870 formou Jaume Vilarasau i Fills. A fachada estreita guarda um portal adovelado de arco pleno e um balcão por andar."
+   },
+   "es": {
+    "hook": "En la calle de la Blanqueria una casa quizá del siglo XVI albergó una tenería. ¿Quién llevaba el negocio de cueros aquí a mediados del XIX?",
+    "more": "El blanquer Jaume Vilarasau i Ros; en 1870 formó Jaume Vilarasau i Fills. La fachada estrecha guarda un portal adovelado de medio punto y un balcón por piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilarasau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81332046": {
+   "title": {
+    "en": "Casa Jaume Andarió",
+    "pt": "Casa Jaume Andarió",
+    "es": "Casa Jaume Andarió"
+   },
+   "en": {
+    "hook": "Merchant Jaume Andarió took this Sant Pere Més Baix house on emphyteusis in 1784. What date is cut into the main segmental arch?",
+    "more": "1785. Wide coach portals, three floors of stone-slab balconies with shrinking projection, and sgraffito still mark the late-18th-century composition."
+   },
+   "pt": {
+    "hook": "O mercador Jaume Andarió tomou esta casa de Sant Pere Més Baix em enfiteuse em 1784. Que data está gravada no arco escarzano principal?",
+    "more": "1785. Portais largos para carruagens, três andares de balcões de pedra com voo decrescente e esgrafito ainda marcam a composição de fins do século XVIII."
+   },
+   "es": {
+    "hook": "El mercader Jaume Andarió tomó esta casa de Sant Pere Més Baix en enfiteusis en 1784. ¿Qué fecha está grabada en el arco escarzano principal?",
+    "more": "1785. Portales anchos para carruajes, tres pisos de balcones de piedra con vuelo decreciente y esgrafiado aún marcan la composición de finales del siglo XVIII."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Jaume_Andari%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q54894590": {
+   "title": {
+    "en": "Casa Pelegrí Guarch (Capella de Sant Cristòfor)",
+    "pt": "Casa Pelegrí Guarch (Capela de Sant Cristòfor)",
+    "es": "Casa Pelegrí Guarch (Capilla de Sant Cristòfor)"
+   },
+   "en": {
+    "hook": "On Regomir, a tiny chapel of Saint Christopher sits inside a Roman wall tower. When was its first stone blessed?",
+    "more": "On 8 August 1530 by Archbishop Joan Miralles. An earlier chapel over the street vault was replaced in 1503; neighbours won reopening of worship in 1845."
+   },
+   "pt": {
+    "hook": "No Regomir, uma pequena capela de São Cristóvão fica dentro de uma torre da muralha romana. Quando foi abençoada a primeira pedra?",
+    "more": "Em 8 de agosto de 1530 pelo arcebispo Joan Miralles. Uma capela anterior sobre a abóbada da rua foi substituída em 1503; os vizinhos reabriram o culto em 1845."
+   },
+   "es": {
+    "hook": "En Regomir, una pequeña capilla de San Cristóbal está dentro de una torre de la muralla romana. ¿Cuándo se bendijo la primera piedra?",
+    "more": "El 8 de agosto de 1530 el arzobispo Joan Miralles. Una capilla anterior sobre la bóveda de la calle se sustituyó en 1503; los vecinos reabrieron el culto en 1845."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pelegr%C3%AD_Guarch_%28Capella_de_Sant_Crist%C3%B2for%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100691": {
+   "title": {
+    "en": "Casa Francesc Alabau",
+    "pt": "Casa Francesc Alabau",
+    "es": "Casa Francesc Alabau"
+   },
+   "en": {
+    "hook": "Indianes maker Francesc Alabau built this Rambla–Roca house in 1783. What baroque niche still marks the first floor?",
+    "more": "A richly framed niche with a round sculpture of Our Lady of the Rosary. Pere Pau Muntanya's 1790 paintings inside are gone."
+   },
+   "pt": {
+    "hook": "O fabricante de indianas Francesc Alabau ergueu esta casa da Rambla–Roca em 1783. Que nicho barroco ainda marca o primeiro andar?",
+    "more": "Um nicho bem moldurado com uma imagem de vulto redondo da Mare de Déu del Roser. As pinturas de Pere Pau Muntanya de 1790 no interior se perderam."
+   },
+   "es": {
+    "hook": "El fabricante de indianas Francesc Alabau alzó esta casa de la Rambla–Roca en 1783. ¿Qué nicho barroco aún marca el primer piso?",
+    "more": "Un nicho muy ornamentado con una imagen de bulto redondo de la Mare de Déu del Roser. Las pinturas de Pere Pau Muntanya de 1790 en el interior se perdieron."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Alabau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18005307": {
+   "title": {
+    "en": "Palau Centelles",
+    "pt": "Palau Centelles",
+    "es": "Palacio Centelles"
+   },
+   "en": {
+    "hook": "Lluís de Centelles rebuilt this Baixada de Sant Miquel palace from the foundations after 1514. What Italian-leaning look did it take?",
+    "more": "A unitary new design close to Italian novelties of the day, in Montjuïc stone. In the 1800s it was known as the Dukes of Solferino palace."
+   },
+   "pt": {
+    "hook": "Lluís de Centelles reconstruiu este palácio da Baixada de Sant Miquel desde os alicerces após 1514. Que ar italianizante tomou?",
+    "more": "Um desenho unitário próximo das novidades italianas da época, em pedra de Montjuïc. No século XIX era conhecido como palácio dos Duques de Solferino."
+   },
+   "es": {
+    "hook": "Lluís de Centelles reconstruyó este palacio de la Baixada de Sant Miquel desde los cimientos tras 1514. ¿Qué aire italianizante tomó?",
+    "more": "Un diseño unitario cercano a las novedades italianas del momento, en piedra de Montjuïc. En el siglo XIX se conocía como palacio de los Duques de Solferino."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Centelles"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18156161": {
+   "title": {
+    "en": "Barcelona a Prim",
+    "pt": "Barcelona a Prim",
+    "es": "Barcelona a Prim"
+   },
+   "en": {
+    "hook": "In Ciutadella Park this monument to General Prim was first raised in 1887 by Lluís Puiggener with architecture by Josep Fontseré.",
+    "more": "The original sculpture was destroyed in 1936. Frederic Marès made the replacement unveiled in 1948."
+   },
+   "pt": {
+    "hook": "No Parque da Ciutadella este monumento ao general Prim foi erguido em 1887 por Lluís Puiggener com arquitetura de Josep Fontseré.",
+    "more": "A escultura original foi destruída em 1936. Frederic Marès fez a substituição inaugurada em 1948."
+   },
+   "es": {
+    "hook": "En el parque de la Ciutadella este monumento al general Prim se alzó en 1887 por Lluís Puiggener con arquitectura de Josep Fontseré.",
+    "more": "La escultura original fue destruida en 1936. Frederic Marès hizo el reemplazo inaugurado en 1948."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Barcelona_a_Prim"
+   ],
+   "confidence": "medium (single Spanish source; Civil War destruction noted factually)",
+   "care": "Civil War destruction of the original: serious tone; no question; state facts without taking sides"
+  },
+  "Q99509383": {
+   "title": {
+    "en": "A Francesc Cambó",
+    "pt": "A Francesc Cambó",
+    "es": "A Francesc Cambó"
+   },
+   "en": {
+    "hook": "A bronze bust of Francesc Cambó stands between Via Laietana and Jonqueres. Who made it and when was it unveiled?",
+    "more": "Madrid sculptor Víctor Ochoa; inaugurated on 30 April 1997, the 50th anniversary of the politician's death. The figure is 2 m high on a granite base."
+   },
+   "pt": {
+    "hook": "Um busto de bronze de Francesc Cambó fica entre a Via Laietana e Jonqueres. Quem o fez e quando foi inaugurado?",
+    "more": "O escultor madrilenho Víctor Ochoa; inaugurado em 30 de abril de 1997, 50 anos da morte do político. A figura tem 2 m sobre base de granito."
+   },
+   "es": {
+    "hook": "Un busto de bronce de Francesc Cambó está entre Via Laietana y Jonqueres. ¿Quién lo hizo y cuándo se inauguró?",
+    "more": "El escultor madrileño Víctor Ochoa; inaugurado el 30 de abril de 1997, 50 años de la muerte del político. La figura mide 2 m sobre base de granito."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Francesc_Camb%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q16868774": {
+   "skip": "disappeared palace: Palau Reial Menor mostly gone; surviving chapel covered separately as Capella del Palau"
+  },
+  "Q21684179": {
+   "skip": "street overview: Baixada de Sant Miquel article duplicates Palau Centelles already written"
+  },
+  "Q130324765": {
+   "title": {
+    "en": "Casa Llorenç Milà",
+    "pt": "Casa Llorenç Milà",
+    "es": "Casa Llorenç Milà"
+   },
+   "en": {
+    "hook": "After a silk-steam factory plan failed on the old Trinitat convent, an indiano bought the Ferran–Avinyó corner. Who designed his house?",
+    "more": "Architect Joan Nolla i Cortès for Llorenç Milà i Mestre of Vilanova i la Geltrú, finished after the 1852 purchase. A continuous balcony rounds the corner."
+   },
+   "pt": {
+    "hook": "Depois que um plano de fábrica de seda a vapor falhou no antigo convento da Trinitat, um indiano comprou o canto Ferran–Avinyó. Quem projetou a casa?",
+    "more": "O arquiteto Joan Nolla i Cortès para Llorenç Milà i Mestre de Vilanova i la Geltrú, após a compra de 1852. Um balcão contínuo contorna o canto arredondado."
+   },
+   "es": {
+    "hook": "Tras fallar un plan de fábrica de seda a vapor en el antiguo convento de la Trinitat, un indiano compró la esquina Ferran–Avinyó. ¿Quién diseñó su casa?",
+    "more": "El arquitecto Joan Nolla i Cortès para Llorenç Milà i Mestre de Vilanova i la Geltrú, tras la compra de 1852. Un balcón continuo rodea la esquina redondeada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Lloren%C3%A7_Mil%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4504596": {
+   "title": {
+    "en": "Església de Betlem",
+    "pt": "Igreja de Betlem",
+    "es": "Iglesia de Belén"
+   },
+   "en": {
+    "hook": "This Baroque church on the Rambla–Carme corner replaced a Jesuit college church after a 1671 fire. When was the new fabric built?",
+    "more": "Between 1680 and 1729 to designs by Josep Juli, directed by Jesuit Francisco Tort. After the 1767 expulsion of the Jesuits it became a parish church."
+   },
+   "pt": {
+    "hook": "Esta igreja barroca no canto Rambla–Carme substituiu a do colégio jesuíta após um incêndio de 1671. Quando se ergueu a fábrica nova?",
+    "more": "Entre 1680 e 1729 segundo Josep Juli, dirigida pelo jesuíta Francisco Tort. Após a expulsão dos jesuítas em 1767 virou igreja paroquial."
+   },
+   "es": {
+    "hook": "Esta iglesia barroca en la esquina Rambla–Carme sustituyó la del colegio jesuita tras un incendio de 1671. ¿Cuándo se alzó la fábrica nueva?",
+    "more": "Entre 1680 y 1729 según Josep Juli, dirigida por el jesuita Francisco Tort. Tras la expulsión de los jesuitas en 1767 pasó a ser parroquia."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Iglesia_de_Bel%C3%A9n_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q3447905": {
+   "title": {
+    "en": "Carrer de Ferran",
+    "pt": "Carrer de Ferran",
+    "es": "Calle de Ferran"
+   },
+   "en": {
+    "hook": "This Gothic Quarter cut from Rambla to Sant Jaume was laid out under the 1820–23 council. What royal name did it first carry?",
+    "more": "Fernando VII. From 1910 it was called Fernando; under the Republic, Fivaller; after 1939 Fernando again; since 1980 the Catalan Ferran."
+   },
+   "pt": {
+    "hook": "Este corte do Bairro Gótico da Rambla a Sant Jaume nasceu no consistório de 1820–23. Que nome real carregou primeiro?",
+    "more": "Fernando VII. Desde 1910 chamou-se Fernando; na República, Fivaller; após 1939 de novo Fernando; desde 1980 o catalão Ferran."
+   },
+   "es": {
+    "hook": "Este corte del Barrio Gótico de la Rambla a Sant Jaume nació en el ayuntamiento de 1820–23. ¿Qué nombre real llevó primero?",
+    "more": "Fernando VII. Desde 1910 se llamó Fernando; en la República, Fivaller; tras 1939 otra vez Fernando; desde 1980 el catalán Ferran."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Ferran"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q11912248": {
+   "title": {
+    "en": "Capella de la Mare de Déu de l'Ajuda",
+    "pt": "Capela da Mare de Déu de l'Ajuda",
+    "es": "Capilla de la Mare de Déu de l'Ajuda"
+   },
+   "en": {
+    "hook": "Capuchins have run this Sant Pere Més Baix chapel since 1884. The main pediment still bears the date 1800 from Josep Ausich i Mir's rebuild.",
+    "more": "In the Tragic Week of 1909 the shrine burned; the image of the Virgin was saved, though partly damaged. The parish won Barcelona's Medal of Honour in 2004 for neighbourhood work."
+   },
+   "pt": {
+    "hook": "Capuchinhos regem esta capela de Sant Pere Més Baix desde 1884. O frontão principal ainda traz a data 1800 da reedificação de Josep Ausich i Mir.",
+    "more": "Na Semana Trágica de 1909 o santuário queimou; a imagem da Virgem se salvou, embora em parte danificada. A paróquia ganhou a Medalha de Honra de Barcelona em 2004 pelo trabalho de bairro."
+   },
+   "es": {
+    "hook": "Los capuchinos regentan esta capilla de Sant Pere Més Baix desde 1884. El frontón principal aún lleva la fecha 1800 de la reedificación de Josep Ausich i Mir.",
+    "more": "En la Semana Trágica de 1909 el santuario ardió; la imagen de la Virgen se salvó, aunque en parte dañada. La parroquia recibió la Medalla de Honor de Barcelona en 2004 por su labor de barrio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Capella_de_la_Mare_de_D%C3%A9u_de_l%27Ajuda"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1909 Tragic Week arson: serious tone; no question; state the fire and damaged image without taking sides"
+  },
+  "Q47166637": {
+   "title": {
+    "en": "Casa Bruguera",
+    "pt": "Casa Bruguera",
+    "es": "Casa Bruguera"
+   },
+   "en": {
+    "hook": "Esteve Bruguera returned from Cumaná and rebuilt the Santa Eulàlia houses on Boqueria in 1789. Who did the building works?",
+    "more": "Master of works Francesc Mestres i Guitart and carpenter Climent Tor for a fixed price of 16,400 pounds, using capital once tied up in a Company lawsuit."
+   },
+   "pt": {
+    "hook": "Esteve Bruguera voltou de Cumaná e reconstruiu as casas de Santa Eulàlia na Boqueria em 1789. Quem fez as obras?",
+    "more": "O mestre de obras Francesc Mestres i Guitart e o carpinteiro Climent Tor por preço fechado de 16.400 libras, com capital antes embargado num litígio da Companhia."
+   },
+   "es": {
+    "hook": "Esteve Bruguera volvió de Cumaná y reconstruyó las casas de Santa Eulàlia en Boqueria en 1789. ¿Quién hizo las obras?",
+    "more": "El maestro de obras Francesc Mestres i Guitart y el carpintero Climent Tor a precio cerrado de 16.400 libras, con capital antes embargado en un litigio de la Compañía."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bruguera"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81331954": {
+   "title": {
+    "en": "Casa Josep Ravella",
+    "pt": "Casa Josep Ravella",
+    "es": "Casa Josep Ravella"
+   },
+   "en": {
+    "hook": "Merchant Josep Ravella bought this rebuilt Sant Pere Més Alt house in 1788. What industrial power arrived here in 1861?",
+    "more": "A 3 CV steam engine for print cylinders under Joan Carbonell. Earlier Ravella's firm Timmermans, Ravella i Cia had its seat in the same building."
+   },
+   "pt": {
+    "hook": "O mercador Josep Ravella comprou esta casa reconstruída de Sant Pere Més Alt em 1788. Que força industrial chegou aqui em 1861?",
+    "more": "Uma máquina a vapor de 3 CV para cilindros de estamparia sob Joan Carbonell. Antes a firma Timmermans, Ravella i Cia tinha sede no mesmo prédio."
+   },
+   "es": {
+    "hook": "El mercader Josep Ravella compró esta casa reconstruida de Sant Pere Més Alt en 1788. ¿Qué fuerza industrial llegó aquí en 1861?",
+    "more": "Una máquina de vapor de 3 CV para cilindros de estampados bajo Joan Carbonell. Antes la firma Timmermans, Ravella i Cia tenía sede en el mismo edificio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Ravella"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3354707": {
+   "skip": "disappeared monastery: Santa Maria de Jonqueres church and cloister moved stone by stone to Eixample Concepció"
+  },
+  "Q591874": {
+   "title": {
+    "en": "Barceloneta metro station",
+    "pt": "Estação de metro Barceloneta",
+    "es": "Estación de metro Barceloneta"
+   },
+   "en": {
+    "hook": "Metro L4's Barceloneta stop is the shallowest underground station in the system. When did it finally open?",
+    "more": "On 15 March 1976 at 3 pm, after works begun in 1971 and delayed by problems including a November 1973 explosion. It replaced the abandoned Correos station."
+   },
+   "pt": {
+    "hook": "A parada Barceloneta da L4 é a estação subterrânea menos profunda do sistema. Quando finalmente abriu?",
+    "more": "Em 15 de março de 1976 às 15h, após obras começadas em 1971 e atrasadas por problemas, inclusive uma explosão em novembro de 1973. Substituiu a abandonada estação Correos."
+   },
+   "es": {
+    "hook": "La parada Barceloneta de la L4 es la estación subterránea menos profunda del sistema. ¿Cuándo abrió por fin?",
+    "more": "El 15 de marzo de 1976 a las 15 h, tras obras empezadas en 1971 y retrasadas por problemas, incluida una explosión en noviembre de 1973. Sustituyó la abandonada estación Correos."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barceloneta_station"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q2890127": {
+   "title": {
+    "en": "Museu de la Xocolata",
+    "pt": "Museu do Chocolate",
+    "es": "Museo del Chocolate"
+   },
+   "en": {
+    "hook": "The pastry guild opened this private chocolate museum in 2000 in the old Sant Agustí Vell convent. What story does it tell?",
+    "more": "Chocolate from a spicy Mesoamerican drink to French-style bonbons, at Carrer del Comerç 36 in El Born."
+   },
+   "pt": {
+    "hook": "O grêmio de pastelaria abriu este museu privado do chocolate em 2000 no antigo convento de Sant Agustí Vell. Que história ele conta?",
+    "more": "O chocolate de bebida picante mesoamericana até bombons ao estilo francês, na Carrer del Comerç 36 no Born."
+   },
+   "es": {
+    "hook": "El gremio de pastelería abrió este museo privado del chocolate en 2000 en el antiguo convento de Sant Agustí Vell. ¿Qué historia cuenta?",
+    "more": "El chocolate desde bebida picante mesoamericana hasta bombones al estilo francés, en la calle Comerç 36 del Born."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_del_Chocolate_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living museum: confirm opening hours and ticket before use"
+  },
+  "Q81100441": {
+   "skip": "thin source: mostly saddler-family genealogy, no concrete street-facing fact for Gignàs 26"
+  }
+ }
+}
