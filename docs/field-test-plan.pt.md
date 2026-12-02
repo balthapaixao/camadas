@@ -46,10 +46,10 @@ O que **este teste não responde:** se um LLM conversa tão bem quanto você (a 
 ## 3. Calibração (você sozinho, uma vez por cidade)
 
 **Rota fixa por cidade, ~2 km, que será a mesma nas sessões:**
-- Barcelona (D28, 2026-12-02): teste prático. Balthazar anda sozinho o trecho inteiro, do metrô Poble Sec até o fim da Carrer de Balmes (Pl. John F. Kennedy), pelo caminho que faz normalmente. Sem rota fixa e sem âncoras. Cerca de 5 km, 1 h a pé. **Atenção:** de Aragó até o fim de Balmes (2,6 km) a memória da cidade ainda não tem histórias (backlog 17); até lá, ligar "Fora da memória, ler Wikipédia e OSM ao vivo" em Ajustes.
+- Barcelona, antes das sessões (D28, 2026-12-02): teste prático. Balthazar anda sozinho o trecho inteiro, do metrô Poble Sec até o fim da Carrer de Balmes (Pl. John F. Kennedy), pelo caminho que faz normalmente. Sem rota fixa e sem âncoras. Cerca de 5 km, 1 h a pé. **Atenção:** de Aragó até o fim de Balmes (2,6 km) a memória da cidade ainda não tem histórias (backlog 17); até lá, ligar "Fora da memória, ler Wikipédia e OSM ao vivo" em Ajustes.
 - Lisboa: Praça do Comércio → Rua Augusta → Sé → Miradouro de Santa Luzia → Castelo → Mouraria (Largo da Severa).
 
-A de Lisboa fica dentro da caixa do cache do OSM. As âncoras abaixo valem para Lisboa e para a rota antiga de Barcelona; o teste prático de Barcelona não usa âncoras.
+A de Lisboa fica dentro da caixa do cache do OSM. As sessões com participantes usam as rotas fixas de sempre (Barcelona: Pl. Catalunya → Portal de l'Àngel → Catedral → Pl. del Rei → Via Laietana → Santa Maria del Mar → Passeig del Born) e as âncoras abaixo; o teste prático não usa âncoras.
 
 **Âncoras (onde cada ponto deveria cair).** Ajuste os limites até que pelo menos 8 de 9 caiam na faixa esperada. A audiência atual é de 01/12/2026.
 
