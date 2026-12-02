@@ -1,0 +1,74 @@
+{
+ "batch": "lis-010",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q782854": {
+   "skip": "thin source: Australian embassy stub, one short sentence"
+  },
+  "Q894833": {
+   "skip": "institution: UAE embassy HQ"
+  },
+  "Q943407": {
+   "title": {
+    "en": "Lisbon University Botanical Garden",
+    "pt": "Jardim Botânico da Universidade de Lisboa",
+    "es": "Jardín Botánico de la Universidad de Lisboa"
+   },
+   "en": {
+    "hook": "This university garden covers about four hectares between Rato and Bairro Alto. Which museum does it belong to?",
+    "more": "The National Museum of Natural History of the University of Lisbon. It sits on Rua da Escola Politécnica and is open to the public."
+   },
+   "pt": {
+    "hook": "Este jardim da universidade cobre cerca de quatro hectares entre o Rato e o Bairro Alto. A que museu pertence?",
+    "more": "Ao Museu Nacional de História Natural da Universidade de Lisboa. Fica na Rua da Escola Politécnica e está aberto ao público."
+   },
+   "es": {
+    "hook": "Este jardín de la universidad cubre unas cuatro hectáreas entre Rato y el Bairro Alto. ¿A qué museo pertenece?",
+    "more": "Al Museo Nacional de Historia Natural de la Universidad de Lisboa. Está en la Rua da Escola Politécnica y abre al público."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_la_Universidad_de_Lisboa"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living garden: verify opening hours before narrating as open"
+  },
+  "Q8778832": {
+   "skip": "disappeared shop: LGBT bookshop Esquina Cor de Rosa closed in February 2006"
+  },
+  "Q17488861": {
+   "skip": "institution: bank HQ (Oeiras), not a walkable heritage place"
+  },
+  "Q105414511": {
+   "skip": "institution: Danish embassy HQ"
+  },
+  "Q105428841": {
+   "skip": "institution: Philippine embassy HQ"
+  },
+  "Q10372760": {
+   "title": {
+    "en": "National Society of Fine Arts",
+    "pt": "Sociedade Nacional de Belas Artes",
+    "es": "Sociedad Nacional de Bellas Artes"
+   },
+   "en": {
+    "hook": "Artists merged two older associations to found this society on 16 March 1901. Who was its first president?",
+    "more": "Painter José Malhoa. It has run free courses, pioneered sociology of art teaching in Portugal in 1965, and keeps a large collection and archives."
+   },
+   "pt": {
+    "hook": "Artistas fundiram duas associações antigas para criar esta sociedade em 16 de março de 1901. Quem foi o primeiro presidente?",
+    "more": "O pintor José Malhoa. Deu cursos livres, pioneirou o ensino da sociologia da arte em Portugal em 1965 e guarda um grande acervo e arquivo."
+   },
+   "es": {
+    "hook": "Artistas fusionaron dos asociaciones antiguas para fundar esta sociedad el 16 de marzo de 1901. ¿Quién fue su primer presidente?",
+    "more": "El pintor José Malhoa. Ha dado cursos libres, pionera en la enseñanza de la sociología del arte en Portugal en 1965, y guarda una gran colección y archivo."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Society_of_Fine_Arts"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living association: verify SNBA still active at this address before narrating as open"
+  }
+ }
+}
