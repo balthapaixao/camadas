@@ -1,0 +1,477 @@
+{
+ "batch": "bcn-r003",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q30505974",
+   "walk_m": 61,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Gran Cine Bohemia",
+     "pt": "Gran Cine Bohemia",
+     "es": "Gran Cine Bohemia"
+    },
+    "en": {
+     "hook": "Dance hall La Bohemia Modernista on Casanova spawned this purpose-built cinema on Floridablanca. What stood on the lot before?",
+     "more": "The Teatre de les Arts. Film nights of Napoleon and Joan of Arc drew such crowds that owners built a dedicated house next door; it was later renamed Florida."
+    },
+    "pt": {
+     "hook": "O salão La Bohemia Modernista na Casanova gerou este cinema no Floridablanca. O que havia no lote antes?",
+     "more": "O Teatre de les Arts. Noites de Napoleão e Joana d'Arc atraíram tanta gente que os donos ergueram uma sala só de cinema ao lado; depois chamou-se Florida."
+    },
+    "es": {
+     "hook": "El salón La Bohemia Modernista en Casanova originó este cine en Floridablanca. ¿Qué había en el solar antes?",
+     "more": "El Teatre de les Arts. Noches de Napoleón y Juana de Arco atrajeron tanto público que los dueños alzaron una sala solo de cine al lado; luego se llamó Florida."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Gran_Cine_Bohemia"
+    ],
+    "confidence": "medium (single Catalan source; cinema gone)"
+   }
+  },
+  {
+   "id": "Q111601731",
+   "walk_m": 62,
+   "layer": 3,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Cristalleria Buxeres",
+     "pt": "Cristalleria Buxeres",
+     "es": "Cristalería Buxeres"
+    },
+    "en": {
+     "hook": "A Modernista glass works once stood where Plaça del Pes de la Palla is now. Who designed Emili Buxeres's 1909 factory?",
+     "more": "Antoni Serrallach. The firm made Modernista stained glass; sold to Cristalería Catalana in 1930 and demolished in 1975 by Núñez i Navarro, though a Ferlandina wall ad lingered."
+    },
+    "pt": {
+     "hook": "Uma vidraria modernista houve onde hoje é a Plaça del Pes de la Palla. Quem projetou a fábrica de Emili Buxeres em 1909?",
+     "more": "Antoni Serrallach. A firma fez vitrais modernistas; vendeu à Cristalería Catalana em 1930 e foi demolida em 1975 pela Núñez i Navarro, mas um anúncio na parede de Ferlandina ficou."
+    },
+    "es": {
+     "hook": "Hubo una cristalería modernista donde hoy está la Plaça del Pes de la Palla. ¿Quién diseñó la fábrica de Emili Buxeres en 1909?",
+     "more": "Antoni Serrallach. La firma hizo vitrales modernistas; se vendió a Cristalería Catalana en 1930 y la demolió Núñez i Navarro en 1975, aunque un anuncio en Ferlandina persistió."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cristalleria_Buxeres"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q116446155",
+   "walk_m": 62,
+   "layer": 3,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Tey",
+     "pt": "Casa-fábrica Tey",
+     "es": "Casa-fábrica Tey"
+    },
+    "en": {
+     "hook": "On Ferlandina and Paloma, Manuel Tey and partners ordered an English steam engine in 1839. How many CV did Michael de Bergue promise?",
+     "more": "Twelve CV for a flour mill within six months, for 3,900 duros. In March 1840 they leased the corner plot and sought leave for two low buildings and a temporary 12–14 CV engine."
+    },
+    "pt": {
+     "hook": "Em Ferlandina e Paloma, Manuel Tey e sócios pediram um vapor inglês em 1839. Quantos CV Michael de Bergue prometeu?",
+     "more": "Doze CV para um moinho de farinha em seis meses, por 3.900 duros. Em março de 1840 arrendaram o canto e pediram dois prédios baixos e um vapor provisório de 12–14 CV."
+    },
+    "es": {
+     "hook": "En Ferlandina y Paloma, Manuel Tey y socios pidieron un vapor inglés en 1839. ¿Cuántos CV prometió Michael de Bergue?",
+     "more": "Doce CV para un molino harinero en seis meses, por 3.900 duros. En marzo de 1840 arrendaron la esquina y pidieron dos edificios bajos y un vapor provisional de 12–14 CV."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Tey"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q20054353",
+   "walk_m": 64,
+   "layer": 3,
+   "sources_file": "bcn-081.json",
+   "current": {
+    "title": {
+     "en": "Casa del General",
+     "pt": "Casa del General",
+     "es": "Casa del General"
+    },
+    "en": {
+     "hook": "On Sant Antoni Abat, a corner stone reads 1563: the Diputació del General built this house to tax goods at the portal. Who uses it now?",
+     "more": "The Piarist fathers. Ferdinand VII granted it to them in 1816 to enlarge the Escola Pia, a school use it still keeps."
+    },
+    "pt": {
+     "hook": "Em Sant Antoni Abat, uma pedra de canto diz 1563: a Diputació del General erguera a casa para tributar mercadorias no portal. Quem a usa agora?",
+     "more": "Os padres escolápios. Fernando VII a cedeu a eles em 1816 para ampliar a Escola Pia, uso escolar que ainda mantém."
+    },
+    "es": {
+     "hook": "En Sant Antoni Abat, una piedra de esquina dice 1563: la Diputació del General la construyó para gravar mercancías en el portal. ¿Quién la usa ahora?",
+     "more": "Los padres escolapios. Fernando VII se la cedió en 1816 para ampliar la Escola Pia, uso escolar que aún conserva."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_General_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q113921131",
+   "walk_m": 66,
+   "layer": 3,
+   "sources_file": "bcn-064.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Molins",
+     "pt": "Casa-fábrica Molins",
+     "es": "Casa-fábrica Molins"
+    },
+    "en": {
+     "hook": "Between Valldonzella, Lleó and Tigre Josep Molins built ground floor and four storeys in 1850. What engine permit did he seek in 1855?",
+     "more": "An 8–10 CV steam engine for a flour mill, planned by architect Josep Fontserè, with the machine below street level beside the party wall."
+    },
+    "pt": {
+     "hook": "Entre Valldonzella, Lleó e Tigre Josep Molins ergueu térreo e quatro andares em 1850. Que licença de motor pediu em 1855?",
+     "more": "Uma máquina a vapor de 8–10 CV para moinho de farinha, projetada por Josep Fontserè, abaixo da rua junto à parede divisória."
+    },
+    "es": {
+     "hook": "Entre Valldonzella, Lleó y Tigre Josep Molins alzó planta baja y cuatro pisos en 1850. ¿Qué permiso de motor pidió en 1855?",
+     "more": "Una máquina de vapor de 8–10 CV para molino harinero, proyectada por Josep Fontserè, bajo la rasante junto a la medianera."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Molins"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q5046076",
+   "walk_m": 67,
+   "layer": 1,
+   "sources_file": "bcn-024.json",
+   "current": {
+    "title": {
+     "en": "Carrer de Pelai",
+     "pt": "Carrer de Pelai",
+     "es": "Carrer de Pelai"
+    },
+    "en": {
+     "hook": "This shopping street marks the line between Ciutat Vella and the Eixample, from Universitat to Plaça de Catalunya. Whom is it named after?",
+     "more": "Pelagius of Asturias, first king of Asturias. At no. 54 stands the 1915 El Siglo stores building by Eduard Ferrés, Lluís Homs and Ignasi Mas, later a C&A."
+    },
+    "pt": {
+     "hook": "Esta rua comercial marca a linha entre Ciutat Vella e o Eixample, da Universitat à Plaça de Catalunya. Em homenagem a quem leva o nome?",
+     "more": "Pelágio das Astúrias, primeiro rei das Astúrias. No nº 54 fica o prédio dos armazéns El Siglo de 1915, de Eduard Ferrés, Lluís Homs e Ignasi Mas, depois C&A."
+    },
+    "es": {
+     "hook": "Esta calle comercial marca la línea entre Ciutat Vella y el Eixample, de Universitat a Plaça de Catalunya. ¿En honor a quién se nombra?",
+     "more": "Pelayo de Asturias, primer rey de Asturias. En el nº 54 está el edificio de los almacenes El Siglo de 1915, de Eduard Ferrés, Lluís Homs e Ignasi Mas, luego C&A."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Calle_de_Pelayo_%28Barcelona%29",
+     "https://en.wikipedia.org/wiki/Carrer_de_Pelai%2C_Barcelona"
+    ],
+    "confidence": "high",
+    "validity": "C&A occupancy at former El Siglo: verify before naming the present chain"
+   }
+  },
+  {
+   "id": "Q2600537",
+   "walk_m": 70,
+   "layer": 1,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Avinguda del Paral·lel",
+     "pt": "Avinguda del Paral·lel",
+     "es": "Avenida del Paralelo"
+    },
+    "en": {
+     "hook": "This avenue from the Drassanes to Plaça Espanya follows latitude 41°22′34″ N. When was it officially opened?",
+     "more": "8 October 1894 in the Spanish source (11 October in English). It kept changing official names but people always called it el Paral·lel."
+    },
+    "pt": {
+     "hook": "Esta avenida das Drassanes à Plaça Espanya segue a latitude 41°22′34″ N. Quando foi inaugurada oficialmente?",
+     "more": "Em 8 de outubro de 1894 na fonte espanhola (11 de outubro na inglesa). Mudou de nome oficial várias vezes, mas a gente sempre a chamou el Paral·lel."
+    },
+    "es": {
+     "hook": "Esta avenida desde las Atarazanas a Plaça Espanya sigue la latitud 41°22′34″ N. ¿Cuándo se inauguró oficialmente?",
+     "more": "El 8 de octubre de 1894 en la fuente española (11 de octubre en la inglesa). Cambió de nombre oficial varias veces, pero la gente siempre la llamó el Paral·lel."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Avenida_del_Paralelo",
+     "https://en.wikipedia.org/wiki/Avinguda_del_Paral%C2%B7lel"
+    ],
+    "confidence": "high (es/en; date conflict noted)"
+   }
+  },
+  {
+   "id": "Q47171094",
+   "walk_m": 73,
+   "layer": 2,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Adoratrius church and convent",
+     "pt": "Igreja e convento das Adoratrius",
+     "es": "Iglesia y convento de las Adoratrices"
+    },
+    "en": {
+     "hook": "Joan Martorell's Adoratrius convent on Consell de Cent and Casanova opened in 1875. What survived the 1936 assault and fire?",
+     "more": "The main church façade and the spire. Manuel Casas rebuilt faithfully from 1942 to 1945 after an earlier Tragic Week burning in 1909 had already been repaired."
+    },
+    "pt": {
+     "hook": "O convento das Adoratrius de Joan Martorell em Consell de Cent e Casanova abriu em 1875. O que restou do assalto e incêndio de 1936?",
+     "more": "A fachada principal da igreja e a agulha do campanário. Manuel Casas reconstruiu fielmente de 1942 a 1945 após outro incêndio da Setmana Tràgica em 1909 já ter sido reparado."
+    },
+    "es": {
+     "hook": "El convento de las Adoratrices de Joan Martorell en Consell de Cent y Casanova abrió en 1875. ¿Qué sobrevivió al asalto e incendio de 1936?",
+     "more": "La fachada principal de la iglesia y la aguja. Manuel Casas reconstruyó con fidelidad de 1942 a 1945 tras otro incendio de la Semana Trágica en 1909 ya reparado."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_i_Convent_de_les_Adoratrius"
+    ],
+    "confidence": "medium (single Catalan source; war damage stated factually)"
+   }
+  },
+  {
+   "id": "Q610740",
+   "walk_m": 73,
+   "layer": 2,
+   "sources_file": "bcn-086.json",
+   "current": {
+    "title": {
+     "en": "Poble Sec metro station",
+     "pt": "Estação Poble Sec",
+     "es": "Estación Poble Sec"
+    },
+    "en": {
+     "hook": "Under Paral·lel between Manso and Parlament, this L3 stop opened in 1975 as Parlamento on the IIIB section. When did it take today's name?",
+     "more": "1982, when IIIB merged into L3. Twin 94 m platforms sit side by side separated by a wall; entrances face Manso and Teodor Bonaplata."
+    },
+    "pt": {
+     "hook": "Sob o Paral·lel entre Manso e Parlament, esta parada da L3 abriu em 1975 como Parlamento no trecho IIIB. Quando adotou o nome atual?",
+     "more": "Em 1982, quando a IIIB se fundiu à L3. Plataformas gêmeas de 94 m ficam lado a lado separadas por uma parede; entradas em Manso e Teodor Bonaplata."
+    },
+    "es": {
+     "hook": "Bajo el Paral·lel entre Manso y Parlament, esta parada de la L3 abrió en 1975 como Parlamento en el tramo IIIB. ¿Cuándo tomó el nombre actual?",
+     "more": "En 1982, al fusionarse la IIIB con la L3. Andenes gemelos de 94 m quedan lado a lado separados por un muro; accesos a Manso y Teodor Bonaplata."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Poble_Sec",
+     "https://en.wikipedia.org/wiki/Poble_Sec_station"
+    ],
+    "confidence": "high (ca/en)"
+   }
+  },
+  {
+   "id": "Q11913811",
+   "walk_m": 73,
+   "layer": 2,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Cine Alexandra",
+     "pt": "Cine Alexandra",
+     "es": "Cine Alexandra"
+    },
+    "en": {
+     "hook": "Modest Castañé opened the Alexandra on Rambla Catalunya on 26 March 1949 with 1,051 seats. Why start the name with A?",
+     "more": "So it headed entertainment listings, a Castañé family trick. The first film was Fox's Sitting Pretty; the house stayed among the city's most distinguished first-run cinemas."
+    },
+    "pt": {
+     "hook": "Modest Castañé abriu o Alexandra na Rambla Catalunya em 26 de março de 1949 com 1.051 lugares. Por que começar o nome com A?",
+     "more": "Para encabeçar as listas de espetáculos, truque da família Castañé. O primeiro filme foi Sitting Pretty da Fox; a sala ficou entre as mais distintas de estreia da cidade."
+    },
+    "es": {
+     "hook": "Modest Castañé abrió el Alexandra en la Rambla Catalunya el 26 de marzo de 1949 con 1.051 localidades. ¿Por qué empezar el nombre con A?",
+     "more": "Para encabezar las listas de espectáculos, truco de la familia Castañé. La primera película fue Sitting Pretty de Fox; la sala quedó entre las más distinguidas de estreno de la ciudad."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Alexandra"
+    ],
+    "confidence": "medium (single Catalan source; cinema closed—confirm before saying open)"
+   }
+  },
+  {
+   "id": "Q3449012",
+   "walk_m": 73,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Carrer de Mallorca",
+     "pt": "Carrer de Mallorca",
+     "es": "Calle de Mallorca"
+    },
+    "en": {
+     "hook": "Cerdà's letter-J street took the name Mallorca on 19 December 1863 after Víctor Balaguer's list. What conquest does it recall?",
+     "more": "Jaume I's taking of the island of Mallorca in 1229. Under the street from Passeig de Sant Joan toward El Clot runs the Madrid–French border high-speed tunnel."
+    },
+    "pt": {
+     "hook": "A rua letra J de Cerdà passou a chamar-se Mallorca em 19 de dezembro de 1863 na lista de Víctor Balaguer. Que conquista recorda?",
+     "more": "A de Jaume I à ilha de Mallorca em 1229. Sob a rua, do Passeig de Sant Joan ao Clot, corre o túnel da LAV Madrid–fronteira francesa."
+    },
+    "es": {
+     "hook": "La calle letra J de Cerdà pasó a llamarse Mallorca el 19 de diciembre de 1863 en la lista de Víctor Balaguer. ¿Qué conquista recuerda?",
+     "more": "La de Jaume I a la isla de Mallorca en 1229. Bajo la calle, del Passeig de Sant Joan al Clot, corre el túnel de la LAV Madrid–frontera francesa."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carrer_de_Mallorca"
+    ],
+    "confidence": "medium (single Catalan source; street-scale)"
+   }
+  },
+  {
+   "id": "Q19367604",
+   "walk_m": 73,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Alexandra Teatre",
+     "pt": "Alexandra Teatre",
+     "es": "Alexandra Teatro"
+    },
+    "en": {
+     "hook": "In 2010 Ramon Colom and Josep Salvatella turned two Alexandra cinema rooms into a live stage. What opened the house on 8 July?",
+     "more": "Hermanos de baile, a tap–flamenco–hip-hop fusion by Raúl Ortega. Sala 1 held 360 seats after losing its first row for a 5.5 by 13 metre stage; the cinema–theatre mix was the point."
+    },
+    "pt": {
+     "hook": "Em 2010 Ramon Colom e Josep Salvatella viraram duas salas do cinema Alexandra em palco ao vivo. O que abriu a casa em 8 de julho?",
+     "more": "Hermanos de baile, fusão de claquê, flamenco e hip hop de Raúl Ortega. A Sala 1 tinha 360 lugares após perder a primeira fila para um palco de 5,5 por 13 m."
+    },
+    "es": {
+     "hook": "En 2010 Ramon Colom y Josep Salvatella convirtieron dos salas del cine Alexandra en escenario en vivo. ¿Qué abrió la casa el 8 de julio?",
+     "more": "Hermanos de baile, fusión de claqué, flamenco y hip hop de Raúl Ortega. La Sala 1 tenía 360 localidades tras perder la primera fila por un escenario de 5,5 por 13 m."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Alexandra_Teatre",
+     "https://es.wikipedia.org/wiki/Alexandra_Teatro"
+    ],
+    "confidence": "medium (ca richer than es)",
+    "validity": "venue may be closed: verify before recommending shows"
+   }
+  },
+  {
+   "id": "Q19256048",
+   "walk_m": 73,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Casa Domènech i Estapà",
+     "pt": "Casa Domènech i Estapà",
+     "es": "Casa Domènech i Estapà"
+    },
+    "en": {
+     "hook": "This mid-block house on Carrer de València stacks seven floors with an asymmetrical four-axis façade. What light volume climbs the left side?",
+     "more": "Timber galleries resting one on another from the first to the fifth floor. Central axes share a continuous balcony; the first and fifth break into single openings under ornamented round arches."
+    },
+    "pt": {
+     "hook": "Esta casa entre medianeras no Carrer de València sobe sete pisos com fachada assimétrica de quatro eixos. Que volume leve sobe à esquerda?",
+     "more": "Galerias de madeira empilhadas do primeiro ao quinto piso. Os eixos centrais compartilham um balcão corrido; o primeiro e o quinto abrem-se sob arcos de meio ponto ornamentados."
+    },
+    "es": {
+     "hook": "Esta casa entre medianeras en Carrer de València sube siete pisos con fachada asimétrica de cuatro ejes. ¿Qué volumen ligero sube a la izquierda?",
+     "more": "Galerías de madera apiladas del primero al quinto piso. Los ejes centrales comparten un balcón corrido; el primero y el quinto se abren bajo arcos de medio punto ornamentados."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Dom%C3%A8nech_i_Estap%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source; description-led)"
+   }
+  },
+  {
+   "id": "Q47170510",
+   "walk_m": 73,
+   "layer": 3,
+   "sources_file": "bcn-075.json",
+   "current": {
+    "title": {
+     "en": "Casa Gustau Peyra",
+     "pt": "Casa Gustau Peyra",
+     "es": "Casa Gustau Peyra"
+    },
+    "en": {
+     "hook": "This Mallorca 255 house stacks a stone ground floor of three columned portals under a double central tribune. How is the main door framed above?",
+     "more": "Three trilobed arches on the principal floor and a large ogee arch on the first, on a façade of three vertical axes with the entrance bay twice as wide as the sides."
+    },
+    "pt": {
+     "hook": "Esta casa no Mallorca 255 sobe um térreo de pedra com três portais colunados sob uma tribuna central dupla. Como a porta principal é emoldurada acima?",
+     "more": "Três arcos trilobados no principal e um grande arco conopial no primeiro, numa fachada de três eixos com o vão de entrada com o dobro da largura dos laterais."
+    },
+    "es": {
+     "hook": "Esta casa en Mallorca 255 alza una baja de piedra con tres portales columnados bajo una tribuna central doble. ¿Cómo se enmarca arriba la puerta principal?",
+     "more": "Tres arcos trilobulados en el principal y un gran arco conopial en el primero, en una fachada de tres ejes con el vano de entrada el doble de ancho que los laterales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Gustau_Peyra"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q18006431",
+   "walk_m": 77,
+   "layer": 2,
+   "sources_file": "bcn-027.json",
+   "current": {
+    "title": {
+     "en": "Ronda de la Universitat",
+     "pt": "Ronda de la Universitat",
+     "es": "Ronda de la Universitat"
+    },
+    "en": {
+     "hook": "This Eixample avenue links Plaça de Catalunya to Plaça Universitat along the old wall line. When was it paved?",
+     "more": "In 1872. It takes its name from the University of Barcelona's main building on Plaça Universitat; before 1989 the official name was in Spanish, Universidad."
+    },
+    "pt": {
+     "hook": "Esta avenida do Eixample liga a Plaça de Catalunya à Plaça Universitat sobre a linha da antiga muralha. Quando foi pavimentada?",
+     "more": "Em 1872. O nome vem do prédio principal da Universidade de Barcelona na Plaça Universitat; antes de 1989 o nome oficial era em espanhol, Universidad."
+    },
+    "es": {
+     "hook": "Esta avenida del Eixample une la Plaça de Catalunya con la Plaça Universitat sobre la línea de la antigua muralla. ¿Cuándo se pavimentó?",
+     "more": "En 1872. Toma el nombre del edificio principal de la Universidad de Barcelona en la Plaça Universitat; antes de 1989 el nombre oficial era en español, Universidad."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ronda_de_la_Universitat%2C_Barcelona"
+    ],
+    "confidence": "medium (single English source)"
+   }
+  },
+  {
+   "id": "Q113997529",
+   "walk_m": 77,
+   "layer": 3,
+   "sources_file": "bcn-065.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica La Paloma",
+     "pt": "Casa-fábrica La Paloma",
+     "es": "Casa-fábrica La Paloma"
+    },
+    "en": {
+     "hook": "On Tigre, Sant Vicenç and La Paloma this Raval factory-house sits on streets opened from 1839. Who first planned an unfinished block of houses here in 1845?",
+     "more": "Architect Josep Fontserè i Domènech, for carpenter Eulogi Soler on a 40,000-palm plot between Lleó, Paloma, Cérvol and Tigre."
+    },
+    "pt": {
+     "hook": "Na Tigre, Sant Vicenç e La Paloma esta casa-fábrica do Raval fica em ruas abertas desde 1839. Quem planejou um quarteirão inacabado aqui em 1845?",
+     "more": "O arquiteto Josep Fontserè i Domènech, para o carpinteiro Eulogi Soler num lote de 40.000 palmos entre Lleó, Paloma, Cérvol e Tigre."
+    },
+    "es": {
+     "hook": "En Tigre, Sant Vicenç y La Paloma esta casa-fábrica del Raval está en calles abiertas desde 1839. ¿Quién planeó una manzana inacabada aquí en 1845?",
+     "more": "El arquitecto Josep Fontserè i Domènech, para el carpintero Eulogi Soler en un solar de 40.000 palmos entre Lleó, Paloma, Cérvol y Tigre."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_La_Paloma"
+    ],
+    "confidence": "medium (single Catalan source; article truncated)"
+   }
+  }
+ ]
+}
