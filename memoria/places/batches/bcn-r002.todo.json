@@ -1,0 +1,482 @@
+{
+ "batch": "bcn-r002",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q47170507",
+   "walk_m": 33,
+   "layer": 3,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Casa Joan Canas",
+     "pt": "Casa Joan Canas",
+     "es": "Casa Joan Canas"
+    },
+    "en": {
+     "hook": "Balmes 106 is an eclectic block with ground floor, mezzanine and four storeys. What crowns the painted-brick upper façade?",
+     "more": "A central bay window running through those levels. Three street portals open the stone-clad base that imitates ashlar."
+    },
+    "pt": {
+     "hook": "Balmes 106 é um prédio eclético com térreo, mezanino e quatro andares. O que coroa a fachada superior de tijolo pintado?",
+     "more": "Uma tribuna central que atravessa esses níveis. Três portais de rua abrem a base revestida de pedra que imita cantaria."
+    },
+    "es": {
+     "hook": "Balmes 106 es un bloque ecléctico con planta baja, entresuelo y cuatro pisos. ¿Qué corona la fachada superior de ladrillo pintado?",
+     "more": "Una tribuna central que recorre esos niveles. Tres portales abren la base pétrea que imita sillería."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Joan_Canas"
+    ],
+    "confidence": "medium (single Catalan source; thin on dated history)"
+   }
+  },
+  {
+   "id": "Q124471158",
+   "walk_m": 36,
+   "layer": 3,
+   "sources_file": "bcn-065.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Pagès",
+     "pt": "Casa-fábrica Pagès",
+     "es": "Casa-fábrica Pagès"
+    },
+    "en": {
+     "hook": "At Ronda de Sant Antoni 66 tanner Rafael Pagès built a factory-house by Josep Oriol Mestres. In which year did he seek the permit?",
+     "more": "1854. Press ads in 1856 offered large stables and a yard suited to factory, dye-works or warehouses facing the land wall."
+    },
+    "pt": {
+     "hook": "Na Ronda de Sant Antoni 66 o curtidor Rafael Pagès ergueu uma casa-fábrica de Josep Oriol Mestres. Em que ano pediu a licença?",
+     "more": "1854. Anúncios de 1856 ofereciam coches grandes e pátio para fábrica, tinturaria ou armazéns de frente à muralha."
+    },
+    "es": {
+     "hook": "En Ronda de Sant Antoni 66 el curtidor Rafael Pagès alzó una casa-fábrica de Josep Oriol Mestres. ¿En qué año pidió la licencia?",
+     "more": "1854. Anuncios de 1856 ofrecían cuadras grandes y patio para fábrica, tintorería o almacenes frente a la muralla."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pag%C3%A8s"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21044533",
+   "walk_m": 37,
+   "layer": 3,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Sala Price",
+     "pt": "Sala Price",
+     "es": "Sala Price"
+    },
+    "en": {
+     "hook": "Gran Price on Floridablanca and Casanova hosted boxing, wrestling and basketball until debts closed it in 1972. Which Pau Riba album was presented here in 1970?",
+     "more": "Dioptria, after the Palau de la Música refused it. The same year it held the first Popular Festival of Catalan Poetry with Espriu, Brossa, Pere Quart and others; Núñez i Navarro demolished it."
+    },
+    "pt": {
+     "hook": "O Gran Price em Floridablanca e Casanova teve boxe, luta e basquete até dívidas o fecharem em 1972. Qual disco de Pau Riba foi apresentado aqui em 1970?",
+     "more": "Dioptria, depois de o Palau de la Música recusar. No mesmo ano sediou o 1º Festival Popular de Poesia Catalana com Espriu, Brossa, Pere Quart e outros; a Núñez i Navarro o demoliu."
+    },
+    "es": {
+     "hook": "El Gran Price en Floridablanca y Casanova tuvo boxeo, lucha y baloncesto hasta que las deudas lo cerraron en 1972. ¿Qué disco de Pau Riba se presentó aquí en 1970?",
+     "more": "Dioptria, tras negarse el Palau de la Música. El mismo año acogió el 1er Festival Popular de Poesia Catalana con Espriu, Brossa, Pere Quart y otros; Núñez i Navarro lo derribó."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Sala_Price"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q17152407",
+   "walk_m": 37,
+   "layer": 3,
+   "sources_file": "bcn-075.json",
+   "current": {
+    "title": {
+     "en": "Teatre Calderón (Ronda de Sant Antoni)",
+     "pt": "Teatre Calderón (Ronda de Sant Antoni)",
+     "es": "Teatro Calderón (Ronda de Sant Antoni)"
+    },
+    "en": {
+     "hook": "This Ronda de Sant Antoni theatre opened on 1 November 1968 with Cervantes's Pedro de Urdemalas. What had the building been before?",
+     "more": "Cinema Walkyria, later Cine Rondas; after the last play on 6 January 1975 it returned as Cine Calderón. For two years it housed the Teatre Nacional de la Ciudad de Barcelona."
+    },
+    "pt": {
+     "hook": "Este teatro da Ronda de Sant Antoni abriu em 1 de novembro de 1968 com Pedro de Urdemalas de Cervantes. O que o prédio fora antes?",
+     "more": "Cinema Walkyria, depois Cine Rondas; após a última peça em 6 de janeiro de 1975 voltou como Cine Calderón. Por dois anos foi sede do Teatre Nacional de la Ciudad de Barcelona."
+    },
+    "es": {
+     "hook": "Este teatro de la Ronda de Sant Antoni abrió el 1 de noviembre de 1968 con Pedro de Urdemalas de Cervantes. ¿Qué había sido el edificio antes?",
+     "more": "Cine Walkyria, luego Cine Rondas; tras la última obra el 6 de enero de 1975 volvió como Cine Calderón. Durante dos años fue sede del Teatre Nacional de la Ciudad de Barcelona."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_Calder%C3%B3n_%28Ronda_de_Sant_Antoni%29"
+    ],
+    "confidence": "medium (single Catalan source; venue closed)"
+   }
+  },
+  {
+   "id": "Q47165676",
+   "walk_m": 40,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Cine Walkyria",
+     "pt": "Cine Walkyria",
+     "es": "Cine Walkyria"
+    },
+    "en": {
+     "hook": "Walkyria opened on Ronda de Sant Antoni in 1911 with over 1,000 seats facing El Barato. Why did the name disappear after the Civil War?",
+     "more": "Franco-era rules forced a 1940 rename to Cine Rondas as a continuous double-bill re-run house. It had already closed and reopened remodelled on 14 December 1934."
+    },
+    "pt": {
+     "hook": "O Walkyria abriu na Ronda de Sant Antoni em 1911 com mais de 1.000 lugares diante do El Barato. Por que o nome sumiu após a Guerra Civil?",
+     "more": "As regras da época franquista forçaram em 1940 o nome Cine Rondas como sala de reestreia em sessão contínua. Já tinha fechado e reaberto reformado em 14 de dezembro de 1934."
+    },
+    "es": {
+     "hook": "El Walkyria abrió en la Ronda de Sant Antoni en 1911 con más de 1.000 localidades frente a El Barato. ¿Por qué desapareció el nombre tras la Guerra Civil?",
+     "more": "Las normas de la época franquista obligaron en 1940 al nombre Cine Rondas como sala de reestreno en sesión continua. Ya había cerrado y reabierto reformado el 14 de diciembre de 1934."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Walkyria"
+    ],
+    "confidence": "medium (single Catalan source; cinema gone)"
+   }
+  },
+  {
+   "id": "Q6034557",
+   "walk_m": 41,
+   "layer": 2,
+   "sources_file": "bcn-059.json",
+   "current": {
+    "title": {
+     "en": "Geological Museum of the Barcelona Seminary",
+     "pt": "Museu Geológico do Seminário de Barcelona",
+     "es": "Museo Geológico del Seminario de Barcelona"
+    },
+    "en": {
+     "hook": "Inside the Conciliar Seminary, this museum founded in 1874 specialises in fossil invertebrates. Who was its first director?",
+     "more": "Jaime Almera i Comas. A Natural History Cabinet of 1817 preceded it; from 1885 the museum worked on geological maps of Barcelona province."
+    },
+    "pt": {
+     "hook": "No Seminário Conciliar, este museu fundado em 1874 é especializado em invertebrados fósseis. Quem foi o primeiro diretor?",
+     "more": "Jaime Almera i Comas. Um Gabinete de História Natural de 1817 o antecedeu; desde 1885 o museu trabalhou nos mapas geológicos da província de Barcelona."
+    },
+    "es": {
+     "hook": "En el Seminario Conciliar, este museo fundado en 1874 se especializa en invertebrados fósiles. ¿Quién fue su primer director?",
+     "more": "Jaime Almera i Comas. Un Gabinete de Historia Natural de 1817 lo precedió; desde 1885 el museo elaboró mapas geológicos de la provincia de Barcelona."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_del_Seminario_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Museu_Geol%C3%B2gic_del_Seminari_de_Barcelona"
+    ],
+    "confidence": "high (es/en)",
+    "validity": "confirm museum still open to visitors before use"
+   }
+  },
+  {
+   "id": "Q127510165",
+   "walk_m": 42,
+   "layer": 3,
+   "sources_file": "bcn-059.json",
+   "current": {
+    "title": {
+     "en": "Cases Bertrand",
+     "pt": "Cases Bertrand",
+     "es": "Casas Bertrand"
+    },
+    "en": {
+     "hook": "Enric Sagnier designed these Balmes blocks in 1902–1903 for textile brothers Joan and Josep Bertrand. What museum sits at Balmes 48?",
+     "more": "The Museu del Modernisme Català, in the ground floor. The façades join two bodies under rounded pediments with a richly framed central door."
+    },
+    "pt": {
+     "hook": "Enric Sagnier projetou estes blocos da Balmes em 1902–1903 para os irmãos têxteis Joan e Josep Bertrand. Que museu fica no Balmes 48?",
+     "more": "O Museu del Modernisme Català, no rés do chão. As fachadas juntam dois corpos sob frontões arredondados com porta central ricamente emoldurada."
+    },
+    "es": {
+     "hook": "Enric Sagnier diseñó estos bloques de Balmes en 1902–1903 para los hermanos textiles Joan y Josep Bertrand. ¿Qué museo hay en Balmes 48?",
+     "more": "El Museu del Modernisme Català, en la planta baja. Las fachadas unen dos cuerpos bajo frontones redondeados con una puerta central muy ornamentada."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Bertrand_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "confirm MMCAT still at Balmes 48 before use"
+   }
+  },
+  {
+   "id": "Q18008292",
+   "walk_m": 45,
+   "layer": 2,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "Teatre Goya",
+     "pt": "Teatro Goya",
+     "es": "Teatro Goya"
+    },
+    "en": {
+     "hook": "Inside the Centre Aragonès, this theatre opened on 15 September 1916. Which Lorca play had its absolute premiere here?",
+     "more": "Mariana Pineda in 1927, with Margarita Xirgu. Valle-Inclán's La cabeza de Bautista premiered here in 1925; early years also mixed cinema."
+    },
+    "pt": {
+     "hook": "Dentro do Centre Aragonès, este teatro abriu em 15 de setembro de 1916. Qual peça de Lorca teve a estreia absoluta aqui?",
+     "more": "Mariana Pineda em 1927, com Margarita Xirgu. La cabeza de Bautista de Valle-Inclán estreou aqui em 1925; nos primeiros anos também houve cinema."
+    },
+    "es": {
+     "hook": "Dentro del Centro Aragonés, este teatro abrió el 15 de septiembre de 1916. ¿Qué obra de Lorca tuvo aquí su estreno absoluto?",
+     "more": "Mariana Pineda en 1927, con Margarita Xirgu. La cabeza de Bautista de Valle-Inclán se estrenó aquí en 1925; los primeros años también mezclaron cine."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Teatro_Goya"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "working theatre: confirm still programming before use"
+   }
+  },
+  {
+   "id": "Q58903566",
+   "walk_m": 45,
+   "layer": 2,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Church of Mare de Déu dels Àngels",
+     "pt": "Igreja da Mare de Déu dels Àngels",
+     "es": "Iglesia de la Mare de Déu dels Àngels"
+    },
+    "en": {
+     "hook": "The Àngels parish dates from 1868, but Josep Danés's church on València and Balmes opened much later. When was it inaugurated?",
+     "more": "In 1950, with works begun after the Civil War in 1942; consecration followed on 12 October 1955. The temple sits proud of neighbouring parish buildings for street visibility."
+    },
+    "pt": {
+     "hook": "A paróquia dels Àngels data de 1868, mas a igreja de Josep Danés em València e Balmes abriu bem depois. Quando foi inaugurada?",
+     "more": "Em 1950, com obras iniciadas após a Guerra Civil em 1942; a consagração veio em 12 de outubro de 1955. O templo se destaca dos edifícios paroquiais vizinhos."
+    },
+    "es": {
+     "hook": "La parroquia dels Àngels data de 1868, pero la iglesia de Josep Danés en València y Balmes abrió mucho después. ¿Cuándo se inauguró?",
+     "more": "En 1950, con obras iniciadas tras la Guerra Civil en 1942; la consagración fue el 12 de octubre de 1955. El templo se adelanta a los edificios parroquiales vecinos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q15735772",
+   "walk_m": 47,
+   "layer": 2,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "Museum of Catalan Modernism",
+     "pt": "Museu do Modernismo Catalão",
+     "es": "Museo del Modernismo Catalán"
+    },
+    "en": {
+     "hook": "Opened in 2010 on two floors of an Enric Sagnier building at Balmes 48, this private museum shows Catalan modernisme. How many works?",
+     "more": "About 350 pieces by 42 artists, mostly from the Pinós-Guirao collection via Gothsland. Furniture rooms include Gaudí, Homar and Busquets."
+    },
+    "pt": {
+     "hook": "Aberto em 2010 em dois andares de um prédio de Enric Sagnier na Balmes 48, este museu privado mostra o modernismo catalão. Quantas obras?",
+     "more": "Cerca de 350 peças de 42 artistas, em grande parte da coleção Pinós-Guirao via Gothsland. As salas de mobiliário incluem Gaudí, Homar e Busquets."
+    },
+    "es": {
+     "hook": "Inaugurado en 2010 en dos plantas de un edificio de Enric Sagnier en Balmes 48, este museo privado muestra el modernismo catalán. ¿Cuántas obras?",
+     "more": "Unas 350 piezas de 42 artistas, en su mayoría de la colección Pinós-Guirao vía Gothsland. Las salas de mobiliario incluyen a Gaudí, Homar y Busquets."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_del_Modernismo_Catal%C3%A1n",
+     "https://en.wikipedia.org/wiki/Museum_of_Modernism_Barcelona"
+    ],
+    "confidence": "high (es/en)",
+    "validity": "private museum: confirm still open at Balmes 48 before use"
+   }
+  },
+  {
+   "id": "Q8772074",
+   "walk_m": 48,
+   "layer": 1,
+   "sources_file": "bcn-053.json",
+   "current": {
+    "title": {
+     "en": "Historic building of the University of Barcelona",
+     "pt": "Edifício histórico da Universidade de Barcelona",
+     "es": "Edificio histórico de la Universidad de Barcelona"
+    },
+    "en": {
+     "hook": "Facing Plaça de la Universitat, this neo-Romanesque campus was begun in 1863. Who was the architect?",
+     "more": "Elies Rogent, by royal commission after the university returned from Cervera. Teaching started here in 1871; works finished in 1889."
+    },
+    "pt": {
+     "hook": "De frente à Plaça de la Universitat, este campus neorromânico começou em 1863. Quem foi o arquiteto?",
+     "more": "Elies Rogent, por encargo real após a universidade voltar de Cervera. As aulas começaram aqui em 1871; as obras terminaram em 1889."
+    },
+    "es": {
+     "hook": "Frente a la Plaça de la Universitat, este campus neorrománico se inició en 1863. ¿Quién fue el arquitecto?",
+     "more": "Elies Rogent, por encargo real tras el retorno de la universidad desde Cervera. Las clases empezaron aquí en 1871; las obras acabaron en 1889."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_hist%C3%B2ric_de_la_Universitat_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Edificio_de_la_Universidad_de_Barcelona"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q26776970",
+   "walk_m": 48,
+   "layer": 3,
+   "sources_file": "bcn-055.json",
+   "current": {
+    "title": {
+     "en": "FCC headquarters building",
+     "pt": "Sede da Fomento de Construcciones y Contratas",
+     "es": "Sede de Fomento de Construcciones y Contratas"
+    },
+    "en": {
+     "hook": "Jaume Torres i Grau designed this Balmes office block in 1924 for Foment d'Obres i Construccions. What prize did it win in 1925?",
+     "more": "The City's artistic buildings contest; a commemorative plaque remains. It is a clear example of classicist Noucentisme."
+    },
+    "pt": {
+     "hook": "Jaume Torres i Grau projetou este bloco de escritórios na Balmes em 1924 para a Foment d'Obres i Construccions. Que prêmio ganhou em 1925?",
+     "more": "O concurso municipal de edifícios artísticos; ainda há uma placa. É um exemplo claro do Noucentisme classicista."
+    },
+    "es": {
+     "hook": "Jaume Torres i Grau diseñó este bloque de oficinas en Balmes en 1924 para Foment d'Obres i Construccions. ¿Qué premio ganó en 1925?",
+     "more": "El concurso municipal de edificios artísticos; queda una placa. Es un claro ejemplo del Noucentisme clasicista."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Seu_de_Fomento_de_Construcciones_y_Contratas"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "office tenants change: verify current occupants before naming companies"
+   }
+  },
+  {
+   "id": "Q127510168",
+   "walk_m": 51,
+   "layer": 3,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Institut Català de la Salut building",
+     "pt": "Edifício do Institut Català de la Salut",
+     "es": "Edificio del Institut Català de la Salut"
+    },
+    "en": {
+     "hook": "This Gran Via–Balmes office block rose after three earlier houses were destroyed in the March 1938 bombing.",
+     "more": "Lluís Bonet i Garí designed the provincial Instituto Nacional de Previsión here in 1946. It now houses the Institut Català de la Salut, in a Chicago School office style."
+    },
+    "pt": {
+     "hook": "Este bloco na Gran Via com Balmes surgiu depois que três casas anteriores foram destruídas no bombardeio de março de 1938.",
+     "more": "Lluís Bonet i Garí projetou aqui a delegação do Instituto Nacional de Previsión em 1946. Hoje abriga o Institut Català de la Salut, em estilo da Escola de Chicago."
+    },
+    "es": {
+     "hook": "Este bloque en Gran Via con Balmes surgió tras destruir tres casas anteriores el bombardeo de marzo de 1938.",
+     "more": "Lluís Bonet i Garí proyectó aquí la delegación del Instituto Nacional de Previsión en 1946. Hoy aloja el Institut Català de la Salut, en estilo de la Escuela de Chicago."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_de_l%27Institut_Catal%C3%A0_de_la_Salut"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "war damage: serious tone; state the 1938 bombing as fact without a guessing question"
+   }
+  },
+  {
+   "id": "Q51971655",
+   "walk_m": 53,
+   "layer": 2,
+   "sources_file": "bcn-032.json",
+   "current": {
+    "title": {
+     "en": "Edifici La Vanguardia",
+     "pt": "Edifício La Vanguardia",
+     "es": "Edificio La Vanguardia"
+    },
+    "en": {
+     "hook": "Pelai 28–30 was built as La Vanguardia's newsroom and press. Who designed the 1902 seat for Ramon Godó?",
+     "more": "Architect Josep Majó i Ribas. It earned a City artistic-buildings mention in 1904; the block now holds Hotel Catalonia Ramblas."
+    },
+    "pt": {
+     "hook": "Pelai 28–30 foi a redação e tipografia de La Vanguardia. Quem projetou a sede de 1902 para Ramon Godó?",
+     "more": "O arquiteto Josep Majó i Ribas. Recebeu menção no concurso de edifícios artísticos de 1904; o quarteirão agora abriga o Hotel Catalonia Ramblas."
+    },
+    "es": {
+     "hook": "Pelai 28–30 fue la redacción e imprenta de La Vanguardia. ¿Quién diseñó la sede de 1902 para Ramon Godó?",
+     "more": "El arquitecto Josep Majó i Ribas. Obtuvo mención en el concurso de edificios artísticos de 1904; la manzana aloja hoy el Hotel Catalonia Ramblas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_La_Vanguardia"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel use may change: confirm Catalonia Ramblas still here before use"
+   }
+  },
+  {
+   "id": "Q19632118",
+   "walk_m": 55,
+   "layer": 3,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "Centre Aragonès de Barcelona",
+     "pt": "Centre Aragonès de Barcelona",
+     "es": "Centro Aragonés de Barcelona"
+    },
+    "en": {
+     "hook": "The Aragonese centre's Mudéjar-inspired brick building was inaugurated on 7 September 1916. Who designed it?",
+     "more": "Zaragoza architect Miguel Ángel Navarro Pérez, in 1914. First stones came from the old walls of Zaragoza, Teruel and Huesca; the street was later renamed for Joaquín Costa."
+    },
+    "pt": {
+     "hook": "O edifício de tijolo de inspiração mudéjar do centro aragonês foi inaugurado em 7 de setembro de 1916. Quem o projetou?",
+     "more": "O arquiteto de Zaragoza Miguel Ángel Navarro Pérez, em 1914. As primeiras pedras vieram das muralhas de Zaragoza, Teruel e Huesca; a rua depois recebeu o nome de Joaquín Costa."
+    },
+    "es": {
+     "hook": "El edificio de ladrillo de inspiración mudéjar del centro aragonés se inauguró el 7 de septiembre de 1916. ¿Quién lo diseñó?",
+     "more": "El arquitecto zaragozano Miguel Ángel Navarro Pérez, en 1914. Las primeras piedras vinieron de las murallas de Zaragoza, Teruel y Huesca; la calle luego se dedicó a Joaquín Costa."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Centre_Aragon%C3%A8s_de_Barcelona"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3753734",
+   "walk_m": 61,
+   "layer": 2,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Mercat de Sant Antoni",
+     "pt": "Mercat de Sant Antoni",
+     "es": "Mercado de San Antonio"
+    },
+    "en": {
+     "hook": "Antoni Rovira i Trias modelled this whole-block market on Les Halles; it opened in 1882. Who built the iron structure?",
+     "more": "La Maquinista Terrestre i Marítima. Fresh food, clothing Encants and the Sunday book fair share the site once occupied by the Sant Antoni bastion."
+    },
+    "pt": {
+     "hook": "Antoni Rovira i Trias modelou este mercado de quarteirão inteiro nas Halles; abriu em 1882. Quem ergueu a estrutura de ferro?",
+     "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de roupa e a feira de livros de domingo dividem o sítio do antigo baluarte de Sant Antoni."
+    },
+    "es": {
+     "hook": "Antoni Rovira i Trias modeló este mercado de manzana entera sobre Les Halles; abrió en 1882. ¿Quién levantó la estructura de hierro?",
+     "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de ropa y la feria dominical de libros comparten el solar del antiguo baluarte de Sant Antoni."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Mercat_de_Sant_Antoni",
+     "https://es.wikipedia.org/wiki/Mercado_de_San_Antonio_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  }
+ ]
+}

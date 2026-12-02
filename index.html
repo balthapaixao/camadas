@@ -795,9 +795,12 @@ async function play(p,trigger,deeper){
 // Um único elemento <audio>: o primeiro play() acontece no toque em "Começar", o que libera o som no iPhone.
 const AU=new Audio(); AU.preload="auto";
 const AUDIO_MAN={};
+// D32: tudo o que é áudio vive em audio/ (manifestos + MP3). Se a pasta for para outro repositório,
+// basta trocar esta base (no mesmo balthapaixao.github.io não há CORS a configurar).
+const AUDIO_BASE="audio/";
 async function loadAudioManifest(k){
   if(k in AUDIO_MAN) return; AUDIO_MAN[k]=null;
-  try{ const r=await fetch(`audio/${k}.json`); if(r.ok) AUDIO_MAN[k]=(await r.json()).items||{} }catch(e){}
+  try{ const r=await fetch(`${AUDIO_BASE}${k}.json`); if(r.ok) AUDIO_MAN[k]=(await r.json()).items||{} }catch(e){}
 }
 loadAudioManifest("ui");
 function textHash(t){ // FNV-1a 32 bits sobre UTF-8; o mesmo de fnv1a() em scripts/tts.py
@@ -806,9 +809,9 @@ function textHash(t){ // FNV-1a 32 bits sobre UTF-8; o mesmo de fnv1a() em scrip
 }
 function audioUrl(city,idOrKey,part,text){
   const M=AUDIO_MAN[city]; if(!M) return null;
-  if(city==="ui"){ const it=M.ui?.[S.lang]?.[idOrKey]; return it?`audio/${it.f}`:null }
+  if(city==="ui"){ const it=M.ui?.[S.lang]?.[idOrKey]; return it?`${AUDIO_BASE}${it.f}`:null }
   const it=M[idOrKey]?.[S.lang]?.[part];
-  return it&&it.h===textHash(text)?`audio/${it.f}`:null;
+  return it&&it.h===textHash(text)?`${AUDIO_BASE}${it.f}`:null;
 }
 function playAudio(url,cb){
   AU.onended=()=>cb(true); AU.onerror=()=>cb(false);
