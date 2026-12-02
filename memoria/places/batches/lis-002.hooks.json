@@ -1,0 +1,276 @@
+{
+ "batch": "lis-002",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q378372": {
+   "title": {
+    "en": "Banco de Portugal",
+    "pt": "Banco de Portugal",
+    "es": "Banco de Portugal"
+   },
+   "en": {
+    "hook": "Portugal's central bank was founded by royal charter in 1846. Which two bodies were merged to create it?",
+    "more": "The Banco de Lisboa, the country's first bank, and the insurer Companhia Confiança Nacional. It issued the escudo until 1998 and now sits in the Eurosystem."
+   },
+   "pt": {
+    "hook": "O banco central de Portugal foi fundado por carta régia em 1846. Quais dois organismos se fundiram para criá-lo?",
+    "more": "O Banco de Lisboa, o primeiro banco do país, e a seguradora Companhia Confiança Nacional. Emitiu o escudo até 1998 e hoje integra o Eurosistema."
+   },
+   "es": {
+    "hook": "El banco central de Portugal se fundó por carta real en 1846. ¿Qué dos organismos se fusionaron para crearlo?",
+    "more": "El Banco de Lisboa, el primer banco del país, y la aseguradora Companhia Confiança Nacional. Emitió el escudo hasta 1998 y hoy forma parte del Eurosistema."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banco_de_Portugal",
+    "https://es.wikipedia.org/wiki/Banco_de_Portugal"
+   ],
+   "confidence": "high",
+   "validity": "living central-bank headquarters: narrate as institution history, not as a visit inside"
+  },
+  "Q23005909": {
+   "title": {
+    "en": "Porta de São Jorge",
+    "pt": "Porta de São Jorge",
+    "es": "Puerta de São Jorge"
+   },
+   "en": {
+    "hook": "This is the main gate of São Jorge Castle in the old Moorish wall. What waits on the left once you pass through?",
+    "more": "A niche with an image of the patron, Saint George. Before the 1755 earthquake the castle guard lived here."
+   },
+   "pt": {
+    "hook": "Esta é a porta principal do Castelo de São Jorge na antiga cerca moura. O que fica à esquerda depois de atravessá-la?",
+    "more": "Um nicho com uma imagem do padroeiro, São Jorge. Antes do terremoto de 1755 a guarda do castelo residia aqui."
+   },
+   "es": {
+    "hook": "Esta es la puerta principal del Castillo de São Jorge en la antigua muralla árabe. ¿Qué hay a la izquierda al atravesarla?",
+    "more": "Un nicho con una imagen del patrón, San Jorge. Antes del terremoto de 1755 la guardia del castillo vivía aquí."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_de_S%C3%A3o_Jorge"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q25445164": {
+   "title": {
+    "en": "Penafiel Palace",
+    "pt": "Palácio Penafiel",
+    "es": "Palacio Penafiel"
+   },
+   "en": {
+    "hook": "From 1606 to 1755 this palace housed Portugal's postmaster-general. What international body uses it now?",
+    "more": "The Community of Portuguese Language Countries, as its global headquarters. Remodelled after 1755 and finished in 1776, it took the Penafiel name when that office was abolished in 1797."
+   },
+   "pt": {
+    "hook": "De 1606 a 1755 este palácio foi residência do correio-mor de Portugal. Que organismo internacional o usa agora?",
+    "more": "A Comunidade dos Países de Língua Portuguesa, como sede mundial. Remodelado depois de 1755 e concluído em 1776, ganhou o nome Penafiel quando o cargo foi abolido em 1797."
+   },
+   "es": {
+    "hook": "De 1606 a 1755 este palacio alojó al correo mayor de Portugal. ¿Qué organismo internacional lo usa ahora?",
+    "more": "La Comunidad de Países de Lengua Portuguesa, como sede mundial. Remodelado tras 1755 y terminado en 1776, tomó el nombre Penafiel al abolirse el cargo en 1797."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Penafiel_Palace"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "CPLP headquarters: verify the organisation still occupies the palace before narrating as current seat"
+  },
+  "Q10344003": {
+   "title": {
+    "en": "Palácio da Rosa",
+    "pt": "Palácio da Rosa",
+    "es": "Palacio da Rosa"
+   },
+   "en": {
+    "hook": "In 1393 Lisbon's council let Afonso Anes Nogueira clear hovels by São Lourenço to raise houses here. Who owns the palace now?",
+    "more": "Lisbon City Council bought it at the end of the 20th century. Almost ruined in 1755, it was rebuilt in the 18th century and classed as a monument of public interest with its church and garden."
+   },
+   "pt": {
+    "hook": "Em 1393 a câmara deixou Afonso Anes Nogueira derrubar pardieiros junto a São Lourenço para fazer casas aqui. Quem é dono do palácio agora?",
+    "more": "A Câmara Municipal de Lisboa o comprou no final do século XX. Quase destruído em 1755, foi reedificado no século XVIII e classificado como Monumento de Interesse Público com a igreja e o jardim."
+   },
+   "es": {
+    "hook": "En 1393 el ayuntamiento dejó a Afonso Anes Nogueira derribar chabolas junto a São Lourenço para alzar casas aquí. ¿Quién posee el palacio ahora?",
+    "more": "El Ayuntamiento de Lisboa lo compró a finales del siglo XX. Casi arruinado en 1755, se reedificó en el XVIII y está catalogado como Monumento de Interés Público con su iglesia y jardín."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_da_Rosa"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1939953": {
+   "skip": "disappeared building: royal Ribeira Palace destroyed in 1755 and never rebuilt; site is Praça do Comércio"
+  },
+  "Q25430506": {
+   "title": {
+    "en": "Porta de São Pedro",
+    "pt": "Porta de São Pedro",
+    "es": "Puerta de São Pedro"
+   },
+   "en": {
+    "hook": "This Moorish gate once faced São Pedro de Alfama's main door. What can you still see of the wall here?",
+    "more": "A tower, and traces of the wall climbing the Adiça toward Porta do Sol. After 1755 the parish moved to Alcântara; the site is now buildings on Largo de São Rafael."
+   },
+   "pt": {
+    "hook": "Esta porta moura ficava defronte da porta principal de São Pedro de Alfama. O que ainda se vê da muralha aqui?",
+    "more": "Uma torre, e sinais da muralha que sobe pela Adiça até a Porta do Sol. Depois de 1755 a paróquia foi para Alcântara; o sítio são prédios no Largo de São Rafael."
+   },
+   "es": {
+    "hook": "Esta puerta árabe miraba a la puerta principal de São Pedro de Alfama. ¿Qué queda aún del muro aquí?",
+    "more": "Una torre, y señales de la muralla que sube por la Adiça hacia Porta do Sol. Tras 1755 la parroquia pasó a Alcântara; el sitio son edificios en el Largo de São Rafael."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_de_S%C3%A3o_Pedro"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q25430499": {
+   "title": {
+    "en": "Porta da Alfôfa",
+    "pt": "Porta da Alfôfa",
+    "es": "Puerta da Alfôfa"
+   },
+   "en": {
+    "hook": "This Moorish gate stood at the top of Calçada de São Crispim, by two wall niches. What fills one of them?",
+    "more": "An azulejo painting of Saint Anthony. In the houses of that niche there is also a celebrated cistern."
+   },
+   "pt": {
+    "hook": "Esta porta moura ficava no cume da Calçada de São Crispim, junto a dois nichos na parede. O que há num deles?",
+    "more": "Uma pintura em azulejo de Santo António. Nas casas desse nicho há também uma célebre cisterna."
+   },
+   "es": {
+    "hook": "Esta puerta árabe estaba en lo alto de la Calçada de São Crispim, junto a dos nichos en el muro. ¿Qué hay en uno de ellos?",
+    "more": "Una pintura en azulejo de San Antonio. En las casas de ese nicho hay también una célebre cisterna."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_da_Alf%C3%B4fa"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q6973518": {
+   "skip": "institution: National Industrial Property Institute headquarters, not a walkable place story"
+  },
+  "Q30255955": {
+   "skip": "institution: Lisbon Municipal Chamber as administrative body; building covered under City Hall"
+  },
+  "Q20059161": {
+   "title": {
+    "en": "Lisbon City Hall",
+    "pt": "Paços do Concelho de Lisboa",
+    "es": "Ayuntamiento de Lisboa"
+   },
+   "en": {
+    "hook": "The First Republic was proclaimed from this building's balcony on 5 October 1910. When did fire force a full rebuild?",
+    "more": "On 19 November 1863 the earlier Pombaline hall burned down. Domingos Parente da Silva designed the neoclassical replacement, built between 1865 and 1880 on Praça do Município."
+   },
+   "pt": {
+    "hook": "A República foi proclamada da varanda deste edifício a 5 de outubro de 1910. Quando um incêndio obrigou a reconstruí-lo por completo?",
+    "more": "Em 19 de novembro de 1863 o paço pombalino anterior ardeu. Domingos Parente da Silva projetou o edifício neoclássico, erguido entre 1865 e 1880 na Praça do Município."
+   },
+   "es": {
+    "hook": "La República se proclamó desde el balcón de este edificio el 5 de octubre de 1910. ¿Cuándo un incendio obligó a reconstruirlo por completo?",
+    "more": "El 19 de noviembre de 1863 el ayuntamiento pombalino anterior ardió. Domingos Parente da Silva diseñó el edificio neoclásico, alzado entre 1865 y 1880 en la Praça do Município."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lisbon_City_Hall",
+    "https://es.wikipedia.org/wiki/Ayuntamiento_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Lisbon_Municipal_Chamber"
+   ],
+   "confidence": "high"
+  },
+  "Q5994220": {
+   "title": {
+    "en": "Church of Santo Estêvão",
+    "pt": "Igreja de Santo Estêvão",
+    "es": "Iglesia de Santo Estêvão"
+   },
+   "en": {
+    "hook": "A 12th-century church here was rebuilt in baroque style in 1733. Who was the architect of that rebuild?",
+    "more": "Manuel da Costa Negreiros. Damaged in 1755, it reopened in 1773 and has been a National Monument since 1918."
+   },
+   "pt": {
+    "hook": "Uma igreja do século XII foi reedificada aqui em estilo barroco em 1733. Quem foi o arquiteto dessa reconstrução?",
+    "more": "Manuel da Costa Negreiros. Danificada em 1755, reabriu em 1773 e é Monumento Nacional desde 1918."
+   },
+   "es": {
+    "hook": "Una iglesia del siglo XII se reedificó aquí en estilo barroco en 1733. ¿Quién fue el arquitecto de esa reconstrucción?",
+    "more": "Manuel da Costa Negreiros. Dañada en 1755, reabrió en 1773 y es Monumento Nacional desde 1918."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_Santo_Est%C3%AAv%C3%A3o_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Igreja_de_Santo_Est%C3%AAv%C3%A3o_%28Lisbon%29",
+    "https://es.wikipedia.org/wiki/Iglesia_de_Santo_Est%C3%AAv%C3%A3o_%28Lisboa%29"
+   ],
+   "confidence": "high"
+  },
+  "Q28678581": {
+   "title": {
+    "en": "Palácio Vila Flor",
+    "pt": "Palácio Vila Flor",
+    "es": "Palacio Vila Flor"
+   },
+   "en": {
+    "hook": "Once Casas da Costa do Castelo, this 17th–18th-century manor still shows worked stone openings. Who owns it now?",
+    "more": "The last counts of Vila Flor, who bought and lived here at the end of the monarchy in the early 20th century. It is classed as a property of municipal interest."
+   },
+   "pt": {
+    "hook": "Antes Casas da Costa do Castelo, este solar dos séculos XVII–XVIII ainda mostra vãos em cantaria trabalhada. Quem o possui agora?",
+    "more": "Os últimos condes de Vila Flor, que o compraram e nele moraram no fim da monarquia, no início do século XX. É Imóvel de Interesse Municipal."
+   },
+   "es": {
+    "hook": "Antes Casas da Costa do Castelo, este solar de los siglos XVII–XVIII aún muestra vanos en cantería labrada. ¿Quién lo posee ahora?",
+    "more": "Los últimos condes de Vila Flor, que lo compraron y vivieron aquí al final de la monarquía, a inicios del siglo XX. Es Inmueble de Interés Municipal."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Vila_Flor"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "privately owned palace: do not claim public access without checking"
+  },
+  "Q3781561": {
+   "skip": "not a walkable place: ancient Roman city of Lisbon as a whole"
+  },
+  "Q4294790": {
+   "skip": "institution: Ministry of Finance headquarters, not a walkable place story"
+  },
+  "Q17118524": {
+   "title": {
+    "en": "Church of São Cristóvão",
+    "pt": "Igreja de São Cristóvão",
+    "es": "Iglesia de São Cristóvão"
+   },
+   "en": {
+    "hook": "This Mouraria church is one of the rare Lisbon buildings whose artworks largely escaped 1755. What stood here first, by tradition?",
+    "more": "An old hermitage of Santa Maria de Alcamim from the Christian reconquest. The parish church rose in the early 13th century on Costa do Castelo."
+   },
+   "pt": {
+    "hook": "Esta igreja da Mouraria é um dos raros edifícios de Lisboa cujo acervo quase escapou a 1755. O que havia aqui primeiro, segundo a tradição?",
+    "more": "Uma antiga ermida de Santa Maria de Alcamim, da reconquista cristã. A igreja paroquial ergueu-se no início do século XIII na Costa do Castelo."
+   },
+   "es": {
+    "hook": "Esta iglesia de la Mouraria es uno de los raros edificios de Lisboa cuyo acervo casi escapó a 1755. ¿Qué hubo aquí primero, según la tradición?",
+    "more": "Una antigua ermita de Santa Maria de Alcamim, de la reconquista cristiana. La iglesia parroquial se alzó a inicios del siglo XIII en la Costa do Castelo."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Crist%C3%B3v%C3%A3o_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q742117": {
+   "skip": "not a walkable place: historical province of Estremadura"
+  },
+  "Q279726": {
+   "skip": "event: 1967 European Cup final, not a place"
+  },
+  "Q8261095": {
+   "skip": "event: 1947 roller hockey world championship, not a place"
+  },
+  "Q1064036": {
+   "skip": "event: 2005 UEFA Cup final, not a place"
+  },
+  "Q517665": {
+   "skip": "event: 2001 road cycling world championships, not a place"
+  }
+ }
+}

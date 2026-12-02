@@ -1,0 +1,344 @@
+{
+ "batch": "lis-003",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q932389": {
+   "skip": "event: 1947 fencing world championship, not a place"
+  },
+  "Q25430504": {
+   "title": {
+    "en": "Porta do Chafariz de El-Rei",
+    "pt": "Porta do Chafariz de El-Rei",
+    "es": "Puerta do Chafariz de El-Rei"
+   },
+   "en": {
+    "hook": "A gate of the Moorish wall still joins the wall of the Chafariz de El-Rei. What is that passage called today?",
+    "more": "Travessa de São João da Praça, once known as Beco das Moscas. It is one of the old city gates that remain visible."
+   },
+   "pt": {
+    "hook": "Uma porta da cerca moura ainda se une à parede do Chafariz de El-Rei. Como se chama hoje essa passagem?",
+    "more": "Travessa de São João da Praça, antes Beco das Moscas. É uma das antigas portas da cidade que ainda se conservam."
+   },
+   "es": {
+    "hook": "Una puerta de la muralla árabe aún se une a la pared del Chafariz de El-Rei. ¿Cómo se llama hoy ese paso?",
+    "more": "Travessa de São João da Praça, antes Beco das Moscas. Es una de las antiguas puertas de la ciudad que aún se ven."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_do_Chafariz_de_El-Rei"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1508253": {
+   "title": {
+    "en": "Terreiro do Paço ferry terminal",
+    "pt": "Terminal Fluvial do Terreiro do Paço",
+    "es": "Terminal fluvial del Terreiro do Paço"
+   },
+   "en": {
+    "hook": "This Art Deco riverside station opened on 28 May 1932 as Sul e Sueste. Who designed the concrete building?",
+    "more": "Cottinelli Telmo. It linked Lisbon to trains at Barreiro across the Tagus and showed early modern use of free façades and large glass grids."
+   },
+   "pt": {
+    "hook": "Esta estação ribeirinha Art Déco abriu a 28 de maio de 1932 como Sul e Sueste. Quem projetou o edifício de betão?",
+    "more": "Cottinelli Telmo. Ligava Lisboa aos comboios do Barreiro no outro lado do Tejo e mostrou cedo o modernismo com fachada livre e grandes grelhas de vidro."
+   },
+   "es": {
+    "hook": "Esta estación ribereña Art Déco abrió el 28 de mayo de 1932 como Sul e Sueste. ¿Quién diseñó el edificio de hormigón?",
+    "more": "Cottinelli Telmo. Unía Lisboa a los trenes de Barreiro al otro lado del Tajo y mostró pronto el modernismo con fachada libre y grandes rejillas de vidrio."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Terminal_Fluvial_do_Terreiro_do_Pa%C3%A7o",
+    "https://en.wikipedia.org/wiki/South_and_Southeast_railway_station"
+   ],
+   "confidence": "high",
+   "validity": "working ferry terminal: verify current river services before narrating routes"
+  },
+  "Q10348128": {
+   "title": {
+    "en": "Pillory of Lisbon",
+    "pt": "Pelourinho de Lisboa",
+    "es": "Picota de Lisboa"
+   },
+   "en": {
+    "hook": "The pillory in Praça do Município replaced one ruined in 1755. Who designed this revivalist column?",
+    "more": "Eugénio dos Santos e Carvalho, in iron, marble and stone. The octagonal platform carries three spiral elements; it has been a National Monument since 1910."
+   },
+   "pt": {
+    "hook": "O pelourinho na Praça do Município substituiu o que o terremoto de 1755 danificou. Quem projetou esta coluna revivalista?",
+    "more": "Eugénio dos Santos e Carvalho, em ferro, mármore e cantaria. A plataforma octogonal sustenta três elementos em espiral; é Monumento Nacional desde 1910."
+   },
+   "es": {
+    "hook": "La picota de la Praça do Município sustituyó a la que el terremoto de 1755 dañó. ¿Quién diseñó esta columna revivalista?",
+    "more": "Eugénio dos Santos e Carvalho, en hierro, mármol y piedra. La plataforma octogonal lleva tres elementos en espiral; es Monumento Nacional desde 1910."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pelourinho_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Pillory_of_Lisbon",
+    "https://es.wikipedia.org/wiki/Picota_de_Lisboa"
+   ],
+   "confidence": "high"
+  },
+  "Q1954395": {
+   "title": {
+    "en": "Fado Museum",
+    "pt": "Museu do Fado",
+    "es": "Museo del Fado"
+   },
+   "en": {
+    "hook": "This Alfama museum of fado opened on 25 September 1998 in a former water station. When was that pumping house built?",
+    "more": "In 1868, to a design by Joaquim Pires de Sousa Gomes and Paiva Couceiro. The museum helped prepare fado's UNESCO intangible heritage bid, approved in 2011."
+   },
+   "pt": {
+    "hook": "Este museu do fado na Alfama abriu a 25 de setembro de 1998 numa antiga estação elevatória. Quando foi construído esse edifício?",
+    "more": "Em 1868, com projeto de Joaquim Pires de Sousa Gomes e Paiva Couceiro. O museu ajudou a preparar a candidatura do fado à UNESCO, aprovada em 2011."
+   },
+   "es": {
+    "hook": "Este museo del fado en Alfama abrió el 25 de septiembre de 1998 en una antigua estación elevadora. ¿Cuándo se construyó ese edificio?",
+    "more": "En 1868, con proyecto de Joaquim Pires de Sousa Gomes y Paiva Couceiro. El museo ayudó a preparar la candidatura del fado a la UNESCO, aprobada en 2011."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Museu_do_Fado",
+    "https://en.wikipedia.org/wiki/Fado_Museum",
+    "https://es.wikipedia.org/wiki/Museo_del_Fado"
+   ],
+   "confidence": "high",
+   "validity": "municipal museum: verify opening hours before narrating a visit"
+  },
+  "Q9630871": {
+   "title": {
+    "en": "Ribeira das Naus",
+    "pt": "Ribeira das Naus",
+    "es": "Ribeira das Naus"
+   },
+   "en": {
+    "hook": "Beside the old Ribeira Palace stood the royal shipyard of the Discoveries. What forced it to be rebuilt?",
+    "more": "The 1755 Lisbon earthquake. The yard faced the Tagus at the height of Portugal's overseas empire and marked a city remade for ships and trade."
+   },
+   "pt": {
+    "hook": "Junto ao antigo Paço da Ribeira ficava o estaleiro real das Descobertas. O que obrigou a reconstruí-lo?",
+    "more": "O terremoto de Lisboa de 1755. A ribeira olhava o Tejo no auge do império português e marcava uma cidade refeita para navios e comércio."
+   },
+   "es": {
+    "hook": "Junto al antiguo Paço da Ribeira estaba el astillero real de los Descubrimientos. ¿Qué obligó a reconstruirlo?",
+    "more": "El terremoto de Lisboa de 1755. La ribera miraba al Tajo en el auge del imperio portugués y marcaba una ciudad rehecha para barcos y comercio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ribeira_das_Naus"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5166335": {
+   "title": {
+    "en": "Monastery of the Mónicas",
+    "pt": "Mosteiro das Mónicas",
+    "es": "Monasterio de las Mónicas"
+   },
+   "en": {
+    "hook": "This Augustinian nunnery dedicated to Saint Monica began in 1585 on Álvaro de Abranches's land. When did the first nuns arrive?",
+    "more": "On 11 October 1586, after the first stone on 1 January that year. Maria de Abranches founded it; the chapel was consecrated the same year. It later became a prison."
+   },
+   "pt": {
+    "hook": "Este mosteiro agostinho dedicado a Santa Mónica começou em 1585 em terras de Álvaro de Abranches. Quando chegaram as primeiras freiras?",
+    "more": "A 11 de outubro de 1586, depois da primeira pedra a 1 de janeiro desse ano. Maria de Abranches o fundou; a capela foi sagrada no mesmo ano. Depois tornou-se prisão."
+   },
+   "es": {
+    "hook": "Este monasterio agustino dedicado a Santa Mónica empezó en 1585 en tierras de Álvaro de Abranches. ¿Cuándo llegaron las primeras monjas?",
+    "more": "El 11 de octubre de 1586, tras la primera piedra el 1 de enero de ese año. Maria de Abranches lo fundó; la capilla se consagró el mismo año. Luego fue prisión."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monastery_of_the_M%C3%B3nicas"
+   ],
+   "confidence": "medium (single English source; later prison use noted without detail)"
+  },
+  "Q987548": {
+   "title": {
+    "en": "Mouraria",
+    "pt": "Mouraria",
+    "es": "Mouraria"
+   },
+   "en": {
+    "hook": "After the 1147 siege, Afonso Henriques set this quarter aside for Muslims who stayed. Who is remembered as the first great fadista born on Rua do Capelão?",
+    "more": "Maria Severa Onofriana. Later Fernando Maurício, called the king of Mouraria fado, was also born facing that street, now part of fado's iconography."
+   },
+   "pt": {
+    "hook": "Depois do cerco de 1147, D. Afonso Henriques destinou este bairro aos muçulmanos que ficaram. Quem é lembrada como a primeira grande fadista nascida na Rua do Capelão?",
+    "more": "Maria Severa Onofriana. Depois Fernando Maurício, chamado rei do fado da Mouraria, também nasceu em frente a essa rua, hoje na iconografia do fado."
+   },
+   "es": {
+    "hook": "Tras el asedio de 1147, Afonso Henriques destinó este barrio a los musulmanes que se quedaron. ¿Quién se recuerda como la primera gran fadista nacida en la Rua do Capelão?",
+    "more": "Maria Severa Onofriana. Luego Fernando Maurício, llamado rey del fado de la Mouraria, también nació frente a esa calle, hoy en la iconografía del fado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mouraria"
+   ],
+   "confidence": "medium (single Catalan source; fado origin told as considered)"
+  },
+  "Q1725451": {
+   "title": {
+    "en": "Rua Áurea",
+    "pt": "Rua Áurea",
+    "es": "Rua Áurea"
+   },
+   "en": {
+    "hook": "This Baixa street from Rossio to Praça do Comércio got its name from the goldsmiths. When were they ordered to settle here?",
+    "more": "By a decree of 5 November 1760, after the 1755 earthquake. Shops not taken by goldsmiths became cloth warehouses, inns, bookshops and watchmakers; jewellers still dominate."
+   },
+   "pt": {
+    "hook": "Esta rua da Baixa, do Rossio à Praça do Comércio, deve o nome aos ourives. Quando foram mandados instalar-se aqui?",
+    "more": "Por portaria de 5 de novembro de 1760, depois do terremoto de 1755. Lojas sem ourives viraram armazéns de tecidos, hospedarias, livrarias e relojoarias; as joalharias ainda predominam."
+   },
+   "es": {
+    "hook": "Esta calle de la Baixa, del Rossio a la Praça do Comércio, debe su nombre a los orfebres. ¿Cuándo se les ordenó instalarse aquí?",
+    "more": "Por decreto del 5 de noviembre de 1760, tras el terremoto de 1755. Las tiendas sin orfebres fueron almacenes de telas, posadas, librerías y relojerías; las joyerías aún predominan."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Rua_%C3%81urea"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living commercial street: shop types change; verify before naming specific businesses"
+  },
+  "Q804032": {
+   "title": {
+    "en": "Baixa Pombalina",
+    "pt": "Baixa de Lisboa",
+    "es": "Baixa de Lisboa"
+   },
+   "en": {
+    "hook": "After 1755 the Marquis of Pombal imposed a straight street grid here. How did builders test the new earthquake-resistant houses?",
+    "more": "Troops marched around architectural models to simulate a quake. The wooden Pombaline cage inside the walls helped spread the force; the district covers about 255 hectares."
+   },
+   "pt": {
+    "hook": "Depois de 1755 o Marquês de Pombal impôs aqui uma malha de ruas retas. Como testavam as casas novas resistentes a terremotos?",
+    "more": "Tropas marchavam em volta de modelos arquitetónicos para simular um sismo. A gaiola pombalina de madeira nas paredes ajudava a distribuir a força; o bairro cobre cerca de 255 hectares."
+   },
+   "es": {
+    "hook": "Tras 1755 el marqués de Pombal impuso aquí una trama de calles rectas. ¿Cómo probaban las casas nuevas resistentes a terremotos?",
+    "more": "Tropas marchaban alrededor de modelos arquitectónicos para simular un sismo. La jaula pombalina de madera en los muros ayudaba a repartir la fuerza; el barrio cubre unos 255 hectáreas."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Baixa_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Lisbon_Baixa",
+    "https://ca.wikipedia.org/wiki/Baixa_de_Lisboa"
+   ],
+   "confidence": "high"
+  },
+  "Q1850958": {
+   "skip": "thin source: former parish with only the 2012 merger into Arroios"
+  },
+  "Q1786376": {
+   "skip": "thin source: former parish with only area, population and 2012 merger"
+  },
+  "Q20716902": {
+   "skip": "thin source: square named for Martim Moniz with metro stop and little else"
+  },
+  "Q10292263": {
+   "title": {
+    "en": "Grémio Literário",
+    "pt": "Grémio Literário",
+    "es": "Grémio Literário"
+   },
+   "en": {
+    "hook": "Maria II and Ferdinand II chartered this literary club on 18 April 1846. Who was member number one?",
+    "more": "Historian Alexandre Herculano; poet Almeida Garrett was among the main founders. It still meets in the Palacete de Loures in Chiado."
+   },
+   "pt": {
+    "hook": "D. Maria II e D. Fernando II deram carta a este clube literário a 18 de abril de 1846. Quem foi o sócio número um?",
+    "more": "O historiador Alexandre Herculano; o poeta Almeida Garrett esteve entre os principais fundadores. Ainda se reúne no Palacete de Loures, no Chiado."
+   },
+   "es": {
+    "hook": "María II y Fernando II otorgaron carta a este club literario el 18 de abril de 1846. ¿Quién fue el socio número uno?",
+    "more": "El historiador Alexandre Herculano; el poeta Almeida Garrett fue de los principales fundadores. Aún se reúne en el Palacete de Loures, en el Chiado."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gr%C3%A9mio_Liter%C3%A1rio_%28Lisbon%29"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "private club: verify public access or events before inviting a visit"
+  },
+  "Q1233796": {
+   "skip": "event/festival: Doclisboa documentary film festival, not a walkable place"
+  },
+  "Q1776168": {
+   "title": {
+    "en": "Monastery of São Vicente de Fora",
+    "pt": "Mosteiro de São Vicente de Fora",
+    "es": "Monasterio de San Vicente de Fora"
+   },
+   "en": {
+    "hook": "Outside the walls, Afonso Henriques founded a church to Saint Vincent, Lisbon's patron. When was the present Mannerist complex finished?",
+    "more": "In 1627, after work begun in 1590 to designs linked to Filippo Terzi and Juan de Herrera. It also holds the royal pantheon of the House of Braganza."
+   },
+   "pt": {
+    "hook": "Fora das muralhas, D. Afonso Henriques fundou um templo a São Vicente, padroeiro de Lisboa. Quando ficou pronto o conjunto maneirista atual?",
+    "more": "Em 1627, após obras iniciadas em 1590 com desenho ligado a Filippo Terzi e Juan de Herrera. Também guarda o panteão régio da Casa de Bragança."
+   },
+   "es": {
+    "hook": "Fuera de las murallas, Afonso Henriques fundó un templo a San Vicente, patrón de Lisboa. ¿Cuándo quedó listo el conjunto manierista actual?",
+    "more": "En 1627, tras obras iniciadas en 1590 con diseño ligado a Filippo Terzi y Juan de Herrera. También guarda el panteón regio de la Casa de Braganza."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Vicente_de_Fora",
+    "https://en.wikipedia.org/wiki/Monastery_of_S%C3%A3o_Vicente_de_Fora",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Vicente_de_Fora"
+   ],
+   "confidence": "high"
+  },
+  "Q1110488": {
+   "skip": "institution: Patriarchate of Lisbon; building stories sit with São Vicente de Fora and the cathedral"
+  },
+  "Q10299478": {
+   "skip": "institution: private university ISPA, not a street-facing place story for the walk"
+  },
+  "Q1168827": {
+   "title": {
+    "en": "Pantheon of the Patriarchs",
+    "pt": "Panteão dos Patriarcas de Lisboa",
+    "es": "Panteón de los Patriarcas de Lisboa"
+   },
+   "en": {
+    "hook": "Most Lisbon cardinal-patriarchs lie in a plain 20th-century room in São Vicente de Fora. When were the bodies moved here?",
+    "more": "In late 1955, after the space was finished in 1954 under the Estado Novo. It had been the Augustinian chapter house, once lined with azulejos and choir stalls."
+   },
+   "pt": {
+    "hook": "A maioria dos cardeais-patriarcas de Lisboa jaz numa sala sóbria do século XX em São Vicente de Fora. Quando os corpos foram trasladados para cá?",
+    "more": "No fim de 1955, depois do espaço concluído em 1954 no Estado Novo. Antes fora a sala do capítulo dos cónegos agostinhos, com azulejos e cadeiral."
+   },
+   "es": {
+    "hook": "La mayoría de los cardenales-patriarcas de Lisboa yace en una sala sobria del siglo XX en São Vicente de Fora. ¿Cuándo se trasladaron aquí los cuerpos?",
+    "more": "A finales de 1955, tras terminar el espacio en 1954 bajo el Estado Novo. Antes fue la sala capitular de los canónigos agustinos, con azulejos y sillería."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pante%C3%A3o_dos_Patriarcas_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Pantheon_of_the_Patriarchs_of_Lisbon"
+   ],
+   "confidence": "high"
+  },
+  "Q1638625": {
+   "title": {
+    "en": "Pantheon of the House of Braganza",
+    "pt": "Panteão da Dinastia de Bragança",
+    "es": "Panteón de los Braganza"
+   },
+   "en": {
+    "hook": "Ferdinand II turned the monastery's old refectory into the Braganza burial place. In the centre aisle lie Carlos I, Luís Filipe, Manuel II and Amélie.",
+    "more": "They are the Lisbon regicide victims, the last king and the last queen consort. Most other tombs are simple marble boxes along the sides, with crowns marking the monarchs."
+   },
+   "pt": {
+    "hook": "D. Fernando II transformou o antigo refeitório do mosteiro em sepultura dos Bragança. No corredor central jazem D. Carlos I, D. Luís Filipe, D. Manuel II e D. Amélia.",
+    "more": "São as vítimas do regicídio de Lisboa, o último rei e a última rainha consorte. Os outros túmulos são caixas de mármore simples nas laterais, com coroas a marcar os monarcas."
+   },
+   "es": {
+    "hook": "Fernando II convirtió el antiguo refectorio del monasterio en sepultura de los Braganza. En el pasillo central yacen Carlos I, Luís Filipe, Manuel II y Amélie.",
+    "more": "Son las víctimas del regicidio de Lisboa, el último rey y la última reina consorte. Los demás túmulos son cajas de mármol simples a los lados, con coronas que marcan a los monarcas."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pantheon_of_the_House_of_Braganza",
+    "https://es.wikipedia.org/wiki/Pante%C3%B3n_de_los_Braganza"
+   ],
+   "confidence": "high",
+   "care": "regicide and royal burials: serious tone, no guessing question"
+  }
+ }
+}
