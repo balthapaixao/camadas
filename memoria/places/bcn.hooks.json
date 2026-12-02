@@ -6695,17 +6695,18 @@
     "pt": "Carrer de Bergara",
     "es": "Calle de Bergara"
    },
+   "style": 2,
    "en": {
-    "hook": "This short street from Plaça Catalunya toward Pelai takes a Basque town's name. Which 1839 pact does it recall?",
-    "more": "The armistice that ended the First Carlist War at Bergara. The name was approved in 1900; metro and FGC Catalunya exits open along it."
+    "hook": "This short street takes its name from Bergara, a town in the Basque Country. It was there, in 1839, that the armistice ending the First Carlist War was signed.",
+    "more": "The name was approved in 1900. Today the street is lined with cafés, restaurants and hotels, and entrances to the Catalunya station open on both sides."
    },
    "pt": {
-    "hook": "Esta rua curta da Plaça Catalunya em direção a Pelai leva o nome de uma vila basca. Que pacto de 1839 ela lembra?",
-    "more": "O armistício que encerrou a Primeira Guerra Carlista em Bergara. O nome foi aprovado em 1900; saídas de metrô e FGC Catalunya abrem ao longo dela."
+    "hook": "Esta rua curta leva o nome de Bergara, uma cidade do País Basco. Foi lá, em 1839, que se assinou o armistício que encerrou a Primeira Guerra Carlista.",
+    "more": "O nome foi aprovado em 1900. Hoje a rua tem cafés, restaurantes e hotéis, e dos dois lados há entradas para a estação Catalunya."
    },
    "es": {
-    "hook": "Esta calle corta desde plaza de Catalunya hacia Pelai toma el nombre de una villa vasca. ¿Qué pacto de 1839 recuerda?",
-    "more": "El armisticio que cerró la Primera Guerra Carlista en Bergara. El nombre se aprobó en 1900; salidas de metro y FGC Catalunya abren a lo largo de ella."
+    "hook": "Esta calle corta lleva el nombre de Bergara, una villa del País Vasco. Allí se firmó en 1839 el armisticio que puso fin a la Primera Guerra Carlista.",
+    "more": "El nombre se aprobó en 1900. Hoy la calle tiene cafés, restaurantes y hoteles, y a ambos lados se abren accesos a la estación de Catalunya."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Carrer_de_Bergara%2C_Barcelona"
@@ -7144,17 +7145,18 @@
     "pt": "Avinguda de la Llum",
     "es": "Avenida de la Luz"
    },
+   "style": 2,
    "en": {
-    "hook": "Europe's first underground mall ran under Carrer de Pelai with sixty-eight shops and a cinema. When did it close?",
-    "more": "On 21 May 1990, after opening in 1940 on a 1929 site above the FGC Catalunya vaults. Part of the main corridor now sits under a Sephora in El Triangle; other stretches stay sealed."
+    "hook": "Beneath Carrer de Pelai lies the first underground shopping mall in Europe. It opened in 1940, with sixty-eight shops and even a cinema.",
+    "more": "It sat between the street and the vaults of the train station below. The area declined from the 1960s, and the mall closed in 1990. Part of its old corridor now lies under a shop in El Triangle."
    },
    "pt": {
-    "hook": "O primeiro shopping subterrâneo da Europa corria sob a Carrer de Pelai com sessenta e oito lojas e um cinema. Quando fechou?",
-    "more": "Em 21 de maio de 1990, após abrir em 1940 num sítio de 1929 sobre as abóbadas do FGC Catalunya. Parte do corredor principal fica sob uma Sephora no El Triangle; outros trechos seguem fechados."
+    "hook": "Debaixo da Carrer de Pelai fica o primeiro shopping subterrâneo da Europa. Ele abriu em 1940, com sessenta e oito lojas e até um cinema.",
+    "more": "Ficava entre a rua e as abóbadas da estação de trem lá embaixo. A região decaiu a partir dos anos 1960, e o shopping fechou em 1990. Parte do antigo corredor fica hoje sob uma loja do El Triangle."
    },
    "es": {
-    "hook": "El primer centro comercial subterráneo de Europa corría bajo el carrer de Pelai con sesenta y ocho tiendas y un cine. ¿Cuándo cerró?",
-    "more": "El 21 de mayo de 1990, tras abrir en 1940 en un solar de 1929 sobre las bóvedas del FGC Catalunya. Parte del pasillo principal queda bajo un Sephora en El Triangle; otros tramos siguen cerrados."
+    "hook": "Bajo la calle Pelai está la primera galería comercial subterránea de Europa. Abrió en 1940, con sesenta y ocho tiendas y hasta un cine.",
+    "more": "Estaba entre la calle y las bóvedas de la estación de tren de abajo. La zona se degradó desde los años sesenta, y la galería cerró en 1990. Parte del antiguo pasillo queda hoy bajo una tienda de El Triangle."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Avinguda_de_la_Llum"
@@ -7411,17 +7413,18 @@
     "pt": "Paviments Escofet",
     "es": "Paviments Escofet"
    },
+   "style": 2,
    "en": {
-    "hook": "The shopfront on Ronda de la Universitat still shows Escofet's artificial-stone panels. When did the firm leave this address?",
-    "more": "In 2009; soon after an organic-products shop moved in, keeping Josep Pascó's exterior. Escofet had made hydraulic cement tiles since 1886; this showroom décor arrived from an earlier site in 1920."
+    "hook": "This shopfront is a showcase in itself. The Escofet company made cement floor tiles, and its art director, Josep Pascó, decorated the shop with the firm's own products.",
+    "more": "The decoration was first made in 1890 for a shop on Ronda de Sant Pere, and in 1920 it was moved here. Escofet left in 2009, but the front stayed."
    },
    "pt": {
-    "hook": "A fachada na Ronda de la Universitat ainda mostra os painéis de pedra artificial da Escofet. Quando a empresa saiu deste endereço?",
-    "more": "Em 2009; pouco depois entrou uma loja de produtos ecológicos, mantendo o exterior de Josep Pascó. A Escofet fazia ladrilhos hidráulicos desde 1886; esta decoração veio de um local anterior em 1920."
+    "hook": "Esta fachada de loja é uma vitrine por si só. A Escofet fabricava ladrilhos de cimento, e o diretor artístico, Josep Pascó, decorou a loja com os próprios produtos da empresa.",
+    "more": "A decoração foi feita em 1890 para uma loja na Ronda de Sant Pere, e em 1920 foi trazida para cá. A Escofet saiu em 2009, mas a fachada ficou."
    },
    "es": {
-    "hook": "El escaparate de la Ronda de la Universitat aún muestra los paneles de piedra artificial de Escofet. ¿Cuándo dejó la empresa esta dirección?",
-    "more": "En 2009; poco después se instaló una tienda de productos ecológicos, conservando el exterior de Josep Pascó. Escofet hacía pavimentos hidráulicos desde 1886; esta decoración llegó de un local anterior en 1920."
+    "hook": "Esta fachada de tienda es un escaparate en sí misma. Escofet fabricaba baldosas hidráulicas, y su director artístico, Josep Pascó, decoró la tienda con los productos de la casa.",
+    "more": "La decoración se hizo en 1890 para una tienda de la Ronda de Sant Pere, y en 1920 se trasladó aquí. Escofet se fue en 2009, pero la fachada se quedó."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Paviments_Escofet"
@@ -8092,17 +8095,18 @@
     "pt": "Edifício Hispano Olivetti",
     "es": "Edificio Hispano Olivetti"
    },
+   "style": 2,
    "en": {
-    "hook": "On Ronda de la Universitat this curtain-wall offices block was Olivetti's Spanish shopfront. Which Italian team designed it in 1960–64?",
-    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti and Ernesto Nathan Rogers. Hispano Olivetti was founded in Barcelona in 1929; the company sold the building in 1998 as typewriters faded."
+    "hook": "This glass office building was the Barcelona showroom of Olivetti, the Italian typewriter maker. Its Spanish branch had been founded in this city in 1929.",
+    "more": "The company wanted offices and sales rooms close to its customers, banks and public offices. It hired the Italian architects of BBPR, who designed it between 1960 and 1964."
    },
    "pt": {
-    "hook": "Na Ronda de la Universitat este bloco de muro-cortina foi a vitrine espanhola da Olivetti. Que equipe italiana o projetou em 1960–64?",
-    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti e Ernesto Nathan Rogers. A Hispano Olivetti nasceu em Barcelona em 1929; a empresa vendeu o prédio em 1998 com o fim das máquinas de escrever."
+    "hook": "Este prédio de escritórios de vidro era o showroom da Olivetti, a fabricante italiana de máquinas de escrever. A filial espanhola tinha sido fundada aqui em Barcelona em 1929.",
+    "more": "A empresa queria escritórios e salas de venda perto dos clientes, bancos e repartições públicas. Contratou os arquitetos italianos do grupo BBPR, que o projetaram entre 1960 e 1964."
    },
    "es": {
-    "hook": "En la Ronda de la Universitat este bloque de muro cortina fue el escaparate español de Olivetti. ¿Qué equipo italiano lo diseñó en 1960–64?",
-    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti y Ernesto Nathan Rogers. Hispano Olivetti se fundó en Barcelona en 1929; la compañía vendió el edificio en 1998 al caer las máquinas de escribir."
+    "hook": "Este edificio de oficinas de cristal era la sala de exposición de Olivetti, el fabricante italiano de máquinas de escribir. Su filial española se había fundado en Barcelona en 1929.",
+    "more": "La empresa quería oficinas y salas de venta cerca de sus clientes, bancos y oficinas públicas. Contrató a los arquitectos italianos del grupo BBPR, que lo proyectaron entre 1960 y 1964."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_Hispano_Olivetti"
@@ -8613,17 +8617,18 @@
     "pt": "Carrer de Pelai",
     "es": "Carrer de Pelai"
    },
+   "style": 2,
    "en": {
-    "hook": "This shopping street marks the line between Ciutat Vella and the Eixample, from Universitat to Plaça de Catalunya. Whom is it named after?",
-    "more": "Pelagius of Asturias, first king of Asturias. At no. 54 stands the 1915 El Siglo stores building by Eduard Ferrés, Lluís Homs and Ignasi Mas, later a C&A."
+    "hook": "This busy shopping street marks the border between the old city and the Eixample. It is named after Pelagius, the first king of Asturias.",
+    "more": "At number 54 stands the old El Siglo department store, built in 1915. And at number 28, La Vanguardia had its newsroom from 1903 to 2004."
    },
    "pt": {
-    "hook": "Esta rua comercial marca a linha entre Ciutat Vella e o Eixample, da Universitat à Plaça de Catalunya. Em homenagem a quem leva o nome?",
-    "more": "Pelágio das Astúrias, primeiro rei das Astúrias. No nº 54 fica o prédio dos armazéns El Siglo de 1915, de Eduard Ferrés, Lluís Homs e Ignasi Mas, depois C&A."
+    "hook": "Esta rua de comércio movimentada marca a fronteira entre a cidade velha e o Eixample. O nome homenageia Pelágio, o primeiro rei das Astúrias.",
+    "more": "No número 54 fica o antigo prédio da loja de departamentos El Siglo, de 1915. E no número 28 o jornal La Vanguardia teve sua redação de 1903 a 2004."
    },
    "es": {
-    "hook": "Esta calle comercial marca la línea entre Ciutat Vella y el Eixample, de Universitat a Plaça de Catalunya. ¿En honor a quién se nombra?",
-    "more": "Pelayo de Asturias, primer rey de Asturias. En el nº 54 está el edificio de los almacenes El Siglo de 1915, de Eduard Ferrés, Lluís Homs e Ignasi Mas, luego C&A."
+    "hook": "Esta concurrida calle comercial marca la frontera entre la ciudad vieja y el Eixample. Lleva el nombre de don Pelayo, el primer rey de Asturias.",
+    "more": "En el número 54 está el antiguo edificio de los almacenes El Siglo, de 1915. Y en el número 28 tuvo su redacción La Vanguardia, de 1903 a 2004."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Calle_de_Pelayo_%28Barcelona%29",
@@ -9693,17 +9698,18 @@
     "pt": "Ronda de la Universitat",
     "es": "Ronda de la Universitat"
    },
+   "style": 2,
    "en": {
-    "hook": "This Eixample avenue links Plaça de Catalunya to Plaça Universitat along the old wall line. When was it paved?",
-    "more": "In 1872. It takes its name from the University of Barcelona's main building on Plaça Universitat; before 1989 the official name was in Spanish, Universidad."
+    "hook": "This avenue follows the line of the old medieval wall, the stretch beside today's Raval. It links Plaça de Catalunya with Plaça de la Universitat.",
+    "more": "It was paved in 1872 and named after the university, whose main building stands at the far end. Only in 1989 did its official name become Catalan."
    },
    "pt": {
-    "hook": "Esta avenida do Eixample liga a Plaça de Catalunya à Plaça Universitat sobre a linha da antiga muralha. Quando foi pavimentada?",
-    "more": "Em 1872. O nome vem do prédio principal da Universidade de Barcelona na Plaça Universitat; antes de 1989 o nome oficial era em espanhol, Universidad."
+    "hook": "Esta avenida segue o traçado da antiga muralha medieval, o trecho ao lado do Raval de hoje. Ela liga a Plaça de Catalunya à Plaça de la Universitat.",
+    "more": "Foi pavimentada em 1872 e leva o nome da universidade, cujo prédio principal fica no fim dela. Só em 1989 o nome oficial passou a ser em catalão."
    },
    "es": {
-    "hook": "Esta avenida del Eixample une la Plaça de Catalunya con la Plaça Universitat sobre la línea de la antigua muralla. ¿Cuándo se pavimentó?",
-    "more": "En 1872. Toma el nombre del edificio principal de la Universidad de Barcelona en la Plaça Universitat; antes de 1989 el nombre oficial era en español, Universidad."
+    "hook": "Esta avenida sigue el trazado de la antigua muralla medieval, el tramo junto al Raval de hoy. Une la plaza de Catalunya con la plaza de la Universitat.",
+    "more": "Se pavimentó en 1872 y lleva el nombre de la universidad, cuyo edificio principal está al final. Solo en 1989 su nombre oficial pasó a ser en catalán."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Ronda_de_la_Universitat%2C_Barcelona"
@@ -11674,17 +11680,18 @@
     "pt": "Edifício La Vanguardia",
     "es": "Edificio La Vanguardia"
    },
+   "style": 2,
    "en": {
-    "hook": "Pelai 28–30 was built as La Vanguardia's newsroom and press. Who designed the 1902 seat for Ramon Godó?",
-    "more": "Architect Josep Majó i Ribas. It earned a City artistic-buildings mention in 1904; the block now holds Hotel Catalonia Ramblas."
+    "hook": "This is where the newspaper La Vanguardia was once written and printed. In 1902 Ramon Godó commissioned its new home from the architect Josep Majó i Ribas.",
+    "more": "A year later Godó asked permission to install three electric motors and two printing presses on the Tallers street side. Today the building is a hotel."
    },
    "pt": {
-    "hook": "Pelai 28–30 foi a redação e tipografia de La Vanguardia. Quem projetou a sede de 1902 para Ramon Godó?",
-    "more": "O arquiteto Josep Majó i Ribas. Recebeu menção no concurso de edifícios artísticos de 1904; o quarteirão agora abriga o Hotel Catalonia Ramblas."
+    "hook": "Aqui o jornal La Vanguardia era escrito e impresso. Em 1902 Ramon Godó encomendou a nova sede ao arquiteto Josep Majó i Ribas.",
+    "more": "Um ano depois, Godó pediu licença para instalar três motores elétricos e duas impressoras do lado da rua Tallers. Hoje o prédio é um hotel."
    },
    "es": {
-    "hook": "Pelai 28–30 fue la redacción e imprenta de La Vanguardia. ¿Quién diseñó la sede de 1902 para Ramon Godó?",
-    "more": "El arquitecto Josep Majó i Ribas. Obtuvo mención en el concurso de edificios artísticos de 1904; la manzana aloja hoy el Hotel Catalonia Ramblas."
+    "hook": "Aquí se escribía y se imprimía el diario La Vanguardia. En 1902 Ramon Godó encargó la nueva sede al arquitecto Josep Majó i Ribas.",
+    "more": "Un año después, Godó pidió permiso para instalar tres motores eléctricos y dos imprentas en el lado de la calle Tallers. Hoy el edificio es un hotel."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_La_Vanguardia"
@@ -12179,17 +12186,18 @@
     "pt": "Cinema Coliseum",
     "es": "Coliseum"
    },
+   "style": 2,
    "en": {
-    "hook": "Gran Via 595–599 is a Beaux-Arts hall inspired by the Paris Opera. When did it open, and when did sound film arrive?",
-    "more": "Opened 10 October 1923 by Francesc de Paula Nebot for Metropolitan. On 19 September 1929 it showed the peninsula's first sound film, Innocents of Paris."
+    "hook": "This grand hall opened in 1923 as a cinema, inspired by the Paris Opera. Its promoters wanted the most elegant film theatre in the city.",
+    "more": "In 1929 it showed the first sound film ever seen in Spain, Innocents of Paris. It survived the air raids of 1937, and today it holds about 1,700 people."
    },
    "pt": {
-    "hook": "Gran Via 595–599 é uma sala Beaux-Arts inspirada na Ópera de Paris. Quando abriu, e quando chegou o filme sonoro?",
-    "more": "Abriu em 10 de outubro de 1923, de Francesc de Paula Nebot para a Metropolitan. Em 19 de setembro de 1929 exibiu o primeiro filme sonoro da península, Innocents of Paris."
+    "hook": "Esta sala grandiosa abriu em 1923 como cinema, inspirada na Ópera de Paris. Os promotores queriam o cinema mais elegante da cidade.",
+    "more": "Em 1929 exibiu o primeiro filme sonoro visto na Espanha, Innocents of Paris. Sobreviveu aos bombardeios de 1937, e hoje cabem nela cerca de 1.700 pessoas."
    },
    "es": {
-    "hook": "Gran Via 595–599 es una sala Beaux-Arts inspirada en la Ópera de París. ¿Cuándo abrió, y cuándo llegó el cine sonoro?",
-    "more": "Abrió el 10 de octubre de 1923, de Francesc de Paula Nebot para Metropolitan. El 19 de septiembre de 1929 proyectó el primer filme sonoro de la península, Innocents of Paris."
+    "hook": "Esta gran sala abrió en 1923 como cine, inspirada en la Ópera de París. Sus promotores querían el cine más elegante de la ciudad.",
+    "more": "En 1929 proyectó la primera película sonora vista en España, Innocents of Paris. Sobrevivió a los bombardeos de 1937, y hoy caben en ella unas 1.700 personas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cinema_Coliseum",
@@ -13991,17 +13999,18 @@
     "pt": "Edifício do Institut Català de la Salut",
     "es": "Edificio del Institut Català de la Salut"
    },
+   "style": 2,
    "en": {
-    "hook": "This Gran Via–Balmes office block rose after three earlier houses were destroyed in the March 1938 bombing.",
-    "more": "Lluís Bonet i Garí designed the provincial Instituto Nacional de Previsión here in 1946. It now houses the Institut Català de la Salut, in a Chicago School office style."
+    "hook": "Three houses once stood on this corner of Gran Via and Balmes. They were destroyed in the bombing of March 1938, during the Civil War.",
+    "more": "In 1946 the architect Lluís Bonet i Garí designed this office building for the national social insurance institute. Today it is the seat of the Catalan Health Institute."
    },
    "pt": {
-    "hook": "Este bloco na Gran Via com Balmes surgiu depois que três casas anteriores foram destruídas no bombardeio de março de 1938.",
-    "more": "Lluís Bonet i Garí projetou aqui a delegação do Instituto Nacional de Previsión em 1946. Hoje abriga o Institut Català de la Salut, em estilo da Escola de Chicago."
+    "hook": "Nesta esquina da Gran Via com Balmes havia três casas. Elas foram destruídas no bombardeio de março de 1938, durante a Guerra Civil.",
+    "more": "Em 1946 o arquiteto Lluís Bonet i Garí projetou este prédio de escritórios para o instituto nacional de previdência. Hoje ele é a sede do Instituto Catalão de Saúde."
    },
    "es": {
-    "hook": "Este bloque en Gran Via con Balmes surgió tras destruir tres casas anteriores el bombardeo de marzo de 1938.",
-    "more": "Lluís Bonet i Garí proyectó aquí la delegación del Instituto Nacional de Previsión en 1946. Hoy aloja el Institut Català de la Salut, en estilo de la Escuela de Chicago."
+    "hook": "En esta esquina de la Gran Vía con Balmes había tres casas. Fueron destruidas en el bombardeo de marzo de 1938, durante la Guerra Civil.",
+    "more": "En 1946 el arquitecto Lluís Bonet i Garí proyectó este edificio de oficinas para el Instituto Nacional de Previsión. Hoy es la sede del Institut Català de la Salut."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_de_l%27Institut_Catal%C3%A0_de_la_Salut"
@@ -15692,17 +15701,18 @@
     "pt": "Casa Ibarz Bernat",
     "es": "Casa Ibarz Bernat"
    },
+   "style": 2,
    "en": {
-    "hook": "Diputació 248, built 1901–1904 by Salvador Soteras, is often misattributed to Joaquim Bassegoda next door. Which figures flank the central portal?",
-    "more": "Hermes for commerce and Ceres for agriculture, carved as giant corbels under the main balcony. Side tribunes frame a central bay of windows and balconies."
+    "hook": "Look at the main door: two giant carved figures hold up the balcony above it, Hermes for trade and Ceres for farming.",
+    "more": "The house was built between 1901 and 1904 by Salvador Soteras. It has often been wrongly credited to Joaquim Bassegoda, who designed the house next door."
    },
    "pt": {
-    "hook": "O Diputació 248, de 1901–1904 por Salvador Soteras, costuma ser atribuído por engano a Joaquim Bassegoda da casa vizinha. Que figuras flanqueiam o portal central?",
-    "more": "Hermes pelo comércio e Ceres pela agricultura, esculpidos como grandes mísulas sob a sacada principal. Tribunas laterais emolduram um corpo central de janelas e sacadas."
+    "hook": "Repare na porta principal: duas enormes figuras esculpidas seguram a varanda de cima, Hermes, pelo comércio, e Ceres, pela agricultura.",
+    "more": "A casa foi construída entre 1901 e 1904 por Salvador Soteras. Muitas vezes foi atribuída por engano a Joaquim Bassegoda, autor da casa vizinha."
    },
    "es": {
-    "hook": "Diputació 248, de 1901–1904 por Salvador Soteras, se atribuye a menudo por error a Joaquim Bassegoda de la casa vecina. ¿Qué figuras flanquean el portal central?",
-    "more": "Hermes por el comercio y Ceres por la agricultura, tallados como grandes ménsulas bajo el balcón principal. Tribunas laterales enmarcan un cuerpo central de ventanas y balcones."
+    "hook": "Fíjate en la puerta principal: dos enormes figuras talladas sostienen el balcón de encima, Hermes por el comercio y Ceres por la agricultura.",
+    "more": "La casa se construyó entre 1901 y 1904, obra de Salvador Soteras. Muchas veces se ha atribuido por error a Joaquim Bassegoda, autor de la casa de al lado."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Ibarz_Bernat"
@@ -15768,17 +15778,18 @@
     "pt": "Igreja de Sant Pere Nolasc",
     "es": "Iglesia de San Pedro Nolasco"
    },
+   "style": 2,
    "en": {
-    "hook": "On Plaça de Castella this church is all that remains of the Paüls' Casa de la Missió, once called Sant Sever. Who paid for the church fabric around 1729?",
-    "more": "Brother Philippe-Emmanuel de Bette. The congregation had been founded in Barcelona in 1703; painter Flaugier redecorated the interior around 1800."
+    "hook": "This church is the only part left of an old convent of the Vincentian fathers, the Casa de la Missió. The bishop gave permission for its first stone in 1705.",
+    "more": "A lay brother who joined in 1729, Philippe-Emmanuel de Bette, paid for the church. Around 1800 the Provençal painter Joseph-Bernard Flaugier decorated the inside."
    },
    "pt": {
-    "hook": "Na Plaça de Castella esta igreja é o que resta da Casa de la Missió dos Paüls, outrora Sant Sever. Quem custeou a fábrica da igreja por volta de 1729?",
-    "more": "O irmão Philippe-Emmanuel de Bette. A congregação fora fundada em Barcelona em 1703; o pintor Flaugier redecorou o interior por volta de 1800."
+    "hook": "Esta igreja é a única parte que restou de um antigo convento dos padres vicentinos, a Casa de la Missió. O bispo autorizou a primeira pedra em 1705.",
+    "more": "Um irmão leigo que entrou em 1729, Philippe-Emmanuel de Bette, pagou a construção da igreja. Por volta de 1800, o pintor provençal Joseph-Bernard Flaugier decorou o interior."
    },
    "es": {
-    "hook": "En la Plaça de Castella esta iglesia es lo que queda de la Casa de la Missió de los Paüls, antes Sant Sever. ¿Quién sufragó la fábrica de la iglesia hacia 1729?",
-    "more": "El hermano Philippe-Emmanuel de Bette. La congregación se había fundado en Barcelona en 1703; el pintor Flaugier redecoró el interior hacia 1800."
+    "hook": "Esta iglesia es lo único que queda de un antiguo convento de los padres paúles, la Casa de la Missió. El obispo autorizó su primera piedra en 1705.",
+    "more": "Un hermano lego que entró en 1729, Philippe-Emmanuel de Bette, pagó la construcción de la iglesia. Hacia 1800, el pintor provenzal Joseph-Bernard Flaugier decoró el interior."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Pere_Nolasc_%28Barcelona%29"
@@ -16396,17 +16407,18 @@
     "pt": "Casa Berenguer",
     "es": "Casa Berenguer"
    },
+   "style": 2,
    "en": {
-    "hook": "On Diputació 246, textile firm Sobrinos de Berenguer had Bonaventura Bassegoda design this rental block in 1907–08. What prize did it win in 1910?",
-    "more": "Third mention in the City's artistic buildings contest. Mid-century the neo-Gothic side turrets came down; a 1990 rehab kept ceilings and wood floors."
+    "hook": "A textile firm owned by three brothers had this block of flats and offices built in 1907. Look up at the top of the bay window: a woman weaving at a loom, with two children.",
+    "more": "The architects were the brothers Bonaventura and Joaquim Bassegoda, given complete freedom by the client. In 1910 the house won a mention in the city's prize for artistic buildings."
    },
    "pt": {
-    "hook": "Na Diputació 246, a têxtil Sobrinos de Berenguer encarregou Bonaventura Bassegoda deste bloco de aluguel em 1907–08. Que prêmio ganhou em 1910?",
-    "more": "Terceira menção no concurso de edifícios artísticos da Câmara. No meio do século XX caíram as torretas neogóticas; a reforma de 1990 manteve tetos e pisos de madeira."
+    "hook": "Uma empresa têxtil de três irmãos mandou construir este prédio de apartamentos e escritórios em 1907. Olhe o alto da galeria: uma mulher tecendo num tear, com duas crianças.",
+    "more": "Os arquitetos foram os irmãos Bonaventura e Joaquim Bassegoda, que tiveram total liberdade. Em 1910 a casa recebeu uma menção no prêmio da prefeitura para prédios artísticos."
    },
    "es": {
-    "hook": "En Diputació 246, la textil Sobrinos de Berenguer encargó a Bonaventura Bassegoda este bloque de alquiler en 1907–08. ¿Qué premio ganó en 1910?",
-    "more": "Tercera mención en el concurso de edificios artísticos del Ayuntamiento. A mediados del siglo XX cayeron las torretas neogóticas; la reforma de 1990 conservó techos y suelos de madera."
+    "hook": "Una empresa textil de tres hermanos hizo construir este edificio de pisos y oficinas en 1907. Mira lo alto de la tribuna: una mujer tejiendo en un telar, con dos niños.",
+    "more": "Los arquitectos fueron los hermanos Bonaventura y Joaquim Bassegoda, con total libertad del cliente. En 1910 la casa recibió una mención en el concurso municipal de edificios artísticos."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Berenguer",
@@ -17311,17 +17323,18 @@
     "pt": "Dispensário Antituberculoso",
     "es": "Dispensario Antituberculoso"
    },
+   "style": 2,
    "en": {
-    "hook": "In 1934 the republican Generalitat asked GATCPAC architects for a Raval TB clinic. Who led the design trio?",
-    "more": "Josep Lluís Sert, Josep Torres i Clavé and Joan Baptista Subirana. Finished in the Civil War, it is now CAP Raval Nord."
+    "hook": "This clinic is counted among the great works of modern, functional architecture in Spain. It was commissioned in 1934 by the Catalan government of the Republic, to fight tuberculosis.",
+    "more": "The architects were Josep Lluís Sert, Josep Torres i Clavé and Joan Baptista Subirana. It was finished during the Civil War, and today it is still a health centre, the CAP Raval Nord."
    },
    "pt": {
-    "hook": "Em 1934 a Generalitat republicana pediu aos arquitetos do GATCPAC um dispensário de TB no Raval. Quem liderou o trio de projeto?",
-    "more": "Josep Lluís Sert, Josep Torres i Clavé e Joan Baptista Subirana. Concluído na Guerra Civil, hoje é o CAP Raval Nord."
+    "hook": "Esta clínica está entre as grandes obras da arquitetura moderna e funcional da Espanha. Foi encomendada em 1934 pelo governo catalão da República, para combater a tuberculose.",
+    "more": "Os arquitetos foram Josep Lluís Sert, Josep Torres i Clavé e Joan Baptista Subirana. Ficou pronta durante a Guerra Civil, e até hoje é um posto de saúde, o CAP Raval Nord."
    },
    "es": {
-    "hook": "En 1934 la Generalitat republicana encargó a arquitectos del GATCPAC un dispensario de TB en el Raval. ¿Quiénes formaron el trío?",
-    "more": "Josep Lluís Sert, Josep Torres i Clavé y Joan Baptista Subirana. Acabado en la Guerra Civil, hoy es el CAP Raval Nord."
+    "hook": "Este dispensario está entre las grandes obras de la arquitectura moderna y funcional de España. Lo encargó en 1934 la Generalitat republicana, para luchar contra la tuberculosis.",
+    "more": "Los arquitectos fueron Josep Lluís Sert, Josep Torres i Clavé y Joan Baptista Subirana. Se terminó durante la Guerra Civil, y hoy sigue siendo un centro de salud, el CAP Raval Nord."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Dispensari_Antitubercul%C3%B3s",
@@ -17414,17 +17427,18 @@
     "pt": "Edifício histórico da Universidade de Barcelona",
     "es": "Edificio histórico de la Universidad de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "Facing Plaça de la Universitat, this neo-Romanesque campus was begun in 1863. Who was the architect?",
-    "more": "Elies Rogent, by royal commission after the university returned from Cervera. Teaching started here in 1871; works finished in 1889."
+    "hook": "After 128 years of exile in Cervera, the university came back to Barcelona in 1842. It needed a home, and this building, begun in 1863, became it.",
+    "more": "The architect Elies Rogent gave it the look of a medieval building. Classes began in 1871, the works ended in 1889, and people still call it La Central."
    },
    "pt": {
-    "hook": "De frente à Plaça de la Universitat, este campus neorromânico começou em 1863. Quem foi o arquiteto?",
-    "more": "Elies Rogent, por encargo real após a universidade voltar de Cervera. As aulas começaram aqui em 1871; as obras terminaram em 1889."
+    "hook": "Depois de 128 anos de exílio em Cervera, a universidade voltou a Barcelona em 1842. Precisava de uma casa, e este prédio, começado em 1863, virou essa casa.",
+    "more": "O arquiteto Elies Rogent deu a ele um ar de construção medieval. As aulas começaram em 1871, a obra terminou em 1889, e até hoje todo mundo o chama de La Central."
    },
    "es": {
-    "hook": "Frente a la Plaça de la Universitat, este campus neorrománico se inició en 1863. ¿Quién fue el arquitecto?",
-    "more": "Elies Rogent, por encargo real tras el retorno de la universidad desde Cervera. Las clases empezaron aquí en 1871; las obras acabaron en 1889."
+    "hook": "Tras 128 años de exilio en Cervera, la universidad volvió a Barcelona en 1842. Necesitaba una casa, y este edificio, empezado en 1863, fue esa casa.",
+    "more": "El arquitecto Elies Rogent le dio aire de edificio medieval. Las clases empezaron en 1871, las obras acabaron en 1889, y todavía se le llama La Central."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_hist%C3%B2ric_de_la_Universitat_de_Barcelona",
@@ -18314,17 +18328,18 @@
     "pt": "Sede da Fomento de Construcciones y Contratas",
     "es": "Sede de Fomento de Construcciones y Contratas"
    },
+   "style": 2,
    "en": {
-    "hook": "Jaume Torres i Grau designed this Balmes office block in 1924 for Foment d'Obres i Construccions. What prize did it win in 1925?",
-    "more": "The City's artistic buildings contest; a commemorative plaque remains. It is a clear example of classicist Noucentisme."
+    "hook": "This stone office block was designed in 1924 as the head office of a building firm, Foment d'Obres i Construccions. A year later it won the city's prize for artistic buildings.",
+    "more": "The plaque from that prize can still be seen. The stone comes from Montjuïc, and the front is sober and classical, with flat columns dividing it into three parts."
    },
    "pt": {
-    "hook": "Jaume Torres i Grau projetou este bloco de escritórios na Balmes em 1924 para a Foment d'Obres i Construccions. Que prêmio ganhou em 1925?",
-    "more": "O concurso municipal de edifícios artísticos; ainda há uma placa. É um exemplo claro do Noucentisme classicista."
+    "hook": "Este prédio de escritórios em pedra foi projetado em 1924 como sede de uma construtora. Um ano depois, ganhou o prêmio da prefeitura para prédios artísticos.",
+    "more": "A placa desse prêmio ainda está lá. A pedra veio de Montjuïc, e a fachada é sóbria e clássica, com colunas achatadas na parede que a dividem em três partes."
    },
    "es": {
-    "hook": "Jaume Torres i Grau diseñó este bloque de oficinas en Balmes en 1924 para Foment d'Obres i Construccions. ¿Qué premio ganó en 1925?",
-    "more": "El concurso municipal de edificios artísticos; queda una placa. Es un claro ejemplo del Noucentisme clasicista."
+    "hook": "Este edificio de oficinas de piedra se proyectó en 1924 como sede de una constructora, Foment d'Obres i Construccions. Un año después ganó el premio municipal de edificios artísticos.",
+    "more": "La placa de aquel premio todavía se ve. La piedra es de Montjuïc, y la fachada es sobria y clásica, con pilastras que la dividen en tres partes."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Seu_de_Fomento_de_Construcciones_y_Contratas"
@@ -18866,17 +18881,18 @@
     "pt": "Centre Aragonès de Barcelona",
     "es": "Centro Aragonés de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "The Aragonese centre's Mudéjar-inspired brick building was inaugurated on 7 September 1916. Who designed it?",
-    "more": "Zaragoza architect Miguel Ángel Navarro Pérez, in 1914. First stones came from the old walls of Zaragoza, Teruel and Huesca; the street was later renamed for Joaquín Costa."
+    "hook": "When works began here in 1914, the first stones came from Aragon. One was from the Roman wall of Zaragoza, the others from the old walls of Teruel and Huesca.",
+    "more": "The centre opened in 1916 with a big celebration and a lunch for 500 guests. Later it asked the city to rename the street after the Aragonese jurist Joaquín Costa, which happened in 1923."
    },
    "pt": {
-    "hook": "O edifício de tijolo de inspiração mudéjar do centro aragonês foi inaugurado em 7 de setembro de 1916. Quem o projetou?",
-    "more": "O arquiteto de Zaragoza Miguel Ángel Navarro Pérez, em 1914. As primeiras pedras vieram das muralhas de Zaragoza, Teruel e Huesca; a rua depois recebeu o nome de Joaquín Costa."
+    "hook": "Quando a obra começou aqui, em 1914, as primeiras pedras vieram de Aragão. Uma era da muralha romana de Saragoça, as outras das velhas muralhas de Teruel e Huesca.",
+    "more": "O centro abriu em 1916 com uma grande festa e um almoço para 500 convidados. Depois pediu que a rua ganhasse o nome do jurista aragonês Joaquín Costa, o que aconteceu em 1923."
    },
    "es": {
-    "hook": "El edificio de ladrillo de inspiración mudéjar del centro aragonés se inauguró el 7 de septiembre de 1916. ¿Quién lo diseñó?",
-    "more": "El arquitecto zaragozano Miguel Ángel Navarro Pérez, en 1914. Las primeras piedras vinieron de las murallas de Zaragoza, Teruel y Huesca; la calle luego se dedicó a Joaquín Costa."
+    "hook": "Cuando empezaron las obras aquí, en 1914, las primeras piedras vinieron de Aragón. Una era de la muralla romana de Zaragoza, las otras de las viejas murallas de Teruel y Huesca.",
+    "more": "El centro se inauguró en 1916 con una gran fiesta y una comida para 500 invitados. Después pidió que la calle llevara el nombre del jurista aragonés Joaquín Costa, y así fue en 1923."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Centre_Aragon%C3%A8s_de_Barcelona"
@@ -19013,17 +19029,18 @@
     "pt": "Museu do Modernismo Catalão",
     "es": "Museo del Modernismo Catalán"
    },
+   "style": 2,
    "en": {
-    "hook": "Opened in 2010 on two floors of an Enric Sagnier building at Balmes 48, this private museum shows Catalan modernisme. How many works?",
-    "more": "About 350 pieces by 42 artists, mostly from the Pinós-Guirao collection via Gothsland. Furniture rooms include Gaudí, Homar and Busquets."
+    "hook": "This was the first museum of Catalan modernisme, the local art nouveau, to open to the public, in 2010. Most of its pieces come from one couple's private collection.",
+    "more": "The couple are Fernando Pinós and María Guirao, antique dealers. There are 350 works by 42 artists, many never shown before, and upstairs, furniture by Gaudí, Gaspar Homar and Joan Busquets."
    },
    "pt": {
-    "hook": "Aberto em 2010 em dois andares de um prédio de Enric Sagnier na Balmes 48, este museu privado mostra o modernismo catalão. Quantas obras?",
-    "more": "Cerca de 350 peças de 42 artistas, em grande parte da coleção Pinós-Guirao via Gothsland. As salas de mobiliário incluem Gaudí, Homar e Busquets."
+    "hook": "Este foi o primeiro museu do modernismo catalão, o art nouveau daqui, aberto ao público, em 2010. A maior parte das peças vem da coleção particular de um casal.",
+    "more": "O casal são Fernando Pinós e María Guirao, antiquários. São 350 obras de 42 artistas, muitas nunca expostas antes, e no andar de cima, móveis de Gaudí, Gaspar Homar e Joan Busquets."
    },
    "es": {
-    "hook": "Inaugurado en 2010 en dos plantas de un edificio de Enric Sagnier en Balmes 48, este museo privado muestra el modernismo catalán. ¿Cuántas obras?",
-    "more": "Unas 350 piezas de 42 artistas, en su mayoría de la colección Pinós-Guirao vía Gothsland. Las salas de mobiliario incluyen a Gaudí, Homar y Busquets."
+    "hook": "Fue el primer museo del modernismo catalán abierto al público, en 2010. La mayoría de sus piezas viene de la colección privada de un matrimonio.",
+    "more": "Son Fernando Pinós y María Guirao, anticuarios. Hay 350 obras de 42 artistas, muchas nunca expuestas, y en la planta de arriba, muebles de Gaudí, Gaspar Homar y Joan Busquets."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Museo_del_Modernismo_Catal%C3%A1n",
@@ -19065,17 +19082,18 @@
     "pt": "Galeria Mayoral",
     "es": "Galería Mayoral"
    },
+   "style": 2,
    "en": {
-    "hook": "Manel Mayoral's gallery opened in Barcelona in 1989 with shows of Miró, Dalí and Picasso. What else does it show?",
-    "more": "Twentieth-century and contemporary artists such as Chillida, Tàpies and Barceló, plus theme group shows; it also works European and overseas fairs."
+    "hook": "Manel Mayoral opened this gallery in 1989, and it has shown Miró, Dalí and Picasso. It focuses on the great names of the twentieth century and on artists working today.",
+    "more": "Alongside solo shows it puts together group exhibitions around a theme. It also takes its art to fairs abroad, from Basel Hong Kong to the Armory Show in New York."
    },
    "pt": {
-    "hook": "A galeria de Manel Mayoral abriu em Barcelona em 1989 com mostras de Miró, Dalí e Picasso. O que mais exibe?",
-    "more": "Artistas do século XX e contemporâneos como Chillida, Tàpies e Barceló, além de coletivas temáticas; também participa de feiras na Europa e no exterior."
+    "hook": "Manel Mayoral abriu esta galeria em 1989, e ela já expôs Miró, Dalí e Picasso. O foco são os grandes nomes do século vinte e artistas de hoje.",
+    "more": "Além das individuais, ela monta exposições coletivas em torno de um tema. Também leva arte a feiras no exterior, de Basel Hong Kong ao Armory Show de Nova York."
    },
    "es": {
-    "hook": "La galería de Manel Mayoral abrió en Barcelona en 1989 con exposiciones de Miró, Dalí y Picasso. ¿Qué más muestra?",
-    "more": "Artistas del siglo XX y contemporáneos como Chillida, Tàpies y Barceló, además de colectivas temáticas; también acude a ferias europeas e internacionales."
+    "hook": "Manel Mayoral abrió esta galería en 1989, y ha expuesto a Miró, Dalí y Picasso. Se centra en los grandes nombres del siglo veinte y en artistas de hoy.",
+    "more": "Además de las individuales, organiza exposiciones colectivas en torno a un tema. También lleva arte a ferias en el extranjero, de Basel Hong Kong al Armory Show de Nueva York."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Galer%C3%ADa_Mayoral",
@@ -19090,17 +19108,18 @@
     "pt": "Teatro Goya",
     "es": "Teatro Goya"
    },
+   "style": 2,
    "en": {
-    "hook": "Inside the Centre Aragonès, this theatre opened on 15 September 1916. Which Lorca play had its absolute premiere here?",
-    "more": "Mariana Pineda in 1927, with Margarita Xirgu. Valle-Inclán's La cabeza de Bautista premiered here in 1925; early years also mixed cinema."
+    "hook": "This theatre opened in 1916, inside the Aragonese centre. In 1927 it saw the very first performance of a play by Federico García Lorca.",
+    "more": "It was Mariana Pineda, with Margarita Xirgu, one of the leading actresses of the time, whose company often played here. Carlos Gardel also performed on this stage."
    },
    "pt": {
-    "hook": "Dentro do Centre Aragonès, este teatro abriu em 15 de setembro de 1916. Qual peça de Lorca teve a estreia absoluta aqui?",
-    "more": "Mariana Pineda em 1927, com Margarita Xirgu. La cabeza de Bautista de Valle-Inclán estreou aqui em 1925; nos primeiros anos também houve cinema."
+    "hook": "Este teatro abriu em 1916, dentro do centro aragonês. Em 1927 ele viu a primeiríssima apresentação de uma peça de Federico García Lorca.",
+    "more": "Era Mariana Pineda, com Margarita Xirgu, uma das grandes atrizes da época, cuja companhia se apresentava muito aqui. Carlos Gardel também passou por este palco."
    },
    "es": {
-    "hook": "Dentro del Centro Aragonés, este teatro abrió el 15 de septiembre de 1916. ¿Qué obra de Lorca tuvo aquí su estreno absoluto?",
-    "more": "Mariana Pineda en 1927, con Margarita Xirgu. La cabeza de Bautista de Valle-Inclán se estrenó aquí en 1925; los primeros años también mezclaron cine."
+    "hook": "Este teatro abrió en 1916, dentro del centro aragonés. En 1927 acogió el estreno absoluto de una obra de Federico García Lorca.",
+    "more": "Fue Mariana Pineda, con Margarita Xirgu, una de las grandes actrices de la época, cuya compañía actuaba aquí a menudo. Carlos Gardel también pasó por este escenario."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Teatro_Goya"
@@ -19482,17 +19501,18 @@
     "pt": "Museu Geológico do Seminário de Barcelona",
     "es": "Museo Geológico del Seminario de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "Inside the Conciliar Seminary, this museum founded in 1874 specialises in fossil invertebrates. Who was its first director?",
-    "more": "Jaime Almera i Comas. A Natural History Cabinet of 1817 preceded it; from 1885 the museum worked on geological maps of Barcelona province."
+    "hook": "Inside the seminary there is a museum founded in 1874. Despite its name, it is less about rocks than about fossils, especially of animals without a backbone.",
+    "more": "In 1885 its first director, Jaume Almera, began a geological map of the province of Barcelona that is still in use. The Civil War caused the collection heavy losses."
    },
    "pt": {
-    "hook": "No Seminário Conciliar, este museu fundado em 1874 é especializado em invertebrados fósseis. Quem foi o primeiro diretor?",
-    "more": "Jaime Almera i Comas. Um Gabinete de História Natural de 1817 o antecedeu; desde 1885 o museu trabalhou nos mapas geológicos da província de Barcelona."
+    "hook": "Dentro do seminário há um museu fundado em 1874. Apesar do nome, ele é menos sobre rochas e mais sobre fósseis, principalmente de animais sem coluna vertebral.",
+    "more": "Em 1885 o primeiro diretor, Jaume Almera, começou um mapa geológico da província de Barcelona que ainda é usado. A Guerra Civil causou grandes perdas ao acervo."
    },
    "es": {
-    "hook": "En el Seminario Conciliar, este museo fundado en 1874 se especializa en invertebrados fósiles. ¿Quién fue su primer director?",
-    "more": "Jaime Almera i Comas. Un Gabinete de Historia Natural de 1817 lo precedió; desde 1885 el museo elaboró mapas geológicos de la provincia de Barcelona."
+    "hook": "Dentro del seminario hay un museo fundado en 1874. A pesar del nombre, va menos de rocas que de fósiles, sobre todo de animales sin columna vertebral.",
+    "more": "En 1885 su primer director, Jaume Almera, empezó un mapa geológico de la provincia de Barcelona que todavía se usa. La Guerra Civil le causó grandes pérdidas a la colección."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_del_Seminario_de_Barcelona",
@@ -19533,17 +19553,18 @@
     "pt": "Cases Bertrand",
     "es": "Casas Bertrand"
    },
+   "style": 2,
    "en": {
-    "hook": "Enric Sagnier designed these Balmes blocks in 1902–1903 for textile brothers Joan and Josep Bertrand. What museum sits at Balmes 48?",
-    "more": "The Museu del Modernisme Català, in the ground floor. The façades join two bodies under rounded pediments with a richly framed central door."
+    "hook": "These buildings held the office and warehouse of a textile business run by two brothers, Joan and Josep Bertrand. Enric Sagnier designed them in 1902 and 1903.",
+    "more": "Look at the reddish plaster on the sides and the big reliefs under the balconies. Today the ground floor of number 48 is a museum of Catalan modernisme, the local art nouveau."
    },
    "pt": {
-    "hook": "Enric Sagnier projetou estes blocos da Balmes em 1902–1903 para os irmãos têxteis Joan e Josep Bertrand. Que museu fica no Balmes 48?",
-    "more": "O Museu del Modernisme Català, no rés do chão. As fachadas juntam dois corpos sob frontões arredondados com porta central ricamente emoldurada."
+    "hook": "Estes prédios abrigavam o escritório e o armazém de uma empresa têxtil de dois irmãos, Joan e Josep Bertrand. Enric Sagnier os projetou em 1902 e 1903.",
+    "more": "Repare no reboco avermelhado das laterais e nos grandes relevos sob as varandas. Hoje o térreo do número 48 é um museu do modernismo catalão, o art nouveau daqui."
    },
    "es": {
-    "hook": "Enric Sagnier diseñó estos bloques de Balmes en 1902–1903 para los hermanos textiles Joan y Josep Bertrand. ¿Qué museo hay en Balmes 48?",
-    "more": "El Museu del Modernisme Català, en la planta baja. Las fachadas unen dos cuerpos bajo frontones redondeados con una puerta central muy ornamentada."
+    "hook": "Estos edificios eran la oficina y el almacén de una empresa textil de dos hermanos, Joan y Josep Bertrand. Enric Sagnier los proyectó en 1902 y 1903.",
+    "more": "Fíjate en el estuco rojizo de los lados y en los grandes relieves bajo los balcones. Hoy la planta baja del número 48 es un museo del modernismo catalán."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cases_Bertrand_%28Barcelona%29"
@@ -19776,17 +19797,18 @@
     "pt": "Sala Gaspar",
     "es": "Sala Gaspar"
    },
+   "style": 2,
    "en": {
-    "hook": "From 1909 at Consell de Cent 323, Sala Gaspar grew from a frame shop into a vanguard gallery for Picasso, Miró and Tàpies. When did it close?",
-    "more": "In 1996, after a 1988 Creu de Sant Jordi. Kin opened Galeria Joan Gaspar nearby; a plaque marks the old address."
+    "hook": "A plaque here recalls the Sala Gaspar, which began in 1909 as a shop selling frames and prints. Little by little it became a gallery committed to the avant-garde.",
+    "more": "It showed Picasso, Miró and Tàpies, among many others, and helped take Catalan art to North America. It closed in 1996."
    },
    "pt": {
-    "hook": "Desde 1909 no Consell de Cent 323, a Sala Gaspar passou de loja de molduras a galeria de vanguarda com Picasso, Miró e Tàpies. Quando fechou?",
-    "more": "Em 1996, após a Creu de Sant Jordi de 1988. A família abriu a Galeria Joan Gaspar perto; uma placa marca o antigo endereço."
+    "hook": "Uma placa aqui lembra a Sala Gaspar, que começou em 1909 como loja de molduras e gravuras. Aos poucos virou uma galeria dedicada à vanguarda.",
+    "more": "Expôs Picasso, Miró e Tàpies, entre muitos outros, e ajudou a levar a arte catalã para a América do Norte. Fechou em 1996."
    },
    "es": {
-    "hook": "Desde 1909 en Consell de Cent 323, la Sala Gaspar pasó de tienda de marcos a galería de vanguardia con Picasso, Miró y Tàpies. ¿Cuándo cerró?",
-    "more": "En 1996, tras la Creu de Sant Jordi de 1988. La familia abrió la Galería Joan Gaspar cerca; una placa marca la antigua dirección."
+    "hook": "Una placa recuerda aquí la Sala Gaspar, que empezó en 1909 como tienda de marcos y grabados. Poco a poco se convirtió en una galería volcada en la vanguardia.",
+    "more": "Expuso a Picasso, Miró y Tàpies, entre muchos otros, y ayudó a llevar el arte catalán a Norteamérica. Cerró en 1996."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Sala_Gaspar"
@@ -20993,17 +21015,18 @@
     "pt": "Casa Granell (Gran Via)",
     "es": "Casa Granell (Gran Via)"
    },
+   "style": 2,
    "en": {
-    "hook": "At Gran Via 582 modernist architect Jeroni Ferran Granell designed this house in 1902 as owner. What closes the right-hand bay?",
-    "more": "A polygonal glass bay window rising through the three lower floors. Stone, ceramic and glass and plant motifs mark the façade."
+    "hook": "The architect Jeroni Ferran Granell designed this house in 1902, and he owned it too. It shows what the art nouveau builders loved: stone, tiles, glass, and plants everywhere.",
+    "more": "Look at the right side, where a many-sided glass gallery rises through the lower floors. The curving lines and leafy decoration carry on inside the building as well."
    },
    "pt": {
-    "hook": "Na Gran Via 582 o arquiteto modernista Jeroni Ferran Granell projetou esta casa em 1902 como dono. O que fecha o eixo da direita?",
-    "more": "Uma tribuna poligonal de vidro nos três andares inferiores. Pedra, cerâmica e vidro e motivos vegetais marcam a fachada."
+    "hook": "O arquiteto Jeroni Ferran Granell projetou esta casa em 1902, e ela também era dele. Ela mostra o que o art nouveau amava: pedra, cerâmica, vidro e plantas por toda parte.",
+    "more": "Repare no lado direito, onde uma galeria de vidro com várias faces sobe pelos andares de baixo. As linhas curvas e os enfeites de folhas continuam também lá dentro."
    },
    "es": {
-    "hook": "En Gran Via 582 el arquitecto modernista Jeroni Ferran Granell proyectó esta casa en 1902 como propietario. ¿Qué cierra el eje derecho?",
-    "more": "Una tribuna poligonal de vidrio en los tres pisos inferiores. Piedra, cerámica y vidrio y motivos vegetales marcan la fachada."
+    "hook": "El arquitecto Jeroni Ferran Granell proyectó esta casa en 1902, y además era suya. Muestra lo que amaba el modernismo: piedra, cerámica, vidrio y plantas por todas partes.",
+    "more": "Fíjate en el lado derecho, donde una tribuna de cristal de varias caras sube por los pisos de abajo. Las líneas curvas y los adornos de hojas siguen también en el interior."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Granell_%28Gran_Via%29"
@@ -21068,17 +21091,18 @@
     "pt": "Edificio Cedimatexsa",
     "es": "Edificio Cedimatexsa"
    },
+   "style": 2,
    "en": {
-    "hook": "At Rambla de Catalunya 34 this 1896 block, also called Casa Argelich, became a horror film set after REC (2007). About how many shoots has it hosted?",
-    "more": "Almost a hundred. Floors were dwellings until 2004; owner Jaume Argelich Twose then rented it as a standing film location."
+    "hook": "This building from 1896 has stood empty for years, and it has become a set for horror films. Its fame took off in 2007 with REC, by Jaume Balagueró and Paco Plaza.",
+    "more": "People lived here until 2004. Since then it has hosted almost a hundred shoots, and it is one of the most requested film sets in Barcelona."
    },
    "pt": {
-    "hook": "Na Rambla de Catalunya 34 este prédio de 1896, também Casa Argelich, virou set de terror após REC (2007). Cerca de quantas filmagens já hospedou?",
-    "more": "Quase cem. Os andares foram moradias até 2004; o dono Jaume Argelich Twose depois o alugou como plató permanente."
+    "hook": "Este prédio de 1896 está vazio há anos e virou cenário de filmes de terror. A fama começou em 2007 com REC, de Jaume Balagueró e Paco Plaza.",
+    "more": "Moraram pessoas aqui até 2004. Desde então já foram quase cem filmagens, e ele é um dos cenários mais procurados de Barcelona."
    },
    "es": {
-    "hook": "En Rambla de Catalunya 34 este edificio de 1896, también Casa Argelich, se volvió set de terror tras REC (2007). ¿Unas cuántas filmaciones ha alojado?",
-    "more": "Casi un centenar. Los pisos fueron viviendas hasta 2004; el dueño Jaume Argelich Twose luego lo alquiló como plató permanente."
+    "hook": "Este edificio de 1896 lleva años vacío y se ha convertido en plató de películas de terror. La fama le llegó en 2007 con REC, de Jaume Balagueró y Paco Plaza.",
+    "more": "Aquí vivió gente hasta 2004. Desde entonces ha acogido casi un centenar de rodajes, y es uno de los platós más solicitados de Barcelona."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Edificio_Cedimatexsa"
@@ -21266,17 +21290,18 @@
     "pt": "Casa-fábrica Molins",
     "es": "Casa-fábrica Molins"
    },
+   "style": 2,
    "en": {
-    "hook": "Between Valldonzella, Lleó and Tigre Josep Molins built ground floor and four storeys in 1850. What engine permit did he seek in 1855?",
-    "more": "An 8–10 CV steam engine for a flour mill, planned by architect Josep Fontserè, with the machine below street level beside the party wall."
+    "hook": "This was once an orchard with a few small houses. When new streets were planned through it in 1839, they got animal names: Lion, Tiger, Dove and Deer.",
+    "more": "In 1850 Josep Molins presented the plans for this building, a ground floor and four storeys. A few years later he asked to install a steam engine for a flour mill, below street level."
    },
    "pt": {
-    "hook": "Entre Valldonzella, Lleó e Tigre Josep Molins ergueu térreo e quatro andares em 1850. Que licença de motor pediu em 1855?",
-    "more": "Uma máquina a vapor de 8–10 CV para moinho de farinha, projetada por Josep Fontserè, abaixo da rua junto à parede divisória."
+    "hook": "Aqui antes havia uma horta com algumas casinhas. Quando planejaram ruas novas por aqui em 1839, elas ganharam nomes de animais: leão, tigre, pomba e cervo.",
+    "more": "Em 1850 Josep Molins apresentou o projeto deste prédio, térreo e quatro andares. Alguns anos depois pediu licença para instalar uma máquina a vapor para um moinho de farinha, abaixo do nível da rua."
    },
    "es": {
-    "hook": "Entre Valldonzella, Lleó y Tigre Josep Molins alzó planta baja y cuatro pisos en 1850. ¿Qué permiso de motor pidió en 1855?",
-    "more": "Una máquina de vapor de 8–10 CV para molino harinero, proyectada por Josep Fontserè, bajo la rasante junto a la medianera."
+    "hook": "Aquí antes había un huerto con unas casitas. Cuando se trazaron calles nuevas en 1839, recibieron nombres de animales: León, Tigre, Paloma y Ciervo.",
+    "more": "En 1850 Josep Molins presentó el proyecto de este edificio, planta baja y cuatro pisos. Unos años después pidió permiso para instalar una máquina de vapor para un molino harinero, bajo el nivel de la calle."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Molins"
@@ -21494,17 +21519,18 @@
     "pt": "Casa-fábrica Pagès",
     "es": "Casa-fábrica Pagès"
    },
+   "style": 2,
    "en": {
-    "hook": "At Ronda de Sant Antoni 66 tanner Rafael Pagès built a factory-house by Josep Oriol Mestres. In which year did he seek the permit?",
-    "more": "1854. Press ads in 1856 offered large stables and a yard suited to factory, dye-works or warehouses facing the land wall."
+    "hook": "This was a home and a factory at once, built at the very edge of the city, right against the wall. The tanner Rafael Pagès asked permission to build it in 1854.",
+    "more": "Two years later he was advertising it in the press: big stables and a large yard, good for a factory, a dye works or warehouses, in the last house of the street, facing the wall."
    },
    "pt": {
-    "hook": "Na Ronda de Sant Antoni 66 o curtidor Rafael Pagès ergueu uma casa-fábrica de Josep Oriol Mestres. Em que ano pediu a licença?",
-    "more": "1854. Anúncios de 1856 ofereciam coches grandes e pátio para fábrica, tinturaria ou armazéns de frente à muralha."
+    "hook": "Isto era casa e fábrica ao mesmo tempo, construída bem na beira da cidade, encostada na muralha. O curtidor Rafael Pagès pediu licença para construí-la em 1854.",
+    "more": "Dois anos depois ele já anunciava no jornal: estábulos grandes e um pátio amplo, bom para fábrica, tinturaria ou armazém, na última casa da rua, de frente para a muralha."
    },
    "es": {
-    "hook": "En Ronda de Sant Antoni 66 el curtidor Rafael Pagès alzó una casa-fábrica de Josep Oriol Mestres. ¿En qué año pidió la licencia?",
-    "more": "1854. Anuncios de 1856 ofrecían cuadras grandes y patio para fábrica, tintorería o almacenes frente a la muralla."
+    "hook": "Esto era casa y fábrica a la vez, levantada justo en el borde de la ciudad, pegada a la muralla. El curtidor Rafael Pagès pidió permiso para construirla en 1854.",
+    "more": "Dos años después ya lo anunciaba en la prensa: cuadras grandes y un patio amplio, propio para fábrica, tintorería o almacenes, en la última casa de la calle, frente a la muralla."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pag%C3%A8s"
@@ -21687,27 +21713,7 @@
    "confidence": "medium (single Catalan source)"
   },
   "Q113997529": {
-   "title": {
-    "en": "Casa-fàbrica La Paloma",
-    "pt": "Casa-fábrica La Paloma",
-    "es": "Casa-fábrica La Paloma"
-   },
-   "en": {
-    "hook": "On Tigre, Sant Vicenç and La Paloma this Raval factory-house sits on streets opened from 1839. Who first planned an unfinished block of houses here in 1845?",
-    "more": "Architect Josep Fontserè i Domènech, for carpenter Eulogi Soler on a 40,000-palm plot between Lleó, Paloma, Cérvol and Tigre."
-   },
-   "pt": {
-    "hook": "Na Tigre, Sant Vicenç e La Paloma esta casa-fábrica do Raval fica em ruas abertas desde 1839. Quem planejou um quarteirão inacabado aqui em 1845?",
-    "more": "O arquiteto Josep Fontserè i Domènech, para o carpinteiro Eulogi Soler num lote de 40.000 palmos entre Lleó, Paloma, Cérvol e Tigre."
-   },
-   "es": {
-    "hook": "En Tigre, Sant Vicenç y La Paloma esta casa-fábrica del Raval está en calles abiertas desde 1839. ¿Quién planeó una manzana inacabada aquí en 1845?",
-    "more": "El arquitecto Josep Fontserè i Domènech, para el carpintero Eulogi Soler en un solar de 40.000 palmos entre Lleó, Paloma, Cérvol y Tigre."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_La_Paloma"
-   ],
-   "confidence": "medium (single Catalan source; article truncated)"
+   "skip": "source truncated: only the plot history, already told at Casa-fàbrica Molins next door"
   },
   "Q115480032": {
    "skip": "disappeared: Casa Joan Baqué on Sadurní/Sant Rafael; demolished in early-21st-century Illa Robador renewal"
@@ -21794,17 +21800,18 @@
     "pt": "Fundição Comas",
     "es": "Fundición Comas"
    },
+   "style": 2,
    "en": {
-    "hook": "This Raval house-factory later cast huge bronzes. Which city monuments came out of the Comas foundry?",
-    "more": "Under Comas Germans it cast Espartero (1886), the Columbus monument (1888) and General Prim (1892). Josep Comas began the house-factory in 1845."
+    "hook": "This house and factory later became a foundry that cast some of the city's best-known bronze monuments. Today it is homes.",
+    "more": "The Comas brothers cast the bronzes of the Columbus monument here, in 1888, and the statue of General Prim, in 1892. It all began with the house and factory Josep Comas built from 1845."
    },
    "pt": {
-    "hook": "Esta casa-fábrica do Raval depois fundiu bronzes enormes. Quais monumentos da cidade saíram da fundição Comas?",
-    "more": "Como Comas Germans fundiu Espartero (1886), o monumento a Colombo (1888) e o general Prim (1892). Josep Comas começou a casa-fábrica em 1845."
+    "hook": "Esta casa com fábrica virou depois uma fundição que fez alguns dos monumentos de bronze mais conhecidos da cidade. Hoje o prédio é residencial.",
+    "more": "Aqui os irmãos Comas fundiram os bronzes do monumento a Colombo, em 1888, e a estátua do general Prim, em 1892. Tudo começou com a casa e fábrica que Josep Comas ergueu a partir de 1845."
    },
    "es": {
-    "hook": "Esta casa-fábrica del Raval luego fundió bronces enormes. ¿Qué monumentos de la ciudad salieron de la fundición Comas?",
-    "more": "Como Comas Germans fundió Espartero (1886), el monumento a Colón (1888) y el general Prim (1892). Josep Comas empezó la casa-fábrica en 1845."
+    "hook": "Esta casa fábrica acabó siendo una fundición que hizo algunos de los monumentos de bronce más conocidos de la ciudad. Hoy son viviendas.",
+    "more": "Aquí los hermanos Comas fundieron los bronces del monumento a Colón, en 1888, y la estatua del general Prim, en 1892. Todo empezó con la casa fábrica que Josep Comas levantó desde 1845."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Foneria_Comas"
@@ -22208,17 +22215,18 @@
     "pt": "Casas Miquel Rusiñol i Josep Cabré",
     "es": "Casas Miquel Rusiñol y Josep Cabré"
    },
+   "style": 2,
    "en": {
-    "hook": "In 1852 carpenters Rusiñol and mason Cabré raised five houses on Ferlandina and Sant Vicenç from Ca l'Erasme land. Who designed the block?",
-    "more": "Master builder Felip Ubach: ground floor, mezzanine and four storeys, with eight opening axes on Ferlandina and nine on Sant Vicenç. Debt forced a creditor contest by 1855."
+    "hook": "In 1852 two carpenters and a mason took a plot of an old orchard here. They had to invest 12,000 lliures, the money of the time, in houses within four years.",
+    "more": "They raised five houses, designed by Felip Ubach. But the debts piled up, and by 1855 they were facing their creditors."
    },
    "pt": {
-    "hook": "Em 1852 os carpinteiros Rusiñol e o pedreiro Cabré ergueram cinco casas em Ferlandina e Sant Vicenç em terra de Ca l'Erasme. Quem projetou o conjunto?",
-    "more": "O mestre de obras Felip Ubach: rés-do-chão, entresol e quatro pisos, com oito eixos em Ferlandina e nove em Sant Vicenç. Dívidas forçaram concurso de credores em 1855."
+    "hook": "Em 1852 dois carpinteiros e um pedreiro pegaram um terreno de uma antiga horta daqui. Tinham que investir 12 mil lliures, o dinheiro da época, em casas, em quatro anos.",
+    "more": "Ergueram cinco casas, com projeto de Felip Ubach. Mas as dívidas se acumularam, e em 1855 eles já enfrentavam os credores."
    },
    "es": {
-    "hook": "En 1852 los carpinteros Rusiñol y el albañil Cabré alzaron cinco casas en Ferlandina y Sant Vicenç en tierra de Ca l'Erasme. ¿Quién diseñó el conjunto?",
-    "more": "El maestro de obras Felip Ubach: planta baja, entresuelo y cuatro pisos, con ocho ejes en Ferlandina y nueve en Sant Vicenç. Deudas forzaron concurso de acreedores en 1855."
+    "hook": "En 1852 dos carpinteros y un albañil tomaron un terreno de un antiguo huerto de aquí. Tenían que invertir 12.000 libras, la moneda de entonces, en casas, en cuatro años.",
+    "more": "Levantaron cinco casas, con proyecto de Felip Ubach. Pero las deudas se acumularon, y en 1855 ya se enfrentaban a sus acreedores."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cases_Miquel_Rusi%C3%B1ol_i_Josep_Cabr%C3%A9"
@@ -22565,17 +22573,18 @@
     "pt": "La Cotonera",
     "es": "La Cotonera"
    },
+   "style": 2,
    "en": {
-    "hook": "Part of this house-factory still stands on Ferlandina, Sant Vicenç and Paloma. Who put a 16 CV steam engine here in 1841?",
-    "more": "Dyer Pau Puech, who bought the plot from Lloberas and Soley and spun wool with a Diot (Lyon) engine. In 1845 he sold the building and engine to Santiago Poch and partners."
+    "hook": "Part of this old factory still stands. In 1841 the dyer Pau Puech built it next to the noodle makers' mill, to spin wool.",
+    "more": "Its sixteen horsepower steam engine came from Lyon. Four years later Puech sold the building, engine included, to Santiago Poch and his partners."
    },
    "pt": {
-    "hook": "Parte desta casa-fábrica ainda está em Ferlandina, Sant Vicenç e Paloma. Quem instalou aqui um vapor de 16 CV em 1841?",
-    "more": "O tintureiro Pau Puech, que comprou o lote a Lloberas e Soley e fiava lã com um motor Diot (Lyon). Em 1845 vendeu o prédio e o motor a Santiago Poch e sócios."
+    "hook": "Parte desta antiga fábrica ainda está de pé. Em 1841 o tintureiro Pau Puech a construiu ao lado do moinho dos fabricantes de macarrão, para fiar lã.",
+    "more": "A máquina a vapor, de dezesseis cavalos, veio de Lyon. Quatro anos depois Puech vendeu o prédio, com máquina e tudo, a Santiago Poch e seus sócios."
    },
    "es": {
-    "hook": "Parte de esta casa-fábrica aún está en Ferlandina, Sant Vicenç y Paloma. ¿Quién puso aquí un vapor de 16 CV en 1841?",
-    "more": "El tintorero Pau Puech, que compró el solar a Lloberas y Soley y hilaba lana con un motor Diot (Lyon). En 1845 vendió el edificio y el motor a Santiago Poch y socios."
+    "hook": "Parte de esta antigua fábrica sigue en pie. En 1841 el tintorero Pau Puech la levantó junto al molino de los fideeros, para hilar lana.",
+    "more": "Su máquina de vapor, de dieciséis caballos, vino de Lyon. Cuatro años después Puech vendió el edificio, con máquina incluida, a Santiago Poch y sus socios."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/La_Cotonera"
@@ -22868,17 +22877,18 @@
     "pt": "Fábrica de azulejos Cantó i Reig",
     "es": "Fábrica de azulejos Cantó i Reig"
    },
+   "style": 2,
    "en": {
-    "hook": "A tile works once stood on Sant Vicenç and Sant Erasme. In 1858 which master builder signed the plant for Cantó and Reig?",
-    "more": "Josep Calçada. Municipal architect Francesc Daniel Molina approved it if the chimney rose 146 palms; the Diario de Barcelona still advertised Cantó y Reig at Sant Vicenç 25 in 1864."
+    "hook": "A tile factory once stood here, set up by two tile makers, Jaume Cantó and Francesc Reig. In 1858 the city's architect approved it on one condition: a chimney 146 palms high.",
+    "more": "Even so, the factory ran into one administrative hurdle after another. It still advertised in the papers in 1864, and it is gone today."
    },
    "pt": {
-    "hook": "Uma fábrica de azulejos houve em Sant Vicenç e Sant Erasme. Em 1858 qual mestre de obras assinou a planta para Cantó e Reig?",
-    "more": "Josep Calçada. O arquiteto municipal Francesc Daniel Molina aprovou se a chaminé tivesse 146 palmos; o Diario de Barcelona ainda anunciava Cantó y Reig em Sant Vicenç 25 em 1864."
+    "hook": "Aqui havia uma fábrica de ladrilhos de dois fabricantes, Jaume Cantó e Francesc Reig. Em 1858 o arquiteto da cidade aprovou o projeto com uma condição: uma chaminé de 146 palmos de altura.",
+    "more": "Mesmo assim, a fábrica tropeçou em um entrave burocrático atrás do outro. Ainda anunciava nos jornais em 1864, e hoje já não existe."
    },
    "es": {
-    "hook": "Hubo una fábrica de azulejos en Sant Vicenç y Sant Erasme. En 1858, ¿qué maestro de obras firmó la planta para Cantó y Reig?",
-    "more": "Josep Calçada. El arquitecto municipal Francesc Daniel Molina la aprobó si la chimenea medía 146 palmos; el Diario de Barcelona aún anunciaba Cantó y Reig en Sant Vicenç 25 en 1864."
+    "hook": "Aquí había una fábrica de baldosas de dos fabricantes, Jaume Cantó y Francesc Reig. En 1858 el arquitecto municipal la aprobó con una condición: una chimenea de 146 palmos de altura.",
+    "more": "Aun así, la fábrica tropezó con un obstáculo administrativo tras otro. Todavía se anunciaba en la prensa en 1864, y hoy ya no existe."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_rajoles_Cant%C3%B3_i_Reig"
@@ -22965,17 +22975,18 @@
     "pt": "Cristalleria Buxeres",
     "es": "Cristalería Buxeres"
    },
+   "style": 2,
    "en": {
-    "hook": "A Modernista glass works once stood where Plaça del Pes de la Palla is now. Who designed Emili Buxeres's 1909 factory?",
-    "more": "Antoni Serrallach. The firm made Modernista stained glass; sold to Cristalería Catalana in 1930 and demolished in 1975 by Núñez i Navarro, though a Ferlandina wall ad lingered."
+    "hook": "Where this square is now, there was a glass factory that made stained glass for the buildings of the art nouveau years. Emili Buxeres had it designed by Antoni Serrallach in 1909.",
+    "more": "The factory was sold in 1930 and torn down in 1975. An old advert on a wall in Carrer d'en Ferlandina outlived it."
    },
    "pt": {
-    "hook": "Uma vidraria modernista houve onde hoje é a Plaça del Pes de la Palla. Quem projetou a fábrica de Emili Buxeres em 1909?",
-    "more": "Antoni Serrallach. A firma fez vitrais modernistas; vendeu à Cristalería Catalana em 1930 e foi demolida em 1975 pela Núñez i Navarro, mas um anúncio na parede de Ferlandina ficou."
+    "hook": "Onde hoje está esta praça havia uma fábrica de vidro que fazia vitrais para os prédios da época do art nouveau. Emili Buxeres encomendou o projeto a Antoni Serrallach em 1909.",
+    "more": "A fábrica foi vendida em 1930 e demolida em 1975. Um velho anúncio num muro da Carrer d'en Ferlandina sobreviveu a ela."
    },
    "es": {
-    "hook": "Hubo una cristalería modernista donde hoy está la Plaça del Pes de la Palla. ¿Quién diseñó la fábrica de Emili Buxeres en 1909?",
-    "more": "Antoni Serrallach. La firma hizo vitrales modernistas; se vendió a Cristalería Catalana en 1930 y la demolió Núñez i Navarro en 1975, aunque un anuncio en Ferlandina persistió."
+    "hook": "Donde hoy está esta plaza había una fábrica de vidrio que hacía vidrieras para los edificios modernistas. Emili Buxeres encargó el proyecto a Antoni Serrallach en 1909.",
+    "more": "La fábrica se vendió en 1930 y se derribó en 1975. Un viejo anuncio en una pared de la calle Ferlandina le sobrevivió."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cristalleria_Buxeres"
@@ -22988,17 +22999,18 @@
     "pt": "Casa-fábrica Tey",
     "es": "Casa-fábrica Tey"
    },
+   "style": 2,
    "en": {
-    "hook": "On Ferlandina and Paloma, Manuel Tey and partners ordered an English steam engine in 1839. How many CV did Michael de Bergue promise?",
-    "more": "Twelve CV for a flour mill within six months, for 3,900 duros. In March 1840 they leased the corner plot and sought leave for two low buildings and a temporary 12–14 CV engine."
+    "hook": "In 1839 a group of noodle makers signed a deal with an English engineer. He would bring a steam engine from England for their flour mill within six months.",
+    "more": "The price was 3,900 duros. The next spring they took a plot at the end of Carrer d'en Ferlandina and asked permission to build. The factory is gone now."
    },
    "pt": {
-    "hook": "Em Ferlandina e Paloma, Manuel Tey e sócios pediram um vapor inglês em 1839. Quantos CV Michael de Bergue prometeu?",
-    "more": "Doze CV para um moinho de farinha em seis meses, por 3.900 duros. Em março de 1840 arrendaram o canto e pediram dois prédios baixos e um vapor provisório de 12–14 CV."
+    "hook": "Em 1839 um grupo de fabricantes de macarrão fechou um acordo com um engenheiro inglês. Ele traria da Inglaterra uma máquina a vapor para o moinho de farinha deles em seis meses.",
+    "more": "O preço era 3.900 duros. Na primavera seguinte, eles pegaram um terreno no fim da Carrer d'en Ferlandina e pediram licença para construir. A fábrica já não existe."
    },
    "es": {
-    "hook": "En Ferlandina y Paloma, Manuel Tey y socios pidieron un vapor inglés en 1839. ¿Cuántos CV prometió Michael de Bergue?",
-    "more": "Doce CV para un molino harinero en seis meses, por 3.900 duros. En marzo de 1840 arrendaron la esquina y pidieron dos edificios bajos y un vapor provisional de 12–14 CV."
+    "hook": "En 1839 un grupo de fideeros firmó un trato con un ingeniero inglés. Él traería de Inglaterra una máquina de vapor para su molino harinero en seis meses.",
+    "more": "El precio era de 3.900 duros. La primavera siguiente tomaron un terreno al final de la calle Ferlandina y pidieron permiso para construir. La fábrica ya no existe."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Tey"
@@ -23407,17 +23419,18 @@
     "pt": "Casa-fábrica Domènec Solà",
     "es": "Casa-fábrica Domènec Solà"
    },
+   "style": 2,
    "en": {
-    "hook": "On Sant Erasme, Domènec Solà moved his Escudo de Hierro press works from Carme in 1857. Who leased him the Ca l'Erasme plot?",
-    "more": "Erasme de Janer i de Gònima. Master builder Antoni Valls i Galí signed the house-factory; Solà kept dwelling and office on Rambla de Sant Josep 12."
+    "hook": "Domènec Solà built machines, especially presses, in a workshop called the Iron Shield. In 1857 he took a plot in an old orchard here and built this house and factory.",
+    "more": "An old notice lists what he sold here: presses of different kinds, lathes and more. He kept his home and office on the Rambla."
    },
    "pt": {
-    "hook": "Em Sant Erasme, Domènec Solà mudou a oficina Escudo de Hierro da Carme em 1857. Quem lhe arrendou o lote de Ca l'Erasme?",
-    "more": "Erasme de Janer i de Gònima. O mestre de obras Antoni Valls i Galí assinou a casa-fábrica; Solà manteve moradia e escritório na Rambla de Sant Josep 12."
+    "hook": "Domènec Solà construía máquinas, principalmente prensas, numa oficina chamada Escudo de Ferro. Em 1857 ele pegou um terreno numa antiga horta daqui e construiu esta casa com fábrica.",
+    "more": "Um velho anúncio lista o que se vendia aqui: prensas de vários tipos, tornos e mais. Ele manteve a casa e o escritório na Rambla."
    },
    "es": {
-    "hook": "En Sant Erasme, Domènec Solà trasladó el taller Escudo de Hierro desde Carme en 1857. ¿Quién le arrendó el solar de Ca l'Erasme?",
-    "more": "Erasme de Janer i de Gònima. El maestro de obras Antoni Valls i Galí firmó la casa-fábrica; Solà mantuvo vivienda y despacho en la Rambla de Sant Josep 12."
+    "hook": "Domènec Solà construía máquinas, sobre todo prensas, en un taller llamado El Escudo de Hierro. En 1857 tomó un terreno en un antiguo huerto de aquí y levantó esta casa fábrica.",
+    "more": "Un viejo anuncio enumera lo que vendía aquí: prensas de diferentes clases, tornos y más. Su casa y su despacho los tenía en la Rambla."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dom%C3%A8nec_Sol%C3%A0"
@@ -23768,17 +23781,18 @@
     "pt": "Casa-fábrica Fisas",
     "es": "Casa-fábrica Fisas"
    },
+   "style": 2,
    "en": {
-    "hook": "Dyer Onofre Fisas won a royal privilege in 1846 for multi-colour dyeing at once. Who designed his vanished Sant Gil house-factory?",
-    "more": "Architect Josep Ràfuls, after Fisas leased plots from Vicenç Genovart and Francesc Ferrer in 1851 and added a 6 CV steam engine in an annex yard."
+    "hook": "In 1846 the dyer Onofre Fisas won a royal patent for a way of dyeing several colours at the same time. A few years later he built his house and factory on this street.",
+    "more": "It had a ground floor and four storeys, designed by Josep Ràfuls, and soon he asked to install a steam engine as well. The building has since disappeared."
    },
    "pt": {
-    "hook": "O tintureiro Onofre Fisas ganhou privilégio real em 1846 para tingir várias cores de uma vez. Quem projetou sua casa-fábrica desaparecida em Sant Gil?",
-    "more": "O arquiteto Josep Ràfuls, depois de Fisas arrendar lotes a Vicenç Genovart e Francesc Ferrer em 1851 e acrescentar um vapor de 6 CV num anexo."
+    "hook": "Em 1846 o tintureiro Onofre Fisas ganhou um privilégio real por um método de tingir várias cores ao mesmo tempo. Poucos anos depois construiu sua casa com fábrica nesta rua.",
+    "more": "Era um prédio de térreo e quatro andares, projetado por Josep Ràfuls, e logo ele pediu licença para instalar também uma máquina a vapor. O prédio já desapareceu."
    },
    "es": {
-    "hook": "El tintorero Onofre Fisas obtuvo privilegio real en 1846 para teñir varios colores a la vez. ¿Quién diseñó su casa-fábrica desaparecida en Sant Gil?",
-    "more": "El arquitecto Josep Ràfuls, tras arrendar Fisas solares a Vicenç Genovart y Francesc Ferrer en 1851 y añadir un vapor de 6 CV en un anejo."
+    "hook": "En 1846 el tintorero Onofre Fisas obtuvo un privilegio real por un método para teñir varios colores a la vez. Pocos años después levantó su casa fábrica en esta calle.",
+    "more": "Tenía planta baja y cuatro pisos, con proyecto de Josep Ràfuls, y pronto pidió permiso para instalar también una máquina de vapor. El edificio ya ha desaparecido."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Fisas"
@@ -23861,17 +23875,18 @@
     "pt": "Sala Price",
     "es": "Sala Price"
    },
+   "style": 2,
    "en": {
-    "hook": "Gran Price on Floridablanca and Casanova hosted boxing, wrestling and basketball until debts closed it in 1972. Which Pau Riba album was presented here in 1970?",
-    "more": "Dioptria, after the Palau de la Música refused it. The same year it held the first Popular Festival of Catalan Poetry with Espriu, Brossa, Pere Quart and others; Núñez i Navarro demolished it."
+    "hook": "On this corner stood the Gran Price, a hall for boxing, wrestling and basketball. In 1970 it hosted a night that is still a legend of Catalan progressive music.",
+    "more": "Pau Riba presented his album Dioptria here, after the Palau de la Música refused to host it. Debts closed the hall in 1972, and that same year the demolition began."
    },
    "pt": {
-    "hook": "O Gran Price em Floridablanca e Casanova teve boxe, luta e basquete até dívidas o fecharem em 1972. Qual disco de Pau Riba foi apresentado aqui em 1970?",
-    "more": "Dioptria, depois de o Palau de la Música recusar. No mesmo ano sediou o 1º Festival Popular de Poesia Catalana com Espriu, Brossa, Pere Quart e outros; a Núñez i Navarro o demoliu."
+    "hook": "Nesta esquina ficava o Gran Price, um salão de boxe, luta livre e basquete. Em 1970 ele recebeu uma noite que até hoje é lenda da música progressiva catalã.",
+    "more": "Pau Riba lançou aqui o disco Dioptria, depois que o Palau de la Música se recusou a recebê-lo. As dívidas fecharam o salão em 1972, e no mesmo ano começou a demolição."
    },
    "es": {
-    "hook": "El Gran Price en Floridablanca y Casanova tuvo boxeo, lucha y baloncesto hasta que las deudas lo cerraron en 1972. ¿Qué disco de Pau Riba se presentó aquí en 1970?",
-    "more": "Dioptria, tras negarse el Palau de la Música. El mismo año acogió el 1er Festival Popular de Poesia Catalana con Espriu, Brossa, Pere Quart y otros; Núñez i Navarro lo derribó."
+    "hook": "En esta esquina estaba el Gran Price, una sala de boxeo, lucha libre y baloncesto. En 1970 acogió una noche que todavía es leyenda de la música progresiva catalana.",
+    "more": "Pau Riba presentó aquí su disco Dioptria, después de que el Palau de la Música se negara a acogerlo. Las deudas cerraron la sala en 1972, y ese mismo año empezó el derribo."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Sala_Price"
@@ -23954,17 +23969,18 @@
     "pt": "Praça del Doctor Letamendi",
     "es": "Plaza del Doctor Letamendi"
    },
+   "style": 2,
    "en": {
-    "hook": "This Eixample square at Aragó and Enric Granados honours doctor-poet Josep de Letamendi. What fable does the 1913 fountain show?",
-    "more": "Eduard B. Alentorn's Font de la Pagesa cast the milkmaid who dreams of profits and drops her jug—one of three Commission d'Eixample bronzes."
+    "hook": "In the middle of this square stands a bronze fountain from 1913 that tells an old fable: the milkmaid who dreams of what she will buy, and drops her jug.",
+    "more": "The square is named after Josep de Letamendi, a doctor who was also a musician, painter, philosopher and poet. Around the fountain grow palm trees and rows of jacarandas."
    },
    "pt": {
-    "hook": "Esta praça do Eixample em Aragó e Enric Granados homenageia o médico-poeta Josep de Letamendi. Que fábula mostra a fonte de 1913?",
-    "more": "A Font de la Pagesa de Eduard B. Alentorn mostra a leiteira que sonha com o lucro e deixa cair o cântaro—um de três bronzes da Comissió d'Eixample."
+    "hook": "No meio desta praça há uma fonte de bronze de 1913 que conta uma velha fábula: a da leiteira que sonha com o que vai comprar e deixa o jarro cair.",
+    "more": "A praça leva o nome de Josep de Letamendi, médico que também era músico, pintor, filósofo e poeta. Em volta da fonte há palmeiras e fileiras de jacarandás."
    },
    "es": {
-    "hook": "Esta plaza del Eixample en Aragó y Enric Granados honra al médico-poeta Josep de Letamendi. ¿Qué fábula muestra la fuente de 1913?",
-    "more": "La Font de la Pagesa de Eduard B. Alentorn muestra a la lechera que sueña con las ganancias y pierde el cántaro: una de tres bronces de la Comisión del Ensanche."
+    "hook": "En medio de esta plaza hay una fuente de bronce de 1913 que cuenta una vieja fábula: la de la lechera que sueña con lo que comprará y se le cae el cántaro.",
+    "more": "La plaza lleva el nombre de Josep de Letamendi, médico que además era músico, pintor, filósofo y poeta. Alrededor de la fuente hay palmeras e hileras de jacarandas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Doctor_Letamendi",
@@ -24741,17 +24757,18 @@
     "pt": "Gran Cine Bohemia",
     "es": "Gran Cine Bohemia"
    },
+   "style": 2,
    "en": {
-    "hook": "Dance hall La Bohemia Modernista on Casanova spawned this purpose-built cinema on Floridablanca. What stood on the lot before?",
-    "more": "The Teatre de les Arts. Film nights of Napoleon and Joan of Arc drew such crowds that owners built a dedicated house next door; it was later renamed Florida."
+    "hook": "This cinema was born from a dance hall around the corner, La Bohemia Modernista on Carrer de Casanova. Its film nights were so popular that the owners built a real cinema.",
+    "more": "They built it on the plot next door, where the Teatre de les Arts had stood. The films that packed the dance hall included Napoleon and Joan of Arc. Later the cinema was renamed Florida."
    },
    "pt": {
-    "hook": "O salão La Bohemia Modernista na Casanova gerou este cinema no Floridablanca. O que havia no lote antes?",
-    "more": "O Teatre de les Arts. Noites de Napoleão e Joana d'Arc atraíram tanta gente que os donos ergueram uma sala só de cinema ao lado; depois chamou-se Florida."
+    "hook": "Este cinema nasceu de um salão de baile ali na esquina, La Bohemia Modernista, na Carrer de Casanova. As sessões de cinema faziam tanto sucesso que os donos construíram um cinema de verdade.",
+    "more": "Construíram no terreno ao lado, onde antes ficava o Teatre de les Arts. Entre os filmes que lotavam o salão estavam Napoleão e Joana d'Arc. Mais tarde o cinema passou a se chamar Florida."
    },
    "es": {
-    "hook": "El salón La Bohemia Modernista en Casanova originó este cine en Floridablanca. ¿Qué había en el solar antes?",
-    "more": "El Teatre de les Arts. Noches de Napoleón y Juana de Arco atrajeron tanto público que los dueños alzaron una sala solo de cine al lado; luego se llamó Florida."
+    "hook": "Este cine nació de una sala de baile a la vuelta de la esquina, La Bohemia Modernista, en la calle Casanova. Sus sesiones de cine tenían tanto éxito que los dueños construyeron un cine de verdad.",
+    "more": "Lo levantaron en el solar de al lado, donde había estado el Teatre de les Arts. Entre las películas que llenaban la sala estaban Napoleón y Juana de Arco. Más tarde el cine pasó a llamarse Florida."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Gran_Cine_Bohemia"
@@ -24764,22 +24781,24 @@
     "pt": "Cases Guardiola",
     "es": "Casas Guardiola"
    },
+   "style": 2,
    "en": {
-    "hook": "After the 1909 Jerònimes monastery fire, Ferran Guardiola promoted eight rental blocks here in 1928. What crowns the rounded corner?",
-    "more": "A circular tempietto on paired columns, on plans by Joan Gordillo i Nieto. Ground floors hold shops; six storeys of rounded Déco–classical iron balconies sit on sculpted brackets."
+    "hook": "A convent of Hieronymite nuns stood on this land until it burned in the Tragic Week of 1909. Afterwards a new street was opened through it, and new buildings went up.",
+    "more": "In 1928 Ferran Guardiola promoted this group of eight blocks. Look at the rounded corner: it is crowned by a small round temple on pairs of columns."
    },
    "pt": {
-    "hook": "Após o incêndio do mosteiro das Jerònimes em 1909, Ferran Guardiola promoveu oito blocos aqui em 1928. O que coroa a esquina arredondada?",
-    "more": "Um tempietto circular sobre colunas emparelhadas, projeto de Joan Gordillo i Nieto. Térreo comercial; seis andares de balcões de ferro déco–clássicos sobre mísulas esculpidas."
+    "hook": "Neste terreno ficava um convento de freiras jerônimas, até ser incendiado na Semana Trágica de 1909. Depois abriram uma rua nova e vieram prédios novos.",
+    "more": "Em 1928 Ferran Guardiola promoveu este conjunto de oito blocos. Repare na esquina arredondada: no alto há um pequeno templo redondo sobre pares de colunas."
    },
    "es": {
-    "hook": "Tras el incendio del monasterio de las Jerònimes en 1909, Ferran Guardiola promovió ocho bloques aquí en 1928. ¿Qué corona la esquina redondeada?",
-    "more": "Un templete circular sobre columnas pareadas, de Joan Gordillo i Nieto. Bajos comerciales; seis plantas de balcones de hierro déco–clásicos sobre ménsulas esculpidas."
+    "hook": "En este terreno estaba un convento de monjas jerónimas, hasta que ardió en la Semana Trágica de 1909. Después se abrió una calle nueva y llegaron edificios nuevos.",
+    "more": "En 1928 Ferran Guardiola promovió este conjunto de ocho bloques. Fíjate en la esquina redondeada: la corona un pequeño templo circular sobre pares de columnas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cases_Guardiola"
    ],
-   "confidence": "medium (single Catalan source; Tragic Week as land-history context only)"
+   "confidence": "medium (single Catalan source; Tragic Week as land-history context only)",
+   "care": "1909 convent fire: state it as fact, neutral tone, no political side"
   },
   "Q58903566": {
    "title": {
@@ -24787,17 +24806,18 @@
     "pt": "Igreja da Mare de Déu dels Àngels",
     "es": "Iglesia de la Mare de Déu dels Àngels"
    },
+   "style": 2,
    "en": {
-    "hook": "The Àngels parish dates from 1868, but Josep Danés's church on València and Balmes opened much later. When was it inaugurated?",
-    "more": "In 1950, with works begun after the Civil War in 1942; consecration followed on 12 October 1955. The temple sits proud of neighbouring parish buildings for street visibility."
+    "hook": "The parish was founded in 1868, but it waited a long time for this church. The plans were drawn in 1932, and building only began after the Civil War, in 1942.",
+    "more": "The church opened in 1950, still missing part of its decoration, and was consecrated in 1955. On the corner it stands apart from its lower neighbours, so it can be seen from the street."
    },
    "pt": {
-    "hook": "A paróquia dels Àngels data de 1868, mas a igreja de Josep Danés em València e Balmes abriu bem depois. Quando foi inaugurada?",
-    "more": "Em 1950, com obras iniciadas após a Guerra Civil em 1942; a consagração veio em 12 de outubro de 1955. O templo se destaca dos edifícios paroquiais vizinhos."
+    "hook": "A paróquia foi fundada em 1868, mas esperou muito por esta igreja. Os planos ficaram prontos em 1932, e a obra só começou depois da Guerra Civil, em 1942.",
+    "more": "A igreja abriu em 1950, ainda sem parte da decoração, e foi consagrada em 1955. Na esquina, ela se afasta dos vizinhos mais baixos, para ser bem vista da rua."
    },
    "es": {
-    "hook": "La parroquia dels Àngels data de 1868, pero la iglesia de Josep Danés en València y Balmes abrió mucho después. ¿Cuándo se inauguró?",
-    "more": "En 1950, con obras iniciadas tras la Guerra Civil en 1942; la consagración fue el 12 de octubre de 1955. El templo se adelanta a los edificios parroquiales vecinos."
+    "hook": "La parroquia se fundó en 1868, pero esperó mucho por esta iglesia. Los planos se presentaron en 1932, y las obras no empezaron hasta después de la Guerra Civil, en 1942.",
+    "more": "La iglesia abrió en 1950, todavía sin parte de la decoración, y se consagró en 1955. En la esquina se separa de los vecinos, más bajos, para verse bien desde la calle."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_%28Barcelona%29"
@@ -25207,17 +25227,18 @@
     "pt": "Cine Walkyria",
     "es": "Cine Walkyria"
    },
+   "style": 2,
    "en": {
-    "hook": "Walkyria opened on Ronda de Sant Antoni in 1911 with over 1,000 seats facing El Barato. Why did the name disappear after the Civil War?",
-    "more": "Franco-era rules forced a 1940 rename to Cine Rondas as a continuous double-bill re-run house. It had already closed and reopened remodelled on 14 December 1934."
+    "hook": "Before it was a theatre, this was the Walkyria cinema, opened in 1911. With just over a thousand seats, it was one of the best-loved cinemas in Sant Antoni and the Raval.",
+    "more": "After the Civil War, in 1940, the Franco regime's rules forced it to drop the name. It became Cine Rondas, showing films already released elsewhere, two in a row, nonstop."
    },
    "pt": {
-    "hook": "O Walkyria abriu na Ronda de Sant Antoni em 1911 com mais de 1.000 lugares diante do El Barato. Por que o nome sumiu após a Guerra Civil?",
-    "more": "As regras da época franquista forçaram em 1940 o nome Cine Rondas como sala de reestreia em sessão contínua. Já tinha fechado e reaberto reformado em 14 de dezembro de 1934."
+    "hook": "Antes de ser teatro, aqui era o cinema Walkyria, aberto em 1911. Com pouco mais de mil lugares, era um dos cinemas mais queridos de Sant Antoni e do Raval.",
+    "more": "Depois da Guerra Civil, em 1940, as regras do regime de Franco obrigaram a trocar o nome. Virou o Cine Rondas, que passava filmes já lançados em outras salas, dois seguidos, sem parar."
    },
    "es": {
-    "hook": "El Walkyria abrió en la Ronda de Sant Antoni en 1911 con más de 1.000 localidades frente a El Barato. ¿Por qué desapareció el nombre tras la Guerra Civil?",
-    "more": "Las normas de la época franquista obligaron en 1940 al nombre Cine Rondas como sala de reestreno en sesión continua. Ya había cerrado y reabierto reformado el 14 de diciembre de 1934."
+    "hook": "Antes de ser teatro, aquí estaba el cine Walkyria, abierto en 1911. Con algo más de mil butacas, era uno de los cines más queridos de Sant Antoni y el Raval.",
+    "more": "Tras la Guerra Civil, en 1940, las normas del régimen franquista le obligaron a cambiar de nombre. Pasó a ser el Cine Rondas, de reestreno, con dos películas seguidas en sesión continua."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cine_Walkyria"
@@ -25470,17 +25491,18 @@
     "pt": "Casa-fábrica Padrós-Romeu",
     "es": "Casa-fábrica Padrós-Romeu"
    },
+   "style": 2,
    "en": {
-    "hook": "In 1864 Felip Padrós built an Eixample house-factory with an 8 CV steam boiler on Floridablanca and Villarroel. Who bought it in 1874?",
-    "more": "Francesc Romeu i Tort, when the print works still paid tax on one cylinder and two shearing machines. The buildings later disappeared."
+    "hook": "In 1849 Felip Padrós printed cotton cloth in the old city with wooden rollers turned by hand. In 1864 he asked to build a house and factory on this spot, in the new Eixample.",
+    "more": "It had an eight horsepower steam boiler. In 1874 Francesc Romeu bought it, and the buildings are gone now."
    },
    "pt": {
-    "hook": "Em 1864 Felip Padrós ergueu uma casa-fábrica do Eixample com caldeira de 8 CV em Floridablanca e Villarroel. Quem a comprou em 1874?",
-    "more": "Francesc Romeu i Tort, quando a estamparia ainda tributava um cilindro e duas tondoseiras. Os edifícios desapareceram depois."
+    "hook": "Em 1849 Felip Padrós estampava tecidos de algodão na cidade velha com rolos de madeira girados à mão. Em 1864 pediu licença para construir aqui, no novo Eixample, uma casa com fábrica.",
+    "more": "Ela tinha uma caldeira a vapor de oito cavalos. Em 1874 foi comprada por Francesc Romeu, e hoje os prédios já não existem."
    },
    "es": {
-    "hook": "En 1864 Felip Padrós alzó una casa-fábrica del Eixample con caldera de 8 CV en Floridablanca y Villarroel. ¿Quién la compró en 1874?",
-    "more": "Francesc Romeu i Tort, cuando la estampación aún tributaba un cilindro y dos tondosas. Los edificios desaparecieron después."
+    "hook": "En 1849 Felip Padrós estampaba telas de algodón en la ciudad vieja con cilindros de madera movidos a mano. En 1864 pidió permiso para construir aquí, en el nuevo Eixample, una casa fábrica.",
+    "more": "Tenía una caldera de vapor de ocho caballos. En 1874 la compró Francesc Romeu, y hoy los edificios ya no existen."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Padr%C3%B3s-Romeu"
@@ -25564,22 +25586,24 @@
     "pt": "Igreja e convento das Adoratrius",
     "es": "Iglesia y convento de las Adoratrices"
    },
+   "style": 2,
    "en": {
-    "hook": "Joan Martorell's Adoratrius convent on Consell de Cent and Casanova opened in 1875. What survived the 1936 assault and fire?",
-    "more": "The main church façade and the spire. Manuel Casas rebuilt faithfully from 1942 to 1945 after an earlier Tragic Week burning in 1909 had already been repaired."
+    "hook": "This convent and church were finished in 1875, for a community of nuns. Twice in the twentieth century they were attacked and set on fire.",
+    "more": "The first time was in 1909, during the Tragic Week, and the convent was soon restored. The second was in 1936, at the start of the Civil War. Only the church front and the spire survived, and it was rebuilt between 1942 and 1945."
    },
    "pt": {
-    "hook": "O convento das Adoratrius de Joan Martorell em Consell de Cent e Casanova abriu em 1875. O que restou do assalto e incêndio de 1936?",
-    "more": "A fachada principal da igreja e a agulha do campanário. Manuel Casas reconstruiu fielmente de 1942 a 1945 após outro incêndio da Setmana Tràgica em 1909 já ter sido reparado."
+    "hook": "Este convento e esta igreja ficaram prontos em 1875, para uma comunidade de freiras. Duas vezes, no século vinte, foram atacados e incendiados.",
+    "more": "A primeira foi em 1909, na Semana Trágica, e o convento logo foi restaurado. A segunda foi em 1936, no início da Guerra Civil. Só a fachada da igreja e a agulha da torre se salvaram, e tudo foi reconstruído entre 1942 e 1945."
    },
    "es": {
-    "hook": "El convento de las Adoratrices de Joan Martorell en Consell de Cent y Casanova abrió en 1875. ¿Qué sobrevivió al asalto e incendio de 1936?",
-    "more": "La fachada principal de la iglesia y la aguja. Manuel Casas reconstruyó con fidelidad de 1942 a 1945 tras otro incendio de la Semana Trágica en 1909 ya reparado."
+    "hook": "Este convento y esta iglesia se terminaron en 1875, para una comunidad de monjas. Dos veces, en el siglo veinte, fueron asaltados e incendiados.",
+    "more": "La primera fue en 1909, durante la Semana Trágica, y el convento se restauró pronto. La segunda fue en 1936, al empezar la Guerra Civil. Solo se salvaron la fachada de la iglesia y la aguja del campanario, y se reconstruyó entre 1942 y 1945."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_i_Convent_de_les_Adoratrius"
    ],
-   "confidence": "medium (single Catalan source; war damage stated factually)"
+   "confidence": "medium (single Catalan source; war damage stated factually)",
+   "care": "1909 and 1936 attacks: state them as fact, serious tone, no political side"
   },
   "Q11913811": {
    "title": {
@@ -25587,17 +25611,18 @@
     "pt": "Cine Alexandra",
     "es": "Cine Alexandra"
    },
+   "style": 2,
    "en": {
-    "hook": "Modest Castañé opened the Alexandra on Rambla Catalunya on 26 March 1949 with 1,051 seats. Why start the name with A?",
-    "more": "So it headed entertainment listings, a Castañé family trick. The first film was Fox's Sitting Pretty; the house stayed among the city's most distinguished first-run cinemas."
+    "hook": "This cinema opened in 1949 with 1,051 seats. Its name starting with A was no accident: it put the cinema near the top of the entertainment listings.",
+    "more": "It was a trick the Castañé family used in their other cinemas too. The first film shown was Sitting Pretty, a Fox comedy, and for years this was one of the smartest cinemas in town."
    },
    "pt": {
-    "hook": "Modest Castañé abriu o Alexandra na Rambla Catalunya em 26 de março de 1949 com 1.051 lugares. Por que começar o nome com A?",
-    "more": "Para encabeçar as listas de espetáculos, truque da família Castañé. O primeiro filme foi Sitting Pretty da Fox; a sala ficou entre as mais distintas de estreia da cidade."
+    "hook": "Este cinema abriu em 1949, com 1.051 lugares. O nome começar com A não era por acaso: assim ele aparecia entre os primeiros nas listas de programação.",
+    "more": "Era um truque que a família Castañé usava também nos outros cinemas. O primeiro filme foi Sitting Pretty, uma comédia da Fox, e por muitos anos este foi um dos cinemas mais elegantes da cidade."
    },
    "es": {
-    "hook": "Modest Castañé abrió el Alexandra en la Rambla Catalunya el 26 de marzo de 1949 con 1.051 localidades. ¿Por qué empezar el nombre con A?",
-    "more": "Para encabezar las listas de espectáculos, truco de la familia Castañé. La primera película fue Sitting Pretty de Fox; la sala quedó entre las más distinguidas de estreno de la ciudad."
+    "hook": "Este cine abrió en 1949, con 1.051 butacas. Que el nombre empezara por A no era casualidad: así salía entre los primeros en la cartelera.",
+    "more": "Era un truco que la familia Castañé usaba también en sus otros cines. La primera película fue Sitting Pretty, una comedia de la Fox, y durante años fue uno de los cines más distinguidos de la ciudad."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cine_Alexandra"
@@ -25610,17 +25635,18 @@
     "pt": "Carrer de Mallorca",
     "es": "Calle de Mallorca"
    },
+   "style": 2,
    "en": {
-    "hook": "Cerdà's letter-J street took the name Mallorca on 19 December 1863 after Víctor Balaguer's list. What conquest does it recall?",
-    "more": "Jaume I's taking of the island of Mallorca in 1229. Under the street from Passeig de Sant Joan toward El Clot runs the Madrid–French border high-speed tunnel."
+    "hook": "In Cerdà's plan for the Eixample, this street was simply called J. In 1863 it was named Mallorca, after the island conquered by King Jaume the First in 1229.",
+    "more": "The names came from a list drawn up by Víctor Balaguer. Under the street, from Passeig de Sant Joan to El Clot, runs the high-speed rail tunnel to France, which caused a big row over fears for the Sagrada Família."
    },
    "pt": {
-    "hook": "A rua letra J de Cerdà passou a chamar-se Mallorca em 19 de dezembro de 1863 na lista de Víctor Balaguer. Que conquista recorda?",
-    "more": "A de Jaume I à ilha de Mallorca em 1229. Sob a rua, do Passeig de Sant Joan ao Clot, corre o túnel da LAV Madrid–fronteira francesa."
+    "hook": "No plano de Cerdà para o Eixample, esta rua se chamava apenas J. Em 1863 ganhou o nome de Mallorca, a ilha conquistada pelo rei Jaime Primeiro em 1229.",
+    "more": "Os nomes vieram de uma lista preparada por Víctor Balaguer. Embaixo da rua, do Passeig de Sant Joan até El Clot, passa o túnel do trem de alta velocidade para a França, que gerou muita polêmica pelo medo de danos à Sagrada Família."
    },
    "es": {
-    "hook": "La calle letra J de Cerdà pasó a llamarse Mallorca el 19 de diciembre de 1863 en la lista de Víctor Balaguer. ¿Qué conquista recuerda?",
-    "more": "La de Jaume I a la isla de Mallorca en 1229. Bajo la calle, del Passeig de Sant Joan al Clot, corre el túnel de la LAV Madrid–frontera francesa."
+    "hook": "En el plan de Cerdà para el Eixample, esta calle se llamaba solo J. En 1863 recibió el nombre de Mallorca, la isla conquistada por Jaime Primero en 1229.",
+    "more": "Los nombres salieron de una lista de Víctor Balaguer. Bajo la calle, del paseo de Sant Joan hasta El Clot, pasa el túnel del tren de alta velocidad hacia Francia, que causó mucha polémica por el miedo a daños en la Sagrada Família."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Carrer_de_Mallorca"
@@ -25633,17 +25659,18 @@
     "pt": "Alexandra Teatre",
     "es": "Alexandra Teatro"
    },
+   "style": 2,
    "en": {
-    "hook": "In 2010 Ramon Colom and Josep Salvatella turned two Alexandra cinema rooms into a live stage. What opened the house on 8 July?",
-    "more": "Hermanos de baile, a tap–flamenco–hip-hop fusion by Raúl Ortega. Sala 1 held 360 seats after losing its first row for a 5.5 by 13 metre stage; the cinema–theatre mix was the point."
+    "hook": "In 2010 the Alexandra cinemas tried something new: films and live shows under one roof. Two of the screens were rebuilt with dressing rooms and a stage.",
+    "more": "In the biggest room the front row of seats was removed to make space for the stage, leaving 360 seats. The opening show was Hermanos de baile, a dance mix of tap, flamenco and hip hop."
    },
    "pt": {
-    "hook": "Em 2010 Ramon Colom e Josep Salvatella viraram duas salas do cinema Alexandra em palco ao vivo. O que abriu a casa em 8 de julho?",
-    "more": "Hermanos de baile, fusão de claquê, flamenco e hip hop de Raúl Ortega. A Sala 1 tinha 360 lugares após perder a primeira fila para um palco de 5,5 por 13 m."
+    "hook": "Em 2010 os cinemas Alexandra tentaram algo novo: filmes e espetáculos ao vivo no mesmo lugar. Duas das salas ganharam camarins e palco.",
+    "more": "Na sala maior tiraram a primeira fila de poltronas para abrir espaço para o palco, e ficaram 360 lugares. O espetáculo de estreia foi Hermanos de baile, uma mistura de sapateado, flamenco e hip hop."
    },
    "es": {
-    "hook": "En 2010 Ramon Colom y Josep Salvatella convirtieron dos salas del cine Alexandra en escenario en vivo. ¿Qué abrió la casa el 8 de julio?",
-    "more": "Hermanos de baile, fusión de claqué, flamenco y hip hop de Raúl Ortega. La Sala 1 tenía 360 localidades tras perder la primera fila por un escenario de 5,5 por 13 m."
+    "hook": "En 2010 los cines Alexandra probaron algo nuevo: cine y espectáculos en directo bajo el mismo techo. Dos de las salas se reformaron con camerinos y escenario.",
+    "more": "En la sala grande quitaron la primera fila de butacas para hacer sitio al escenario, y quedaron 360 localidades. El espectáculo de estreno fue Hermanos de baile, una mezcla de claqué, flamenco y hip hop."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Alexandra_Teatre",
@@ -25656,53 +25683,13 @@
    "skip": "event: 1957 Paranimf student protests at UB, not a street place"
   },
   "Q19256048": {
-   "title": {
-    "en": "Casa Domènech i Estapà",
-    "pt": "Casa Domènech i Estapà",
-    "es": "Casa Domènech i Estapà"
-   },
-   "en": {
-    "hook": "This mid-block house on Carrer de València stacks seven floors with an asymmetrical four-axis façade. What light volume climbs the left side?",
-    "more": "Timber galleries resting one on another from the first to the fifth floor. Central axes share a continuous balcony; the first and fifth break into single openings under ornamented round arches."
-   },
-   "pt": {
-    "hook": "Esta casa entre medianeras no Carrer de València sobe sete pisos com fachada assimétrica de quatro eixos. Que volume leve sobe à esquerda?",
-    "more": "Galerias de madeira empilhadas do primeiro ao quinto piso. Os eixos centrais compartilham um balcão corrido; o primeiro e o quinto abrem-se sob arcos de meio ponto ornamentados."
-   },
-   "es": {
-    "hook": "Esta casa entre medianeras en Carrer de València sube siete pisos con fachada asimétrica de cuatro ejes. ¿Qué volumen ligero sube a la izquierda?",
-    "more": "Galerías de madera apiladas del primero al quinto piso. Los ejes centrales comparten un balcón corrido; el primero y el quinto se abren bajo arcos de medio punto ornamentados."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Dom%C3%A8nech_i_Estap%C3%A0"
-   ],
-   "confidence": "medium (single Catalan source; description-led)"
+   "skip": "thin source: only a facade description, no story worth telling aloud"
   },
   "Q87347409": {
    "skip": "event: 4a edició Premis Sant Jordi de Cinematografia 1960, not a place"
   },
   "Q47170510": {
-   "title": {
-    "en": "Casa Gustau Peyra",
-    "pt": "Casa Gustau Peyra",
-    "es": "Casa Gustau Peyra"
-   },
-   "en": {
-    "hook": "This Mallorca 255 house stacks a stone ground floor of three columned portals under a double central tribune. How is the main door framed above?",
-    "more": "Three trilobed arches on the principal floor and a large ogee arch on the first, on a façade of three vertical axes with the entrance bay twice as wide as the sides."
-   },
-   "pt": {
-    "hook": "Esta casa no Mallorca 255 sobe um térreo de pedra com três portais colunados sob uma tribuna central dupla. Como a porta principal é emoldurada acima?",
-    "more": "Três arcos trilobados no principal e um grande arco conopial no primeiro, numa fachada de três eixos com o vão de entrada com o dobro da largura dos laterais."
-   },
-   "es": {
-    "hook": "Esta casa en Mallorca 255 alza una baja de piedra con tres portales columnados bajo una tribuna central doble. ¿Cómo se enmarca arriba la puerta principal?",
-    "more": "Tres arcos trilobulados en el principal y un gran arco conopial en el primero, en una fachada de tres ejes con el vano de entrada el doble de ancho que los laterales."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Gustau_Peyra"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "thin source: only a facade description, no story worth telling aloud"
   },
   "Q87743883": {
    "skip": "event: 6a edició Premis Sant Jordi de Cinematografia 1962, not a place"
@@ -25764,17 +25751,18 @@
     "pt": "Teatre Calderón (Ronda de Sant Antoni)",
     "es": "Teatro Calderón (Ronda de Sant Antoni)"
    },
+   "style": 2,
    "en": {
-    "hook": "This Ronda de Sant Antoni theatre opened on 1 November 1968 with Cervantes's Pedro de Urdemalas. What had the building been before?",
-    "more": "Cinema Walkyria, later Cine Rondas; after the last play on 6 January 1975 it returned as Cine Calderón. For two years it housed the Teatre Nacional de la Ciudad de Barcelona."
+    "hook": "Between 1968 and 1975, this old cinema on the Ronda was a theatre, the Calderón. It opened on the first of November 1968 with a play by Cervantes.",
+    "more": "In its first two years it was home to the city's national theatre. The last show was on the sixth of January 1975, and then the building went back to being a cinema."
    },
    "pt": {
-    "hook": "Este teatro da Ronda de Sant Antoni abriu em 1 de novembro de 1968 com Pedro de Urdemalas de Cervantes. O que o prédio fora antes?",
-    "more": "Cinema Walkyria, depois Cine Rondas; após a última peça em 6 de janeiro de 1975 voltou como Cine Calderón. Por dois anos foi sede do Teatre Nacional de la Ciudad de Barcelona."
+    "hook": "Entre 1968 e 1975, este antigo cinema da Ronda foi um teatro, o Calderón. Abriu em primeiro de novembro de 1968 com uma peça de Cervantes.",
+    "more": "Nos dois primeiros anos foi a sede do teatro nacional da cidade. A última apresentação foi em seis de janeiro de 1975, e depois o prédio voltou a ser cinema."
    },
    "es": {
-    "hook": "Este teatro de la Ronda de Sant Antoni abrió el 1 de noviembre de 1968 con Pedro de Urdemalas de Cervantes. ¿Qué había sido el edificio antes?",
-    "more": "Cine Walkyria, luego Cine Rondas; tras la última obra el 6 de enero de 1975 volvió como Cine Calderón. Durante dos años fue sede del Teatre Nacional de la Ciudad de Barcelona."
+    "hook": "Entre 1968 y 1975, este antiguo cine de la Ronda fue un teatro, el Calderón. Abrió el uno de noviembre de 1968 con una obra de Cervantes.",
+    "more": "Sus dos primeros años fue la sede del Teatro Nacional de la Ciudad de Barcelona. La última función fue el seis de enero de 1975, y después el edificio volvió a ser cine."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Teatre_Calder%C3%B3n_%28Ronda_de_Sant_Antoni%29"
@@ -25835,17 +25823,18 @@
     "pt": "Casa Leandre Bou",
     "es": "Casa Leandre Bou"
    },
+   "style": 2,
    "en": {
-    "hook": "Builder Leandre Bou ordered this Enric Granados–València corner from Antoni Serrallach in 1902. What did the 1925 reform add?",
-    "more": "A mansard storey by Josep Domènech i Mansana for Sofia Mansana. Semicircular glazed tribunes with trilobed lintels run up the façade beside the central door under a balustraded balcony."
+    "hook": "Look at the two big rounded glass galleries running up the front, one on each side. The house was designed in 1902 by Antoni Serrallach for a builder, Leandre Bou.",
+    "more": "Bou was born in L'Hospitalet in 1868 and died in Mendoza in 1942. In 1925 an extra floor was added under a sloping roof, for Sofia Mansana, a lawyer's widow."
    },
    "pt": {
-    "hook": "O construtor Leandre Bou encomendou esta esquina Enric Granados–València a Antoni Serrallach em 1902. O que a reforma de 1925 acrescentou?",
-    "more": "Uma mansarda de Josep Domènech i Mansana para Sofia Mansana. Tribunas semicirculares envidraçadas com lintéis trilobados sobem a fachada junto à porta central sob balcão com balaustrada."
+    "hook": "Repare nas duas grandes galerias envidraçadas e arredondadas que sobem pela fachada, uma de cada lado. A casa foi projetada em 1902 por Antoni Serrallach para um construtor, Leandre Bou.",
+    "more": "Bou nasceu em L'Hospitalet em 1868 e morreu em Mendoza em 1942. Em 1925 a casa ganhou mais um andar, sob um telhado inclinado, para Sofia Mansana, viúva de um advogado."
    },
    "es": {
-    "hook": "El constructor Leandre Bou encargó esta esquina Enric Granados–València a Antoni Serrallach en 1902. ¿Qué añadió la reforma de 1925?",
-    "more": "Una mansarda de Josep Domènech i Mansana para Sofia Mansana. Tribunas semicirculares acristaladas con dinteles trilobulados suben la fachada junto a la puerta central bajo balcón con balaustrada."
+    "hook": "Fíjate en las dos grandes tribunas acristaladas y redondeadas que suben por la fachada, una a cada lado. La casa la proyectó en 1902 Antoni Serrallach para un constructor, Leandre Bou.",
+    "more": "Bou nació en L'Hospitalet en 1868 y murió en Mendoza en 1942. En 1925 se le añadió una planta más, bajo una mansarda, para Sofia Mansana, viuda de un abogado."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Leandre_Bou"
@@ -26789,17 +26778,18 @@
     "pt": "Casa Maury-Parés",
     "es": "Casa Maury-Parés"
    },
+   "style": 2,
    "en": {
-    "hook": "Widowed Cuban bride Dolors Maury had Josep Artigas build rental flats at Mallorca 234 in 1882. Did the family ever live here?",
-    "more": "No; that helps explain the plain décor. Mayor Rius i Taulet signed the licence on 9 December 1882."
+    "hook": "Dolors Maury married in Cuba in 1844 and had nine children. In 1882, by then a widow, she had this block of rental flats built here, as an investment for the family.",
+    "more": "Neither she nor her family ever lived in it, which explains why it is so plainly decorated. Her son Pere was later made Marquis of Casa Maury by the Pope."
    },
    "pt": {
-    "hook": "A viúva cubana Dolors Maury mandou Josep Artigas erguer apartamentos de aluguel no Mallorca 234 em 1882. A família chegou a morar aqui?",
-    "more": "Não; isso ajuda a explicar a decoração sóbria. O prefeito Rius i Taulet assinou a licença em 9 de dezembro de 1882."
+    "hook": "Dolors Maury se casou em Cuba em 1844 e teve nove filhos. Em 1882, já viúva, mandou construir aqui este prédio de apartamentos para alugar, como patrimônio da família.",
+    "more": "Nem ela nem a família moraram aqui, e isso explica a decoração tão simples. O filho dela, Pere, ganhou depois do papa o título de marquês de Casa Maury."
    },
    "es": {
-    "hook": "La viuda cubana Dolors Maury encargó a Josep Artigas pisos de alquiler en Mallorca 234 en 1882. ¿Llegó a vivir aquí la familia?",
-    "more": "No; eso ayuda a explicar la escasa ornamentación. El alcalde Rius i Taulet firmó la licencia el 9 de diciembre de 1882."
+    "hook": "Dolors Maury se casó en Cuba en 1844 y tuvo nueve hijos. En 1882, ya viuda, hizo construir aquí este edificio de pisos de alquiler, como patrimonio de la familia.",
+    "more": "Ni ella ni su familia vivieron nunca aquí, y eso explica la decoración tan sencilla. Su hijo Pere recibió después del papa el título de marqués de Casa Maury."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Maury-Par%C3%A9s",
@@ -27142,17 +27132,18 @@
     "pt": "Igreja Esclaves del Sagrat Cor",
     "es": "Iglesia Esclavas del Sagrado Corazón"
    },
+   "style": 2,
    "en": {
-    "hook": "Eugenio Cendoya's Renaissance-inspired church at Mallorca 232 opened in 1952. What beatification did the inauguration mark?",
-    "more": "That of Rafaela Porras y Ayllón, founder of the congregation linked to the Shalom school on Rambla de Catalunya."
+    "hook": "This church opened in 1952, on the site of a warehouse belonging to the house next door. The opening coincided with the beatification of Rafaela Porras, who founded its congregation of nuns.",
+    "more": "Inside there is a single long hall under a rounded vault, lit by half-moon windows high in the side walls. The same congregation runs the Shalom school on Rambla de Catalunya."
    },
    "pt": {
-    "hook": "A igreja de inspiração renascentista de Eugenio Cendoya no Mallorca 232 abriu em 1952. Que beatificação a inauguração marcou?",
-    "more": "A de Rafaela Porras y Ayllón, fundadora da congregação ligada à escola Shalom na Rambla de Catalunya."
+    "hook": "Esta igreja abriu em 1952, no lugar de um armazém da casa ao lado. A inauguração coincidiu com a beatificação de Rafaela Porras, fundadora da congregação de freiras.",
+    "more": "Lá dentro há um único salão comprido sob uma abóbada arredondada, iluminado por janelas em meia-lua no alto das paredes. A mesma congregação mantém a escola Shalom, na Rambla de Catalunya."
    },
    "es": {
-    "hook": "La iglesia de inspiración renacentista de Eugenio Cendoya en Mallorca 232 abrió en 1952. ¿Qué beatificación marcó la inauguración?",
-    "more": "La de Rafaela Porras y Ayllón, fundadora de la congregación ligada a la escuela Shalom en la Rambla de Catalunya."
+    "hook": "Esta iglesia abrió en 1952, donde había un almacén de la casa de al lado. La inauguración coincidió con la beatificación de Rafaela Porras, fundadora de la congregación de monjas.",
+    "more": "Dentro hay una sola nave larga bajo una bóveda redondeada, iluminada por ventanales de medio punto en lo alto de los muros. La misma congregación tiene la escuela Shalom, en la Rambla de Catalunya."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_les_Esclaves_del_Sagrat_Cor_de_Jes%C3%BAs"
@@ -27769,17 +27760,18 @@
     "pt": "Porxo de Sant Antoni Abat",
     "es": "Porche de Sant Antoni Abat"
    },
+   "style": 2,
    "en": {
-    "hook": "This porch on Carrer de Sant Antoni Abat is what remains of a church destroyed in the Civil War, now inside Escola Pia de Sant Antoni.",
-    "more": "Antonians ran a hospital and convent by the wall from the 15th century; Piarists took over in 1806. Tragic Week fire in 1909 and Civil War destruction left this porch as BCIL."
+    "hook": "This porch is all that is left of the church of Sant Antoni Abat. From the fifteenth century, an order of canons ran a hospital here, right against the wall.",
+    "more": "They checked the health of travellers as they entered the city. The order died out in 1791, and the Piarist fathers took over the convent in 1806. The church was destroyed in the Civil War."
    },
    "pt": {
-    "hook": "Este alpendre no Carrer de Sant Antoni Abat é o que resta de uma igreja destruída na Guerra Civil, hoje dentro da Escola Pia de Sant Antoni.",
-    "more": "Antonianos tiveram hospital e convento junto à muralha desde o século XV; escolápios assumiram em 1806. O fogo da Setmana Tràgica de 1909 e a Guerra Civil deixaram este porxo como BCIL."
+    "hook": "Este pórtico é tudo o que restou da igreja de Sant Antoni Abat. Desde o século quinze, uma ordem de cônegos mantinha aqui um hospital, colado à muralha.",
+    "more": "Eles controlavam a saúde dos viajantes que entravam na cidade. A ordem se extinguiu em 1791, e os padres escolápios assumiram o convento em 1806. A igreja foi destruída na Guerra Civil."
    },
    "es": {
-    "hook": "Este porche en el Carrer de Sant Antoni Abat es lo que queda de una iglesia destruida en la Guerra Civil, hoy dentro de la Escola Pia de Sant Antoni.",
-    "more": "Antonianos tuvieron hospital y convento junto a la muralla desde el siglo XV; escolapios asumieron en 1806. El fuego de la Setmana Tràgica de 1909 y la Guerra Civil dejaron este porche como BCIL."
+    "hook": "Este porche es todo lo que queda de la iglesia de Sant Antoni Abat. Desde el siglo quince, una orden de canónigos tenía aquí un hospital, pegado a la muralla.",
+    "more": "Controlaban la salud de los viajeros que entraban en la ciudad. La orden se extinguió en 1791, y los escolapios se hicieron cargo del convento en 1806. La iglesia fue destruida en la Guerra Civil."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Porxo_de_Sant_Antoni_Abat"
@@ -28041,22 +28033,24 @@
     "pt": "Casa del General",
     "es": "Casa del General"
    },
+   "style": 2,
    "en": {
-    "hook": "On Sant Antoni Abat, a corner stone reads 1563: the Diputació del General built this house to tax goods at the portal. Who uses it now?",
-    "more": "The Piarist fathers. Ferdinand VII granted it to them in 1816 to enlarge the Escola Pia, a school use it still keeps."
+    "hook": "A stone on one corner bears the year 1563. This house was built to collect taxes on goods coming into the city through the Sant Antoni gate.",
+    "more": "On the twelfth of September 1714, Antoni de Villarroel signed the city's surrender here to the Bourbon troops. Since 1816 the house has been part of the Escola Pia school."
    },
    "pt": {
-    "hook": "Em Sant Antoni Abat, uma pedra de canto diz 1563: a Diputació del General erguera a casa para tributar mercadorias no portal. Quem a usa agora?",
-    "more": "Os padres escolápios. Fernando VII a cedeu a eles em 1816 para ampliar a Escola Pia, uso escolar que ainda mantém."
+    "hook": "Uma pedra numa das esquinas tem o ano de 1563. Esta casa foi construída para cobrar impostos das mercadorias que entravam na cidade pelo portal de Sant Antoni.",
+    "more": "Em doze de setembro de 1714, Antoni de Villarroel assinou aqui a rendição da cidade às tropas dos Bourbon. Desde 1816 a casa faz parte da escola dos padres escolápios."
    },
    "es": {
-    "hook": "En Sant Antoni Abat, una piedra de esquina dice 1563: la Diputació del General la construyó para gravar mercancías en el portal. ¿Quién la usa ahora?",
-    "more": "Los padres escolapios. Fernando VII se la cedió en 1816 para ampliar la Escola Pia, uso escolar que aún conserva."
+    "hook": "Una piedra en una esquina lleva el año 1563. Esta casa se construyó para cobrar impuestos a las mercancías que entraban en la ciudad por el portal de Sant Antoni.",
+    "more": "El doce de septiembre de 1714, Antoni de Villarroel firmó aquí la capitulación de la ciudad ante las tropas borbónicas. Desde 1816 forma parte de la Escuela Pía de los escolapios."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_del_General_%28Barcelona%29"
    ],
-   "confidence": "medium (single Catalan source)"
+   "confidence": "medium (single Catalan source)",
+   "care": "1714 surrender: state it as fact, serious tone, no political reading"
   },
   "Q114358360": {
    "skip": "disappeared: Casa-fàbrica Torner on Reina Amàlia 20-22"
@@ -28181,17 +28175,18 @@
     "pt": "Destilaria Tortras",
     "es": "Destilería Tortras"
    },
+   "style": 2,
    "en": {
-    "hook": "After an 1899 fire wrecked a house-factory on Cera, anisette maker Antoni Tortras bought part of the plot. Who designed his 1902–03 building?",
-    "more": "August Font i Carreras. The project split housing from the liquor factory and shop; administrative delays forced a revised permit in 1903."
+    "hook": "In 1899 a fire destroyed a house and factory on this street. Two years later Antoni Tortras, who made anise liqueurs, bought part of the land.",
+    "more": "In 1902 he asked to build here, to plans by August Font i Carreras: one part for homes, the other for the liqueur factory and its shop."
    },
    "pt": {
-    "hook": "Após um incêndio de 1899 arruinar uma casa-fábrica na Cera, o fabricante de anis Antoni Tortras comprou parte do lote. Quem projetou o prédio de 1902–03?",
-    "more": "August Font i Carreras. O projeto separava moradia da fábrica e loja de licores; atrasos administrativos forçaram uma licença revista em 1903."
+    "hook": "Em 1899 um incêndio destruiu uma casa com fábrica nesta rua. Dois anos depois, Antoni Tortras, que fazia licores de anis, comprou parte do terreno.",
+    "more": "Em 1902 ele pediu licença para construir aqui, com projeto de August Font i Carreras: uma parte para moradias, a outra para a fábrica de licores e sua loja."
    },
    "es": {
-    "hook": "Tras un incendio de 1899 que arruinó una casa-fábrica en Cera, el anisero Antoni Tortras compró parte del solar. ¿Quién diseñó su edificio de 1902–03?",
-    "more": "August Font i Carreras. El proyecto separaba vivienda de fábrica y tienda de licores; retrasos administrativos forzaron un permiso revisado en 1903."
+    "hook": "En 1899 un incendio destruyó una casa fábrica en esta calle. Dos años después, Antoni Tortras, que fabricaba licores anisados, compró parte del terreno.",
+    "more": "En 1902 pidió permiso para construir aquí, con proyecto de August Font i Carreras: una parte para viviendas y la otra para la fábrica de licores y su tienda."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Destil%C2%B7leria_Tortras"
@@ -28621,17 +28616,18 @@
     "pt": "Ronda de Sant Pau",
     "es": "Ronda de San Pablo"
    },
+   "style": 2,
    "en": {
-    "hook": "This ring road between Raval and Sant Antoni follows the 1389 wall line from Paral·lel to Ronda de Sant Antoni. What medieval gate does the name recall?",
-    "more": "An old Sant Pau portal opened seasonally near the street of the same name. The Raval wall grew here between the 14th and 15th centuries."
+    "hook": "This ronda is built over the wall of 1389, the one that closed in the Raval as the city kept growing. On one side is the Raval, on the other Sant Antoni.",
+    "more": "Its name recalls an old gate, the Sant Pau portal, which stood here near the end of Carrer de Sant Pau and was only opened at certain times of the year."
    },
    "pt": {
-    "hook": "Esta via entre Raval e Sant Antoni segue a muralha de 1389 do Paral·lel à Ronda de Sant Antoni. Que portal medieval o nome recorda?",
-    "more": "Um antigo portal de Sant Pau aberto por temporadas perto da rua homônima. A muralha do Raval cresceu aqui entre os séculos XIV e XV."
+    "hook": "Esta ronda foi construída sobre a muralha de 1389, a que fechou o Raval quando a cidade não parava de crescer. De um lado fica o Raval, do outro Sant Antoni.",
+    "more": "O nome lembra um antigo portal, o de Sant Pau, que ficava aqui perto do fim da Carrer de Sant Pau e só abria em certas épocas do ano."
    },
    "es": {
-    "hook": "Esta ronda entre Raval y Sant Antoni sigue la muralla de 1389 desde Paral·lel hasta Ronda de Sant Antoni. ¿Qué portal medieval recuerda el nombre?",
-    "more": "Un antiguo portal de Sant Pau abierto a temporadas cerca de la calle homónima. La muralla del Raval creció aquí entre los siglos XIV y XV."
+    "hook": "Esta ronda se construyó sobre la muralla de 1389, la que cerró el Raval cuando la ciudad no paraba de crecer. A un lado está el Raval, al otro Sant Antoni.",
+    "more": "El nombre recuerda un antiguo portal, el de Sant Pau, que estaba aquí cerca de la salida de la calle de Sant Pau y solo se abría por temporadas."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Ronda_de_San_Pablo"
@@ -28642,27 +28638,7 @@
    "skip": "institution: Federació Catalana de Futbol HQ, not a walkable place story"
   },
   "Q47170507": {
-   "title": {
-    "en": "Casa Joan Canas",
-    "pt": "Casa Joan Canas",
-    "es": "Casa Joan Canas"
-   },
-   "en": {
-    "hook": "Balmes 106 is an eclectic block with ground floor, mezzanine and four storeys. What crowns the painted-brick upper façade?",
-    "more": "A central bay window running through those levels. Three street portals open the stone-clad base that imitates ashlar."
-   },
-   "pt": {
-    "hook": "Balmes 106 é um prédio eclético com térreo, mezanino e quatro andares. O que coroa a fachada superior de tijolo pintado?",
-    "more": "Uma tribuna central que atravessa esses níveis. Três portais de rua abrem a base revestida de pedra que imita cantaria."
-   },
-   "es": {
-    "hook": "Balmes 106 es un bloque ecléctico con planta baja, entresuelo y cuatro pisos. ¿Qué corona la fachada superior de ladrillo pintado?",
-    "more": "Una tribuna central que recorre esos niveles. Tres portales abren la base pétrea que imita sillería."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Joan_Canas"
-   ],
-   "confidence": "medium (single Catalan source; thin on dated history)"
+   "skip": "thin source: only a facade description, no story worth telling aloud"
   },
   "Q11951029": {
    "title": {
@@ -28753,17 +28729,18 @@
     "pt": "Casa Puig i Cadafalch",
     "es": "Casa Puig i Cadafalch"
    },
+   "style": 2,
    "en": {
-    "hook": "At Provença 231, Josep Puig i Cadafalch remodelled this sober 1917 house for his mother-in-law. Which floor did the architect himself occupy?",
-    "more": "The second. Ground floor became a shop; he and his wife lived above, and he died here in 1956."
+    "hook": "This was the home of the architect Josep Puig i Cadafalch, and he died here in 1956. He remodelled the house in 1917 for his mother-in-law.",
+    "more": "He kept the three floors that already stood. The ground floor was let as a shop, and the floors above were for two families, one of them his own. Here he left his Gothic-style palaces behind for a plainer city home."
    },
    "pt": {
-    "hook": "Em Provença 231, Josep Puig i Cadafalch reformou esta casa sóbria de 1917 para a sogra. Que andar o próprio arquiteto ocupou?",
-    "more": "O segundo. O térreo virou comércio; ele e a mulher moravam acima, e ele morreu aqui em 1956."
+    "hook": "Esta foi a casa do arquiteto Josep Puig i Cadafalch, e ele morreu aqui em 1956. Ele reformou o prédio em 1917, a pedido da sogra.",
+    "more": "Manteve os três andares que já existiam. O térreo foi alugado para uma loja, e os andares de cima ficaram para duas famílias, uma delas a dele. Aqui ele deixou de lado os palácios de ar gótico por uma casa mais urbana."
    },
    "es": {
-    "hook": "En Provença 231, Josep Puig i Cadafalch reformó esta casa sobria de 1917 para su suegra. ¿Qué piso ocupó el propio arquitecto?",
-    "more": "El segundo. La planta baja fue un comercio; él y su esposa vivían arriba, y murió aquí en 1956."
+    "hook": "Esta fue la casa del arquitecto Josep Puig i Cadafalch, y murió aquí en 1956. La reformó en 1917 por encargo de su suegra.",
+    "more": "Conservó las tres plantas que ya había. La planta baja se alquiló para un comercio, y los pisos de arriba fueron para dos familias, una de ellas la suya. Aquí dejó atrás los palacios de aire gótico por una vivienda más urbana."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Puig_i_Cadafalch_%28Barcelona%29"
@@ -28852,17 +28829,18 @@
     "pt": "Mercat de Sant Antoni",
     "es": "Mercado de San Antonio"
    },
+   "style": 2,
    "en": {
-    "hook": "Antoni Rovira i Trias modelled this whole-block market on Les Halles; it opened in 1882. Who built the iron structure?",
-    "more": "La Maquinista Terrestre i Marítima. Fresh food, clothing Encants and the Sunday book fair share the site once occupied by the Sant Antoni bastion."
+    "hook": "This is the biggest market in Barcelona, and the first one built outside the old city. It opened in 1882, inspired by Les Halles in Paris.",
+    "more": "It is really three markets: fresh food, clothes, and books on Sundays. During its long refurbishment, digs found remains going back to the city's Roman beginnings, and you can visit them today."
    },
    "pt": {
-    "hook": "Antoni Rovira i Trias modelou este mercado de quarteirão inteiro nas Halles; abriu em 1882. Quem ergueu a estrutura de ferro?",
-    "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de roupa e a feira de livros de domingo dividem o sítio do antigo baluarte de Sant Antoni."
+    "hook": "Este é o maior mercado de Barcelona, e o primeiro construído fora da cidade velha. Abriu em 1882, inspirado no Les Halles de Paris.",
+    "more": "Na verdade são três mercados: comida fresca, roupa e livros aos domingos. Na longa reforma, as escavações acharam restos que vão até as origens romanas da cidade, e hoje dá para visitá-los."
    },
    "es": {
-    "hook": "Antoni Rovira i Trias modeló este mercado de manzana entera sobre Les Halles; abrió en 1882. ¿Quién levantó la estructura de hierro?",
-    "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de ropa y la feria dominical de libros comparten el solar del antiguo baluarte de Sant Antoni."
+    "hook": "Es el mercado más grande de Barcelona, y el primero que se construyó fuera de la ciudad antigua. Abrió en 1882, inspirado en Les Halles de París.",
+    "more": "En realidad son tres mercados: alimentos frescos, ropa y libros los domingos. En la larga reforma aparecieron restos que llegan hasta los orígenes romanos de la ciudad, y hoy se pueden visitar."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Mercat_de_Sant_Antoni",
@@ -29495,17 +29473,18 @@
     "pt": "Casa Bonaventura Isern",
     "es": "Casa Bonaventura Isern"
    },
+   "style": 2,
    "en": {
-    "hook": "On Parlament 34, Antoni Rovira i Rabassa built this house in 1881–1883 for 150,000 pesetas. Who was the wealthy client from Sant Pol de Mar?",
-    "more": "Bonaventura Isern i Ramon, married to Pau Roqueta. Her brother Tomàs had run clothing shops called A la ciudad de Barcelona."
+    "hook": "This house was built between 1881 and 1883 for Bonaventura Isern, a wealthy landowner from Sant Pol de Mar. The architect also acted as the builder, for a fixed price of 150,000 pesetas.",
+    "more": "Her brother Tomàs was a tailor with a ready-made clothing shop in the old city, called A la ciudad de Barcelona. Later he had two shops in Madrid."
    },
    "pt": {
-    "hook": "No Parlament 34, Antoni Rovira i Rabassa ergueu esta casa em 1881–1883 por 150.000 pesetas. Quem era a cliente rica de Sant Pol de Mar?",
-    "more": "Bonaventura Isern i Ramon, casada com Pau Roqueta. O irmão Tomàs tivera lojas de roupa chamadas A la ciudad de Barcelona."
+    "hook": "Esta casa foi construída entre 1881 e 1883 para Bonaventura Isern, uma rica proprietária de terras de Sant Pol de Mar. O arquiteto também foi o construtor, por um preço fechado de 150 mil pesetas.",
+    "more": "O irmão dela, Tomàs, era alfaiate e tinha uma loja de roupa pronta na cidade velha, chamada A la ciudad de Barcelona. Depois ele chegou a ter duas lojas em Madri."
    },
    "es": {
-    "hook": "En Parlament 34, Antoni Rovira i Rabassa levantó esta casa en 1881–1883 por 150.000 pesetas. ¿Quién era la cliente rica de Sant Pol de Mar?",
-    "more": "Bonaventura Isern i Ramon, casada con Pau Roqueta. Su hermano Tomàs había tenido tiendas de ropa llamadas A la ciudad de Barcelona."
+    "hook": "Esta casa se construyó entre 1881 y 1883 para Bonaventura Isern, una rica hacendada de Sant Pol de Mar. El arquitecto hizo también de constructor, por un precio cerrado de 150.000 pesetas.",
+    "more": "Su hermano Tomàs era sastre y tenía una tienda de ropa hecha en la ciudad vieja, llamada A la ciudad de Barcelona. Después llegó a tener dos tiendas en Madrid."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Isern"
@@ -29544,17 +29523,18 @@
     "pt": "Teatre Talia",
     "es": "Teatro Talía"
    },
+   "style": 2,
    "en": {
-    "hook": "Paral·lel 100 opened on 4 August 1900, closed in April 1987, then burned and was demolished. What did the city pay for the empty plot in January 2022?",
-    "more": "5.7 million euros, after two years of talks, for social housing and neighbourhood facilities. Earlier names include Delícies, Líric and El Trianon."
+    "hook": "On this corner stood the Talia theatre, opened in 1900, with stalls and two horseshoe-shaped balconies. Over the years it went by several names, Teatre Líric among them.",
+    "more": "It closed in April 1987, two months later it caught fire, and then it was torn down. In 2022 the city bought the empty plot to build social housing and neighbourhood facilities."
    },
    "pt": {
-    "hook": "O Paral·lel 100 abriu em 4 de agosto de 1900, fechou em abril de 1987, depois pegou fogo e foi demolido. Quanto a cidade pagou pelo solar em janeiro de 2022?",
-    "more": "5,7 milhões de euros, após dois anos de negociação, para habitação social e equipamentos de bairro. Nomes anteriores incluem Delícies, Líric e El Trianon."
+    "hook": "Nesta esquina ficava o teatro Talia, aberto em 1900, com plateia e dois balcões em forma de ferradura. Ao longo dos anos teve vários nomes, entre eles Teatre Líric.",
+    "more": "Fechou em abril de 1987, dois meses depois pegou fogo e acabou demolido. Em 2022 a prefeitura comprou o terreno vazio para construir moradia social e equipamentos para o bairro."
    },
    "es": {
-    "hook": "Paral·lel 100 abrió el 4 de agosto de 1900, cerró en abril de 1987, luego ardió y fue derribado. ¿Cuánto pagó la ciudad por el solar en enero de 2022?",
-    "more": "5,7 millones de euros, tras dos años de negociación, para vivienda social y equipamientos de barrio. Nombres previos incluyen Delicias, Lírico y El Trianón."
+    "hook": "En esta esquina estaba el teatro Talia, abierto en 1900, con platea y dos pisos en forma de herradura. Con los años tuvo varios nombres, entre ellos Teatro Lírico.",
+    "more": "Cerró en abril de 1987, dos meses después se incendió y acabó derribado. En 2022 el Ayuntamiento compró el solar vacío para hacer vivienda social y equipamientos de barrio."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Teatre_Talia_%28Barcelona%29",
@@ -29568,17 +29548,18 @@
     "pt": "Fàbrica Moreno Olivella",
     "es": "Fábrica Moreno Olivella"
    },
+   "style": 2,
    "en": {
-    "hook": "In 1881 nail-maker Andreu Olivella put an 18 CV steam boiler in a Parlament 30 shed. Who enlarged the plant in 1907–1917?",
-    "more": "Daughter Antònia with husband Laureano Moreno, to architect Josep Amargós's plans. By the 1940s Numbar espresso makers shared the premises."
+    "hook": "This factory made Paris points, thin nails cut by machine. In 1881 the nail maker Andreu Olivella asked permission to put an eighteen horsepower steam boiler in a shed here.",
+    "more": "His daughter Antònia and her husband, Laureano Moreno, kept enlarging it until 1917. In the 1940s they shared the space with a cooperative that made espresso machines."
    },
    "pt": {
-    "hook": "Em 1881 o fabricante de pregos Andreu Olivella pôs uma caldeira de 18 CV num galpão do Parlament 30. Quem ampliou a fábrica em 1907–1917?",
-    "more": "A filha Antònia com o marido Laureano Moreno, segundo planos de Josep Amargós. Nos anos 1940 a Numbar de cafeteiras expresso dividia o espaço."
+    "hook": "Esta fábrica fazia pontas de Paris, pregos finos feitos à máquina. Em 1881 o fabricante Andreu Olivella pediu licença para instalar aqui, num galpão, uma caldeira a vapor de dezoito cavalos.",
+    "more": "A filha dele, Antònia, e o marido, Laureano Moreno, foram aumentando a fábrica até 1917. Nos anos 1940 eles dividiam o espaço com uma cooperativa que fazia máquinas de café expresso."
    },
    "es": {
-    "hook": "En 1881 el fabricante de clavos Andreu Olivella puso una caldera de 18 CV en una nave del Parlament 30. ¿Quién amplió la fábrica en 1907–1917?",
-    "more": "La hija Antònia con su marido Laureano Moreno, según planos de Josep Amargós. En los años 1940 Numbar de cafeteras expreso compartía las instalaciones."
+    "hook": "Esta fábrica hacía puntas de París, clavos finos hechos a máquina. En 1881 el fabricante Andreu Olivella pidió permiso para instalar aquí, en una nave, una caldera de vapor de dieciocho caballos.",
+    "more": "Su hija Antònia y su marido, Laureano Moreno, la fueron ampliando hasta 1917. En los años cuarenta compartían el espacio con una cooperativa que fabricaba cafeteras exprés."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Moreno_Olivella"
@@ -29783,17 +29764,18 @@
     "pt": "Avinguda del Paral·lel",
     "es": "Avenida del Paralelo"
    },
+   "style": 2,
    "en": {
-    "hook": "This avenue from the Drassanes to Plaça Espanya follows latitude 41°22′34″ N. When was it officially opened?",
-    "more": "8 October 1894 in the Spanish source (11 October in English). It kept changing official names but people always called it el Paral·lel."
+    "hook": "This avenue owes its name to geography. It runs along a line of latitude, parallel to the equator, something no other street in Barcelona does.",
+    "more": "It was officially opened in October 1894. Its official name changed several times, but people always called it the Paral·lel, and it became the city's great street of theatres and cabarets."
    },
    "pt": {
-    "hook": "Esta avenida das Drassanes à Plaça Espanya segue a latitude 41°22′34″ N. Quando foi inaugurada oficialmente?",
-    "more": "Em 8 de outubro de 1894 na fonte espanhola (11 de outubro na inglesa). Mudou de nome oficial várias vezes, mas a gente sempre a chamou el Paral·lel."
+    "hook": "Esta avenida deve o nome à geografia. Ela segue uma linha de latitude, paralela ao equador, coisa que nenhuma outra rua de Barcelona faz.",
+    "more": "Foi inaugurada oficialmente em outubro de 1894. O nome oficial mudou várias vezes, mas o povo sempre a chamou de Paral·lel, e ela virou a grande rua dos teatros e cabarés da cidade."
    },
    "es": {
-    "hook": "Esta avenida desde las Atarazanas a Plaça Espanya sigue la latitud 41°22′34″ N. ¿Cuándo se inauguró oficialmente?",
-    "more": "El 8 de octubre de 1894 en la fuente española (11 de octubre en la inglesa). Cambió de nombre oficial varias veces, pero la gente siempre la llamó el Paral·lel."
+    "hook": "Esta avenida debe su nombre a la geografía. Sigue una línea de latitud, paralela al ecuador, algo que no hace ninguna otra calle de Barcelona.",
+    "more": "Se inauguró oficialmente en octubre de 1894. Su nombre oficial cambió varias veces, pero la gente siempre la llamó el Paralelo, y se convirtió en la gran calle de teatros y cabarets de la ciudad."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Avenida_del_Paralelo",
@@ -29901,17 +29883,18 @@
     "pt": "Estação Poble Sec",
     "es": "Estación Poble Sec"
    },
+   "style": 2,
    "en": {
-    "hook": "Under Paral·lel between Manso and Parlament, this L3 stop opened in 1975 as Parlamento on the IIIB section. When did it take today's name?",
-    "more": "1982, when IIIB merged into L3. Twin 94 m platforms sit side by side separated by a wall; entrances face Manso and Teodor Bonaplata."
+    "hook": "When this station opened in 1975, it was called Parlamento, like the street beside it. It belonged to a separate line that ran on its own back then.",
+    "more": "In 1982 that line was joined to the green line, and the station took the name of the neighbourhood, Poble Sec. Its two platforms lie side by side, separated by a wall."
    },
    "pt": {
-    "hook": "Sob o Paral·lel entre Manso e Parlament, esta parada da L3 abriu em 1975 como Parlamento no trecho IIIB. Quando adotou o nome atual?",
-    "more": "Em 1982, quando a IIIB se fundiu à L3. Plataformas gêmeas de 94 m ficam lado a lado separadas por uma parede; entradas em Manso e Teodor Bonaplata."
+    "hook": "Quando esta estação abriu, em 1975, ela se chamava Parlamento, como a rua ao lado. Fazia parte de uma linha separada, que na época funcionava sozinha.",
+    "more": "Em 1982 essa linha foi unida à linha verde, e a estação ganhou o nome do bairro, Poble Sec. As duas plataformas ficam lado a lado, separadas por uma parede."
    },
    "es": {
-    "hook": "Bajo el Paral·lel entre Manso y Parlament, esta parada de la L3 abrió en 1975 como Parlamento en el tramo IIIB. ¿Cuándo tomó el nombre actual?",
-    "more": "En 1982, al fusionarse la IIIB con la L3. Andenes gemelos de 94 m quedan lado a lado separados por un muro; accesos a Manso y Teodor Bonaplata."
+    "hook": "Cuando esta estación abrió, en 1975, se llamaba Parlamento, como la calle de al lado. Era parte de una línea separada, que entonces funcionaba por su cuenta.",
+    "more": "En 1982 esa línea se unió a la línea verde, y la estación tomó el nombre del barrio, Poble Sec. Sus dos andenes están uno junto al otro, separados por una pared."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Poble_Sec",
