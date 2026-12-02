@@ -1,0 +1,482 @@
+{
+ "batch": "bcn-r008",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q19256203",
+   "walk_m": 197,
+   "layer": 2,
+   "sources_file": "bcn-033.json",
+   "current": {
+    "title": {
+     "en": "Casa Pia Batlló",
+     "pt": "Casa Pia Batlló",
+     "es": "Casa Pia Batlló"
+    },
+    "en": {
+     "hook": "Rambla de Catalunya 71 is Vilaseca's 1892 corner house with turreted lookouts. What café filled the ground floor from 1924?",
+     "more": "El Oro del Rhin, where Anselm Toldrà's orchestra played and figures such as Lorca visited; it closed in 1969 and later became a bank branch."
+    },
+    "pt": {
+     "hook": "Rambla de Catalunya 71 é a casa de esquina de Vilaseca de 1892 com mirantes em torre. Que café ocupou o rés-do-chão a partir de 1924?",
+     "more": "El Oro del Rhin, com a orquestra de Anselm Toldrà e visitas como Lorca; fechou em 1969 e depois virou agência bancária."
+    },
+    "es": {
+     "hook": "Rambla de Catalunya 71 es la casa de esquina de Vilaseca de 1892 con miradores en torre. ¿Qué café ocupó la planta baja desde 1924?",
+     "more": "El Oro del Rhin, con la orquesta de Anselm Toldrà y visitas como Lorca; cerró en 1969 y luego fue sucursal bancaria."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pia_Batll%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "ground-floor bank/tenant may change: verify current shop before use"
+   }
+  },
+  {
+   "id": "Q8341599",
+   "walk_m": 199,
+   "layer": 3,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa Fargas",
+     "pt": "Casa Fargas",
+     "es": "Casa Fargas"
+    },
+    "en": {
+     "hook": "At Rambla de Catalunya 47, doctor Miquel Arcàngel Fargas hired Enric Sagnier in 1904 for a calm French-inspired house. Who was born and lived here?",
+     "more": "Politician and economist Ramon Trias i Fargas; a façade plaque marks it. The foundation that bears his name sits on the piano nobile."
+    },
+    "pt": {
+     "hook": "Na Rambla de Catalunya 47, o médico Miquel Arcàngel Fargas contratou Enric Sagnier em 1904 para uma casa serena de inspiração francesa. Quem nasceu e viveu aqui?",
+     "more": "O político e economista Ramon Trias i Fargas; uma placa na fachada o marca. A fundação com o seu nome fica no andar nobre."
+    },
+    "es": {
+     "hook": "En la Rambla de Catalunya 47, el médico Miquel Arcàngel Fargas encargó a Enric Sagnier en 1904 una casa serena de inspiración francesa. ¿Quién nació y vivió aquí?",
+     "more": "El político y economista Ramon Trias i Fargas; una placa en la fachada lo señala. La fundación que lleva su nombre ocupa el piso principal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Fargas"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "foundation HQ on piano nobile: confirm current use"
+   }
+  },
+  {
+   "id": "Q131932570",
+   "walk_m": 201,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Pi",
+     "pt": "Casa-fábrica Pi",
+     "es": "Casa-fábrica Pi"
+    },
+    "en": {
+     "hook": "Indianes maker Albert Pi sought dryer permits on Sant Antoni Abat from 1797, then bought onto Sant Climent. Who bought it at auction in 1828?",
+     "more": "Infantry sub-lieutenant Josep Borrell i Monreal, after creditors forced a sale in 1825. Pau Ribas later kept a textile shop here."
+    },
+    "pt": {
+     "hook": "O fabricante de indianas Albert Pi pediu licenças de estendedor no Sant Antoni Abat desde 1797 e comprou no Sant Climent. Quem a comprou em hasta em 1828?",
+     "more": "O subtenente de infantaria Josep Borrell i Monreal, após credores forçarem a venda em 1825. Pau Ribas depois teve loja de tecidos aqui."
+    },
+    "es": {
+     "hook": "El fabricante de indianas Albert Pi pidió permisos de tendedero en Sant Antoni Abat desde 1797 y compró en Sant Climent. ¿Quién la compró en subasta en 1828?",
+     "more": "El subteniente de infantería Josep Borrell i Monreal, tras forzar los acreedores la venta en 1825. Pau Ribas tuvo luego aquí una tienda de tejidos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pi"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q28125554",
+   "walk_m": 202,
+   "layer": 3,
+   "sources_file": "bcn-037.json",
+   "current": {
+    "title": {
+     "en": "Casa Pratjusà",
+     "pt": "Casa Pratjusà",
+     "es": "Casa Pratjusà"
+    },
+    "en": {
+     "hook": "At Rambla de Catalunya 25, twin attic turrets rise above the cornice. Who designed the house in 1892?",
+     "more": "Master builder Antoni Serra i Pujals, for Margarida Blanch i Romaní. It was built between 1892 and 1894 with a large central light well to the noble floor."
+    },
+    "pt": {
+     "hook": "Na Rambla de Catalunya 25, duas torres do sótão sobem além da cornija. Quem projetou a casa em 1892?",
+     "more": "O mestre de obras Antoni Serra i Pujals, para Margarida Blanch i Romaní. Foi construída entre 1892 e 1894, com um grande poço de luz central até o andar nobre."
+    },
+    "es": {
+     "hook": "En Rambla de Catalunya 25, dos torretas del ático sobresalen de la cornisa. ¿Quién diseñó la casa en 1892?",
+     "more": "El maestro de obras Antoni Serra i Pujals, para Margarida Blanch i Romaní. Se construyó entre 1892 y 1894, con un gran patio de luces central hasta la planta noble."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pratjus%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21568890",
+   "walk_m": 203,
+   "layer": 2,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa Heribert Pons",
+     "pt": "Casa Heribert Pons",
+     "es": "Casa Heribert Pons"
+    },
+    "en": {
+     "hook": "Rambla de Catalunya 19–21 is a Sezession-tinged modernista house with Arnau balcony allegories. Who built it in 1907–09?",
+     "more": "Alexandre Soler i March for industrialist Heribert Pons. It won first mention in the 1910 City contest; the Generalitat later used it for Economy."
+    },
+    "pt": {
+     "hook": "Rambla de Catalunya 19–21 é uma casa modernista de tom Sezession com alegorias de Arnau nos balcões. Quem a construiu em 1907–09?",
+     "more": "Alexandre Soler i March para o industrial Heribert Pons. Ganhou primeira menção no concurso municipal de 1910; a Generalitat depois a usou para Economia."
+    },
+    "es": {
+     "hook": "Rambla de Catalunya 19–21 es una casa modernista de eco Sezession con alegorías de Arnau en los balcones. ¿Quién la construyó en 1907–09?",
+     "more": "Alexandre Soler i March para el industrial Heribert Pons. Ganó primera mención en el concurso municipal de 1910; la Generalitat la usó luego para Economía."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Heribert_Pons",
+     "https://es.wikipedia.org/wiki/Casa_Heribert_Pons"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "government office use may change: verify current occupant before use"
+   }
+  },
+  {
+   "id": "Q11908700",
+   "walk_m": 205,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Bataclan (Barcelona)",
+     "pt": "Bataclan (Barcelona)",
+     "es": "Bataclan (Barcelona)"
+    },
+    "en": {
+     "hook": "At Paral·lel 85, a Recreo café-concert became Novelty music-hall before 1924. Who renamed it Bataclan after Paris?",
+     "more": "Francesc Serrano Arambul, then owner of El Molino. The Novelty years had drawn sailors and workers from Poble-sec and Sants."
+    },
+    "pt": {
+     "hook": "No Paral·lel 85, um café-concerto Recreo virou music-hall Novelty antes de 1924. Quem o rebatizou Bataclan à maneira de Paris?",
+     "more": "Francesc Serrano Arambul, então dono do El Molino. Os anos Novelty atraíam marinheiros e operários do Poble-sec e de Sants."
+    },
+    "es": {
+     "hook": "En Paral·lel 85, un café-concierto Recreo pasó a music-hall Novelty antes de 1924. ¿Quién lo rebautizó Bataclan al estilo de París?",
+     "more": "Francesc Serrano Arambul, entonces dueño de El Molino. Los años Novelty atrajeron marineros y obreros de Poble-sec y Sants."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Bataclan_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q28710750",
+   "walk_m": 206,
+   "layer": 3,
+   "sources_file": "bcn-036.json",
+   "current": {
+    "title": {
+     "en": "Casa Jaume Moysi",
+     "pt": "Casa Jaume Moysi",
+     "es": "Casa Jaume Moysi"
+    },
+    "en": {
+     "hook": "At Rambla de Catalunya 23, a Menorcan indiano built a house with a Cuban mahogany lift. Who was the architect?",
+     "more": "Manuel Comas i Thos designed it in 1892 for Jaume Moysi; it was built 1893–95. The Cardellach lift of Cuban mahogany was installed in 1902."
+    },
+    "pt": {
+     "hook": "Na Rambla de Catalunya 23, um indiano menorquino fez uma casa com elevador de mogno cubano. Quem foi o arquiteto?",
+     "more": "Manuel Comas i Thos projetou em 1892 para Jaume Moysi; construída em 1893–95. O elevador Cardellach de mogno cubano foi instalado em 1902."
+    },
+    "es": {
+     "hook": "En Rambla de Catalunya 23, un indiano menorquín hizo una casa con ascensor de caoba cubana. ¿Quién fue el arquitecto?",
+     "more": "Manuel Comas i Thos la diseñó en 1892 para Jaume Moysi; se construyó en 1893–95. El ascensor Cardellach de caoba cubana se instaló en 1902."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Jaume_Moysi"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q26821344",
+   "walk_m": 207,
+   "layer": 2,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Asols",
+     "pt": "Casa Asols",
+     "es": "Casa Asols"
+    },
+    "en": {
+     "hook": "Rambla de Catalunya 27 is often misread from a façade plaque as Arola. Who was the real promoter?",
+     "more": "Textile maker Climent Asols i Bovets. Francesc de Paula del Villar designed it in 1900; finished 1902. Sold in 1920, it later held a hostel and now a hotel."
+    },
+    "pt": {
+     "hook": "Rambla de Catalunya 27 costuma ser lida errado na placa da fachada como Arola. Quem foi o verdadeiro promotor?",
+     "more": "O fabricante de tecidos Climent Asols i Bovets. Francesc de Paula del Villar projetou em 1900; terminada em 1902. Vendida em 1920, depois foi pensão e hoje é hotel."
+    },
+    "es": {
+     "hook": "Rambla de Catalunya 27 se lee a menudo mal en la placa como Arola. ¿Quién fue el verdadero promotor?",
+     "more": "El fabricante de tejidos Climent Asols i Bovets. Francesc de Paula del Villar la diseñó en 1900; terminada en 1902. Vendida en 1920, luego fue hostal y hoy es hotel."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Asols",
+     "https://es.wikipedia.org/wiki/Casa_Asols"
+    ],
+    "confidence": "high (ca/es agree on Asols promoter and 1900–02); es names current hotel Praktik Rambla",
+    "validity": "hotel: confirm current hotel name before stating the occupant"
+   }
+  },
+  {
+   "id": "Q47170395",
+   "walk_m": 209,
+   "layer": 3,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa Almirall",
+     "pt": "Casa Almirall",
+     "es": "Casa Almirall"
+    },
+    "en": {
+     "hook": "At Joaquín Costa 33, Casa Almirall keeps curved Modernista doors and an Italian-marble bar. What cast-iron figure stands beside it?",
+     "more": "A female muse of the 1888 Universal Exhibition. The painted glass signs sit in the curved wooden lintels of both portals."
+    },
+    "pt": {
+     "hook": "No Joaquín Costa 33, a Casa Almirall guarda portas modernistas curvas e um balcão de mármore italiano. Que figura de ferro fundido fica ao lado?",
+     "more": "Uma musa feminina da Exposição Universal de 1888. Os letreiros em vidro pintado ficam nas ombreiras curvas de madeira dos dois portais."
+    },
+    "es": {
+     "hook": "En Joaquín Costa 33, Casa Almirall conserva puertas modernistas curvas y una barra de mármol italiano. ¿Qué figura de hierro fundido hay al lado?",
+     "more": "Una musa femenina de la Exposición Universal de 1888. Los rótulos de vidrio pintado van en los dinteles curvos de madera de ambos portales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Almirall"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living pub: confirm still open before use"
+   }
+  },
+  {
+   "id": "Q20106539",
+   "walk_m": 210,
+   "layer": 0,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "Todos Juntos Podemos Parar el SIDA",
+     "pt": "Todos Juntos Podemos Parar el SIDA",
+     "es": "Todos Juntos Podemos Parar el SIDA"
+    },
+    "en": {
+     "hook": "Beside MACBA in El Raval, Keith Haring painted this mural in 1989 to raise awareness of the AIDS epidemic.",
+     "more": "Haring, openly gay and diagnosed with HIV/AIDS in 1987, made more than fifty public works worldwide between 1982 and 1989 after starting in the New York subway."
+    },
+    "pt": {
+     "hook": "Ao lado do MACBA no Raval, Keith Haring pintou este mural em 1989 para alertar sobre a epidemia de AIDS.",
+     "more": "Haring, gay declarado e diagnosticado com HIV/AIDS em 1987, fez mais de cinquenta obras públicas no mundo entre 1982 e 1989, depois de começar no metrô de Nova York."
+    },
+    "es": {
+     "hook": "Junto al MACBA en el Raval, Keith Haring pintó este mural en 1989 para concienciar sobre la epidemia del SIDA.",
+     "more": "Haring, abiertamente gay y diagnosticado con VIH/SIDA en 1987, realizó más de cincuenta obras públicas en el mundo entre 1982 y 1989 tras empezar en el metro de Nueva York."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Todos_Juntos_Podemos_Parar_el_SIDA"
+    ],
+    "confidence": "medium (single English source)",
+    "care": "AIDS epidemic memorial mural: serious tone, no guessing question"
+   }
+  },
+  {
+   "id": "Q5755089",
+   "walk_m": 210,
+   "layer": 2,
+   "sources_file": "bcn-048.json",
+   "current": {
+    "title": {
+     "en": "Casa de la Caritat",
+     "pt": "Casa de la Caritat",
+     "es": "Casa de la Caridad"
+    },
+    "en": {
+     "hook": "This Raval complex on Montalegre began as a 14th-century monastery and later a Tridentine seminary; from 1803 to 1957 it ran as a charity hospice. What sits in the Pati de les Dones now?",
+     "more": "The CCCB. The Pati Manning holds the Diputació's CERC, and another wing houses Blanquerna's Faculty of Communication."
+    },
+    "pt": {
+     "hook": "Este conjunto do Raval em Montalegre começou como mosteiro do século XIV e depois seminário tridentino; de 1803 a 1957 foi hospício de caridade. O que há hoje no Pati de les Dones?",
+     "more": "O CCCB. O Pati Manning abriga o CERC da Diputació, e outra ala a Faculdade de Comunicação Blanquerna."
+    },
+    "es": {
+     "hook": "Este conjunto del Raval en Montalegre empezó como monasterio del siglo XIV y luego seminario tridentino; de 1803 a 1957 fue hospicio de caridad. ¿Qué hay hoy en el Pati de les Dones?",
+     "more": "El CCCB. El Pati Manning alberga el CERC de la Diputació, y otra ala la Facultad de Comunicación Blanquerna."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_de_la_Caritat_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Casa_de_la_Caridad_de_Barcelona"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "institutional tenants may change: confirm CCCB/CERC/Blanquerna still here"
+   }
+  },
+  {
+   "id": "Q111598640",
+   "walk_m": 211,
+   "layer": 3,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Sagrera",
+     "pt": "Casa-fábrica Sagrera",
+     "es": "Casa-fábrica Sagrera"
+    },
+    "en": {
+     "hook": "Cotton spinner Salvador Sagrera raised a U-plan house-factory on Reina Amàlia from 1838. What power did he install in 1844?",
+     "more": "A 12 CV steam engine. Only number 13 survives of the pair; Joan Vilà i Geliu drew the first block."
+    },
+    "pt": {
+     "hook": "O fiador de algodão Salvador Sagrera ergueu uma casa-fábrica em U na Reina Amàlia a partir de 1838. Que potência instalou em 1844?",
+     "more": "Um motor a vapor de 12 CV. Só o número 13 sobrevive do par; Joan Vilà i Geliu desenhou o primeiro bloco."
+    },
+    "es": {
+     "hook": "El hilador de algodón Salvador Sagrera levantó una casa-fábrica en U en Reina Amàlia desde 1838. ¿Qué potencia instaló en 1844?",
+     "more": "Una máquina de vapor de 12 CV. Solo sobrevive el número 13 del par; Joan Vilà i Geliu dibujó el primer bloque."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sagrera"
+    ],
+    "confidence": "medium (single Catalan source; partial survival)"
+   }
+  },
+  {
+   "id": "Q47171092",
+   "walk_m": 216,
+   "layer": 3,
+   "sources_file": "bcn-086.json",
+   "current": {
+    "title": {
+     "en": "Escoles Municipals (Calàbria)",
+     "pt": "Escoles Municipals (Calàbria)",
+     "es": "Escuelas Municipales (Calàbria)"
+    },
+    "en": {
+     "hook": "Lluís Callén designed this Calàbria 25 school block in 1907. What adult-education centre has occupied it since 1990?",
+     "more": "Aula de Formació d'Adults Pere Calders, previously based at Plaça Espanya. The façade has five ground-floor axes and four above around a central portal."
+    },
+    "pt": {
+     "hook": "Lluís Callén projetou este bloco escolar do Calàbria 25 em 1907. Que centro de formação de adultos o ocupa desde 1990?",
+     "more": "Aula de Formació d'Adults Pere Calders, antes na Plaça Espanya. A fachada tem cinco eixos no térreo e quatro acima em torno do portal central."
+    },
+    "es": {
+     "hook": "Lluís Callén diseñó este bloque escolar de Calàbria 25 en 1907. ¿Qué centro de formación de adultos lo ocupa desde 1990?",
+     "more": "Aula de Formació d'Adults Pere Calders, antes en Plaça Espanya. La fachada tiene cinco ejes en planta baja y cuatro arriba en torno al portal central."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Escoles_Municipals_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living school use: confirm Pere Calders adult classroom still here before use"
+   }
+  },
+  {
+   "id": "Q47170845",
+   "walk_m": 217,
+   "layer": 2,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Santa Madrona del Poble-sec",
+     "pt": "Santa Madrona del Poble-sec",
+     "es": "Santa Madrona del Poble-sec"
+    },
+    "en": {
+     "hook": "On Tapioles 10, rector Joan Martí opened this parish church on 24 May 1888. Which royal party attended the inauguration?",
+     "more": "Queen-regent Maria Cristina, the future Alfonso XIII, his sisters, ministers and bishops from Barcelona to Potosí. The definitive altar arrived on 11 January 1898."
+    },
+    "pt": {
+     "hook": "Em Tapioles 10, o pároco Joan Martí inaugurou esta igreja paroquial em 24 de maio de 1888. Que comitiva real esteve presente?",
+     "more": "A rainha-regente Maria Cristina, o futuro Afonso XIII, as irmãs, ministros e bispos de Barcelona a Potosí. O altar definitivo chegou em 11 de janeiro de 1898."
+    },
+    "es": {
+     "hook": "En Tapioles 10, el rector Joan Martí inauguró esta iglesia parroquial el 24 de mayo de 1888. ¿Qué séquito real asistió?",
+     "more": "La reina regente María Cristina, el futuro Alfonso XIII, sus hermanas, ministros y obispos de Barcelona a Potosí. El altar definitivo llegó el 11 de enero de 1898."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Santa_Madrona_del_Poble-sec"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q30037349",
+   "walk_m": 217,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Cine Alexis",
+     "pt": "Cine Alexis",
+     "es": "Cine Alexis"
+    },
+    "en": {
+     "hook": "Inside Cinema Alexandra, Modest Castañé opened Cine Alexis on 10 March 1954. What Norman McLaren film inaugurated the screen?",
+     "more": "Mosaico en relieve. It later ran as a theatre (1955), closed by court order 1963–69, then as art-house Alexis 143; from 2006 it was Alexandra's fourth hall until 19 December 2013."
+    },
+    "pt": {
+     "hook": "Dentro do Cinema Alexandra, Modest Castañé abriu o Cine Alexis em 10 de março de 1954. Que filme de Norman McLaren inaugurou a tela?",
+     "more": "Mosaico en relieve. Depois foi teatro (1955), fechou por sentença 1963–69, depois sala de arte Alexis 143; desde 2006 foi a quarta sala do Alexandra até 19 de dezembro de 2013."
+    },
+    "es": {
+     "hook": "Dentro del Cinema Alexandra, Modest Castañé abrió el Cine Alexis el 10 de marzo de 1954. ¿Qué película de Norman McLaren inauguró la pantalla?",
+     "more": "Mosaico en relieve. Luego fue teatro (1955), cerrado por sentencia 1963–69, después sala de arte Alexis 143; desde 2006 fue la cuarta sala del Alexandra hasta el 19 de diciembre de 2013."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Alexis"
+    ],
+    "confidence": "medium (single Catalan source; closed)"
+   }
+  },
+  {
+   "id": "Q127324974",
+   "walk_m": 218,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Cases Godó-Lallana",
+     "pt": "Cases Godó-Lallana",
+     "es": "Casas Godó-Lallana"
+    },
+    "en": {
+     "hook": "On Rambla de Catalunya 112–114 and Rosselló 243–245, Josep Majó designed three houses in 1900. Who commissioned them?",
+     "more": "Publisher Ramon Godó i Lallana, in his wife Rosa Valls's name, his mother Antònia Lallana's, and his own for number 245."
+    },
+    "pt": {
+     "hook": "Na Rambla de Catalunya 112–114 e Rosselló 243–245, Josep Majó projetou três casas em 1900. Quem as encomendeu?",
+     "more": "O editor Ramon Godó i Lallana, em nome da mulher Rosa Valls, da mãe Antònia Lallana e no próprio para o número 245."
+    },
+    "es": {
+     "hook": "En Rambla de Catalunya 112–114 y Rosselló 243–245, Josep Majó diseñó tres casas en 1900. ¿Quién las encargó?",
+     "more": "El editor Ramon Godó i Lallana, a nombre de su esposa Rosa Valls, de su madre Antònia Lallana y en el suyo para el 245."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_God%C3%B3-Lallana"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

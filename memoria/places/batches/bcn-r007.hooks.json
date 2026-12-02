@@ -1,0 +1,383 @@
+{
+ "batch": "bcn-r007",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q24653511": {
+   "title": {
+    "en": "Sant Ramon de Penyafort church",
+    "pt": "Igreja de Sant Ramon de Penyafort",
+    "es": "Iglesia de San Raimundo de Peñafort"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This Gothic church was built in the fourteenth and fifteenth centuries somewhere else. Between 1882 and 1888 the Dominican nuns had it taken down and rebuilt here, on Rambla de Catalunya.",
+    "more": "They moved the cloister and the chapter house too. The architect Joan Martorell changed the layout and gave the church a new front in Gothic revival style."
+   },
+   "pt": {
+    "hook": "Esta igreja gótica foi construída nos séculos catorze e quinze em outro lugar. Entre 1882 e 1888 as freiras dominicanas a desmontaram e reconstruíram aqui, na Rambla de Catalunya.",
+    "more": "Trouxeram também o claustro e a sala do capítulo. O arquiteto Joan Martorell mudou a disposição e deu à igreja uma fachada nova, imitando o gótico."
+   },
+   "es": {
+    "hook": "Esta iglesia gótica se construyó en los siglos catorce y quince en otro lugar. Entre 1882 y 1888 las monjas dominicas la desmontaron y la reconstruyeron aquí, en la Rambla de Catalunya.",
+    "more": "Trasladaron también el claustro y la sala capitular. El arquitecto Joan Martorell cambió la distribución y le dio una fachada nueva de estilo neogótico."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Ramon_de_Penyafort_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Raimundo_de_Pe%C3%B1afort_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q11951057": {
+   "title": {
+    "en": "Teatre del Raval",
+    "pt": "Teatre del Raval",
+    "es": "Teatro del Raval"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This theatre sits inside the parish rooms of the Carme church. Its Italian-style stage was built in 1935, together with the parish centre.",
+    "more": "The parish dates from 1835, in an old monastery destroyed in the Tragic Week of 1909. The new church, by Josep Maria Pericas, a pupil of Gaudí, opened in 1913."
+   },
+   "pt": {
+    "hook": "Este teatro fica dentro das salas paroquiais da igreja do Carme. O palco à italiana foi construído em 1935, junto com o centro paroquial.",
+    "more": "A paróquia é de 1835 e funcionava num antigo mosteiro destruído na Semana Trágica de 1909. A igreja nova, de Josep Maria Pericas, discípulo de Gaudí, abriu em 1913."
+   },
+   "es": {
+    "hook": "Este teatro está dentro de los locales parroquiales de la iglesia del Carme. Su escenario a la italiana se construyó en 1935, junto con el centro parroquial.",
+    "more": "La parroquia data de 1835 y estaba en un antiguo monasterio destruido en la Semana Trágica de 1909. La iglesia nueva, de Josep Maria Pericas, discípulo de Gaudí, abrió en 1913."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Teatro_del_Raval"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "theatre programme: verify before sessions"
+  },
+  "Q19367829": {
+   "title": {
+    "en": "Casa-fàbrica Rogent-Lloberas",
+    "pt": "Casa-fábrica Rogent-Lloberas",
+    "es": "Casa-fábrica Rogent-Lloberas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1802 a wool weaver, Joaquim Lloberas, bought a house nearby, on Carrer de les Carretes. Later his son Francesc owned this house and factory on Reina Amàlia.",
+    "more": "Since 2018 it has been protected as part of the industrial heritage of the Raval, the houses and factories that filled this neighbourhood in the 1800s."
+   },
+   "pt": {
+    "hook": "Em 1802 um tecelão de lã, Joaquim Lloberas, comprou uma casa aqui perto, na Carrer de les Carretes. Mais tarde o filho dele, Francesc, foi dono desta casa com fábrica na Reina Amàlia.",
+    "more": "Desde 2018 ela é protegida como parte do patrimônio industrial do Raval, as casas e fábricas que encheram este bairro no século dezenove."
+   },
+   "es": {
+    "hook": "En 1802 un tejedor de lana, Joaquim Lloberas, compró una casa aquí cerca, en la calle de les Carretes. Más tarde su hijo Francesc fue dueño de esta casa fábrica de la Reina Amàlia.",
+    "more": "Desde 2018 está protegida como parte del patrimonio industrial del Raval, las casas y fábricas que llenaron este barrio en el siglo diecinueve."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rogent-Lloberas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q63536451": {
+   "title": {
+    "en": "Banco de Bilbao building",
+    "pt": "Edifício do Banco de Bilbao",
+    "es": "Edificio del Banco de Bilbao"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This corner of Plaça de Catalunya was built for the Banco de Bilbao between 1946 and 1952, to designs by Eugenio Cendoya.",
+    "more": "The main front rises on the cut corner, crowned by a tower. It was restored between 2001 and 2006, and in 2016 a Zara shop moved in."
+   },
+   "pt": {
+    "hook": "Esta esquina da Plaça de Catalunya foi construída para o Banco de Bilbao entre 1946 e 1952, com projeto de Eugenio Cendoya.",
+    "more": "A fachada principal fica na esquina chanfrada, coroada por uma torre. O prédio foi restaurado entre 2001 e 2006, e em 2016 uma loja da Zara se instalou aqui."
+   },
+   "es": {
+    "hook": "Esta esquina de la plaza de Catalunya se construyó para el Banco de Bilbao entre 1946 y 1952, con proyecto de Eugenio Cendoya.",
+    "more": "La fachada principal está en el chaflán, rematada por una torre. Se restauró entre 2001 y 2006, y en 2016 se instaló aquí una tienda de Zara."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Edificio_del_Banco_de_Bilbao_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living retail (Zara): verify the shop still occupies the building before narrating as open"
+  },
+  "Q11951003": {
+   "title": {
+    "en": "Teatre Circ Olympia",
+    "pt": "Teatre Circ Olympia",
+    "es": "Teatro-Circo Olympia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On this corner stood the Olympia, a permanent circus with room for six thousand people. From 1924 to 1947 it staged everything: circus, opera, zarzuela, revue, boxing and wrestling.",
+    "more": "Because of its size and its equipment, people called it the Liceu of the Paral·lel, after the city's opera house. Its ring could be flooded with 300,000 litres of water. It was torn down in 1947."
+   },
+   "pt": {
+    "hook": "Nesta esquina ficava o Olympia, um circo permanente para seis mil pessoas. De 1924 a 1947 apresentou de tudo: circo, ópera, zarzuela, revista, boxe e luta livre.",
+    "more": "Pelo tamanho e pelas instalações, era chamado de Liceu do Paral·lel, como a ópera da cidade. O picadeiro podia ser inundado com 300 mil litros de água. Foi demolido em 1947."
+   },
+   "es": {
+    "hook": "En esta esquina estaba el Olympia, un circo estable con capacidad para seis mil personas. De 1924 a 1947 ofreció de todo: circo, ópera, zarzuela, revista, boxeo y lucha libre.",
+    "more": "Por su tamaño y sus instalaciones lo llamaban el Liceu del Paral·lel, como la ópera de la ciudad. Su pista podía inundarse con 300.000 litros de agua. Se derribó en 1947."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Circ_Olympia",
+    "https://es.wikipedia.org/wiki/Teatro-Circo_Olympia"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q5638091": {
+   "title": {
+    "en": "Can Damians",
+    "pt": "Can Damians",
+    "es": "Can Damians"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was the department store of the Damians family, who made metal pieces like lamps, railings and decorative figures. It was finished in 1915, in reinforced concrete.",
+    "more": "In 1916 it won the city's prize for shops. Look up at the rounded glass galleries and the two caryatids at the top, Labour and Study. It is still a department store today."
+   },
+   "pt": {
+    "hook": "Esta era a loja de departamentos da família Damians, que fabricava peças de metal como lustres, grades e figuras decorativas. Ficou pronta em 1915, em concreto armado.",
+    "more": "Em 1916 ganhou o prêmio da prefeitura para lojas. Olhe as galerias de vidro arredondadas e as duas cariátides lá no alto, o Trabalho e o Estudo. Ainda hoje é uma loja de departamentos."
+   },
+   "es": {
+    "hook": "Estos eran los almacenes de la familia Damians, que fabricaba piezas de metal como lámparas, rejas y figuras decorativas. Se terminaron en 1915, en hormigón armado.",
+    "more": "En 1916 ganaron el premio municipal de establecimientos. Mira arriba las tribunas de cristal redondeadas y las dos cariátides, el Trabajo y el Estudio. Hoy siguen siendo unos grandes almacenes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Can_Damians",
+    "https://es.wikipedia.org/wiki/Can_Damians"
+   ],
+   "confidence": "medium (Catalan and Spanish; prize year 1916 from ca, completion 1915 from es)",
+   "validity": "department store C&A: verify the retailer still occupies Can Damians before naming it"
+  },
+  "Q123899196": {
+   "title": {
+    "en": "Casa Pere Moragas",
+    "pt": "Casa Pere Moragas",
+    "es": "Casa Pere Moragas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1853 a carpenter, a lamp maker and a silversmith set out to build a big block of flats on these new streets. The plan fell apart.",
+    "more": "A starch maker, Pere Moragas, bought the unfinished plot, foundations included, and completed this house. His starch factory worked here for some years."
+   },
+   "pt": {
+    "hook": "Em 1853 um carpinteiro, um funileiro e um ourives resolveram construir um grande prédio de apartamentos nestas ruas novas. O plano não deu certo.",
+    "more": "Um fabricante de amido, Pere Moragas, comprou o terreno inacabado, com os alicerces, e terminou esta casa. A fábrica de amido dele funcionou aqui por alguns anos."
+   },
+   "es": {
+    "hook": "En 1853 un carpintero, un lampista y un platero se propusieron levantar un gran bloque de pisos en estas calles nuevas. El plan fracasó.",
+    "more": "Un fabricante de almidón, Pere Moragas, compró el solar inacabado, con los cimientos, y terminó esta casa. Su fábrica de almidón funcionó aquí algunos años."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Moragas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q141727383": {
+   "title": {
+    "en": "Casa Benet Vila",
+    "pt": "Casa Benet Vila",
+    "es": "Casa Benet Vila"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A soap maker, Benet Vila, built this house in 1859, with a ground floor and four storeys.",
+    "more": "A plaque recalls that at the end of the nineteenth century it was home to a society of the working women of Barcelona."
+   },
+   "pt": {
+    "hook": "Um fabricante de sabão, Benet Vila, construiu esta casa em 1859, com térreo e quatro andares.",
+    "more": "Uma placa lembra que, no fim do século dezenove, ela abrigou uma sociedade das mulheres trabalhadoras de Barcelona."
+   },
+   "es": {
+    "hook": "Un fabricante de jabón, Benet Vila, construyó esta casa en 1859, con planta baja y cuatro pisos.",
+    "more": "Una placa recuerda que, a finales del siglo diecinueve, aquí tuvo su sede una sociedad de mujeres trabajadoras de Barcelona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Benet_Vila"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6034057": {
+   "title": {
+    "en": "Raffel Pagès Hairdressing History Museum",
+    "pt": "Museu da História da Cabeleireira Raffel Pagès",
+    "es": "Museo de Historia de la Peluquería Raffel Pagès"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This museum keeps the collection of the hair stylist Raffel Pagès, gathered over decades from all over the world. It has been open since 2000.",
+    "more": "It holds more than five thousand tools and over two thousand books on the history of hairdressing, from prehistory to today."
+   },
+   "pt": {
+    "hook": "Este museu guarda a coleção do cabeleireiro Raffel Pagès, reunida durante décadas pelo mundo todo. Está aberto desde 2000.",
+    "more": "São mais de cinco mil utensílios e mais de dois mil livros sobre a história do cabelo e dos cabeleireiros, da pré-história até hoje."
+   },
+   "es": {
+    "hook": "Este museo guarda la colección del estilista Raffel Pagès, reunida durante décadas por todo el mundo. Está abierto desde 2000.",
+    "more": "Tiene más de cinco mil utensilios y más de dos mil libros sobre la historia de la peluquería, desde la prehistoria hasta hoy."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Museu_de_la_Hist%C3%B2ria_de_la_Perruqueria_Raffel_Pag%C3%A8s",
+    "https://es.wikipedia.org/wiki/Museo_de_Historia_de_la_Peluquer%C3%ADa"
+   ],
+   "confidence": "medium (ca/es conflict on collecting years)",
+   "validity": "living museum: confirm still open at stated address before use"
+  },
+  "Q47166690": {
+   "skip": "thin source: only a facade description, no story worth telling aloud"
+  },
+  "Q11951004": {
+   "title": {
+    "en": "Teatre Còmic",
+    "pt": "Teatre Còmic",
+    "es": "Teatro Cómico"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A theatre opened here on the twenty-first of June 1905, and everyone called it the palace of revue.",
+    "more": "Operetta, farce and zarzuela played here too, with countless stars, Raquel Meller among them. It closed on the sixteenth of May 1962, because the building was in poor condition."
+   },
+   "pt": {
+    "hook": "Aqui abriu um teatro em 21 de junho de 1905, e todo mundo o chamava de palácio da revista.",
+    "more": "Também havia opereta, comédia e zarzuela, com inúmeras estrelas, entre elas Raquel Meller. Fechou em 16 de maio de 1962, porque o prédio estava em mau estado."
+   },
+   "es": {
+    "hook": "Aquí abrió un teatro el 21 de junio de 1905, y todo el mundo lo llamaba el palacio de la revista.",
+    "more": "También hubo opereta, astracanada y zarzuela, con infinidad de estrellas, entre ellas Raquel Meller. Cerró el 16 de mayo de 1962, por el mal estado del edificio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_C%C3%B2mic"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11681784": {
+   "title": {
+    "en": "Farmàcia Bolós",
+    "pt": "Farmàcia Bolós",
+    "es": "Farmacia Bolós"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This pharmacy opened on the eleventh of January 1902. Look at the door: three wooden panels with leaded glass showing an orange tree.",
+    "more": "The architect Antoni de Falguera designed the decoration for the first owner, Antoni Novellas. In 1927 he sold it to Antoni de Bolós, whose name it still carries."
+   },
+   "pt": {
+    "hook": "Esta farmácia abriu em 11 de janeiro de 1902. Repare na porta: três painéis de madeira com vitral mostrando uma laranjeira.",
+    "more": "O arquiteto Antoni de Falguera desenhou a decoração para o primeiro dono, Antoni Novellas. Em 1927 ele a vendeu a Antoni de Bolós, cujo nome ela ainda leva."
+   },
+   "es": {
+    "hook": "Esta farmacia abrió el 11 de enero de 1902. Fíjate en la puerta: tres paneles de madera con vidrio emplomado que muestran un naranjo.",
+    "more": "El arquitecto Antoni de Falguera diseñó la decoración para el primer dueño, Antoni Novellas. En 1927 la vendió a Antoni de Bolós, cuyo nombre todavía lleva."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Bol%C3%B3s",
+    "https://es.wikipedia.org/wiki/Farmacia_Bol%C3%B3s"
+   ],
+   "confidence": "high (ca/es agree; ca gives exact opening date)",
+   "validity": "living pharmacy: confirm still operating as Bolós before naming"
+  },
+  "Q17598779": {
+   "title": {
+    "en": "Colmado Quílez",
+    "pt": "Colmado Quílez",
+    "es": "Colmado Quílez"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This grocery opened in 1940, when Julià Quílez and Josep Múrria took over an older food shop on this corner.",
+    "more": "Three years later Múrria left to open his own shop. In 1974 Andrés Lafuente took over and enlarged it around the corner. The original display cabinet survives."
+   },
+   "pt": {
+    "hook": "Esta mercearia abriu em 1940, quando Julià Quílez e Josep Múrria assumiram uma antiga loja de comida nesta esquina.",
+    "more": "Três anos depois Múrria saiu para abrir a própria loja. Em 1974 Andrés Lafuente ficou com o negócio e o ampliou pela esquina. A vitrine original ainda está lá."
+   },
+   "es": {
+    "hook": "Este colmado abrió en 1940, cuando Julià Quílez y Josep Múrria se quedaron con una antigua tienda de comestibles de esta esquina.",
+    "more": "Tres años después Múrria se fue para abrir su propia tienda. En 1974 Andrés Lafuente se hizo con el negocio y lo amplió por el chaflán. El aparador original se conserva."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Colmado_Qu%C3%ADlez"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living grocery: confirm Quílez still trades and floor area after 2014 split"
+  },
+  "Q47170521": {
+   "title": {
+    "en": "Casa Bosch i Alsina",
+    "pt": "Casa Bosch i Alsina",
+    "es": "Casa Bosch i Alsina"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1891 a doctor who was also a textile maker, Ròmul Bosch i Alsina, built this corner house on Plaça de Catalunya. It held the office of his spinning and weaving factory.",
+    "more": "Inside, a mahogany lift installed in 1919 still runs. The block was restored in 1982."
+   },
+   "pt": {
+    "hook": "Em 1891 um médico que também era fabricante têxtil, Ròmul Bosch i Alsina, construiu esta casa de esquina na Plaça de Catalunya. Aqui ficava o escritório da sua fábrica de fiação e tecelagem.",
+    "more": "Lá dentro ainda funciona um elevador de mogno instalado em 1919. O prédio foi restaurado em 1982."
+   },
+   "es": {
+    "hook": "En 1891 un médico que también era fabricante textil, Ròmul Bosch i Alsina, levantó esta casa de esquina en la plaza de Catalunya. Aquí tenía el despacho de su fábrica de hilados y tejidos.",
+    "more": "Dentro todavía funciona un ascensor de caoba instalado en 1919. El edificio se restauró en 1982."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bosch_i_Alsina"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q26821310": {
+   "title": {
+    "en": "Casa Rodolf Juncadella",
+    "pt": "Casa Rodolf Juncadella",
+    "es": "Casa Juncadella"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The textile maker Rodolf Juncadella had this house built between 1888 and 1890. It is an early work by Enric Sagnier, inspired by the Barcelona palaces of the eighteenth century.",
+    "more": "It was one of the first Barcelona houses to appear in foreign magazines, such as the London review Academy Architecture. Today it has shops below and offices above."
+   },
+   "pt": {
+    "hook": "O fabricante têxtil Rodolf Juncadella mandou construir esta casa entre 1888 e 1890. É uma obra do começo de Enric Sagnier, inspirada nos palácios barceloneses do século dezoito.",
+    "more": "Foi uma das primeiras casas de Barcelona a aparecer em revistas estrangeiras, como a londrina Academy Architecture. Hoje tem lojas embaixo e escritórios em cima."
+   },
+   "es": {
+    "hook": "El fabricante textil Rodolf Juncadella hizo construir esta casa entre 1888 y 1890. Es una obra temprana de Enric Sagnier, inspirada en los palacios barceloneses del siglo dieciocho.",
+    "more": "Fue una de las primeras casas de Barcelona que salió en revistas extranjeras, como la londinense Academy Architecture. Hoy tiene tiendas abajo y oficinas arriba."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rodolf_Juncadella",
+    "https://es.wikipedia.org/wiki/Casa_Juncadella"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q18696010": {
+   "title": {
+    "en": "Casa Magarola",
+    "pt": "Casa Magarola",
+    "es": "Casa Magarola"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1755 two brothers, Fèlix and Francesc de Magarola, and a silk dyer set up a company to make indianes, the printed cotton cloths then in fashion. The next year they bought a property here.",
+    "more": "The master builder Marià Enrich built them two big workshops. In 1779 they asked to rebuild the whole street front, the neoclassical house you see now."
+   },
+   "pt": {
+    "hook": "Em 1755 dois irmãos, Fèlix e Francesc de Magarola, e um tintureiro de seda criaram uma empresa para fazer indianas, os tecidos de algodão estampado da moda. No ano seguinte compraram um terreno aqui.",
+    "more": "O mestre de obras Marià Enrich construiu para eles duas grandes oficinas. Em 1779 pediram para refazer toda a fachada da rua, a casa neoclássica que você vê hoje."
+   },
+   "es": {
+    "hook": "En 1755 dos hermanos, Fèlix y Francesc de Magarola, y un tintorero de seda fundaron una compañía para fabricar indianas, las telas estampadas de moda. Al año siguiente compraron una finca aquí.",
+    "more": "El maestro de obras Marià Enrich les construyó dos grandes talleres. En 1779 pidieron rehacer toda la fachada de la calle, la casa neoclásica que ves hoy."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Magarola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "batch": "bcn-r009",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q60166658": {
+   "title": {
+    "en": "Cereria Abella",
+    "pt": "Cereria Abella",
+    "es": "Cerería Abella"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This family business began in 1900, when Francesca Abella opened a small workshop making wax torches on Plaça del Pedró.",
+    "more": "When Barcelona got electric light and churches used less wax, the firm had to change, toward designed and scented candles. The simple shopfront still shows the name etched in the glass."
+   },
+   "pt": {
+    "hook": "Este negócio de família começou em 1900, quando Francesca Abella abriu uma pequena oficina de tochas de cera na Plaça del Pedró.",
+    "more": "Quando Barcelona ganhou luz elétrica e as igrejas passaram a usar menos cera, a empresa teve de mudar, para velas de design e perfumadas. A fachada simples ainda mostra o nome gravado no vidro."
+   },
+   "es": {
+    "hook": "Este negocio familiar empezó en 1900, cuando Francesca Abella abrió un pequeño obrador de hachas de cera en la plaza del Pedró.",
+    "more": "Cuando Barcelona tuvo luz eléctrica y las iglesias usaron menos cera, la empresa tuvo que cambiar, hacia velas de diseño y perfumadas. La sencilla fachada aún muestra el nombre grabado en el cristal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cereria_Abella"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living candle shop: confirm still open before naming"
+  },
+  "Q26836433": {
+   "title": {
+    "en": "Casa Antoni Costa",
+    "pt": "Casa Antoni Costa",
+    "es": "Casa Antonio Costa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Josep Domènech i Estapà built this house between 1902 and 1904, influenced by the Vienna Secession. At the same time he was building the Model prison and the Hospital Clínic.",
+    "more": "He was an unusual architect within Catalan art nouveau. Look at the glazed galleries on each side of this monumental front."
+   },
+   "pt": {
+    "hook": "Josep Domènech i Estapà construiu esta casa entre 1902 e 1904, influenciado pela Secessão de Viena. Na mesma época ele erguia a prisão Model e o Hospital Clínic.",
+    "more": "Foi um arquiteto atípico dentro do modernismo catalão. Repare nas galerias envidraçadas de cada lado desta fachada monumental."
+   },
+   "es": {
+    "hook": "Josep Domènech i Estapà construyó esta casa entre 1902 y 1904, influido por la Secesión de Viena. En la misma época levantaba la cárcel Modelo y el Hospital Clínic.",
+    "more": "Fue un arquitecto atípico dentro del modernismo. Fíjate en las tribunas a cada lado de esta fachada monumental."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_Costa",
+    "https://es.wikipedia.org/wiki/Casa_Antonio_Costa"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q115690032": {
+   "title": {
+    "en": "Casa-fàbrica Soley",
+    "pt": "Casa-fábrica Soley",
+    "es": "Casa-fábrica Soley"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1828 a market gardener who had become a bleacher and dyer, Domènec Soley, bought three plots here and built his house and factory.",
+    "more": "Later he added a third and a fourth floor, and his son Joaquim wove cotton here. Since 2018 it has been protected as part of the Raval's industrial heritage."
+   },
+   "pt": {
+    "hook": "Em 1828 um hortelão que tinha virado branqueador e tintureiro, Domènec Soley, comprou três terrenos aqui e construiu sua casa com fábrica.",
+    "more": "Depois acrescentou o terceiro e o quarto andar, e o filho dele, Joaquim, tecia algodão aqui. Desde 2018 é protegida como patrimônio industrial do Raval."
+   },
+   "es": {
+    "hook": "En 1828 un hortelano convertido en blanqueador y tintorero, Domènec Soley, compró tres solares aquí y levantó su casa fábrica.",
+    "more": "Después añadió un tercer y un cuarto piso, y su hijo Joaquim tejía algodón aquí. Desde 2018 está protegida como patrimonio industrial del Raval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Soley"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2456037": {
+   "title": {
+    "en": "Rambla de Catalunya",
+    "pt": "Rambla de Catalunya",
+    "es": "Rambla de Cataluña"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This tree-lined promenade runs for about 1.3 kilometres, from Plaça de Catalunya up to the Diagonal, between Passeig de Gràcia and Balmes.",
+    "more": "It is a street of fashion shops under lime trees. At each end of its central walk sits a sculpture by Josep Granyer: a seated bull near Gran Via, and a coquettish giraffe by the Diagonal."
+   },
+   "pt": {
+    "hook": "Este passeio arborizado tem cerca de 1,3 quilômetro, da Plaça de Catalunya até a Diagonal, entre o Passeig de Gràcia e a Balmes.",
+    "more": "É uma rua de lojas de moda sob tílias. Em cada ponta do passeio central há uma escultura de Josep Granyer: um touro sentado perto da Gran Via e uma girafa vaidosa junto à Diagonal."
+   },
+   "es": {
+    "hook": "Este paseo arbolado mide unos 1,3 kilómetros, de la plaza de Catalunya a la Diagonal, entre el paseo de Gràcia y Balmes.",
+    "more": "Es una calle de tiendas de moda bajo tilos. En cada extremo del paseo central hay una escultura de Josep Granyer: un toro sentado cerca de la Gran Vía y una jirafa coqueta junto a la Diagonal."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Rambla_de_Catalu%C3%B1a",
+    "https://en.wikipedia.org/wiki/Rambla_de_Catalunya"
+   ],
+   "confidence": "high (es/en agree on sculptures and route)"
+  },
+  "Q99459905": {
+   "title": {
+    "en": "Nens cavalcant peixos",
+    "pt": "Nens cavalcant peixos",
+    "es": "Niños cabalgando peces"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This fountain of children riding fish was made by Frederic Marès in 1928, for the redesign of Plaça de Catalunya before the 1929 Exhibition.",
+    "more": "It first stood in the square itself. Since 1961 it has been here, where Gran Via meets Rambla de Catalunya."
+   },
+   "pt": {
+    "hook": "Esta fonte de crianças montadas em peixes foi feita por Frederic Marès em 1928, para a reforma da Plaça de Catalunya antes da Exposição de 1929.",
+    "more": "Primeiro ela ficava na própria praça. Desde 1961 está aqui, onde a Gran Via encontra a Rambla de Catalunya."
+   },
+   "es": {
+    "hook": "Esta fuente de niños montados en peces la hizo Frederic Marès en 1928, para la reforma de la plaza de Catalunya antes de la Exposición de 1929.",
+    "more": "Primero estuvo en la propia plaza. Desde 1961 está aquí, donde la Gran Vía se cruza con la Rambla de Catalunya."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Nens_cavalcant_peixos"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q140677651": {
+   "title": {
+    "en": "Gassó i Martí House-Factory",
+    "pt": "Casa-fábrica Gassó i Martí",
+    "es": "Casa-fábrica Gassó i Martí"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A factory that cast lead pipes stood here, with a central courtyard where its chimney rose. It had a ground floor and two storeys, with a wavy top that followed the windows.",
+    "more": "One owner installed a small steam engine of three horsepower. The plot changed hands several times in the 1860s, and the building is gone today."
+   },
+   "pt": {
+    "hook": "Aqui ficava uma fábrica de canos de chumbo, com um pátio central onde subia a chaminé. Tinha térreo e dois andares, com um coroamento ondulado que seguia as janelas.",
+    "more": "Um dos donos instalou uma pequena máquina a vapor de três cavalos. O terreno mudou de mãos várias vezes nos anos 1860, e o prédio já não existe."
+   },
+   "es": {
+    "hook": "Aquí estaba una fábrica que fundía tuberías de plomo, con un patio central donde se alzaba la chimenea. Tenía planta baja y dos pisos, con un remate ondulado que seguía las ventanas.",
+    "more": "Uno de sus dueños instaló una pequeña máquina de vapor de tres caballos. El solar cambió de manos varias veces en los años sesenta del siglo diecinueve, y el edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3_i_Mart%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source; building demolished)"
+  },
+  "Q22337853": {
+   "title": {
+    "en": "Mural G-333",
+    "pt": "Mural G-333",
+    "es": "Mural G-333"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This big ceramic mural facing the MACBA is by the Basque sculptor Eduardo Chillida, from 1998. It went up three years after the museum opened, and four years before his death.",
+    "more": "Chillida cared a great deal about where his works stood. He chose this blank wall to soften the meeting of the white museum and the old Raval. It was fired in a workshop in Grasse, in the south of France."
+   },
+   "pt": {
+    "hook": "Este grande mural de cerâmica em frente ao MACBA é do escultor basco Eduardo Chillida, de 1998. Foi instalado três anos depois da abertura do museu e quatro anos antes da morte dele.",
+    "more": "Chillida se importava muito com o lugar de cada obra. Escolheu esta parede cega para suavizar o encontro do museu branco com o velho Raval. A peça foi queimada numa oficina em Grasse, no sul da França."
+   },
+   "es": {
+    "hook": "Este gran mural de cerámica frente al MACBA es del escultor vasco Eduardo Chillida, de 1998. Se colocó tres años después de abrir el museo y cuatro antes de su muerte.",
+    "more": "A Chillida le importaba mucho el lugar de cada obra. Eligió esta medianera para suavizar el encuentro entre el museo blanco y el viejo Raval. Se coció en un taller de Grasse, en el sur de Francia."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mural_G-333"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8341626": {
+   "title": {
+    "en": "Casa Evarist Juncosa",
+    "pt": "Casa Evarist Juncosa",
+    "es": "Casa Juncosa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A chocolate maker, Evarist Juncosa, commissioned this art nouveau house in 1907. Look above the door: his initials, E and J, in a carved medallion.",
+    "more": "The design is by Salvador Vinyals, though it is often credited to his half-brother Melcior. The stone front is perfectly symmetrical, with a gallery on the main floor and carved plants at the top."
+   },
+   "pt": {
+    "hook": "Um fabricante de chocolate, Evarist Juncosa, encomendou esta casa modernista em 1907. Olhe acima da porta: as iniciais dele, E e J, num medalhão esculpido.",
+    "more": "O projeto é de Salvador Vinyals, embora muitas vezes seja atribuído ao meio-irmão dele, Melcior. A fachada de pedra é totalmente simétrica, com uma galeria no andar nobre e plantas esculpidas no alto."
+   },
+   "es": {
+    "hook": "Un chocolatero, Evarist Juncosa, encargó esta casa modernista en 1907. Mira encima de la puerta: sus iniciales, E y J, en un medallón tallado.",
+    "more": "El proyecto es de Salvador Vinyals, aunque a menudo se atribuye a su medio hermano Melcior. La fachada de piedra es del todo simétrica, con una tribuna en el piso principal y plantas talladas arriba."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Evarist_Juncosa",
+    "https://es.wikipedia.org/wiki/Casa_Juncosa"
+   ],
+   "confidence": "high (ca/es; ca 1907 vs es 1909 project note in confidence)"
+  },
+  "Q28711434": {
+   "title": {
+    "en": "Presó de Reina Amàlia",
+    "pt": "Prisão de Reina Amàlia",
+    "es": "Prisión de Reina Amalia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Where Plaça Folch i Torres is now stood the old prison of the Raval, from 1839 to 1936. It was set up in a former convent of the Vincentian fathers.",
+    "more": "For decades it held men, women, children and old people together. It was built for about three hundred, yet in 1847 it held nearly fifteen hundred."
+   },
+   "pt": {
+    "hook": "Onde hoje fica a Plaça Folch i Torres ficava a velha prisão do Raval, de 1839 a 1936. Ela foi instalada num antigo convento dos padres vicentinos.",
+    "more": "Durante décadas reuniu homens, mulheres, crianças e idosos juntos. Foi feita para cerca de trezentas pessoas, mas em 1847 abrigava quase mil e quinhentas."
+   },
+   "es": {
+    "hook": "Donde hoy está la plaza Folch i Torres estuvo la cárcel vieja del Raval, de 1839 a 1936. Se instaló en un antiguo convento de los padres paúles.",
+    "more": "Durante décadas encerró juntos a hombres, mujeres, niños y ancianos. Era para unas trescientas personas, pero en 1847 llegó a tener casi mil quinientas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pres%C3%B3_de_Reina_Am%C3%A0lia",
+    "https://es.wikipedia.org/wiki/Prisi%C3%B3n_de_Reina_Amalia"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "Prison history: serious tone, no sensational detail, no political side."
+  },
+  "Q37517457": {
+   "title": {
+    "en": "Cinema Urgell",
+    "pt": "Cinema Urgell",
+    "es": "Cine Urgell"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This cinema opened on the twentieth of September 1963 with Carmen Jones. With 1,832 seats, it was the largest in the city.",
+    "more": "In its early years it showed films like Lawrence of Arabia. Hit by piracy and higher taxes on culture, it closed on the thirtieth of June 2013."
+   },
+   "pt": {
+    "hook": "Este cinema abriu em 20 de setembro de 1963 com Carmen Jones. Com 1.832 lugares, era o maior da cidade.",
+    "more": "Nos primeiros anos exibiu filmes como Lawrence da Arábia. Atingido pela pirataria e pelos impostos mais altos sobre a cultura, fechou em 30 de junho de 2013."
+   },
+   "es": {
+    "hook": "Este cine abrió el 20 de septiembre de 1963 con Carmen Jones. Con 1.832 butacas, era el más grande de la ciudad.",
+    "more": "En sus primeros años proyectó películas como Lawrence de Arabia. Golpeado por la piratería y la subida del IVA cultural, cerró el 30 de junio de 2013."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cinema_Urgell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124814329": {
+   "title": {
+    "en": "Joan Gualbert Subirà chemical factory",
+    "pt": "Fábrica química de Joan Gualbert Subirà",
+    "es": "Fábrica de productos químicos de Joan Gualbert Subirà"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On this spot, in the 1500s, stood a palace with a garden behind the Àngels convent. Centuries later it became a chemical factory.",
+    "more": "In 1837 Joan Gualbert Subirà and Ramon Monroig began making bleaching powder here. Their products won a silver medal at the Madrid exhibition of 1841. The factory has since disappeared."
+   },
+   "pt": {
+    "hook": "Neste lugar, no século dezesseis, havia um palácio com jardim atrás do convento dos Àngels. Séculos depois virou uma fábrica de produtos químicos.",
+    "more": "Em 1837 Joan Gualbert Subirà e Ramon Monroig começaram a fazer aqui pó de branquear. Os produtos ganharam uma medalha de prata na exposição de Madri de 1841. A fábrica já desapareceu."
+   },
+   "es": {
+    "hook": "En este lugar, en el siglo dieciséis, había un palacio con huerto detrás del convento de los Àngels. Siglos después se convirtió en una fábrica de productos químicos.",
+    "more": "En 1837 Joan Gualbert Subirà y Ramon Monroig empezaron a fabricar aquí polvo blanqueador. Sus productos ganaron una medalla de plata en la exposición de Madrid de 1841. La fábrica ya ha desaparecido."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_productes_qu%C3%ADmics_de_Joan_Gualbert_Subir%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "factory disappeared: historical site only"
+  },
+  "Q114906282": {
+   "title": {
+    "en": "Casa-fàbrica Roquer-Baró",
+    "pt": "Casa-fábrica Roquer-Baró",
+    "es": "Casa-fábrica Roquer-Baró"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1798 a farmer from Vallvidrera built this house on Carrer de les Carretes, with a ground floor and four storeys.",
+    "more": "Later Gaietà Roquer ran a spinning mill here, and in 1833 he took on the orchard behind it to build more workshops."
+   },
+   "pt": {
+    "hook": "Em 1798 um lavrador de Vallvidrera construiu esta casa na Carrer de les Carretes, com térreo e quatro andares.",
+    "more": "Mais tarde Gaietà Roquer teve aqui uma fiação, e em 1833 ficou com a horta dos fundos para construir mais oficinas."
+   },
+   "es": {
+    "hook": "En 1798 un labrador de Vallvidrera construyó esta casa en la calle de les Carretes, con planta baja y cuatro pisos.",
+    "more": "Más tarde Gaietà Roquer tuvo aquí una hilatura, y en 1833 se quedó con el huerto de detrás para levantar más talleres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Roquer-Bar%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99459646": {
+   "title": {
+    "en": "Rellotge dels Llums (Rocafort)",
+    "pt": "Rellotge dels Llums (Rocafort)",
+    "es": "Reloj de las Luces (Rocafort)"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This light clock on the pavement has a twin on Via Laietana. Both were made for the 1929 Exhibition, ordered by the Banca Rosés for the front of its offices.",
+    "more": "The design was patented by Joan Baptista Sales, and the clockmaker Juan Cabrerizo built it. After the bank was sold in 1957 it was neglected, until it was restored, most recently in 2005."
+   },
+   "pt": {
+    "hook": "Este relógio luminoso na calçada tem um gêmeo na Via Laietana. Os dois foram feitos para a Exposição de 1929, encomendados pela Banca Rosés para a frente dos seus escritórios.",
+    "more": "O desenho foi patenteado por Joan Baptista Sales, e o relojoeiro Juan Cabrerizo o construiu. Depois da venda do banco, em 1957, ficou abandonado, até ser restaurado, a última vez em 2005."
+   },
+   "es": {
+    "hook": "Este reloj luminoso de la acera tiene un gemelo en la Via Laietana. Los dos se hicieron para la Exposición de 1929, encargados por la Banca Rosés para la puerta de sus oficinas.",
+    "more": "El diseño lo patentó Joan Baptista Sales, y lo construyó el relojero Juan Cabrerizo. Tras la venta del banco en 1957 quedó abandonado, hasta que se restauró, la última vez en 2005."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Rellotge_dels_Llums_%28carrer_de_Rocafort%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114797450": {
+   "title": {
+    "en": "Casa-fàbrica Malibran",
+    "pt": "Casa-fábrica Malibran",
+    "es": "Casa-fábrica Malibran"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was a factory of elastic rubber. In 1857 Dolors Martinon had it built, and her husband, Joan Artur Malibran, moved his rubber works here.",
+    "more": "His firm was called La Constancia, and in 1860 it showed its products at the Industrial Exhibition as Malibran and Son. Today it is protected as part of the Raval's industrial heritage."
+   },
+   "pt": {
+    "hook": "Esta era uma fábrica de borracha elástica. Em 1857 Dolors Martinon a mandou construir, e o marido, Joan Artur Malibran, trouxe para cá a sua fábrica.",
+    "more": "A empresa se chamava La Constancia, e em 1860 mostrou seus produtos na Exposição Industrial como Malibran e Filho. Hoje é protegida como patrimônio industrial do Raval."
+   },
+   "es": {
+    "hook": "Esta era una fábrica de goma elástica. En 1857 la hizo construir Dolors Martinon, y su marido, Joan Artur Malibran, trasladó aquí su fábrica.",
+    "more": "La empresa se llamaba La Constancia, y en 1860 presentó sus productos en la Exposición Industrial como Malibran e Hijo. Hoy está protegida como patrimonio industrial del Raval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Malibran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q23855569": {
+   "title": {
+    "en": "Casa Dolors Calm",
+    "pt": "Casa Dolors Calm",
+    "es": "Casa Dolors Calm"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A master builder, Josep Déu, first built this house in 1879 as his own home. In 1902 and 1903 Josep Vilaseca remodelled it for Dolors Calm, adding the glazed gallery on the front.",
+    "more": "In the mid twentieth century attic floors were added on top, cutting through the carved cornice. Until 2014 it housed the Joan Prats gallery."
+   },
+   "pt": {
+    "hook": "Um mestre de obras, Josep Déu, construiu esta casa em 1879 para morar. Em 1902 e 1903 Josep Vilaseca a reformou para Dolors Calm e acrescentou a galeria envidraçada da fachada.",
+    "more": "Em meados do século vinte ganhou andares de sótão, que cortaram a cornija esculpida. Até 2014 abrigou a galeria Joan Prats."
+   },
+   "es": {
+    "hook": "Un maestro de obras, Josep Déu, construyó esta casa en 1879 para vivir en ella. En 1902 y 1903 Josep Vilaseca la reformó para Dolors Calm y añadió la tribuna de la fachada.",
+    "more": "A mediados del siglo veinte se le añadieron áticos, que cortaron la cornisa esculpida. Hasta 2014 acogió la galería Joan Prats."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dolors_Calm"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18695970": {
+   "title": {
+    "en": "Casa de la Misericòrdia",
+    "pt": "Casa de la Misericòrdia",
+    "es": "Casa de Misericordia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "By the mid sixteenth century, voices in Barcelona were asking the city to care for those living in misery. In 1583 the city council opened this house for the poor.",
+    "more": "Men and women lived in separate wards. Over the centuries it became a home only for poor girls and young women."
+   },
+   "pt": {
+    "hook": "Em meados do século dezesseis, vozes em Barcelona pediam que a cidade cuidasse de quem vivia na miséria. Em 1583 o conselho da cidade abriu esta casa para os pobres.",
+    "more": "Homens e mulheres ficavam em alas separadas. Com os séculos, ela virou um asilo só para meninas e moças pobres."
+   },
+   "es": {
+    "hook": "A mediados del siglo dieciséis, algunas voces en Barcelona pedían que la ciudad atendiera a quienes vivían en la miseria. En 1583 el consejo de la ciudad abrió esta casa para los pobres.",
+    "more": "Hombres y mujeres vivían en salas separadas. Con los siglos quedó reducida a asilo de niñas y muchachas pobres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_la_Miseric%C3%B2rdia_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Casa_de_Misericordia_de_Barcelona"
+   ],
+   "confidence": "high (ca/es; ES stresses later girls' asylum phase)"
+  }
+ }
+}
