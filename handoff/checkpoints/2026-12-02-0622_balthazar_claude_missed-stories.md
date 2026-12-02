@@ -21,7 +21,7 @@ Balthazar (pt): "adicione o item 3, a rota do teste será do Poble Sec ao final 
 - `docs/BACKLOG.md` grouped by phase (before test / after test / when there is a reason / done), IDs kept stable; new item 17; item 16 limited to the route; 3 moved to done.
 
 ## Decisions
-- D28: Barcelona test route Poble-sec → end of Carrer de Balmes (decided by Balthazar; the measurements in it are the agent's).
+- D28: Barcelona test is a practical test: Balthazar alone, whole stretch, his usual walk from metro Poble Sec to the end of Carrer de Balmes, no fixed route, no anchors (decided by Balthazar; the measurements in it are the agent's).
 
 ## State after this session
 - Only on branch `balthazar/missed-stories` (PR). `main`/Pages still v3.5.
@@ -32,15 +32,14 @@ Balthazar (pt): "adicione o item 3, a rota do teste será do Poble Sec ao final 
 
 ## Next steps
 1. Merge this PR; on the phone, walk a few blocks and open "Ver N perdidas" (balthazar).
-2. Answer the route questions below (balthazar).
-3. Backlog 17: extend `bcn` area (corridor or box), `collect`, `plan`, batches, `merge`, `osm_cache.py` (any agent with internet + balthazar review).
+2. First practical walk with the live switch on (D26) for the uncovered part; export the CSV to `dados/` (balthazar).
+3. Backlog 17: extend `bcn` area (a band around Balmes; the first walk's CSV shows the real path), `collect`, `plan`, batches, `merge`, `osm_cache.py` (any agent with internet + balthazar review).
 4. Backlog 16 for route stories only; human sets `reviewed` (any agent + balthazar).
 5. Update the simulated `bcn` route in `CITIES` to the real route once 17 lands (any agent).
 
 ## Open questions
-- Exact start in Poble-sec (metro Poble Sec? Pl. de les Tres Xemeneies?) (balthazar)
-- Whole ~5 km / ~1 h route per participant, or a ~20 min part? The session plan has 2 × 20 min (balthazar)
-- Calibration anchors in the plan (Catedral, Santa Maria del Mar…) are off the new route: pick new ones? (balthazar)
+- Answered by Balthazar: start at metro Poble Sec; only he walks, the whole stretch; no fixed route (his usual way), so no anchors.
+- Does the solo walk replace the 5 + 5 participant sessions, or come before them? (balthazar)
 
 ## How to verify
 - `python3 scripts/sim_check.py --shots shots` → OK; look at `shots/missed-bcn-light.png`.
