@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-02 06:30 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-0622_balthazar_claude_missed-stories.md`
+Last updated: 2026-12-02 06:41 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-0641_balthazar_claude_participants-stay.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
