@@ -49,7 +49,7 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);whi
 button.icon{width:44px;padding:0;font-size:22px;font-weight:400;flex:none}
 #city{flex:1;min-width:0}
 .lang{flex:none;width:68px;padding:8px 6px;font-weight:700}
-/* Depth control: four strata; tapping one plays every layer down to it. */
+/* Layer control: four strata, each switches on and off by itself (v3.8, D31). */
 .depth{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0;padding:0;border:0}
 .depth button{min-height:44px;padding:4px 6px;border-radius:10px;font-weight:700;font-size:14px;line-height:1.15;
   display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;border:1.5px solid var(--line);background:var(--surface)}
@@ -215,7 +215,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.7-2026-12-02";
+const APP_VERSION = "v3.8-2026-12-02";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -274,8 +274,8 @@ const store = {
   const saved=store.get("settings",null);
   if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{},live:saved.live??S.live,natural:saved.natural??S.natural});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
-    // v3: camadas são uma profundidade (0 até N). Um conjunto salvo pela v2 com buracos ({1,2,3}) vira 0..N.
-    if(saved.layers?.length){ const d=Math.max(...saved.layers); S.activeLayers=new Set([0,1,2,3].filter(l=>l<=d)); }
+    // v3.8 (D31): camadas independentes de novo; o conjunto salvo volta como está.
+    if(saved.layers?.length) S.activeLayers=new Set(saved.layers.filter(l=>[0,1,2,3].includes(l)));
     if(!["pt","en","es"].includes(S.lang)) S.lang="es"; } // v3.2: catalão saiu; quem usava ca passa a espanhol
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
@@ -291,7 +291,7 @@ const LANGS = ["pt","en","es"];
 const NUM_LOCALE = {pt:"pt-BR", en:"en-GB", es:"es-ES"};
 const I18N = {
 pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Cidade", language:"Idioma",
-  settings:"Ajustes", depth:"Até onde descer", start:"Começar passeio", resume:"Continuar passeio", pause:"Pausar",
+  settings:"Ajustes", depth:"Camadas", start:"Começar passeio", resume:"Continuar passeio", pause:"Pausar",
   more:"Conta mais", skip:"Pular", like:"Gostei", dislike:"Não curti",
   liked:"Anotado: você gostou desta.", disliked:"Anotado: esta não.", dislikedNext:"Anotado. Vamos para a próxima.",
   voice:"Voz", voiceTest:"Ouvir a voz", rate:"Velocidade da voz", radius:"Distância para tocar (m)",
@@ -320,7 +320,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   missedHint:"Ficaram para trás enquanto outra história tocava.", missedAt:h=>`Passou aqui às ${h}.`,
   events:n=>`${n} eventos.`, perLayer:(l,n,f,lk,dl,sk)=>`C${l}: ${n} ouvidos, ${f} até o fim, ${lk} gostei, ${dl} não curti, ${sk} pulados`},
 en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelona", city:"City", language:"Language",
-  settings:"Settings", depth:"How deep to go", start:"Start walk", resume:"Continue walk", pause:"Pause",
+  settings:"Settings", depth:"Layers", start:"Start walk", resume:"Continue walk", pause:"Pause",
   more:"Tell me more", skip:"Skip", like:"Like", dislike:"Not for me",
   liked:"Noted: you liked this one.", disliked:"Noted: not this one.", dislikedNext:"Noted. On to the next one.",
   voice:"Voice", voiceTest:"Play a sample", rate:"Voice speed", radius:"Play within (m)",
@@ -349,7 +349,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   missedHint:"Left behind while another story was playing.", missedAt:h=>`Passed here at ${h}.`,
   events:n=>`${n} events.`, perLayer:(l,n,f,lk,dl,sk)=>`L${l}: ${n} heard, ${f} to the end, ${lk} liked, ${dl} not for me, ${sk} skipped`},
 es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Ciudad", language:"Idioma",
-  settings:"Ajustes", depth:"Hasta dónde bajar", start:"Empezar paseo", resume:"Seguir paseo", pause:"Pausar",
+  settings:"Ajustes", depth:"Capas", start:"Empezar paseo", resume:"Seguir paseo", pause:"Pausar",
   more:"Cuéntame más", skip:"Saltar", like:"Me gusta", dislike:"No me gusta",
   liked:"Anotado: te gustó esta.", disliked:"Anotado: esta no.", dislikedNext:"Anotado. Vamos con la siguiente.",
   voice:"Voz", voiceTest:"Escuchar la voz", rate:"Velocidad de la voz", radius:"Distancia para sonar (m)",
@@ -486,7 +486,9 @@ async function memoryOnly(lat,lon,lang){
   const out=[];
   for(const k of MEMORY_CITIES){
     const M=await loadMemory(k); if(!M) continue;
-    const [s,w,n,e]=M.box; if(lat<s||lat>n||lon<w||lon>e) continue;
+    // v3.8: a borda do retângulo não corta. No piloto (2026-12-02) a pessoa começou 60 m ao sul da borda
+    // e a memória devolveu 0 lugares, embora houvesse dezenas a menos de 800 m.
+    const [s,w,n,e]=M.box; if(dist([lat,lon],[Math.min(n,Math.max(s,lat)),Math.min(e,Math.max(w,lon))])>FETCH_RADIUS) continue;
     for(const [id,h] of Object.entries(M.hooks)){
       if(h.skip) continue; // lugar descartado pelo escritor (fonte fraca, não é lugar…)
       const m=M.facts.get(id); if(m&&dist([lat,lon],[m.lat,m.lon])<=FETCH_RADIUS) out.push(memPoi(m,h,lang,k));
@@ -592,7 +594,8 @@ async function refreshSrc(name,force){
     const list=await (name==="wiki"?fetchWiki(lat,lon,lang):fetchOsm(lat,lon));
     if(lang!==S.lang||S.fs[name]!==st) return; // trocou de idioma/cidade no meio da busca
     for(const p of list){if(!S.pois.has(p.key)){S.pois.set(p.key,p);n++;newByLayer[p.layer]++}}
-    st.at=[lat,lon]; st.cov=list.coverage||FETCH_RADIUS; st.retry=0; st.err=""; st.fails=0; via=list.via||"live";
+    // v3.8: uma busca que não trouxe nada não "cobre" 800 m; tenta de novo depois de MIN_REFETCH.
+    st.at=[lat,lon]; st.cov=list.length?(list.coverage||FETCH_RADIUS):0; st.retry=0; st.err=""; st.fails=0; via=list.via||"live";
   }catch(e){
     if(S.fs[name]!==st) return;
     errMsg=String(e?.message||e).slice(0,200); st.fails++; st.retry=Date.now()+Math.min(RETRY_AFTER_MS*3**(st.fails-1),RETRY_MAX_MS); st.err=errMsg;
@@ -644,14 +647,14 @@ function setPos(lat,lon){
   refresh(false); check();
 }
 
-// ---------- Profundidade (v3) ----------
-// Quatro estratos: tocar num deles liga todas as camadas até ele ("até onde descer").
-// Registra layer_toggle para cada camada que mudou, como na v2, para o CSV continuar comparável.
-function depthOf(){ let d=-1; for(const l of LAYERS) if(S.activeLayers.has(l.id)) d=l.id; return d }
-function setDepth(d){
-  for(const l of LAYERS){ const on=l.id<=d, was=S.activeLayers.has(l.id);
-    if(on===was) continue; on?S.activeLayers.add(l.id):S.activeLayers.delete(l.id);
-    logEvent("layer_toggle",null,{layer:l.id,on}); }
+// ---------- Camadas (v3.8, D31) ----------
+// Cada camada liga e desliga sozinha (dá para ouvir só a 3, ou só a 2 e a 3). A última ligada não desliga,
+// para o passeio não ficar mudo sem explicação. Um layer_toggle por toque, como na v2.
+function toggleLayer(id){
+  const on=!S.activeLayers.has(id);
+  if(!on&&S.activeLayers.size===1) return;
+  on?S.activeLayers.add(id):S.activeLayers.delete(id);
+  logEvent("layer_toggle",null,{layer:id,on});
   saveSettings(); updateChips(); drawPois();
 }
 function updateChips(){
@@ -664,7 +667,7 @@ function updateChips(){
     const t=document.createElement("span"); t.textContent=T().layerShort[l.id];
     const n=document.createElement("span"); n.className="n"; n.textContent=T().stories(counts[l.id]);
     b.append(t,n); b.setAttribute("aria-label",`${T().layerShort[l.id]}: ${n.textContent}`);
-    b.onclick=()=>setDepth(depthOf()===l.id&&l.id>0?l.id-1:l.id);
+    b.onclick=()=>toggleLayer(l.id);
     box.appendChild(b);
   }
 }
@@ -780,7 +783,7 @@ async function play(p,trigger,deeper){
   const t0=Date.now();
   say(parts,ok=>{ if(S.current===p&&S.playId===id){
     // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
-    logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:spoken.length});
+    logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:spoken.length,part:deeper?(extra.part??0):""});
     // Pausa de 0,8 s entre histórias. Na v1 o check() da posição seguinte podia começar outra
     // história nesse intervalo e o setTimeout começava mais uma por cima, cortando a primeira
     // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
@@ -938,7 +941,17 @@ map.on("click",e=>{ if(S.mode!=="here"){ setPos(e.latlng.lat,e.latlng.lng); logE
 // ---------- GPS real ----------
 let wakeLock=null;
 async function keepAwake(){try{wakeLock=await navigator.wakeLock?.request("screen")}catch(e){}}
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&S.running)keepAwake()});
+// v3.8: no piloto o GPS parou 12 min com o app fora da tela (navegador em segundo plano).
+// hidden/visible medem quanto tempo do passeio o app ficou fora; ao voltar, busca de novo onde a pessoa está.
+let hiddenAt=0;
+document.addEventListener("visibilitychange",()=>{
+  if(!S.running) return;
+  if(document.visibilityState==="hidden"){ hiddenAt=Date.now(); logEvent("hidden",null); return }
+  keepAwake();
+  logEvent("visible",null,{away_s:hiddenAt?Math.round((Date.now()-hiddenAt)/1000):""}); hiddenAt=0;
+  // A posição ainda é a de antes de sair; a próxima leitura do GPS dispara a busca no lugar certo.
+  for(const st of Object.values(S.fs)) st.at=null;
+});
 function startGps(){
   if(!navigator.geolocation){setStatus(T().noGeo);return}
   S.watchId=navigator.geolocation.watchPosition(

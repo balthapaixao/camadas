@@ -97,3 +97,8 @@ Asked by Balthazar: use taste-skill, pastel tones, redesign now, shorter texts f
 - [Measured] Branch preview, live Wikipedia: EN in Barcelona and ES in Lisbon play articles in that language; `<html lang>` follows.
 - [Measured] Lisbon in Spanish: 0 icons, 1 known, 12 city, 47 neighbourhood. The thresholds are per language, calibrated on each language's own city (es on Barcelona). A foreign-language Wikipedia has fewer views for the same place, so everything sinks one or two layers. Open question in STATUS: thresholds per city and language.
 - Catalan removed (D23). [Measured] earlier (README): along the Barcelona route, Catalan Wikipedia had 555 distinct geotagged articles, Spanish 329, Portuguese 19.
+
+## 9. Pilot walk (2026-12-02) — depth control reverted
+
+- The v3 depth control ("até onde descer", D21) answered a research question, not the walker's: Balthazar wanted to hear only layer 2 or only layer 3 and could not. v3.8 returns to four independent buttons (D31); the last one on cannot be switched off, so the walk never goes silent without explanation.
+- Open: whether people need a one-tap "só esta camada" (long press). Not built; watch the `layer_toggle` sequences in the field test.

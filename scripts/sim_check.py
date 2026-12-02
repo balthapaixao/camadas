@@ -152,13 +152,13 @@ def run(args):
                 page.wait_for_load_state("domcontentloaded")
                 page.evaluate("localStorage.clear()")
                 if scheme == "light" and city == "lis":
-                    # A v2 layer set with gaps must load as a depth (0..N).
+                    # D31: layers are independent again; a saved set with gaps loads as it is.
                     page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({layers:[1,3]}))""")
                     page.reload()
                     page.wait_for_timeout(300)
                     got = page.evaluate("[...S.activeLayers].sort()")
-                    if got != [0, 1, 2, 3]:
-                        fails.append(f"saved layers [1,3] loaded as {got}, expected [0,1,2,3]")
+                    if got != [1, 3]:
+                        fails.append(f"saved layers [1,3] loaded as {got}, expected [1,3]")
                     page.evaluate("localStorage.clear()")
                 # Run the routes in Portuguese (the default follows the device language).
                 page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({lang:'pt'}))""")
@@ -187,6 +187,33 @@ def run(args):
                     if "memória" not in r["status"]:
                         fails.append(f"outside the memory: status should say there are no stories yet, got '{r['status']}'")
                     notes.append(f"outside the memory: '{r['status']}'")
+                    # v3.8: an empty search does not count as covered ground, so the next fix searches again.
+                    if page.evaluate("S.fs.wiki.cov") != 0:
+                        fails.append("an empty memory search still marks the area as covered")
+                    # v3.8: 60 m south of the Barcelona memory box (pilot start, 2026-12-02) must find places.
+                    n = page.evaluate("""async()=>{ S.pois.clear(); resetFetchState(); setPos(41.37341,2.16081);
+                        await new Promise(r=>setTimeout(r,300)); await refreshSrc('wiki',true);
+                        await new Promise(r=>setTimeout(r,300)); return S.pois.size }""")
+                    if not n:
+                        fails.append("just outside the Barcelona memory box: no places found (pilot bug)")
+                    notes.append(f"60 m outside the bcn memory box: {n} places")
+                    page.evaluate("S.pois.clear(); resetFetchState(); 0")
+                    # D31: each layer switches by itself; layer 3 alone is possible; the last one stays on.
+                    chips = page.locator("#layerChips button")
+                    for i in (0, 1, 2):
+                        chips.nth(i).click()
+                    alone = page.evaluate("[...S.activeLayers].sort()")
+                    chips.nth(3).click()
+                    still = page.evaluate("[...S.activeLayers].sort()")
+                    for i in (0, 1, 2):
+                        chips.nth(i).click()
+                    back = page.evaluate("[...S.activeLayers].sort()")
+                    if alone != [3] or still != [3] or back != [0, 1, 2, 3]:
+                        fails.append(f"independent layers: got {alone}, then {still}, then {back}")
+                    toggles = page.evaluate("S.log.filter(e=>e.type==='layer_toggle').length")
+                    if toggles != 6:
+                        fails.append(f"independent layers: expected 6 layer_toggle events, got {toggles}")
+                    notes.append("independent layers: 3 alone, last one stays on, 6 toggles logged")
                 if shots and city == "lis":
                     page.screenshot(path=str(shots / f"idle-{scheme}.png"))
                 # Silent voice: each utterance "plays" for 1.2 s.
@@ -211,6 +238,18 @@ def run(args):
                         fails.append(f"{scheme}/{city}: button '{b['t']}' only {b['h']:.0f}px tall")
                 if shots:
                     page.screenshot(path=str(shots / f"playing-{city}-{scheme}.png"))
+
+                # v3.8: leaving the app and coming back is logged (the pilot lost 12 min of GPS in the background).
+                if scheme == "light" and city == "bcn":
+                    page.evaluate("""()=>{ const set=v=>Object.defineProperty(document,'visibilityState',{value:v,configurable:true});
+                        set('hidden'); document.dispatchEvent(new Event('visibilitychange'));
+                        set('visible'); document.dispatchEvent(new Event('visibilitychange')); }""")
+                    ev = page.evaluate("S.log.filter(e=>e.type==='hidden'||e.type==='visible').map(e=>e.type+':'+(e.away_s??''))")
+                    if ev != ["hidden:", "visible:0"]:
+                        fails.append(f"visibility events: got {ev}")
+                    if page.evaluate("S.fs.wiki.at") is not None:
+                        fails.append("coming back to the app should search again at the next GPS fix")
+                    notes.append(f"visibility events: {ev}")
 
                 # "Conta mais" on the first wiki story shown.
                 if page.is_visible("#btnDeeper"):
