@@ -120,7 +120,7 @@ Do CSV (`python3 analise/analisa.py dados/*.csv`). As taxas são por pessoa e re
 | **Pulos** por camada | `skip` ÷ `narrated` | Rejeição ativa. |
 | **Saldo** por camada | (`like` − `dislike`) ÷ `narrated` | Gosto declarado. Espere poucos cliques. |
 | **Conta mais** por camada | `deeper` ÷ `narrated` (e quantos trechos por história: `part`) | Sinal de profundidade desejada. Na v3 é o principal: o gancho é curto de propósito. |
-| **Profundidade escolhida** | último `layer_toggle` de cada pessoa (na v3 é "até onde descer") | Se sobem para ícones e não voltam ao bairro, a tese cai. |
+| **Profundidade escolhida** | último `layer_toggle` de cada pessoa (na v3.8 cada camada liga e desliga sozinha, D31) | Se sobem para ícones e não voltam ao bairro, a tese cai. |
 | **Densidade** | narrações e pontos com texto da camada 3 por 10 min | Responde a H1 (barata): há conteúdo profundo suficiente? |
 | **Confiabilidade** | eventos `fetch` com `fetch_err`; `fetch_via` | Separar "não gostou" de "não carregou". |
 

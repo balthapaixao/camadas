@@ -15814,17 +15814,18 @@
     "pt": "Edifício da Companyia de Gas Lebon",
     "es": "Edificio de la Compañía de Gas Lebon"
    },
+   "style": 2,
    "en": {
-    "hook": "Balmes 19 was built 1894–1896 as offices for the Lebon Gas Company by Francesc de Paula Villar i Carmona. How tall did its garden facade pretend to be?",
-    "more": "A free-standing pavilion: the main front opened to a garden toward Gran Via while the side wall hugged the Balmes party wall. It now houses Mutua Universal."
+    "hook": "Balmes 19 was built in the 1890s as the offices of the Lebon gas company. It is attached to its neighbour, yet it looks like a building standing on its own.",
+    "more": "The trick was a garden. The architect, Francesc de Paula Villar, turned the main front away from Balmes, toward a garden you entered from Gran Via. That garden is a car park now, and the building houses the insurer Mutua Universal."
    },
    "pt": {
-    "hook": "O Balmes 19 foi construído em 1894–1896 como escritórios da Companyia de Gas Lebon por Francesc de Paula Villar i Carmona. Como a fachada do jardim fingia ser?",
-    "more": "Um pavilhão isento: a frente principal abria a um jardim em direção à Gran Via enquanto a parede lateral colava na medianeira de Balmes. Hoje abriga a Mutua Universal."
+    "hook": "O número 19 da Balmes foi construído nos anos 1890 como escritório da companhia de gás Lebon. Ele está colado ao vizinho, mas parece um prédio isolado.",
+    "more": "O truque foi um jardim. O arquiteto, Francesc de Paula Villar, virou a fachada principal para longe da Balmes, na direção de um jardim com entrada pela Gran Via. Hoje o jardim é um estacionamento, e o prédio abriga a seguradora Mutua Universal."
    },
    "es": {
-    "hook": "Balmes 19 se construyó en 1894–1896 como oficinas de la Compañía de Gas Lebon por Francesc de Paula Villar i Carmona. ¿Cómo fingía ser la fachada al jardín?",
-    "more": "Un pabellón exento: el frente principal abría a un jardín hacia la Gran Via mientras el muro lateral abrazaba la medianera de Balmes. Hoy alberga Mutua Universal."
+    "hook": "Balmes 19 se construyó en los años noventa del siglo diecinueve como oficinas de la compañía de gas Lebon. Está pegado al vecino, pero parece un edificio exento.",
+    "more": "El truco fue un jardín. El arquitecto, Francesc de Paula Villar, giró la fachada principal lejos de Balmes, hacia un jardín al que se entraba por la Gran Vía. Hoy ese jardín es un aparcamiento, y el edificio es la sede de Mutua Universal."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_de_la_Companyia_de_Gas_Lebon"
@@ -17661,17 +17662,18 @@
     "pt": "Plaça de la Universitat",
     "es": "Plaza de la Universidad"
    },
+   "style": 2,
    "en": {
-    "hook": "This square at Gran Via and the Rondes faces the historic University campus. Who laid out the plaza in 1874?",
-    "more": "Architect Elies Rogent, as the Eixample rose after the walls fell. Universitat metro (L1 and L2) sits beneath it."
+    "hook": "The neo-Gothic building on the north side is the University of Barcelona's oldest campus. Its architect, Elies Rogent, also laid out this square, in 1874.",
+    "more": "That was when the city walls had just come down and the Eixample was being built all around here. Today it is one of the city's usual meeting points for demonstrations, and skaters love its open paving."
    },
    "pt": {
-    "hook": "Esta praça na Gran Via e nas Rondes fica de frente ao campus histórico da Universidade. Quem desenhou a praça em 1874?",
-    "more": "O arquiteto Elies Rogent, enquanto o Eixample crescia após a queda das muralhas. O metro Universitat (L1 e L2) fica abaixo."
+    "hook": "O prédio neogótico do lado norte é o campus mais antigo da Universidade de Barcelona. O arquiteto dele, Elies Rogent, também desenhou esta praça, em 1874.",
+    "more": "Foi quando as muralhas da cidade tinham acabado de cair e o Eixample estava sendo construído aqui em volta. Hoje é um dos pontos de encontro mais comuns das manifestações, e os skatistas adoram o calçamento aberto."
    },
    "es": {
-    "hook": "Esta plaza en Gran Via y las Rondas mira al campus histórico de la Universidad. ¿Quién trazó la plaza en 1874?",
-    "more": "El arquitecto Elies Rogent, mientras crecía el Ensanche tras caer las murallas. El metro Universitat (L1 y L2) está debajo."
+    "hook": "El edificio neogótico del lado norte es el campus más antiguo de la Universidad de Barcelona. Su arquitecto, Elies Rogent, también trazó esta plaza, en 1874.",
+    "more": "Fue cuando las murallas acababan de caer y el Eixample se levantaba alrededor. Hoy es uno de los puntos de encuentro habituales de las manifestaciones, y a los skaters les encanta su suelo despejado."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Pla%C3%A7a_de_la_Universitat%2C_Barcelona",
@@ -18365,17 +18367,18 @@
     "pt": "Estação de metro Universitat",
     "es": "Estación de metro Universitat"
    },
+   "style": 2,
    "en": {
-    "hook": "Universitat on metro L1 opened in 1926 as part of the first Ferrocarril Metropolità Transversal stretch. When did L2 arrive?",
-    "more": "In 1995, when the station was also adapted for reduced mobility. L1 platforms sit one above the other for lack of space."
+    "hook": "Line 1 has stopped here since 1926, on the first stretch of the city's cross-town metro. Line 2 arrived much later, in 1995.",
+    "more": "Space is so tight that the two line 1 platforms are stacked one above the other. It goes back to the early seventies, when the railway tunnel from Sants to Plaça de Catalunya was dug right beside the station."
    },
    "pt": {
-    "hook": "Universitat na L1 do metrô abriu em 1926 no primeiro trecho do Ferrocarril Metropolità Transversal. Quando chegou a L2?",
-    "more": "Em 1995, quando a estação também foi adaptada para mobilidade reduzida. As plataformas da L1 ficam uma sobre a outra por falta de espaço."
+    "hook": "A linha 1 para aqui desde 1926, no primeiro trecho do metrô que cruzava a cidade. A linha 2 só chegou bem depois, em 1995.",
+    "more": "O espaço é tão apertado que as duas plataformas da linha 1 ficam uma em cima da outra. Isso vem do começo dos anos setenta, quando o túnel de trem de Sants à Plaça de Catalunya foi escavado bem ao lado da estação."
    },
    "es": {
-    "hook": "Universitat en la L1 del metro abrió en 1926 en el primer tramo del Ferrocarril Metropolità Transversal. ¿Cuándo llegó la L2?",
-    "more": "En 1995, cuando la estación también se adaptó a movilidad reducida. Los andenes de la L1 están uno sobre otro por falta de espacio."
+    "hook": "La línea 1 para aquí desde 1926, en el primer tramo del metro que cruzaba la ciudad. La línea 2 llegó mucho después, en 1995.",
+    "more": "El espacio es tan justo que los dos andenes de la línea 1 están uno encima del otro. Viene de principios de los setenta, cuando se excavó el túnel de tren de Sants a la Plaça de Catalunya justo al lado de la estación."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_d%27Universitat"
@@ -18514,17 +18517,18 @@
     "pt": "Biblioteca Pública Episcopal de Barcelona",
     "es": "Biblioteca Pública Episcopal de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "Founded in 1772 inside the Conciliar Seminary, this is Barcelona's oldest preserved public library. How many volumes?",
-    "more": "About 360,507 as of January 2018, with 95 incunabula and 625 manuscripts. Bishop Josep Climent merged the seminary and Jesuit college libraries."
+    "hook": "Inside the seminary is the oldest public library preserved in Barcelona, founded in 1772.",
+    "more": "It holds about 360,000 volumes, mostly theology and humanities, with 95 books printed before 1501 and 625 manuscripts, some in Arabic. It also keeps some 10,000 goigs, popular hymns to the Virgin and the saints."
    },
    "pt": {
-    "hook": "Fundada em 1772 no Seminário Conciliar, é a biblioteca pública preservada mais antiga de Barcelona. Quantos volumes?",
-    "more": "Cerca de 360.507 em janeiro de 2018, com 95 incunábulos e 625 manuscritos. O bispo Josep Climent fundiu as bibliotecas do seminário e do colégio jesuíta."
+    "hook": "Dentro do seminário fica a biblioteca pública mais antiga preservada em Barcelona, fundada em 1772.",
+    "more": "Ela guarda cerca de 360 mil volumes, sobretudo de teologia e humanidades, com 95 livros impressos antes de 1501 e 625 manuscritos, alguns em árabe. Também tem uns 10 mil goigs, hinos populares à Virgem e aos santos."
    },
    "es": {
-    "hook": "Fundada en 1772 en el Seminario Conciliar, es la biblioteca pública conservada más antigua de Barcelona. ¿Cuántos volúmenes?",
-    "more": "Unos 360.507 en enero de 2018, con 95 incunables y 625 manuscritos. El obispo Josep Climent fusionó las bibliotecas del seminario y del colegio jesuita."
+    "hook": "Dentro del seminario está la biblioteca pública más antigua conservada en Barcelona, fundada en 1772.",
+    "more": "Guarda unos 360.000 volúmenes, sobre todo de teología y humanidades, con 95 libros impresos antes de 1501 y 625 manuscritos, algunos en árabe. También conserva unos 10.000 gozos, himnos populares a la Virgen y a los santos."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Biblioteca_P%C3%BAblica_Episcopal_de_Barcelona",
@@ -18837,17 +18841,18 @@
     "pt": "Gèneres de punt la Torre",
     "es": "Géneros de punto la Torre"
    },
+   "style": 2,
    "en": {
-    "hook": "This corner knitwear shop on Ronda de Sant Antoni opened in 1900. Who founded it?",
-    "more": "Daniel Carreras i Jubert. The wood front with acid-etched glass, painted shelves, ticket-style cash desk and long counters earn it E1 heritage interest."
+    "hook": "This corner shop has been selling underwear since 1900, for men, women and children. The city lists it among its shops of great heritage interest.",
+    "more": "It was opened by Daniel Carreras i Jubert. Inside, painted wooden shelves still line every wall, and the ticket-booth cash desk and two long counters have been kept. In the windows, the glass is etched with acid."
    },
    "pt": {
-    "hook": "Esta loja de malhas na esquina da Ronda de Sant Antoni abriu em 1900. Quem a fundou?",
-    "more": "Daniel Carreras i Jubert. A frente de madeira com vidros gravados a ácido, prateleiras pintadas, caixa tipo bilheteria e balcões longos lhe dão interesse E1."
+    "hook": "Esta loja de esquina vende roupa íntima desde 1900, para homens, mulheres e crianças. A cidade a lista entre as lojas de grande interesse patrimonial.",
+    "more": "Quem abriu foi Daniel Carreras i Jubert. Lá dentro, prateleiras de madeira pintada ainda cobrem todas as paredes, e o caixa em forma de bilheteria e dois balcões compridos foram mantidos. Nas vitrines, o vidro é gravado com ácido."
    },
    "es": {
-    "hook": "Esta tienda de géneros de punto en la esquina de la Ronda de Sant Antoni abrió en 1900. ¿Quién la fundó?",
-    "more": "Daniel Carreras i Jubert. El frente de madera con vidrios grabados al ácido, estanterías pintadas, caja tipo taquilla y mostradores largos le dan interés E1."
+    "hook": "Esta tienda de esquina vende ropa interior desde 1900, para hombres, mujeres y niños. La ciudad la cataloga entre sus comercios de gran interés patrimonial.",
+    "more": "La abrió Daniel Carreras i Jubert. Dentro, las estanterías de madera pintada siguen cubriendo todas las paredes, y se conservan la caja tipo taquilla y dos mostradores largos. En los escaparates, el vidrio está grabado al ácido."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/G%C3%A8neres_de_punt_la_Torre"
@@ -20376,17 +20381,18 @@
     "pt": "A Francesc Layret",
     "es": "A Francesc Layret"
    },
+   "style": 2,
    "en": {
-    "hook": "On Plaça de Goya this monument honours labour lawyer Francesc Layret, killed on 30 November 1920. Frederic Marès sculpted it; it opened on 20 April 1936.",
-    "more": "Franco authorities dismantled it in 1939 and stored it on Carrer de Wellington; democracy later restored the work to the square."
+    "hook": "This monument remembers Francesc Layret, a lawyer who defended workers. He was murdered by hired gunmen in November 1920.",
+    "more": "Frederic Marès made the sculpture, paid for by a popular subscription, and it was unveiled in April 1936. In 1939 the Franco authorities took it down and kept it in storage. Years later, with democracy, it came back to this square."
    },
    "pt": {
-    "hook": "Na Plaça de Goya este monumento homenageia o advogado laboralista Francesc Layret, morto em 30 de novembro de 1920. Frederic Marès o esculpiu; inaugurado em 20 de abril de 1936.",
-    "more": "As autoridades franquistas o desmontaram em 1939 e o guardaram na Carrer de Wellington; a democracia depois devolveu a obra à praça."
+    "hook": "Este monumento lembra Francesc Layret, um advogado que defendia trabalhadores. Ele foi assassinado por pistoleiros contratados em novembro de 1920.",
+    "more": "A escultura é de Frederic Marès, paga por uma subscrição popular, e foi inaugurada em abril de 1936. Em 1939 as autoridades franquistas a desmontaram e a guardaram num depósito. Anos depois, com a democracia, ela voltou para esta praça."
    },
    "es": {
-    "hook": "En Plaça de Goya este monumento honra al abogado laboralista Francesc Layret, asesinado el 30 de noviembre de 1920. Frederic Marès lo esculpió; se inauguró el 20 de abril de 1936.",
-    "more": "Las autoridades franquistas lo desmontaron en 1939 y lo guardaron en Carrer de Wellington; la democracia luego devolvió la obra a la plaza."
+    "hook": "Este monumento recuerda a Francesc Layret, un abogado que defendía a los trabajadores. Fue asesinado por pistoleros a sueldo en noviembre de 1920.",
+    "more": "La escultura es de Frederic Marès, pagada por suscripción popular, y se inauguró en abril de 1936. En 1939 las autoridades franquistas la desmontaron y la guardaron en un almacén. Años después, ya en democracia, volvió a esta plaza."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/A_Francesc_Layret",
@@ -23075,17 +23081,18 @@
     "pt": "Fábrica de cerveja Moritz",
     "es": "Fábrica de cerveza Moritz"
    },
+   "style": 2,
    "en": {
-    "hook": "Alsace master Louis Moritz opened a new brewery on Casanova and Floridablanca in 1864. Whose earlier plant had he bought in 1859?",
-    "more": "German brewer Joan Maurer's, next door. Moritz arrived in 1851, joined Ganivet i Cia in 1855, then ran Luis Moritz y Cia from Portal de Santa Madrona; Cases Moritz still stand."
+    "hook": "In 1864 the Alsatian brewer Louis Moritz opened a new beer factory on this corner. Part of it still stands, the buildings known as Cases Moritz.",
+    "more": "Moritz had come to Barcelona in 1851. He began as a partner in a brewery on Carrer d'en Cirés, the company took his name in 1856, and in 1859 it bought the German Joan Maurer's brewery next door."
    },
    "pt": {
-    "hook": "O mestre alsaciano Louis Moritz abriu nova cervejaria em Casanova e Floridablanca em 1864. De quem era a fábrica que comprou em 1859?",
-    "more": "Do alemão Joan Maurer, ao lado. Moritz chegou em 1851, entrou na Ganivet i Cia em 1855 e depois dirigiu Luis Moritz y Cia no Portal de Santa Madrona; as Cases Moritz ainda existem."
+    "hook": "Em 1864 o cervejeiro alsaciano Louis Moritz abriu uma nova fábrica de cerveja nesta esquina. Uma parte ainda está de pé, os prédios conhecidos como Cases Moritz.",
+    "more": "Moritz tinha chegado a Barcelona em 1851. Começou como sócio de uma cervejaria na Carrer d'en Cirés, a empresa ganhou o nome dele em 1856, e em 1859 comprou a cervejaria vizinha, do alemão Joan Maurer."
    },
    "es": {
-    "hook": "El maestro alsaciano Louis Moritz abrió nueva cervecería en Casanova y Floridablanca en 1864. ¿De quién era la fábrica que compró en 1859?",
-    "more": "Del alemán Joan Maurer, al lado. Moritz llegó en 1851, entró en Ganivet i Cia en 1855 y luego dirigió Luis Moritz y Cia en Portal de Santa Madrona; las Cases Moritz aún existen."
+    "hook": "En 1864 el cervecero alsaciano Louis Moritz abrió una nueva fábrica de cerveza en esta esquina. Una parte sigue en pie, los edificios conocidos como Cases Moritz.",
+    "more": "Moritz había llegado a Barcelona en 1851. Empezó como socio de una cervecera en la calle d'en Cirés, la empresa tomó su nombre en 1856, y en 1859 compró la cervecera vecina, del alemán Joan Maurer."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_cervesa_Moritz"
@@ -23472,17 +23479,18 @@
     "pt": "Casa Granell (Balmes)",
     "es": "Casa Granell (Balmes)"
    },
+   "style": 2,
    "en": {
-    "hook": "On Balmes 65 a timber-and-leaded-glass tribune spans three floors. Who designed this Modernista house for himself in 1906?",
-    "more": "Architect Jeroni Ferran Granell i Manresa. Floral sgraffiti cover the façade; balcony irons mimic leaves and stems, and female busts sit on the sills. Spanish text dates building 1896–1900."
+    "hook": "That big bay window of wood and leaded glass climbs three floors. The architect Jeroni Ferran Granell built this house for himself.",
+    "more": "The whole front is covered with white flowers scratched into cream plaster. The balcony railings are iron leaves and stems, and on each ledge a carved woman with wavy hair looks out. Sources disagree on the date: designed in 1906, or built between 1896 and 1900."
    },
    "pt": {
-    "hook": "Na Balmes 65 uma tribuna de madeira e vidro ólmico cobre três andares. Quem projetou esta casa modernista para si em 1906?",
-    "more": "O arquiteto Jeroni Ferran Granell i Manresa. Esgrafitos florais cobrem a fachada; a ferragem imita folhas e caules, e bustos femininos nas peitoris. O texto espanhol data a obra de 1896–1900."
+    "hook": "Aquela grande janela saliente de madeira e vidro com chumbo sobe por três andares. O arquiteto Jeroni Ferran Granell construiu esta casa para ele mesmo.",
+    "more": "A fachada inteira é coberta de flores brancas riscadas no reboco creme. Os gradis das varandas são folhas e caules de ferro, e em cada parapeito uma mulher esculpida, de cabelo ondulado, olha para fora. As fontes divergem na data: projeto de 1906, ou obra entre 1896 e 1900."
    },
    "es": {
-    "hook": "En Balmes 65 una tribuna de madera y vidrio emplomado cubre tres plantas. ¿Quién diseñó esta casa modernista para sí en 1906?",
-    "more": "El arquitecto Jeroni Ferran Granell i Manresa. Esgrafiados florales cubren la fachada; la forja imita hojas y tallos, y bustos femeninos en los antepechos. El texto español data la obra en 1896–1900."
+    "hook": "Esa gran tribuna de madera y vidrio emplomado sube tres pisos. El arquitecto Jeroni Ferran Granell construyó esta casa para sí mismo.",
+    "more": "Toda la fachada está cubierta de flores blancas esgrafiadas sobre un revoque crema. Las barandillas son hojas y tallos de hierro, y en cada repisa asoma una mujer esculpida de pelo ondulado. Las fuentes no coinciden en la fecha: proyecto de 1906, u obra entre 1896 y 1900."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Granell_%28carrer_de_Balmes%29",
@@ -24825,17 +24833,18 @@
     "pt": "Ronda de Sant Antoni",
     "es": "Ronda de San Antonio"
    },
+   "style": 2,
    "en": {
-    "hook": "This avenue between Ciutat Vella and the Eixample follows the glacis of the 1377 wall. What gave the ronda its name?",
-    "more": "The portal of the Sant Antoni convent. Moritz beer has its seat on the street, and Mercat de Sant Antoni stands where it meets Ronda de Sant Pau."
+    "hook": "This avenue follows the open ground that once lay in front of the city wall built in 1377. On one side, the old city; on the other, the Eixample.",
+    "more": "Its name comes from the gate of the Sant Antoni convent. The Moritz beer company has its home on this street, and where it meets Ronda de Sant Pau stands the Sant Antoni market."
    },
    "pt": {
-    "hook": "Esta avenida entre Ciutat Vella e o Eixample segue o glacis da muralha de 1377. O que deu nome à ronda?",
-    "more": "O portal do convento de Sant Antoni. A cerveja Moritz tem sede na rua, e o Mercat de Sant Antoni fica no encontro com a Ronda de Sant Pau."
+    "hook": "Esta avenida segue o terreno aberto que ficava na frente da muralha da cidade, erguida em 1377. De um lado, a cidade velha; do outro, o Eixample.",
+    "more": "O nome vem do portal do convento de Sant Antoni. A cervejaria Moritz tem sua sede nesta rua, e onde ela encontra a Ronda de Sant Pau fica o mercado de Sant Antoni."
    },
    "es": {
-    "hook": "Esta avenida entre Ciutat Vella y el Eixample sigue el glacis de la muralla de 1377. ¿Qué dio nombre a la ronda?",
-    "more": "El portal del convento de Sant Antoni. La cerveza Moritz tiene sede en la calle, y el Mercat de Sant Antoni está en el encuentro con la Ronda de Sant Pau."
+    "hook": "Esta avenida sigue el terreno despejado que había delante de la muralla de 1377. A un lado, la ciudad vieja; al otro, el Eixample.",
+    "more": "El nombre viene del portal del convento de Sant Antoni. La cervecera Moritz tiene su sede en esta calle, y donde se cruza con la Ronda de Sant Pau está el mercado de Sant Antoni."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Ronda_de_San_Antonio"
@@ -26037,17 +26046,18 @@
     "pt": "Casa Pons i Trabal",
     "es": "Casa Pons i Trabal"
    },
+   "style": 2,
    "en": {
-    "hook": "At Balmes 81–81 bis the modernist house was designed in 1908 by Joan Baptista Pons i Trabal. For whom?",
-    "more": "For himself. It has two stair cores, a stone-clad ground floor and five storeys under a walkable flat roof."
+    "hook": "The architect Joan Baptista Pons i Trabal designed this Art Nouveau house in 1908, and he designed it for himself.",
+    "more": "It is really two homes behind one front, numbers 81 and 81 bis, each with its own door and staircase. Notice how the long first-floor balcony and the door are both off-centre, breaking the symmetry."
    },
    "pt": {
-    "hook": "No Balmes 81–81 bis a casa modernista foi projetada em 1908 por Joan Baptista Pons i Trabal. Para quem?",
-    "more": "Para si mesmo. Tem dois núcleos de escada, térreo revestido de pedra e cinco andares sob terraço plano transitável."
+    "hook": "O arquiteto Joan Baptista Pons i Trabal projetou esta casa art nouveau em 1908, e projetou para ele mesmo.",
+    "more": "Na verdade são duas casas atrás de uma só fachada, os números 81 e 81 bis, cada uma com sua porta e sua escada. Repare que a varanda comprida do primeiro andar e a porta estão fora do centro, quebrando a simetria."
    },
    "es": {
-    "hook": "En Balmes 81–81 bis la casa modernista la proyectó en 1908 Joan Baptista Pons i Trabal. ¿Para quién?",
-    "more": "Para sí mismo. Tiene dos núcleos de escalera, planta baja de piedra y cinco pisos bajo un terrado plano transitable."
+    "hook": "El arquitecto Joan Baptista Pons i Trabal proyectó esta casa modernista en 1908, y la proyectó para sí mismo.",
+    "more": "En realidad son dos casas detrás de una sola fachada, los números 81 y 81 bis, cada una con su puerta y su escalera. Fíjate en que el balcón corrido del primer piso y la puerta están descentrados y rompen la simetría."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Pons_i_Trabal"
@@ -26464,17 +26474,18 @@
     "pt": "Casa Jaume Larcegui",
     "es": "Casa Jaume Larcegui"
    },
+   "style": 2,
    "en": {
-    "hook": "Eduard Mercader's modernist house at Balmes 83 went up in 1905–1906. What breaks the four-axis façade near the party walls?",
-    "more": "Two polygonal tribunes that link to the next floor's balconies, above a continuous first-floor balcony with vegetal stone rail."
+    "hook": "This Art Nouveau house went up in 1905 and 1906, designed by Eduard Mercader. Look up at the two bay windows near the edges of the front.",
+    "more": "Each bay window has many sides and joins the balconies of the floor above. Below them runs one long first-floor balcony, with a stone railing carved into plant shapes."
    },
    "pt": {
-    "hook": "A casa modernista de Eduard Mercader no Balmes 83 subiu em 1905–1906. O que quebra a fachada de quatro eixos perto das medianeiras?",
-    "more": "Duas tribunas poligonais que ligam aos balcões do andar seguinte, acima de um balcão corrido do primeiro com guarda de pedra vegetal."
+    "hook": "Esta casa art nouveau foi erguida entre 1905 e 1906, com projeto de Eduard Mercader. Olhe para cima, para as duas janelas salientes perto das pontas da fachada.",
+    "more": "Cada uma tem vários lados e se liga às varandas do andar de cima. Embaixo delas corre uma varanda comprida no primeiro andar, com o parapeito de pedra esculpido em formas de plantas."
    },
    "es": {
-    "hook": "La casa modernista de Eduard Mercader en Balmes 83 se levantó en 1905–1906. ¿Qué rompe la fachada de cuatro ejes junto a las medianeras?",
-    "more": "Dos tribunas poligonales que enlazan con los balcones del piso siguiente, sobre un balcón corrido del primero con barandilla de piedra vegetal."
+    "hook": "Esta casa modernista se levantó entre 1905 y 1906, con proyecto de Eduard Mercader. Mira arriba, a las dos tribunas cerca de los extremos de la fachada.",
+    "more": "Cada tribuna tiene varios lados y enlaza con los balcones del piso de arriba. Debajo corre un balcón largo en el primer piso, con una barandilla de piedra tallada con formas de plantas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Jaume_Larcegui"
@@ -28056,17 +28067,18 @@
     "pt": "Edifício da Companyia d'Indústries Agrícoles",
     "es": "Edificio de la Compañía de Industrias Agrícolas"
    },
+   "style": 2,
    "en": {
-    "hook": "In 1947 this agricultural company moved offices to a new Balmes–Mallorca corner by Francesc Solà i Gené. What hotel took it over?",
-    "more": "Hotel Barcelona Center (Hoteles Center / Noga), a four-star conversion with 270 beds after a later Mallorca-side extension of 1953."
+    "hook": "This corner building with the big arched doorway went up in 1947 as the offices of an agricultural company. Today it is a hotel.",
+    "more": "The architect was Francesc Solà i Gené, and a wing along Carrer de Mallorca was added in 1953 in the same style. Early this century the Hoteles Center chain bought it and turned it into the four-star Hotel Barcelona Center."
    },
    "pt": {
-    "hook": "Em 1947 essa companhia agrícola mudou os escritórios para um prédio novo na esquina Balmes–Mallorca de Francesc Solà i Gené. Que hotel o ocupou?",
-    "more": "O Hotel Barcelona Center (Hoteles Center / Noga), conversão de quatro estrelas com 270 vagas após a ampliação de 1953 para a Mallorca."
+    "hook": "Este prédio de esquina, com o grande portal em arco, foi erguido em 1947 como escritório de uma companhia agrícola. Hoje é um hotel.",
+    "more": "O arquiteto foi Francesc Solà i Gené, e uma ala pela Carrer de Mallorca foi acrescentada em 1953, no mesmo estilo. No começo deste século a rede Hoteles Center o comprou e o transformou no Hotel Barcelona Center, de quatro estrelas."
    },
    "es": {
-    "hook": "En 1947 esa compañía agrícola trasladó oficinas a un edificio nuevo en Balmes–Mallorca de Francesc Solà i Gené. ¿Qué hotel lo ocupó?",
-    "more": "El Hotel Barcelona Center (Hoteles Center / Noga), conversión de cuatro estrellas con 270 plazas tras la ampliación de 1953 hacia Mallorca."
+    "hook": "Este edificio de esquina, con el gran portal en arco, se levantó en 1947 como oficinas de una compañía agrícola. Hoy es un hotel.",
+    "more": "El arquitecto fue Francesc Solà i Gené, y en 1953 se añadió un ala por la calle Mallorca con el mismo estilo. A principios de este siglo la cadena Hoteles Center lo compró y lo convirtió en el Hotel Barcelona Center, de cuatro estrellas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_de_la_Companyia_d%27Ind%C3%BAstries_Agr%C3%ADcoles"
@@ -28482,17 +28494,18 @@
     "pt": "Estação Sant Antoni",
     "es": "Estación Sant Antoni"
    },
+   "style": 2,
    "en": {
-    "hook": "Under Ronda de Sant Antoni, this L2 station opened in 1995 as the first terminus toward Sagrada Família. How many street entrances does English note?",
-    "more": "Three: two south on Sant Antoni Abat and Comte d'Urgell, one north on Villarroel. It has an island platform between the tracks."
+    "hook": "Under your feet runs metro line 2. This station opened in 1995 as the end of the line's first stretch, which ran to Sagrada Família.",
+    "more": "One platform sits between the two tracks, with a ticket hall at each end. There are plans to send the line on to Poble Sec instead, and to close this stretch."
    },
    "pt": {
-    "hook": "Sob a Ronda de Sant Antoni, esta estação da L2 abriu em 1995 como terminal do primeiro trecho até a Sagrada Família. Quantas entradas a fonte inglesa cita?",
-    "more": "Três: duas ao sul em Sant Antoni Abat e Comte d'Urgell, uma ao norte em Villarroel. Tem plataforma central entre as vias."
+    "hook": "Debaixo dos seus pés passa a linha 2 do metrô. Esta estação abriu em 1995 como ponta do primeiro trecho da linha, que ia até a Sagrada Família.",
+    "more": "Uma única plataforma fica entre os dois trilhos, com um saguão em cada ponta. Há planos de desviar a linha para o Poble Sec e fechar este trecho."
    },
    "es": {
-    "hook": "Bajo la Ronda de Sant Antoni, esta estación de la L2 abrió en 1995 como cabecera del primer tramo hacia la Sagrada Família. ¿Cuántas entradas nota la fuente inglesa?",
-    "more": "Tres: dos al sur en Sant Antoni Abat y Comte d'Urgell, una al norte en Villarroel. Tiene andén central entre las vías."
+    "hook": "Bajo tus pies pasa la línea 2 del metro. Esta estación abrió en 1995 como cabecera del primer tramo de la línea, que llegaba hasta la Sagrada Família.",
+    "more": "Un solo andén queda entre las dos vías, con un vestíbulo en cada extremo. Hay planes de desviar la línea hacia el Poble Sec y cerrar este tramo."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Sant_Antoni",
@@ -28529,17 +28542,18 @@
     "pt": "Baluarte de Sant Antoni",
     "es": "Baluarte de Sant Antoni"
    },
+   "style": 2,
    "en": {
-    "hook": "During 2013 works at Mercat de Sant Antoni, diggers uncovered this pentagonal bastion about 90 m long. What stone faces it?",
-    "more": "Montjuïc ashlar with a lime-mortar core. The old Sant Antoni gate was the triumphal entry for kings arriving from Aragon."
+    "hook": "In 2013, works on the Sant Antoni market uncovered this bastion of the old city wall. It has five sides and runs about ninety metres.",
+    "more": "It was built from 1644 in stone from Montjuïc. Nearby stood the Sant Antoni gate, the city's ceremonial entrance, where kings, princes and ambassadors arrived on the road from Aragon."
    },
    "pt": {
-    "hook": "Nas obras de 2013 no Mercat de Sant Antoni, acharam este baluarte pentagonal de uns 90 m. Que pedra reveste a face?",
-    "more": "Cantaria de Montjuïc com núcleo de argamassa de cal. O antigo portal de Sant Antoni era a entrada triunfal dos reis que vinham de Aragão."
+    "hook": "Em 2013, as obras do mercado de Sant Antoni desenterraram este baluarte da antiga muralha. Ele tem cinco lados e uns noventa metros de comprimento.",
+    "more": "Foi construído a partir de 1644 com pedra de Montjuïc. Ali perto ficava o portal de Sant Antoni, a entrada solene da cidade, por onde chegavam reis, príncipes e embaixadores vindos de Aragão."
    },
    "es": {
-    "hook": "En las obras de 2013 del Mercat de Sant Antoni hallaron este baluarte pentagonal de unos 90 m. ¿Qué piedra lo reveste?",
-    "more": "Sillar de Montjuïc con núcleo de mortero de cal. El antiguo portal de Sant Antoni era la entrada triunfal de los reyes que venían de Aragón."
+    "hook": "En 2013, las obras del mercado de Sant Antoni sacaron a la luz este baluarte de la antigua muralla. Tiene cinco lados y unos noventa metros de largo.",
+    "more": "Se construyó a partir de 1644 con piedra de Montjuïc. Cerca estaba el portal de Sant Antoni, la entrada solemne de la ciudad, por donde llegaban reyes, príncipes y embajadores desde Aragón."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Baluard_de_Sant_Antoni"
@@ -29055,17 +29069,18 @@
     "pt": "Jardins de Càndida Pérez",
     "es": "Jardines de Càndida Pérez"
    },
+   "style": 2,
    "en": {
-    "hook": "Inside the Borrell–Manso–Parlament–Sant Pau block, a 1,090 m² garden honours cupletista Càndida Pérez. What industry once filled the block core?",
-    "more": "Pere Pujol's bronze foundry and lamp-and-brass works. He built housing on Ronda de Sant Pau 73 in 1876 and a factory on Comte Borrell from 1901."
+    "hook": "Hidden inside this block is a small garden named after Càndida Pérez, a music-hall singer and composer. The middle of the block used to be a factory.",
+    "more": "Pere Pujol built it from 1901: a bronze foundry and a workshop making lamps and brass. He chose the inside of his own block, where in 1876 he had put up a building on Ronda de Sant Pau."
    },
    "pt": {
-    "hook": "No interior do quarteirão Borrell–Manso–Parlament–Sant Pau, um jardim de 1.090 m² homenageia a cupletista Càndida Pérez. Que indústria ocupava o miolo?",
-    "more": "A fundição de bronze e a fábrica de lampistas de Pere Pujol. Ele ergueu moradias na Ronda de Sant Pau 73 em 1876 e uma fábrica no Comte Borrell a partir de 1901."
+    "hook": "Escondido no miolo deste quarteirão há um pequeno jardim com o nome de Càndida Pérez, cantora e compositora de music hall. O centro do quarteirão já foi uma fábrica.",
+    "more": "Pere Pujol a construiu a partir de 1901: uma fundição de bronze e uma oficina de lampiões e latão. Ele escolheu o miolo do próprio quarteirão, onde em 1876 tinha erguido um prédio na Ronda de Sant Pau."
    },
    "es": {
-    "hook": "Dentro de la manzana Borrell–Manso–Parlament–Sant Pau, un jardín de 1.090 m² honra a la cupletista Càndida Pérez. ¿Qué industria llenó el interior?",
-    "more": "La fundición de bronce y la lampistería de Pere Pujol. Levantó viviendas en Ronda de Sant Pau 73 en 1876 y una fábrica en Comte Borrell desde 1901."
+    "hook": "Escondido en el interior de esta manzana hay un pequeño jardín con el nombre de Càndida Pérez, cupletista y compositora. El centro de la manzana fue una fábrica.",
+    "more": "Pere Pujol la construyó a partir de 1901: una fundición de bronce y un taller de lámparas y latón. Eligió el interior de su propia manzana, donde en 1876 había levantado un edificio en la Ronda de Sant Pau."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Jardins_de_C%C3%A0ndida_P%C3%A9rez"
@@ -29354,17 +29369,18 @@
     "pt": "Centre LGTBI de Barcelona",
     "es": "Centro LGTBI de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "This municipal LGTBI centre was the first of its kind in Spain. From January 2019 to May 2022, how many people did it serve?",
-    "more": "1,408, including 446 for psychology, 321 for trans-focused care and 606 for legal advice, plus over 10,000 other contacts noted in the sources."
+    "hook": "This is the city's municipal LGBTI centre, the first of its kind in Spain. It offers psychological support, legal advice and help for trans people.",
+    "more": "Between January 2019 and May 2022 it attended 1,408 people, about six hundred of them for legal advice. It also ran more than 1,300 cultural activities, with nearly 68,000 participants."
    },
    "pt": {
-    "hook": "Este centro municipal LGTBI foi o primeiro do tipo na Espanha. De janeiro de 2019 a maio de 2022, quantas pessoas atendeu?",
-    "more": "1.408, sendo 446 em psicologia, 321 em atenção trans e 606 em assessoria jurídica, além de mais de 10.000 outros contatos nas fontes."
+    "hook": "Este é o centro LGBTI municipal da cidade, o primeiro do tipo na Espanha. Oferece apoio psicológico, orientação jurídica e atendimento a pessoas trans.",
+    "more": "Entre janeiro de 2019 e maio de 2022 atendeu 1.408 pessoas, cerca de seiscentas delas em orientação jurídica. Também organizou mais de 1.300 atividades culturais, com quase 68 mil participantes."
    },
    "es": {
-    "hook": "Este centro municipal LGTBI fue el primero de su tipo en España. De enero de 2019 a mayo de 2022, ¿a cuántas personas atendió?",
-    "more": "1.408, de ellas 446 en psicología, 321 en atención trans y 606 en asesoría jurídica, más de 10.000 otros contactos según las fuentes."
+    "hook": "Este es el centro LGTBI municipal de la ciudad, el primero de su tipo en España. Ofrece apoyo psicológico, asesoría jurídica y atención a personas trans.",
+    "more": "Entre enero de 2019 y mayo de 2022 atendió a 1.408 personas, unas seiscientas de ellas en asesoría jurídica. También organizó más de 1.300 actividades culturales, con casi 68.000 participantes."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Centre_LGTBI_de_Barcelona",

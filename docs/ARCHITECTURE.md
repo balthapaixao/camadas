@@ -39,7 +39,7 @@ analise/analisa.py         analyses exported CSVs against the test criteria
 - **Layers:** 0 Icons · 1 Known · 2 City · 3 Neighbourhood, computed from 30-day pageviews per language (thresholds in Settings; D3). OSM landmarks are layer 3.
 - **Trigger:** 35 m radius (70 m for icons); queue ordered by layer then distance; items left behind are dropped.
 - **Event log:** every action is stored locally and exported as CSV/JSON. Schema in `docs/EVENT-LOG.md`. **Column order of v1 must never change**; new columns are appended.
-- **UI (v3):** pastel strata design (skill `camadas-ui`), grey map, depth control ("até onde descer") under the top bar, player with gauge; stories start with a 2-sentence hook and "Conta mais" adds one short part per tap. Findings: `docs/UX-REVIEW.md`.
+- **UI (v3):** pastel strata design (skill `camadas-ui`), grey map, four independent layer buttons under the top bar (D31; v3–v3.7 used a depth control), player with gauge; stories start with a 2-sentence hook and "Conta mais" adds one short part per tap. Findings: `docs/UX-REVIEW.md`.
 - **City memory (v3.4, D25):** `tools/collect.html` → `memoria/places/<city>.json` (all languages, merged by Wikidata, layers from summed views) → `<city>.hooks.json` (English text, translated to pt/es). Inside the test boxes the app merges it with live Wikipedia (`withMemory()` in `index.html`); memory places play in any language.
 - **Automated check:** `scripts/sim_check.py` (Playwright, skill `webapp-testing`) walks both simulated routes in light and dark with Wikipedia mocked.
 - **Deploy:** merge to `main` → GitHub Pages publishes `https://balthapaixao.github.io/camadas/` within minutes.

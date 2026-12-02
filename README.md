@@ -2,7 +2,7 @@
 
 > **For contributors and AI agents (English):** start with [`AGENTS.md`](AGENTS.md), then [`handoff/STATUS.md`](handoff/STATUS.md). Shared docs live in [`docs/`](docs/) (decisions, architecture, backlog, event-log schema). Run `python3 scripts/handoff.py start` at the beginning of a session and `python3 scripts/handoff.py check` before opening a PR. This README below is the Portuguese field guide for the prototype.
 
-Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas; você escolhe até onde descer.
+Web app de um arquivo só (`index.html`) para abrir no celular. Ele usa o GPS, busca o que existe em volta e narra em voz alta quando você chega perto de cada ponto. Cada ponto fica em uma de 4 camadas; você liga e desliga cada camada.
 
 ## O que ele faz
 

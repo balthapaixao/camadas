@@ -47,6 +47,7 @@ def per_person(rows):
     """{(city, person): {layer: {narrated, finished, like, dislike, skip, deeper}}} + toggles."""
     stats = defaultdict(lambda: {l: defaultdict(int) for l in LAYERS})
     toggles_off = defaultdict(set)
+    last = {}  # (session, key) -> último evento da história, para separar o fim do gancho do fim do "Conta mais"
     for r in rows:
         if r.get("mode") not in ("here", "lis", "bcn"):
             continue
@@ -67,6 +68,12 @@ def per_person(rows):
         if r.get("src") == "osm" and r.get("has_text") == "0":
             l = "3sem_texto"
             stats[key].setdefault(l, defaultdict(int))
+        story = (r.get("session"), r.get("key"))
+        prev, last[story] = last.get(story), t
+        # "finished" conta para "até o fim" só quando fecha o gancho (narrated). Um "Conta mais" ouvido até
+        # o fim também gera "finished"; somá-los dava taxas acima de 100% (piloto de 2026-12-02).
+        if t == "finished" and prev != "narrated":
+            continue
         if t in ("narrated", "finished", "like", "dislike", "skip", "deeper"):
             stats[key][l][t] += 1
     return stats, toggles_off

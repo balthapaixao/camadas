@@ -190,3 +190,26 @@ Balthazar's answers:
 - **[Measured]** in the Claude workspace (2 CPUs): about real time (7.2 s to make 9.3 s of speech); ~4 KB per second of audio. The whole memory (1.15 M characters) is ~23 h of speech, ~330 MB: too heavy for this repo in one go. This PR ships the route corridors (Lisbon ≤ 60 m, Barcelona ≤ 25 m); the rest is generated on Balthazar's Mac, and hosting for the full set is an open question (repo vs release assets vs object storage).
 - Kokoro has no European Portuguese voice: Lisbon in PT is read with a Brazilian voice (noted in backlog 6).
 - Undo: setting off, or delete `audio/`; the app falls back to device voices.
+
+### D31. Layers are independent again; fixes from Balthazar's pilot walk (v3.8)
+- **[Measured]** pilot walk, Barcelona, 2026-12-02 07:21–07:41 (Madrid +1), one person, CSV in `dados/2026-12-02_balthazar_bcn_piloto.csv`. Six stories (layers 1, 2 ×4, 3), all heard to the end; every story opened by hand got two "Conta mais" taps (to the end of the text); one like.
+- **Independent layers.** Balthazar wanted to hear layer 2 or 3 alone; the depth control of D21 does not allow it (CSV 07:22:35: tapping layer 0 switched off 1–3, and he switched them back one by one). Decision (Balthazar, 2026-12-02): each layer switches on and off by itself; the last one on stays on. Supersedes D21. Still one `layer_toggle` per change; the field-test metric becomes "layers on at the end" (`analise/analisa.py` already reads it that way).
+- **Nothing nearby on opening.** **[Measured]** he started 60 m south of the Barcelona memory box (41.3734 vs 41.374): the memory returned 0 places, and the empty search counted as 800 m covered, so the next search would wait 600 m. Places appeared only when a settings change forced a search (121 places). Fix: the box accepts positions up to 800 m outside it; an empty search covers nothing, so the next GPS fix 150 m on searches again.
+- **GPS stops when the app leaves the screen.** **[Measured]** 07:28–07:40 no events while he walked ~1 km; he confirmed the browser was in the background. Web apps get no GPS in the background, so this is a hard limit of the prototype (hypothesis 5). v3.8 logs `hidden` / `visible` (`away_s`) to measure how much of a walk is lost, and searches again at the first fix after coming back. **[Hypothesis]** a real product needs a native or installable app with background location; not built now.
+- **Robotic voice on some stories** is not about layers: **[Measured]** 2 of 6 stories had Kokoro audio; the other 4 were 200–270 m from the straight line drawn between the walk's waypoints (D30 generated audio ≤ 60 m from that line, not along real streets). Balthazar chose: generate all three languages for the whole memory, kept in the repo, optimised for size (backlog 6).
+- `finished` now carries `part` when it closes a "Conta mais" part (0 = "nothing more"), and `analisa.py` counts completion only on hooks (it summed "Conta mais" endings and showed 300%).
+- Undo: restore `setDepth()` from v3.7 (`338d8cd`).
+
+
+### D32. Audio: MP3 16 kb/s, all three languages, in this repo for now, made on Balthazar's Mac
+- Balthazar (2026-12-02) after listening to four samples of the same text: MP3 32 kb/s sounds best, but use **MP3 mono 16 kHz at 16 kb/s** to save space; improve later. **[Measured]** ~2 KB per second of speech, ~170 MB for the whole memory in pt, en and es (backlog 6 has the other formats). MP3 plays in every browser; Opus would need Safari 17.4+ on iPhone.
+- The audio stays in **this repo**, in `audio/`, kept self-contained (manifests + files, `audio/README.md`) so it can move to its own repo later by changing `AUDIO_BASE` in `index.html`.
+- `scripts/tts.py` stores the format per file (`q`); a file in another format is made again, so the earlier 32 kb/s files are replaced as texts are regenerated.
+- Generation runs on Balthazar's Mac, in the Claude desktop Linux VM (4 ARM cores), from a scratch clone; results come back as one archive and are committed from here.
+- Undo: set `RATE, BITRATE` back to `"24000", "32k"` in `scripts/tts.py` and regenerate.
+
+### D33. Memory texts talk, they do not quiz (backlog 16)
+- **[Measured]** 1,245 of 1,306 hooks ended with a question; the pilot texts were dense with jargon and figures. Balthazar (2026-12-02): "procure sempre deixar fluido como uma conversa, e perguntas, nem sempre necessário, quem normalmente irá perguntar é o usuário".
+- Rule (skills `city-memory`, `memory-batch`): a friend who lives here, spoken rhythm, one surprising fact told well, no closing question, plain words, no new facts. Entries rewritten this way carry `"style": 2`; `memory.py check` fails a style-2 hook that ends with "?".
+- Pipeline: `memory.py rewrite-plan <city>` makes rewrite batches `<city>-rNNN` nearest the walk first (the walk as walked in the pilot); `merge` replaces the entries. Order: rewrite before generating audio, so audio is not made twice.
+- First batch `bcn-r001` (16 places along the walk) written by Claude and merged; `reviewed` stays false for Balthazar.

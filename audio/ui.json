@@ -1,26 +1,31 @@
 {
-"bitrate": "32k",
+"bitrate": "16k",
+"format": "mp3-16k",
 "items": {
 "ui": {
 "en": {
 "cue": {
 "f": "ui/en/cue.mp3",
 "h": "f56ab396",
+"q": "mp3-16k",
 "s": 1.7
 },
 "cueAnswer": {
 "f": "ui/en/cueAnswer.mp3",
 "h": "6de88978",
+"q": "mp3-16k",
 "s": 2.0
 },
 "go": {
 "f": "ui/en/go.mp3",
 "h": "484add54",
+"q": "mp3-16k",
 "s": 0.9
 },
 "noMore": {
 "f": "ui/en/noMore.mp3",
 "h": "401a51f5",
+"q": "mp3-16k",
 "s": 2.2
 }
 },
@@ -28,21 +33,25 @@
 "cue": {
 "f": "ui/es/cue.mp3",
 "h": "e52749fb",
+"q": "mp3-16k",
 "s": 1.9
 },
 "cueAnswer": {
 "f": "ui/es/cueAnswer.mp3",
 "h": "687475c2",
+"q": "mp3-16k",
 "s": 2.2
 },
 "go": {
 "f": "ui/es/go.mp3",
 "h": "82ac5984",
+"q": "mp3-16k",
 "s": 0.9
 },
 "noMore": {
 "f": "ui/es/noMore.mp3",
 "h": "fea3ee42",
+"q": "mp3-16k",
 "s": 2.8
 }
 },
@@ -50,21 +59,25 @@
 "cue": {
 "f": "ui/pt/cue.mp3",
 "h": "c2f72442",
+"q": "mp3-16k",
 "s": 1.9
 },
 "cueAnswer": {
 "f": "ui/pt/cueAnswer.mp3",
 "h": "741203a4",
+"q": "mp3-16k",
 "s": 2.0
 },
 "go": {
 "f": "ui/pt/go.mp3",
 "h": "7bb740e5",
+"q": "mp3-16k",
 "s": 0.9
 },
 "noMore": {
 "f": "ui/pt/noMore.mp3",
 "h": "92cdd1d6",
+"q": "mp3-16k",
 "s": 2.8
 }
 }

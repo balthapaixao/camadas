@@ -11,9 +11,11 @@ voice otherwise.
     python3 scripts/tts.py ui                    # short interface phrases ("Vamos lá." …)
     python3 scripts/tts.py lis --dry-run         # how many files, characters and minutes
     python3 scripts/tts.py bcn --walk balmes --within 60 --langs pt   # places along Balthazar's walk (D28)
+    python3 scripts/tts.py bcn --style 2                              # only places already rewritten (D33)
 
 Writes audio/<city>/<lang>/<id>.<part>.mp3 and the manifest audio/<city>.json. Incremental: a file
-is regenerated only if its text changed. Model: Kokoro-82M (Apache 2.0) through kokoro-onnx; the
+is regenerated only if its text or the audio format (FORMAT) changed. audio/ is self-contained, so it
+can move to its own repo later (AUDIO_BASE in index.html, audio/README.md). Model: Kokoro-82M (Apache 2.0) through kokoro-onnx; the
 model files (~350 MB) are downloaded once from the kokoro-onnx GitHub release into
 ~/.cache/camadas-tts/.
 
@@ -38,7 +40,10 @@ MODEL, VOICES = "kokoro-v1.0.onnx", "voices-v1.0.bin"
 
 # One voice per app language. Kokoro has Brazilian Portuguese only (pt-PT would need another model).
 VOICE = {"pt": ("pf_dora", "pt-br"), "en": ("af_heart", "en-us"), "es": ("ef_dora", "es")}
-BITRATE = "32k"  # mono 24 kHz MP3: about 4 KB per second of speech
+# D32 (Balthazar, 2026-12-02): MP3 mono 16 kHz at 16 kb/s, ~2 KB per second of speech (~170 MB for the
+# whole memory in three languages). 32 kb/s sounded better but doubles the size; revisit later.
+RATE, BITRATE = "16000", "16k"
+FORMAT = f"mp3-{BITRATE}"  # stored per file in the manifest; a file in another format is made again
 
 # Must match I18N in index.html (go, cue, cueAnswer, noMore).
 UI = {
@@ -51,9 +56,11 @@ UI = {
 }
 
 
-# Walks to cover first (straight segments; the real path is not fixed). D28: metro Poble Sec ->
-# start of Carrer de Balmes (Pelai) -> Plaça de John F. Kennedy.
-WALKS = {"balmes": [(41.3747, 2.1626), (41.3857, 2.1675), (41.4102, 2.1371)]}
+# Walks to cover first. D28/D31: Balthazar's walk as walked in the pilot (Poble Sec, Ronda de Sant Pau,
+# Ronda de Sant Antoni, Pelai, Balmes to Pl. Kennedy); same waypoints as CITY["bcn"]["walk"] in memory.py.
+WALKS = {"balmes": [(41.37341, 2.16081), (41.37491, 2.16122), (41.37622, 2.16428), (41.3787, 2.1628),
+                    (41.3837, 2.16364), (41.38488, 2.16376), (41.3866, 2.1645), (41.3858, 2.1668),
+                    (41.39117, 2.15968), (41.4102, 2.1371)]}
 
 
 def dist_to_line(p, line):
@@ -102,7 +109,7 @@ def synth(k, text, lang, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
         sf.write(tmp.name, samples, rate)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-ar", "24000",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-ar", RATE,
                         "-b:a", BITRATE, str(out)], check=True)
     return round(len(samples) / rate, 1)
 
@@ -115,6 +122,7 @@ def jobs_for(a):
     out = []
     for pid, h in hooks.items():
         if h.get("skip"): continue
+        if a.style is not None and h.get("style") != a.style: continue
         if a.near_route is not None and facts.get(pid, {}).get("route_m", 1e9) > a.near_route: continue
         if a.walk:
             f = facts.get(pid)
@@ -134,20 +142,21 @@ def main():
     ap.add_argument("--near-route", type=float, default=None, help="only places within this many metres of the simulated route")
     ap.add_argument("--walk", choices=list(WALKS), help="only places near this walk (see WALKS)")
     ap.add_argument("--within", type=float, default=60, help="metres from the walk (with --walk)")
+    ap.add_argument("--style", type=int, default=None, help="only places rewritten in this style (D33: 2)")
     ap.add_argument("--limit", type=int, default=0, help="stop after N new files (for a quick try)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
     man_path = AUDIO / f"{a.city}.json"
     man = json.loads(man_path.read_text()) if man_path.exists() else {}
-    man.update({"model": "Kokoro-82M v1.0 (kokoro-onnx)", "voices": {l: VOICE[l][0] for l in VOICE}, "bitrate": BITRATE})
+    man.update({"model": "Kokoro-82M v1.0 (kokoro-onnx)", "voices": {l: VOICE[l][0] for l in VOICE}, "bitrate": BITRATE, "format": FORMAT})
     items = man.setdefault("items", {})
     jobs = jobs_for(a)
     todo = []
     for rel, lang, text, key in jobs:
         a_id, a_lang, a_part = key
         cur = items.get(a_id, {}).get(a_lang, {}).get(a_part)
-        if not (cur and cur["h"] == fnv1a(text) and (AUDIO / rel).exists()):
+        if not (cur and cur["h"] == fnv1a(text) and cur.get("q") == FORMAT and (AUDIO / rel).exists()):
             todo.append((rel, lang, text, key))
     chars = sum(len(t) for _, _, t, _ in todo)
     print(f"{a.city}: {len(jobs)} parts, {len(todo)} to generate, {chars} characters (~{round(chars / 14 / 60)} min of speech)")
@@ -157,7 +166,7 @@ def main():
     t0, done = time.time(), 0
     for rel, lang, text, (a_id, a_lang, a_part) in todo:
         secs = synth(k, text, lang, AUDIO / rel)
-        items.setdefault(a_id, {}).setdefault(a_lang, {})[a_part] = {"f": rel, "h": fnv1a(text), "s": secs}
+        items.setdefault(a_id, {}).setdefault(a_lang, {})[a_part] = {"f": rel, "h": fnv1a(text), "s": secs, "q": FORMAT}
         done += 1
         if done % 10 == 0 or done == len(todo):
             man_path.write_text(json.dumps(man, ensure_ascii=False, indent=0, sort_keys=True) + "\n")  # resumable

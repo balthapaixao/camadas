@@ -48,12 +48,13 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `stop` | Pause pressed | — |
 | `fetch` | A data source finished (or failed) | `fetch_src` (wiki/osm), `fetch_via` (live/cache), `fetch_ms`, `fetch_new`, `fetch_l0..fetch_l3`, `coverage_m`, `fetch_err` |
 | `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual; `missed` = played from the missed list, v3.6), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3) |
-| `finished` | A story (or a "Conta mais" part) played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` (from v3: characters actually spoken in that turn) |
+| `finished` | A story (or a "Conta mais" part) played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` (from v3: characters actually spoken in that turn), `part` (v3.8: set when it closes a "Conta mais" part; 0 = the "nothing more" phrase) |
 | `like` / `dislike` | Buttons | — |
 | `skip` | Skip button. v3.6: also logged with `trigger` = `replaced` when "Ouvir agora" (map or missed list) cuts the story that was playing | `trigger` (only `replaced`) |
 | `missed` | v3.6: a queued story was dropped because the person walked away before it played (backlog 3). Once per story; `dist_m` is the distance when it was dropped | — |
 | `deeper` | "Conta mais" (v3; "Quero mais deste" before). v3: plays the next short part (≤ 320 characters); v2: re-read a longer extract | `trigger`, `part` (1, 2, … per story; v3) |
-| `layer_toggle` | A layer switched on or off. v3: the depth control can switch several at once (one event per layer) | `layer`, `on` (true/false) |
+| `layer_toggle` | A layer switched on or off. v3–v3.7: the depth control could switch several at once (one event per layer); v3.8: one tap, one layer (D31) | `layer`, `on` (true/false) |
+| `hidden` / `visible` | v3.8: during a walk, the app left the screen / came back (browser in the background gets no GPS) | `away_s` on `visible` (seconds away) |
 | `settings` | Settings applied | `radius`, `thresholds`, `osm_no_text`, `voice` |
 | `teleport` | Map tapped in simulation | — |
 
@@ -75,3 +76,9 @@ Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes fr
 
 ### v3.7 notes
 - `narrated` and `deeper` carry `tts`: `kokoro` when a pre-generated natural-voice file plays, `device` when the phone's own voice speaks (no file yet, text changed since generation, or the setting is off). If a file fails to load, that part falls back to the device voice and the event keeps `kokoro`.
+
+### v3.8 notes
+- Layers are independent again (D31): the last `layer_toggle` per layer gives the set that was on at the end; sets with gaps ({2,3}) are now possible.
+- `finished` after a `deeper` is the end of a "Conta mais" part, not of the story; completion counts only a `finished` whose previous event for that story was `narrated` (`analisa.py` does this, also for older CSVs).
+- `hidden` / `visible`: sum `away_s` per session to see how much of a walk ran without GPS.
+

@@ -12,6 +12,10 @@
     check [files...]        validate hooks files (default: every city file and every batch).
     merge <city>            fold reviewed-or-not batch files into memoria/places/<city>.hooks.json and
                             delete the merged batch files. Run on one branch at a time.
+    rewrite-plan <city>     backlog 16 / D33: split places that already have text but not the
+                            conversational style (no "style": 2) into rewrite batches <city>-rNNN,
+                            nearest to the city's walk first. The todo file carries the current text.
+                            Rewrite batches replace the existing entries at merge.
     status [city]           table of batches: todo / sourced / written.
 
 The writing itself is done by a person or an AI following the skill `memory-batch`.
@@ -43,8 +47,14 @@ CITY = {
     "bcn": {"box": [41.374, 2.158, 41.396, 2.192], "langs": ["ca", "es", "en", "pt"],
             "route": [[41.3870, 2.1701], [41.3852, 2.1730], [41.3840, 2.1762], [41.3841, 2.1775],
                       [41.3837, 2.1820], [41.3855, 2.1838]],
-            "anchors": {"es": ["Catedral de Barcelona", "Basílica de Santa María del Mar"]}},
+            "anchors": {"es": ["Catedral de Barcelona", "Basílica de Santa María del Mar"]},
+            # Balthazar's walk (D28) as walked in the pilot (dados/2026-12-02_…): Poble Sec, Ronda de
+            # Sant Pau, Ronda de Sant Antoni, Pelai, Balmes to Pl. Kennedy. Approximate waypoints.
+            "walk": [[41.37341, 2.16081], [41.37491, 2.16122], [41.37622, 2.16428], [41.3787, 2.1628],
+                     [41.3837, 2.16364], [41.38488, 2.16376], [41.3866, 2.1645], [41.3858, 2.1668],
+                     [41.39117, 2.15968], [41.4102, 2.1371]]},
 }
+STYLE = 2  # D33: conversational, no closing question (skill memory-batch, "Rewrite")
 UI_LANGS = ["en", "pt", "es"]
 HOOK_MAX, MORE_MAX = 200, 300
 SKIP_TYPES = re.compile(r"^(city|adm|country|state|region|continent|globe|railwaystation)")
@@ -199,6 +209,33 @@ def cmd_plan(a):
     print(f"{a.city}: {len(todo)} places without text; {made} new batches of up to {a.size} in {BATCHES.relative_to(ROOT)}")
 
 
+def cmd_rewrite_plan(a):
+    facts = load(facts_path(a.city))
+    hooks = load(hooks_path(a.city))["places"]
+    planned = set()
+    for f in BATCHES.glob(f"{a.city}-r*.todo.json"):
+        planned |= {p["id"] for p in load(f)["places"]}
+    src = {}
+    for f in SOURCES.glob(f"{a.city}-*.json"):
+        for pid in load(f).get("places", {}): src[pid] = f.name
+    byid = {p["id"]: p for p in facts["places"]}
+    walk = CITY[a.city].get("walk") or CITY[a.city]["route"]
+    todo = [pid for pid, h in hooks.items() if not h.get("skip") and h.get("style") != STYLE
+            and pid not in planned and pid in byid]
+    todo.sort(key=lambda pid: (round(dist_to_route((byid[pid]["lat"], byid[pid]["lon"]), walk)), -byid[pid]["total"]))
+    nums = [int(m.group(1)) for f in BATCHES.glob(f"{a.city}-r*.json") if (m := re.search(r"-r(\d+)\.", f.name))]
+    start = max(nums, default=0) + 1
+    made = 0
+    for i in range(0, len(todo), a.size):
+        if a.max and made >= a.max: break
+        name = f"{a.city}-r{start + made:03d}"
+        save(BATCHES / f"{name}.todo.json", {"batch": name, "city": a.city, "rewrite": True, "places": [
+            {"id": pid, "walk_m": round(dist_to_route((byid[pid]["lat"], byid[pid]["lon"]), walk)), "layer": byid[pid]["layer"],
+             "sources_file": src.get(pid), "current": hooks[pid]} for pid in todo[i:i + a.size]]})
+        made += 1
+    print(f"{a.city}: {len(todo)} places to rewrite; {made} new rewrite batches of up to {a.size} in {BATCHES.relative_to(ROOT)}")
+
+
 def cmd_sources(a):
     todo = load(BATCHES / f"{a.batch}.todo.json")
     if not todo: sys.exit(f"no batch {a.batch}")
@@ -240,6 +277,10 @@ def check_hooks(path, facts_ids, seen):
             for k in ("hook", "more"):
                 if re.search(r"!|\[|TODO|[Ll]orem ipsum", t.get(k) or ""): errs.append(f"{where}: {lang}.{k} has '!', brackets or a placeholder")
         if not h.get("sources"): errs.append(f"{where}: no sources")
+        if h.get("style") == STYLE:
+            for lang in UI_LANGS:
+                if (h.get(lang) or {}).get("hook", "").rstrip().endswith("?"):
+                    errs.append(f"{where}: style {STYLE}: {lang}.hook must not end with a question (D33)")
         if h.get("care") and h.get("en", {}).get("hook", "").rstrip().endswith("?"):
             errs.append(f"{where}: sensitive place (care) must not end its hook with a question")
     return errs
@@ -263,8 +304,11 @@ def cmd_merge(a):
     for f in sorted(BATCHES.glob(f"{a.city}-*.hooks.json")):
         if cmd_check(argparse.Namespace(files=[str(f)])): sys.exit(f"fix {f.name} first")
         b = load(f)
+        rewrite = re.search(r"-r\d+\.hooks\.json$", f.name) is not None
         for pid, h in b["places"].items():
-            if pid in main["places"]: sys.exit(f"{pid} from {f.name} is already in {hooks_path(a.city).name}")
+            if rewrite:
+                if pid not in main["places"]: sys.exit(f"{pid} from rewrite batch {f.name} is not in {hooks_path(a.city).name}")
+            elif pid in main["places"]: sys.exit(f"{pid} from {f.name} is already in {hooks_path(a.city).name}")
             main["places"][pid] = h
         merged.append(f)
     main["reviewed"] = False if merged else main.get("reviewed", False)
@@ -295,6 +339,8 @@ def main():
     p.add_argument("--max", type=int, default=0, help="create at most N batches"); p.set_defaults(f=cmd_plan)
     p = sp.add_parser("sources"); p.add_argument("batch"); p.add_argument("--sentences", type=int, default=8); p.set_defaults(f=cmd_sources)
     p = sp.add_parser("check"); p.add_argument("files", nargs="*"); p.set_defaults(f=cmd_check)
+    p = sp.add_parser("rewrite-plan"); p.add_argument("city", choices=CITY); p.add_argument("--size", type=int, default=20)
+    p.add_argument("--max", type=int, default=0); p.set_defaults(f=cmd_rewrite_plan)
     p = sp.add_parser("merge"); p.add_argument("city", choices=CITY); p.set_defaults(f=cmd_merge)
     p = sp.add_parser("status"); p.add_argument("city", nargs="?", choices=CITY); p.set_defaults(f=cmd_status)
     a = ap.parse_args()

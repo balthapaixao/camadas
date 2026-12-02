@@ -26,7 +26,8 @@ Create `memoria/places/batches/<batch>.hooks.json`:
 {"batch": "bcn-004", "pivot": "en", "written": "YYYY-MM-DD by <tool/model>", "reviewed": false, "places": {
   "Q123": {
     "title": {"en": "…", "pt": "…", "es": "…"},
-    "en": {"hook": "1–2 sentences + one question that 'more' answers.", "more": "One short part that answers it."},
+    "style": 2,
+    "en": {"hook": "1–2 spoken sentences, no closing question.", "more": "One short part that carries on the same conversation."},
     "pt": {"hook": "…", "more": "…"},
     "es": {"hook": "…", "more": "…"},
     "sources": ["https://ca.wikipedia.org/wiki/…"],
@@ -39,16 +40,17 @@ Create `memoria/places/batches/<batch>.hooks.json`:
 ```
 Rules (skill `city-memory`, places memory):
 - Read the intro in **every** language of the place; the richest is often the local one (Catalan in Barcelona, Portuguese in Lisbon).
-- Write in **English** first. `hook` ≤ 200 characters, `more` ≤ 300. One concrete fact beats three vague ones. The question must be answered by `more`, never by something not in the sources.
+- Write in **English** first. `hook` ≤ 200 characters, `more` ≤ 300. One concrete fact beats three vague ones.
+- **Style (D33, Balthazar 2026-12-02): talk, do not quiz.** Write as a friend who lives here, walking beside the listener: flowing spoken sentences, one surprising fact told well. **No closing question**: the listener asks (they tap "Conta mais", later they talk to the guide). A question inside the text only when a person would really say it, rarely. The hook may end on an open thread (a statement, not a question) that `more` picks up; `more` continues the same conversation and never repeats the hook. Plain words: explain or drop jargon (modernisme, noucentisme, nave, eclectic, polychrome, ashlar…). Write for the ear: no parentheses, lists, semicolons or abbreviations; years as people say them; few names and numbers per sentence. The app says the title first, so do not open the hook with it.
 - Only facts from the sources file. Numbers and dates exactly as written. Conflicts between languages: use the most specific, note it in `confidence`.
 - Legends as legends ("tradition says", "as the story was told").
-- Sensitive places (war, repression, executions, accidents): serious tone, **no question**, no political side, `care` filled.
+- Sensitive places (war, repression, executions, accidents): serious tone, no political side, `care` filled.
 - Shops, bars, events: `validity` filled; never claim "oldest" or "best" unless the source says so.
 - `skip` with a reason when the source is too thin, it is not a place (an event, an institution's HQ, a whole district already covered), or the coordinates are wrong.
 - No exclamation marks, no ALL CAPS, no brackets, no placeholders.
 
 ## 3. Translate last
-From **your English text** (not from the source) to `pt` (Brazilian Portuguese, "você") and `es` (Spain Spanish, "tú"). Same facts, same question, natural in each language. Translate `title` too; keep proper names as locals write them.
+From **your English text** (not from the source) to `pt` (Brazilian Portuguese, "você") and `es` (Spain Spanish, "tú"). Same facts, natural in each language, spoken rhythm (not word for word). Translate `title` too; keep proper names as locals write them.
 
 ## 4. Check
 ```
@@ -66,3 +68,11 @@ python3 scripts/memory.py merge <city>
 python3 scripts/sim_check.py
 ```
 Folds every batch file into `memoria/places/<city>.hooks.json` and removes the merged batch files (the sources files stay as provenance). Do it on its own branch, never in parallel with another merge.
+
+## Rewrite batches (`<city>-rNNN`, backlog 16, D33)
+The first texts were written as quizzes (1,245 of 1,306 hooks ended with a question). Rewrite batches put the existing places into the conversational style above.
+- A human or one agent plans them once: `python3 scripts/memory.py rewrite-plan <city> --size 16` (nearest to the city's walk first). Each `batches/<city>-rNNN.todo.json` carries the current entry (`current`) and the `sources_file` it was written from (missing for a few early Lisbon/Barcelona places: then use only the facts already in `current`).
+- Write `batches/<city>-rNNN.hooks.json` in the same format as a new batch, **full entries** with `"style": 2`. Keep `title`, `sources`, `confidence`, `care`, `validity` unless a source shows they are wrong. **No new facts** beyond `current` and its sources file; you may drop weak or hard-to-say ones. A place that turns out too thin can become `skip` with a reason.
+- English first, then pt and es from your English. `memory.py check` fails a style-2 hook that ends with "?".
+- `memory.py merge <city>` replaces the existing entries with the rewritten ones. Then run `python3 scripts/tts.py <city>` (on the Mac, D32): only changed texts are made again.
+
