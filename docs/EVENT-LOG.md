@@ -72,3 +72,6 @@ Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes fr
 ### v3.6 notes
 - `missed`: count per layer to measure how much the queue loses while walking (**[Measured]** before v3.6, in the Gòtic, ~9 of 10 points). A missed story played later from the list logs `narrated` with `trigger` = `missed`, and leaves the list.
 - `skip` with `trigger` = `replaced` is not a "Pular" tap: filter it out when you compute the skip rate, if you want only explicit skips. Before v3.6 those cuts were not logged at all.
+
+### v3.7 notes
+- `narrated` and `deeper` carry `tts`: `kokoro` when a pre-generated natural-voice file plays, `device` when the phone's own voice speaks (no file yet, text changed since generation, or the setting is off). If a file fails to load, that part falls back to the device voice and the event keeps `kokoro`.

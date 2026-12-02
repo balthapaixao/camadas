@@ -190,7 +190,9 @@ def run(args):
                 if shots and city == "lis":
                     page.screenshot(path=str(shots / f"idle-{scheme}.png"))
                 # Silent voice: each utterance "plays" for 1.2 s.
-                page.evaluate("speak=(t,cb)=>setTimeout(()=>cb&&cb(true),1200)")
+                page.evaluate("speak=(t,cb)=>setTimeout(()=>cb&&cb(true),1200); 0")
+                # Natural voice files (D28): record which ones would play instead of playing them.
+                page.evaluate("window.__audio=[]; playAudio=(u,cb)=>{window.__audio.push(u); setTimeout(()=>cb&&cb(true),1200)}; 0")
                 page.select_option("#city", city)
                 page.wait_for_timeout(800)
                 page.evaluate("S.simSpeed=12")
@@ -260,6 +262,10 @@ def run(args):
                 page.wait_for_timeout(300)
                 log = page.evaluate("JSON.parse(localStorage.getItem('camadas.log')||'[]')")
                 header = page.evaluate("toCsv(S.log).split('\\n')[0].split(',')")
+                audio_urls = page.evaluate("window.__audio||[]")
+                missing = page.evaluate("""Promise.all((window.__audio||[]).slice(0,5).map(u=>fetch(u).then(r=>r.ok)))""")
+                if not all(missing):
+                    fails.append(f"{scheme}/{city}: natural-voice file missing: {audio_urls[:5]}")
                 if scheme == "light" and city == "bcn":
                     # Outside the cached areas with every Overpass server down (blocked here):
                     # Wikipedia still works, the status says so briefly, and retries back off.
@@ -309,7 +315,7 @@ def run(args):
                 if real_errors:
                     fails.append(f"{scheme}/{city}: console errors: {real_errors[:3]}")
                 layers = [sum(1 for e in narrated if e.get("layer") == l) for l in range(4)]
-                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} mem={len(mem)} "
+                notes.append(f"{scheme}/{city}: app={','.join(sorted(apps))} narrated={len(narrated)} mem={len(mem)} audio={len(audio_urls)} kokoro={sum(1 for e in narrated if e.get('tts')=='kokoro')} "
                              f"finished={len(finished)} skip={len(skips)} deeper={len(deeper)} layers={layers}")
         browser.close()
     httpd.shutdown()

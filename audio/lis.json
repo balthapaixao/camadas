@@ -1,0 +1,619 @@
+{
+"bitrate": "32k",
+"items": {
+"Q17118523": {
+"en": {
+"hook": {
+"f": "lis/en/Q17118523.hook.mp3",
+"h": "2e10e9ad",
+"s": 11.8
+},
+"more": {
+"f": "lis/en/Q17118523.more.mp3",
+"h": "c4d60ece",
+"s": 12.3
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q17118523.hook.mp3",
+"h": "636dff30",
+"s": 9.6
+},
+"more": {
+"f": "lis/es/Q17118523.more.mp3",
+"h": "7c4bee96",
+"s": 10.0
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q17118523.hook.mp3",
+"h": "e5641c72",
+"s": 9.3
+},
+"more": {
+"f": "lis/pt/Q17118523.more.mp3",
+"h": "e7d18e01",
+"s": 10.1
+}
+}
+},
+"Q17389986": {
+"en": {
+"hook": {
+"f": "lis/en/Q17389986.hook.mp3",
+"h": "dd401327",
+"s": 11.7
+},
+"more": {
+"f": "lis/en/Q17389986.more.mp3",
+"h": "f2a7263e",
+"s": 11.1
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q17389986.hook.mp3",
+"h": "5396618a",
+"s": 11.1
+},
+"more": {
+"f": "lis/es/Q17389986.more.mp3",
+"h": "45691e1f",
+"s": 10.0
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q17389986.hook.mp3",
+"h": "b7bc1dfd",
+"s": 10.6
+},
+"more": {
+"f": "lis/pt/Q17389986.more.mp3",
+"h": "c3121bc3",
+"s": 9.7
+}
+}
+},
+"Q1786441": {
+"en": {
+"hook": {
+"f": "lis/en/Q1786441.hook.mp3",
+"h": "ac6a293e",
+"s": 11.2
+},
+"more": {
+"f": "lis/en/Q1786441.more.mp3",
+"h": "2a48a127",
+"s": 9.7
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q1786441.hook.mp3",
+"h": "b53c909f",
+"s": 9.5
+},
+"more": {
+"f": "lis/es/Q1786441.more.mp3",
+"h": "30154912",
+"s": 8.8
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q1786441.hook.mp3",
+"h": "e4141b59",
+"s": 10.0
+},
+"more": {
+"f": "lis/pt/Q1786441.more.mp3",
+"h": "76436c5a",
+"s": 8.3
+}
+}
+},
+"Q18476235": {
+"en": {
+"hook": {
+"f": "lis/en/Q18476235.hook.mp3",
+"h": "cc24a079",
+"s": 11.1
+},
+"more": {
+"f": "lis/en/Q18476235.more.mp3",
+"h": "b4f25a28",
+"s": 12.3
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q18476235.hook.mp3",
+"h": "2c4657fa",
+"s": 10.2
+},
+"more": {
+"f": "lis/es/Q18476235.more.mp3",
+"h": "1d9de8cc",
+"s": 11.0
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q18476235.hook.mp3",
+"h": "e2571b5c",
+"s": 10.9
+},
+"more": {
+"f": "lis/pt/Q18476235.more.mp3",
+"h": "869cf844",
+"s": 11.3
+}
+}
+},
+"Q25430497": {
+"en": {
+"hook": {
+"f": "lis/en/Q25430497.hook.mp3",
+"h": "543169c4",
+"s": 7.6
+},
+"more": {
+"f": "lis/en/Q25430497.more.mp3",
+"h": "aadb6e48",
+"s": 11.5
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q25430497.hook.mp3",
+"h": "f9b5eb28",
+"s": 6.7
+},
+"more": {
+"f": "lis/es/Q25430497.more.mp3",
+"h": "ffbaf874",
+"s": 9.6
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q25430497.hook.mp3",
+"h": "ca9e9776",
+"s": 5.6
+},
+"more": {
+"f": "lis/pt/Q25430497.more.mp3",
+"h": "01401a14",
+"s": 8.1
+}
+}
+},
+"Q25430509": {
+"en": {
+"hook": {
+"f": "lis/en/Q25430509.hook.mp3",
+"h": "72954a6f",
+"s": 8.0
+},
+"more": {
+"f": "lis/en/Q25430509.more.mp3",
+"h": "e6dbb2f0",
+"s": 11.5
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q25430509.hook.mp3",
+"h": "6bf38c7b",
+"s": 7.5
+},
+"more": {
+"f": "lis/es/Q25430509.more.mp3",
+"h": "6ee611da",
+"s": 10.1
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q25430509.hook.mp3",
+"h": "13259cef",
+"s": 7.4
+},
+"more": {
+"f": "lis/pt/Q25430509.more.mp3",
+"h": "14a5846a",
+"s": 10.6
+}
+}
+},
+"Q25444334": {
+"en": {
+"hook": {
+"f": "lis/en/Q25444334.hook.mp3",
+"h": "7b940529",
+"s": 11.1
+},
+"more": {
+"f": "lis/en/Q25444334.more.mp3",
+"h": "f68170c8",
+"s": 11.4
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q25444334.hook.mp3",
+"h": "c0fca3f9",
+"s": 10.3
+},
+"more": {
+"f": "lis/es/Q25444334.more.mp3",
+"h": "dc07d0f9",
+"s": 10.7
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q25444334.hook.mp3",
+"h": "2cca844b",
+"s": 9.0
+},
+"more": {
+"f": "lis/pt/Q25444334.more.mp3",
+"h": "bb0c66cf",
+"s": 11.2
+}
+}
+},
+"Q2976487": {
+"en": {
+"hook": {
+"f": "lis/en/Q2976487.hook.mp3",
+"h": "7917ae6b",
+"s": 9.3
+},
+"more": {
+"f": "lis/en/Q2976487.more.mp3",
+"h": "b437fedd",
+"s": 12.1
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q2976487.hook.mp3",
+"h": "9e8b601e",
+"s": 9.4
+},
+"more": {
+"f": "lis/es/Q2976487.more.mp3",
+"h": "7d56d3f9",
+"s": 9.8
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q2976487.hook.mp3",
+"h": "ded4ebc9",
+"s": 10.1
+},
+"more": {
+"f": "lis/pt/Q2976487.more.mp3",
+"h": "8309f381",
+"s": 9.7
+}
+}
+},
+"Q432290": {
+"en": {
+"hook": {
+"f": "lis/en/Q432290.hook.mp3",
+"h": "10fa2690",
+"s": 10.8
+},
+"more": {
+"f": "lis/en/Q432290.more.mp3",
+"h": "db1a3493",
+"s": 9.2
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q432290.hook.mp3",
+"h": "8e46f0a6",
+"s": 9.7
+},
+"more": {
+"f": "lis/es/Q432290.more.mp3",
+"h": "a7046090",
+"s": 8.9
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q432290.hook.mp3",
+"h": "98884a23",
+"s": 10.3
+},
+"more": {
+"f": "lis/pt/Q432290.more.mp3",
+"h": "f1b9f57f",
+"s": 9.4
+}
+}
+},
+"Q5994160": {
+"en": {
+"hook": {
+"f": "lis/en/Q5994160.hook.mp3",
+"h": "85d9b427",
+"s": 11.0
+},
+"more": {
+"f": "lis/en/Q5994160.more.mp3",
+"h": "5c98db08",
+"s": 9.2
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q5994160.hook.mp3",
+"h": "fe890b4b",
+"s": 10.4
+},
+"more": {
+"f": "lis/es/Q5994160.more.mp3",
+"h": "d81324d2",
+"s": 8.5
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q5994160.hook.mp3",
+"h": "4a45b92a",
+"s": 9.7
+},
+"more": {
+"f": "lis/pt/Q5994160.more.mp3",
+"h": "3c7fd2dc",
+"s": 9.4
+}
+}
+},
+"Q636780": {
+"en": {
+"hook": {
+"f": "lis/en/Q636780.hook.mp3",
+"h": "113421ad",
+"s": 7.7
+},
+"more": {
+"f": "lis/en/Q636780.more.mp3",
+"h": "5bf96f54",
+"s": 12.8
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q636780.hook.mp3",
+"h": "8a5b6943",
+"s": 8.0
+},
+"more": {
+"f": "lis/es/Q636780.more.mp3",
+"h": "e7ee1806",
+"s": 10.3
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q636780.hook.mp3",
+"h": "109b4690",
+"s": 7.9
+},
+"more": {
+"f": "lis/pt/Q636780.more.mp3",
+"h": "0c4589e9",
+"s": 10.4
+}
+}
+},
+"Q637590": {
+"en": {
+"hook": {
+"f": "lis/en/Q637590.hook.mp3",
+"h": "74b9dac5",
+"s": 9.8
+},
+"more": {
+"f": "lis/en/Q637590.more.mp3",
+"h": "aeb40e08",
+"s": 12.3
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q637590.hook.mp3",
+"h": "deda404a",
+"s": 8.9
+},
+"more": {
+"f": "lis/es/Q637590.more.mp3",
+"h": "7d452230",
+"s": 10.6
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q637590.hook.mp3",
+"h": "15eee84e",
+"s": 9.4
+},
+"more": {
+"f": "lis/pt/Q637590.more.mp3",
+"h": "33b605b9",
+"s": 10.2
+}
+}
+},
+"Q6837314": {
+"en": {
+"hook": {
+"f": "lis/en/Q6837314.hook.mp3",
+"h": "c1f46535",
+"s": 7.3
+},
+"more": {
+"f": "lis/en/Q6837314.more.mp3",
+"h": "456c79c9",
+"s": 11.3
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q6837314.hook.mp3",
+"h": "8351c087",
+"s": 6.6
+},
+"more": {
+"f": "lis/es/Q6837314.more.mp3",
+"h": "915dff8a",
+"s": 11.3
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q6837314.hook.mp3",
+"h": "90f0fcd2",
+"s": 6.5
+},
+"more": {
+"f": "lis/pt/Q6837314.more.mp3",
+"h": "2f593543",
+"s": 10.6
+}
+}
+},
+"Q7232693": {
+"en": {
+"hook": {
+"f": "lis/en/Q7232693.hook.mp3",
+"h": "0b1355de",
+"s": 9.2
+},
+"more": {
+"f": "lis/en/Q7232693.more.mp3",
+"h": "19db7064",
+"s": 9.1
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q7232693.hook.mp3",
+"h": "6d73ed63",
+"s": 9.9
+},
+"more": {
+"f": "lis/es/Q7232693.more.mp3",
+"h": "cb667228",
+"s": 9.7
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q7232693.hook.mp3",
+"h": "9e1cc2c0",
+"s": 9.2
+},
+"more": {
+"f": "lis/pt/Q7232693.more.mp3",
+"h": "23134f0a",
+"s": 9.3
+}
+}
+},
+"Q985517": {
+"en": {
+"hook": {
+"f": "lis/en/Q985517.hook.mp3",
+"h": "8259d8fa",
+"s": 6.6
+},
+"more": {
+"f": "lis/en/Q985517.more.mp3",
+"h": "34b9d892",
+"s": 10.7
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q985517.hook.mp3",
+"h": "f35c43e7",
+"s": 5.9
+},
+"more": {
+"f": "lis/es/Q985517.more.mp3",
+"h": "728720fc",
+"s": 10.7
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q985517.hook.mp3",
+"h": "b0bdb2c1",
+"s": 5.9
+},
+"more": {
+"f": "lis/pt/Q985517.more.mp3",
+"h": "cea9aabf",
+"s": 10.2
+}
+}
+},
+"Q999002": {
+"en": {
+"hook": {
+"f": "lis/en/Q999002.hook.mp3",
+"h": "f7b66b53",
+"s": 10.4
+},
+"more": {
+"f": "lis/en/Q999002.more.mp3",
+"h": "a09f698a",
+"s": 12.3
+}
+},
+"es": {
+"hook": {
+"f": "lis/es/Q999002.hook.mp3",
+"h": "6d4ca7b3",
+"s": 9.2
+},
+"more": {
+"f": "lis/es/Q999002.more.mp3",
+"h": "3eb99b4d",
+"s": 10.6
+}
+},
+"pt": {
+"hook": {
+"f": "lis/pt/Q999002.hook.mp3",
+"h": "7bc56a21",
+"s": 9.2
+},
+"more": {
+"f": "lis/pt/Q999002.more.mp3",
+"h": "e5e5b3a7",
+"s": 10.1
+}
+}
+}
+},
+"model": "Kokoro-82M v1.0 (kokoro-onnx)",
+"voices": {
+"en": "af_heart",
+"es": "ef_dora",
+"pt": "pf_dora"
+}
+}

@@ -167,6 +167,8 @@ dialog h3{font-size:19px;margin:0 0 12px}
     <input id="osm" type="checkbox">
     <label for="osmNoText" data-i18n="osmNoText">Tocar placas sem texto</label>
     <input id="osmNoText" type="checkbox">
+    <label for="natural" data-i18n="natural">Voz natural (Kokoro) quando houver</label>
+    <input id="natural" type="checkbox">
     <label for="live" data-i18n="live">Fora da memória, ler Wikipédia e OSM ao vivo (teste)</label>
     <input id="live" type="checkbox">
     <label for="simSpeed" data-i18n="simSpeed">Velocidade da simulação (×)</label>
@@ -213,7 +215,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.6-2026-12-02";
+const APP_VERSION = "v3.7-2026-12-02";
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -252,6 +254,7 @@ const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railways
 // ---------- Estado ----------
 const S = {
   lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6, voices:{},
+  natural:true, // v3.7 (D30): voz natural pré-gerada (Kokoro) quando existe o arquivo; senão, a voz do aparelho
   live:false, // v3.5 (D26): só a memória da cidade fala; true = fora da memória, Wikipédia e OSM ao vivo (para testes) // voices: idioma -> voiceURI ("" = automática)
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
@@ -269,14 +272,14 @@ const store = {
 (function load(){
   const nav=(navigator.language||"pt").slice(0,2); S.lang=["en","es"].includes(nav)?nav:"pt"; // primeiro uso: idioma do aparelho
   const saved=store.get("settings",null);
-  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{},live:saved.live??S.live});
+  if(saved){Object.assign(S,{lang:saved.lang??S.lang,radius:saved.radius??S.radius,rate:saved.rate??S.rate,osm:saved.osm??S.osm,osmNoText:saved.osmNoText??S.osmNoText,simSpeed:saved.simSpeed??S.simSpeed,voices:saved.voices??{},live:saved.live??S.live,natural:saved.natural??S.natural});
     if(saved.thresholds&&saved.thv===THRESHOLDS_VERSION) S.thresholds={...DEFAULT_THRESHOLDS,...saved.thresholds};
     // v3: camadas são uma profundidade (0 até N). Um conjunto salvo pela v2 com buracos ({1,2,3}) vira 0..N.
     if(saved.layers?.length){ const d=Math.max(...saved.layers); S.activeLayers=new Set([0,1,2,3].filter(l=>l<=d)); }
     if(!["pt","en","es"].includes(S.lang)) S.lang="es"; } // v3.2: catalão saiu; quem usava ca passa a espanhol
   S.log=store.get("log",[]); S.tester=store.get("tester","");
 })();
-function saveSettings(){store.set("settings",{live:S.live,lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
+function saveSettings(){store.set("settings",{natural:S.natural,live:S.live,lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
 const $=id=>document.getElementById(id);
 const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -293,7 +296,7 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   liked:"Anotado: você gostou desta.", disliked:"Anotado: esta não.", dislikedNext:"Anotado. Vamos para a próxima.",
   voice:"Voz", voiceTest:"Ouvir a voz", rate:"Velocidade da voz", radius:"Distância para tocar (m)",
   t0:"Ícone a partir de (visitas no mês)", t1:"Conhecido a partir de", t2:"Da cidade a partir de",
-  osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)", live:"Fora da memória, ler Wikipédia e OSM ao vivo (teste)", noMemory:"Aqui ainda não há histórias na memória da cidade.",
+  osm:"Placas e memoriais do OpenStreetMap", osmNoText:"Tocar placas sem texto", simSpeed:"Velocidade da simulação (×)", natural:"Voz natural (Kokoro) quando houver", live:"Fora da memória, ler Wikipédia e OSM ao vivo (teste)", noMemory:"Aqui ainda não há histórias na memória da cidade.",
   hintLayers:'A camada vem das visitas ao artigo na Wikipédia no último mês. Abaixo de "Da cidade", vai para o bairro.',
   hintIos:"iPhone: vozes melhores em Ajustes › Acessibilidade › Conteúdo Falado › Vozes.",
   log:"Registro do teste", save:"Salvar ajustes", tester:"Código do participante",
@@ -322,7 +325,7 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   liked:"Noted: you liked this one.", disliked:"Noted: not this one.", dislikedNext:"Noted. On to the next one.",
   voice:"Voice", voiceTest:"Play a sample", rate:"Voice speed", radius:"Play within (m)",
   t0:"Icon from (views a month)", t1:"Known from", t2:"City from",
-  osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)", live:"Outside the memory, read Wikipedia and OSM live (testing)", noMemory:"No stories in the city memory here yet.",
+  osm:"OpenStreetMap plaques and memorials", osmNoText:"Play plaques with no text", simSpeed:"Simulation speed (×)", natural:"Natural voice (Kokoro) when available", live:"Outside the memory, read Wikipedia and OSM live (testing)", noMemory:"No stories in the city memory here yet.",
   hintLayers:'The layer comes from the article\'s Wikipedia views in the last month. Below "City", it goes to "Local".',
   hintIos:"iPhone: better voices in Settings › Accessibility › Spoken Content › Voices.",
   log:"Test log", save:"Save settings", tester:"Participant code",
@@ -351,7 +354,7 @@ es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelon
   liked:"Anotado: te gustó esta.", disliked:"Anotado: esta no.", dislikedNext:"Anotado. Vamos con la siguiente.",
   voice:"Voz", voiceTest:"Escuchar la voz", rate:"Velocidad de la voz", radius:"Distancia para sonar (m)",
   t0:"Icono desde (visitas al mes)", t1:"Conocido desde", t2:"De la ciudad desde",
-  osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)", live:"Fuera de la memoria, leer Wikipedia y OSM en directo (pruebas)", noMemory:"Aquí todavía no hay historias en la memoria de la ciudad.",
+  osm:"Placas y memoriales de OpenStreetMap", osmNoText:"Leer placas sin texto", simSpeed:"Velocidad de la simulación (×)", natural:"Voz natural (Kokoro) cuando haya", live:"Fuera de la memoria, leer Wikipedia y OSM en directo (pruebas)", noMemory:"Aquí todavía no hay historias en la memoria de la ciudad.",
   hintLayers:'La capa sale de las visitas al artículo en Wikipedia el último mes. Por debajo de "Ciudad", va al barrio.',
   hintIos:"iPhone: mejores voces en Ajustes › Accesibilidad › Contenido leído › Voces.",
   log:"Registro de la prueba", save:"Guardar ajustes", tester:"Código del participante",
@@ -466,14 +469,15 @@ async function loadMemory(k){
   try{
     const [f,h]=await Promise.all([fetch(`memoria/places/${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),
                                    fetch(`memoria/places/${k}.hooks.json`).then(r=>{if(!r.ok)throw 0;return r.json()})]);
+    await loadAudioManifest(k); // antes da primeira história, para ela já sair com a voz natural
     MEMORY[k]={box:f.box,facts:new Map(f.places.map(p=>[p.id,p])),hooks:h.places||{}};
   }catch(e){ MEMORY[k]=null }
   return MEMORY[k];
 }
-function memPoi(m,h,lang){
+function memPoi(m,h,lang,city){
   const t=h[lang]||h.en;
   return {key:`m:${m.id}`,src:"mem",lang,qid:m.id,title:h.title?.[lang]||h.title?.en||Object.values(m.titles)[0],
-    mem:t,lat:m.lat,lon:m.lon,views:m.total,layer:m.layer,has_text:1,
+    mem:t,city,lat:m.lat,lon:m.lon,views:m.total,layer:m.layer,has_text:1,
     url:h.sources?.[0]||`https://www.wikidata.org/wiki/${m.id}`};
 }
 // v3.5 (D26): fora da memória, silêncio. Só lugares com texto na memória entram na fila.
@@ -485,7 +489,7 @@ async function memoryOnly(lat,lon,lang){
     const [s,w,n,e]=M.box; if(lat<s||lat>n||lon<w||lon>e) continue;
     for(const [id,h] of Object.entries(M.hooks)){
       if(h.skip) continue; // lugar descartado pelo escritor (fonte fraca, não é lugar…)
-      const m=M.facts.get(id); if(m&&dist([lat,lon],[m.lat,m.lon])<=FETCH_RADIUS) out.push(memPoi(m,h,lang));
+      const m=M.facts.get(id); if(m&&dist([lat,lon],[m.lat,m.lon])<=FETCH_RADIUS) out.push(memPoi(m,h,lang,k));
     }
   }
   out.via="memory"; out.coverage=FETCH_RADIUS;
@@ -497,14 +501,14 @@ async function withMemory(list,lat,lon,lang){
   const out=[], seen=new Set();
   for(const p of list){
     const m=p.qid&&M.facts.get(p.qid);
-    if(m&&M.hooks[p.qid]&&!M.hooks[p.qid].skip){ if(!seen.has(p.qid)){ out.push(memPoi(m,M.hooks[p.qid],lang)); seen.add(p.qid) } continue }
+    if(m&&M.hooks[p.qid]&&!M.hooks[p.qid].skip){ if(!seen.has(p.qid)){ out.push(memPoi(m,M.hooks[p.qid],lang,k)); seen.add(p.qid) } continue }
     if(m){ p.layer=m.layer; p.views=m.total }   // na memória sem texto ainda: só a camada vem da memória
     out.push(p);
   }
   for(const [id,h] of Object.entries(M.hooks)){
     const m=M.facts.get(id);
     if(h.skip||!m||seen.has(id)||dist([lat,lon],[m.lat,m.lon])>FETCH_RADIUS) continue;
-    out.push(memPoi(m,h,lang)); seen.add(id);
+    out.push(memPoi(m,h,lang,k)); seen.add(id);
   }
   return out;
 }
@@ -712,7 +716,7 @@ async function next(){
 async function playNow(p,trigger){
   // v3.6: trocar a história que está tocando por outra ("Ouvir agora") conta como fim dela (D7: nada some sem registro)
   if(S.current&&S.current.key!==p.key) logEvent("skip",S.current,{trigger:"replaced"});
-  S.current=null; speechSynthesis.cancel(); S.queue=S.queue.filter(q=>q.key!==p.key); await play(p,trigger);
+  S.current=null; hush(); S.queue=S.queue.filter(q=>q.key!==p.key); await play(p,trigger);
 }
 // Gancho curto: frases inteiras até max caracteres. Se a primeira frase já passa disso (comum na
 // Wikipédia, que abre com uma definição longa), corta na última vírgula e fecha com ponto.
@@ -737,13 +741,15 @@ async function play(p,trigger,deeper){
   // não pode encerrar a seguinte, que é do mesmo ponto.
   const id=S.playId=(S.playId||0)+1;
   S.current=p; S.heard.add(p.key); if(S.missed.delete(p.key)) updateMissed(); drawPois();
-  let text="", spoken="", extra={trigger};
+  let text="", spoken="", extra={trigger}, parts=null;
   if(p.src==="mem"){
     // v3.4: texto da memória da cidade; "Conta mais" toca a segunda parte escrita, depois acaba.
     if(!deeper){ text=p.mem.hook; p.shown=text; p.parts=0; spoken=`${p.title}. ${text}`;
-      if(!S.cueDone){ spoken+=" "+(text.trim().endsWith("?")?T().cueAnswer:T().cue); S.cueDone=true; extra.cue=1 } }
-    else if(!p.parts&&p.mem.more){ p.parts=1; extra.part=1; p.shown+=" "+p.mem.more; text=p.shown; spoken=p.mem.more }
-    else { text=p.shown; spoken=T().noMore }
+      parts=[{text:spoken,url:audioUrl(p.city,p.qid,"hook",spoken)}];
+      if(!S.cueDone){ const k=text.trim().endsWith("?")?"cueAnswer":"cue"; spoken+=" "+T()[k]; parts.push({text:T()[k],url:audioUrl("ui",k)}); S.cueDone=true; extra.cue=1 } }
+    else if(!p.parts&&p.mem.more){ p.parts=1; extra.part=1; p.shown+=" "+p.mem.more; text=p.shown; spoken=p.mem.more;
+      parts=[{text:spoken,url:audioUrl(p.city,p.qid,"more",spoken)}] }
+    else { text=p.shown; spoken=T().noMore; parts=[{text:spoken,url:audioUrl("ui","noMore")}] }
   } else if(!deeper){
     // v3: gancho curto (2 frases, até 260 caracteres). O resto só se a pessoa pedir.
     text=p.text||"";
@@ -767,10 +773,12 @@ async function play(p,trigger,deeper){
     text=p.shown; spoken=part;
   }
   if(id!==S.playId) return; // outra história começou enquanto buscava o texto
-  showNow(p,text);
+  showNow(p,text); mediaInfo(p);
+  parts=parts||[{text:spoken}];
+  extra.tts=S.natural&&parts[0].url?"kokoro":"device";
   logEvent(deeper?"deeper":"narrated",p,extra);
   const t0=Date.now();
-  speak(spoken,ok=>{ if(S.current===p&&S.playId===id){
+  say(parts,ok=>{ if(S.current===p&&S.playId===id){
     // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
     logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:spoken.length});
     // Pausa de 0,8 s entre histórias. Na v1 o check() da posição seguinte podia começar outra
@@ -778,9 +786,58 @@ async function play(p,trigger,deeper){
     // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
     S.current=null; S.gapUntil=Date.now()+800; setTimeout(()=>{ if(!S.current) next(); check() },800)} });
 }
-function speak(text,onend){
+// ---------- Voz natural pré-gerada (v3.7, D30) ----------
+// scripts/tts.py gera MP3 com Kokoro para cada texto da memória e frases da interface; audio/<cidade>.json
+// guarda o arquivo e o hash do texto. Toca o arquivo se existir e o texto não mudou; senão, a voz do aparelho.
+// Um único elemento <audio>: o primeiro play() acontece no toque em "Começar", o que libera o som no iPhone.
+const AU=new Audio(); AU.preload="auto";
+const AUDIO_MAN={};
+async function loadAudioManifest(k){
+  if(k in AUDIO_MAN) return; AUDIO_MAN[k]=null;
+  try{ const r=await fetch(`audio/${k}.json`); if(r.ok) AUDIO_MAN[k]=(await r.json()).items||{} }catch(e){}
+}
+loadAudioManifest("ui");
+function textHash(t){ // FNV-1a 32 bits sobre UTF-8; o mesmo de fnv1a() em scripts/tts.py
+  let h=0x811c9dc5; for(const b of new TextEncoder().encode(t)){ h^=b; h=Math.imul(h,0x01000193)>>>0 }
+  return h.toString(16).padStart(8,"0");
+}
+function audioUrl(city,idOrKey,part,text){
+  const M=AUDIO_MAN[city]; if(!M) return null;
+  if(city==="ui"){ const it=M.ui?.[S.lang]?.[idOrKey]; return it?`audio/${it.f}`:null }
+  const it=M[idOrKey]?.[S.lang]?.[part];
+  return it&&it.h===textHash(text)?`audio/${it.f}`:null;
+}
+function playAudio(url,cb){
+  AU.onended=()=>cb(true); AU.onerror=()=>cb(false);
+  AU.src=url; AU.playbackRate=S.rate;
+  AU.play().catch(()=>cb(false));
+}
+function hush(){ AU.onended=AU.onerror=null; AU.pause(); if("speechSynthesis" in window) speechSynthesis.cancel(); S.sayTok=(S.sayTok||0)+1 }
+// Toca as partes em sequência (ex.: gancho + dica). Cada parte: arquivo natural se houver, senão voz do aparelho.
+function say(parts,onend){
+  hush(); const tok=S.sayTok; let i=0, allOk=true;
+  const step=()=>{
+    if(tok!==S.sayTok) return;            // outra fala começou
+    if(i>=parts.length){ onend&&onend(allOk); return }
+    const part=parts[i++];
+    const device=()=>speak(part.text,ok=>{ allOk=allOk&&ok!==false; step() },true);
+    if(S.natural&&part.url) playAudio(part.url,ok=>{ if(tok!==S.sayTok) return; ok?step():device() });
+    else device();
+  };
+  step();
+}
+function mediaInfo(p){
+  if(!("mediaSession" in navigator)) return;
+  try{ navigator.mediaSession.metadata=new MediaMetadata({title:p.title,artist:"Camadas",album:T().layer[p.layer]}) }catch(e){}
+}
+if("mediaSession" in navigator){ // botões do fone e da tela bloqueada (só com a voz natural, que é <audio>)
+  try{ navigator.mediaSession.setActionHandler("nexttrack",()=>$("btnSkip").click());
+       navigator.mediaSession.setActionHandler("pause",()=>{ if(S.running) stop() });
+       navigator.mediaSession.setActionHandler("play",()=>{ if(!S.running) start() }) }catch(e){}
+}
+function speak(text,onend,keep){
   if(!("speechSynthesis" in window)){onend&&onend();return}
-  speechSynthesis.cancel();
+  if(!keep) hush(); else speechSynthesis.cancel();
   const u=new SpeechSynthesisUtterance(text);
   u.lang=VOICE_LANG[S.lang]||"pt-BR"; u.rate=S.rate;
   const v=currentVoice(S.lang);
@@ -895,14 +952,14 @@ function start(){
   S.running=true; S.paused=false; $("btnStart").hidden=true; $("btnStop").hidden=false;
   S.mode=$("city").value;
   // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
-  speak(T().go);
+  say([{text:T().go,url:audioUrl("ui","go")}]); // dentro do toque: libera o áudio no iPhone
   keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""}); // city vem da posição; o modo está em "mode"
   if(S.mode==="here"){ setStatus(T().locating); startGps() }
   else { setStatus(T().sim); startSim(S.mode) }
 }
 function stop(){
   S.running=false; $("btnStart").hidden=false; $("btnStop").hidden=true; $("btnStart").textContent=T().resume; S.paused=true;
-  speechSynthesis.cancel(); S.current=null; S.queue=[];
+  hush(); S.current=null; S.queue=[];
   if(S.watchId!=null){navigator.geolocation.clearWatch(S.watchId);S.watchId=null}
   clearInterval(S.simTimer); wakeLock?.release?.().catch(()=>{}); logEvent("stop",null);
   setStatus("");
@@ -924,7 +981,7 @@ function react(kind){
   if(p.reaction===kind) return;                    // um toque basta; o segundo não duplica o evento
   p.reaction=kind; logEvent(kind,p); markReaction(p);
   navigator.vibrate?.(15);
-  if(kind==="dislike"&&S.current===p){ S.current=null; speechSynthesis.cancel(); setStatus(T().dislikedNext); next() }
+  if(kind==="dislike"&&S.current===p){ S.current=null; hush(); setStatus(T().dislikedNext); next() }
   else setStatus(kind==="like"?T().liked:T().disliked);
 }
 function markReaction(p){
@@ -933,19 +990,19 @@ function markReaction(p){
 }
 $("btnLike").onclick=()=>react("like");
 $("btnDislike").onclick=()=>react("dislike");
-$("btnSkip").onclick=()=>{const p=S.current; S.current=null; speechSynthesis.cancel(); if(p){logEvent("skip",p); next()}};
+$("btnSkip").onclick=()=>{const p=S.current; S.current=null; hush(); if(p){logEvent("skip",p); next()}};
 $("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src!=="osm") play(p,"manual",true)};
 function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.values()) if(p.title===t) return p; return null}
 
 // Ajustes
 function fillSettings(){
-  fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed; $("live").checked=S.live;
+  fillVoices(S.lang); $("radius").value=S.radius; $("rate").value=S.rate; $("osm").checked=S.osm; $("osmNoText").checked=S.osmNoText; $("simSpeed").value=S.simSpeed; $("live").checked=S.live; $("natural").checked=S.natural;
   const th=S.thresholds[S.lang]; $("t0").value=th[0]; $("t1").value=th[1]; $("t2").value=th[2];
 }
 // Idioma: um seletor na barra de cima muda tela, voz e Wikipédia juntos; recomeça a busca no novo idioma.
 function setLang(l){
   if(!LANGS.includes(l)||l===S.lang) return;
-  const was=S.running; if(was){ speechSynthesis.cancel(); S.current=null; S.queue=[] }
+  const was=S.running; if(was){ hush(); S.current=null; S.queue=[] }
   S.lang=l; S.cueDone=false; saveSettings(); applyI18n();
   S.pois.clear(); S.heard.clear(); clearMissed(); resetFetchState(); poiLayer.clearLayers(); $("now").hidden=true;
   updateChips(); drawPois(); if(S.pos) refresh(true);
@@ -960,6 +1017,7 @@ $("btnVoiceTest").onclick=()=>{ // amostra com a voz e a velocidade selecionadas
 $("btnSettings").onclick=()=>{fillSettings();$("dlgSettings").showModal()};
 $("btnCloseSettings").onclick=()=>{
   S.radius=+$("radius").value||35; S.rate=+$("rate").value||1; S.osm=$("osm").checked; S.osmNoText=$("osmNoText").checked; S.simSpeed=+$("simSpeed").value||6;
+  S.natural=$("natural").checked;
   if($("live").checked!==S.live){ S.live=$("live").checked; S.pois.clear(); S.heard.clear(); clearMissed(); resetFetchState(); poiLayer.clearLayers() }
   S.thresholds[S.lang]=[+$("t0").value,+$("t1").value,+$("t2").value];
   S.voices[S.lang]=$("voice").value;

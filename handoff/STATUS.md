@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-02 06:41 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-0641_balthazar_claude_participants-stay.md`
+Last updated: 2026-12-02 07:50 UTC · by balthazar via Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-0610_balthazar_claude_kokoro-voice.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -8,32 +8,34 @@ One page. Rewrite (do not append) at the end of every session.
 Field prototype + field test. The app speaks only from the city memory (D26), so memory coverage = product. Barcelona test (D28): a **practical test**, Balthazar alone, his usual walk from metro Poble Sec to the end of Carrer de Balmes, no fixed route. The memory does not cover most of it yet (backlog 17). No field data yet (`dados/` empty).
 
 ## Live
-- App: https://balthapaixao.github.io/camadas/ — **v3.5** on `main`. Memory merged (PR #25): Lisbon 144 places with text, Barcelona 1,204; `reviewed: false`.
-- In PR (`balthazar/missed-stories`): **v3.6**, missed stories (backlog 3); "Ouvir agora" no longer cuts a story silently; D28; backlog reorganised by phase.
-- [Measured] New route vs memory: 15 stories within 60 m of Balmes from Pelai to Aragó, **0 from Aragó to Pl. Kennedy (~2.6 km)**; until backlog 17, use the live switch in Ajustes there.
-- Checks: `sim_check.py` OK both routes, light and dark (v3.6 branch). Partner added to the GitHub repo (2026-12-02).
+- App: https://balthapaixao.github.io/camadas/ — **v3.6** on `main` (missed stories, PR #26). Memory merged (PR #25): Lisbon 144 places with text, Barcelona 1,204; `reviewed: false`.
+- In PR (`balthazar/kokoro-voice`, #27): **v3.7 natural voice** (D30) — Kokoro audio pre-generated (`scripts/tts.py`); device voice where there is no file yet.
+- [Measured] Walk vs memory: 15 stories within 60 m of Balmes from Pelai to Aragó, **0 from Aragó to Pl. Kennedy (~2.6 km)**; until backlog 17, use the live switch in Ajustes there.
+- Partner added to the GitHub repo (2026-12-02).
 
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/missed-stories` | balthazar | v3.6 missed stories, D28, backlog | PR open — try on the phone, then merge |
+| `balthazar/kokoro-voice` | balthazar | v3.7: `scripts/tts.py`, `audio/` (interface, Lisbon route ≤ 60 m, Gòtic route ≤ 25 m, Balmes band), playback with fallback, Media Session; D30 | PR #27 open — listen on the iPhone, then merge |
 
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Merge the missed-stories PR; try "Ver N perdidas" on the phone | balthazar | now |
-| 2 | First practical walk (metro Poble Sec → end of Balmes) with the live switch on; export the CSV to `dados/` | balthazar | as soon as 1 is merged |
-| 3 | **Backlog 17**: memory + OSM cache in a band around the walk (extend `bcn` area in the 4 files, collect, plan, batches, merge); the CSV of the first walk shows the real path | any agent with internet + balthazar | after 2 |
-| 4 | **Backlog 16** (rewrite questions and jargon) for the stories along the walk; human sets `reviewed` | any agent + balthazar | after 3 |
-| 5 | Update the simulated `bcn` route in `index.html` to the walk | any agent | after 3 |
-| 6 | Then the participant sessions as planned (5 + 5, fixed routes, Gòtic/Born in Barcelona): re-plan the calendar, recruit | balthazar | after 2 |
-| 7 | Clean up merged branches on GitHub | balthazar | any time |
+| 1 | Merge PR #27; on the iPhone check the Kokoro voice, earphone skip, lock screen | balthazar | now |
+| 2 | First practical walk (metro Poble Sec → end of Balmes) with the live switch on; export the CSV to `dados/` | balthazar | after 1 |
+| 3 | **Backlog 17**: memory + OSM cache in a band around the walk (extend `bcn` area, collect, plan, batches, merge); then `scripts/tts.py bcn` for the new texts | any agent with internet + balthazar | after 2 |
+| 4 | **Backlog 16** (rewrite questions and jargon) for the stories along the walk; human sets `reviewed`; regenerate their audio (the hash finds them) | any agent + balthazar | after 3 |
+| 5 | Decide hosting for the full audio (~330 MB for the whole memory); generate the rest on the Mac (`scripts/tts.py lis`, `bcn`; hours, resumable) | balthazar | when the memory is stable |
+| 6 | Update the simulated `bcn` route in `index.html` to the walk | any agent | after 3 |
+| 7 | Then the participant sessions as planned (D29: 5 + 5, fixed routes, Gòtic/Born in Barcelona — its audio is already in PR #27): re-plan the calendar, recruit | balthazar | after 2 |
+| 8 | Clean up merged branches on GitHub | balthazar | any time |
 
 ## Open questions
-- Voice: device voices for the test (recommended), Kokoro pre-generated, or paid cloud? (balthazar)
+- Voices: Dora (f) or Alex (m) for pt/es; Heart (US) or Emma (UK) for en? Google Cloud TTS stays as the next upgrade (backlog 6). (balthazar)
+- Where to host the full audio set (repo, release assets, object storage)? (balthazar)
 - English pivot rewrite vs closer to the source wording — decide with backlog 16 (balthazar).
 - Partner GitHub handle, for branch names and checkpoints? (balthazar)
 - Field-test dates; is the Lisbon trip still 2026-12-11–13? (balthazar)
 
 ## Do not
-- Push to `main` directly. Change the CSV column order. Run `memory.py merge` in parallel. Tick `reviewed` as an agent. Write memory text without its `sources/` file. Hard-code UI text outside `I18N`. Run the two cities on different app versions. Renumber backlog items.
+- Push to `main` directly. Change the CSV column order. Run `memory.py merge` in parallel. Tick `reviewed` as an agent. Write memory text without its `sources/` file. Edit `memoria/places/*.hooks.json` without rerunning `scripts/tts.py`. Hard-code UI text outside `I18N`. Run the two cities on different app versions. Renumber backlog items.
