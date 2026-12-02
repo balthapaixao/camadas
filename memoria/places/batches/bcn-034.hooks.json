@@ -1,0 +1,382 @@
+{
+ "batch": "bcn-034",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q47170733": {
+   "title": {
+    "en": "Casino Mercantil",
+    "pt": "Casino Mercantil",
+    "es": "Casino Mercantil"
+   },
+   "en": {
+    "hook": "Avinyó at Plaça de la Verònica holds the Borsí built for exchange brokers. Who designed it between 1881 and 1883?",
+    "more": "Master builder Tiberi Sabater i Carné. After the 1914 crash it revived as a free market; from 1940 it housed fine-arts schools until a ceiling collapse closed it in 2009."
+   },
+   "pt": {
+    "hook": "Avinyó na Plaça de la Verònica guarda o Borsí feito para corretores. Quem o projetou entre 1881 e 1883?",
+    "more": "O mestre de obras Tiberi Sabater i Carné. Após a crise de 1914 reviveu como mercado livre; desde 1940 abrigou escolas de belas artes até um desabamento fechá-lo em 2009."
+   },
+   "es": {
+    "hook": "Avinyó en la Plaça de la Verònica guarda el Borsí hecho para corredores. ¿Quién lo proyectó entre 1881 y 1883?",
+    "more": "El maestro de obras Tiberi Sabater i Carné. Tras la crisis de 1914 revivió como mercado libre; desde 1940 alojó escuelas de bellas artes hasta un derrumbe que lo cerró en 2009."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casino_Mercantil"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "building closed since 2009 ceiling collapse: verify access and current plans before use"
+  },
+  "Q5145764": {
+   "title": {
+    "en": "Cinema Coliseum",
+    "pt": "Cinema Coliseum",
+    "es": "Coliseum"
+   },
+   "en": {
+    "hook": "Gran Via 595–599 is a Beaux-Arts hall inspired by the Paris Opera. When did it open, and when did sound film arrive?",
+    "more": "Opened 10 October 1923 by Francesc de Paula Nebot for Metropolitan. On 19 September 1929 it showed the peninsula's first sound film, Innocents of Paris."
+   },
+   "pt": {
+    "hook": "Gran Via 595–599 é uma sala Beaux-Arts inspirada na Ópera de Paris. Quando abriu, e quando chegou o filme sonoro?",
+    "more": "Abriu em 10 de outubro de 1923, de Francesc de Paula Nebot para a Metropolitan. Em 19 de setembro de 1929 exibiu o primeiro filme sonoro da península, Innocents of Paris."
+   },
+   "es": {
+    "hook": "Gran Via 595–599 es una sala Beaux-Arts inspirada en la Ópera de París. ¿Cuándo abrió, y cuándo llegó el cine sonoro?",
+    "more": "Abrió el 10 de octubre de 1923, de Francesc de Paula Nebot para Metropolitan. El 19 de septiembre de 1929 proyectó el primer filme sonoro de la península, Innocents of Paris."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cinema_Coliseum",
+    "https://es.wikipedia.org/wiki/Coliseum_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Coliseum_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en; ca preferred for 1923 vs 1929 dates)",
+   "validity": "live venue (Grup Balañá): confirm programme and capacity before use"
+  },
+  "Q8186514": {
+   "skip": "institution: Acadèmia del Cinema Català (awards body, not a street stop)"
+  },
+  "Q81100307": {
+   "title": {
+    "en": "Casa Francesc Pau i Claret",
+    "pt": "Casa Francesc Pau i Claret",
+    "es": "Casa Francesc Pau i Claret"
+   },
+   "en": {
+    "hook": "Boqueria 8 / Aroles 1 wears delicate sgraffiti of the four seasons. Who asked to rebuild the apothecary's house in 1785?",
+    "more": "Apothecary Francesc Pau i Claret. Summer and winter face Boqueria; spring and autumn face Aroles; Ramon Nonat Comas suggests painter Manuel Tramulles."
+   },
+   "pt": {
+    "hook": "Boqueria 8 / Aroles 1 tem esgrafitos delicados das quatro estações. Quem pediu para reconstruir a casa do boticário em 1785?",
+    "more": "O boticário Francesc Pau i Claret. Verão e inverno olham Boqueria; primavera e outono, Aroles; Ramon Nonat Comas sugere o pintor Manuel Tramulles."
+   },
+   "es": {
+    "hook": "Boqueria 8 / Aroles 1 luce esgrafiados delicados de las cuatro estaciones. ¿Quién pidió reedificar la casa del boticario en 1785?",
+    "more": "El boticario Francesc Pau i Claret. Verano e invierno miran a Boqueria; primavera y otoño, a Aroles; Ramon Nonat Comas sugiere al pintor Manuel Tramulles."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Pau_i_Claret"
+   ],
+   "confidence": "medium (single Catalan source; artist attribution tentative)"
+  },
+  "Q130380440": {
+   "title": {
+    "en": "Casa Teresa Borrell",
+    "pt": "Casa Teresa Borrell",
+    "es": "Casa Teresa Borrell"
+   },
+   "en": {
+    "hook": "Mare de Déu del Pilar 24 gained a fourth floor and Sant Josep Oriol sgraffiti in 1923. Who designed that remount?",
+    "more": "Architect Josep Maria Jujol for Teresa Borrell. The images mark Oriol's birth (1650), beatification (1806) and canonisation (1909)."
+   },
+   "pt": {
+    "hook": "Mare de Déu del Pilar 24 ganhou um quarto andar e esgrafitos de Sant Josep Oriol em 1923. Quem projetou essa remonta?",
+    "more": "O arquiteto Josep Maria Jujol para Teresa Borrell. As imagens marcam nascimento (1650), beatificação (1806) e canonização (1909) de Oriol."
+   },
+   "es": {
+    "hook": "Mare de Déu del Pilar 24 ganó un cuarto piso y esgrafiados de Sant Josep Oriol en 1923. ¿Quién diseñó esa remonta?",
+    "more": "El arquitecto Josep Maria Jujol para Teresa Borrell. Las imágenes marcan nacimiento (1650), beatificación (1806) y canonización (1909) de Oriol."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Teresa_Borrell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131443105": {
+   "title": {
+    "en": "Casa Montserrat Comas",
+    "pt": "Casa Montserrat Comas",
+    "es": "Casa Montserrat Comas"
+   },
+   "en": {
+    "hook": "Rambla 84 shows modernista plant motifs on its top floor and twin tribunes. Who remodelled it in 1908 for Montserrat Comas?",
+    "more": "Architect Marcel·lià Coquillat. The house began with millstone-maker Ramon Torres's 1786 build on plots from the Intendant baron de la Linde."
+   },
+   "pt": {
+    "hook": "Rambla 84 mostra motivos vegetais modernistas no último piso e tribunas gêmeas. Quem a reformou em 1908 para Montserrat Comas?",
+    "more": "O arquiteto Marcel·lià Coquillat. A casa começou com a obra de 1786 do moleiro Ramon Torres em parcelas do intendente barão de la Linde."
+   },
+   "es": {
+    "hook": "Rambla 84 muestra motivos vegetales modernistas en el último piso y tribunas gemelas. ¿Quién la reformó en 1908 para Montserrat Comas?",
+    "more": "El arquitecto Marcel·lià Coquillat. La casa empezó con la obra de 1786 del molero Ramon Torres en parcelas del intendente barón de la Linde."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Montserrat_Comas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114437858": {
+   "title": {
+    "en": "Casa-fàbrica Viladoms",
+    "pt": "Casa-fàbrica Viladoms",
+    "es": "Casa-fábrica Viladoms"
+   },
+   "en": {
+    "hook": "Mare de Déu del Pilar 26 was a cotton weaver's house-factory. How many looms did Pau Viladoms run in 1803?",
+    "more": "Eighteen. In 1804 he remodelled the Cuch house with master builder Miquel Perarriera and took another house on Carretes in emphyteusis."
+   },
+   "pt": {
+    "hook": "Mare de Déu del Pilar 26 foi uma casa-fábrica de tecelão de algodão. Quantos teares Pau Viladoms tinha em 1803?",
+    "more": "Dezoito. Em 1804 reformou a casa de Cuch com o mestre Miquel Perarriera e tomou outra casa em Carretes em enfiteuse."
+   },
+   "es": {
+    "hook": "Mare de Déu del Pilar 26 fue una casa-fábrica de tejedor de algodón. ¿Cuántos telares tenía Pau Viladoms en 1803?",
+    "more": "Dieciocho. En 1804 reformó la casa de Cuch con el maestro Miquel Perarriera y tomó otra casa en Carretes en enfiteusis."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Viladoms"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112902033": {
+   "title": {
+    "en": "Casa-fàbrica Achon",
+    "pt": "Casa-fàbrica Achon",
+    "es": "Casa-fábrica Achon"
+   },
+   "en": {
+    "hook": "Sant Pere Més Alt 15 is what remains of an 1838 printworks in the former Sant Francesc de Paula convent. Who led the firm?",
+    "more": "Alsatian chemist Joan Achon i Meuron with Francesc Puigmartí and architect Francesc Vallès. A 16 CV steam engine arrived in 1843; the partnership split in 1844."
+   },
+   "pt": {
+    "hook": "Sant Pere Més Alt 15 é o que resta de uma estamparia de 1838 no antigo convento de Sant Francesc de Paula. Quem liderava a firma?",
+    "more": "O químico alsaciano Joan Achon i Meuron com Francesc Puigmartí e o arquiteto Francesc Vallès. Um vapor de 16 CV chegou em 1843; a sociedade se dissolveu em 1844."
+   },
+   "es": {
+    "hook": "Sant Pere Més Alt 15 es lo que queda de una estampación de 1838 en el antiguo convento de Sant Francesc de Paula. ¿Quién lideraba la firma?",
+    "more": "El químico alsaciano Joan Achon i Meuron con Francesc Puigmartí y el arquitecto Francesc Vallès. Un vapor de 16 CV llegó en 1843; la sociedad se disolvió en 1844."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Achon"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47361823": {
+   "title": {
+    "en": "Santa Eulàlia (Alentorn)",
+    "pt": "Santa Eulàlia (Alentorn)",
+    "es": "Santa Eulalia (Alentorn)"
+   },
+   "en": {
+    "hook": "On the Boqueria plain a 1900 niche by Eduard Alentorn recalls Barcelona's patron saint Santa Eulàlia.",
+    "more": "Tradition places her final martyrdom here. A chapel with an older image stood on this spot from 1451 by the medieval Boqueria gate."
+   },
+   "pt": {
+    "hook": "No pla de la Boqueria um nicho de 1900 de Eduard Alentorn lembra a padroeira de Barcelona, Santa Eulàlia.",
+    "more": "A tradição situa aqui o martírio final. Uma capela com imagem mais antiga esteve neste ponto desde 1451 junto ao portal medieval da Boqueria."
+   },
+   "es": {
+    "hook": "En el llano de la Boquería un nicho de 1900 de Eduard Alentorn recuerda a la patrona de Barcelona, Santa Eulalia.",
+    "more": "La tradición sitúa aquí su martirio final. Una capilla con imagen más antigua estuvo en este punto desde 1451 junto a la puerta medieval de la Boquería."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Santa_Eulalia_%28Alentorn%29"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "care": "Keep martyrdom brief and factual; no graphic detail, no political framing."
+  },
+  "Q113435416": {
+   "title": {
+    "en": "Hostal de l'Alba",
+    "pt": "Hostal de l'Alba",
+    "es": "Hostal de l'Alba"
+   },
+   "en": {
+    "hook": "Carders 45 continues an inn name first lost when the Ciutadella cleared Ribera. Who took it in emphyteusis in 1792?",
+    "more": "Innkeeper Domènec Tresserras, obliged to invest 2,000 pounds in eight years; Jaume Flaquer raised a floor on Carders and built toward Pou de la Figuera."
+   },
+   "pt": {
+    "hook": "Carders 45 continua o nome de uma estalagem perdida quando a Ciutadella limpou a Ribera. Quem a tomou em enfiteuse em 1792?",
+    "more": "O taberneiro Domènec Tresserras, obrigado a investir 2.000 libras em oito anos; Jaume Flaquer ergueu um andar em Carders e construiu rumo ao Pou de la Figuera."
+   },
+   "es": {
+    "hook": "Carders 45 continúa el nombre de un hostal perdido cuando la Ciutadella vació la Ribera. ¿Quién lo tomó en enfiteusis en 1792?",
+    "more": "El tabernero Domènec Tresserras, obligado a invertir 2.000 libras en ocho años; Jaume Flaquer alzó un piso en Carders y construyó hacia Pou de la Figuera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hostal_de_l%27Alba"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q122874583": {
+   "title": {
+    "en": "Casa Taberner",
+    "pt": "Casa Taberner",
+    "es": "Casa Taberner"
+   },
+   "en": {
+    "hook": "Boqueria and Cardenal Casañas meet at a 1898 rebuild on the old Rambla wall gate. Who was the architect for Domènec Taberner?",
+    "more": "Antoni Coll i Fort. Magatzems Santa Eulàlia opened here in 1901 and closed in 1944; a Santa Eulàlia chapel once stood by the medieval portal."
+   },
+   "pt": {
+    "hook": "Boqueria e Cardenal Casañas se encontram num edifício de 1898 no antigo portal da Rambla. Quem foi o arquiteto de Domènec Taberner?",
+    "more": "Antoni Coll i Fort. Os Magatzems Santa Eulàlia abriram aqui em 1901 e fecharam em 1944; uma capela de Santa Eulàlia ficava junto ao portal medieval."
+   },
+   "es": {
+    "hook": "Boqueria y Cardenal Casañas se encuentran en un edificio de 1898 en la antigua puerta de la Rambla. ¿Quién fue el arquitecto de Domènec Taberner?",
+    "more": "Antoni Coll i Fort. Los Magatzems Santa Eulàlia abrieron aquí en 1901 y cerraron en 1944; una capilla de Santa Eulàlia estuvo junto al portal medieval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Taberner"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "bank branch and luxury flats project may change: verify ground-floor use before speaking"
+  },
+  "Q47171113": {
+   "title": {
+    "en": "Joieria J. Roca",
+    "pt": "Joalheria J. Roca",
+    "es": "Joyería J. Roca"
+   },
+   "en": {
+    "hook": "Passeig de Gràcia 18 holds a listed jeweller's shop now branded Tous. Who founded the business after returning from Cuba in 1888?",
+    "more": "Jacint Roca i Fuster, first with street watches for sailors as La Marina on Ample, then Rambla, then high jewellery from 1915 before this corner."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia 18 abriga uma joalheria catalogada hoje sob a marca Tous. Quem fundou o negócio ao voltar de Cuba em 1888?",
+    "more": "Jacint Roca i Fuster, primeiro com relógios de rua para marinheiros como La Marina no Ample, depois na Rambla, e alta joalheria desde 1915 antes desta esquina."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia 18 alberga una joyería catalogada hoy bajo la marca Tous. ¿Quién fundó el negocio al volver de Cuba en 1888?",
+    "more": "Jacint Roca i Fuster, primero con relojes callejeros para marineros como La Marina en Ample, luego en la Rambla, y alta joyería desde 1915 antes de esta esquina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Joieria_J._Roca"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "brand is now Tous: confirm shop still operates here before use"
+  },
+  "Q56402494": {
+   "title": {
+    "en": "Font del Gat",
+    "pt": "Font del Gat",
+    "es": "Fuente del Gat"
+   },
+   "en": {
+    "hook": "At Sant Agustí Vell a reconstructed Gothic trough once watered horses from Portal Nou. Why the cat name?",
+    "more": "Water once poured from a cat's head, unlike the Canaletes-style fountain across the square. The original vanished when the house was demolished in 1996 for social housing."
+   },
+   "pt": {
+    "hook": "Em Sant Agustí Vell um bebedouro gótico reconstruído já regou cavalos do Portal Nou. Por que o nome do gato?",
+    "more": "A água saía de uma cabeça de gato, diferente da fonte estilo Canaletes do outro lado da praça. O original sumiu quando a casa foi demolida em 1996 para habitação social."
+   },
+   "es": {
+    "hook": "En Sant Agustí Vell un abrevadero gótico reconstruido ya daba de beber a caballos del Portal Nou. ¿Por qué el nombre del gato?",
+    "more": "El agua salía de una cabeza de gato, distinta de la fuente estilo Canaletas al otro lado de la plaza. El original desapareció al derribarse la casa en 1996 para vivienda social."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_del_Gat_%28Rec_Comtal%29",
+    "https://es.wikipedia.org/wiki/Font_del_gat_%28abrevadero%29",
+    "https://en.wikipedia.org/wiki/Font_del_gat_%28Rec_Comtal%29"
+   ],
+   "confidence": "high (ca/es/en)",
+   "validity": "reconstruction after 1996 demolition: confirm the fountain is still visible before use"
+  },
+  "Q17374428": {
+   "title": {
+    "en": "Edifici Fàbregas",
+    "pt": "Edifício Fàbregas",
+    "es": "Rascacielos Urquinaona"
+   },
+   "en": {
+    "hook": "Jonqueres and Trafalgar meet at Barcelona's first skyscraper. Who projected it before 1936 for Joan Fàbregas?",
+    "more": "Madrid architect Luis Gutiérrez Soto; Carles Martínez Sánchez directed works paused by the Civil War and finished in 1944. Abelux lights later took the lower floors."
+   },
+   "pt": {
+    "hook": "Jonqueres e Trafalgar se encontram no primeiro arranha-céu de Barcelona. Quem o projetou antes de 1936 para Joan Fàbregas?",
+    "more": "O arquiteto madrilenho Luis Gutiérrez Soto; Carles Martínez Sánchez dirigiu obras paradas pela Guerra Civil e acabadas em 1944. As luzes Abelux depois ocuparam os andares baixos."
+   },
+   "es": {
+    "hook": "Jonqueres y Trafalgar se encuentran en el primer rascacielos de Barcelona. ¿Quién lo proyectó antes de 1936 para Joan Fàbregas?",
+    "more": "El arquitecto madrileño Luis Gutiérrez Soto; Carles Martínez Sánchez dirigió obras paradas por la Guerra Civil y acabadas en 1944. Abelux ocupó luego las plantas bajas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_F%C3%A0bregas",
+    "https://es.wikipedia.org/wiki/Rascacielos_Urquinaona"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "Abelux and mixed office/housing use may change: verify ground floors before use"
+  },
+  "Q11913815": {
+   "skip": "thin/disappeared cinema: Cine Atlanta history stalls after 1972 co-programming with Astoria"
+  },
+  "Q2362608": {
+   "skip": "institution: Escola de la Llotja (arts school; left the Borsí site in 1967)"
+  },
+  "Q47504074": {
+   "title": {
+    "en": "Capella de la Ciutadella",
+    "pt": "Capela da Ciutadella",
+    "es": "Iglesia castrense de Barcelona"
+   },
+   "en": {
+    "hook": "In Ciutadella Park a single-nave military parish with an oval dome survives from the Bourbon fortress. It was built under engineer Joris Prosper van Verboom.",
+    "more": "Works ran with the fortress from 1717; Alexandre de Rez directed the church. After 1888 side pavilions were cleared; it remains a castrense parish of the Immaculate Conception."
+   },
+   "pt": {
+    "hook": "No Parc de la Ciutadella uma paróquia militar de nave única com cúpula oval sobrevive da fortaleza bourbônica. Foi erguida sob o engenheiro Joris Prosper van Verboom.",
+    "more": "As obras acompanharam a fortaleza desde 1717; Alexandre de Rez dirigiu a igreja. Após 1888 limparam os pavilhões laterais; segue como paróquia castrense da Imaculada Conceição."
+   },
+   "es": {
+    "hook": "En el Parc de la Ciutadella una parroquia militar de una nave con cúpula oval sobrevive de la fortaleza borbónica. Se levantó bajo el ingeniero Joris Prosper van Verboom.",
+    "more": "Las obras fueron con la fortaleza desde 1717; Alexandre de Rez dirigió la iglesia. Tras 1888 se quitaron pabellones laterales; sigue como parroquia castrense de la Inmaculada Concepción."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Capella_de_la_Ciutadella",
+    "https://es.wikipedia.org/wiki/Iglesia_castrense_de_Barcelona"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "The Ciutadella was a post-1714 control fortress; keep tone factual, no side-taking, no question."
+  },
+  "Q131764965": {
+   "title": {
+    "en": "Casa Josep Buch",
+    "pt": "Casa Josep Buch",
+    "es": "Casa Josep Buch"
+   },
+   "en": {
+    "hook": "Avinyó 24 is a four-storey house with Valencia-tile balcony slabs. Who rebuilt it after buying in 1773?",
+    "more": "Ribbon-maker Josep Buch i Pla. Pharmacist Raimon Fors bought it at auction in 1836 after creditors forced a sale of Buch properties."
+   },
+   "pt": {
+    "hook": "Avinyó 24 é uma casa de quatro andares com lajes de balcão de azulejo de Valência. Quem a reconstruiu após comprar em 1773?",
+    "more": "O galoeiro Josep Buch i Pla. O farmacêutico Raimon Fors a comprou em hasta em 1836 após credores forçarem a venda dos bens Buch."
+   },
+   "es": {
+    "hook": "Avinyó 24 es una casa de cuatro pisos con losas de balcón de azulejo de Valencia. ¿Quién la reedificó tras comprarla en 1773?",
+    "more": "El galonero Josep Buch i Pla. El farmacéutico Raimon Fors la compró en subasta en 1836 tras forzar los acreedores la venta de bienes Buch."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Buch"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q17152408": {
+   "skip": "thin disappeared amateur theatre: Calderón at Sant Agustí Vell, briefly 1855–57"
+  },
+  "Q21009301": {
+   "skip": "disappeared bar: Torino closed 1911; site later Joieria Roca/Tous"
+  }
+ }
+}
