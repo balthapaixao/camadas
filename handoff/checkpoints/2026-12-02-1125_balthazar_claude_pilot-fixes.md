@@ -10,52 +10,51 @@ head_commit: 0f902ce
 # Pilot fixes
 
 ## Goal
-Balthazar walked the prototype in Barcelona (pilot, 2026-12-02 07:21–07:41), sent the CSV and three notes: nothing nearby on opening, he cannot hear layer 2 or 3 alone, some stories still use the robotic voice. Asked to organise the fixes; then answered: the app was in the background during the silent stretch; "tudo nos três idiomas local, e me ajude a encontrar uma forma de otimizar isso"; "sim" to the PR with the app fixes, CSV and housekeeping.
+Balthazar walked the prototype in Barcelona (pilot, 2026-12-02 07:21–07:41), sent the CSV and three notes: nothing nearby on opening, he cannot hear layer 2 or 3 alone, some stories still use the robotic voice. After the analysis he answered: app was in the background during the silent stretch; "sim" to the app-fix PR; then for audio: sample D (MP3 16k) to save space, keep it in this repo in its own folder ("depois talvez migremos"), rewrite the texts first ("fluido como uma conversa… quem normalmente irá perguntar é o usuário"), generate on his Mac.
 
 ## Done
 - Pilot CSV saved as `dados/2026-12-02_balthazar_bcn_piloto.csv` and analysed (findings in D31).
-- `index.html` v3.8:
-  - memory box accepts positions up to 800 m outside it (he started 60 m south of the Barcelona box and got 0 places);
-  - an empty search no longer counts as 800 m covered (the next GPS fix 150 m on searches again);
-  - layers independent again (`toggleLayer`, last one stays on), saved sets load as they are; label "Camadas" / "Layers" / "Capas";
-  - `hidden` / `visible` events (`away_s`) while walking; after coming back the next GPS fix searches again;
-  - `finished` carries `part` for "Conta mais" parts.
-- `analise/analisa.py`: completion counts only the `finished` that closes a hook (it showed 300% on the pilot).
-- `scripts/sim_check.py`: new checks for the box edge (pilot start point finds 63 places), empty search, independent layers, visibility events; saved set [1,3] now loads as [1,3].
-- Docs: D31, `docs/EVENT-LOG.md` (v3.8 notes, new events), `camadas-ui` skill (layer control), ARCHITECTURE, README, UX-REVIEW §9, field-test plan line.
-- Audio size study for the full memory in three languages (numbers in `docs/BACKLOG.md` item 6); listening samples sent to Balthazar in chat (not in the repo).
+- `index.html` v3.8: memory box accepts positions up to 800 m outside it; an empty search covers nothing; independent layers (`toggleLayer`, last one stays on); `hidden` / `visible` events with `away_s`, search again after coming back; `finished` carries `part`; `AUDIO_BASE` for a movable `audio/`.
+- `analise/analisa.py`: completion counts only the `finished` that closes a hook.
+- `scripts/sim_check.py`: box edge, empty search, independent layers, visibility events.
+- Audio (D32): `scripts/tts.py` makes MP3 mono 16 kHz 16 kb/s, stores the format per file, `--style` filter, walk waypoints from the pilot; `audio/README.md` (layout, how to move it, how to generate on the Mac); UI phrases regenerated; `.venv-tts/` ignored.
+- Rewrite (D33, backlog 16): `scripts/memory.py rewrite-plan`, style-2 check, rewrite batches replace entries at merge; skills `city-memory` and `memory-batch` carry the conversational style. `bcn-r001` (16 places along the walk) written from the sources and merged; `bcn-r002` planned (todo).
+- Audio for the 16 rewritten places in pt, en, es (96 files, MP3 16k) generated on Balthazar's Mac in the Claude desktop VM and committed here.
+- Docs: D31–D33, EVENT-LOG v3.8 notes, BACKLOG 6 and 16, camadas-ui skill, ARCHITECTURE, README, UX-REVIEW §9, field-test plan line.
 
 ## Decisions
-- D31 (Balthazar): layers independent again, supersedes D21; also records the pilot measurements and the background-GPS limit.
-- Balthazar: generate Kokoro audio for the whole memory in pt, en and es, kept in GitHub, optimised for size (backlog 6). Codec, repo layout and order are still open (below).
+- D31 (Balthazar): layers independent again, supersedes D21; pilot measurements; background-GPS limit.
+- D32 (Balthazar): MP3 16 kb/s, all three languages, `audio/` in this repo (movable), generated on his Mac.
+- D33 (Balthazar): texts talk, they do not quiz; rewrite before generating audio.
 
 ## State after this session
-- On branch `balthazar/field-fixes` only; `main` / Pages still serve v3.7 until the PR is merged.
-- Audio still covers only the Gòtic route, Lisbon route and pt near the straight Poble Sec → Balmes line; the rest of the memory speaks with the device voice.
+- On branch `balthazar/field-fixes` (PR #29); `main` / Pages still serve v3.7 until it is merged.
+- Rewritten and voiced (MP3 16k): 16 places along the walk. Everything else keeps the old quiz-style text; older audio (32 kb/s) still plays where its text is unchanged; the rest uses the device voice.
+- Remaining rewrite: 1,188 Barcelona + 144 Lisbon places (~83 batches of 16).
 - Background GPS is a hard limit of a web app; v3.8 only measures it.
 
 ## Next steps
-1. balthazar: review and merge this PR; walk again with v3.8 and check that places appear on opening and layers switch alone.
-2. balthazar: listen to the samples (A MP3 32k today, B Opus 16k, C Opus 12k, D MP3 16k) and pick a codec; say which phone/browser he uses (Opus needs iOS Safari 17.4+).
-3. any agent, after (2) and the open questions: switch `scripts/tts.py` and the app to the chosen format, rewrite hooks if chosen (backlog 16), then generate the whole memory (~19 h on 2 CPUs here; faster on Balthazar's Mac).
+1. balthazar: read the pilot texts (`memoria/places/bcn.hooks.json`, entries with `"style": 2`) or hear them on the walk; say if the tone is right before more batches are written.
+2. balthazar: merge PR #29; walk again with v3.8.
+3. any agent / tools in parallel: rewrite batches (`memory.py rewrite-plan bcn --size 16`, then `lis`), skill `memory-batch` → "Rewrite batches"; merge one at a time.
+4. balthazar: after each merged wave, run `scripts/tts.py <city> --style 2` in the Mac Terminal (`audio/README.md`) and push the audio.
 
 ## Open questions
-- Balthazar: codec (by ear) and his phone/browser.
-- Balthazar: audio in this repo, or in a separate `camadas-audio` repo on the same github.io origin (history can be squashed on each regeneration)?
-- Balthazar: rewrite the question-style hooks (backlog 16) before generating, so the audio is not made twice?
-- Balthazar: generate on his Mac (device shell) or here in chunks?
+- Balthazar: is the tone of bcn-r001 right?
+- Balthazar: who writes the remaining ~83 rewrite batches — Claude in later sessions, or Cursor/Codex/others in parallel as in the memory waves?
 
 ## How to verify
-- `python3 scripts/sim_check.py --shots shots` (add `--leaflet DIR` if the CDN is blocked): passed 2026-12-02 11:2x UTC, both routes light and dark; notes include "60 m outside the bcn memory box: 63 places", "independent layers: 3 alone, last one stays on, 6 toggles logged", "visibility events: ['hidden:', 'visible:0']".
-- `python3 analise/analisa.py dados/*.csv`: completion 100% on layers 1–3 (was 300%/125%).
-- `python3 scripts/handoff.py check`.
-- On the phone after merge: open the app at Poble Sec metro (outside the box) and see stories listed; tap Ícones, Conhecidos, Cidade off and hear only Bairro.
+- `python3 scripts/sim_check.py --shots shots` (add `--leaflet DIR` if the CDN is blocked): passed 2026-12-02 ~12:00 UTC after the audio was added; notes include "60 m outside the bcn memory box: 63 places", "independent layers: 3 alone, last one stays on, 6 toggles logged", "visibility events: ['hidden:', 'visible:0']".
+- `python3 scripts/memory.py check` and `python3 scripts/handoff.py check`.
+- `ffprobe audio/bcn/pt/Q47171083.hook.mp3` → 16000 Hz, 16 kb/s.
+- `python3 analise/analisa.py dados/*.csv`: completion 100% per layer.
+- On the phone after merge: open at Poble Sec metro and see stories listed; switch off three layers and hear only the fourth; at Ronda de Sant Antoni the stories sound conversational and natural.
 
 ## Notes for the next agent
-- The box test uses the distance to the nearest point of the box, not a padded rectangle; keep it that way so corners behave.
-- `st.cov = 0` after an empty search is on purpose: the refetch rule is `dist >= max(MIN_REFETCH, cov-200)`, so 0 means 150 m.
-- My earlier chat estimate of ~190 MB for full audio was wrong; at today's MP3 32 kb/s it is ~340 MB (D30 was right). Use the backlog numbers.
-- `git fetch origin main` alone does not move `origin/main`; `handoff.py checkpoint` then picks an old base. Use `git fetch origin main:refs/remotes/origin/main`.
+- The box test uses the distance to the nearest point of the box; `st.cov = 0` after an empty search means the next search after 150 m.
+- My earlier chat estimate of ~190 MB for full audio at 32 kb/s was wrong (~340 MB); at 16 kb/s it is ~170 MB.
+- The Claude desktop VM on Balthazar's Mac kills every process when a call ends (max 180 s) and cannot stage files from `.git/`. Long generation belongs in the macOS Terminal.
+- `git fetch origin main` alone does not move `origin/main`; use `git fetch origin main:refs/remotes/origin/main` before `handoff.py checkpoint`.
 
 ## Commits in this session
 - `0f902ce` v3.8: places on opening, independent layers, background GPS logged (pilot fixes)

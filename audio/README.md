@@ -11,3 +11,17 @@ Pre-generated natural voice (Kokoro, D30) for everything the app speaks. Made by
 2. In `index.html` set `AUDIO_BASE = "/camadas-audio/"` (same `balthapaixao.github.io` origin, so no CORS setup).
 3. Point `AUDIO` in `scripts/tts.py` at a clone of that repo; delete `audio/` here.
 In that repo the history can be squashed after each full regeneration, so it does not grow.
+
+## Generating on the Mac (D32)
+Run in the macOS Terminal, not inside a Claude sandbox (the sandbox kills a job after 3 minutes). Kokoro made 6× real time in the Claude desktop VM on this Mac (4 cores); natively it should be at least as fast. The whole memory is ~24 h of speech, so ~4 h.
+
+```bash
+cd ~/Desktop/baltha/study/codes.nosync/camadas
+git switch main && git pull                      # after the rewrite batches are merged
+python3 -m venv .venv-tts && source .venv-tts/bin/activate
+pip install kokoro-onnx soundfile                # once; ffmpeg: brew install ffmpeg
+caffeinate -i python3 scripts/tts.py bcn --style 2   # only rewritten places (D33); drop --style 2 for all
+caffeinate -i python3 scripts/tts.py lis --style 2
+git switch -c balthazar/audio-<date> && git add audio && git commit -m "audio: <what>" && git push -u origin HEAD
+```
+Incremental and resumable: stop with Ctrl-C at any time, run again later, only missing or changed files are made. The model (~350 MB) downloads once into `~/.cache/camadas-tts/`.
