@@ -1,0 +1,462 @@
+{
+  "batch": "bcn-074",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q125789713": {
+      "title": {
+        "en": "Casa-fàbrica Valentí",
+        "pt": "Casa-fábrica Valentí",
+        "es": "Casa-fábrica Valentí"
+      },
+      "en": {
+        "hook": "Printed-cotton maker Josep Valentí began a two-body house-factory on Riereta in 1831. Who finished it after he died in 1833?",
+        "more": "His son Josep Valentí i Colom and widow Ignàsia Colom, raising two floors on the low block under Jaume Jambrú. In 1839 he sought a 10 CV steam engine for cotton spinning; number 24 still stands."
+      },
+      "pt": {
+        "hook": "O fabricante de indianas Josep Valentí começou uma casa-fábrica de dois corpos na Riereta em 1831. Quem a terminou após sua morte em 1833?",
+        "more": "O filho Josep Valentí i Colom e a viúva Ignàsia Colom, subindo dois pisos no corpo baixo com Jaume Jambrú. Em 1839 pediu vapor de 10 CV; o número 24 ainda existe."
+      },
+      "es": {
+        "hook": "El fabricante de indianas Josep Valentí comenzó una casa-fábrica de dos cuerpos en Riereta en 1831. ¿Quién la terminó tras su muerte en 1833?",
+        "more": "Su hijo Josep Valentí i Colom y la viuda Ignàsia Colom, alzando dos pisos sobre el cuerpo bajo con Jaume Jambrú. En 1839 pidió vapor de 10 CV; el número 24 aún se conserva."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Valent%C3%AD"
+      ],
+      "confidence": "medium (single Catalan source; partially conserved)"
+    },
+    "Q20102772": {
+      "title": {
+        "en": "Torre Bayer",
+        "pt": "Torre Bayer",
+        "es": "Torre Bayer"
+      },
+      "en": {
+        "hook": "Eduard Mercader designed this freestanding Eixample chalet for Andreu de Sard in 1897. Why is it called Torre Bayer?",
+        "more": "It later held offices of Bayer's Spanish chemicals and Behring serum subsidiaries. Since 1978 the Escola Santa Anna occupies the former garden plot on Bailèn and Diputació."
+      },
+      "pt": {
+        "hook": "Eduard Mercader projetou este chalé isolado do Eixample para Andreu de Sard em 1897. Por que se chama Torre Bayer?",
+        "more": "Depois abrigou escritórios das filiais químicas e de soros Behring da Bayer. Desde 1978 a Escola Santa Anna ocupa o antigo jardim em Bailèn e Diputació."
+      },
+      "es": {
+        "hook": "Eduard Mercader proyectó este chalet aislado del Eixample para Andreu de Sard en 1897. ¿Por qué se llama Torre Bayer?",
+        "more": "Luego alojó oficinas de las filiales químicas y de sueros Behring de Bayer. Desde 1978 la Escola Santa Anna ocupa el antiguo jardín en Bailèn y Diputació."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Torre_Bayer"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "school occupancy: confirm current use before naming"
+    },
+    "Q8341626": {
+      "title": {
+        "en": "Casa Evarist Juncosa",
+        "pt": "Casa Evarist Juncosa",
+        "es": "Casa Juncosa"
+      },
+      "en": {
+        "hook": "Chocolate industrialist Evarist Juncosa ordered this Rambla de Catalunya Modernista house in 1907. Whose monogram sits in the trilobed door arch?",
+        "more": "EJ, in a tracery medallion over Montjuïc-stone portals. The project is tied to Salvador Vinyals and often credited to half-brother Melcior Vinyals; a tribune and floral sculpture mark the front."
+      },
+      "pt": {
+        "hook": "O industrial chocolageiro Evarist Juncosa encomendou esta casa modernista na Rambla de Catalunya em 1907. De quem é o monograma no arco trilobado?",
+        "more": "EJ, num medalhão de traceria sobre portais de pedra de Montjuïc. O projeto liga-se a Salvador Vinyals e costuma atribuir-se ao meio-irmão Melcior; tribuna e flora marcam a frente."
+      },
+      "es": {
+        "hook": "El industrial chocolatero Evarist Juncosa encargó esta casa modernista en la Rambla de Catalunya en 1907. ¿De quién es el monograma del arco trilobulado?",
+        "more": "EJ, en un medallón de tracería sobre portales de piedra de Montjuïc. El proyecto se liga a Salvador Vinyals y suele atribuirse al hermanastro Melcior; tribuna y flora marcan el frente."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Evarist_Juncosa",
+        "https://es.wikipedia.org/wiki/Casa_Juncosa"
+      ],
+      "confidence": "high (ca/es; ca 1907 vs es 1909 project note in confidence)"
+    },
+    "Q19367825": {
+      "title": {
+        "en": "Casa-fàbrica Gassó-Tous",
+        "pt": "Casa-fábrica Gassó-Tous",
+        "es": "Casa-fábrica Gassó-Tous"
+      },
+      "en": {
+        "hook": "Nicolau Tous built housing on today's Rambla del Raval in 1832–33, then a Riereta house-factory in 1833. Which famous firm began as a tenant there?",
+        "more": "Matias Muntadas i Fill, replaced in 1839 by Pau Muntadas i Germans—the seed of L'Espanya Industrial. The Riereta block is listed category C."
+      },
+      "pt": {
+        "hook": "Nicolau Tous ergueu moradias na atual Rambla del Raval em 1832–33 e depois uma casa-fábrica na Riereta em 1833. Que firma famosa começou como inquilina?",
+        "more": "Matias Muntadas i Fill, substituída em 1839 por Pau Muntadas i Germans—embrião de L'Espanya Industrial. O bloco da Riereta é categoria C."
+      },
+      "es": {
+        "hook": "Nicolau Tous alzó viviendas en la actual Rambla del Raval en 1832–33 y luego una casa-fábrica en Riereta en 1833. ¿Qué firma famosa empezó como inquilina?",
+        "more": "Matias Muntadas i Fill, sustituida en 1839 por Pau Muntadas i Germans—embrión de L'Espanya Industrial. El bloque de Riereta es categoría C."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3-Tous"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q60166658": {
+      "title": {
+        "en": "Cereria Abella",
+        "pt": "Cereria Abella",
+        "es": "Cerería Abella"
+      },
+      "en": {
+        "hook": "Francesca Abella opened a small torch workshop on Plaça del Pedró in 1900; the shop now sits on Sant Antoni Abat. How did electrification change the trade?",
+        "more": "Less religious wax use pushed the firm toward designed, scented candles. In 1979 it joined Cerabella; the simple moulded front still shows the name etched in glass."
+      },
+      "pt": {
+        "hook": "Francesca Abella abriu um pequeno obrador de tochas na Plaça del Pedró em 1900; a loja agora fica em Sant Antoni Abat. Como a eletrificação mudou o ofício?",
+        "more": "Menos uso religioso da cera levou a velas desenhadas e perfumadas. Em 1979 entrou na Cerabella; a frente simples ainda mostra o nome esgrafitado no vidro."
+      },
+      "es": {
+        "hook": "Francesca Abella abrió un pequeño obrador de hachones en la Plaça del Pedró en 1900; la tienda está ahora en Sant Antoni Abat. ¿Cómo cambió el oficio con la electricidad?",
+        "more": "Menos uso religioso de la cera impulsó velas diseñadas y perfumadas. En 1979 pasó a Cerabella; el frente sencillo aún muestra el nombre esgrafiado en el cristal."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cereria_Abella"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "living candle shop: confirm still open before naming"
+    },
+    "Q19256052": {
+      "title": {
+        "en": "Casa Elizalde",
+        "pt": "Casa Elizalde",
+        "es": "Casa Elizalde"
+      },
+      "en": {
+        "hook": "Indiano Francesc Jaurés had Emili Sala build this València street mansion from 1885 to 1888. Which nephew turned it into a motor firm's seat?",
+        "more": "Arturo Elizalde Rouvier, Cuban-born founder of Elizalde cars and later aero engines. After 1925 his widow Carme Biada focused the company on aviation; the house is now a civic centre."
+      },
+      "pt": {
+        "hook": "O indiano Francesc Jaurés mandou Emili Sala erguer este palacete na València de 1885 a 1888. Que sobrinho o virou sede da fábrica de motores?",
+        "more": "Arturo Elizalde Rouvier, fundador cubano da Elizalde de carros e depois motores de aviação. Após 1925 a viúva Carme Biada focou a empresa na aeronáutica; hoje é centro cultural."
+      },
+      "es": {
+        "hook": "El indiano Francesc Jaurés mandó a Emili Sala alzar este palacete en València de 1885 a 1888. ¿Qué sobrino lo hizo sede de la firma de motores?",
+        "more": "Arturo Elizalde Rouvier, fundador cubano de Elizalde de coches y luego motores de aviación. Tras 1925 su viuda Carme Biada orientó la empresa a la aeronáutica; hoy es centro cultural."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Elizalde"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "civic centre programmes change: verify opening hours"
+    },
+    "Q20875633": {
+      "title": {
+        "en": "Death of Juan Andrés Benítez",
+        "pt": "Morte de Juan Andrés Benítez",
+        "es": "Muerte de Juan Andrés Benítez"
+      },
+      "en": {
+        "hook": "On 6 October 2013 Juan Andrés Benítez died after a violent Mossos d'Esquadra arrest on Carrer de l'Aurora in the Raval.",
+        "more": "He suffered cardiac arrest during the restraint and died about three hours later at Hospital Clínic. In 2016 six officers took a plea to two-year terms; neighbours later named a vacant lot Ágora Juan Andrés Benítez."
+      },
+      "pt": {
+        "hook": "Em 6 de outubro de 2013 Juan Andrés Benítez morreu após uma detenção violenta dos Mossos d'Esquadra no Carrer de l'Aurora, no Raval.",
+        "more": "Sofreu parada cardíaca durante a redução e morreu cerca de três horas depois no Hospital Clínic. Em 2016 seis agentes aceitaram pena de dois anos; vizinhos batizaram um solar de Ágora Juan Andrés Benítez."
+      },
+      "es": {
+        "hook": "El 6 de octubre de 2013 Juan Andrés Benítez murió tras una detención violenta de los Mossos d'Esquadra en el Carrer de l'Aurora, en el Raval.",
+        "more": "Sufrió un paro cardíaco durante la reducción y murió unas tres horas después en el Hospital Clínic. En 2016 seis agentes aceptaron penas de dos años; vecinos llamaron Ágora Juan Andrés Benítez a un solar vacío."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Mort_de_Juan_Andr%C3%A9s_Ben%C3%ADtez",
+        "https://es.wikipedia.org/wiki/Muerte_de_Juan_Andr%C3%A9s_Ben%C3%ADtez"
+      ],
+      "confidence": "high (ca/es on date, place, plea outcome)",
+      "care": "Police custody death: factual, no blame debate, no question, no political slogans"
+    },
+    "Q19256590": {
+      "title": {
+        "en": "Basilica of the Immaculate Conception",
+        "pt": "Basílica da Concepció",
+        "es": "Basílica de la Purísima Concepción"
+      },
+      "en": {
+        "hook": "This Eixample parish on Aragó and Roger de Llúria was rebuilt from the moved Jonqueres monastery church. When did it become a minor basilica?",
+        "more": "Pope Benedict XVI granted the title on 20 February 2009, the city's eighth. The 1871 transfer also brought Sant Miquel's bell tower; Emili Sala later reshaped the cloister."
+      },
+      "pt": {
+        "hook": "Esta paróquia do Eixample em Aragó e Roger de Llúria veio da igreja do mosteiro de Jonqueres transferida. Quando virou basílica menor?",
+        "more": "Bento XVI concedeu o título em 20 de fevereiro de 2009, a oitava da cidade. A transferência de 1871 trouxe também o campanário de Sant Miquel; Emili Sala depois reformou o claustro."
+      },
+      "es": {
+        "hook": "Esta parroquia del Eixample en Aragó y Roger de Llúria viene de la iglesia del monasterio de Jonqueres trasladada. ¿Cuándo pasó a basílica menor?",
+        "more": "Benedicto XVI otorgó el título el 20 de febrero de 2009, la octava de la ciudad. El traslado de 1871 trajo también el campanario de Sant Miquel; Emili Sala reformó luego el claustro."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_la_Concepci%C3%B3_%28Barcelona%29",
+        "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Pur%C3%ADsima_Concepci%C3%B3n_%28Barcelona%29",
+        "https://en.wikipedia.org/wiki/Basilica_of_the_Immaculate_Conception_%28Barcelona%29"
+      ],
+      "confidence": "high (ca/es/en on basilica date and move)"
+    },
+    "Q44690328": {
+      "title": {
+        "en": "Port Works Board building",
+        "pt": "Edifício da Junta d'Obres del Port",
+        "es": "Edificio de la Junta de Obras del Puerto"
+      },
+      "en": {
+        "hook": "Julio Valdés built this eclectic pavilion on the Moll de la Fusta between 1903 and 1907 as a passenger terminal. When did the port board move in?",
+        "more": "In 1918, staying until 2010. Civil War bombs hit the upper Mundial restaurant; Joan Serra Pau's 1907 group shows Barcelona shielding shipping and trade."
+      },
+      "pt": {
+        "hook": "Julio Valdés ergueu este pavilhão eclético no Moll de la Fusta entre 1903 e 1907 como terminal de passageiros. Quando a junta do porto se instalou?",
+        "more": "Em 1918, até 2010. Bombas da Guerra Civil atingiram o restaurante Mundial do piso alto; o grupo de 1907 de Joan Serra Pau mostra Barcelona protegendo marinha e comércio."
+      },
+      "es": {
+        "hook": "Julio Valdés alzó este pabellón ecléctico en el Moll de la Fusta entre 1903 y 1907 como terminal de pasajeros. ¿Cuándo se instaló la junta del puerto?",
+        "more": "En 1918, hasta 2010. Bombas de la Guerra Civil golpearon el restaurante Mundial del piso alto; el grupo de 1907 de Joan Serra Pau muestra a Barcelona protegiendo marina y comercio."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Junta_d%27Obres_del_Port",
+        "https://es.wikipedia.org/wiki/Edificio_de_la_Junta_de_Obras_del_Puerto_%28Barcelona%29"
+      ],
+      "confidence": "high (ca/es)"
+    },
+    "Q11994773": {
+      "title": {
+        "en": "Parc de l'Estació del Nord",
+        "pt": "Parque de l'Estació del Nord",
+        "es": "Parque de la Estación del Norte"
+      },
+      "en": {
+        "hook": "This Fort Pienc park opened in 1988 on land once tied to the North railway station. Which artist shaped the blue trencadís wave?",
+        "more": "Beverly Pepper, with Cel caigut and Espiral arbrada, plus iron light monoliths and chess-like stone benches. Arriola, Fiol and Pericas designed the park; Falcone enlarged it in 1999."
+      },
+      "pt": {
+        "hook": "Este parque do Fort Pienc abriu em 1988 em terreno ligado à antiga estação do Norte. Que artista fez a onda azul de trencadís?",
+        "more": "Beverly Pepper, com Cel caigut e Espiral arbrada, além de monolitos de luz e bancos como peças de xadrez. Arriola, Fiol e Pericas projetaram o parque; Falcone o ampliou em 1999."
+      },
+      "es": {
+        "hook": "Este parque del Fort Pienc abrió en 1988 en terrenos ligados a la antigua estación del Norte. ¿Qué artista hizo la ola azul de trencadís?",
+        "more": "Beverly Pepper, con Cel caigut y Espiral arbrada, más monolitos de luz y bancos como piezas de ajedrez. Arriola, Fiol y Pericas diseñaron el parque; Falcone lo amplió en 1999."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Parc_de_l%27Estaci%C3%B3_del_Nord",
+        "https://es.wikipedia.org/wiki/Parque_de_la_Estaci%C3%B3n_del_Norte"
+      ],
+      "confidence": "high (ca/es)"
+    },
+    "Q112724392": {
+      "title": {
+        "en": "Casa-fàbrica Padrós-Romeu",
+        "pt": "Casa-fábrica Padrós-Romeu",
+        "es": "Casa-fábrica Padrós-Romeu"
+      },
+      "en": {
+        "hook": "In 1864 Felip Padrós built an Eixample house-factory with an 8 CV steam boiler on Floridablanca and Villarroel. Who bought it in 1874?",
+        "more": "Francesc Romeu i Tort, when the print works still paid tax on one cylinder and two shearing machines. The buildings later disappeared."
+      },
+      "pt": {
+        "hook": "Em 1864 Felip Padrós ergueu uma casa-fábrica do Eixample com caldeira de 8 CV em Floridablanca e Villarroel. Quem a comprou em 1874?",
+        "more": "Francesc Romeu i Tort, quando a estamparia ainda tributava um cilindro e duas tondoseiras. Os edifícios desapareceram depois."
+      },
+      "es": {
+        "hook": "En 1864 Felip Padrós alzó una casa-fábrica del Eixample con caldera de 8 CV en Floridablanca y Villarroel. ¿Quién la compró en 1874?",
+        "more": "Francesc Romeu i Tort, cuando la estampación aún tributaba un cilindro y dos tondosas. Los edificios desaparecieron después."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Padr%C3%B3s-Romeu"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q1295951": {
+      "title": {
+        "en": "Ictíneo I",
+        "pt": "Ictíneo I",
+        "es": "Ictíneo I"
+      },
+      "en": {
+        "hook": "Narcís Monturiol launched this double-hull submarine in Barcelona on 28 June 1859 to aid coral divers. How big was it?",
+        "more": "About 7 metres long, 2.5 wide and 3.5 deep, with a 7 m³ spherical inner hull, ballast tanks and a four-man fin propeller. It made many dives before accidental destruction in harbour in January 1862."
+      },
+      "pt": {
+        "hook": "Narcís Monturiol lançou este submarino de casco duplo em Barcelona em 28 de junho de 1859 para ajudar mergulhadores de coral. Qual o tamanho?",
+        "more": "Cerca de 7 m de comprimento, 2,5 de largura e 3,5 de profundidade, com casco interno esférico de 7 m³, tanques de lastro e hélice de aleta para quatro homens. Muitos mergulhos até destruir-se no porto em janeiro de 1862."
+      },
+      "es": {
+        "hook": "Narcís Monturiol botó este submarino de doble casco en Barcelona el 28 de junio de 1859 para ayudar a buzos de coral. ¿Qué tamaño tenía?",
+        "more": "Unos 7 m de largo, 2,5 de ancho y 3,5 de profundidad, con casco interior esférico de 7 m³, tanques de lastre y hélice de aleta para cuatro hombres. Muchas inmersiones hasta destruirse en el puerto en enero de 1862."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Ict%C3%ADneo_I",
+        "https://en.wikipedia.org/wiki/Ict%C3%ADneo_I"
+      ],
+      "confidence": "high (ca/en; vessel itself destroyed—site is commemorative context)"
+    },
+    "Q118976714": {
+      "title": {
+        "en": "Casa Pere Prats",
+        "pt": "Casa Pere Prats",
+        "es": "Casa Pere Prats"
+      },
+      "en": {
+        "hook": "Merchant Pere Prats rebuilt Sant Pau 85 in 1851 around a yard: street flats and an inner factory wing. What collection did his heir keep here?",
+        "more": "Joan Prats i Rodés's ceramics and glass—Mudéjar tiles, Italian, French, German and Alcora pieces—called one of Spain's notable private holdings in 1895. The house later vanished."
+      },
+      "pt": {
+        "hook": "O comerciante Pere Prats reconstruiu o Sant Pau 85 em 1851 em torno de um pátio: moradias na rua e fábrica no interior. Que coleção o herdeiro guardava aqui?",
+        "more": "A de cerâmica e vidro de Joan Prats i Rodés—azulejos mudéjares, peças italianas, francesas, alemãs e de Alcora—citada em 1895 como das notáveis da Espanha. A casa depois sumiu."
+      },
+      "es": {
+        "hook": "El comerciante Pere Prats reconstruyó Sant Pau 85 en 1851 en torno a un patio: viviendas a la calle y fábrica al fondo. ¿Qué colección guardaba aquí su heredero?",
+        "more": "La de cerámica y vidrio de Joan Prats i Rodés—azulejos mudéjares, piezas italianas, francesas, alemanas y de Alcora—citada en 1895 como de las notables de España. La casa luego desapareció."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Pere_Prats"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q11920577": {
+      "title": {
+        "en": "Església del Carme",
+        "pt": "Igreja do Carme",
+        "es": "Iglesia del Carmen"
+      },
+      "en": {
+        "hook": "After the Tragic Week fire destroyed the Jerònimes monastery-parish, Josep Maria Pericas designed a new Carme church. When did the main build run?",
+        "more": "Naves rose 1911–13, the bell tower 1923–24, with further nave and parish-centre work in 1935—including today's Teatre del Raval. The style leans on Central European Gothic Modernisme."
+      },
+      "pt": {
+        "hook": "Após o incêndio da Setmana Tràgica destruir o mosteiro-paróquia das Jerònimes, Josep Maria Pericas projetou a nova igreja do Carme. Quando foi a obra principal?",
+        "more": "Naves em 1911–13, campanário em 1923–24, e ampliação com centro paroquial em 1935—incluindo o atual Teatre del Raval. O estilo pende ao gótico modernista centroeuropeu."
+      },
+      "es": {
+        "hook": "Tras el incendio de la Semana Trágica que destruyó el monasterio-parroquia de las Jerònimes, Josep Maria Pericas proyectó la nueva iglesia del Carme. ¿Cuándo fue la obra principal?",
+        "more": "Naves en 1911–13, campanario en 1923–24, y ampliación con centro parroquial en 1935—incluido el actual Teatre del Raval. El estilo se inclina al gótico modernista centroeuropeo."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_del_Carme_de_Barcelona",
+        "https://es.wikipedia.org/wiki/Iglesia_de_la_Virgen_del_Carmen_%28El_Raval%29"
+      ],
+      "confidence": "high (ca/es; Tragic Week as building cause, not debate)"
+    },
+    "Q47171094": {
+      "title": {
+        "en": "Adoratrius church and convent",
+        "pt": "Igreja e convento das Adoratrius",
+        "es": "Iglesia y convento de las Adoratrices"
+      },
+      "en": {
+        "hook": "Joan Martorell's Adoratrius convent on Consell de Cent and Casanova opened in 1875. What survived the 1936 assault and fire?",
+        "more": "The main church façade and the spire. Manuel Casas rebuilt faithfully from 1942 to 1945 after an earlier Tragic Week burning in 1909 had already been repaired."
+      },
+      "pt": {
+        "hook": "O convento das Adoratrius de Joan Martorell em Consell de Cent e Casanova abriu em 1875. O que restou do assalto e incêndio de 1936?",
+        "more": "A fachada principal da igreja e a agulha do campanário. Manuel Casas reconstruiu fielmente de 1942 a 1945 após outro incêndio da Setmana Tràgica em 1909 já ter sido reparado."
+      },
+      "es": {
+        "hook": "El convento de las Adoratrices de Joan Martorell en Consell de Cent y Casanova abrió en 1875. ¿Qué sobrevivió al asalto e incendio de 1936?",
+        "more": "La fachada principal de la iglesia y la aguja. Manuel Casas reconstruyó con fidelidad de 1942 a 1945 tras otro incendio de la Semana Trágica en 1909 ya reparado."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_i_Convent_de_les_Adoratrius"
+      ],
+      "confidence": "medium (single Catalan source; war damage stated factually)"
+    },
+    "Q11913811": {
+      "title": {
+        "en": "Cine Alexandra",
+        "pt": "Cine Alexandra",
+        "es": "Cine Alexandra"
+      },
+      "en": {
+        "hook": "Modest Castañé opened the Alexandra on Rambla Catalunya on 26 March 1949 with 1,051 seats. Why start the name with A?",
+        "more": "So it headed entertainment listings, a Castañé family trick. The first film was Fox's Sitting Pretty; the house stayed among the city's most distinguished first-run cinemas."
+      },
+      "pt": {
+        "hook": "Modest Castañé abriu o Alexandra na Rambla Catalunya em 26 de março de 1949 com 1.051 lugares. Por que começar o nome com A?",
+        "more": "Para encabeçar as listas de espetáculos, truque da família Castañé. O primeiro filme foi Sitting Pretty da Fox; a sala ficou entre as mais distintas de estreia da cidade."
+      },
+      "es": {
+        "hook": "Modest Castañé abrió el Alexandra en la Rambla Catalunya el 26 de marzo de 1949 con 1.051 localidades. ¿Por qué empezar el nombre con A?",
+        "more": "Para encabezar las listas de espectáculos, truco de la familia Castañé. La primera película fue Sitting Pretty de Fox; la sala quedó entre las más distinguidas de estreno de la ciudad."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Cine_Alexandra"
+      ],
+      "confidence": "medium (single Catalan source; cinema closed—confirm before saying open)"
+    },
+    "Q3449012": {
+      "title": {
+        "en": "Carrer de Mallorca",
+        "pt": "Carrer de Mallorca",
+        "es": "Calle de Mallorca"
+      },
+      "en": {
+        "hook": "Cerdà's letter-J street took the name Mallorca on 19 December 1863 after Víctor Balaguer's list. What conquest does it recall?",
+        "more": "Jaume I's taking of the island of Mallorca in 1229. Under the street from Passeig de Sant Joan toward El Clot runs the Madrid–French border high-speed tunnel."
+      },
+      "pt": {
+        "hook": "A rua letra J de Cerdà passou a chamar-se Mallorca em 19 de dezembro de 1863 na lista de Víctor Balaguer. Que conquista recorda?",
+        "more": "A de Jaume I à ilha de Mallorca em 1229. Sob a rua, do Passeig de Sant Joan ao Clot, corre o túnel da LAV Madrid–fronteira francesa."
+      },
+      "es": {
+        "hook": "La calle letra J de Cerdà pasó a llamarse Mallorca el 19 de diciembre de 1863 en la lista de Víctor Balaguer. ¿Qué conquista recuerda?",
+        "more": "La de Jaume I a la isla de Mallorca en 1229. Bajo la calle, del Passeig de Sant Joan al Clot, corre el túnel de la LAV Madrid–frontera francesa."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Carrer_de_Mallorca"
+      ],
+      "confidence": "medium (single Catalan source; street-scale)"
+    },
+    "Q19367604": {
+      "title": {
+        "en": "Alexandra Teatre",
+        "pt": "Alexandra Teatre",
+        "es": "Alexandra Teatro"
+      },
+      "en": {
+        "hook": "In 2010 Ramon Colom and Josep Salvatella turned two Alexandra cinema rooms into a live stage. What opened the house on 8 July?",
+        "more": "Hermanos de baile, a tap–flamenco–hip-hop fusion by Raúl Ortega. Sala 1 held 360 seats after losing its first row for a 5.5 by 13 metre stage; the cinema–theatre mix was the point."
+      },
+      "pt": {
+        "hook": "Em 2010 Ramon Colom e Josep Salvatella viraram duas salas do cinema Alexandra em palco ao vivo. O que abriu a casa em 8 de julho?",
+        "more": "Hermanos de baile, fusão de claquê, flamenco e hip hop de Raúl Ortega. A Sala 1 tinha 360 lugares após perder a primeira fila para um palco de 5,5 por 13 m."
+      },
+      "es": {
+        "hook": "En 2010 Ramon Colom y Josep Salvatella convirtieron dos salas del cine Alexandra en escenario en vivo. ¿Qué abrió la casa el 8 de julio?",
+        "more": "Hermanos de baile, fusión de claqué, flamenco y hip hop de Raúl Ortega. La Sala 1 tenía 360 localidades tras perder la primera fila por un escenario de 5,5 por 13 m."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Alexandra_Teatre",
+        "https://es.wikipedia.org/wiki/Alexandra_Teatro"
+      ],
+      "confidence": "medium (ca richer than es)",
+      "validity": "venue may be closed: verify before recommending shows"
+    },
+    "Q20104335": {
+      "skip": "event: 1957 Paranimf student protests at UB, not a street place"
+    },
+    "Q19256048": {
+      "title": {
+        "en": "Casa Domènech i Estapà",
+        "pt": "Casa Domènech i Estapà",
+        "es": "Casa Domènech i Estapà"
+      },
+      "en": {
+        "hook": "This mid-block house on Carrer de València stacks seven floors with an asymmetrical four-axis façade. What light volume climbs the left side?",
+        "more": "Timber galleries resting one on another from the first to the fifth floor. Central axes share a continuous balcony; the first and fifth break into single openings under ornamented round arches."
+      },
+      "pt": {
+        "hook": "Esta casa entre medianeras no Carrer de València sobe sete pisos com fachada assimétrica de quatro eixos. Que volume leve sobe à esquerda?",
+        "more": "Galerias de madeira empilhadas do primeiro ao quinto piso. Os eixos centrais compartilham um balcão corrido; o primeiro e o quinto abrem-se sob arcos de meio ponto ornamentados."
+      },
+      "es": {
+        "hook": "Esta casa entre medianeras en Carrer de València sube siete pisos con fachada asimétrica de cuatro ejes. ¿Qué volumen ligero sube a la izquierda?",
+        "more": "Galerías de madera apiladas del primero al quinto piso. Los ejes centrales comparten un balcón corrido; el primero y el quinto se abren bajo arcos de medio punto ornamentados."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Dom%C3%A8nech_i_Estap%C3%A0"
+      ],
+      "confidence": "medium (single Catalan source; description-led)"
+    }
+  }
+}
