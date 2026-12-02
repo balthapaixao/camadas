@@ -1,0 +1,335 @@
+{
+ "batch": "bcn-012",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q81100822": {
+   "title": {
+    "en": "Casa Morell",
+    "pt": "Casa Morell",
+    "es": "Casa Morell"
+   },
+   "en": {
+    "hook": "Today this Sant Honorat house serves the Generalitat Presidency with Casa Moxó next door. After 1391, jurist Pere de Rajadell united former Call alfòndec plots here.",
+    "more": "He found many Jewish bodies buried in the well and asked the king for leave to move them. In 1772 the Rocafort de Queralt line leased the property to Josep Antoni Febrés, who opened new openings the next year."
+   },
+   "pt": {
+    "hook": "Hoje esta casa de Sant Honorat serve à Presidência da Generalitat com a Casa Moxó ao lado. Após 1391, o jurista Pere de Rajadell reuniu aqui parcelas de um alfòndec do Call.",
+    "more": "Achou muitos corpos judeus enterrados no poço e pediu ao rei licença para transladá-los. Em 1772 a linha de Rocafort de Queralt deu a propriedade em enfiteuse a Josep Antoni Febrés, que abriu novos vãos no ano seguinte."
+   },
+   "es": {
+    "hook": "Hoy esta casa de Sant Honorat sirve a la Presidencia de la Generalitat con Casa Moxó al lado. Tras 1391, el jurista Pere de Rajadell reunió aquí parcelas de un alfòndec del Call.",
+    "more": "Halló muchos cuerpos judíos enterrados en el pozo y pidió al rey permiso para trasladarlos. En 1772 la línea de Rocafort de Queralt dio la propiedad en enfiteusis a Josep Antoni Febrés, que abrió nuevos huecos al año siguiente."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Morell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "pogrom aftermath and mass burial in the well: serious tone, no guessing question, no political framing"
+  },
+  "Q133285328": {
+   "title": {
+    "en": "Cases Antoni Salvadó i Prim",
+    "pt": "Cases Antoni Salvadó i Prim",
+    "es": "Cases Antoni Salvadó i Prim"
+   },
+   "en": {
+    "hook": "On Comerç facing the Born, stockbroker Antoni Salvadó i Prim bought plot K in late 1874. How was he related to General Prim?",
+    "more": "They were cousins: his mother and the general's father were siblings. Master builder Josep Domínguez i Valls designed the pair of corner blocks with lyre balcony rails like the Porxos d'en Xifré."
+   },
+   "pt": {
+    "hook": "No Comerç de frente ao Born, o corretor Antoni Salvadó i Prim comprou o solar K no fim de 1874. Qual era o parentesco com o general Prim?",
+    "more": "Eram primos: a mãe dele e o pai do general eram irmãos. O mestre de obras Josep Domínguez i Valls projetou o par de cantos com balaustradas de lira como nos Porxos d'en Xifré."
+   },
+   "es": {
+    "hook": "En Comerç frente al Born, el corredor Antoni Salvadó i Prim compró el solar K a finales de 1874. ¿Cómo estaba emparentado con el general Prim?",
+    "more": "Eran primos: su madre y el padre del general eran hermanos. El maestro de obras Josep Domínguez i Valls diseñó el par de esquinas con barandas de lira como en los Porxos d'en Xifré."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Antoni_Salvad%C3%B3_i_Prim"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3661140": {
+   "title": {
+    "en": "Casa Pich i Pon",
+    "pt": "Casa Pich i Pon",
+    "es": "Casa Pich i Pon"
+   },
+   "en": {
+    "hook": "Joan Pich i Pon asked Puig i Cadafalch for this Plaça de Catalunya corner in 1918. What did the free floor plates let tenants do?",
+    "more": "Arrange each rented intermediate floor as they wished, while the owner kept the top as his home. Portal decoration nods to Catalan Baroque; square openings already hint at rationalism."
+   },
+   "pt": {
+    "hook": "Joan Pich i Pon pediu a Puig i Cadafalch este canto da Plaça de Catalunya em 1918. O que as lajes livres permitiam aos inquilinos?",
+    "more": "Dispor cada andar intermediário alugado como quisessem, enquanto o dono ficava com o topo como residência. O portal lembra o barroco catalão; os vãos quadrados já apontam ao racionalismo."
+   },
+   "es": {
+    "hook": "Joan Pich i Pon encargó a Puig i Cadafalch esta esquina de Plaça de Catalunya en 1918. ¿Qué permitían las losas libres a los inquilinos?",
+    "more": "Distribuir cada piso intermedio alquilado a su gusto, mientras el dueño se quedaba el ático como vivienda. El portal recuerda el barroco catalán; los huecos cuadrados ya apuntan al racionalismo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pich_i_Pon",
+    "https://es.wikipedia.org/wiki/Casa_Pich_i_Pon"
+   ],
+   "confidence": "high (Catalan + Spanish)"
+  },
+  "Q21903371": {
+   "title": {
+    "en": "Església de l'Esperança",
+    "pt": "Igreja de l'Esperança",
+    "es": "Iglesia de l'Esperança"
+   },
+   "en": {
+    "hook": "Beside Plaça de Sant Just, this congregation founded a Mont de Pietat after Madrid's model. When did Ferdinand VI approve it?",
+    "more": "28 January 1751, after the Congregation of Our Lady of Hope—founded in 1740 by military governor Gaspar Sanz de Antona—voted for the pawn bank on 25 March 1749."
+   },
+   "pt": {
+    "hook": "Ao lado da Plaça de Sant Just, esta congregação fundou um Mont de Pietat no modelo de Madrid. Quando Fernando VI o aprovou?",
+    "more": "Em 28 de janeiro de 1751, depois que a Congregação de Nossa Senhora da Esperança—fundada em 1740 pelo governador militar Gaspar Sanz de Antona—votou o banco de penhores em 25 de março de 1749."
+   },
+   "es": {
+    "hook": "Junto a Plaça de Sant Just, esta congregación fundó un Monte de Piedad al modelo de Madrid. ¿Cuándo lo aprobó Fernando VI?",
+    "more": "El 28 de enero de 1751, tras votar la Congregación de Nuestra Señora de la Esperanza—fundada en 1740 por el gobernador militar Gaspar Sanz de Antona—el banco de empeños el 25 de marzo de 1749."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_l%27Esperan%C3%A7a_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8347023": {
+   "skip": "closed theatre/cinema: shut 30 January 2020; no longer a living venue"
+  },
+  "Q47166667": {
+   "title": {
+    "en": "Casa del Col·legi d'Adroguers i Confiters",
+    "pt": "Casa do Col·legi d'Adroguers i Confiters",
+    "es": "Casa del Col·legi d'Adroguers i Confiters"
+   },
+   "en": {
+    "hook": "The grocers' and confectioners' college ran a chocolate works here from 1656. Who came in 1664 to study the machinery?",
+    "more": "A commission of French chocolate makers; a copy of the model they took still sits in Paris. Cadastre dates the house to 1767; in 1846 a 3 CV steam engine replaced four horses."
+   },
+   "pt": {
+    "hook": "O colégio de merceeiros e confeiteiros teve uma fábrica de chocolate aqui desde 1656. Quem veio em 1664 estudar as máquinas?",
+    "more": "Uma comissão de chocolateiros franceses; uma cópia do modelo que levaram ainda está em Paris. O cadastro data a casa de 1767; em 1846 uma máquina a vapor de 3 CV substituiu quatro cavalos."
+   },
+   "es": {
+    "hook": "El colegio de drogueros y confiteros tuvo una fábrica de chocolate aquí desde 1656. ¿Quién vino en 1664 a estudiar la maquinaria?",
+    "more": "Una comisión de chocolateros franceses; una copia del modelo que se llevaron aún está en París. El catastro data la casa en 1767; en 1846 una máquina de vapor de 3 CV sustituyó a cuatro caballos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Col%C2%B7legi_d%27Adroguers_i_Confiters"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170787": {
+   "title": {
+    "en": "Palau Meca",
+    "pt": "Palau Meca",
+    "es": "Palacio Meca"
+   },
+   "en": {
+    "hook": "Montcada 19 is now part of the Picasso Museum. Which money-changer bought the plot from Pere Desvilar's hospital in 1349?",
+    "more": "Jaume Cavaller, who also added a garden cut from Flassaders houses. Later owners included the Desplà, Cervelló and Santjust lines before Gabriel de Caçador bought it in 1561."
+   },
+   "pt": {
+    "hook": "Montcada 19 hoje faz parte do Museu Picasso. Que cambista comprou o lote ao hospital de Pere Desvilar em 1349?",
+    "more": "Jaume Cavaller, que também acrescentou um horto cortado de casas da Flassaders. Depois vieram as linhas Desplà, Cervelló e Santjust, até Gabriel de Caçador comprar em 1561."
+   },
+   "es": {
+    "hook": "Montcada 19 forma hoy parte del Museo Picasso. ¿Qué cambista compró la finca al hospital de Pere Desvilar en 1349?",
+    "more": "Jaume Cavaller, que también añadió un huerto segregado de casas de Flassaders. Luego vinieron las líneas Desplà, Cervelló y Santjust, hasta que Gabriel de Caçador la compró en 1561."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Meca"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170749": {
+   "title": {
+    "en": "Palau del Baró de Vilagaià",
+    "pt": "Palácio do Barão de Vilagaià",
+    "es": "Palacio del Barón de Vilagaià"
+   },
+   "en": {
+    "hook": "On Comtal and Espolsa-sacs two eras meet in this baron's palace. Who rebuilt here after buying in 1776–1777?",
+    "more": "Ennobled merchant Francesc de Clota i de Teixidor, after cloth dealer Bartomeu Amat made him a good-faith transfer. In 1778 he sought leave for balconies, wheel guards and drains."
+   },
+   "pt": {
+    "hook": "No Comtal e Espolsa-sacs duas épocas se encontram neste palácio do barão. Quem reconstruiu aqui após comprar em 1776–1777?",
+    "more": "O mercador enobrecido Francesc de Clota i de Teixidor, depois que o tecelão Bartomeu Amat lhe fez agnição de boa-fé. Em 1778 pediu licença para varandas, guarda-rodas e esgotos."
+   },
+   "es": {
+    "hook": "En Comtal y Espolsa-sacs dos épocas se encuentran en este palacio del barón. ¿Quién reconstruyó aquí tras comprar en 1776–1777?",
+    "more": "El mercader ennoblecido Francesc de Clota i de Teixidor, tras la agnición de buena fe del tendero Bartomeu Amat. En 1778 pidió permiso para balcones, guardarruedas y desagües."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Bar%C3%B3_de_Vilagai%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903391": {
+   "title": {
+    "en": "Caixa d'Estalvis i Mont de Pietat seat",
+    "pt": "Sede da Caixa d'Estalvis i Mont de Pietat",
+    "es": "Sede de la Caixa d'Estalvis i Mont de Pietat"
+   },
+   "en": {
+    "hook": "Facing Plaça de Sant Jaume, this savings-bank seat won the artistic buildings prize soon after opening. Who designed it, and when was it finished?",
+    "more": "August Font i Carreras projected it in 1899 on the old Taula de Comuns Dipòsits site; finished 1902, it won the following year's contest. The Generalitat bought it in 1998."
+   },
+   "pt": {
+    "hook": "De frente à Plaça de Sant Jaume, esta sede de caixa de poupança ganhou o prêmio de edifícios artísticos logo após abrir. Quem a projetou, e quando ficou pronta?",
+    "more": "August Font i Carreras a projetou em 1899 no lugar da antiga Taula de Comuns Dipòsits; concluída em 1902, ganhou o concurso do ano seguinte. A Generalitat a comprou em 1998."
+   },
+   "es": {
+    "hook": "Frente a Plaça de Sant Jaume, esta sede de caja de ahorros ganó el premio de edificios artísticos poco después de abrir. ¿Quién la diseñó, y cuándo se terminó?",
+    "more": "August Font i Carreras la proyectó en 1899 sobre la antigua Taula de Comuns Dipòsits; acabada en 1902, ganó el concurso del año siguiente. La Generalitat la compró en 1998."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_de_la_Caixa_d%27Estalvis_i_Mont_de_Pietat_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15581": {
+   "skip": "historical polity (Principality of Catalonia), not a walkable place"
+  },
+  "Q599118": {
+   "title": {
+    "en": "Palace of the Generalitat of Catalonia",
+    "pt": "Palácio da Generalitat de Catalunya",
+    "es": "Palacio de la Generalitat de Catalunya"
+   },
+   "en": {
+    "hook": "One of Europe's few medieval government seats still used by the institution that built it. Who bought the first house on Sant Honorat in 1400?",
+    "more": "Ecclesiastical deputy Alfons de Tous, in the former Call. Marc Safont enlarged it toward Carrer del Bisbe from 1416; Pere Blai raised the Renaissance main façade on Plaça de Sant Jaume in 1596."
+   },
+   "pt": {
+    "hook": "Uma das poucas sedes medievais da Europa ainda usada pela instituição que a construiu. Quem comprou a primeira casa em Sant Honorat em 1400?",
+    "more": "O deputado eclesiástico Alfons de Tous, no antigo Call. Marc Safont a ampliou para o Carrer del Bisbe a partir de 1416; Pere Blai ergueu a fachada renascentista na Plaça de Sant Jaume em 1596."
+   },
+   "es": {
+    "hook": "Una de las pocas sedes medievales de Europa aún usada por la institución que la construyó. ¿Quién compró la primera casa en Sant Honorat en 1400?",
+    "more": "El diputado eclesiástico Alfons de Tous, en el antiguo Call. Marc Safont la amplió hacia el Carrer del Bisbe desde 1416; Pere Blai alzó la fachada renacentista en Plaça de Sant Jaume en 1596."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_de_la_Generalitat_de_Catalunya",
+    "https://es.wikipedia.org/wiki/Palacio_de_la_Generalidad_de_Catalu%C3%B1a",
+    "https://en.wikipedia.org/wiki/Palace_of_the_Generalitat_of_Catalonia"
+   ],
+   "confidence": "high (ca/es/en agree on 1400 purchase and Blai façade)"
+  },
+  "Q3118391": {
+   "skip": "event: 1855 general strike, not a walkable place"
+  },
+  "Q4890779": {
+   "skip": "closed museum (2012); collections moved to Museu del Disseny"
+  },
+  "Q2562014": {
+   "title": {
+    "en": "Via Laietana",
+    "pt": "Via Laietana",
+    "es": "Vía Layetana"
+   },
+   "en": {
+    "hook": "This cut from Eixample to the port separates Gòtic from Born and Sant Pere. When did demolition for the avenue actually start?",
+    "more": "1907, after Cerdà sketched a link in 1859 and Baixeras revived the inner reform in 1899. It is named for the Laietani, the Iberian people of this coast."
+   },
+   "pt": {
+    "hook": "Este corte do Eixample ao porto separa o Gòtic do Born e Sant Pere. Quando a demolição para a avenida de fato começou?",
+    "more": "Em 1907, depois que Cerdà esboçou a ligação em 1859 e Baixeras retomou a reforma interior em 1899. O nome homenageia os laietanos, o povo ibero desta costa."
+   },
+   "es": {
+    "hook": "Este corte del Eixample al puerto separa el Gòtic del Born y Sant Pere. ¿Cuándo empezó de verdad la demolición para la avenida?",
+    "more": "En 1907, tras el enlace esbozado por Cerdà en 1859 y la reforma interior retomada por Baixeras en 1899. El nombre recuerda a los layetanos, el pueblo ibero de esta costa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/V%C3%ADa_Layetana",
+    "https://en.wikipedia.org/wiki/Via_Laietana"
+   ],
+   "confidence": "high (Spanish + English)"
+  },
+  "Q6430822": {
+   "title": {
+    "en": "Basilica of Saints Justus and Pastor",
+    "pt": "Basílica dos Santos Justo e Pastor",
+    "es": "Basílica de los Santos Justo y Pastor"
+   },
+   "en": {
+    "hook": "Gothic Sant Just rose on a much older cult site facing the square. When did the present church's construction begin?",
+    "more": "1 February 1342, lasting until 1574 as Barcelona's last great Gothic temple. Tradition places Bishop Pacian's burial here; digs in 2012–2013 found sixth-century apse remains and a baptismal pool."
+   },
+   "pt": {
+    "hook": "O Sant Just gótico ergueu-se sobre um culto bem mais antigo na praça. Quando começou a construção da igreja atual?",
+    "more": "Em 1º de fevereiro de 1342, até 1574, último grande templo gótico de Barcelona. A tradição situa aqui o enterro do bispo Pacià; escavações de 2012–2013 acharam restos de ábside do século VI e uma piscina batismal."
+   },
+   "es": {
+    "hook": "El Sant Just gótico se alzó sobre un culto mucho más antiguo en la plaza. ¿Cuándo empezó la construcción de la iglesia actual?",
+    "more": "El 1 de febrero de 1342, hasta 1574, último gran templo gótico de Barcelona. La tradición sitúa aquí el enterramiento del obispo Paciano; excavaciones de 2012–2013 hallaron restos de ábside del siglo VI y una piscina bautismal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_dels_Sants_Just_i_Pastor",
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_los_Santos_Justo_y_Pastor",
+    "https://en.wikipedia.org/wiki/Basilica_of_Saints_Justus_and_Pastor"
+   ],
+   "confidence": "high (ca/es/en; tradition flagged as tradition)"
+  },
+  "Q124293721": {
+   "title": {
+    "en": "Casa-fàbrica Costa",
+    "pt": "Casa-fábrica Costa",
+    "es": "Casa-fábrica Costa"
+   },
+   "en": {
+    "hook": "Joan Costa i Merla printed indianes with documented activity from 1778. Who rebuilt his Estruc and Moles houses in 1782?",
+    "more": "Master builder Joan Oliver. Neighbours soon demanded the façade line be set back so carts could turn; by 1783 the factory ran 12 looms and held shares in the Reial Companyia de Filats de Cotó."
+   },
+   "pt": {
+    "hook": "Joan Costa i Merla estampava indianas com atividade documentada desde 1778. Quem reconstruiu suas casas em Estruc e Moles em 1782?",
+    "more": "O mestre de obras Joan Oliver. Vizinhos logo pediram o recuo da fachada para os carros virarem; em 1783 a fábrica tinha 12 teares e ações na Reial Companyia de Filats de Cotó."
+   },
+   "es": {
+    "hook": "Joan Costa i Merla estampaba indianas con actividad documentada desde 1778. ¿Quién reconstruyó sus casas en Estruc y Moles en 1782?",
+    "more": "El maestro de obras Joan Oliver. Los vecinos pronto pidieron recular la línea de fachada para que giraran los carros; en 1783 la fábrica tenía 12 telares y acciones en la Reial Companyia de Filats de Cotó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Costa"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q17154": {
+   "skip": "whole neighbourhood (Barri Gòtic), not a single walkable place"
+  },
+  "Q124307481": {
+   "title": {
+    "en": "Casa Pau Llord",
+    "pt": "Casa Pau Llord",
+    "es": "Casa Pau Llord"
+   },
+   "en": {
+    "hook": "On Mercaders a German sculptor once lived and worked on this corner. Who received the emphyteusis from Santa Caterina's monks in 1484?",
+    "more": "Michael Lochner, until his death in 1490. The present block has ground floor plus four storeys around a light well, with sgraffito that imitates ashlar on the Mercaders front."
+   },
+   "pt": {
+    "hook": "Na Mercaders um escultor alemão viveu e trabalhou neste canto. Quem recebeu o enfiteuse dos monges de Santa Caterina em 1484?",
+    "more": "Michael Lochner, até morrer em 1490. O bloco atual tem rés do chão e quatro andares em torno de um poço de luz, com esgrafito que imita silharia na fachada da Mercaders."
+   },
+   "es": {
+    "hook": "En Mercaders un escultor alemán vivió y trabajó en esta esquina. ¿Quién recibió el enfiteusis de los monjes de Santa Caterina en 1484?",
+    "more": "Michael Lochner, hasta su muerte en 1490. El bloque actual tiene planta baja y cuatro pisos en torno a un patio de luces, con esgrafiado que imita sillería en la fachada de Mercaders."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_Llord"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q117274834": {
+   "skip": "disappeared building: printing house on Carrer de la Palla, no longer standing"
+  },
+  "Q108093861": {
+   "skip": "event: adapted children's race, not a walkable place"
+  }
+ }
+}

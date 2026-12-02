@@ -1,0 +1,413 @@
+{
+ "batch": "bcn-011",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q46125649": {
+   "title": {
+    "en": "Casa Mauri",
+    "pt": "Casa Mauri",
+    "es": "Casa Mauri"
+   },
+   "en": {
+    "hook": "This Montcada house entered the Picasso Museum in 1999. When does the first document name it?",
+    "more": "In 1323 Guillem d'Oliveres sold it to money-changer Bernat Cavaller. His son Jaume later bought the neighbour at no. 19, now also part of the museum complex."
+   },
+   "pt": {
+    "hook": "Esta casa da Montcada entrou no Museu Picasso em 1999. Em que ano o primeiro documento a nomeia?",
+    "more": "Em 1323 Guillem d'Oliveres a vendeu ao cambista Bernat Cavaller. O filho Jaume depois comprou a vizinha no nº 19, hoje também no complexo do museu."
+   },
+   "es": {
+    "hook": "Esta casa de Montcada entró en el Museo Picasso en 1999. ¿En qué año la nombra el primer documento?",
+    "more": "En 1323 Guillem d'Oliveres la vendió al cambista Bernat Cavaller. Su hijo Jaume compró después la vecina del nº 19, hoy también en el complejo del museo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Mauri_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81330172": {
+   "title": {
+    "en": "Casa Joan Roig i Vidal",
+    "pt": "Casa Joan Roig i Vidal",
+    "es": "Casa Joan Roig i Vidal"
+   },
+   "en": {
+    "hook": "On Barra de Ferro a 1685 emphyteusis put this house in notary hands. Who rebuilt it for merchant Francesc Clota?",
+    "more": "Master builders Anton and Josep Reit, father and son, agreed in 1740 to finish the works in five months for 900 pounds, including a warehouse in the courtyard."
+   },
+   "pt": {
+    "hook": "Na Barra de Ferro um enfiteuse de 1685 pôs esta casa em mãos de notário. Quem a reformou para o mercador Francesc Clota?",
+    "more": "Os mestres de obras Anton e Josep Reit, pai e filho, comprometeram-se em 1740 a terminar em cinco meses por 900 libras, inclusive um armazém no pátio."
+   },
+   "es": {
+    "hook": "En Barra de Ferro un enfiteusis de 1685 puso esta casa en manos de notario. ¿Quién la reformó para el mercader Francesc Clota?",
+    "more": "Los maestros de obras Anton y Josep Reit, padre e hijo, se comprometieron en 1740 a acabar en cinco meses por 900 libras, incluido un almacén en el patio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Roig_i_Vidal"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3819648": {
+   "skip": "closed museum (1997–2012); site now Museu de Cultures del Món, covered separately"
+  },
+  "Q43115346": {
+   "title": {
+    "en": "Palau Savassona",
+    "pt": "Palácio Savassona",
+    "es": "Palacio Savassona"
+   },
+   "en": {
+    "hook": "The Ateneu Barcelonès sits in this Canuda palace begun by the Baron of Savassona. Who painted the noble-floor ceilings?",
+    "more": "Francesc Pla, called El Vigatà, decorated walls and ceilings around the 1796 façade. Works finished near Charles IV's 1802 visit to Barcelona."
+   },
+   "pt": {
+    "hook": "O Ateneu Barcelonès ocupa este palácio da Canuda iniciado pelo barão de Savassona. Quem pintou os tetos do piso nobre?",
+    "more": "Francesc Pla, chamado El Vigatà, decorou paredes e tetos por volta da fachada de 1796. As obras terminaram perto da visita de Carlos IV a Barcelona em 1802."
+   },
+   "es": {
+    "hook": "El Ateneu Barcelonès ocupa este palacio de Canuda iniciado por el barón de Savassona. ¿Quién pintó los techos del piso noble?",
+    "more": "Francesc Pla, llamado El Vigatà, decoró paredes y techos en torno a la fachada de 1796. Las obras acabaron cerca de la visita de Carlos IV a Barcelona en 1802."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Savassona",
+    "https://es.wikipedia.org/wiki/Palacio_Savassona"
+   ],
+   "confidence": "high (Catalan + Spanish intros agree)"
+  },
+  "Q1872977": {
+   "title": {
+    "en": "European Museum of Modern Art",
+    "pt": "Museu Europeu de Arte Moderna",
+    "es": "Museo Europeo de Arte Moderno"
+   },
+   "en": {
+    "hook": "MEAM opened in 2011 in Palau Gomis near Picasso. What kind of contemporary art did it claim as Spain's first museum of?",
+    "more": "Figurative contemporary art, in a private initiative of the Fundación de las Artes y los Artistas. The 18th-century palace keeps a noble courtyard with a stone stair."
+   },
+   "pt": {
+    "hook": "O MEAM abriu em 2011 no Palau Gomis perto do Picasso. De que arte contemporânea se diz o primeiro museu da Espanha?",
+    "more": "Arte figurativa contemporânea, iniciativa privada da Fundación de las Artes y los Artistas. O palácio do século XVIII guarda um pátio nobre com escadaria de pedra."
+   },
+   "es": {
+    "hook": "El MEAM abrió en 2011 en el Palau Gomis cerca del Picasso. ¿De qué arte contemporáneo se dice el primer museo de España?",
+    "more": "Arte figurativo contemporáneo, iniciativa privada de la Fundación de las Artes y los Artistas. El palacio del siglo XVIII guarda un patio noble con escalera de piedra."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Europeo_de_Arte_Moderno",
+    "https://en.wikipedia.org/wiki/European_Museum_of_Modern_Art"
+   ],
+   "confidence": "medium (Spanish + English; opening date only in Spanish)",
+   "validity": "living museum: verify MEAM still opens in Palau Gomis before narrating as open"
+  },
+  "Q63536451": {
+   "title": {
+    "en": "Banco de Bilbao building",
+    "pt": "Edifício do Banco de Bilbao",
+    "es": "Edificio del Banco de Bilbao"
+   },
+   "en": {
+    "hook": "This Plaça de Catalunya corner was built for Banco de Bilbao after the Civil War. Who designed it, and when?",
+    "more": "Eugenio Pedro Cendoya Oscoz, between 1946 and 1952. The main façade rises on the chamfer under a tower; the building was rehabilitated in 2001–2006, and Zara opened here in 2016."
+   },
+   "pt": {
+    "hook": "Este canto da Plaça de Catalunya foi erguido para o Banco de Bilbao após a Guerra Civil. Quem o projetou, e quando?",
+    "more": "Eugenio Pedro Cendoya Oscoz, entre 1946 e 1952. A fachada principal sobe no chafrão sob uma torre; o prédio foi reabilitado em 2001–2006, e a Zara abriu aqui em 2016."
+   },
+   "es": {
+    "hook": "Esta esquina de Plaça de Catalunya se levantó para el Banco de Bilbao tras la Guerra Civil. ¿Quién lo diseñó, y cuándo?",
+    "more": "Eugenio Pedro Cendoya Oscoz, entre 1946 y 1952. La fachada principal sube en el chaflán bajo una torre; el edificio se rehabilitó en 2001–2006, y Zara abrió aquí en 2016."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Edificio_del_Banco_de_Bilbao_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living retail (Zara): verify the shop still occupies the building before narrating as open"
+  },
+  "Q81331567": {
+   "title": {
+    "en": "Hostal d'Olot",
+    "pt": "Hostal d'Olot",
+    "es": "Hostal d'Olot"
+   },
+   "en": {
+    "hook": "Gabriel Colomina opened this Flassaders inn in September 1789 and soon asked for a sign. What dish made it famous?",
+    "more": "Quails with pepper, served only to distinguished guests. The sign he wanted showed a large wing; later owners raised floors and altered openings through the 19th century."
+   },
+   "pt": {
+    "hook": "Gabriel Colomina abriu esta hospedaria na Flassaders em setembro de 1789 e logo pediu um letreiro. Que prato a tornou famosa?",
+    "more": "Codornizes com pimentão, só para clientes distintos. O letreiro que queria mostrava uma grande asa; donos posteriores ergueram andares e abriram vãos no século XIX."
+   },
+   "es": {
+    "hook": "Gabriel Colomina abrió esta posada en Flassaders en septiembre de 1789 y pronto pidió un letrero. ¿Qué plato la hizo famosa?",
+    "more": "Codornices con pimiento, solo para clientes distinguidos. El letrero que quería mostraba un ala grande; dueños posteriores alzaron pisos y abrieron huecos en el siglo XIX."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hostal_d%27Olot"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q122899863": {
+   "skip": "disappeared building: no longer standing on Sant Sever / Sant Felip Neri"
+  },
+  "Q8022": {
+   "skip": "institution: Catalan government system, not a single walkable building; palace covered separately"
+  },
+  "Q81100455": {
+   "title": {
+    "en": "Casa Llauder",
+    "pt": "Casa Llauder",
+    "es": "Casa Llauder"
+   },
+   "en": {
+    "hook": "Also called Requesens, this Hèrcules house traces to a 1448 fogatge entry. Who was the first known owner?",
+    "more": "Knight Arnau Guillem Pastor, veguer of Barcelona and Vallès by recommendation of Galceran de Requesens. His daughter's marriage pulled the house into the Requesens line."
+   },
+   "pt": {
+    "hook": "Também chamada Requesens, esta casa de Hèrcules remonta a um fogatge de 1448. Quem foi o primeiro dono conhecido?",
+    "more": "O cavaleiro Arnau Guillem Pastor, veguer de Barcelona e do Vallès por recomendação de Galceran de Requesens. O casamento da filha puxou a casa para a linhagem Requesens."
+   },
+   "es": {
+    "hook": "También llamada Requesens, esta casa de Hèrcules remonta a un fogatge de 1448. ¿Quién fue el primer dueño conocido?",
+    "more": "El caballero Arnau Guillem Pastor, veguer de Barcelona y del Vallès por recomendación de Galceran de Requesens. El matrimonio de su hija llevó la casa a la línea Requesens."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Llauder"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q63532901": {
+   "title": {
+    "en": "Banco Español de Crédito building",
+    "pt": "Edifício do Banco Español de Crédito",
+    "es": "Edificio del Banco Español de Crédito"
+   },
+   "en": {
+    "hook": "Another Plaça de Catalunya bank pile from the 1940s. Who built this stone classic for Banesto?",
+    "more": "Eusebi Bona, between 1940 and 1950. A tower of two stacked bodies crowns it; the ground floor alternates pilasters and barred openings in a Mannerist play of pediments above."
+   },
+   "pt": {
+    "hook": "Outro banco de pedra da Plaça de Catalunya nos anos 1940. Quem ergueu este clássico para o Banesto?",
+    "more": "Eusebi Bona, entre 1940 e 1950. Uma torre de dois corpos empilhados o coroa; o rés do chão alterna pilastras e vãos gradeados, com frontões manieristas acima."
+   },
+   "es": {
+    "hook": "Otro banco de piedra de Plaça de Catalunya en los años 1940. ¿Quién levantó este clásico para Banesto?",
+    "more": "Eusebi Bona, entre 1940 y 1950. Una torre de dos cuerpos apilados lo corona; la planta baja alterna pilastras y vanos enrejados, con frontones manieristas arriba."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Edificio_del_Banco_Espa%C3%B1ol_de_Cr%C3%A9dito_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q47170799": {
+   "title": {
+    "en": "Companyia d'Indústries Agrícoles warehouse",
+    "pt": "Armazém da Companyia d'Indústries Agrícoles",
+    "es": "Almacén de la Companyia d'Indústries Agrícoles"
+   },
+   "en": {
+    "hook": "This Fusina warehouse later became Sala Metrònom. Which architect designed the 1918 low block for the sugar company?",
+    "more": "Josep Font i Gumà, two years after their Poblenou alcohol plant. The façade opens five large round arches that match the Born urbanisation pattern."
+   },
+   "pt": {
+    "hook": "Este armazém da Fusina virou depois a Sala Metrònom. Que arquiteto projetou o bloco baixo de 1918 para a empresa de açúcar?",
+    "more": "Josep Font i Gumà, dois anos após a fábrica de álcool no Poblenou. A fachada abre cinco grandes arcos de meio ponto no padrão da urbanização do Born."
+   },
+   "es": {
+    "hook": "Este almacén de Fusina pasó a ser la Sala Metrònom. ¿Qué arquitecto diseñó el bloque bajo de 1918 para la azucarera?",
+    "more": "Josep Font i Gumà, dos años después de su planta de alcohol en el Poblenou. La fachada abre cinco grandes arcos de medio punto al patrón de la urbanización del Born."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Magatzem_de_la_Companyia_d%27Ind%C3%BAstries_Agr%C3%ADcoles"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170357": {
+   "title": {
+    "en": "Palau Gomis",
+    "pt": "Palau Gomis",
+    "es": "Palacio Gomis"
+   },
+   "en": {
+    "hook": "Cloth merchant Francesc Gomis rebuilt here under an 8,000-pound investment duty. Who was his master builder in 1791?",
+    "more": "Joan Garrido i Bertran. In 1797 Gomis added the contiguous plot and joined it by 1803; Charles IV ennobled him in 1804. The palace now houses MEAM."
+   },
+   "pt": {
+    "hook": "O mercador de tecidos Francesc Gomis reconstruiu aqui com obrigação de investir 8.000 libras. Quem foi o mestre de obras em 1791?",
+    "more": "Joan Garrido i Bertran. Em 1797 Gomis acrescentou o lote contíguo e o uniu até 1803; Carlos IV o enobreceu em 1804. O palácio hoje abriga o MEAM."
+   },
+   "es": {
+    "hook": "El mercader de tejidos Francesc Gomis reconstruyó aquí con deber de invertir 8.000 libras. ¿Quién fue su maestro de obras en 1791?",
+    "more": "Joan Garrido i Bertran. En 1797 Gomis añadió la finca contigua y la unió hacia 1803; Carlos IV lo ennobleció en 1804. El palacio hoy alberga el MEAM."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Gomis"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100491": {
+   "title": {
+    "en": "Casa Picó",
+    "pt": "Casa Picó",
+    "es": "Casa Picó"
+   },
+   "en": {
+    "hook": "On Portaferrissa this house took the Picó name after a 1733 good-faith transfer. Which merchant then became an honoured citizen?",
+    "more": "Ramon Picó i Mir, half-brother of Francesca Picó i Comes. He married into the Guàrdia cloth-shop line; his son Marià later ran several building campaigns here."
+   },
+   "pt": {
+    "hook": "Na Portaferrissa esta casa tomou o nome Picó após uma agnição de boa-fé em 1733. Que mercador virou cidadão honrado?",
+    "more": "Ramon Picó i Mir, meio-irmão de Francesca Picó i Comes. Casou na linha Guàrdia de tecidos; o filho Marià depois promoveu várias obras aqui."
+   },
+   "es": {
+    "hook": "En Portaferrissa esta casa tomó el nombre Picó tras una agnición de buena fe en 1733. ¿Qué mercader llegó a ciudadano honrado?",
+    "more": "Ramon Picó i Mir, hermanastro de Francesca Picó i Comes. Se casó en la línea Guàrdia de paños; su hijo Marià impulsó después varias obras aquí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pic%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170780": {
+   "title": {
+    "en": "Hotel Park",
+    "pt": "Hotel Park",
+    "es": "Hotel Park"
+   },
+   "en": {
+    "hook": "Facing Estació de França, this 1950s hotel is a local landmark of postwar modern design. Who projected it?",
+    "more": "Antoni de Moragas i Gallissà, built 1950–1953. His son Antoni de Moragas i Spa and Irene Sánchez reformed it in 1990; the broken façade planes and raw textures mark 1950s Barcelona."
+   },
+   "pt": {
+    "hook": "De frente à Estació de França, este hotel dos anos 1950 é marco do moderno do pós-guerra. Quem o projetou?",
+    "more": "Antoni de Moragas i Gallissà, construído em 1950–1953. O filho Antoni de Moragas i Spa e Irene Sánchez o reformaram em 1990; planos quebrados e texturas cruas marcam a Barcelona dos 1950."
+   },
+   "es": {
+    "hook": "Frente a Estació de França, este hotel de los años 1950 es hito del moderno de posguerra. ¿Quién lo proyectó?",
+    "more": "Antoni de Moragas i Gallissà, construido en 1950–1953. Su hijo Antoni de Moragas i Spa e Irene Sánchez lo reformaron en 1990; planos rotos y texturas crudas marcan la Barcelona de los 1950."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hotel_Park"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living hotel: verify Hotel Park still operates here before narrating as open"
+  },
+  "Q11922366": {
+   "title": {
+    "en": "Font de Sant Just",
+    "pt": "Fonte de Sant Just",
+    "es": "Fuente de Sant Just"
+   },
+   "en": {
+    "hook": "On Plaça de Sant Just a legend ties this fountain to Joan Fiveller. What year does Pladevall say it first ran?",
+    "more": "1427, though older historiography dates a legendary Collserola spring discovery and inauguration to 1367. In 1831 a classicist frontis with terracotta balustrade was added."
+   },
+   "pt": {
+    "hook": "Na Plaça de Sant Just uma lenda liga esta fonte a Joan Fiveller. Em que ano Pladevall diz que ela começou a funcionar?",
+    "more": "1427, embora a historiografia mais antiga date a descoberta lendária numa nascente de Collserola e a inauguração em 1367. Em 1831 acrescentaram um frontão classicista com balaustrada de terracota."
+   },
+   "es": {
+    "hook": "En Plaça de Sant Just una leyenda liga esta fuente a Joan Fiveller. ¿En qué año dice Pladevall que empezó a funcionar?",
+    "more": "1427, aunque la historiografía más antigua data el hallazgo legendario de un manantial en Collserola y la inauguración en 1367. En 1831 se añadió un frontis clasicista con balaustrada de terracota."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Sant_Just"
+   ],
+   "confidence": "medium (single Catalan source; legend flagged as legend)"
+  },
+  "Q81331621": {
+   "title": {
+    "en": "Casa Pasqual Puigrubí",
+    "pt": "Casa Pasqual Puigrubí",
+    "es": "Casa Pasqual Puigrubí"
+   },
+   "en": {
+    "hook": "A tinsmith built this Plaça de la Llana corner in 1806. Who drew the project for Pasqual Puigrubí?",
+    "more": "Master builder Marià Enrich. With Bonaventura Pallés, Puigrubí had cast Cardedeu's church bell, blessed in 1801; a wood lintel still spans the Candeles passage under the flats."
+   },
+   "pt": {
+    "hook": "Um funileiro ergueu este canto da Plaça de la Llana em 1806. Quem desenhou o projeto para Pasqual Puigrubí?",
+    "more": "O mestre de obras Marià Enrich. Com Bonaventura Pallés, Puigrubí havia fundido o sino da igreja de Cardedeu, benzido em 1801; uma verga de madeira ainda cobre o passo de Candeles sob os andares."
+   },
+   "es": {
+    "hook": "Un hojalatero levantó esta esquina de Plaça de la Llana en 1806. ¿Quién dibujó el proyecto para Pasqual Puigrubí?",
+    "more": "El maestro de obras Marià Enrich. Con Bonaventura Pallés, Puigrubí había fundido la campana de la iglesia de Cardedeu, bendecida en 1801; un dintel de madera aún cubre el paso de Candeles bajo los pisos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pasqual_Puigrub%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8255466": {
+   "title": {
+    "en": "Carrer de Montcada",
+    "pt": "Carrer de Montcada",
+    "es": "Calle de Montcada"
+   },
+   "en": {
+    "hook": "The Montcada family opened this street in the mid-12th century to link Bòria and La Ribera. What did it become by the late Middle Ages?",
+    "more": "The city's foremost bourgeois avenue. Gothic civil palaces from the 14th to 18th centuries still line it, later turned into museums and galleries such as Picasso and the Marqueses de Llió."
+   },
+   "pt": {
+    "hook": "A família Montcada abriu esta rua em meados do século XII para ligar Bòria e La Ribera. No que ela se tornou no fim da Idade Média?",
+    "more": "A via burguesa por excelência da cidade. Palácios góticos civis dos séculos XIV a XVIII ainda a ladeiam, depois museus e galerias como o Picasso e o dos Marqueses de Llió."
+   },
+   "es": {
+    "hook": "La familia Montcada abrió esta calle a mediados del siglo XII para unir Bòria y La Ribera. ¿En qué se convirtió a finales de la Edad Media?",
+    "more": "La vía burguesa por excelencia de la ciudad. Palacios góticos civiles de los siglos XIV al XVIII aún la flanquean, luego museos y galerías como el Picasso y el de los Marqueses de Llió."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Montcada"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q123614065": {
+   "title": {
+    "en": "Casa Torres",
+    "pt": "Casa Torres",
+    "es": "Casa Torres"
+   },
+   "en": {
+    "hook": "Built for the Torres lineage between the late 15th and early 16th centuries on Carrer del Pi. Who remade it as a tenement around 1730?",
+    "more": "Carles de Fivaller-Clasquerí, after the house fell into poor repair. The family tomb and quartered arms survive in the Basilica del Pi's chapel of Santa Joaquima de Vedruna."
+   },
+   "pt": {
+    "hook": "Erguida para a linhagem Torres entre o fim do século XV e o início do XVI no Carrer del Pi. Quem a transformou em casa de vizinhos por volta de 1730?",
+    "more": "Carles de Fivaller-Clasquerí, depois que a casa caiu em mau estado. O túmulo da família e o brasão esquartelado sobrevivem na capela de Santa Joaquima de Vedruna na Basílica del Pi."
+   },
+   "es": {
+    "hook": "Levantada para el linaje Torres entre finales del XV e inicios del XVI en el Carrer del Pi. ¿Quién la convirtió en casa de vecinos hacia 1730?",
+    "more": "Carles de Fivaller-Clasquerí, tras caer la casa en mal estado. La tumba familiar y el escudo cuartelado sobreviven en la capilla de Santa Joaquima de Vedruna de la Basílica del Pi."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Torres_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q117062618": {
+   "title": {
+    "en": "Casa-fàbrica Permanyer",
+    "pt": "Casa-fábrica Permanyer",
+    "es": "Casa-fábrica Permanyer"
+   },
+   "en": {
+    "hook": "Neighbours complained about smoke from a soap works here in 1782. What did the city surveyors tell them to rebuild?",
+    "more": "The chimney, to improve the draft, in a report by Joan Garrido and Pau Mas. Feliu Permanyer bought the Estruc–Moles–Comtal block in 1796 and rebuilt it to Josep Ferrer's project."
+   },
+   "pt": {
+    "hook": "Vizinhos reclamaram da fumaça de uma fábrica de sabão aqui em 1782. O que os mestres municipais pediram para reconstruir?",
+    "more": "A chaminé, para melhorar a saída de fumaça, num relatório de Joan Garrido e Pau Mas. Feliu Permanyer comprou o quarteirão Estruc–Moles–Comtal em 1796 e o reconstruiu com projeto de Josep Ferrer."
+   },
+   "es": {
+    "hook": "Los vecinos se quejaron del humo de una jabonería aquí en 1782. ¿Qué pidieron reconstruir los maestros municipales?",
+    "more": "La chimenea, para mejorar el tiro, en un informe de Joan Garrido y Pau Mas. Feliu Permanyer compró la manzana Estruc–Moles–Comtal en 1796 y la reconstruyó con proyecto de Josep Ferrer."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Permanyer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

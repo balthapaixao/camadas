@@ -1,0 +1,374 @@
+{
+ "batch": "bcn-013",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q3816124": {
+   "title": {
+    "en": "Palau del Marquès de Lió",
+    "pt": "Palácio do Marquês de Lió",
+    "es": "Palacio del Marqués de Lió"
+   },
+   "en": {
+    "hook": "Montcada 12 has hosted the Museu de Cultures del Món with Palau Nadal since 2015. From which family did the palace take its usual name?",
+    "more": "The Marquès de Lió (also written Llo or Llió), one of several noble lines that lived here. The building fuses two plots at Montcada and Barra de Ferro around a courtyard and noble stair."
+   },
+   "pt": {
+    "hook": "Montcada 12 abriga o Museu de Cultures del Món com o Palau Nadal desde 2015. De que família o palácio tomou o nome usual?",
+    "more": "Os marqueses de Lió (também Llo ou Llió), uma das várias linhagens nobres que aqui viveram. O edifício funde dois lotes em Montcada e Barra de Ferro em torno de um pátio e escada nobre."
+   },
+   "es": {
+    "hook": "Montcada 12 alberga el Museu de Cultures del Món con el Palau Nadal desde 2015. ¿De qué familia tomó el palacio su nombre habitual?",
+    "more": "Los marqueses de Lió (también Llo o Llió), una de varias líneas nobles que vivieron aquí. El edificio fusiona dos fincas en Montcada y Barra de Ferro en torno a un patio y escalera noble."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Llo_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Palacio_del_Marqu%C3%A9s_de_Li%C3%B3"
+   ],
+   "confidence": "medium (ca/es; English still says Disseny Hub, superseded by 2015 museum use in ca/es)"
+  },
+  "Q120893716": {
+   "title": {
+    "en": "Casa-fàbrica Cros",
+    "pt": "Casa-fábrica Cros",
+    "es": "Casa-fábrica Cros"
+   },
+   "en": {
+    "hook": "Only the Princesa façade of this chemical maker's house-factory survives. What date is carved on the main-door lintel?",
+    "more": "mdccclxi (1861), when Narcís Josep Maria Bladó finished the office block for Joan Timoleont Cros i Possel. His son Amadeu later linked a Boquer warehouse and shifted the stair."
+   },
+   "pt": {
+    "hook": "Só a fachada da Princesa desta casa-fábrica química sobrevive. Que data está gravada na verga da porta principal?",
+    "more": "mdccclxi (1861), quando Narcís Josep Maria Bladó terminou o bloco de escritório para Joan Timoleont Cros i Possel. O filho Amadeu depois ligou um armazém no Boquer e deslocou a escada."
+   },
+   "es": {
+    "hook": "Solo sobrevive la fachada de Princesa de esta casa-fábrica química. ¿Qué fecha está grabada en el dintel de la puerta principal?",
+    "more": "mdccclxi (1861), cuando Narcís Josep Maria Bladó terminó el bloque de oficinas para Joan Timoleont Cros i Possel. Su hijo Amadeu enlazó luego un almacén en Boquer y desplazó la escalera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Cros"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q50040778": {
+   "skip": "institution: public energy retailer, not a walkable place"
+  },
+  "Q47170341": {
+   "title": {
+    "en": "Casa Josep Martí i Fàbregas",
+    "pt": "Casa Josep Martí i Fàbregas",
+    "es": "Casa Josep Martí i Fàbregas"
+   },
+   "en": {
+    "hook": "On Portaferrissa, the director of Barcelona's Royal College of Surgery rebuilt this house in the 1760s. Who was he?",
+    "more": "Pere Virgili i Ballvé, who bought it in 1764 for 11,600 pounds and rebuilt through 1768. Glazier Francesc Saladriga worked here; Virgili died in the house in 1776."
+   },
+   "pt": {
+    "hook": "Na Portaferrissa, o diretor do Real Colégio de Cirurgia de Barcelona reconstruiu esta casa nos anos 1760. Quem era ele?",
+    "more": "Pere Virgili i Ballvé, que a comprou em 1764 por 11.600 libras e reconstruiu até 1768. O vidraceiro Francesc Saladriga trabalhou aqui; Virgili morreu na casa em 1776."
+   },
+   "es": {
+    "hook": "En Portaferrissa, el director del Real Colegio de Cirugía de Barcelona reconstruyó esta casa en los años 1760. ¿Quién era?",
+    "more": "Pere Virgili i Ballvé, que la compró en 1764 por 11.600 libras y reconstruyó hasta 1768. El vidriero Francesc Saladriga trabajó aquí; Virgili murió en la casa en 1776."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Mart%C3%AD_i_F%C3%A0bregas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170361": {
+   "title": {
+    "en": "Casa del Baró de Castellet",
+    "pt": "Casa do Barão de Castellet",
+    "es": "Casa del Barón de Castellet"
+   },
+   "en": {
+    "hook": "Montcada 17 now belongs to the Picasso Museum complex. How far back does the first written mention of this house go?",
+    "more": "To 1263, when Guillem de Caldes argued with Martí de Montcada over shared-wall works with no. 15. Later merchants and nobles passed it until it entered the museum group."
+   },
+   "pt": {
+    "hook": "Montcada 17 hoje faz parte do complexo do Museu Picasso. Até quando remonta a primeira menção escrita desta casa?",
+    "more": "A 1263, quando Guillem de Caldes discutiu com Martí de Montcada obras na parede comum com o nº 15. Depois mercadores e nobres a transmitiram até entrar no grupo do museu."
+   },
+   "es": {
+    "hook": "Montcada 17 forma hoy parte del complejo del Museo Picasso. ¿Hasta cuándo remonta la primera mención escrita de esta casa?",
+    "more": "A 1263, cuando Guillem de Caldes discutió con Martí de Montcada obras en la medianera con el nº 15. Luego mercaderes y nobles la transmitieron hasta entrar en el grupo del museo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Bar%C3%B3_de_Castellet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170521": {
+   "title": {
+    "en": "Casa Bosch i Alsina",
+    "pt": "Casa Bosch i Alsina",
+    "es": "Casa Bosch i Alsina"
+   },
+   "en": {
+    "hook": "Physician and textile maker Ròmul Bosch i Alsina raised this Plaça de Catalunya chamfer in 1891. What 1919 lift still runs?",
+    "more": "A mahogany lift installed that year. Master builder Pere Bassegoda i Mateu signed the project for the cotton-spinning office; Caixa de Pensions rehabilitated the block in 1982."
+   },
+   "pt": {
+    "hook": "O médico e industrial têxtil Ròmul Bosch i Alsina ergueu este chafrão da Plaça de Catalunya em 1891. Que elevador de 1919 ainda funciona?",
+    "more": "Um elevador de mogno instalado naquele ano. O mestre de obras Pere Bassegoda i Mateu assinou o projeto do escritório de fiação; a Caixa de Pensions reabilitou o bloco em 1982."
+   },
+   "es": {
+    "hook": "El médico e industrial textil Ròmul Bosch i Alsina levantó este chaflán de Plaça de Catalunya en 1891. ¿Qué ascensor de 1919 aún funciona?",
+    "more": "Un ascensor de caoba instalado aquel año. El maestro de obras Pere Bassegoda i Mateu firmó el proyecto de la oficina de hilaturas; Caixa de Pensions rehabilitó el bloque en 1982."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bosch_i_Alsina"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100843": {
+   "title": {
+    "en": "House at Carrer de Sant Sever, 1",
+    "pt": "Casa da Carrer de Sant Sever, 1",
+    "es": "Casa del carrer de Sant Sever, 1"
+   },
+   "en": {
+    "hook": "In 1672 Carles de Calders leased this Gothic Quarter house to physician Jaume Fontana. Who later rebuilt over the dead-end alley beside it?",
+    "more": "Notary Josep Bonaventura Fontana i Cotxet, after buying it back in good faith from Josep Pujals around 1779–1780 and hiring master builder Francesc Mas for reforms."
+   },
+   "pt": {
+    "hook": "Em 1672 Carles de Calders deu esta casa do Gòtic em enfiteuse ao médico Jaume Fontana. Quem depois edificou sobre o beco sem saída ao lado?",
+    "more": "O notário Josep Bonaventura Fontana i Cotxet, após recomprá-la de boa-fé a Josep Pujals por volta de 1779–1780 e contratar o mestre Francesc Mas para as reformas."
+   },
+   "es": {
+    "hook": "En 1672 Carles de Calders dio esta casa del Gòtic en enfiteusis al médico Jaume Fontana. ¿Quién edificó después sobre el callejón sin salida de al lado?",
+    "more": "El notario Josep Bonaventura Fontana i Cotxet, tras recomprarla de buena fe a Josep Pujals hacia 1779–1780 y encargar reformas al maestro Francesc Mas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_carrer_de_Sant_Sever%2C_1"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2723971": {
+   "title": {
+    "en": "Font de Canaletes",
+    "pt": "Font de Canaletes",
+    "es": "Fuente de Canaletas"
+   },
+   "en": {
+    "hook": "At the top of the Rambla, Barça fans gather at this cast-iron fountain after wins. What does the pavement tradition say if you drink here?",
+    "more": "That you will return to Barcelona. The present four-spout fountain under a four-light lamp replaced earlier canaletes that once fed from Collserola and later the Montcada mine."
+   },
+   "pt": {
+    "hook": "No alto da Rambla, torcedores do Barça se reúnem nesta fonte de ferro após as vitórias. O que a tradição do chão diz se você beber aqui?",
+    "more": "Que você voltará a Barcelona. A fonte atual de quatro bicos sob um lampião de quatro luzes substituiu canaletes antigas alimentadas por Collserola e depois pela mina de Montcada."
+   },
+   "es": {
+    "hook": "En lo alto de la Rambla, los aficionados del Barça se juntan en esta fuente de hierro tras las victorias. ¿Qué dice la tradición del suelo si bebes aquí?",
+    "more": "Que volverás a Barcelona. La fuente actual de cuatro caños bajo un farol de cuatro luces sustituyó unas canaletas antiguas alimentadas por Collserola y luego por la mina de Montcada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Canaletes",
+    "https://en.wikipedia.org/wiki/Font_de_Canaletes"
+   ],
+   "confidence": "high (ca/en; tradition flagged as tradition)"
+  },
+  "Q11938072": {
+   "title": {
+    "en": "Museu de Cultures del Món",
+    "pt": "Museu de Cultures del Món",
+    "es": "Museo de Culturas del Mundo"
+   },
+   "en": {
+    "hook": "Since early 2015 this museum occupies Palau Nadal and the Palau del Marquès de Lió on Montcada. Whose non-Western collections does it show?",
+    "more": "Those of Barcelona's Ethnological Museum and the Folch Collection, plus other private holdings. From 2018 it has been folded into the Museu Etnològic i de Cultures del Món."
+   },
+   "pt": {
+    "hook": "Desde o início de 2015 este museu ocupa o Palau Nadal e o Palau del Marquès de Lió na Montcada. De quem são as coleções não ocidentais que exibe?",
+    "more": "As do Museu Etnológico de Barcelona e da Coleção Folch, além de outros fundos privados. Desde 2018 integrou-se ao Museu Etnològic i de Cultures del Món."
+   },
+   "es": {
+    "hook": "Desde principios de 2015 este museo ocupa el Palau Nadal y el Palau del Marquès de Lió en Montcada. ¿De quiénes son las colecciones no occidentales que muestra?",
+    "more": "Las del Museo Etnológico de Barcelona y la Colección Folch, más otros fondos privados. Desde 2018 se ha integrado en el Museu Etnològic i de Cultures del Món."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Museu_de_Cultures_del_M%C3%B3n"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living museum: verify opening status and name under Museu Etnològic i de Cultures del Món before narrating"
+  },
+  "Q47166648": {
+   "title": {
+    "en": "Palau Benet-Desvilar",
+    "pt": "Palau Benet-Desvilar",
+    "es": "Palacio Benet-Desvilar"
+   },
+   "en": {
+    "hook": "On Lledó this palace roots in a cathedral benefice founded in 1217. Who founded that Santa Maria and Santa Eulàlia benefice?",
+    "more": "Archdeacon Ponç Desvilar. By the early 14th century the house belonged to a Desvilar; Francesca's marriage to merchant Bernat Benet joined the two names still on the palace."
+   },
+   "pt": {
+    "hook": "Na Lledó este palácio remonta a um benefício da catedral fundado em 1217. Quem fundou esse benefício de Santa Maria e Santa Eulàlia?",
+    "more": "O arquidiácono Ponç Desvilar. No início do século XIV a casa era de um Desvilar; o casamento de Francesca com o mercador Bernat Benet uniu os dois nomes que ainda batizam o palácio."
+   },
+   "es": {
+    "hook": "En Lledó este palacio remonta a un beneficio catedralicio fundado en 1217. ¿Quién fundó ese beneficio de Santa Maria y Santa Eulàlia?",
+    "more": "El arcediano Ponç Desvilar. A inicios del siglo XIV la casa era de un Desvilar; el matrimonio de Francesca con el mercader Bernat Benet unió los dos nombres que aún dan título al palacio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Benet-Desvilar"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11917999": {
+   "title": {
+    "en": "Edifici Caixa Catalunya",
+    "pt": "Edifício Caixa Catalunya",
+    "es": "Edificio Caixa Catalunya"
+   },
+   "en": {
+    "hook": "This Via Laietana chamfer was raised for the Bank of Spain in Barcelona. Which architects built it between 1930 and 1939?",
+    "more": "José Yárnoz Larrosa and Luis Menéndez Pidal Álvarez. Caixa Catalunya took it in 1955; under the avenue lie remains of an unfinished Gran Metro station that never entered service."
+   },
+   "pt": {
+    "hook": "Este chafrão da Via Laietana foi erguido para o Banco de Espanha em Barcelona. Que arquitetos o construíram entre 1930 e 1939?",
+    "more": "José Yárnoz Larrosa e Luis Menéndez Pidal Álvarez. A Caixa Catalunya o tomou em 1955; sob a avenida restam restos de uma estação inacabada do Gran Metro que nunca entrou em serviço."
+   },
+   "es": {
+    "hook": "Este chaflán de Via Laietana se levantó para el Banco de España en Barcelona. ¿Qué arquitectos lo construyeron entre 1930 y 1939?",
+    "more": "José Yárnoz Larrosa y Luis Menéndez Pidal Álvarez. Caixa Catalunya lo tomó en 1955; bajo la avenida quedan restos de una estación inacabada del Gran Metro que nunca entró en servicio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Caixa_Catalunya",
+    "https://es.wikipedia.org/wiki/Edificio_Caixa_Catalunya"
+   ],
+   "confidence": "high (Catalan + Spanish)"
+  },
+  "Q8961932": {
+   "skip": "institution: employers' association, not a walkable place; building covered by Seu del Foment"
+  },
+  "Q6101686": {
+   "skip": "institution: royal academy of economics, not a walkable place"
+  },
+  "Q11913822": {
+   "skip": "disappeared cinema: Avenida de la Luz closed 1992; underground galleries remade"
+  },
+  "Q81100464": {
+   "title": {
+    "en": "Casa Josep Borrell",
+    "pt": "Casa Josep Borrell",
+    "es": "Casa Josep Borrell"
+   },
+   "en": {
+    "hook": "On Carrer del Pi a retired infantry lieutenant pieced this house together in 1846. Who sold him the first third?",
+    "more": "Belgium's consul Joseph D'Hondt, acting for Damiana de Burgos i Garcia. Borrell then bought the remaining two thirds from the other heirs of the Burgos–Sabater line."
+   },
+   "pt": {
+    "hook": "No Carrer del Pi um tenente de infantaria aposentado reuniu esta casa em 1846. Quem lhe vendeu o primeiro terço?",
+    "more": "O cônsul da Bélgica Joseph D'Hondt, como procurador de Damiana de Burgos i Garcia. Borrell depois comprou os outros dois terços aos demais herdeiros da linha Burgos–Sabater."
+   },
+   "es": {
+    "hook": "En el Carrer del Pi un teniente de infantería retirado reunió esta casa en 1846. ¿Quién le vendió el primer tercio?",
+    "more": "El cónsul de Bélgica Joseph D'Hondt, como procurador de Damiana de Burgos i Garcia. Borrell compró luego los otros dos tercios a los demás herederos de la línea Burgos–Sabater."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Borrell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q41730719": {
+   "skip": "event: 2017 political demonstration, not a walkable place"
+  },
+  "Q115972352": {
+   "title": {
+    "en": "Seu del Foment del Treball Nacional",
+    "pt": "Sede do Foment del Treball Nacional",
+    "es": "Sede del Foment del Treball Nacional"
+   },
+   "en": {
+    "hook": "Across from the old Bank of Spain, the employers' federation raised this Via Laietana office block in 1931. Who were the architects?",
+    "more": "Adolf Florensa and Josep Goday. An exedra flanked by square towers organises two unequal wings; tripartite windows echo the adjoining Casa Cambó."
+   },
+   "pt": {
+    "hook": "Em frente ao antigo Banco de Espanha, a federação patronal ergueu este bloco de escritórios na Via Laietana em 1931. Quem foram os arquitetos?",
+    "more": "Adolf Florensa e Josep Goday. Uma exedra flanqueada por torres quadradas organiza duas alas desiguais; janelas tripartidas ecoam a Casa Cambó vizinha."
+   },
+   "es": {
+    "hook": "Frente al antiguo Banco de España, la patronal levantó este bloque de oficinas en Via Laietana en 1931. ¿Quiénes fueron los arquitectos?",
+    "more": "Adolf Florensa y Josep Goday. Una exedra flanqueada por torres cuadradas organiza dos alas desiguales; ventanas tripartitas ecoan la Casa Cambó vecina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_del_Foment_del_Treball_Nacional"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18696664": {
+   "title": {
+    "en": "Homenatge a Picasso",
+    "pt": "Homenagem a Picasso",
+    "es": "Homenaje a Picasso"
+   },
+   "en": {
+    "hook": "On Passeig de Picasso a glass cube over a shallow pool shelters an assemblage of Modernista furniture. Who made this 1981 homage?",
+    "more": "Antoni Tàpies, commissioned by the City Council. White iron beams pierce a sofa-mirror-wardrobe piece to evoke industrial Barcelona; stacked chairs and blankets carry Picasso phrases."
+   },
+   "pt": {
+    "hook": "No Passeig de Picasso um cubo de vidro sobre um lago raso abriga uma assemblagem de móveis modernistas. Quem fez esta homenagem de 1981?",
+    "more": "Antoni Tàpies, encarregado pela Câmara. Vigas de ferro brancas atravessam um móvel sofá-espelho-armário que evoca a Barcelona industrial; cadeiras empilhadas e mantas trazem frases de Picasso."
+   },
+   "es": {
+    "hook": "En el Passeig de Picasso un cubo de vidrio sobre un estanque bajo cobija un ensamblaje de muebles modernistas. ¿Quién hizo este homenaje de 1981?",
+    "more": "Antoni Tàpies, por encargo del Ayuntamiento. Vigas de hierro blancas atraviesan un mueble sofá-espejo-armario que evoca la Barcelona industrial; sillas apiladas y mantas llevan frases de Picasso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Monument_Homenatge_a_Picasso",
+    "https://es.wikipedia.org/wiki/Homenaje_a_Picasso_%28Antoni_T%C3%A0pies%29"
+   ],
+   "confidence": "high (Catalan + Spanish)"
+  },
+  "Q115565688": {
+   "title": {
+    "en": "Casa Francesc Simon",
+    "pt": "Casa Francesc Simon",
+    "es": "Casa Francesc Simon"
+   },
+   "en": {
+    "hook": "Publisher Francesc Simon i Font of Montaner i Simon built on Passeig de Gràcia, 3 in 1912. Which architect signed the project?",
+    "more": "Josep Domènech i Estapà, who two years later added a principal tribune, end bay windows and a mansard attic. The block later held Babcock & Wilcox offices and now Qatar's consulate."
+   },
+   "pt": {
+    "hook": "O editor Francesc Simon i Font, da Montaner i Simon, construiu no Passeig de Gràcia, 3 em 1912. Que arquiteto assinou o projeto?",
+    "more": "Josep Domènech i Estapà, que dois anos depois acrescentou tribuna no principal, janelas semicilíndricas nas pontas e sótão com mansarda. Depois teve escritórios da Babcock & Wilcox e hoje o consulado do Catar."
+   },
+   "es": {
+    "hook": "El editor Francesc Simon i Font, de Montaner i Simon, construyó en Passeig de Gràcia, 3 en 1912. ¿Qué arquitecto firmó el proyecto?",
+    "more": "Josep Domènech i Estapà, que dos años después añadió tribuna en el principal, miradores semicilíndricos en los extremos y ático con mansarda. Luego tuvo oficinas de Babcock & Wilcox y hoy el consulado de Catar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Simon"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living consulate occupancy: verify Qatar's consulate still uses the building before narrating as such"
+  },
+  "Q11920779": {
+   "title": {
+    "en": "Estació de Banc",
+    "pt": "Estação de Banc",
+    "es": "Estación de Banc"
+   },
+   "en": {
+    "hook": "Under Via Laietana a sealed metro stop sits between Urquinaona and Jaume I. Why did Gran Metro trains never halt here after 1926?",
+    "more": "It was too close to the neighbouring stations and poorly sized. Built in 1911, the platform stayed walled off and has been used to store track material; legends about bank cash runs are just that."
+   },
+   "pt": {
+    "hook": "Sob a Via Laietana uma parada de metrô lacrada fica entre Urquinaona e Jaume I. Por que os trens do Gran Metro nunca pararam aqui após 1926?",
+    "more": "Ficava perto demais das estações vizinhas e com dimensões inadequadas. Construída em 1911, a plataforma ficou tapiada e serviu para guardar material de via; lendas de transporte de dinheiro de banco são só isso."
+   },
+   "es": {
+    "hook": "Bajo Via Laietana una parada de metro tapiada queda entre Urquinaona y Jaume I. ¿Por qué los trenes del Gran Metro nunca se detuvieron aquí tras 1926?",
+    "more": "Quedaba demasiado cerca de las estaciones vecinas y con medidas inadecuadas. Construida en 1911, el andén quedó tapiado y se usó para guardar material de vía; las leyendas de transporte de dinero bancario son solo eso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Banc"
+   ],
+   "confidence": "medium (single Catalan source; legends flagged as legends)"
+  }
+ }
+}

@@ -1,0 +1,419 @@
+{
+ "batch": "bcn-014",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q47170366": {
+   "title": {
+    "en": "Palau Berenguer d'Aguilar",
+    "pt": "Palau Berenguer d'Aguilar",
+    "es": "Palacio Berenguer d'Aguilar"
+   },
+   "en": {
+    "hook": "The Picasso Museum's core palace on Montcada first appears in a 1263 wall dispute. Which family's black cauldron arms were found on the oldest ceiling beams?",
+    "more": "The Caldes, later replaced by the Lledó nettle arms. In 1335 Pere de Lledó's executors sold the house to merchant Pere de Mitjavila for 1,860 pounds."
+   },
+   "pt": {
+    "hook": "O palácio central do Museu Picasso na Montcada aparece num litígio de parede de 1263. De que família eram os brasões da caldeira negra nas vigas mais antigas?",
+    "more": "Os Caldes, depois substituídos pelos lledoners dos Lledó. Em 1335 os testamenteiros de Pere de Lledó venderam a casa ao mercador Pere de Mitjavila por 1.860 libras."
+   },
+   "es": {
+    "hook": "El palacio central del Museo Picasso en Montcada aparece en un litigio de medianera de 1263. ¿De qué familia eran los escudos de la caldera negra en las vigas más antiguas?",
+    "more": "Los Caldes, luego sustituidos por los lledoners de los Lledó. En 1335 los albaceas de Pere de Lledó vendieron la casa al mercader Pere de Mitjavila por 1.860 libras."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Berenguer_d%27Aguilar"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170739": {
+   "title": {
+    "en": "Casa Sagrera",
+    "pt": "Casa Sagrera",
+    "es": "Casa Sagrera"
+   },
+   "en": {
+    "hook": "On Palma de Sant Just the Sagrera lineage from Sallent held this house. Which widow asked in 1779 for first-floor balconies?",
+    "more": "Lucía de Merlo, widow of dragoon captain Joan de Sagrera i Melonda, whom she had married in Buenos Aires in 1738. In 1792 the family leased most of the property to merchant Josep Gasset."
+   },
+   "pt": {
+    "hook": "Na Palma de Sant Just a linhagem Sagrera de Sallent detinha esta casa. Que viúva pediu em 1779 varandas no primeiro andar?",
+    "more": "Lucía de Merlo, viúva do capitão de dragões Joan de Sagrera i Melonda, com quem se casara em Buenos Aires em 1738. Em 1792 a família deu quase toda a propriedade em enfiteuse ao mercador Josep Gasset."
+   },
+   "es": {
+    "hook": "En Palma de Sant Just el linaje Sagrera de Sallent tenía esta casa. ¿Qué viuda pidió en 1779 balcones en el primer piso?",
+    "more": "Lucía de Merlo, viuda del capitán de dragones Joan de Sagrera i Melonda, con quien se había casado en Buenos Aires en 1738. En 1792 la familia dio casi toda la propiedad en enfiteusis al mercader Josep Gasset."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Sagrera_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q65212475": {
+   "title": {
+    "en": "House at Baixada de Santa Eulàlia, 3",
+    "pt": "Casa na Baixada de Santa Eulàlia, 3",
+    "es": "Vivienda en la Baixada de Santa Eulàlia, 3"
+   },
+   "en": {
+    "hook": "Beside the Roman wall, a military surgeon bought this Gothic Quarter house in 1780 for 6,300 pounds. Who was he?",
+    "more": "Josep Antoni Capdevila i Alvià, professor at Barcelona's Royal College of Surgery. He reformed it at once; later physician Joan Sanllehy i Metges improved it again in 1850."
+   },
+   "pt": {
+    "hook": "Junto à muralha romana, um cirurgião militar comprou esta casa do Gòtic em 1780 por 6.300 libras. Quem era ele?",
+    "more": "Josep Antoni Capdevila i Alvià, catedrático do Real Colégio de Cirurgia de Barcelona. Reformou-a de imediato; depois o médico Joan Sanllehy i Metges melhorou-a de novo em 1850."
+   },
+   "es": {
+    "hook": "Junto a la muralla romana, un cirujano militar compró esta casa del Gòtic en 1780 por 6.300 libras. ¿Quién era?",
+    "more": "Josep Antoni Capdevila i Alvià, catedrático del Real Colegio de Cirugía de Barcelona. La reformó de inmediato; luego el médico Joan Sanllehy i Metges la mejoró de nuevo en 1850."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Habitatge_a_la_Baixada_de_Santa_Eul%C3%A0lia%2C_3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q28503583": {
+   "title": {
+    "en": "Carrer Comtal",
+    "pt": "Carrer Comtal",
+    "es": "Calle Condal"
+   },
+   "en": {
+    "hook": "This commercial cut between Portal de l'Àngel and Via Laietana takes its name from a vanished palace. Which palace?",
+    "more": "The Palau Comtal Menor, or Valldaura, whose walls once lined the street. In Roman times the Montcada aqueduct roughly followed today's Sant Pere Més Alt–Comtal–Magdalenes path to the Porta Praetoria."
+   },
+   "pt": {
+    "hook": "Este corte comercial entre Portal de l'Àngel e Via Laietana toma o nome de um palácio desaparecido. Qual palácio?",
+    "more": "O Palau Comtal Menor, ou Valldaura, cujos muros outrora ladeavam a rua. Em época romana o aqueduto de Montcada seguia grosso modo o traçado Sant Pere Més Alt–Comtal–Magdalenes até a Porta Praetoria."
+   },
+   "es": {
+    "hook": "Este corte comercial entre Portal de l'Àngel y Via Laietana toma el nombre de un palacio desaparecido. ¿Cuál?",
+    "more": "El Palau Comtal Menor, o Valldaura, cuyos muros antaño bordeaban la calle. En época romana el acueducto de Montcada seguía a grandes rasgos el trazado Sant Pere Més Alt–Comtal–Magdalenes hasta la Porta Praetoria."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_Condal"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q11917643": {
+   "title": {
+    "en": "Domus of Carrer de la Fruita",
+    "pt": "Domus da Carrer de la Fruita",
+    "es": "Domus del carrer de la Fruita"
+   },
+   "en": {
+    "hook": "Under the Generalitat Presidency offices lie a fourth-century domus and three tabernae. What garden feature survives in the viridarium?",
+    "more": "A small pond at the centre of about 110 m² of garden, framed by a peristyle that opens onto mosaic-floored cubicula with frescoes toward the decumanus on Sant Honorat."
+   },
+   "pt": {
+    "hook": "Sob os escritórios da Presidência da Generalitat há uma domus do século IV e três tabernae. Que elemento de jardim sobrevive no viridarium?",
+    "more": "Um pequeno lago no centro de cerca de 110 m² de jardim, emoldurado por um peristilo que abre a cubicula com mosaicos e frescos em direção ao decumanus em Sant Honorat."
+   },
+   "es": {
+    "hook": "Bajo las oficinas de la Presidencia de la Generalitat hay una domus del siglo IV y tres tabernae. ¿Qué elemento de jardín sobrevive en el viridarium?",
+    "more": "Un pequeño estanque en el centro de unos 110 m² de jardín, enmarcado por un peristilo que abre a cubicula con mosaicos y frescos hacia el decumanus en Sant Honorat."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Domus_del_carrer_de_la_Fruita"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1050032": {
+   "title": {
+    "en": "Museu Picasso",
+    "pt": "Museu Picasso",
+    "es": "Museo Picasso"
+   },
+   "en": {
+    "hook": "Five medieval palaces on Montcada hold more than 4,000 Picasso works. When did the museum first open to the public?",
+    "more": "9 March 1963, the first museum devoted to Picasso and the only one created in his lifetime. Friend and secretary Jaume Sabartés seeded the collection with Picasso's consent."
+   },
+   "pt": {
+    "hook": "Cinco palácios medievais na Montcada guardam mais de 4.000 obras de Picasso. Quando o museu abriu ao público pela primeira vez?",
+    "more": "Em 9 de março de 1963, o primeiro museu dedicado a Picasso e o único criado em vida dele. O amigo e secretário Jaume Sabartés iniciou a coleção com o consentimento do artista."
+   },
+   "es": {
+    "hook": "Cinco palacios medievales en Montcada guardan más de 4.000 obras de Picasso. ¿Cuándo abrió el museo al público por primera vez?",
+    "more": "El 9 de marzo de 1963, el primer museo dedicado a Picasso y el único creado en vida suya. El amigo y secretario Jaume Sabartés sembró la colección con el consentimiento del artista."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Picasso_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Museu_Picasso"
+   ],
+   "confidence": "high (es/en)",
+   "validity": "living museum: verify opening hours before narrating a visit"
+  },
+  "Q47170754": {
+   "title": {
+    "en": "Palau Pallejà",
+    "pt": "Palau Pallejà",
+    "es": "Palacio Pallejà"
+   },
+   "en": {
+    "hook": "Formerly Armengol, this Lledó palace passed through knights and jurists for centuries. Who spent 2,000 pounds on works after 1712?",
+    "more": "Widow Maria Padrell, after jurist Salvador Graell i Berenguer died in 1706. Their heir Francesc de Graell i Padrell was knighted in 1740; the Pallejà name entered with the next generation."
+   },
+   "pt": {
+    "hook": "Antigo Armengol, este palácio da Lledó passou por cavaleiros e juristas durante séculos. Quem gastou 2.000 libras em obras após 1712?",
+    "more": "A viúva Maria Padrell, depois que o jurista Salvador Graell i Berenguer morreu em 1706. O herdeiro Francesc de Graell i Padrell foi feito cavaleiro em 1740; o nome Pallejà entrou na geração seguinte."
+   },
+   "es": {
+    "hook": "Antiguo Armengol, este palacio de Lledó pasó por caballeros y juristas durante siglos. ¿Quién gastó 2.000 libras en obras tras 1712?",
+    "more": "La viuda Maria Padrell, tras morir el jurista Salvador Graell i Berenguer en 1706. El heredero Francesc de Graell i Padrell fue nombrado caballero en 1740; el nombre Pallejà entró en la generación siguiente."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Pallej%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q115972351": {
+   "title": {
+    "en": "Companyia Espanyola d'Assegurances building",
+    "pt": "Edifício da Companyia Espanyola d'Assegurances",
+    "es": "Edificio de la Compañía Española de Seguros"
+   },
+   "en": {
+    "hook": "On Via Laietana, 6 Antoni Puig i Gairalt left noucentisme for Art Deco in 1926. What colour did city technicians reject as too aggressive?",
+    "more": "Apple green for the façades. The building was then painted blue and yellow, colours recovered in the 2016 restoration; a polygonal corner tower knits the two fronts."
+   },
+   "pt": {
+    "hook": "Na Via Laietana, 6 Antoni Puig i Gairalt deixou o noucentisme pelo Art Déco em 1926. Que cor os técnicos municipais rejeitaram como agressiva demais?",
+    "more": "Verde-maçã para as fachadas. O prédio foi então pintado de azul e amarelo, cores recuperadas na restauração de 2016; uma torre poligonal no chafrão une as duas frentes."
+   },
+   "es": {
+    "hook": "En Via Laietana, 6 Antoni Puig i Gairalt dejó el noucentisme por el Art Déco en 1926. ¿Qué color rechazaron los técnicos municipales por demasiado agresivo?",
+    "more": "Verde manzana para las fachadas. El edificio se pintó entonces de azul y amarillo, colores recuperados en la restauración de 2016; una torre poligonal en el chaflán une ambos frentes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_de_la_Companyia_Espanyola_d%27Assegurances"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2545699": {
+   "skip": "institution: former savings bank entity, not a walkable place; building covered by Edifici Caixa Catalunya"
+  },
+  "Q134980839": {
+   "skip": "disappeared synagogue on Salomó ben Adret, 9; recreation nearby covered by Ancient Synagogue / Marlet house"
+  },
+  "Q21604344": {
+   "title": {
+    "en": "Placeta de Manuel Ribé",
+    "pt": "Placeta de Manuel Ribé",
+    "es": "Plazuela de Manuel Ribé"
+   },
+   "en": {
+    "hook": "This small Gothic Quarter square was opened after Italian aircraft bombs destroyed the block in the Spanish Civil War. It is named for ceremonial chief Manuel Ribé i Labarta.",
+    "more": "A sixteenth-century house with thirteenth- and fourteenth-century remains holds the MUHBA Call interpretation centre, with displays and a projection on the Jewish quarter."
+   },
+   "pt": {
+    "hook": "Esta pequena praça do Gòtic abriu-se depois que bombas de aviões italianos destruíram o quarteirão na Guerra Civil Espanhola. Leva o nome do chefe de cerimonial Manuel Ribé i Labarta.",
+    "more": "Uma casa do século XVI com restos dos séculos XIII e XIV abriga o centro de interpretação do Call do MUHBA, com exposição e uma projeção sobre o bairro judeu."
+   },
+   "es": {
+    "hook": "Esta pequeña plaza del Gòtic se abrió tras destruir el bloque las bombas de aviones italianos en la Guerra Civil Española. Lleva el nombre del jefe de ceremonial Manuel Ribé i Labarta.",
+    "more": "Una casa del siglo XVI con restos de los siglos XIII y XIV alberga el centro de interpretación del Call del MUHBA, con exposición y una proyección sobre el barrio judío."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Placeta_de_Manuel_Rib%C3%A9",
+    "https://es.wikipedia.org/wiki/Plazuela_de_Manuel_Rib%C3%A9"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "Civil War bombing created the square: serious tone, no guessing question, no political side"
+  },
+  "Q21903358": {
+   "title": {
+    "en": "Casa Moxó",
+    "pt": "Casa Moxó",
+    "es": "Casa Moxó"
+   },
+   "en": {
+    "hook": "On the Sant Jaume corner with Sant Honorat, the Moxó line rebuilt this house in the 1860s. Who was the architect, and when was it finished?",
+    "more": "Narcís Josep Maria Bladó; finished 1866, as a door lintel still records. In the early 21st century the Generalitat gutted the interior with Casa Morell next door, keeping the façades."
+   },
+   "pt": {
+    "hook": "No canto de Sant Jaume com Sant Honorat, a linha Moxó reconstruiu esta casa nos anos 1860. Quem foi o arquiteto, e quando ficou pronta?",
+    "more": "Narcís Josep Maria Bladó; concluída em 1866, como ainda diz uma verga. No início do século XXI a Generalitat esvaziou o interior com a Casa Morell vizinha, mantendo as fachadas."
+   },
+   "es": {
+    "hook": "En la esquina de Sant Jaume con Sant Honorat, la línea Moxó reconstruyó esta casa en los años 1860. ¿Quién fue el arquitecto, y cuándo se terminó?",
+    "more": "Narcís Josep Maria Bladó; acabada en 1866, como aún dice un dintel. A inicios del siglo XXI la Generalitat vació el interior con la Casa Morell vecina, conservando las fachadas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Mox%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11922474": {
+   "title": {
+    "en": "Font del Geni Català",
+    "pt": "Fonte do Geni Català",
+    "es": "Fuente del Genio Catalán"
+   },
+   "en": {
+    "hook": "At Pla de Palau a winged youth crowns this Empire-style fountain. Whom did the City first mean to honour with water from the Montcada sierra?",
+    "more": "Francisco Bernaldo de Quirós, Marquès de Campo Sagrado, captain general who brought that water in 1826. Architect Francesc Daniel Molina's fountain opened on 1 June 1856 with sculptures by the Baratta brothers and Josep Anicet Santigosa."
+   },
+   "pt": {
+    "hook": "No Pla de Palau um jovem alado coroa esta fonte ao estilo Império. A quem a cidade quis honrar primeiro pela água da serra de Montcada?",
+    "more": "Francisco Bernaldo de Quirós, marquês de Campo Sagrado, capitão-general que trouxe essa água em 1826. A fonte de Francesc Daniel Molina inaugurou-se em 1º de junho de 1856 com esculturas dos irmãos Baratta e Josep Anicet Santigosa."
+   },
+   "es": {
+    "hook": "En el Pla de Palau un joven alado corona esta fuente de estilo Imperio. ¿A quién quiso honrar primero la ciudad por el agua de la sierra de Montcada?",
+    "more": "Francisco Bernaldo de Quirós, marqués de Campo Sagrado, capitán general que trajo esa agua en 1826. La fuente de Francesc Daniel Molina se inauguró el 1 de junio de 1856 con esculturas de los hermanos Baratta y Josep Anicet Santigosa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_del_Geni_Catal%C3%A0",
+    "https://es.wikipedia.org/wiki/Fuente_del_Genio_Catal%C3%A1n"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q47170345": {
+   "title": {
+    "en": "Casa Adret",
+    "pt": "Casa Adret",
+    "es": "Casa Adret"
+   },
+   "en": {
+    "hook": "On Salomó ben Adret this Call house is often called Barcelona's oldest. Its last Jewish owner, Astruc Isaac Adret, converted after the 1391 assault on the quarter.",
+    "more": "Gothic first-floor windows mark the fourteenth century; older openings may be reused. The 1428 earthquake tilted the front, still visible. It now holds a Jewish cultural centre run by Mozaika."
+   },
+   "pt": {
+    "hook": "Na Salomó ben Adret esta casa do Call costuma ser chamada a mais antiga de Barcelona. O último dono judeu, Astruc Isaac Adret, converteu-se após o ataque de 1391 ao bairro.",
+    "more": "Janelas góticas no primeiro andar marcam o século XIV; vãos mais velhos podem ser reaproveitados. O terremoto de 1428 inclinou a fachada, ainda visível. Hoje abriga um centro cultural judeu da Mozaika."
+   },
+   "es": {
+    "hook": "En Salomó ben Adret esta casa del Call suele llamarse la más antigua de Barcelona. Su último dueño judío, Astruc Isaac Adret, se convirtió tras el asalto de 1391 al barrio.",
+    "more": "Ventanas góticas en el primer piso marcan el siglo XIV; huecos más viejos pueden ser reaprovechados. El terremoto de 1428 inclinó la fachada, aún visible. Hoy alberga un centro cultural judío de Mozaika."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Adret"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1391 assault and forced conversion: serious tone, no guessing question, no political framing",
+   "validity": "living cultural centre (Mozaika): verify it still operates here before narrating as open"
+  },
+  "Q47166655": {
+   "title": {
+    "en": "House at Carrer de Salomó ben Adret, 7",
+    "pt": "Casa da Carrer de Salomó ben Adret, 7",
+    "es": "Casa del carrer de Salomó ben Adret, 7"
+   },
+   "en": {
+    "hook": "This Marlet corner once faced the Major Synagogue's forecourt and likely served it. Two years after the 1391 massacre, Reginó Saladí sold the plot to broker Ramon Llagostera.",
+    "more": "The Call de Barcelona association now owns it and keeps a synagogue here. In 1602 jurist Miquel Salvà took it in emphyteusis and later added the former women's section of the synagogue."
+   },
+   "pt": {
+    "hook": "Este canto com Marlet outrora dava para o adro da Sinagoga Major e provavelmente a servia. Dois anos após o massacre de 1391, Reginó Saladí vendeu o lote ao corretor Ramon Llagostera.",
+    "more": "A associação Call de Barcelona é dona hoje e mantém uma sinagoga aqui. Em 1602 o jurista Miquel Salvà a tomou em enfiteuse e depois acrescentou a antiga seção das mulheres da sinagoga."
+   },
+   "es": {
+    "hook": "Esta esquina con Marlet antaño daba al atrio de la Sinagoga Mayor y probablemente la servía. Dos años después de la matanza de 1391, Reginó Saladí vendió la finca al corredor Ramon Llagostera.",
+    "more": "La asociación Call de Barcelona es dueña hoy y mantiene una sinagoga aquí. En 1602 el jurista Miquel Salvà la tomó en enfiteusis y luego añadió la antigua sección de mujeres de la sinagoga."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_carrer_de_Salom%C3%B3_ben_Adret%2C_7"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1391 massacre and synagogue aftermath: serious tone, no guessing question",
+   "validity": "living synagogue/association site: verify Call de Barcelona still operates here before narrating"
+  },
+  "Q47170515": {
+   "title": {
+    "en": "Casa Emília Carles",
+    "pt": "Casa Emília Carles",
+    "es": "Casa Emília Carles"
+   },
+   "en": {
+    "hook": "Textile heiress Emília Carles i Tolrà built on Bergara, 11 in the 1890s. Which architect finished the house by 1898?",
+    "more": "Emili Sala i Cortés; the crowning arms date the end of works. Between 1986 and 1988 Romà Aranyó i Güell remade it as Hotel Ducs de Bergara."
+   },
+   "pt": {
+    "hook": "A herdeira têxtil Emília Carles i Tolrà construiu na Bergara, 11 nos anos 1890. Que arquiteto concluiu a casa até 1898?",
+    "more": "Emili Sala i Cortés; o brasão do coroamento data o fim das obras. Entre 1986 e 1988 Romà Aranyó i Güell a transformou no Hotel Ducs de Bergara."
+   },
+   "es": {
+    "hook": "La heredera textil Emília Carles i Tolrà construyó en Bergara, 11 en los años 1890. ¿Qué arquitecto terminó la casa hacia 1898?",
+    "more": "Emili Sala i Cortés; el escudo del coronamiento data el fin de las obras. Entre 1986 y 1988 Romà Aranyó i Güell la transformó en el Hotel Ducs de Bergara."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Em%C3%ADlia_Carles"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living hotel (Ducs de Bergara): verify it still operates here before narrating as open"
+  },
+  "Q140917193": {
+   "skip": "disappeared church: Sant Jaume demolished; porch fragments at MNAC"
+  },
+  "Q81100517": {
+   "title": {
+    "en": "Casa Siscar",
+    "pt": "Casa Siscar",
+    "es": "Casa Siscar"
+   },
+   "en": {
+    "hook": "On Portaferrissa, 22 a Madrid widow of the Mint superintendent bought this house at judicial sale in 1734. Who remade the first-floor balconies from 1754?",
+    "more": "Carpenter Domènec Miró, in a second works campaign after an earlier one in 1736. María Nicasia de Toledo y Lacambra purchased with co-guardian Pedro Rebollar de la Concha."
+   },
+   "pt": {
+    "hook": "Na Portaferrissa, 22 uma viúva madrilenha do superintendente da Casa da Moeda comprou esta casa em hasta em 1734. Quem refez as varandas do primeiro andar a partir de 1754?",
+    "more": "O carpinteiro Domènec Miró, numa segunda campanha após outra em 1736. María Nicasia de Toledo y Lacambra comprou com o cotutor Pedro Rebollar de la Concha."
+   },
+   "es": {
+    "hook": "En Portaferrissa, 22 una viuda madrileña del superintendente de la Casa de la Moneda compró esta casa en subasta en 1734. ¿Quién rehizo los balcones del primer piso desde 1754?",
+    "more": "El carpintero Domènec Miró, en una segunda campaña tras otra de 1736. María Nicasia de Toledo y Lacambra compró con el cotutor Pedro Rebollar de la Concha."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Siscar"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q130545367": {
+   "title": {
+    "en": "Casa Vendrell",
+    "pt": "Casa Vendrell",
+    "es": "Casa Vendrell"
+   },
+   "en": {
+    "hook": "On the Tragí–Massanet corner a stone date marks a master builder's rebuild. What year is cut at first-floor height?",
+    "more": "1679. Pere Màrtir Vendrell the elder took neighbouring Tragí houses in emphyteusis from the Margarit line in 1671 and, with his son, spent triple the required 500 pounds on the front and corner."
+   },
+   "pt": {
+    "hook": "No canto Tragí–Massanet uma data na pedra marca a reconstrução de um mestre de obras. Que ano está gravado à altura do primeiro andar?",
+    "more": "1679. Pere Màrtir Vendrell o velho tomou casas vizinhas no Tragí em enfiteuse da linha Margarit em 1671 e, com o filho, gastou o triplo das 500 libras exigidas no frontispício e na esquina."
+   },
+   "es": {
+    "hook": "En la esquina Tragí–Massanet una fecha en piedra marca la reconstrucción de un maestro de obras. ¿Qué año está grabado a la altura del primer piso?",
+    "more": "1679. Pere Màrtir Vendrell el mayor tomó casas vecinas en Tragí en enfiteusis de la línea Margarit en 1671 y, con su hijo, gastó el triple de las 500 libras exigidas en el frontis y la esquina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Vendrell_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11913829": {
+   "title": {
+    "en": "Cinema Maldà",
+    "pt": "Cinema Maldà",
+    "es": "Cinema Maldà"
+   },
+   "en": {
+    "hook": "Inside the old Palau del Baró de Maldà, this single-screen cinema opened in 1945 with 206 seats. What chapel remains turned up behind the screen in 2006?",
+    "more": "Remains of the only chapel built in the city during the Spanish Civil War, found in the remodel. After closures and a Bollywood spell, from 2010 it focused on re-releases and original-version programmes."
+   },
+   "pt": {
+    "hook": "Dentro do antigo Palau del Baró de Maldà, este cinema de uma tela abriu em 1945 com 206 lugares. Que restos de capela apareceram atrás da tela em 2006?",
+    "more": "Restos da única capela erguida na cidade durante a Guerra Civil Espanhola, achados na reforma. Após fechamentos e uma fase Bollywood, desde 2010 focou reprises e sessões em versão original."
+   },
+   "es": {
+    "hook": "Dentro del antiguo Palau del Baró de Maldà, este cine de una pantalla abrió en 1945 con 206 butacas. ¿Qué restos de capilla aparecieron tras la pantalla en 2006?",
+    "more": "Restos de la única capilla levantada en la ciudad durante la Guerra Civil Española, hallados en la reforma. Tras cierres y una etapa Bollywood, desde 2010 se centró en reestrenos y versión original."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cinema_Mald%C3%A0"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living cinema: verify Cinema Maldà still operates before narrating as open"
+  }
+ }
+}
