@@ -1,0 +1,128 @@
+{
+  "batch": "bcn-045",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q58358876": {
+      "skip": "event: International Environmental Film Festival, not a walkable place"
+    },
+    "Q80597742": {
+      "skip": "event: Fotogramas de Plata 1958 ceremony, not a walkable place"
+    },
+    "Q47166681": {
+      "title": {
+        "en": "Housing on Consolat de Mar 37–41",
+        "pt": "Habitação no Consolat de Mar 37–41",
+        "es": "Vivienda en Consolat de Mar 37–41"
+      },
+      "en": {
+        "hook": "Facing the Llotja, two tiny houses on the Voltes dels Pintors were fused in a rehab. In which years?",
+        "more": "1995–1996. Their medieval ground-floor porches span about three metres on prismatic pillars; in 1790 cloth-dealer Francesc Serrallach rebuilt the nº 41 façade over the vaults."
+      },
+      "pt": {
+        "hook": "De frente à Llotja, duas casas miúdas nas Voltes dels Pintors foram fundidas numa reforma. Em quais anos?",
+        "more": "1995–1996. Os pórticos medievais do térreo têm cerca de três metros sobre pilares prismáticos; em 1790 o lojista de tecidos Francesc Serrallach reedificou a fachada do nº 41 sobre as voltas."
+      },
+      "es": {
+        "hook": "Frente a la Llotja, dos casas diminutas en las Voltes dels Pintors se fundieron en una rehabilitación. ¿En qué años?",
+        "more": "1995–1996. Sus porches medievales de planta baja abarcan unos tres metros sobre pilares prismáticos; en 1790 el tendero de telas Francesc Serrallach reedificó la fachada del nº 41 sobre las bóvedas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_Consolat_de_Mar%2C_37-41"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q18419329": {
+      "skip": "event: DOCfield documentary photography festival, not a walkable place"
+    },
+    "Q80684566": {
+      "skip": "event: Fotogramas de Plata 1952 ceremony, not a walkable place"
+    },
+    "Q18222678": {
+      "skip": "event: 1888 Workers' Congress (UGT founding), not a walkable place"
+    },
+    "Q89890604": {
+      "skip": "event: 36th Sant Jordi Cinema Awards (1992), not a walkable place"
+    },
+    "Q47166679": {
+      "title": {
+        "en": "Housing on Passeig del Born 16",
+        "pt": "Habitação no Passeig del Born 16",
+        "es": "Vivienda en el Passeig del Born 16"
+      },
+      "en": {
+        "hook": "This narrow Born plot keeps half a Gothic window on the top floor. Whose 1873 new-façade project was never built?",
+        "more": "Owner Vicenç Batlle's plan by architect Josep Oriol Mestres. The lower floors mix large ashlar pillars with small ordered blocks above."
+      },
+      "pt": {
+        "hook": "Este solar estreito do Born guarda meia janela gótica no último piso. De quem era o projeto de nova fachada de 1873 que nunca se fez?",
+        "more": "Do proprietário Vicenç Batlle, pelo arquiteto Josep Oriol Mestres. Os andares baixos misturam pilares de silharia grande com blocos pequenos ordenados acima."
+      },
+      "es": {
+        "hook": "Este solar estrecho del Born guarda media ventana gótica en el último piso. ¿De quién era el proyecto de nueva fachada de 1873 que nunca se hizo?",
+        "more": "Del propietario Vicenç Batlle, por el arquitecto Josep Oriol Mestres. Las plantas bajas mezclan pilares de sillería grande con bloques pequeños ordenados arriba."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Habitatge_al_passeig_del_Born%2C_16_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q125881574": {
+      "skip": "event: BioCultura organic fair (multi-city), not a walkable place"
+    },
+    "Q80685544": {
+      "skip": "event: Fotogramas de Plata 1951 ceremony, not a walkable place"
+    },
+    "Q80693976": {
+      "skip": "event: Fotogramas de Plata 1953 ceremony, not a walkable place"
+    },
+    "Q47166650": {
+      "title": {
+        "en": "Casa Jaume Valentí",
+        "pt": "Casa Jaume Valentí",
+        "es": "Casa Jaume Valentí"
+      },
+      "en": {
+        "hook": "On Llibreteria 13 the mezzanine opens with two round arches under a shared balcony. What fills the walls between the upper balconies?",
+        "more": "Terracotta floral designs between the first-to-third-floor balconies. Each upper floor otherwise has its own separate balcony."
+      },
+      "pt": {
+        "hook": "Na Llibreteria 13 o entressolo abre com dois arcos de meio ponto sob uma varanda contínua. O que preenche as paredes entre as varandas de cima?",
+        "more": "Desenhos florais em terracota entre as varandas do primeiro ao terceiro piso. Cada andar superior, fora isso, tem varanda própria."
+      },
+      "es": {
+        "hook": "En Llibreteria 13 el entresuelo abre con dos arcos de medio punto bajo un balcón corrido. ¿Qué llena los muros entre los balcones de arriba?",
+        "more": "Diseños florales de terracota entre los balcones del primero al tercer piso. Cada planta superior, por lo demás, tiene su propio balcón."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Jaume_Valent%C3%AD"
+      ],
+      "confidence": "medium (single Catalan source; no architect or build date in intro)"
+    },
+    "Q8463623": {
+      "skip": "event: 1379–1380 Catalan Cortes session, not a walkable place"
+    },
+    "Q89917517": {
+      "skip": "event: 40th Sant Jordi Cinema Awards (1996), not a walkable place"
+    },
+    "Q80334361": {
+      "skip": "event: Fotogramas de Plata 1964 ceremony, not a walkable place"
+    },
+    "Q69587965": {
+      "skip": "event: Fotogramas de Plata 1973 ceremony, not a walkable place"
+    },
+    "Q80211221": {
+      "skip": "event: Fotogramas de Plata 1968 ceremony, not a walkable place"
+    },
+    "Q6351622": {
+      "skip": "event: Fotogramas de Plata 1963 ceremony, not a walkable place"
+    },
+    "Q69499553": {
+      "skip": "event: Fotogramas de Plata 1976 ceremony, not a walkable place"
+    },
+    "Q80587115": {
+      "skip": "event: Fotogramas de Plata 1960 ceremony, not a walkable place"
+    }
+  }
+}

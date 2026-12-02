@@ -1,0 +1,89 @@
+{
+  "batch": "bcn-042",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q56400388": {
+      "skip": "event: Docs Barcelona documentary festival, not a walkable place"
+    },
+    "Q24074718": {
+      "skip": "event: Fire!! LGBT film festival, not a walkable place"
+    },
+    "Q6389201": {
+      "skip": "event: institutional Diada ceremony, not a fixed walkable place"
+    },
+    "Q15131262": {
+      "skip": "event: 1480–1481 Catalan Cortes session, not a walkable place"
+    },
+    "Q20103498": {
+      "skip": "event: Llum BCN light-arts festival, not a walkable place"
+    },
+    "Q59466726": {
+      "skip": "event: 1870 yellow-fever epidemic, not a walkable place"
+    },
+    "Q114878399": {
+      "skip": "event: 25th Manga Barcelona edition (2019), not a walkable place"
+    },
+    "Q11908871": {
+      "skip": "event: BccN Creative Commons Film Festival, not a walkable place"
+    },
+    "Q47166680": {
+      "title": {
+        "en": "Casa de la Passioneria",
+        "pt": "Casa de la Passioneria",
+        "es": "Casa de la Passioneria"
+      },
+      "en": {
+        "hook": "At Fossar de les Moreres 2–4 stands what began as Santa Maria del Mar's chapter hall. When was the first mass said here?",
+        "more": "In 1605, once the first nave was roofed. The 1511 request asked for a cloister linking to the church; that cloister was never finished. Memorial 1714 now sits here."
+      },
+      "pt": {
+        "hook": "No Fossar de les Moreres 2–4 fica o que começou como sala capitular de Santa Maria del Mar. Quando se celebrou a primeira missa aqui?",
+        "more": "Em 1605, quando a primeira nave já estava coberta. O pedido de 1511 pedia um claustro ligado à igreja; esse claustro nunca terminou. O Memorial 1714 fica aqui agora."
+      },
+      "es": {
+        "hook": "En Fossar de les Moreres 2–4 está lo que empezó como sala capitular de Santa Maria del Mar. ¿Cuándo se dijo aquí la primera misa?",
+        "more": "En 1605, cuando la primera nave ya estaba cubierta. La petición de 1511 pedía un claustro unido a la iglesia; ese claustro nunca se acabó. Memorial 1714 está aquí ahora."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_de_la_Passioneria_de_Santa_Maria_del_Mar"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "Memorial 1714 tenancy named in source may change: verify current use before speaking"
+    },
+    "Q116153383": {
+      "skip": "event: 28th Manga Barcelona edition (2022), not a walkable place"
+    },
+    "Q60197152": {
+      "skip": "event: second-hand book fair (annual since 1952), not a walkable place"
+    },
+    "Q86710928": {
+      "skip": "event: 1st Sant Jordi Cinema Awards (1957), not a walkable place"
+    },
+    "Q105777076": {
+      "skip": "event: 1921 League of Nations communications conference, not a walkable place"
+    },
+    "Q89277987": {
+      "skip": "event: 25th Sant Jordi Cinema Awards (1981), not a walkable place"
+    },
+    "Q8351243": {
+      "skip": "event: 1446–1448 Catalan Cortes session, not a walkable place"
+    },
+    "Q8351229": {
+      "skip": "event: 1358 Catalan Cortes session, not a walkable place"
+    },
+    "Q1420399": {
+      "skip": "institution/prize: Seix Barral Biblioteca Breve award, not a walkable place"
+    },
+    "Q8351285": {
+      "skip": "event: 1367–1368 Vilafranca–Barcelona Cortes, not a walkable place"
+    },
+    "Q11904249": {
+      "skip": "anecdote about Companys at Casa dels Canonges, not a walkable place story"
+    },
+    "Q60024829": {
+      "skip": "event: 21 Dec 2018 Council of Ministers at Llotja, not a walkable place"
+    }
+  }
+}
