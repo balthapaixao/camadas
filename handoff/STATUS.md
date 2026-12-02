@@ -14,11 +14,6 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 - **Lisbon complete in style 2**: all 144 places with text, Kokoro audio in pt, en and es (PRs #31, #32).
 - Barcelona style 2 on `main`: 16 walk places with audio; 60 more on `balthazar/audio-bcn`. Kokoro runs on the Mac (`.venv-tts`, Python 3.12.14).
 
-## Live
-- App: https://balthapaixao.github.io/camadas/ — **v3.8** on `main`. Memory: Lisbon 203 places with text, Barcelona 1,732; `reviewed: false`.
-- **Lisbon complete in style 2**: all 144 places with text, Kokoro audio in pt, en and es (PRs #31, #32).
-- Barcelona style 2 on `main`: 16 walk places with audio; 60 more on `balthazar/audio-bcn`. Kokoro runs on the Mac (`.venv-tts`, Python 3.12.14).
-
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
