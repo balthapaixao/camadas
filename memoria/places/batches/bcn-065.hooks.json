@@ -1,0 +1,334 @@
+{
+ "batch": "bcn-065",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q11952309": {
+   "title": {
+    "en": "Torre de les Aigües (Eixample)",
+    "pt": "Torre de les Aigües (Eixample)",
+    "es": "Torre de les Aigües (Eixample)"
+   },
+   "en": {
+    "hook": "Inside the Roger de Llúria–Consell de Cent block Josep Oriol Mestres designed a 24 m hexagonal water tower. Why did the city architect first refuse it?",
+    "more": "It topped the Eixample's 20 m height limit. Mayor Lluís Rodríguez Téllez allowed it in May 1867 so tall houses could still get pressure."
+   },
+   "pt": {
+    "hook": "Dentro do quarteirão Roger de Llúria–Consell de Cent Josep Oriol Mestres projetou uma torre hexagonal de 24 m. Por que o arquiteto municipal recusou primeiro?",
+    "more": "Ultrapassava o limite de 20 m do Eixample. O prefeito Lluís Rodríguez Téllez autorizou em maio de 1867 para haver pressão nos prédios altos."
+   },
+   "es": {
+    "hook": "Dentro de la manzana Roger de Llúria–Consell de Cent Josep Oriol Mestres proyectó una torre hexagonal de 24 m. ¿Por qué la rechazó primero el arquitecto municipal?",
+    "more": "Superaba el límite de 20 m del Eixample. El alcalde Lluís Rodríguez Téllez la permitió en mayo de 1867 para dar presión a las casas altas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Torre_de_les_Aig%C3%BCes_%28Eixample%29",
+    "https://es.wikipedia.org/wiki/Jardines_de_la_Torre_de_les_Aig%C3%BCes"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q81100427": {
+   "title": {
+    "en": "Casa-fàbrica Saguí",
+    "pt": "Casa-fábrica Saguí",
+    "es": "Casa-fábrica Saguí"
+   },
+   "en": {
+    "hook": "At Rambla 12–16 Josep Francesc Saguí ran a calico factory that had 25 looms in 1768. How many looms within a year?",
+    "more": "Forty-eight. After the lower Rambla wall came down in 1776 he rebuilt to 90 palms high in 1786 under the new boulevard rules."
+   },
+   "pt": {
+    "hook": "Na Rambla 12–16 Josep Francesc Saguí tinha uma fábrica de indianas com 25 teares em 1768. Quantos teares em um ano?",
+    "more": "Quarenta e oito. Após a queda da muralha baixa da Rambla em 1776, reedificou até 90 palmos em 1786 sob as novas regras do bulevar."
+   },
+   "es": {
+    "hook": "En Rambla 12–16 Josep Francesc Saguí tenía una fábrica de indianas con 25 telares en 1768. ¿Cuántos telares en un año?",
+    "more": "Cuarenta y ocho. Tras derribarse la muralla baja de la Rambla en 1776, reedificó hasta 90 palmos en 1786 bajo las nuevas normas del bulevar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sagu%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19367828": {
+   "skip": "disappeared: Casa-fàbrica Llenas on Sadurní 11 and Robador 28–30; buildings gone"
+  },
+  "Q113801800": {
+   "title": {
+    "en": "Casa Codorniu",
+    "pt": "Casa Codorniu",
+    "es": "Casa Codorniu"
+   },
+   "en": {
+    "hook": "At Rambla 10 the Codorniu brothers built beside Salvador de March's house right after the 1776 wall demolition, with architect Joan Soler i Faneca.",
+    "more": "Under the Republic it housed the CADCI, cannonaded on 6 October 1934. After the Civil War a union school sat here until 1971; today one UGT seat."
+   },
+   "pt": {
+    "hook": "Na Rambla 10 os irmãos Codorniu construíram junto à casa de Salvador de March logo após a demolição da muralha em 1776, com Joan Soler i Faneca.",
+    "more": "Na República sediou o CADCI, canhoneado em 6 de outubro de 1934. Após a Guerra Civil houve escola sindical até 1971; hoje é uma sede da UGT."
+   },
+   "es": {
+    "hook": "En Rambla 10 los hermanos Codorniu construyeron junto a la casa de Salvador de March tras el derribo de la muralla en 1776, con Joan Soler i Faneca.",
+    "more": "En la República alojó el CADCI, cañoneado el 6 de octubre de 1934. Tras la Guerra Civil hubo escuela sindical hasta 1971; hoy es una sede de UGT."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Codorniu"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1934 CADCI attack and Civil War aftermath: serious tone, no guessing question, no political side",
+   "validity": "UGT occupancy: verify current use"
+  },
+  "Q124471158": {
+   "title": {
+    "en": "Casa-fàbrica Pagès",
+    "pt": "Casa-fábrica Pagès",
+    "es": "Casa-fábrica Pagès"
+   },
+   "en": {
+    "hook": "At Ronda de Sant Antoni 66 tanner Rafael Pagès built a factory-house by Josep Oriol Mestres. In which year did he seek the permit?",
+    "more": "1854. Press ads in 1856 offered large stables and a yard suited to factory, dye-works or warehouses facing the land wall."
+   },
+   "pt": {
+    "hook": "Na Ronda de Sant Antoni 66 o curtidor Rafael Pagès ergueu uma casa-fábrica de Josep Oriol Mestres. Em que ano pediu a licença?",
+    "more": "1854. Anúncios de 1856 ofereciam coches grandes e pátio para fábrica, tinturaria ou armazéns de frente à muralha."
+   },
+   "es": {
+    "hook": "En Ronda de Sant Antoni 66 el curtidor Rafael Pagès alzó una casa-fábrica de Josep Oriol Mestres. ¿En qué año pidió la licencia?",
+    "more": "1854. Anuncios de 1856 ofrecían cuadras grandes y patio para fábrica, tintorería o almacenes frente a la muralla."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pag%C3%A8s"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170769": {
+   "title": {
+    "en": "Grup Escolar Pere Vila",
+    "pt": "Grupo Escolar Pere Vila",
+    "es": "Grupo Escolar Pere Vila"
+   },
+   "en": {
+    "hook": "On Passeig de Lluís Companys this municipal school by Josep Goday was funded by Pere Vila i Codina's gift. When did it finally open?",
+    "more": "29 March 1931, after works begun in 1922 stalled under Primo de Rivera's dictatorship. The project dated 1918–19 and was approved in 1920."
+   },
+   "pt": {
+    "hook": "No Passeig de Lluís Companys esta escola municipal de Josep Goday foi paga com a doação de Pere Vila i Codina. Quando enfim abriu?",
+    "more": "29 de março de 1931, após obras iniciadas em 1922 pararem na ditadura de Primo de Rivera. O projeto é de 1918–19, aprovado em 1920."
+   },
+   "es": {
+    "hook": "En Passeig de Lluís Companys esta escuela municipal de Josep Goday se financió con la donación de Pere Vila i Codina. ¿Cuándo abrió por fin?",
+    "more": "El 29 de marzo de 1931, tras obras iniciadas en 1922 paradas bajo la dictadura de Primo de Rivera. El proyecto es de 1918–19, aprobado en 1920."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Grup_Escolar_Pere_Vila"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q24341148": {
+   "title": {
+    "en": "London Bar",
+    "pt": "London Bar",
+    "es": "London Bar"
+   },
+   "en": {
+    "hook": "At Nou de la Rambla 34 this listed pub keeps a Modernista interior. What material and décor mark the older bar counter?",
+    "more": "Multicoloured marble with floral low-reliefs matching the dado; a later wood counter and hydraulic mosaic floor complete the room."
+   },
+   "pt": {
+    "hook": "Na Nou de la Rambla 34 este pub catalogado guarda um interior modernista. Que material e decoração marcam a barra mais antiga?",
+    "more": "Mármore multicolor com flores em baixo-relevo alinhadas ao rodapé; uma barra de madeira posterior e mosaico hidráulico completam o salão."
+   },
+   "es": {
+    "hook": "En Nou de la Rambla 34 este pub catalogado guarda un interior modernista. ¿Qué material y decoración marcan la barra más antigua?",
+    "more": "Mármol multicolor con flores en bajorrelieve acordes al zócalo; una barra de madera posterior y mosaico hidráulico completan el local."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/London_Bar"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: verify still open"
+  },
+  "Q47170527": {
+   "title": {
+    "en": "Casa Domènec Call",
+    "pt": "Casa Domènec Call",
+    "es": "Casa Domènec Call"
+   },
+   "en": {
+    "hook": "At Diputació 300 and Bruc lawyer Domènec Call hired Joan Bruguera for this pair of houses in 1886. How do the upper floors meet the chamfer?",
+    "more": "They pull back into façades square to the streets, meeting in a stair tower, while ground and mezzanine follow the chamfer line."
+   },
+   "pt": {
+    "hook": "Na Diputació 300 e Bruc o advogado Domènec Call contratou Joan Bruguera para este par de casas em 1886. Como os andares altos encontram o chaflán?",
+    "more": "Recuam em fachadas perpendiculares às ruas, encontrando-se numa torre de escada, enquanto térreo e entressolo seguem o chaflán."
+   },
+   "es": {
+    "hook": "En Diputació 300 y Bruc el abogado Domènec Call encargó a Joan Bruguera este par de casas en 1886. ¿Cómo encuentran el chaflán los pisos altos?",
+    "more": "Se retiran en fachadas perpendiculares a las calles y confluyen en una torre de escalera; planta baja y entresuelo siguen el chaflán."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Dom%C3%A8nec_Call"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114797740": {
+   "skip": "disappeared: Balneari Grau-Bassas on Lluna/Guifré; buildings gone"
+  },
+  "Q11912921": {
+   "title": {
+    "en": "Cases Cerdà",
+    "pt": "Cases Cerdà",
+    "es": "Casas Cerdà"
+   },
+   "en": {
+    "hook": "At Consell de Cent and Roger de Llúria these national-heritage houses follow original Cerdà rules. How deep is the building from street to rear?",
+    "more": "Only about 10 m for ventilation. Josep Cerdà i Soler promoted them in 1863; three of four chamfer houses survive after a 1960s replacement."
+   },
+   "pt": {
+    "hook": "Na Consell de Cent e Roger de Llúria estas casas de patrimônio nacional seguem as regras originais de Cerdà. Qual a profundidade rua–fundos?",
+    "more": "Só cerca de 10 m para ventilação. Josep Cerdà i Soler as promoveu em 1863; três das quatro do chaflán restam após substituição nos anos 1960."
+   },
+   "es": {
+    "hook": "En Consell de Cent y Roger de Llúria estas casas de patrimonio nacional siguen las reglas originales de Cerdà. ¿Qué profundidad hay de calle a trasera?",
+    "more": "Solo unos 10 m para ventilación. Josep Cerdà i Soler las impulsó en 1863; tres de las cuatro del chaflán sobreviven tras un reemplazo en los 1960."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Cerd%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113203569": {
+   "title": {
+    "en": "Casa Edmond Bebié",
+    "pt": "Casa Edmond Bebié",
+    "es": "Casa Edmond Bebié"
+   },
+   "en": {
+    "hook": "On Gran Via at Girona Edmond Bebié had Miquel Madorell remodel this corner house as company HQ. In which year?",
+    "more": "1923, adding a floor, wrought-iron balconies and a mixtilinear crown. The main-door grille shows the initials E.B. and a Bebié medallion."
+   },
+   "pt": {
+    "hook": "Na Gran Via com Girona Edmond Bebié mandou Miquel Madorell reformar esta casa de esquina como sede. Em que ano?",
+    "more": "1923, com mais um andar, balcões de ferro e coroamento mixtilíneo. A grade da porta mostra as iniciais E.B. e um medalhão Bebié."
+   },
+   "es": {
+    "hook": "En Gran Via con Girona Edmond Bebié encargó a Miquel Madorell reformar esta casa de esquina como sede. ¿En qué año?",
+    "more": "1923, con un piso más, balcones de hierro y coronamiento mixtilíneo. La reja de la puerta muestra las iniciales E.B. y un medallón Bebié."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Edmond_Bebi%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112207207": {
+   "skip": "disappeared: Casa-fàbrica Amat-Llopis on Marquès de Barberà 14–16; buildings gone"
+  },
+  "Q123309006": {
+   "skip": "disappeared: Casa Vedruna on Carrer de l'Hospital; demolished mid-19th century by the widow"
+  },
+  "Q47170835": {
+   "title": {
+    "en": "Mercat de la Barceloneta",
+    "pt": "Mercado de la Barceloneta",
+    "es": "Mercado de la Barceloneta"
+   },
+   "en": {
+    "hook": "Antoni Rovira i Trias opened this iron market in 1884 on Plaça del Poeta Boscà; Josep Miàs led the 2002–2007 full remodel.",
+    "more": "Much of the old wrought-iron frame was kept. Civil War bombings had partially destroyed the building before that rebuild."
+   },
+   "pt": {
+    "hook": "Antoni Rovira i Trias inaugurou este mercado de ferro em 1884 na Plaça del Poeta Boscà; Josep Miàs liderou a reforma de 2002–2007.",
+    "more": "Manteve-se boa parte da estrutura de ferro forjado. Bombardeios da Guerra Civil tinham destruído o edifício em parte antes dessa reforma."
+   },
+   "es": {
+    "hook": "Antoni Rovira i Trias inauguró este mercado de hierro en 1884 en Plaça del Poeta Boscà; Josep Miàs lideró la reforma de 2002–2007.",
+    "more": "Se conservó buena parte de la estructura de hierro forjado. Bombardeos de la Guerra Civil habían destruido el edificio en parte antes de esa reforma."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mercat_de_la_Barceloneta"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Civil War bombing damage: serious tone, no guessing question, no political side"
+  },
+  "Q43377322": {
+   "skip": "disappeared: Cine Barcino (1964–1981) on Maquinista 46, Barceloneta"
+  },
+  "Q114797450": {
+   "title": {
+    "en": "Casa-fàbrica Malibran",
+    "pt": "Casa-fábrica Malibran",
+    "es": "Casa-fábrica Malibran"
+   },
+   "en": {
+    "hook": "At Lluna 14 / Guifré 11 Dolors Martinon built this elastic-rubber factory-house in 1857. Which master builder signed the project?",
+    "more": "Francesc Joan Batlle. Husband Joan Artur Malibran moved La Constancia here and showed at the 1860 Industrial Exhibition as Malibran i Fill."
+   },
+   "pt": {
+    "hook": "Na Lluna 14 / Guifré 11 Dolors Martinon ergueu esta casa-fábrica de borracha elástica em 1857. Qual mestre assinou o projeto?",
+    "more": "Francesc Joan Batlle. O marido Joan Artur Malibran trouxe La Constancia e apresentou-se na Exposição Industrial de 1860 como Malibran i Fill."
+   },
+   "es": {
+    "hook": "En Lluna 14 / Guifré 11 Dolors Martinon alzó esta casa-fábrica de goma elástica en 1857. ¿Qué maestro firmó el proyecto?",
+    "more": "Francesc Joan Batlle. El marido Joan Artur Malibran trasladó La Constancia y se presentó en la Exposición Industrial de 1860 como Malibran i Fill."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Malibran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113997529": {
+   "title": {
+    "en": "Casa-fàbrica La Paloma",
+    "pt": "Casa-fábrica La Paloma",
+    "es": "Casa-fábrica La Paloma"
+   },
+   "en": {
+    "hook": "On Tigre, Sant Vicenç and La Paloma this Raval factory-house sits on streets opened from 1839. Who first planned an unfinished block of houses here in 1845?",
+    "more": "Architect Josep Fontserè i Domènech, for carpenter Eulogi Soler on a 40,000-palm plot between Lleó, Paloma, Cérvol and Tigre."
+   },
+   "pt": {
+    "hook": "Na Tigre, Sant Vicenç e La Paloma esta casa-fábrica do Raval fica em ruas abertas desde 1839. Quem planejou um quarteirão inacabado aqui em 1845?",
+    "more": "O arquiteto Josep Fontserè i Domènech, para o carpinteiro Eulogi Soler num lote de 40.000 palmos entre Lleó, Paloma, Cérvol e Tigre."
+   },
+   "es": {
+    "hook": "En Tigre, Sant Vicenç y La Paloma esta casa-fábrica del Raval está en calles abiertas desde 1839. ¿Quién planeó una manzana inacabada aquí en 1845?",
+    "more": "El arquitecto Josep Fontserè i Domènech, para el carpintero Eulogi Soler en un solar de 40.000 palmos entre Lleó, Paloma, Cérvol y Tigre."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_La_Paloma"
+   ],
+   "confidence": "medium (single Catalan source; article truncated)"
+  },
+  "Q115480032": {
+   "skip": "disappeared: Casa Joan Baqué on Sadurní/Sant Rafael; demolished in early-21st-century Illa Robador renewal"
+  },
+  "Q123138586": {
+   "title": {
+    "en": "Parallamps Torrente",
+    "pt": "Parallamps Torrente",
+    "es": "Pararrayos Torrente"
+   },
+   "en": {
+    "hook": "At Marquès de Barberà 21 this shop has made lightning rods since Josep Torrente bought Miquel Sebastià's business in 1889. When did it move to number 21?",
+    "more": "1894. By 2011 Torrente Tecno Industrial fitted about 300 rods a year and maintained some 400 installations."
+   },
+   "pt": {
+    "hook": "No Marquès de Barberà 21 esta loja faz para-raios desde que Josep Torrente comprou o negócio de Miquel Sebastià em 1889. Quando foi para o 21?",
+    "more": "1894. Em 2011 a Torrente Tecno Industrial instalava cerca de 300 para-raios por ano e mantinha umas 400 instalações."
+   },
+   "es": {
+    "hook": "En Marquès de Barberà 21 esta tienda hace pararrayos desde que Josep Torrente compró el negocio de Miquel Sebastià en 1889. ¿Cuándo pasó al 21?",
+    "more": "1894. En 2011 Torrente Tecno Industrial instalaba unos 300 pararrayos al año y mantenía unas 400 instalaciones."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Parallamps_Torrente"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living business: verify still operating as Torrente"
+  },
+  "Q99509337": {
+   "skip": "wrong coordinates / moved object: El Negre de la Riba figurehead is at Museu Marítim since 1934 donation, not on Andrea Dòria façade"
+  }
+ }
+}
