@@ -1,0 +1,478 @@
+{
+ "batch": "bcn-r004",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q122733393",
+   "walk_m": 80,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Casa Bonaventura Isern",
+     "pt": "Casa Bonaventura Isern",
+     "es": "Casa Bonaventura Isern"
+    },
+    "en": {
+     "hook": "On Parlament 34, Antoni Rovira i Rabassa built this house in 1881–1883 for 150,000 pesetas. Who was the wealthy client from Sant Pol de Mar?",
+     "more": "Bonaventura Isern i Ramon, married to Pau Roqueta. Her brother Tomàs had run clothing shops called A la ciudad de Barcelona."
+    },
+    "pt": {
+     "hook": "No Parlament 34, Antoni Rovira i Rabassa ergueu esta casa em 1881–1883 por 150.000 pesetas. Quem era a cliente rica de Sant Pol de Mar?",
+     "more": "Bonaventura Isern i Ramon, casada com Pau Roqueta. O irmão Tomàs tivera lojas de roupa chamadas A la ciudad de Barcelona."
+    },
+    "es": {
+     "hook": "En Parlament 34, Antoni Rovira i Rabassa levantó esta casa en 1881–1883 por 150.000 pesetas. ¿Quién era la cliente rica de Sant Pol de Mar?",
+     "more": "Bonaventura Isern i Ramon, casada con Pau Roqueta. Su hermano Tomàs había tenido tiendas de ropa llamadas A la ciudad de Barcelona."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Isern"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q116980323",
+   "walk_m": 81,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Fàbrica Moreno Olivella",
+     "pt": "Fàbrica Moreno Olivella",
+     "es": "Fábrica Moreno Olivella"
+    },
+    "en": {
+     "hook": "In 1881 nail-maker Andreu Olivella put an 18 CV steam boiler in a Parlament 30 shed. Who enlarged the plant in 1907–1917?",
+     "more": "Daughter Antònia with husband Laureano Moreno, to architect Josep Amargós's plans. By the 1940s Numbar espresso makers shared the premises."
+    },
+    "pt": {
+     "hook": "Em 1881 o fabricante de pregos Andreu Olivella pôs uma caldeira de 18 CV num galpão do Parlament 30. Quem ampliou a fábrica em 1907–1917?",
+     "more": "A filha Antònia com o marido Laureano Moreno, segundo planos de Josep Amargós. Nos anos 1940 a Numbar de cafeteiras expresso dividia o espaço."
+    },
+    "es": {
+     "hook": "En 1881 el fabricante de clavos Andreu Olivella puso una caldera de 18 CV en una nave del Parlament 30. ¿Quién amplió la fábrica en 1907–1917?",
+     "more": "La hija Antònia con su marido Laureano Moreno, según planos de Josep Amargós. En los años 1940 Numbar de cafeteras expreso compartía las instalaciones."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Moreno_Olivella"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170545",
+   "walk_m": 85,
+   "layer": 3,
+   "sources_file": "bcn-075.json",
+   "current": {
+    "title": {
+     "en": "Casa Leandre Bou",
+     "pt": "Casa Leandre Bou",
+     "es": "Casa Leandre Bou"
+    },
+    "en": {
+     "hook": "Builder Leandre Bou ordered this Enric Granados–València corner from Antoni Serrallach in 1902. What did the 1925 reform add?",
+     "more": "A mansard storey by Josep Domènech i Mansana for Sofia Mansana. Semicircular glazed tribunes with trilobed lintels run up the façade beside the central door under a balustraded balcony."
+    },
+    "pt": {
+     "hook": "O construtor Leandre Bou encomendou esta esquina Enric Granados–València a Antoni Serrallach em 1902. O que a reforma de 1925 acrescentou?",
+     "more": "Uma mansarda de Josep Domènech i Mansana para Sofia Mansana. Tribunas semicirculares envidraçadas com lintéis trilobados sobem a fachada junto à porta central sob balcão com balaustrada."
+    },
+    "es": {
+     "hook": "El constructor Leandre Bou encargó esta esquina Enric Granados–València a Antoni Serrallach en 1902. ¿Qué añadió la reforma de 1925?",
+     "more": "Una mansarda de Josep Domènech i Mansana para Sofia Mansana. Tribunas semicirculares acristaladas con dinteles trilobulados suben la fachada junto a la puerta central bajo balcón con balaustrada."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Leandre_Bou"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q112724392",
+   "walk_m": 85,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Padrós-Romeu",
+     "pt": "Casa-fábrica Padrós-Romeu",
+     "es": "Casa-fábrica Padrós-Romeu"
+    },
+    "en": {
+     "hook": "In 1864 Felip Padrós built an Eixample house-factory with an 8 CV steam boiler on Floridablanca and Villarroel. Who bought it in 1874?",
+     "more": "Francesc Romeu i Tort, when the print works still paid tax on one cylinder and two shearing machines. The buildings later disappeared."
+    },
+    "pt": {
+     "hook": "Em 1864 Felip Padrós ergueu uma casa-fábrica do Eixample com caldeira de 8 CV em Floridablanca e Villarroel. Quem a comprou em 1874?",
+     "more": "Francesc Romeu i Tort, quando a estamparia ainda tributava um cilindro e duas tondoseiras. Os edifícios desapareceram depois."
+    },
+    "es": {
+     "hook": "En 1864 Felip Padrós alzó una casa-fábrica del Eixample con caldera de 8 CV en Floridablanca y Villarroel. ¿Quién la compró en 1874?",
+     "more": "Francesc Romeu i Tort, cuando la estampación aún tributaba un cilindro y dos tondosas. Los edificios desaparecieron después."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Padr%C3%B3s-Romeu"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q20054366",
+   "walk_m": 88,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Porxo de Sant Antoni Abat",
+     "pt": "Porxo de Sant Antoni Abat",
+     "es": "Porche de Sant Antoni Abat"
+    },
+    "en": {
+     "hook": "This porch on Carrer de Sant Antoni Abat is what remains of a church destroyed in the Civil War, now inside Escola Pia de Sant Antoni.",
+     "more": "Antonians ran a hospital and convent by the wall from the 15th century; Piarists took over in 1806. Tragic Week fire in 1909 and Civil War destruction left this porch as BCIL."
+    },
+    "pt": {
+     "hook": "Este alpendre no Carrer de Sant Antoni Abat é o que resta de uma igreja destruída na Guerra Civil, hoje dentro da Escola Pia de Sant Antoni.",
+     "more": "Antonianos tiveram hospital e convento junto à muralha desde o século XV; escolápios assumiram em 1806. O fogo da Setmana Tràgica de 1909 e a Guerra Civil deixaram este porxo como BCIL."
+    },
+    "es": {
+     "hook": "Este porche en el Carrer de Sant Antoni Abat es lo que queda de una iglesia destruida en la Guerra Civil, hoy dentro de la Escola Pia de Sant Antoni.",
+     "more": "Antonianos tuvieron hospital y convento junto a la muralla desde el siglo XV; escolapios asumieron en 1806. El fuego de la Setmana Tràgica de 1909 y la Guerra Civil dejaron este porche como BCIL."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Porxo_de_Sant_Antoni_Abat"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "Civil War and Tragic Week destruction of the church: serious tone, no guessing question"
+   }
+  },
+  {
+   "id": "Q23865803",
+   "walk_m": 90,
+   "layer": 2,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Casa Granell (Gran Via)",
+     "pt": "Casa Granell (Gran Via)",
+     "es": "Casa Granell (Gran Via)"
+    },
+    "en": {
+     "hook": "At Gran Via 582 modernist architect Jeroni Ferran Granell designed this house in 1902 as owner. What closes the right-hand bay?",
+     "more": "A polygonal glass bay window rising through the three lower floors. Stone, ceramic and glass and plant motifs mark the façade."
+    },
+    "pt": {
+     "hook": "Na Gran Via 582 o arquiteto modernista Jeroni Ferran Granell projetou esta casa em 1902 como dono. O que fecha o eixo da direita?",
+     "more": "Uma tribuna poligonal de vidro nos três andares inferiores. Pedra, cerâmica e vidro e motivos vegetais marcam a fachada."
+    },
+    "es": {
+     "hook": "En Gran Via 582 el arquitecto modernista Jeroni Ferran Granell proyectó esta casa en 1902 como propietario. ¿Qué cierra el eje derecho?",
+     "more": "Una tribuna poligonal de vidrio en los tres pisos inferiores. Piedra, cerámica y vidrio y motivos vegetales marcan la fachada."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Granell_%28Gran_Via%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q52696529",
+   "walk_m": 93,
+   "layer": 1,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Edifici Cedimatexsa",
+     "pt": "Edificio Cedimatexsa",
+     "es": "Edificio Cedimatexsa"
+    },
+    "en": {
+     "hook": "At Rambla de Catalunya 34 this 1896 block, also called Casa Argelich, became a horror film set after REC (2007). About how many shoots has it hosted?",
+     "more": "Almost a hundred. Floors were dwellings until 2004; owner Jaume Argelich Twose then rented it as a standing film location."
+    },
+    "pt": {
+     "hook": "Na Rambla de Catalunya 34 este prédio de 1896, também Casa Argelich, virou set de terror após REC (2007). Cerca de quantas filmagens já hospedou?",
+     "more": "Quase cem. Os andares foram moradias até 2004; o dono Jaume Argelich Twose depois o alugou como plató permanente."
+    },
+    "es": {
+     "hook": "En Rambla de Catalunya 34 este edificio de 1896, también Casa Argelich, se volvió set de terror tras REC (2007). ¿Unas cuántas filmaciones ha alojado?",
+     "more": "Casi un centenar. Los pisos fueron viviendas hasta 2004; el dueño Jaume Argelich Twose luego lo alquiló como plató permanente."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Edificio_Cedimatexsa"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "abandoned film location: verify still used for shoots"
+   }
+  },
+  {
+   "id": "Q123953846",
+   "walk_m": 97,
+   "layer": 3,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "La Cotonera",
+     "pt": "La Cotonera",
+     "es": "La Cotonera"
+    },
+    "en": {
+     "hook": "Part of this house-factory still stands on Ferlandina, Sant Vicenç and Paloma. Who put a 16 CV steam engine here in 1841?",
+     "more": "Dyer Pau Puech, who bought the plot from Lloberas and Soley and spun wool with a Diot (Lyon) engine. In 1845 he sold the building and engine to Santiago Poch and partners."
+    },
+    "pt": {
+     "hook": "Parte desta casa-fábrica ainda está em Ferlandina, Sant Vicenç e Paloma. Quem instalou aqui um vapor de 16 CV em 1841?",
+     "more": "O tintureiro Pau Puech, que comprou o lote a Lloberas e Soley e fiava lã com um motor Diot (Lyon). Em 1845 vendeu o prédio e o motor a Santiago Poch e sócios."
+    },
+    "es": {
+     "hook": "Parte de esta casa-fábrica aún está en Ferlandina, Sant Vicenç y Paloma. ¿Quién puso aquí un vapor de 16 CV en 1841?",
+     "more": "El tintorero Pau Puech, que compró el solar a Lloberas y Soley y hilaba lana con un motor Diot (Lyon). En 1845 vendió el edificio y el motor a Santiago Poch y socios."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/La_Cotonera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q18006432",
+   "walk_m": 104,
+   "layer": 3,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Ronda de Sant Pau",
+     "pt": "Ronda de Sant Pau",
+     "es": "Ronda de San Pablo"
+    },
+    "en": {
+     "hook": "This ring road between Raval and Sant Antoni follows the 1389 wall line from Paral·lel to Ronda de Sant Antoni. What medieval gate does the name recall?",
+     "more": "An old Sant Pau portal opened seasonally near the street of the same name. The Raval wall grew here between the 14th and 15th centuries."
+    },
+    "pt": {
+     "hook": "Esta via entre Raval e Sant Antoni segue a muralha de 1389 do Paral·lel à Ronda de Sant Antoni. Que portal medieval o nome recorda?",
+     "more": "Um antigo portal de Sant Pau aberto por temporadas perto da rua homônima. A muralha do Raval cresceu aqui entre os séculos XIV e XV."
+    },
+    "es": {
+     "hook": "Esta ronda entre Raval y Sant Antoni sigue la muralla de 1389 desde Paral·lel hasta Ronda de Sant Antoni. ¿Qué portal medieval recuerda el nombre?",
+     "more": "Un antiguo portal de Sant Pau abierto a temporadas cerca de la calle homónima. La muralla del Raval creció aquí entre los siglos XIV y XV."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Ronda_de_San_Pablo"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q5754097",
+   "walk_m": 108,
+   "layer": 2,
+   "sources_file": "bcn-050.json",
+   "current": {
+    "title": {
+     "en": "Casa Berenguer",
+     "pt": "Casa Berenguer",
+     "es": "Casa Berenguer"
+    },
+    "en": {
+     "hook": "On Diputació 246, textile firm Sobrinos de Berenguer had Bonaventura Bassegoda design this rental block in 1907–08. What prize did it win in 1910?",
+     "more": "Third mention in the City's artistic buildings contest. Mid-century the neo-Gothic side turrets came down; a 1990 rehab kept ceilings and wood floors."
+    },
+    "pt": {
+     "hook": "Na Diputació 246, a têxtil Sobrinos de Berenguer encarregou Bonaventura Bassegoda deste bloco de aluguel em 1907–08. Que prêmio ganhou em 1910?",
+     "more": "Terceira menção no concurso de edifícios artísticos da Câmara. No meio do século XX caíram as torretas neogóticas; a reforma de 1990 manteve tetos e pisos de madeira."
+    },
+    "es": {
+     "hook": "En Diputació 246, la textil Sobrinos de Berenguer encargó a Bonaventura Bassegoda este bloque de alquiler en 1907–08. ¿Qué premio ganó en 1910?",
+     "more": "Tercera mención en el concurso de edificios artísticos del Ayuntamiento. A mediados del siglo XX cayeron las torretas neogóticas; la reforma de 1990 conservó techos y suelos de madera."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Berenguer",
+     "https://es.wikipedia.org/wiki/Casa_Berenguer"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q22667225",
+   "walk_m": 109,
+   "layer": 2,
+   "sources_file": "bcn-071.json",
+   "current": {
+    "title": {
+     "en": "Plaça del Doctor Letamendi",
+     "pt": "Praça del Doctor Letamendi",
+     "es": "Plaza del Doctor Letamendi"
+    },
+    "en": {
+     "hook": "This Eixample square at Aragó and Enric Granados honours doctor-poet Josep de Letamendi. What fable does the 1913 fountain show?",
+     "more": "Eduard B. Alentorn's Font de la Pagesa cast the milkmaid who dreams of profits and drops her jug—one of three Commission d'Eixample bronzes."
+    },
+    "pt": {
+     "hook": "Esta praça do Eixample em Aragó e Enric Granados homenageia o médico-poeta Josep de Letamendi. Que fábula mostra a fonte de 1913?",
+     "more": "A Font de la Pagesa de Eduard B. Alentorn mostra a leiteira que sonha com o lucro e deixa cair o cântaro—um de três bronzes da Comissió d'Eixample."
+    },
+    "es": {
+     "hook": "Esta plaza del Eixample en Aragó y Enric Granados honra al médico-poeta Josep de Letamendi. ¿Qué fábula muestra la fuente de 1913?",
+     "more": "La Font de la Pagesa de Eduard B. Alentorn muestra a la lechera que sueña con las ganancias y pierde el cántaro: una de tres bronces de la Comisión del Ensanche."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Doctor_Letamendi",
+     "https://es.wikipedia.org/wiki/Plaza_del_Doctor_Letamendi"
+    ],
+    "confidence": "high (ca/es agree on fountain and dedicatee)"
+   }
+  },
+  {
+   "id": "Q119744332",
+   "walk_m": 110,
+   "layer": 3,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Domènec Solà",
+     "pt": "Casa-fábrica Domènec Solà",
+     "es": "Casa-fábrica Domènec Solà"
+    },
+    "en": {
+     "hook": "On Sant Erasme, Domènec Solà moved his Escudo de Hierro press works from Carme in 1857. Who leased him the Ca l'Erasme plot?",
+     "more": "Erasme de Janer i de Gònima. Master builder Antoni Valls i Galí signed the house-factory; Solà kept dwelling and office on Rambla de Sant Josep 12."
+    },
+    "pt": {
+     "hook": "Em Sant Erasme, Domènec Solà mudou a oficina Escudo de Hierro da Carme em 1857. Quem lhe arrendou o lote de Ca l'Erasme?",
+     "more": "Erasme de Janer i de Gònima. O mestre de obras Antoni Valls i Galí assinou a casa-fábrica; Solà manteve moradia e escritório na Rambla de Sant Josep 12."
+    },
+    "es": {
+     "hook": "En Sant Erasme, Domènec Solà trasladó el taller Escudo de Hierro desde Carme en 1857. ¿Quién le arrendó el solar de Ca l'Erasme?",
+     "more": "Erasme de Janer i de Gònima. El maestro de obras Antoni Valls i Galí firmó la casa-fábrica; Solà mantuvo vivienda y despacho en la Rambla de Sant Josep 12."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dom%C3%A8nec_Sol%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11917345",
+   "walk_m": 112,
+   "layer": 2,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Anti-Tuberculosis Dispensary",
+     "pt": "Dispensário Antituberculoso",
+     "es": "Dispensario Antituberculoso"
+    },
+    "en": {
+     "hook": "In 1934 the republican Generalitat asked GATCPAC architects for a Raval TB clinic. Who led the design trio?",
+     "more": "Josep Lluís Sert, Josep Torres i Clavé and Joan Baptista Subirana. Finished in the Civil War, it is now CAP Raval Nord."
+    },
+    "pt": {
+     "hook": "Em 1934 a Generalitat republicana pediu aos arquitetos do GATCPAC um dispensário de TB no Raval. Quem liderou o trio de projeto?",
+     "more": "Josep Lluís Sert, Josep Torres i Clavé e Joan Baptista Subirana. Concluído na Guerra Civil, hoje é o CAP Raval Nord."
+    },
+    "es": {
+     "hook": "En 1934 la Generalitat republicana encargó a arquitectos del GATCPAC un dispensario de TB en el Raval. ¿Quiénes formaron el trío?",
+     "more": "Josep Lluís Sert, Josep Torres i Clavé y Joan Baptista Subirana. Acabado en la Guerra Civil, hoy es el CAP Raval Nord."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Dispensari_Antitubercul%C3%B3s",
+     "https://es.wikipedia.org/wiki/Dispensario_Central_Antituberculoso"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "still a primary-care centre: confirm CAP name and access before use"
+   }
+  },
+  {
+   "id": "Q11946661",
+   "walk_m": 112,
+   "layer": 2,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Sala Gaspar",
+     "pt": "Sala Gaspar",
+     "es": "Sala Gaspar"
+    },
+    "en": {
+     "hook": "From 1909 at Consell de Cent 323, Sala Gaspar grew from a frame shop into a vanguard gallery for Picasso, Miró and Tàpies. When did it close?",
+     "more": "In 1996, after a 1988 Creu de Sant Jordi. Kin opened Galeria Joan Gaspar nearby; a plaque marks the old address."
+    },
+    "pt": {
+     "hook": "Desde 1909 no Consell de Cent 323, a Sala Gaspar passou de loja de molduras a galeria de vanguarda com Picasso, Miró e Tàpies. Quando fechou?",
+     "more": "Em 1996, após a Creu de Sant Jordi de 1988. A família abriu a Galeria Joan Gaspar perto; uma placa marca o antigo endereço."
+    },
+    "es": {
+     "hook": "Desde 1909 en Consell de Cent 323, la Sala Gaspar pasó de tienda de marcos a galería de vanguardia con Picasso, Miró y Tàpies. ¿Cuándo cerró?",
+     "more": "En 1996, tras la Creu de Sant Jordi de 1988. La familia abrió la Galería Joan Gaspar cerca; una placa marca la antigua dirección."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Sala_Gaspar"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "gallery closed 1996; plaque only—confirm before use"
+   }
+  },
+  {
+   "id": "Q19256531",
+   "walk_m": 114,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Edifici Hispano Olivetti",
+     "pt": "Edifício Hispano Olivetti",
+     "es": "Edificio Hispano Olivetti"
+    },
+    "en": {
+     "hook": "On Ronda de la Universitat this curtain-wall offices block was Olivetti's Spanish shopfront. Which Italian team designed it in 1960–64?",
+     "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti and Ernesto Nathan Rogers. Hispano Olivetti was founded in Barcelona in 1929; the company sold the building in 1998 as typewriters faded."
+    },
+    "pt": {
+     "hook": "Na Ronda de la Universitat este bloco de muro-cortina foi a vitrine espanhola da Olivetti. Que equipe italiana o projetou em 1960–64?",
+     "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti e Ernesto Nathan Rogers. A Hispano Olivetti nasceu em Barcelona em 1929; a empresa vendeu o prédio em 1998 com o fim das máquinas de escrever."
+    },
+    "es": {
+     "hook": "En la Ronda de la Universitat este bloque de muro cortina fue el escaparate español de Olivetti. ¿Qué equipo italiano lo diseñó en 1960–64?",
+     "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti y Ernesto Nathan Rogers. Hispano Olivetti se fundó en Barcelona en 1929; la compañía vendió el edificio en 1998 al caer las máquinas de escribir."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_Hispano_Olivetti"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19367823",
+   "walk_m": 115,
+   "layer": 3,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Comas Foundry",
+     "pt": "Fundição Comas",
+     "es": "Fundición Comas"
+    },
+    "en": {
+     "hook": "This Raval house-factory later cast huge bronzes. Which city monuments came out of the Comas foundry?",
+     "more": "Under Comas Germans it cast Espartero (1886), the Columbus monument (1888) and General Prim (1892). Josep Comas began the house-factory in 1845."
+    },
+    "pt": {
+     "hook": "Esta casa-fábrica do Raval depois fundiu bronzes enormes. Quais monumentos da cidade saíram da fundição Comas?",
+     "more": "Como Comas Germans fundiu Espartero (1886), o monumento a Colombo (1888) e o general Prim (1892). Josep Comas começou a casa-fábrica em 1845."
+    },
+    "es": {
+     "hook": "Esta casa-fábrica del Raval luego fundió bronces enormes. ¿Qué monumentos de la ciudad salieron de la fundición Comas?",
+     "more": "Como Comas Germans fundió Espartero (1886), el monumento a Colón (1888) y el general Prim (1892). Josep Comas empezó la casa-fábrica en 1845."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Foneria_Comas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}
