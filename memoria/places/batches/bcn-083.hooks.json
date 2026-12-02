@@ -1,0 +1,360 @@
+{
+ "batch": "bcn-083",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q19831009": {
+   "title": {
+    "en": "L'Estel ferit",
+    "pt": "L'Estel ferit",
+    "es": "L'Estel ferit"
+   },
+   "en": {
+    "hook": "On Sant Miquel beach, Rebecca Horn stacked four offset cubes about 10 m high in 1992. What vanished beach life does it honour?",
+    "more": "The beach bars and baths of Barceloneta cleared for the pre-Olympic seafront remake. Locals also call the piece Els cubs."
+   },
+   "pt": {
+    "hook": "Na praia de Sant Miquel, Rebecca Horn empilhou quatro cubos deslocados com cerca de 10 m em 1992. Que vida de praia sumida ela homenageia?",
+    "more": "As barracas e banhos da Barceloneta removidos na reforma pré-olímpica da orla. Os locais também chamam a peça de Els cubs."
+   },
+   "es": {
+    "hook": "En la playa de Sant Miquel, Rebecca Horn apiló cuatro cubos desalineados de unos 10 m en 1992. ¿Qué vida de playa desaparecida homenajea?",
+    "more": "Las chiringuitos y baños de la Barceloneta borrados en la reforma preolímpica del frente marítimo. La gente también la llama Els cubs."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/L%27estel_ferit"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11913531": {
+   "skip": "institution: Cercle d'Economia business association, not a walkable place story"
+  },
+  "Q98637317": {
+   "title": {
+    "en": "Confiteria i Colmado Vallés",
+    "pt": "Confiteria i Colmado Vallés",
+    "es": "Confitería y Colmado Vallés"
+   },
+   "en": {
+    "hook": "Provença 241 keeps grocery fittings and an Aureli Tolosa ceiling from a shop around 1885. Who took over in 1929 and kept the furniture?",
+    "more": "Francesc Mauri Ciuró. After a 1955 fire the pieces were restored; a tea room was added in 1969 under the third generation."
+   },
+   "pt": {
+    "hook": "Provença 241 guarda móveis de mercearia e um teto de Aureli Tolosa de uma loja por volta de 1885. Quem assumiu em 1929 e manteve o mobiliário?",
+    "more": "Francesc Mauri Ciuró. Após um incêndio em 1955 as peças foram restauradas; um salão de chá foi acrescentado em 1969 na terceira geração."
+   },
+   "es": {
+    "hook": "Provença 241 conserva mobiliario de ultramarinos y un techo de Aureli Tolosa de una tienda hacia 1885. ¿Quién la tomó en 1929 y guardó los muebles?",
+    "more": "Francesc Mauri Ciuró. Tras un incendio en 1955 se restauraron; en 1969 la tercera generación añadió un salón de té."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Confiteria_i_Colmado_Vall%C3%A9s"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living shop: confirm still operating as Vallés before use"
+  },
+  "Q44208097": {
+   "skip": "institution: Institut de Drets Humans de Catalunya NGO, not a walkable place story"
+  },
+  "Q2107762": {
+   "skip": "whole neighbourhood: Fort Pienc district article, not a single landmark"
+  },
+  "Q17605247": {
+   "skip": "institution: FundiPau peace foundation, not a walkable place story"
+  },
+  "Q11912781": {
+   "title": {
+    "en": "Casa Puig i Cadafalch",
+    "pt": "Casa Puig i Cadafalch",
+    "es": "Casa Puig i Cadafalch"
+   },
+   "en": {
+    "hook": "At Provença 231, Josep Puig i Cadafalch remodelled this sober 1917 house for his mother-in-law. Which floor did the architect himself occupy?",
+    "more": "The second. Ground floor became a shop; he and his wife lived above, and he died here in 1956."
+   },
+   "pt": {
+    "hook": "Em Provença 231, Josep Puig i Cadafalch reformou esta casa sóbria de 1917 para a sogra. Que andar o próprio arquiteto ocupou?",
+    "more": "O segundo. O térreo virou comércio; ele e a mulher moravam acima, e ele morreu aqui em 1956."
+   },
+   "es": {
+    "hook": "En Provença 231, Josep Puig i Cadafalch reformó esta casa sobria de 1917 para su suegra. ¿Qué piso ocupó el propio arquitecto?",
+    "more": "El segundo. La planta baja fue un comercio; él y su esposa vivían arriba, y murió aquí en 1956."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Puig_i_Cadafalch_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113646192": {
+   "skip": "disappeared: Casa Miquel Brillas on Flors 7, demolished for housing"
+  },
+  "Q78366989": {
+   "title": {
+    "en": "Cafè Espanyol",
+    "pt": "Cafè Espanyol",
+    "es": "Café Español"
+   },
+   "en": {
+    "hook": "Josep Carabén opened this Paral·lel café in 1895; after the 1907 Circo Modelo fire it absorbed Saló Olímpia. What scale did Spanish sources claim?",
+    "more": "The largest café in Spain, with street tables nearly spanning a Paral·lel block and about fifty billiard tables downstairs."
+   },
+   "pt": {
+    "hook": "Josep Carabén abriu este café do Paral·lel em 1895; após o incêndio do Circo Modelo em 1907 absorveu o Saló Olímpia. Que escala as fontes espanholas afirmam?",
+    "more": "O maior café da Espanha, com mesas na rua quase atravessando um quarteirão do Paral·lel e cerca de cinquenta bilhares no porão."
+   },
+   "es": {
+    "hook": "Josep Carabén abrió este café del Paral·lel en 1895; tras el incendio del Circo Modelo en 1907 absorbió el Salón Olímpia. ¿Qué escala afirman las fuentes españolas?",
+    "more": "El café más grande de España, con mesas en la calle casi a lo ancho de una manzana del Paral·lel y unos cincuenta billares abajo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Caf%C3%A8_Espanyol",
+    "https://es.wikipedia.org/wiki/Caf%C3%A8_Espanyol"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q11907461": {
+   "title": {
+    "en": "Gran Teatre Espanyol / Paral·lel 62",
+    "pt": "Gran Teatre Espanyol / Paral·lel 62",
+    "es": "Gran Teatro Español / Paral·lel 62"
+   },
+   "en": {
+    "hook": "Paral·lel's first theatre opened on 16 April 1892 as Circo Español Modelo. What municipal name does the rebuilt house carry since 2022?",
+    "more": "Paral·lel 62, after the city bought the venue. Earlier lives include BARTS and Artèria Paral·lel; disco use filled the 1980s gap."
+   },
+   "pt": {
+    "hook": "O primeiro teatro do Paral·lel abriu em 16 de abril de 1892 como Circo Español Modelo. Que nome municipal a casa reconstruída leva desde 2022?",
+    "more": "Paral·lel 62, depois que a cidade comprou o espaço. Vidas anteriores incluem BARTS e Artèria Paral·lel; discoteca preencheu os anos 1980."
+   },
+   "es": {
+    "hook": "El primer teatro del Paral·lel abrió el 16 de abril de 1892 como Circo Español Modelo. ¿Qué nombre municipal lleva la casa reconstruida desde 2022?",
+    "more": "Paral·lel 62, tras comprarlo el Ayuntamiento. Vidas previas incluyen BARTS y Artèria Paral·lel; la discoteca llenó los años 1980."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Gran_Teatre_Espanyol",
+    "https://es.wikipedia.org/wiki/Sala_BARTS"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living venue: confirm Paral·lel 62 still active before use"
+  },
+  "Q15211781": {
+   "title": {
+    "en": "Les Tres Xemeneies",
+    "pt": "Les Tres Xemeneies",
+    "es": "Las Tres Chimeneas"
+   },
+   "en": {
+    "hook": "Only three stacks remain from the Mata thermal plant between Paral·lel and Cabanes. Which company do Spanish sources call La Canadiense?",
+    "more": "Barcelona Traction, Light and Power. The chimneys date 1897, 1908 and 1917; Pere Riera and Josep Maria Gutiérrez laid out the gardens in 1995."
+   },
+   "pt": {
+    "hook": "Só restam três chaminés da central térmica Mata entre Paral·lel e Cabanes. Que empresa as fontes espanholas chamam La Canadiense?",
+    "more": "Barcelona Traction, Light and Power. As chaminés datam de 1897, 1908 e 1917; Pere Riera e Josep Maria Gutiérrez desenharam os jardins em 1995."
+   },
+   "es": {
+    "hook": "Solo quedan tres chimeneas de la central térmica Mata entre Paral·lel y Cabanes. ¿Qué empresa llaman La Canadiense las fuentes españolas?",
+    "more": "Barcelona Traction, Light and Power. Las chimeneas datan de 1897, 1908 y 1917; Pere Riera y Josep Maria Gutiérrez diseñaron los jardines en 1995."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Les_Tres_Xemeneies",
+    "https://es.wikipedia.org/wiki/Jardines_de_las_Tres_Chimeneas"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q3753734": {
+   "title": {
+    "en": "Mercat de Sant Antoni",
+    "pt": "Mercat de Sant Antoni",
+    "es": "Mercado de San Antonio"
+   },
+   "en": {
+    "hook": "Antoni Rovira i Trias modelled this whole-block market on Les Halles; it opened in 1882. Who built the iron structure?",
+    "more": "La Maquinista Terrestre i Marítima. Fresh food, clothing Encants and the Sunday book fair share the site once occupied by the Sant Antoni bastion."
+   },
+   "pt": {
+    "hook": "Antoni Rovira i Trias modelou este mercado de quarteirão inteiro nas Halles; abriu em 1882. Quem ergueu a estrutura de ferro?",
+    "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de roupa e a feira de livros de domingo dividem o sítio do antigo baluarte de Sant Antoni."
+   },
+   "es": {
+    "hook": "Antoni Rovira i Trias modeló este mercado de manzana entera sobre Les Halles; abrió en 1882. ¿Quién levantó la estructura de hierro?",
+    "more": "La Maquinista Terrestre i Marítima. Frescos, Encants de ropa y la feria dominical de libros comparten el solar del antiguo baluarte de Sant Antoni."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mercat_de_Sant_Antoni",
+    "https://es.wikipedia.org/wiki/Mercado_de_San_Antonio_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q47170498": {
+   "title": {
+    "en": "Casa Francesc Coll",
+    "pt": "Casa Francesc Coll",
+    "es": "Casa Francesc Coll"
+   },
+   "en": {
+    "hook": "In 1913 Construcciones y Pavimentos filed Gran Via 464-466 for Francesc Coll. Who designed the five-storey corner block?",
+    "more": "Eduard Ferrés i Puig. Coll sought a bakery oven permit in 1914; in 1916 the city ordered an unlicensed attic demolished."
+   },
+   "pt": {
+    "hook": "Em 1913 a Construcciones y Pavimentos pediu licença para Gran Via 464-466 de Francesc Coll. Quem projetou o quarteirão de cinco andares?",
+    "more": "Eduard Ferrés i Puig. Coll pediu forno de padaria em 1914; em 1916 a cidade mandou derrubar um ático sem licença."
+   },
+   "es": {
+    "hook": "En 1913 Construcciones y Pavimentos pidió licencia para Gran Via 464-466 de Francesc Coll. ¿Quién diseñó el bloque de cinco pisos?",
+    "more": "Eduard Ferrés i Puig. Coll pidió un horno de pan en 1914; en 1916 el Ayuntamiento ordenó derribar un ático sin licencia."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Coll"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20106506": {
+   "title": {
+    "en": "Fira de Reis per Sant Tomàs",
+    "pt": "Feira de Reis por Sant Tomàs",
+    "es": "Feria de Reyes por Sant Tomàs"
+   },
+   "en": {
+    "hook": "Since 1877 a Three Kings fair lines Gran Via between Muntaner and Calàbria from late December to 6 January. What festive snack do visitors eat there?",
+    "more": "Hot chocolate with churros, beside stalls of jewellery, clothes, toys and gifts run with artisan and fair-trader associations."
+   },
+   "pt": {
+    "hook": "Desde 1877 uma feira de Reis ocupa a Gran Via entre Muntaner e Calàbria do fim de dezembro a 6 de janeiro. Que lanche festivo se come lá?",
+    "more": "Chocolate quente com churros, junto a barracas de bijuteria, roupa, brinquedos e presentes com associações de artesãos e feirantes."
+   },
+   "es": {
+    "hook": "Desde 1877 una feria de Reyes ocupa la Gran Via entre Muntaner y Calàbria de finales de diciembre al 6 de enero. ¿Qué merienda festiva se come allí?",
+    "more": "Chocolate con churros, junto a puestos de bisutería, ropa, juguetes y regalos con asociaciones de artesanos y feriantes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Fira_de_Reis_per_Sant_Tom%C3%A0s"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "seasonal fair: confirm dates and location each December before use"
+  },
+  "Q18005837": {
+   "title": {
+    "en": "Pompeia music-hall",
+    "pt": "Pompeia music-hall",
+    "es": "Pompeia music-hall"
+   },
+   "en": {
+    "hook": "At Paral·lel 107 / Nou de la Rambla 52, a small music-hall once sat in the avenue's golden age. What names did the site carry before Pompeia?",
+    "more": "Cafè Lionès in the late 1800s, then Teatre El Paradís in 1900, renamed El Trianon on 17 October 1901—not the Travessera de Gràcia Teatre Pompeia."
+   },
+   "pt": {
+    "hook": "No Paral·lel 107 / Nou de la Rambla 52, um music-hall pequeno marcou a era de ouro da avenida. Que nomes o sítio teve antes de Pompeia?",
+    "more": "Cafè Lionès no fim do século XIX, depois Teatre El Paradís em 1900, rebatizado El Trianon em 17 de outubro de 1901—não o Teatre Pompeia da Travessera de Gràcia."
+   },
+   "es": {
+    "hook": "En Paral·lel 107 / Nou de la Rambla 52, un music-hall pequeño marcó la edad de oro de la avenida. ¿Qué nombres tuvo el solar antes de Pompeia?",
+    "more": "Cafè Lionès a finales del XIX, luego Teatre El Paradís en 1900, rebautizado El Trianon el 17 de octubre de 1901—no el Teatre Pompeia de Travessera de Gràcia."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pompeia_%28music-hall%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q88579112": {
+   "skip": "event: 16th Sant Jordi cinema awards gala 1972, not a place"
+  },
+  "Q3571546": {
+   "title": {
+    "en": "Archive of the Crown of Aragon",
+    "pt": "Arquivo da Coroa de Aragão",
+    "es": "Archivo de la Corona de Aragón"
+   },
+   "en": {
+    "hook": "Royal papers of the Crown of Aragon once lived in the sixteenth-century Palau del Lloctinent. Where did headquarters move in 1994?",
+    "more": "A new building on Carrer dels Almogàvers. A king's archive is mentioned as early as 25 October 1180; Alfonso II ordered a compilation in 1194."
+   },
+   "pt": {
+    "hook": "Os papéis reais da Coroa de Aragão ficaram no Palau del Lloctinent do século XVI. Para onde a sede mudou em 1994?",
+    "more": "Um prédio novo no Carrer dels Almogàvers. Um arquivo real é citado já em 25 de outubro de 1180; Afonso II pediu uma compilação em 1194."
+   },
+   "es": {
+    "hook": "Los papeles reales de la Corona de Aragón vivieron en el Palau del Lloctinent del siglo XVI. ¿Adónde se mudó la sede en 1994?",
+    "more": "Un edificio nuevo en Carrer dels Almogàvers. Un archivo real se menciona ya el 25 de octubre de 1180; Alfonso II encargó una compilación en 1194."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/General_Archive_of_the_Crown_of_Aragon"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q11951003": {
+   "title": {
+    "en": "Teatre Circ Olympia",
+    "pt": "Teatre Circ Olympia",
+    "es": "Teatro-Circo Olympia"
+   },
+   "en": {
+    "hook": "At Ronda de Sant Pau 27, Francesc Folguera's 1924–1947 circus-theatre held 6,000 people. What nickname did locals give it?",
+    "more": "«El Liceu del Paral·lel». The 13 m ring could flood with 300,000 litres of water; the house was demolished in 1947."
+   },
+   "pt": {
+    "hook": "Na Ronda de Sant Pau 27, o teatro-circo de Francesc Folguera (1924–1947) cabia 6.000 pessoas. Que apelido os locais lhe deram?",
+    "more": "«El Liceu del Paral·lel». A pista de 13 m podia encher com 300.000 litros de água; a casa foi demolida em 1947."
+   },
+   "es": {
+    "hook": "En Ronda de Sant Pau 27, el teatro-circo de Francesc Folguera (1924–1947) cabía 6.000 personas. ¿Qué apodo le dio la gente?",
+    "more": "«El Liceu del Paral·lel». La pista de 13 m podía inundarse con 300.000 litros; la casa se derribó en 1947."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Circ_Olympia",
+    "https://es.wikipedia.org/wiki/Teatro-Circo_Olympia"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q47170821": {
+   "title": {
+    "en": "La Confiteria",
+    "pt": "La Confiteria",
+    "es": "La Confitería"
+   },
+   "en": {
+    "hook": "On Sant Pau 128 at Ronda de Sant Pau, this shopfront still shows acid-etched lettering under the balcony slab. What category of interest is it?",
+    "more": "E1, great interest. Metal-and-wood frames, painted glass putti and basement grilles mark one of the Raval's best-preserved confectionery fronts."
+   },
+   "pt": {
+    "hook": "Em Sant Pau 128 na Ronda de Sant Pau, esta fachada ainda mostra letras gravadas a ácido sob a laje da sacada. Que categoria de interesse tem?",
+    "more": "E1, grande interesse. Caixilhos de metal e madeira, anjinhos pintados no vidro e grades do porão marcam uma das frentes de confeitaria mais preservadas do Raval."
+   },
+   "es": {
+    "hook": "En Sant Pau 128 con Ronda de Sant Pau, este frente aún muestra letras al ácido bajo el balcón. ¿Qué categoría de interés tiene?",
+    "more": "E1, gran interés. Bastidores de metal y madera, angelotes pintados en el cristal y rejas del sótano marcan uno de los frentes de confitería mejor conservados del Raval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_Confiteria_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living premises: confirm current use of the historic front before use"
+  },
+  "Q207870": {
+   "title": {
+    "en": "Casa Milà (La Pedrera)",
+    "pt": "Casa Milà (La Pedrera)",
+    "es": "Casa Milà (La Pedrera)"
+   },
+   "en": {
+    "hook": "Pere Milà and Roser Segimon hired Gaudí for Passeig de Gràcia 92; building ran 1906–1912. When did UNESCO list it?",
+    "more": "1984. Self-supporting stone façade, free-plan floors, underground garage and roof terrace mark his last private residence; Fundació Catalunya-La Pedrera runs it since 2013."
+   },
+   "pt": {
+    "hook": "Pere Milà e Roser Segimon contrataram Gaudí para o Passeig de Gràcia 92; a obra foi de 1906 a 1912. Quando a UNESCO a listou?",
+    "more": "1984. Fachada de pedra autoportante, plantas livres, garagem subterrânea e terraço marcam sua última residência privada; a Fundació Catalunya-La Pedrera a gere desde 2013."
+   },
+   "es": {
+    "hook": "Pere Milà y Roser Segimon encargaron a Gaudí el Passeig de Gràcia 92; se construyó entre 1906 y 1912. ¿Cuándo la listó la UNESCO?",
+    "more": "1984. Fachada de piedra autoportante, plantas libres, garaje subterráneo y terraza marcan su última residencia privada; la Fundació Catalunya-La Pedrera la gestiona desde 2013."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Mil%C3%A0",
+    "https://es.wikipedia.org/wiki/Casa_Mil%C3%A0",
+    "https://en.wikipedia.org/wiki/La_Pedrera%2C_Barcelona",
+    "https://pt.wikipedia.org/wiki/Casa_Mil%C3%A0"
+   ],
+   "confidence": "high (ca/es/en/pt)"
+  }
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "batch": "bcn-084",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q20051103": {
+   "title": {
+    "en": "Casa Milà lobby murals",
+    "pt": "Murales do vestíbulo da Casa Milà",
+    "es": "Pinturas del vestíbulo de la Casa Milà"
+   },
+   "en": {
+    "hook": "Oil on plaster fills both Pedrera lobbies and the noble stair with myth and flowers. Who painted them around 1909–1912?",
+    "more": "Iu Pascual, Alexandre Clapés and Xavier Nogués together. Gaudí's wide basement ramps also let carriages—and early cars—reach the stables."
+   },
+   "pt": {
+    "hook": "Óleo sobre gesso cobre os dois vestíbulos da Pedrera e a escada nobre com mitos e flores. Quem os pintou por volta de 1909–1912?",
+    "more": "Iu Pascual, Alexandre Clapés e Xavier Nogués juntos. As amplas rampas do porão de Gaudí também deixavam carruagens—e os primeiros carros—chegarem às cocheiras."
+   },
+   "es": {
+    "hook": "Aceite sobre yeso llena ambos vestíbulos de la Pedrera y la escalera noble con mitos y flores. ¿Quién los pintó hacia 1909–1912?",
+    "more": "Iu Pascual, Alexandre Clapés y Xavier Nogués juntos. Las amplias rampas del sótano de Gaudí también dejaban subir carruajes—y los primeros coches—a las caballerizas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pintures_murals_del_vest%C3%ADbul_de_la_Casa_Mil%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q100871110": {
+   "title": {
+    "en": "Jardins de Càndida Pérez",
+    "pt": "Jardins de Càndida Pérez",
+    "es": "Jardines de Càndida Pérez"
+   },
+   "en": {
+    "hook": "Inside the Borrell–Manso–Parlament–Sant Pau block, a 1,090 m² garden honours cupletista Càndida Pérez. What industry once filled the block core?",
+    "more": "Pere Pujol's bronze foundry and lamp-and-brass works. He built housing on Ronda de Sant Pau 73 in 1876 and a factory on Comte Borrell from 1901."
+   },
+   "pt": {
+    "hook": "No interior do quarteirão Borrell–Manso–Parlament–Sant Pau, um jardim de 1.090 m² homenageia a cupletista Càndida Pérez. Que indústria ocupava o miolo?",
+    "more": "A fundição de bronze e a fábrica de lampistas de Pere Pujol. Ele ergueu moradias na Ronda de Sant Pau 73 em 1876 e uma fábrica no Comte Borrell a partir de 1901."
+   },
+   "es": {
+    "hook": "Dentro de la manzana Borrell–Manso–Parlament–Sant Pau, un jardín de 1.090 m² honra a la cupletista Càndida Pérez. ¿Qué industria llenó el interior?",
+    "more": "La fundición de bronce y la lampistería de Pere Pujol. Levantó viviendas en Ronda de Sant Pau 73 en 1876 y una fábrica en Comte Borrell desde 1901."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Jardins_de_C%C3%A0ndida_P%C3%A9rez"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99509373": {
+   "title": {
+    "en": "Una habitació on sempre plou",
+    "pt": "Una habitació on sempre plou",
+    "es": "Una habitación donde siempre llueve"
+   },
+   "en": {
+    "hook": "At Plaça del Mar, Juan Muñoz set five bronze figures with covered eyes inside a Ciutadella-style cage in July 1992. Why is there no rain?",
+    "more": "The planned irrigation system was never installed for technical reasons. In 2004 the piece was raised half a metre onto marble after a car park was built."
+   },
+   "pt": {
+    "hook": "Na Plaça del Mar, Juan Muñoz pôs cinco figuras de bronze de olhos tapados numa gaiola à maneira da Ciutadella em julho de 1992. Por que não chove?",
+    "more": "O sistema de irrigação previsto nunca foi instalado por dificuldades técnicas. Em 2004 a peça subiu meio metro sobre mármore após um estacionamento."
+   },
+   "es": {
+    "hook": "En la Plaça del Mar, Juan Muñoz puso cinco figuras de bronce con ojos tapados en una jaula al modo de la Ciutadella en julio de 1992. ¿Por qué no llueve?",
+    "more": "El riego previsto nunca se instaló por dificultades técnicas. En 2004 la pieza se alzó medio metro sobre mármol tras construir un aparcamiento."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Una_habitaci%C3%B3_on_sempre_plou"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47165698": {
+   "skip": "disappeared early cinema booth: Metensmograf / Cinematógrafo Farrusini on Paral·lel 80"
+  },
+  "Q388195": {
+   "title": {
+    "en": "Montjuïc Funicular",
+    "pt": "Funicular de Montjuïc",
+    "es": "Funicular de Montjuïc"
+   },
+   "en": {
+    "hook": "Emilio Echevarría's cable line climbs 76 m over 758 m from Paral·lel to Parc de Montjuïc. When did it open for the 1929 Expo?",
+    "more": "24 October 1928, built in 14 months; stations by Ramon Reventós. A second stretch to the castle opened 23 July 1929 and was later dropped."
+   },
+   "pt": {
+    "hook": "A linha de cabo de Emilio Echevarría sobe 76 m em 758 m do Paral·lel ao Parc de Montjuïc. Quando abriu para a Expo de 1929?",
+    "more": "Em 24 de outubro de 1928, construída em 14 meses; estações de Ramon Reventós. Um segundo trecho ao castelo abriu em 23 de julho de 1929 e depois foi suprimido."
+   },
+   "es": {
+    "hook": "La línea de cable de Emilio Echevarría sube 76 m en 758 m desde Paral·lel al Parc de Montjuïc. ¿Cuándo abrió para la Expo de 1929?",
+    "more": "El 24 de octubre de 1928, construida en 14 meses; estaciones de Ramon Reventós. Un segundo tramo al castillo abrió el 23 de julio de 1929 y luego se suprimió."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Funicular_de_Montju%C3%AFc",
+    "https://es.wikipedia.org/wiki/Funicular_de_Montjuic",
+    "https://en.wikipedia.org/wiki/Montju%C3%AFc_Funicular"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q122423404": {
+   "title": {
+    "en": "Cases Codina i Casas-Carbó",
+    "pt": "Cases Codina i Casas-Carbó",
+    "es": "Casas Codina y Casas-Carbó"
+   },
+   "en": {
+    "hook": "Beside La Pedrera, Passeig de Gràcia 94–96 began when Ramon Casas i Gatell bought a closed factory plot in August 1892. Who drew number 96?",
+    "more": "Antoni Rovira i Rabassa. The principal floor housed the family and painter Ramon Casas i Carbó's studio; tribune permits followed in 1894."
+   },
+   "pt": {
+    "hook": "Ao lado da Pedrera, o Passeig de Gràcia 94–96 começou quando Ramon Casas i Gatell comprou um solar de fábrica fechada em agosto de 1892. Quem desenhou o 96?",
+    "more": "Antoni Rovira i Rabassa. O piso principal abrigou a família e o ateliê do pintor Ramon Casas i Carbó; tribunas foram pedidas em 1894."
+   },
+   "es": {
+    "hook": "Junto a la Pedrera, Passeig de Gràcia 94–96 empezó cuando Ramon Casas i Gatell compró un solar de fábrica cerrada en agosto de 1892. ¿Quién dibujó el 96?",
+    "more": "Antoni Rovira i Rabassa. El piso principal alojó a la familia y el taller del pintor Ramon Casas i Carbó; las tribunas se pidieron en 1894."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Codina_i_Casas-Carb%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11951021": {
+   "skip": "disappeared: Teatre Nou / Cine Nuevo on Paral·lel 63-65, demolished 1988"
+  },
+  "Q3661153": {
+   "title": {
+    "en": "Casa Ramon Casas",
+    "pt": "Casa Ramon Casas",
+    "es": "Casa Ramon Casas"
+   },
+   "en": {
+    "hook": "Painter Ramon Casas lived in this carved-stone Modernista house at Passeig de Gràcia 96. Which shop later occupied his principal floor?",
+    "more": "Vinçon, according to the Spanish source; a jewellery shop followed. Rovira i Rabassa's project is dated 1898 in that article."
+   },
+   "pt": {
+    "hook": "O pintor Ramon Casas viveu nesta casa modernista de pedra lavrada no Passeig de Gràcia 96. Que loja depois ocupou o piso principal?",
+    "more": "A Vinçon, segundo a fonte espanhola; depois uma joalheria. O projeto de Rovira i Rabassa é datado de 1898 nesse artigo."
+   },
+   "es": {
+    "hook": "El pintor Ramon Casas vivió en esta casa modernista de piedra labrada en Passeig de Gràcia 96. ¿Qué tienda ocupó luego su piso principal?",
+    "more": "Vinçon, según la fuente española; después una joyería. El proyecto de Rovira i Rabassa se data de 1898 en ese artículo."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Casa_Ramon_Casas"
+   ],
+   "confidence": "medium (single Spanish source; date conflicts with Catalan neighbour article)"
+  },
+  "Q9082199": {
+   "title": {
+    "en": "Teatre Victòria",
+    "pt": "Teatre Victòria",
+    "es": "Teatro Victoria"
+   },
+   "en": {
+    "hook": "The Soriano brothers opened Paral·lel 65–67 in 1905 as Pabellón Soriano. Who bought the theatre in June 2019?",
+    "more": "Illusionist El Mago Pop (Antonio Díaz). Joan Fradera renamed it Victòria; Tres per Tres ran it from 1986 until that sale."
+   },
+   "pt": {
+    "hook": "Os irmãos Soriano abriram o Paral·lel 65–67 em 1905 como Pabellón Soriano. Quem comprou o teatro em junho de 2019?",
+    "more": "O ilusionista El Mago Pop (Antonio Díaz). Joan Fradera o rebatizou Victòria; a Tres per Tres o geriu de 1986 até essa venda."
+   },
+   "es": {
+    "hook": "Los hermanos Soriano abrieron Paral·lel 65–67 en 1905 como Pabellón Soriano. ¿Quién compró el teatro en junio de 2019?",
+    "more": "El ilusionista El Mago Pop (Antonio Díaz). Joan Fradera lo rebautizó Victòria; Tres per Tres lo gestionó de 1986 hasta esa venta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Vict%C3%B2ria_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Victoria_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Teatre_Vict%C3%B2ria"
+   ],
+   "confidence": "high (ca/es/en)",
+   "validity": "living theatre: confirm current owner and programming before use"
+  },
+  "Q2313145": {
+   "title": {
+    "en": "Paral·lel metro station",
+    "pt": "Estação Paral·lel",
+    "es": "Estación Paral·lel"
+   },
+   "en": {
+    "hook": "Under Avinguda del Paral·lel, L3 opened here in 1970 as Pueblo Seco. Which funicular starts inside the same ticket barriers?",
+    "more": "Montjuïc Funicular. L2 platforms reused the old IIIB tracks in 1997; the station took today's name when lines unified as L3 in 1982."
+   },
+   "pt": {
+    "hook": "Sob a Avinguda del Paral·lel, a L3 abriu aqui em 1970 como Pueblo Seco. Que funicular começa dentro das mesmas cancelas?",
+    "more": "O Funicular de Montjuïc. As plataformas da L2 reaproveitaram as vias da antiga IIIB em 1997; o nome atual veio com a unificação em L3 em 1982."
+   },
+   "es": {
+    "hook": "Bajo la Avinguda del Paral·lel, la L3 abrió aquí en 1970 como Pueblo Seco. ¿Qué funicular empieza dentro de las mismas cancelas?",
+    "more": "El Funicular de Montjuïc. Los andenes de la L2 reutilizaron las vías de la antigua IIIB en 1997; el nombre actual llegó al unificar la L3 en 1982."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Paral%C2%B7lel",
+    "https://en.wikipedia.org/wiki/Paral%C2%B7lel_station"
+   ],
+   "confidence": "high (ca/en)"
+  },
+  "Q20103353": {
+   "title": {
+    "en": "Sala Apolo",
+    "pt": "Sala Apolo",
+    "es": "Sala Apolo"
+   },
+   "en": {
+    "hook": "Born as a 1943 dance hall in Poble-sec, Apolo now mixes concerts and club nights. How many people fit across its three rooms?",
+    "more": "About 2,900. Earlier lives include an amusement park, bingo and a skating rink before the disco era."
+   },
+   "pt": {
+    "hook": "Nascida como salão de baile em 1943 no Poble-sec, a Apolo hoje mistura shows e noites de clube. Quantas pessoas cabem nas três salas?",
+    "more": "Cerca de 2.900. Vidas anteriores incluem parque de diversões, bingo e pista de patinação antes da era da discoteca."
+   },
+   "es": {
+    "hook": "Nacida como salón de baile en 1943 en Poble-sec, Apolo hoy mezcla conciertos y noches de club. ¿Cuántas personas caben en sus tres salas?",
+    "more": "Unas 2.900. Vidas previas incluyen parque de atracciones, bingo y pista de patinaje antes de la era disco."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sala_Apolo",
+    "https://es.wikipedia.org/wiki/Sala_Apolo"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living club/venue: confirm still operating before use"
+  },
+  "Q87829224": {
+   "skip": "event: 1952 Spanish women's basketball championship final at Club Apolo, not a place"
+  },
+  "Q24653511": {
+   "title": {
+    "en": "Sant Ramon de Penyafort church",
+    "pt": "Igreja de Sant Ramon de Penyafort",
+    "es": "Iglesia de San Raimundo de Peñafort"
+   },
+   "en": {
+    "hook": "Dominican nuns moved Santa Maria de Montsió's Gothic church to Rambla de Catalunya in 1882–1888. Who redesigned the neo-Gothic façade?",
+    "more": "Joan Martorell i Montells. He raised the vault, added fifteen pointed windows and invented the stepped buttresses and bell gable."
+   },
+   "pt": {
+    "hook": "As freiras dominicanas mudaram a igreja gótica de Santa Maria de Montsió para a Rambla de Catalunya em 1882–1888. Quem redesenhou a fachada neogótica?",
+    "more": "Joan Martorell i Montells. Ele ergueu a abóbada, abriu quinze janelas ogivais e inventou os contrafortes em degraus e a espadaña."
+   },
+   "es": {
+    "hook": "Las monjas dominicas trasladaron la iglesia gótica de Santa Maria de Montsió a la Rambla de Catalunya en 1882–1888. ¿Quién rediseñó la fachada neogótica?",
+    "more": "Joan Martorell i Montells. Alzó la bóveda, abrió quince ventanales ojivales e inventó los contrafuertes escalonados y la espadaña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Ramon_de_Penyafort_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Raimundo_de_Pe%C3%B1afort_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q111261262": {
+   "skip": "thin source: one-sentence note on Institut Obert de Catalunya distance school"
+  },
+  "Q890391": {
+   "title": {
+    "en": "Bogatell metro station",
+    "pt": "Estação Bogatell",
+    "es": "Estación Bogatell"
+   },
+   "en": {
+    "hook": "Under Pujades in Sant Martí, this L4 stop opened in 1977 as Pedro IV. When did it take the name of the old stream?",
+    "more": "1982, in the metro renumbering. Bogatell recalls the ravine that once ran from Guinardó toward the Rec Comtal."
+   },
+   "pt": {
+    "hook": "Sob Pujades em Sant Martí, esta parada da L4 abriu em 1977 como Pedro IV. Quando adotou o nome do antigo riacho?",
+    "more": "Em 1982, na renumeração do metrô. Bogatell recorda a ravina que descia do Guinardó ao Rec Comtal."
+   },
+   "es": {
+    "hook": "Bajo Pujades en Sant Martí, esta parada de la L4 abrió en 1977 como Pedro IV. ¿Cuándo tomó el nombre del antiguo torrente?",
+    "more": "En 1982, en la renumeración del metro. Bogatell recuerda la rambla que bajaba del Guinardó hacia el Rec Comtal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Bogatell",
+    "https://en.wikipedia.org/wiki/Bogatell_station"
+   ],
+   "confidence": "high (ca/en)"
+  },
+  "Q2472213": {
+   "title": {
+    "en": "Provença–Diagonal station",
+    "pt": "Estação Provença–Diagonal",
+    "es": "Estación Provença–Diagonal"
+   },
+   "en": {
+    "hook": "Under Diagonal and Provença, FGC and TMB lines share a major hub. How many TMB passengers did Diagonal see in 2024?",
+    "more": "Over 16 million, the second-busiest TMB metro station that year. Provença serves L6, L7 and Vallès suburban trains; Diagonal serves L3 and L5."
+   },
+   "pt": {
+    "hook": "Sob Diagonal e Provença, linhas FGC e TMB compartilham um grande nó. Quantos passageiros TMB a Diagonal teve em 2024?",
+    "more": "Mais de 16 milhões, a segunda estação de metrô TMB mais usada naquele ano. Provença serve L6, L7 e suburbanos do Vallès; Diagonal serve L3 e L5."
+   },
+   "es": {
+    "hook": "Bajo Diagonal y Provença, líneas FGC y TMB comparten un gran nodo. ¿Cuántos viajeros TMB tuvo Diagonal en 2024?",
+    "more": "Más de 16 millones, la segunda estación de metro TMB más usada ese año. Provença sirve L6, L7 y suburbanos del Vallès; Diagonal sirve L3 y L5."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Proven%C3%A7a%E2%80%93Diagonal_station"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q60166162": {
+   "title": {
+    "en": "Bar Borrell",
+    "pt": "Bar Borrell",
+    "es": "Bar Borrell"
+   },
+   "en": {
+    "hook": "In 1909 Josep Borrell took over this Paral·lel-area tavern and kept its steel-and-glass front. Where did some of his tables come from?",
+    "more": "The terrace of the Teatre Còmic. Mirrors still advertise Bodegas Bilbaínas, anís Morera and Vermouth Aquila Rossa."
+   },
+   "pt": {
+    "hook": "Em 1909 Josep Borrell assumiu esta taberna da zona do Paral·lel e manteve a frente de aço e vidro. De onde vieram algumas mesas?",
+    "more": "Do terraço do Teatre Còmic. Espelhos ainda anunciam Bodegas Bilbaínas, anís Morera e Vermouth Aquila Rossa."
+   },
+   "es": {
+    "hook": "En 1909 Josep Borrell tomó esta taberna del entorno del Paral·lel y conservó el cierre de acero y vidrio. ¿De dónde salieron algunas mesas?",
+    "more": "De la terraza del Teatre Còmic. Espejos aún anuncian Bodegas Bilbaínas, anís Morera y Vermouth Aquila Rossa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bar_Borrell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: confirm still operating and décor before use"
+  },
+  "Q112795138": {
+   "title": {
+    "en": "Centre LGTBI de Barcelona",
+    "pt": "Centre LGTBI de Barcelona",
+    "es": "Centro LGTBI de Barcelona"
+   },
+   "en": {
+    "hook": "This municipal LGTBI centre was the first of its kind in Spain. From January 2019 to May 2022, how many people did it serve?",
+    "more": "1,408, including 446 for psychology, 321 for trans-focused care and 606 for legal advice, plus over 10,000 other contacts noted in the sources."
+   },
+   "pt": {
+    "hook": "Este centro municipal LGTBI foi o primeiro do tipo na Espanha. De janeiro de 2019 a maio de 2022, quantas pessoas atendeu?",
+    "more": "1.408, sendo 446 em psicologia, 321 em atenção trans e 606 em assessoria jurídica, além de mais de 10.000 outros contatos nas fontes."
+   },
+   "es": {
+    "hook": "Este centro municipal LGTBI fue el primero de su tipo en España. De enero de 2019 a mayo de 2022, ¿a cuántas personas atendió?",
+    "more": "1.408, de ellas 446 en psicología, 321 en atención trans y 606 en asesoría jurídica, más de 10.000 otros contactos según las fuentes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Centre_LGTBI_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Centro_LGTBI_de_Barcelona"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living municipal service: confirm still open before use"
+  },
+  "Q1171015": {
+   "title": {
+    "en": "Fundació Suñol",
+    "pt": "Fundació Suñol",
+    "es": "Fundación Suñol"
+   },
+   "en": {
+    "hook": "This private foundation shows Josep Suñol's contemporary collection of more than 1,200 works. Where does its Nivell Zero space sit?",
+    "more": "Annexed to the exhibition rooms inside the Pedrera residential block, used for avant-garde programmes beside Warhol, Picasso, Miró and Tàpies pieces."
+   },
+   "pt": {
+    "hook": "Esta fundação privada mostra a coleção contemporânea de Josep Suñol com mais de 1.200 obras. Onde fica o espaço Nivell Zero?",
+    "more": "Anexo às salas de exposição no bloco residencial da Pedrera, para programas de vanguarda junto a peças de Warhol, Picasso, Miró e Tàpies."
+   },
+   "es": {
+    "hook": "Esta fundación privada muestra la colección contemporánea de Josep Suñol con más de 1.200 obras. ¿Dónde está el espacio Nivell Zero?",
+    "more": "Anejo a las salas de exposición en el bloque residencial de la Pedrera, para programas de vanguardia junto a piezas de Warhol, Picasso, Miró y Tàpies."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Fundaci%C3%B3_Su%C3%B1ol"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living foundation: confirm still exhibiting at stated site before use"
+  },
+  "Q26836770": {
+   "title": {
+    "en": "Farmàcia Tanganelli",
+    "pt": "Farmàcia Tanganelli",
+    "es": "Farmacia Tanganelli"
+   },
+   "en": {
+    "hook": "At Rambla de Catalunya and Rosselló, Frederic Vallet opened a neo-Gothic pharmacy in 1900. Who designed the shopfitting?",
+    "more": "Architect Josep Pérez i Terraza, with carpenters Vildevall and painter Casanova. Later owners include Àngel Tanganelli and Maria del Mar Sanchís."
+   },
+   "pt": {
+    "hook": "Na Rambla de Catalunya com Rosselló, Frederic Vallet abriu uma farmácia neogótica em 1900. Quem projetou a loja?",
+    "more": "O arquiteto Josep Pérez i Terraza, com os carpinteiros Vildevall e o pintor Casanova. Donos posteriores incluem Àngel Tanganelli e Maria del Mar Sanchís."
+   },
+   "es": {
+    "hook": "En Rambla de Catalunya con Rosselló, Frederic Vallet abrió una farmacia neogótica en 1900. ¿Quién diseñó el local?",
+    "more": "El arquitecto Josep Pérez i Terraza, con los carpinteros Vildevall y el pintor Casanova. Dueños posteriores incluyen Àngel Tanganelli y Maria del Mar Sanchís."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Tanganelli",
+    "https://es.wikipedia.org/wiki/Farmacia_Tanganelli"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living pharmacy: confirm still operating as Sanchís/Tanganelli before use"
+  }
+ }
+}
