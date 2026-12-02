@@ -47,10 +47,11 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `start` | Start/continue pressed | `thresholds` (a/b/c), `radius`, `osm_no_text`, `voice` |
 | `stop` | Pause pressed | — |
 | `fetch` | A data source finished (or failed) | `fetch_src` (wiki/osm), `fetch_via` (live/cache), `fetch_ms`, `fetch_new`, `fetch_l0..fetch_l3`, `coverage_m`, `fetch_err` |
-| `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3) |
+| `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual; `missed` = played from the missed list, v3.6), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3) |
 | `finished` | A story (or a "Conta mais" part) played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` (from v3: characters actually spoken in that turn) |
 | `like` / `dislike` | Buttons | — |
-| `skip` | Skip button | — |
+| `skip` | Skip button. v3.6: also logged with `trigger` = `replaced` when "Ouvir agora" (map or missed list) cuts the story that was playing | `trigger` (only `replaced`) |
+| `missed` | v3.6: a queued story was dropped because the person walked away before it played (backlog 3). Once per story; `dist_m` is the distance when it was dropped | — |
 | `deeper` | "Conta mais" (v3; "Quero mais deste" before). v3: plays the next short part (≤ 320 characters); v2: re-read a longer extract | `trigger`, `part` (1, 2, … per story; v3) |
 | `layer_toggle` | A layer switched on or off. v3: the depth control can switch several at once (one event per layer) | `layer`, `on` (true/false) |
 | `settings` | Settings applied | `radius`, `thresholds`, `osm_no_text`, `voice` |
@@ -69,4 +70,8 @@ Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes fr
 - `mem` stories (v3.4): `narrated` is the written hook; the first `deeper` plays the written second part (`part` = 1); further taps say there is nothing more and are still logged as `deeper` without `part`. Layers of `mem` stories come from the city memory (summed views across languages), not from the per-language thresholds.
 
 ### v3.6 notes
+- `missed`: count per layer to measure how much the queue loses while walking (**[Measured]** before v3.6, in the Gòtic, ~9 of 10 points). A missed story played later from the list logs `narrated` with `trigger` = `missed`, and leaves the list.
+- `skip` with `trigger` = `replaced` is not a "Pular" tap: filter it out when you compute the skip rate, if you want only explicit skips. Before v3.6 those cuts were not logged at all.
+
+### v3.7 notes
 - `narrated` and `deeper` carry `tts`: `kokoro` when a pre-generated natural-voice file plays, `device` when the phone's own voice speaks (no file yet, text changed since generation, or the setting is off). If a file fails to load, that part falls back to the device voice and the event keeps `kokoro`.

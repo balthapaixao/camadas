@@ -236,6 +236,28 @@ def run(args):
                     if page.evaluate("S.current&&S.current.key") == playing:
                         fails.append(f"{scheme}/{city}: 'Não curti' did not stop the playing story")
                 page.wait_for_timeout(args.walk * 1000)
+                # v3.6 (backlog 3): stories left behind go to "missed"; the button opens the list
+                # and "Ouvir agora" plays one (trigger "missed").
+                # The short walk rarely drops one, so queue a far, unheard story and let check() drop it.
+                page.evaluate("""(()=>{ const p=[...S.pois.values()].find(p=>!S.heard.has(p.key)&&p.src==='mem'
+                    &&dist(S.pos,[p.lat,p.lon])>S.radius*5); if(p){ S.queue.push(p); check() } })()""")
+                n_missed = page.evaluate("S.missed.size")
+                if not n_missed:
+                    fails.append(f"{scheme}/{city}: a story dropped from the queue did not go to missed")
+                else:
+                    if not page.is_visible("#btnMissed"):
+                        fails.append(f"{scheme}/{city}: {n_missed} missed stories but no button")
+                    page.click("#btnMissed")
+                    if shots and scheme == "light":
+                        page.screenshot(path=str(shots / f"missed-{city}-{scheme}.png"))
+                    page.click("#missedList button")
+                    page.wait_for_timeout(300)
+                    if not any(e.get("type") == "narrated" and e.get("trigger") == "missed"
+                               for e in page.evaluate("S.log")):
+                        fails.append(f"{scheme}/{city}: playing a missed story logged no narrated/missed")
+                    if page.evaluate("S.missed.size") != n_missed - 1:
+                        fails.append(f"{scheme}/{city}: a played story stayed in the missed list")
+                notes.append(f"{scheme}/{city}: missed={n_missed}")
                 page.click("#btnStop")
                 page.wait_for_timeout(300)
                 log = page.evaluate("JSON.parse(localStorage.getItem('camadas.log')||'[]')")

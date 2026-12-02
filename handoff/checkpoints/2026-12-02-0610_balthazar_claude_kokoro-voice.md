@@ -15,13 +15,13 @@ Balthazar (07:05): "Siga com mudanças pras vozes do Kokoro, mas deixe a anotaç
 ## Done
 - `scripts/tts.py`: Kokoro-82M through kokoro-onnx (model files from the kokoro-onnx GitHub release, cached in `~/.cache/camadas-tts/`); voices pt `pf_dora`, en `af_heart`, es `ef_dora`; MP3 mono 24 kHz 32 kb/s; manifest `audio/<city>.json` with an FNV-1a hash per text (incremental, resumable); `ui` for interface phrases; `--near-route`, `--dry-run`, `--limit`.
 - Audio generated: interface phrases (12), Lisbon places ≤ 60 m from the route (16 places × 3 languages × hook + more = 96 files), Barcelona places ≤ 25 m (54 places, 270 files).
-- `index.html` v3.6: `say()` plays parts in sequence (hook + cue), natural file when present and its hash matches, else device voice; single `<audio>` unlocked by the "Começar" tap; `hush()` stops both; Media Session (earphone / lock screen: next = skip, pause, play); setting "Voz natural (Kokoro) quando houver" (on); `tts` field on narrated/deeper.
+- `index.html` v3.7: `say()` plays parts in sequence (hook + cue), natural file when present and its hash matches, else device voice; single `<audio>` unlocked by the "Começar" tap; `hush()` stops both; Media Session (earphone / lock screen: next = skip, pause, play); setting "Voz natural (Kokoro) quando houver" (on); `tts` field on narrated/deeper.
 - `sim_check.py`: mocks `playAudio`, checks the files it would play exist; fixed a Playwright quirk (an evaluate string ending in a function gets called).
-- Docs: D28; backlog 6 keeps **Google Cloud TTS** as the next improvement (prices, free tier, blind comparison, pt-PT voice); EVENT-LOG (`tts`); README; AGENTS (command, `audio/`).
+- Docs: D29; backlog 6 keeps **Google Cloud TTS** as the next improvement (prices, free tier, blind comparison, pt-PT voice); EVENT-LOG (`tts`); README; AGENTS (command, `audio/`).
 - Sent Balthazar five samples (pt Dora / pt Alex / es Dora / en Heart / en-GB Emma) of the Praça do Comércio hook.
 
 ## Decisions
-- D28 — Kokoro audio pre-generated from the memory; Google Cloud as the next step.
+- D29 — Kokoro audio pre-generated from the memory; Google Cloud as the next step.
 
 ## State after this session
 - Branch `balthazar/kokoro-voice`, PR open.
@@ -57,5 +57,5 @@ Balthazar (07:05): "Siga com mudanças pras vozes do Kokoro, mas deixe a anotaç
 
 ## Files changed
 - A scripts/tts.py, audio/ (ui, lis, bcn corridor)
-- M index.html (v3.6), scripts/sim_check.py
+- M index.html (v3.7), scripts/sim_check.py
 - M docs/DECISIONS.md, docs/BACKLOG.md, docs/EVENT-LOG.md, README.md, AGENTS.md, handoff/STATUS.md

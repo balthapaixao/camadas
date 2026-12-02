@@ -173,9 +173,13 @@ Balthazar's answers:
 - Network: `collect` and `sources` need https to *.wikipedia.org (a laptop terminal, Cursor, Codex with internet). The Claude workspace here cannot reach Wikipedia; it writes from sources files others fetched, or collects through the browser.
 - **[Hypothesis]** About 20 places per batch per agent session; the Barcelona box (~1,700 places, many one-sentence Catalan stubs that will end as `skip`) is roughly 85 batches.
 
-## 2026-12-02 — Natural voice (Balthazar + Claude)
+### D28. Barcelona test: Balthazar's own daily walk, metro Poble Sec to the end of Carrer de Balmes (v3.6)
+- Decision (Balthazar, 2026-12-02): the Barcelona test is a **practical test**. Balthazar walks alone, the whole stretch, from metro Poble Sec to the end of Carrer de Balmes (Plaça de John F. Kennedy), **by the way he normally walks**. No fixed route and no calibration anchors for this walk. Supersedes the Gòtic/Born route in `docs/field-test-plan.pt.md` §3 for Barcelona.
+- **[Measured]** 2026-12-02, Carrer de Balmes geometry from OSM (Overpass): Balmes runs 3.7 km in a straight line from Pelai (41.3857, 2.1675) to Pl. Kennedy (41.4102, 2.1371). Metro Poble Sec to the start of Balmes: 1.3 km. The whole walk is about 5 km, about 1 h.
+- **[Measured]** The Barcelona memory box (`41.374, 2.158, 41.396, 2.192`) covers Balmes only up to about Carrer d'Aragó (41.3929). Places with text within 60 m of Balmes: 15 from Pelai to Aragó, **0 from Aragó to the end (about 2.6 km)**. With D26 the app is silent there. Metro Poble Sec (41.3747, 2.1626) is just inside the box.
+- Consequence: the memory must cover the area of the walk (backlog 17). Since the path is not fixed, cover a band around Balmes, not a line. Until then, the testing switch "Fora da memória, ler Wikipédia e OSM ao vivo" (D26) makes the app speak in the uncovered part, with live Wikipedia text instead of memory text.
 
-### D28. Natural voice: Kokoro audio generated once from the memory (v3.6)
+### D29. Natural voice: Kokoro audio generated once from the memory (v3.7)
 - Balthazar asked for less robotic voices; options given: device voices, Kokoro pre-generated, paid cloud. Decision (07:05): **go with Kokoro**, and keep Google Cloud TTS noted as the next improvement (backlog 6).
 - Why it fits: every spoken text is fixed in `memoria/places/`, so audio is made once offline and served as static MP3; no server and no key in the app. **[Fact]** Kokoro-82M weights are Apache 2.0 (https://huggingface.co/hexgrad/Kokoro-82M) and include Spanish, Brazilian Portuguese and English voices.
 - `scripts/tts.py` (kokoro-onnx; model files from its GitHub release): voices pt `pf_dora`, en `af_heart`, es `ef_dora`; MP3 mono 24 kHz 32 kb/s; manifest with an FNV-1a hash of each text, so changed texts are regenerated and the app never plays stale audio. Interface phrases (go, cue, noMore) too.

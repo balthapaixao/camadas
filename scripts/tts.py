@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-generate the city memory as natural speech with Kokoro (D28).
+"""Pre-generate the city memory as natural speech with Kokoro (D29).
 
 Every text the app speaks lives in memoria/places/<city>.hooks.json, so the audio can be made once,
 offline, and served as static MP3 files: no server and no key in the app. The app plays a file when
@@ -10,6 +10,7 @@ voice otherwise.
     python3 scripts/tts.py bcn --near-route 40   # only places within 40 m of the simulated route
     python3 scripts/tts.py ui                    # short interface phrases ("Vamos lá." …)
     python3 scripts/tts.py lis --dry-run         # how many files, characters and minutes
+    python3 scripts/tts.py bcn --walk balmes --within 60 --langs pt   # places along Balthazar's walk (D28)
 
 Writes audio/<city>/<lang>/<id>.<part>.mp3 and the manifest audio/<city>.json. Incremental: a file
 is regenerated only if its text changed. Model: Kokoro-82M (Apache 2.0) through kokoro-onnx; the
@@ -48,6 +49,23 @@ UI = {
     "es": {"go": "Vamos allá.", "cue": "¿Quieres más? Toca Cuéntame más.", "cueAnswer": "La respuesta está en Cuéntame más.",
            "noMore": "Eso es todo lo que dice la fuente sobre este lugar."},
 }
+
+
+# Walks to cover first (straight segments; the real path is not fixed). D28: metro Poble Sec ->
+# start of Carrer de Balmes (Pelai) -> Plaça de John F. Kennedy.
+WALKS = {"balmes": [(41.3747, 2.1626), (41.3857, 2.1675), (41.4102, 2.1371)]}
+
+
+def dist_to_line(p, line):
+    import math
+    k, c = 111320, math.cos(math.radians(p[0]))
+    best = 1e18
+    for a, b in zip(line, line[1:]):
+        ax, ay, bx, by, px, py = a[1] * k * c, a[0] * k, b[1] * k * c, b[0] * k, p[1] * k * c, p[0] * k
+        dx, dy = bx - ax, by - ay
+        t = max(0, min(1, ((px - ax) * dx + (py - ay) * dy) / ((dx * dx + dy * dy) or 1)))
+        best = min(best, math.hypot(px - ax - t * dx, py - ay - t * dy))
+    return best
 
 
 def fnv1a(text):
@@ -98,6 +116,9 @@ def jobs_for(a):
     for pid, h in hooks.items():
         if h.get("skip"): continue
         if a.near_route is not None and facts.get(pid, {}).get("route_m", 1e9) > a.near_route: continue
+        if a.walk:
+            f = facts.get(pid)
+            if not f or dist_to_line((f["lat"], f["lon"]), WALKS[a.walk]) > a.within: continue
         for lang in a.langs:
             for part in ("hook", "more"):
                 text = spoken(h, lang, part)
@@ -111,6 +132,8 @@ def main():
     ap.add_argument("city", choices=["lis", "bcn", "ui"])
     ap.add_argument("--langs", default="pt,en,es", type=lambda s: s.split(","))
     ap.add_argument("--near-route", type=float, default=None, help="only places within this many metres of the simulated route")
+    ap.add_argument("--walk", choices=list(WALKS), help="only places near this walk (see WALKS)")
+    ap.add_argument("--within", type=float, default=60, help="metres from the walk (with --walk)")
     ap.add_argument("--limit", type=int, default=0, help="stop after N new files (for a quick try)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
