@@ -46,10 +46,10 @@ O que **este teste não responde:** se um LLM conversa tão bem quanto você (a 
 ## 3. Calibração (você sozinho, uma vez por cidade)
 
 **Rota fixa por cidade, ~2 km, que será a mesma nas sessões:**
-- Barcelona: Pl. Catalunya → Portal de l'Àngel → Catedral → Pl. del Rei → Via Laietana → Santa Maria del Mar → Passeig del Born.
+- Barcelona (D28, 2026-12-02): Poble-sec → Pl. Universitat → Carrer de Balmes até o fim (Pl. John F. Kennedy). Cerca de 5 km, 1 h a pé. **Atenção:** de Aragó até o fim de Balmes (2,6 km) a memória da cidade ainda não tem histórias (backlog 17).
 - Lisboa: Praça do Comércio → Rua Augusta → Sé → Miradouro de Santa Luzia → Castelo → Mouraria (Largo da Severa).
 
-Ambas ficam dentro das caixas do cache do OSM.
+A de Lisboa fica dentro da caixa do cache do OSM; a de Barcelona só até Aragó (backlog 17).
 
 **Âncoras (onde cada ponto deveria cair).** Ajuste os limites até que pelo menos 8 de 9 caiam na faixa esperada. A audiência atual é de 01/12/2026.
 
