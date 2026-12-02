@@ -35,11 +35,5 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 - Voices: Dora (f) or Alex (m) for pt/es; Heart (US) or Emma (UK) for en? (balthazar)
 - Partner GitHub handle? (balthazar)
 
-## Open questions
-- How is Lisbon tested in the field, now that there is no trip? Simulation only, or a participant there? (balthazar)
-- Description-only houses: always `skip`, or one line about what to look at? (balthazar)
-- Voices: Dora (f) or Alex (m) for pt/es; Heart (US) or Emma (UK) for en? (balthazar)
-- Partner GitHub handle? (balthazar)
-
 ## Do not
 - Push to `main` directly. Change the CSV column order. Run `memory.py merge` in parallel. Tick `reviewed` as an agent. Write memory text without its `sources/` file. Edit `memoria/places/*.hooks.json` without rerunning `scripts/tts.py`. Hard-code UI text outside `I18N`. Run the two cities on different app versions. Renumber backlog items. Generate audio for places without `"style": 2` (D33).
