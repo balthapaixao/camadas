@@ -39,7 +39,7 @@ Balthazar (pt): "adicione o item 3, a rota do teste será do Poble Sec ao final 
 
 ## Open questions
 - Answered by Balthazar: start at metro Poble Sec; only he walks, the whole stretch; no fixed route (his usual way), so no anchors.
-- Does the solo walk replace the 5 + 5 participant sessions, or come before them? (balthazar)
+- Answered: the solo walk comes before the participant sessions, which stay (5 + 5, fixed routes; Barcelona Gòtic/Born).
 
 ## How to verify
 - `python3 scripts/sim_check.py --shots shots` → OK; look at `shots/missed-bcn-light.png`.

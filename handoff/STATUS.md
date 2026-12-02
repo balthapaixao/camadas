@@ -26,11 +26,10 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 | 3 | **Backlog 17**: memory + OSM cache in a band around the walk (extend `bcn` area in the 4 files, collect, plan, batches, merge); the CSV of the first walk shows the real path | any agent with internet + balthazar | after 2 |
 | 4 | **Backlog 16** (rewrite questions and jargon) for the stories along the walk; human sets `reviewed` | any agent + balthazar | after 3 |
 | 5 | Update the simulated `bcn` route in `index.html` to the walk | any agent | after 3 |
-| 6 | Lisbon and participant sessions: still in the plan? Re-plan the calendar | balthazar | open |
+| 6 | Then the participant sessions as planned (5 + 5, fixed routes, Gòtic/Born in Barcelona): re-plan the calendar, recruit | balthazar | after 2 |
 | 7 | Clean up merged branches on GitHub | balthazar | any time |
 
 ## Open questions
-- Does the solo practical walk replace the 5 + 5 participant sessions, or come before them? (balthazar)
 - Voice: device voices for the test (recommended), Kokoro pre-generated, or paid cloud? (balthazar)
 - English pivot rewrite vs closer to the source wording — decide with backlog 16 (balthazar).
 - Partner GitHub handle, for branch names and checkpoints? (balthazar)
