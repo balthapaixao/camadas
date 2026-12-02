@@ -1,0 +1,399 @@
+{
+ "batch": "bcn-079",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q19257604": {
+   "title": {
+    "en": "Taller Masriera",
+    "pt": "Taller Masriera",
+    "es": "Taller Masriera"
+   },
+   "en": {
+    "hook": "Josep Vilaseca's 1882–1884 temple of the arts on Bailèn for the Masriera jeweller-painters copied an Erechtheion-style door. Who later built Teatre Studium inside?",
+    "more": "Nephew Lluís Masriera, who inherited in 1912, added side naves in 1913 and opened the private theatre in 1932."
+   },
+   "pt": {
+    "hook": "O templo das artes de Josep Vilaseca de 1882–1884 no Bailèn para os Masriera joalheiros-pintores copiou uma porta estilo Erecteion. Quem depois fez o Teatre Studium dentro?",
+    "more": "O sobrinho Lluís Masriera, que herdou em 1912, acrescentou naves laterais em 1913 e abriu o teatro privado em 1932."
+   },
+   "es": {
+    "hook": "El templo de las artes de Josep Vilaseca de 1882–1884 en Bailèn para los Masriera joyeros-pintores copió una puerta estilo Erecteion. ¿Quién levantó luego el Teatre Studium dentro?",
+    "more": "El sobrino Lluís Masriera, que heredó en 1912, añadió naves laterales en 1913 y abrió el teatro privado en 1932."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Taller_Masriera",
+    "https://es.wikipedia.org/wiki/Taller_Masriera"
+   ],
+   "confidence": "high (ca + es agree on Vilaseca 1882 and Lluís theatre)"
+  },
+  "Q112287545": {
+   "title": {
+    "en": "Cine Colón",
+    "pt": "Cine Colón",
+    "es": "Cine Colón"
+   },
+   "en": {
+    "hook": "Only a noucentista façade survives of Plantada's Cine Colón on Arc del Teatre, opened Christmas Eve 1923. How many seats did the press praise?",
+    "more": "1,150; papers called it one of Spain's best halls. Its first synchronised talkie there was El precio de un beso on 18 December 1930."
+   },
+   "pt": {
+    "hook": "Só resta a fachada noucentista do Cine Colón de Plantada no Arc del Teatre, aberto na véspera de Natal de 1923. Quantos lugares a imprensa elogiou?",
+    "more": "1.150; os jornais o chamaram um dos melhores da Espanha. O primeiro filme sincronizado ali foi El precio de un beso em 18 de dezembro de 1930."
+   },
+   "es": {
+    "hook": "Solo sobrevive la fachada noucentista del Cine Colón de Plantada en Arc del Teatre, abierto en Nochebuena de 1923. ¿Cuántas localidades elogió la prensa?",
+    "more": "1.150; los periódicos lo llamaron uno de los mejores de España. Su primer film sincronizado allí fue El precio de un beso el 18 de diciembre de 1930."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Col%C3%B3n"
+   ],
+   "confidence": "medium (single Catalan source; hall gone)"
+  },
+  "Q114891254": {
+   "skip": "disappeared Arc del Teatre nail factory; thin remains once gone"
+  },
+  "Q18172411": {
+   "title": {
+    "en": "Casa Santurce",
+    "pt": "Casa Santurce",
+    "es": "Casa Santurce"
+   },
+   "en": {
+    "hook": "Miquel Madorell finished this modernist València 293–295 house in 1905 for railway industrial Pablo Ubarri, Count of Santurce. Who lived here until 2003?",
+    "more": "Princess Alexia of Greece and Denmark. The Álvarez-Cuevas heirs of writers Román and Anna Maria de Saavedra stayed until 2013."
+   },
+   "pt": {
+    "hook": "Miquel Madorell terminou esta casa modernista no València 293–295 em 1905 para o industrial ferroviário Pablo Ubarri, conde de Santurce. Quem morou aqui até 2003?",
+    "more": "A princesa Aléxia da Grécia e Dinamarca. Os herdeiros Álvarez-Cuevas dos literatos Román e Anna Maria de Saavedra ficaram até 2013."
+   },
+   "es": {
+    "hook": "Miquel Madorell terminó esta casa modernista en València 293–295 en 1905 para el industrial ferroviario Pablo Ubarri, conde de Santurce. ¿Quién vivió aquí hasta 2003?",
+    "more": "La princesa Alexia de Grecia y Dinamarca. Los herederos Álvarez-Cuevas de los literatos Román y Anna Maria de Saavedra residieron hasta 2013."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Santurce",
+    "https://es.wikipedia.org/wiki/Casa_Santurce"
+   ],
+   "confidence": "high (ca + es agree on Madorell 1905 and later residents)",
+   "validity": "private residence history: verify current use"
+  },
+  "Q113535597": {
+   "title": {
+    "en": "Casa-fàbrica Torruella-Tous",
+    "pt": "Casa-fábrica Torruella-Tous",
+    "es": "Casa-fábrica Torruella-Tous"
+   },
+   "en": {
+    "hook": "Manuel Torruella's 1802 indianes house-factory on Tàpies mirrored the Santaló mill by the same mason Pedrerol. Who added the city's second steam engine?",
+    "more": "Machinist Nicolau Tous i Soler in 1833, a 16 CV plant after Bonaplata's. The building is gone."
+   },
+   "pt": {
+    "hook": "A casa-fábrica de indianas de 1802 de Manuel Torruella na Tàpies espelhava a fábrica Santaló do mesmo pedreiro Pedrerol. Quem pôs o segundo motor a vapor da cidade?",
+    "more": "O maquinista Nicolau Tous i Soler em 1833, uma planta de 16 CV depois da Bonaplata. O edifício desapareceu."
+   },
+   "es": {
+    "hook": "La casa-fábrica de indianas de 1802 de Manuel Torruella en Tàpies reflejaba la fábrica Santaló del mismo albañil Pedrerol. ¿Quién instaló el segundo motor de vapor de la ciudad?",
+    "more": "El maquinista Nicolau Tous i Soler en 1833, una planta de 16 CV tras la Bonaplata. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Torruella-Tous"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q19256294": {
+   "title": {
+    "en": "Casa Àngel Batlló",
+    "pt": "Casa Àngel Batlló",
+    "es": "Casa Ángel Batlló"
+   },
+   "en": {
+    "hook": "Josep Vilaseca's largest Batlló commission fills Mallorca 253–257, designed 1891 and finished 1896 beside brother Enric's house. How many façades share the block?",
+    "more": "Three dwellings under one composition, with six balcony axes and floral vertical bands rising to ogival crowns."
+   },
+   "pt": {
+    "hook": "A maior encomenda Batlló de Josep Vilaseca preenche Mallorca 253–257, projetada em 1891 e pronta em 1896 ao lado da do irmão Enric. Quantas fachadas partilham o bloco?",
+    "more": "Três moradias sob uma composição, com seis eixos de balcões e faixas florais verticais até coroas ogivais."
+   },
+   "es": {
+    "hook": "El mayor encargo Batlló de Josep Vilaseca llena Mallorca 253–257, proyectado en 1891 y acabado en 1896 junto a la de su hermano Enric. ¿Cuántas fachadas comparten el bloque?",
+    "more": "Tres viviendas bajo una composición, con seis ejes de balcones y franjas florales verticales hasta coronas ojivales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_%C3%80ngel_Batll%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114563442": {
+   "skip": "disappeared Clavell house-factory on Carretes; thin once gone"
+  },
+  "Q15726782": {
+   "title": {
+    "en": "Monument al Doctor Robert",
+    "pt": "Monumento ao Doctor Robert",
+    "es": "Monumento al Doctor Robert"
+   },
+   "en": {
+    "hook": "Josep Llimona's monument to mayor-doctor Bartomeu Robert now stands in Plaça de Tetuan. Where was the first stone laid in 1904?",
+    "more": "Plaça de la Universitat; Domènech i Montaner briefly joined the design. Robert had quit as mayor after leading the 1899 Tancament de Caixes tax strike."
+   },
+   "pt": {
+    "hook": "O monumento de Josep Llimona ao médico-prefeito Bartomeu Robert fica hoje na Plaça de Tetuan. Onde se pôs a primeira pedra em 1904?",
+    "more": "Na Plaça de la Universitat; Domènech i Montaner entrou breve no desenho. Robert deixou a prefeitura após liderar a greve fiscal do Tancament de Caixes de 1899."
+   },
+   "es": {
+    "hook": "El monumento de Josep Llimona al médico-alcalde Bartomeu Robert está hoy en la plaza de Tetuan. ¿Dónde se puso la primera piedra en 1904?",
+    "more": "En la plaza de la Universitat; Domènech i Montaner entró breve en el diseño. Robert dejó la alcaldía tras liderar la huelga fiscal del Tancament de Caixes de 1899."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Monument_al_Doctor_Robert",
+    "https://es.wikipedia.org/wiki/Monumento_al_Doctor_Robert"
+   ],
+   "confidence": "high (ca + es agree on Llimona, first site, Tetuan move)"
+  },
+  "Q46351770": {
+   "title": {
+    "en": "Conservatori Municipal de Música",
+    "pt": "Conservatório Municipal de Música",
+    "es": "Conservatorio Municipal de Música"
+   },
+   "en": {
+    "hook": "Antoni de Falguera's corner building on València and Bruc, likely adapting Falqués, opened officially in 1928. What nickname do pupils give the covered courtyard?",
+    "more": "La peixera, the fishbowl, beside a triangular stair well. Marc Cuixart restored and soundproofed classrooms in 2009."
+   },
+   "pt": {
+    "hook": "O edifício de esquina de Antoni de Falguera em València e Bruc, talvez adaptando Falqués, abriu oficialmente em 1928. Que apelido os alunos dão ao pátio coberto?",
+    "more": "La peixera, o aquário, ao lado de um poço de escada triangular. Marc Cuixart restaurou e insonorizou salas em 2009."
+   },
+   "es": {
+    "hook": "El edificio en esquina de Antoni de Falguera en València y Bruc, quizá adaptando a Falqués, abrió oficialmente en 1928. ¿Qué apodo dan los alumnos al patio cubierto?",
+    "more": "La peixera, la pecera, junto a un hueco de escalera triangular. Marc Cuixart restauró e insonorizó aulas en 2009."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_del_Conservatori_Municipal_de_M%C3%BAsica"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "conservatory still teaching: verify access"
+  },
+  "Q23855988": {
+   "title": {
+    "en": "Casa Francesc Farreras",
+    "pt": "Casa Francesc Farreras",
+    "es": "Casa Francesc Farreras"
+   },
+   "en": {
+    "hook": "Antoni Millàs designed three united blocks on Gran Via 536–542 and Villarroel in 1902. How do the flats share access?",
+    "more": "One communal stair at the parcel centre. The Gran Via front is the most regular, two symmetric halves."
+   },
+   "pt": {
+    "hook": "Antoni Millàs projetou três blocos unidos na Gran Via 536–542 e Villarroel em 1902. Como os apartamentos partilham o acesso?",
+    "more": "Uma escada comunitária no centro do lote. A fachada da Gran Via é a mais regular, duas metades simétricas."
+   },
+   "es": {
+    "hook": "Antoni Millàs proyectó tres bloques unidos en Gran Via 536–542 y Villarroel en 1902. ¿Cómo comparten el acceso los pisos?",
+    "more": "Una escalera comunitaria en el centro de la parcela. La fachada de la Gran Via es la más regular, dos mitades simétricas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Farreras"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4890917": {
+   "title": {
+    "en": "Conservatori Municipal (school)",
+    "pt": "Conservatório Municipal (escola)",
+    "es": "Conservatorio Municipal (escuela)"
+   },
+   "en": {
+    "hook": "Barcelona's municipal music school began in 1886 to feed the city band. Who was its first director?",
+    "more": "Josep Rodoreda, until Antoni Nicolau replaced him in 1896. The institution moved into the Bruc–València corner in 1928."
+   },
+   "pt": {
+    "hook": "A escola municipal de música de Barcelona começou em 1886 para abastecer a banda da cidade. Quem foi o primeiro diretor?",
+    "more": "Josep Rodoreda, até Antoni Nicolau o substituir em 1896. A instituição mudou para a esquina Bruc–València em 1928."
+   },
+   "es": {
+    "hook": "La escuela municipal de música de Barcelona empezó en 1886 para nutrir la banda de la ciudad. ¿Quién fue su primer director?",
+    "more": "Josep Rodoreda, hasta que Antoni Nicolau lo sustituyó en 1896. La institución se instaló en la esquina Bruc–València en 1928."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Conservatorio_Municipal_de_M%C3%BAsica_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Municipal_Conservatory_of_Barcelona"
+   ],
+   "confidence": "high (es + en agree on 1886 Rodoreda origin)",
+   "validity": "same building as Q46351770: school still active"
+  },
+  "Q114897353": {
+   "skip": "disappeared Ferran i Arnau mill on Cid; thin once gone"
+  },
+  "Q2101038": {
+   "title": {
+    "en": "Sant Pau del Camp",
+    "pt": "Sant Pau del Camp",
+    "es": "Sant Pau del Camp"
+   },
+   "en": {
+    "hook": "This Romanesque Benedictine house stands in the Raval though its name means Saint Paul of the fields. Why fields?",
+    "more": "It began outside the walls; tradition ties founding to Guifré II before 911. Al-Mansur's 985 raid wrecked it and left a lone church for a time."
+   },
+   "pt": {
+    "hook": "Esta casa beneditina românica fica no Raval embora o nome diga São Paulo do campo. Por que campo?",
+    "more": "Começou fora das muralhas; a tradição liga a fundação a Guifré II antes de 911. O ataque de Almançor em 985 a arrasou e deixou só a igreja por um tempo."
+   },
+   "es": {
+    "hook": "Esta casa benedictina románica está en el Raval aunque su nombre diga San Pablo del campo. ¿Por qué campo?",
+    "more": "Nació fuera de las murallas; la tradición liga la fundación a Guifré II antes de 911. El ataque de Almanzor en 985 la destruyó y dejó solo la iglesia un tiempo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sant_Pau_del_Camp",
+    "https://es.wikipedia.org/wiki/Monasterio_de_San_Pablo_del_Campo",
+    "https://en.wikipedia.org/wiki/Sant_Pau_del_Camp"
+   ],
+   "confidence": "high (ca/es/en agree on extramural name and 985 sack)"
+  },
+  "Q111598640": {
+   "title": {
+    "en": "Casa-fàbrica Sagrera",
+    "pt": "Casa-fábrica Sagrera",
+    "es": "Casa-fábrica Sagrera"
+   },
+   "en": {
+    "hook": "Cotton spinner Salvador Sagrera raised a U-plan house-factory on Reina Amàlia from 1838. What power did he install in 1844?",
+    "more": "A 12 CV steam engine. Only number 13 survives of the pair; Joan Vilà i Geliu drew the first block."
+   },
+   "pt": {
+    "hook": "O fiador de algodão Salvador Sagrera ergueu uma casa-fábrica em U na Reina Amàlia a partir de 1838. Que potência instalou em 1844?",
+    "more": "Um motor a vapor de 12 CV. Só o número 13 sobrevive do par; Joan Vilà i Geliu desenhou o primeiro bloco."
+   },
+   "es": {
+    "hook": "El hilador de algodón Salvador Sagrera levantó una casa-fábrica en U en Reina Amàlia desde 1838. ¿Qué potencia instaló en 1844?",
+    "more": "Una máquina de vapor de 12 CV. Solo sobrevive el número 13 del par; Joan Vilà i Geliu dibujó el primer bloque."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sagrera"
+   ],
+   "confidence": "medium (single Catalan source; partial survival)"
+  },
+  "Q131850301": {
+   "title": {
+    "en": "Portal de Santa Madrona",
+    "pt": "Portal de Santa Madrona",
+    "es": "Portal de Santa Madrona"
+   },
+   "en": {
+    "hook": "Built from 1378 beside the expanding Drassanes, Santa Madrona is the sole surviving gate of Barcelona's medieval wall. Where did it face?",
+    "more": "The road to Montjuïc, the Santa Madrona hermitage and extramural fields that became Poble Sec. The tower was remodelled in 1664 for artillery."
+   },
+   "pt": {
+    "hook": "Erguido a partir de 1378 junto às Drassanes em expansão, Santa Madrona é o único portal restante da muralha medieval de Barcelona. Para onde olhava?",
+    "more": "O caminho a Montjuïc, a ermida de Santa Madrona e os campos extramuros que viraram Poble Sec. A torre foi remodelada em 1664 para artilharia."
+   },
+   "es": {
+    "hook": "Levantado desde 1378 junto a las Drassanes en expansión, Santa Madrona es el único portal que queda de la muralla medieval de Barcelona. ¿Hacia dónde miraba?",
+    "more": "El camino a Montjuïc, la ermita de Santa Madrona y los campos extramuros que fueron Poble Sec. La torre se remodeló en 1664 para artillería."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Portal_de_Santa_Madrona"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q23851999": {
+   "title": {
+    "en": "Casa Enric Batlló",
+    "pt": "Casa Enric Batlló",
+    "es": "Casa Enric Batlló"
+   },
+   "en": {
+    "hook": "Vilaseca finished Enric Batlló's Mallorca–Passeig de Gràcia mansion in 1896; iron by Sancristòfol, ceramics by Pujol i Bausis. What hotel opened here in 1986?",
+    "more": "Hotel Monument, after an early-1980s gut for lodging; GERESA has owned it since 1995."
+   },
+   "pt": {
+    "hook": "Vilaseca terminou o palacete de Enric Batlló em Mallorca–Passeig de Gràcia em 1896; ferro de Sancristòfol, cerâmica Pujol i Bausis. Que hotel abriu aqui em 1986?",
+    "more": "Hotel Monument, após reforma do início dos anos 1980 para hospedagem; a GERESA é dona desde 1995."
+   },
+   "es": {
+    "hook": "Vilaseca terminó el palacete de Enric Batlló en Mallorca–Passeig de Gràcia en 1896; hierro de Sancristòfol, cerámica Pujol i Bausis. ¿Qué hotel abrió aquí en 1986?",
+    "more": "Hotel Monument, tras una reforma de inicios de los 1980 para alojamiento; GERESA lo posee desde 1995."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Enric_Batll%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel still operating: verify before sessions"
+  },
+  "Q19367829": {
+   "title": {
+    "en": "Casa-fàbrica Rogent-Lloberas",
+    "pt": "Casa-fábrica Rogent-Lloberas",
+    "es": "Casa-fábrica Rogent-Lloberas"
+   },
+   "en": {
+    "hook": "Wool weaver Joaquim Lloberas bought Carretes 10 in 1802 and later his son Francesc held Reina Amàlia 3. Which heritage listing covers it now?",
+    "more": "Category C for Raval industrial heritage after the 2018 Ciutat Vella plan change."
+   },
+   "pt": {
+    "hook": "O tecelão de lã Joaquim Lloberas comprou o Carretes 10 em 1802 e depois o filho Francesc teve o Reina Amàlia 3. Que listagem patrimonial o cobre hoje?",
+    "more": "Categoria C do patrimônio industrial do Raval após a mudança do plano de Ciutat Vella de 2018."
+   },
+   "es": {
+    "hook": "El tejedor de lana Joaquim Lloberas compró Carretes 10 en 1802 y luego su hijo Francesc tuvo Reina Amàlia 3. ¿Qué catalogación patrimonial lo cubre hoy?",
+    "more": "Categoría C del patrimonio industrial del Raval tras el cambio del plan de Ciutat Vella de 2018."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rogent-Lloberas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113563955": {
+   "title": {
+    "en": "Fàbrica Llimona",
+    "pt": "Fábrica Llimona",
+    "es": "Fábrica Llimona"
+   },
+   "en": {
+    "hook": "Josep Llimona bought Jacquard inventor Jacint Barrau's velvet patent and in 1903 built a mill on Santa Madrona. Who was the Reus architect?",
+    "more": "Joan Rubió i Bellver, for a three-storey velvet and plush works later merged into Filats Mohair of Sabadell. The factory is gone."
+   },
+   "pt": {
+    "hook": "Josep Llimona comprou a patente de veludo do inventor Jacint Barrau e em 1903 ergueu uma fábrica na Santa Madrona. Quem foi o arquiteto de Reus?",
+    "more": "Joan Rubió i Bellver, para uma fábrica de três andares de veludos e pelúcias depois fundida na Filats Mohair de Sabadell. A fábrica sumiu."
+   },
+   "es": {
+    "hook": "Josep Llimona compró la patente de terciopelo del inventor Jacint Barrau y en 1903 levantó una fábrica en Santa Madrona. ¿Quién fue el arquitecto de Reus?",
+    "more": "Joan Rubió i Bellver, para una fábrica de tres pisos de terciopelos y felpas luego fusionada con Filats Mohair de Sabadell. La fábrica ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_Llimona"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q65060578": {
+   "title": {
+    "en": "Banys Orientals",
+    "pt": "Banhos Orientais",
+    "es": "Baños Orientales"
+   },
+   "en": {
+    "hook": "August Font's 1872 Oriental Baths on Barceloneta beach were almost only for women and later a discreet lesbian meeting place under Franco; closed 1988, demolished 1990.",
+    "more": "The Arabesque spa had an 18-metre pool among a dozen beach baths of that decade, offering a rare place to swim without street clothes when beaches forbade it."
+   },
+   "pt": {
+    "hook": "Os Banys Orientals de 1872 de August Font na praia da Barceloneta eram quase só para mulheres e depois encontro discreto de lésbicas sob Franco; fecharam em 1988 e demolidos em 1990.",
+    "more": "O spa arabesco tinha piscina de 18 metros entre uma dúzia de banhos da década, lugar raro para nadar sem roupa de rua quando as praias não permitiam."
+   },
+   "es": {
+    "hook": "Los Baños Orientales de 1872 de August Font en la playa de la Barceloneta fueron casi solo para mujeres y luego un encuentro discreto lésbico bajo Franco; cerraron en 1988 y se demolieron en 1990.",
+    "more": "El spa arabesco tenía una piscina de 18 metros entre una docena de baños de aquella década, un lugar raro para nadar sin ropa de calle cuando las playas lo vedaban."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Ba%C3%B1os_Orientales"
+   ],
+   "confidence": "medium (single Spanish source; site demolished)",
+   "care": "Franco-era repression of lesbians: serious tone, no guessing question, no voyeur framing"
+  },
+  "Q112660214": {
+   "skip": "mostly disappeared Vidal house-factory; valuation denied protection, thin story"
+  }
+ }
+}
