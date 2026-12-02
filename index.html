@@ -449,8 +449,8 @@ async function loadMemory(k){
   try{
     const [f,h]=await Promise.all([fetch(`memoria/places/${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),
                                    fetch(`memoria/places/${k}.hooks.json`).then(r=>{if(!r.ok)throw 0;return r.json()})]);
+    await loadAudioManifest(k); // antes da primeira história, para ela já sair com a voz natural
     MEMORY[k]={box:f.box,facts:new Map(f.places.map(p=>[p.id,p])),hooks:h.places||{}};
-    loadAudioManifest(k);
   }catch(e){ MEMORY[k]=null }
   return MEMORY[k];
 }
