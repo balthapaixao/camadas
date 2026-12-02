@@ -1,0 +1,413 @@
+{
+ "batch": "bcn-023",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q7429453": {
+   "skip": "thin source: one sentence on a former Michelin restaurant"
+  },
+  "Q140363433": {
+   "skip": "disappeared building: casa-fàbrica demolished"
+  },
+  "Q47166642": {
+   "title": {
+    "en": "Casa Bonaventura Roig",
+    "pt": "Casa Bonaventura Roig",
+    "es": "Casa Bonaventura Roig"
+   },
+   "en": {
+    "hook": "On Carrer del Call an Arenys merchant built this house in 1848–49 for 13,802 pounds. Who drew the project?",
+    "more": "Master builder Francesc Joan Batlle. Bonaventura Roig i Ranau had married Esperança Martorell in 1835 under a clause making her half partner in his shop."
+   },
+   "pt": {
+    "hook": "No Carrer del Call um comerciante de Arenys ergueu esta casa em 1848–49 por 13.802 libras. Quem desenhou o projeto?",
+    "more": "O mestre Francesc Joan Batlle. Bonaventura Roig i Ranau casara-se com Esperança Martorell em 1835 sob cláusula que a fazia sócia a meio da loja."
+   },
+   "es": {
+    "hook": "En el carrer del Call un comerciante de Arenys levantó esta casa en 1848–49 por 13.802 libras. ¿Quién trazó el proyecto?",
+    "more": "El maestro Francesc Joan Batlle. Bonaventura Roig i Ranau se había casado con Esperança Martorell en 1835 bajo una cláusula que la hacía socia a medias de la tienda."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Roig"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q24344774": {
+   "title": {
+    "en": "Farmàcia Santa Caterina",
+    "pt": "Farmàcia Santa Caterina",
+    "es": "Farmacia Santa Caterina"
+   },
+   "en": {
+    "hook": "This Carders corner pharmacy, once Dr Diví's, still wears a listed shopfront. When did Nieves Úbeda take the current name?",
+    "more": "From 2007. Josep Diví i March bought it in 1904 after years as Farmacia Modelo; three Diví generations followed. Guides of 1857 already note Segimon Bertran's drugstore here."
+   },
+   "pt": {
+    "hook": "Esta farmácia da esquina dos Carders, antes do Dr. Diví, ainda tem vitrine catalogada. Quando Nieves Úbeda assumiu o nome atual?",
+    "more": "Desde 2007. Josep Diví i March a comprou em 1904 após anos como Farmacia Modelo; três gerações Diví seguiram. Guias de 1857 já notam a drogaria de Segimon Bertran aqui."
+   },
+   "es": {
+    "hook": "Esta farmacia de la esquina de Carders, antes del Dr. Diví, aún luce escaparate catalogado. ¿Cuándo tomó Nieves Úbeda el nombre actual?",
+    "more": "Desde 2007. Josep Diví i March la compró en 1904 tras años como Farmacia Modelo; tres generaciones Diví siguieron. Guías de 1857 ya anotan la droguería de Segimon Bertran aquí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Santa_Caterina"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living pharmacy: verify it still trades here under this name"
+  },
+  "Q19256531": {
+   "title": {
+    "en": "Edifici Hispano Olivetti",
+    "pt": "Edifício Hispano Olivetti",
+    "es": "Edificio Hispano Olivetti"
+   },
+   "en": {
+    "hook": "On Ronda de la Universitat this curtain-wall offices block was Olivetti's Spanish shopfront. Which Italian team designed it in 1960–64?",
+    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti and Ernesto Nathan Rogers. Hispano Olivetti was founded in Barcelona in 1929; the company sold the building in 1998 as typewriters faded."
+   },
+   "pt": {
+    "hook": "Na Ronda de la Universitat este bloco de muro-cortina foi a vitrine espanhola da Olivetti. Que equipe italiana o projetou em 1960–64?",
+    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti e Ernesto Nathan Rogers. A Hispano Olivetti nasceu em Barcelona em 1929; a empresa vendeu o prédio em 1998 com o fim das máquinas de escrever."
+   },
+   "es": {
+    "hook": "En la Ronda de la Universitat este bloque de muro cortina fue el escaparate español de Olivetti. ¿Qué equipo italiano lo diseñó en 1960–64?",
+    "more": "BBPR: Lodovico Belgiojoso, Enrico Peressutti y Ernesto Nathan Rogers. Hispano Olivetti se fundó en Barcelona en 1929; la compañía vendió el edificio en 1998 al caer las máquinas de escribir."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Hispano_Olivetti"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166651": {
+   "title": {
+    "en": "Casa Josep Vilanova",
+    "pt": "Casa Josep Vilanova",
+    "es": "Casa Josep Vilanova"
+   },
+   "en": {
+    "hook": "On Portaferrissa and Petritxol, lawyers of the Estalella family remodelled this corner for decades. Who owned it when the name stuck?",
+    "more": "Sitges merchant Josep Vilanova i Massó, husband of granddaughter Beneta Santomà i Estalella. Francesc Estalella had added the Petritxol wing in 1796 and corner fenders in 1806."
+   },
+   "pt": {
+    "hook": "Na Portaferrissa com Petritxol, advogados Estalella reformaram esta esquina por décadas. Quem era o dono quando o nome pegou?",
+    "more": "O comerciante de Sitges Josep Vilanova i Massó, marido da neta Beneta Santomà i Estalella. Francesc Estalella acrescentara a ala de Petritxol em 1796 e guarda-rodas em 1806."
+   },
+   "es": {
+    "hook": "En Portaferrissa con Petritxol, abogados Estalella reformaron esta esquina durante décadas. ¿Quién era el dueño cuando cuajó el nombre?",
+    "more": "El comerciante de Sitges Josep Vilanova i Massó, marido de la nieta Beneta Santomà i Estalella. Francesc Estalella añadió el cuerpo de Petritxol en 1796 y guardarruedas en 1806."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Vilanova"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q8347721": {
+   "skip": "institution (journalists' professional college), not a street story"
+  },
+  "Q116923137": {
+   "title": {
+    "en": "Casa Heribert Salas",
+    "pt": "Casa Heribert Salas",
+    "es": "Casa Heribert Salas"
+   },
+   "en": {
+    "hook": "This three-front block on Via Laietana ends in a circular corner cupola. Who designed Heribert Salas's 1923 project?",
+    "more": "Architect Juli Marial i Tey. The building now houses publisher Gustavo Gili; façades stack iron balconies, with balustrades on the second and fifth floors."
+   },
+   "pt": {
+    "hook": "Este bloco de três frentes na Via Laietana termina numa cúpula circular de esquina. Quem projetou a obra de Heribert Salas em 1923?",
+    "more": "O arquiteto Juli Marial i Tey. Hoje abriga a editora Gustavo Gili; as fachadas empilham varandas de ferro, com balaustradas no segundo e quinto andares."
+   },
+   "es": {
+    "hook": "Este bloque de tres frentes en Via Laietana remata en una cúpula circular de esquina. ¿Quién diseñó el proyecto de Heribert Salas en 1923?",
+    "more": "El arquitecto Juli Marial i Tey. Hoy alberga la editorial Gustavo Gili; las fachadas apilan balcones de hierro, con balaustradas en el segundo y quinto piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Heribert_Salas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Gustavo Gili occupancy: verify before naming the present publisher"
+  },
+  "Q123701798": {
+   "title": {
+    "en": "Casa Francesc Vilarassau",
+    "pt": "Casa Francesc Vilarassau",
+    "es": "Casa Francesc Vilarassau"
+   },
+   "en": {
+    "hook": "On Blanqueria and Assaonadors, royal exchange broker Josep Saurí took two houses in 1780. What leave did he seek in 1785?",
+    "more": "Four balconies on the second floor of the Assaonadors façade. His brother-in-law Antoni Pongem had bought the houses and passed them to him in good faith that year."
+   },
+   "pt": {
+    "hook": "Na Blanqueria com Assaonadors, o corretor real Josep Saurí tomou duas casas em 1780. Que licença pediu em 1785?",
+    "more": "Quatro varandas no segundo andar da fachada dos Assaonadors. O cunhado Antoni Pongem comprara as casas e lhas passara de boa-fé naquele ano."
+   },
+   "es": {
+    "hook": "En Blanqueria con Assaonadors, el corredor real Josep Saurí tomó dos casas en 1780. ¿Qué permiso pidió en 1785?",
+    "more": "Cuatro balcones en el segundo piso de la fachada de Assaonadors. Su cuñado Antoni Pongem había comprado las casas y se las pasó de buena fe ese año."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Vilarassau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q17582138": {
+   "title": {
+    "en": "Palau Bassols",
+    "pt": "Palau Bassols",
+    "es": "Palacio Bassols"
+   },
+   "en": {
+    "hook": "Also called Palau Mercaders, this textile shopkeeper's palace wraps a grand central courtyard. When did Francesc Bassols buy the plot?",
+    "more": "In 1692, from Francesc Guinart i Portell. The plan kept a monumental stair and a raised garden at piano-nobile height until mid-19th-century covers closed part of the rear."
+   },
+   "pt": {
+    "hook": "Também chamado Palau Mercaders, este palácio de vendeiro de tecidos envolve um grande pátio central. Quando Francesc Bassols comprou o lote?",
+    "more": "Em 1692, de Francesc Guinart i Portell. O plano manteve escada monumental e jardim elevado à altura do piso nobre até coberturas de meados do século XIX fecharem parte dos fundos."
+   },
+   "es": {
+    "hook": "También llamado Palau Mercaders, este palacio de tendero de telas envuelve un gran patio central. ¿Cuándo compró Francesc Bassols el solar?",
+    "more": "En 1692, a Francesc Guinart i Portell. El plan mantuvo escalera monumental y jardín elevado a la altura del piso noble hasta que cubiertas de mediados del XIX cerraron parte de la trasera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Bassols"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11926010": {
+   "title": {
+    "en": "Homenatge als castellers",
+    "pt": "Homenagem aos castellers",
+    "es": "Homenaje a los castellers"
+   },
+   "en": {
+    "hook": "On Plaça de Sant Miquel a steel mesh tower by Antoni Llena salutes human castells. When was it inaugurated?",
+    "more": "On 12 February 2012, during Santa Eulàlia. Llena wanted a height that doubled real castells and shaped the piece after the wire cage on a wine bottle cork."
+   },
+   "pt": {
+    "hook": "Na Plaça de Sant Miquel uma torre de malha de aço de Antoni Llena saúda os castells humanos. Quando foi inaugurada?",
+    "more": "Em 12 de fevereiro de 2012, na festa de Santa Eulàlia. Llena quis uma altura que dobrasse os castells reais e moldou a peça pela gaiola de arame de uma rolha de vinho."
+   },
+   "es": {
+    "hook": "En la Plaça de Sant Miquel una torre de malla de acero de Antoni Llena saluda los castells humanos. ¿Cuándo se inauguró?",
+    "more": "El 12 de febrero de 2012, en la fiesta de Santa Eulàlia. Llena quiso una altura que doblara los castells reales y modeló la pieza tras la jaula de alambre de un tapón de vino."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Homenatge_als_castellers"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20104302": {
+   "title": {
+    "en": "Per sempre i un dia",
+    "pt": "Per sempre i un dia",
+    "es": "Per sempre i un dia"
+   },
+   "en": {
+    "hook": "Facing Mercat de Santa Caterina, Lawrence Weiner's sculpture-bench invites sitting and talk. Who helped gift it to the city?",
+    "more": "Fundació ArtAids mediated the artist's donation; it was placed in February and inaugurated in March 2014 with Banc Sabadell sponsorship. Weiner framed it as a meeting place against exclusion."
+   },
+   "pt": {
+    "hook": "De frente ao Mercat de Santa Caterina, o banco-escultura de Lawrence Weiner convida a sentar e conversar. Quem ajudou a doá-lo à cidade?",
+    "more": "A Fundació ArtAids mediou a doação do artista; colocou-se em fevereiro e inaugurou-se em março de 2014 com patrocínio do Banc Sabadell. Weiner o pensou como ponto de encontro contra a exclusão."
+   },
+   "es": {
+    "hook": "Frente al Mercat de Santa Caterina, el banco-escultura de Lawrence Weiner invita a sentarse y hablar. ¿Quién ayudó a donarlo a la ciudad?",
+    "more": "La Fundació ArtAids medió la donación del artista; se colocó en febrero y se inauguró en marzo de 2014 con patrocinio del Banc Sabadell. Weiner lo pensó como lugar de encuentro contra la exclusión."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Per_sempre_i_un_dia"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q263293": {
+   "title": {
+    "en": "Gran Via de les Corts Catalanes",
+    "pt": "Gran Via de les Corts Catalanes",
+    "es": "Gran Via de les Corts Catalanes"
+   },
+   "en": {
+    "hook": "Barcelona's longest avenue runs 13.1 km from Sant Adrià to L'Hospitalet. What Spanish length record does it hold?",
+    "more": "Second longest street in Spain after Gran Vía de la Manga, and the one with the most street numbers. It crosses Plaça d'Espanya, Universitat, Catalunya, Tetuan and Glòries."
+   },
+   "pt": {
+    "hook": "A avenida mais longa de Barcelona corre 13,1 km de Sant Adrià a L'Hospitalet. Que recorde espanhol de comprimento ela tem?",
+    "more": "Segunda rua mais longa da Espanha depois da Gran Vía de la Manga, e a de mais números prediais. Cruza Espanya, Universitat, Catalunya, Tetuan e Glòries."
+   },
+   "es": {
+    "hook": "La avenida más larga de Barcelona corre 13,1 km de Sant Adrià a L'Hospitalet. ¿Qué récord español de longitud tiene?",
+    "more": "Segunda calle más larga de España tras la Gran Vía de la Manga, y la de más números. Cruza Espanya, Universitat, Catalunya, Tetuan y Glòries."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gran_Via_de_les_Corts_Catalanes"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q21684208": {
+   "title": {
+    "en": "Passatge del Crèdit",
+    "pt": "Passatge del Crèdit",
+    "es": "Pasaje del Crédito"
+   },
+   "en": {
+    "hook": "This passage rose on the old Ensenyança convent after a credit company bought the site in 1873. Who designed the 1875–79 works?",
+    "more": "Architect Magí Rius i Mulet for Societat Catalana General de Crèdit. He also drew Ferran 40 in 1877; Pere Bassegoda later did the Ensenyança corner at no. 42."
+   },
+   "pt": {
+    "hook": "Este passadiço subiu no antigo convento da Ensenyança após uma financeira comprar o sítio em 1873. Quem projetou as obras de 1875–79?",
+    "more": "O arquiteto Magí Rius i Mulet para a Societat Catalana General de Crèdit. Ele também desenhou Ferran 40 em 1877; Pere Bassegoda depois fez a esquina da Ensenyança no nº 42."
+   },
+   "es": {
+    "hook": "Este pasaje se alzó sobre el antiguo convento de l'Ensenyança tras comprar el solar una financiera en 1873. ¿Quién diseñó las obras de 1875–79?",
+    "more": "El arquitecto Magí Rius i Mulet para la Societat Catalana General de Crèdit. También trazó Ferran 40 en 1877; Pere Bassegoda hizo luego la esquina de l'Ensenyança en el nº 42."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_del_Cr%C3%A8dit"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166685": {
+   "title": {
+    "en": "Casa Rafael Galceran",
+    "pt": "Casa Rafael Galceran",
+    "es": "Casa Rafael Galceran"
+   },
+   "en": {
+    "hook": "At Tallers and Sitges the parcel tip is so sharp the corner almost vanishes. Who designed the house in 1851?",
+    "more": "Master builder Josep Calçada, for Rafael Galceran. A very tall commercial ground floor sits under four housing floors, with stone round arches along the shop front."
+   },
+   "pt": {
+    "hook": "Na Tallers com Sitges a ponta do lote é tão aguda que a esquina quase some. Quem projetou a casa em 1851?",
+    "more": "O mestre Josep Calçada, para Rafael Galceran. Um rés do chão comercial muito alto sustenta quatro andares de moradia, com arcos de meio ponto de pedra na loja."
+   },
+   "es": {
+    "hook": "En Tallers con Sitges la punta de la parcela es tan aguda que la esquina casi desaparece. ¿Quién diseñó la casa en 1851?",
+    "more": "El maestro Josep Calçada, para Rafael Galceran. Una planta baja comercial muy alta sostiene cuatro pisos de viviendas, con arcos de medio punto de piedra en el frente comercial."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rafael_Galceran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q541163": {
+   "title": {
+    "en": "Palau Moja",
+    "pt": "Palau Moja",
+    "es": "Palacio Moja"
+   },
+   "en": {
+    "hook": "This neoclassical palace on Portaferrissa and the Rambla sits where a medieval Porta Ferrissa tower stood. Who built it in 1774?",
+    "more": "The Marquis of Moja and María Luisa de Copons, with architect Josep Mas i Dordal. It now houses the Generalitat's Directorate-General for Cultural Heritage."
+   },
+   "pt": {
+    "hook": "Este palácio neoclássico na Portaferrissa com a Rambla ocupa o lugar de uma torre da Porta Ferrissa medieval. Quem o ergueu em 1774?",
+    "more": "O marquês de Moja e María Luisa de Copons, com o arquiteto Josep Mas i Dordal. Hoje abriga a Direção-Geral do Patrimônio Cultural da Generalitat."
+   },
+   "es": {
+    "hook": "Este palacio neoclásico en Portaferrissa y la Rambla ocupa el lugar de una torre de la Porta Ferrissa medieval. ¿Quién lo levantó en 1774?",
+    "more": "El marqués de Moja y María Luisa de Copons, con el arquitecto Josep Mas i Dordal. Hoy alberga la Dirección General del Patrimonio Cultural de la Generalitat."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Moja",
+    "https://es.wikipedia.org/wiki/Palacio_Moja"
+   ],
+   "confidence": "high"
+  },
+  "Q117405905": {
+   "title": {
+    "en": "Casa Miquel Gusi",
+    "pt": "Casa Miquel Gusi",
+    "es": "Casa Miquel Gusi"
+   },
+   "en": {
+    "hook": "At Call 6 a passementerie maker rebuilt his house in 1851 and showed silk tissues at the 1860 Barcelona Exhibition. Who was the master builder?",
+    "more": "Antoni Valls i Galí, for Miquel Gusi i Sabat. The shop advertised gold and silver tissues, brocades, church silks and mosquito nets from this address."
+   },
+   "pt": {
+    "hook": "No Call 6 um passamanaria reconstruiu a casa em 1851 e mostrou tecidos de seda na Exposição de Barcelona de 1860. Quem foi o mestre de obras?",
+    "more": "Antoni Valls i Galí, para Miquel Gusi i Sabat. A loja anunciava tecidos de ouro e prata, brocados, sedas de igreja e mosquiteiros neste endereço."
+   },
+   "es": {
+    "hook": "En el Call 6 un pasamanero reedificó su casa en 1851 y mostró tejidos de seda en la Exposición de Barcelona de 1860. ¿Quién fue el maestro de obras?",
+    "more": "Antoni Valls i Galí, para Miquel Gusi i Sabat. La tienda anunciaba tejidos de oro y plata, brocados, sedas de iglesia y mosquiteros desde esta dirección."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Gusi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5016807": {
+   "title": {
+    "en": "Caelis",
+    "pt": "Caelis",
+    "es": "Caelis"
+   },
+   "en": {
+    "hook": "This Michelin-starred kitchen moved to Hotel Ohla in 2017. Who took over the old Diana restaurant at El Palace in 2002?",
+    "more": "Toulouse chef Romain Fornell; he renamed it Caelis in 2004 and earned the star the next year. The restaurant closed 2009–2011 while the hotel renovated."
+   },
+   "pt": {
+    "hook": "Esta cozinha com estrela Michelin mudou para o Hotel Ohla em 2017. Quem assumiu o antigo restaurante Diana no El Palace em 2002?",
+    "more": "O chef de Toulouse Romain Fornell; rebatizou-o Caelis em 2004 e ganhou a estrela no ano seguinte. Fechou de 2009 a 2011 na reforma do hotel."
+   },
+   "es": {
+    "hook": "Esta cocina con estrella Michelin se mudó al Hotel Ohla en 2017. ¿Quién tomó el antiguo restaurante Diana del El Palace en 2002?",
+    "more": "El chef de Toulouse Romain Fornell; lo rebautizó Caelis en 2004 y logró la estrella al año siguiente. Cerró de 2009 a 2011 por la reforma del hotel."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caelis"
+   ],
+   "confidence": "medium (single English source; star status ages)",
+   "validity": "living restaurant and Michelin star: verify still open at Ohla before narrating"
+  },
+  "Q123149429": {
+   "title": {
+    "en": "Cases Francesc Moragas",
+    "pt": "Cases Francesc Moragas",
+    "es": "Cases Francesc Moragas"
+   },
+   "en": {
+    "hook": "On Via Laietana the Caixa pensions director commissioned three blocks toward Sant Pere Més Alt in 1925. Who was the architect?",
+    "more": "Enric Sagnier i Villavecchia, for Francesc Moragas i Barret. The next year he filed the Sant Pere Més Baix side, folding in an 18th-century building by military engineer Juan Martín Cermeño."
+   },
+   "pt": {
+    "hook": "Na Via Laietana o diretor da Caixa de pensões encomendou três blocos rumo a Sant Pere Més Alt em 1925. Quem foi o arquiteto?",
+    "more": "Enric Sagnier i Villavecchia, para Francesc Moragas i Barret. No ano seguinte apresentou o lado de Sant Pere Més Baix, integrando um prédio do século XVIII do engenheiro Juan Martín Cermeño."
+   },
+   "es": {
+    "hook": "En Via Laietana el director de la Caixa de pensiones encargó tres bloques hacia Sant Pere Més Alt en 1925. ¿Quién fue el arquitecto?",
+    "more": "Enric Sagnier i Villavecchia, para Francesc Moragas i Barret. Al año siguiente presentó el lado de Sant Pere Més Baix, integrando un edificio del XVIII del ingeniero Juan Martín Cermeño."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Francesc_Moragas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170763": {
+   "title": {
+    "en": "La Granja (Banys Nous)",
+    "pt": "La Granja (Banys Nous)",
+    "es": "La Granja (Banys Nous)"
+   },
+   "en": {
+    "hook": "On Banys Nous a Modernista shopfront frames pink marble and floral wood. When did this granja open?",
+    "more": "In 1872; the display window came later. Inside, glazed tile dados, timber beam ceilings and two ice-refrigerator cabinets survive."
+   },
+   "pt": {
+    "hook": "Nos Banys Nous uma vitrine modernista emoldura mármore rosa e madeira floral. Quando esta granja abriu?",
+    "more": "Em 1872; a vitrine veio depois. Dentro restam rodapés de azulejo, teto de vigas e dois móveis de geladeira de gelo."
+   },
+   "es": {
+    "hook": "En Banys Nous un escaparate modernista enmarca mármol rosa y madera floral. ¿Cuándo abrió esta granja?",
+    "more": "En 1872; el escaparate llegó después. Dentro sobreviven zócalos de azulejo, techo de vigas y dos muebles de nevera de hielo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_Granja_%28carrer_Banys_Nous%2C_Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café-shop: verify it still trades here before narrating as open"
+  }
+ }
+}

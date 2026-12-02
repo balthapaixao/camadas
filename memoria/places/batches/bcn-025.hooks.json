@@ -1,0 +1,455 @@
+{
+ "batch": "bcn-025",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q81330589": {
+   "title": {
+    "en": "Hostal de la Bona Sort",
+    "pt": "Hostal de la Bona Sort",
+    "es": "Hostal de la Bona Sort"
+   },
+   "en": {
+    "hook": "This stone palace on Carders was a coaching inn on the old Strata Francisca. Which song heroine does legend place here as a maid?",
+    "more": "Marieta «de l'ull viu» from Baixant de la Font del Gat, as the story was told. The austere isodomic ashlar façade wraps a near-square courtyard of ground floor and three storeys."
+   },
+   "pt": {
+    "hook": "Este palácio de pedra nos Carders foi pousada de diligências na antiga Strata Francisca. Que heroína de canção a lenda coloca aqui como criada?",
+    "more": "Marieta «de l'ull viu» de Baixant de la Font del Gat, segundo se conta. A fachada austera de silhar isódomo envolve um pátio quase quadrado de rés do chão e três andares."
+   },
+   "es": {
+    "hook": "Este palacio de piedra en Carders fue posada de diligencias en la antigua Strata Francisca. ¿Qué heroína de canción sitúa aquí la leyenda como criada?",
+    "more": "Marieta «de l'ull viu» de Baixant de la Font del Gat, según se cuenta. La fachada austera de sillería isódoma envuelve un patio casi cuadrado de planta baja y tres pisos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hostal_de_la_Bona_Sort"
+   ],
+   "confidence": "medium (single Catalan source; Marieta link as legend)"
+  },
+  "Q21903377": {
+   "title": {
+    "en": "Casa Ferran-Civil",
+    "pt": "Casa Ferran-Civil",
+    "es": "Casa Ferran-Civil"
+   },
+   "en": {
+    "hook": "Also called Palau del Correu Vell, this house belonged to Catalonia's Correus Majors. Who rebuilt the façade two palms back in 1781?",
+    "more": "Merchant Mateu Civil, under architect Josep Ribes i Margarit after a 1779 emphyteusis from Sant Pere de les Puel·les that required 3,000 pounds of improvements."
+   },
+   "pt": {
+    "hook": "Também chamado Palau del Correu Vell, esta casa pertenceu aos Correus Majors da Catalunha. Quem reconstruiu a fachada dois palmos recuada em 1781?",
+    "more": "O comerciante Mateu Civil, sob o arquiteto Josep Ribes i Margarit, após enfiteuse de 1779 de Sant Pere de les Puel·les que exigia 3.000 libras de melhorias."
+   },
+   "es": {
+    "hook": "También llamado Palau del Correu Vell, esta casa perteneció a los Correos Mayores de Cataluña. ¿Quién reedificó la fachada dos palmos atrás en 1781?",
+    "more": "El comerciante Mateu Civil, bajo el arquitecto Josep Ribes i Margarit, tras la enfiteusis de 1779 de Sant Pere de les Puel·les que exigía 3.000 libras de mejoras."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ferran-Civil"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166639": {
+   "title": {
+    "en": "Casa dels Banys Nous",
+    "pt": "Casa dels Banys Nous",
+    "es": "Casa dels Banys Nous"
+   },
+   "en": {
+    "hook": "This Banys Nous corner stands where medieval public baths served Christians, Jews and Muslims. Who licensed Abraham Bonastruc to build them in 1169?",
+    "more": "Count Ramon Berenguer IV, on a count's garden; Abraham kept one third, the count two. Demolished for good in 1834, only four columns survive in the City History Museum."
+   },
+   "pt": {
+    "hook": "Esta esquina dos Banys Nous fica onde banhos públicos medievais serviam cristãos, judeus e muçulmanos. Quem licenciou Abraham Bonastruc a construí-los em 1169?",
+    "more": "O conde Ramon Berenguer IV, num horto condal; Abraham ficou com um terço, o conde com dois. Derrubados de vez em 1834, só quatro colunas restam no Museu de História da Cidade."
+   },
+   "es": {
+    "hook": "Esta esquina de Banys Nous está donde baños públicos medievales servían a cristianos, judíos y musulmanes. ¿Quién autorizó a Abraham Bonastruc a construirlos en 1169?",
+    "more": "El conde Ramon Berenguer IV, en un huerto condal; Abraham se quedó con un tercio, el conde con dos. Derribados del todo en 1834, solo cuatro columnas quedan en el Museo de Historia de la Ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_dels_Banys_Nous"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3392167": {
+   "title": {
+    "en": "Plaça del Pi",
+    "pt": "Plaça del Pi",
+    "es": "Plaça del Pi"
+   },
+   "en": {
+    "hook": "Before Santa Maria del Pi, this square once called Palma del Pi gathers Petritxol and Carrer del Pi. What pine legend does Joan Amades tell?",
+    "more": "A fisherman cutting wood heard a moan and found a Virgin image inside a tree, then set it in the pine crown; devotion raised a chapel that became today's basilica, as the story was told."
+   },
+   "pt": {
+    "hook": "Diante de Santa Maria del Pi, esta praça outrora Palma del Pi reúne Petritxol e Carrer del Pi. Que lenda do pinheiro Joan Amades conta?",
+    "more": "Um pescador a cortar madeira ouviu um gemido e achou uma imagem da Virgem dentro da árvore, e a pôs na copa do pinheiro; a devoção ergueu uma ermida que virou a basílica de hoje, segundo se conta."
+   },
+   "es": {
+    "hook": "Ante Santa Maria del Pi, esta plaza antaño Palma del Pi reúne Petritxol y el carrer del Pi. ¿Qué leyenda del pino recoge Joan Amades?",
+    "more": "Un pescador al cortar madera oyó un gemido y halló una imagen de la Virgen dentro del árbol, y la puso en la copa del pino; la devoción alzó una ermita que hoy es la basílica, según se cuenta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Pi",
+    "https://en.wikipedia.org/wiki/Pla%C3%A7a_del_Pi"
+   ],
+   "confidence": "high (legend attributed)"
+  },
+  "Q99484807": {
+   "title": {
+    "en": "Rellotge dels Llums (Via Laietana)",
+    "pt": "Relógio dos Luzes (Via Laietana)",
+    "es": "Reloj de las Luces (Via Laietana)"
+   },
+   "en": {
+    "hook": "Set in the Via Laietana pavement before no. 69, this twin light-clock marks hours with synchronised bulbs. Who commissioned it for New Year 1935?",
+    "more": "Banca Rosés, built by clockmaker Juan Cabrerizo to Joan Baptista Sales's patented design. Green artificial stone holds Hermes, the bank's mark, and Barcelona's arms; a 2018 pact funded rehabilitation."
+   },
+   "pt": {
+    "hook": "Embutido na calçada da Via Laietana diante do nº 69, este relógio luminoso gêmeo marca as horas com lâmpadas sincronizadas. Quem o encomendou para o Ano-Novo de 1935?",
+    "more": "A Banca Rosés, feito pelo relojoeiro Juan Cabrerizo no projeto patenteado de Joan Baptista Sales. Pedra artificial verde traz Hermes, marca do banco, e as armas de Barcelona; um acordo de 2018 financiou a restauração."
+   },
+   "es": {
+    "hook": "Empotrado en la acera de Via Laietana ante el nº 69, este reloj luminoso gemelo marca las horas con bombillas sincronizadas. ¿Quién lo encargó para el Año Nuevo de 1935?",
+    "more": "Banca Rosés, obra del relojero Juan Cabrerizo según el diseño patentado de Joan Baptista Sales. Piedra artificial verdosa lleva a Hermes, marca del banco, y el escudo de Barcelona; un acuerdo de 2018 financió la rehabilitación."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Rellotge_dels_Llums_%28Via_Laietana%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "clock working state after 2018 rehab: verify lights still run before promising them"
+  },
+  "Q8350460": {
+   "title": {
+    "en": "Convent de Sant Agustí Vell",
+    "pt": "Convento de Sant Agustí Vell",
+    "es": "Convento de San Agustín Viejo"
+   },
+   "en": {
+    "hook": "This Ribera convent became a barracks after 1714 and now holds a civic centre, photo archive and chocolate museum. When did church works begin?",
+    "more": "In 1349, finishing around 1506 on land given by Jaume Basset in 1309. Augustinians settled here after leaving Sant Pau del Camp; English sources note the church's destruction in 1716."
+   },
+   "pt": {
+    "hook": "Este convento da Ribera virou quartel após 1714 e hoje abriga centro cívico, arquivo fotográfico e museu do chocolate. Quando começaram as obras da igreja?",
+    "more": "Em 1349, concluídas por volta de 1506 em terreno dado por Jaume Basset em 1309. Os agostinianos vieram de Sant Pau del Camp; fontes inglesas notam a destruição da igreja em 1716."
+   },
+   "es": {
+    "hook": "Este convento de la Ribera pasó a cuartel tras 1714 y hoy alberga centro cívico, archivo fotográfico y museo del chocolate. ¿Cuándo empezaron las obras de la iglesia?",
+    "more": "En 1349, acabadas hacia 1506 en terreno cedido por Jaume Basset en 1309. Los agustinos vinieron de Sant Pau del Camp; fuentes inglesas anotan la destrucción de la iglesia en 1716."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Convent_de_Sant_Agust%C3%AD_Vell",
+    "https://en.wikipedia.org/wiki/Convent_of_Sant_Agust%C3%AD_Vell"
+   ],
+   "confidence": "high"
+  },
+  "Q111389529": {
+   "title": {
+    "en": "Hotel 1898",
+    "pt": "Hotel 1898",
+    "es": "Hotel 1898"
+   },
+   "en": {
+    "hook": "On Rambla 109 this hotel keeps the López family initials on the door. When did Núñez y Navarro reopen the tobacco palace as H1898?",
+    "more": "In 2005, after a two-year rehab. Josep Oriol Mestres designed the 1880 house; in 1929 Josep Maria Sagnier and Josep Maria Rivas remade it as Tabacos de Filipinas headquarters."
+   },
+   "pt": {
+    "hook": "Na Rambla 109 este hotel guarda as iniciais da família López na porta. Quando a Núñez y Navarro reabriu o palácio do tabaco como H1898?",
+    "more": "Em 2005, após dois anos de reforma. Josep Oriol Mestres projetou a casa de 1880; em 1929 Josep Maria Sagnier e Josep Maria Rivas a refizeram como sede de Tabacos de Filipinas."
+   },
+   "es": {
+    "hook": "En la Rambla 109 este hotel guarda las iniciales de la familia López en la puerta. ¿Cuándo reabrió Núñez y Navarro el palacio del tabaco como H1898?",
+    "more": "En 2005, tras dos años de reforma. Josep Oriol Mestres diseñó la casa de 1880; en 1929 Josep Maria Sagnier y Josep Maria Rivas la rehícieron como sede de Tabacos de Filipinas."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Hotel_1898"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living hotel: verify it still operates here before narrating as open"
+  },
+  "Q47170785": {
+   "title": {
+    "en": "Porxos de Vidal-Quadras",
+    "pt": "Porxos de Vidal-Quadras",
+    "es": "Porches de Vidal-Quadras"
+   },
+   "en": {
+    "hook": "Beside Xifré's porches on Passeig d'Isabel II, the Vidal-Quadras brothers joined the 1830s waterfront auction. Whose façade plan of 1839 covered their numbers too?",
+    "more": "Francesc Vila's, presented by Josep Xifré for no. 6 and including the neighbouring bays. The family had made a tobacco fortune in Maracaibo and Santiago de Cuba before repatriating capital."
+   },
+   "pt": {
+    "hook": "Ao lado dos pórticos de Xifré no Passeig d'Isabel II, os irmãos Vidal-Quadras entraram no leilão marítimo dos anos 1830. De quem era o plano de fachada de 1839 que cobria também os seus números?",
+    "more": "De Francesc Vila, apresentado por Josep Xifré para o nº 6 e incluindo as crujas vizinhas. A família fizera fortuna do tabaco em Maracaibo e Santiago de Cuba antes de repatriar o capital."
+   },
+   "es": {
+    "hook": "Junto a los porches de Xifré en Isabel II, los Vidal-Quadras entraron en la subasta marítima de los 1830. ¿De quién era el plano de 1839 que cubría también sus números?",
+    "more": "De Francesc Vila, presentado por Josep Xifré para el nº 6 e incluyendo las crujías vecinas. La familia había hecho fortuna del tabaco en Maracaibo y Santiago de Cuba antes de repatriar el capital."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Porxos_de_Vidal-Quadras"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q125725885": {
+   "title": {
+    "en": "Granja Dulcinea",
+    "pt": "Granja Dulcinea",
+    "es": "Granja Dulcinea"
+   },
+   "en": {
+    "hook": "On Petritxol 2 this granja sits in a shop that was a tavern from the late 1700s. Who founded Dulcinea in 1941?",
+    "more": "Joan Mach and Elvira Farràs, in a local that had been a tavern since the late eighteenth century."
+   },
+   "pt": {
+    "hook": "No Petritxol 2 esta granja fica num local que foi taberna desde o fim do século XVIII. Quem fundou a Dulcinea em 1941?",
+    "more": "Joan Mach e Elvira Farràs, num local que fora taberna desde o fim do século XVIII."
+   },
+   "es": {
+    "hook": "En Petritxol 2 esta granja ocupa un local que fue taberna desde finales del XVIII. ¿Quién fundó Dulcinea en 1941?",
+    "more": "Joan Mach y Elvira Farràs, en un local que había sido taberna desde finales del siglo XVIII."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Granja_Dulcinea"
+   ],
+   "confidence": "medium (single Catalan source; thin but concrete founding date)",
+   "validity": "living granja: verify it still trades here before narrating as open"
+  },
+  "Q81100434": {
+   "title": {
+    "en": "Casa Fontrodona",
+    "pt": "Casa Fontrodona",
+    "es": "Casa Fontrodona"
+   },
+   "en": {
+    "hook": "On Petritxol 4 a notary rebuilt the house in 1847 with terracotta child panels on the façade. Who was the architect?",
+    "more": "Miquel Garriga i Roca, for Joaquim Fontrodona i Vila. In 1832 his father Joan had only turned a window into a balcony; two more openings were added in 1859."
+   },
+   "pt": {
+    "hook": "No Petritxol 4 um notário reconstruiu a casa em 1847 com painéis de terracota de crianças na fachada. Quem foi o arquiteto?",
+    "more": "Miquel Garriga i Roca, para Joaquim Fontrodona i Vila. Em 1832 o pai Joan só virara uma janela em varanda; duas aberturas a mais vieram em 1859."
+   },
+   "es": {
+    "hook": "En Petritxol 4 un notario reedificó la casa en 1847 con paneles de terracota de niños en la fachada. ¿Quién fue el arquitecto?",
+    "more": "Miquel Garriga i Roca, para Joaquim Fontrodona i Vila. En 1832 su padre Joan solo convirtió una ventana en balcón; dos huecos más llegaron en 1859."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Fontrodona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112625161": {
+   "title": {
+    "en": "Casa-fàbrica Girona",
+    "pt": "Casa-fábrica Girona",
+    "es": "Casa-fábrica Girona"
+   },
+   "en": {
+    "hook": "On Freixures a convent wing of 1828 still shows the Dominican shield and date. Who bought it for a print works after a bad loan in 1829?",
+    "more": "Ignasi Girona i Targa, who also raised Freixures 8 in 1831 as Girona i Cia under master Miquel Bosch i Camps. In 1844 he bought more Dominican houses after Mendizábal's disentailment."
+   },
+   "pt": {
+    "hook": "Nas Freixures uma ala conventual de 1828 ainda mostra o escudo dominicano e a data. Quem a comprou para estamparia após um empréstimo falhado em 1829?",
+    "more": "Ignasi Girona i Targa, que também ergueu Freixures 8 em 1831 como Girona i Cia sob o mestre Miquel Bosch i Camps. Em 1844 comprou mais casas dominicanas após a desamortização de Mendizábal."
+   },
+   "es": {
+    "hook": "En Freixures un ala conventual de 1828 aún muestra el escudo dominico y la fecha. ¿Quién la compró para estampados tras un préstamo fallido en 1829?",
+    "more": "Ignasi Girona i Targa, que también alzó Freixures 8 en 1831 como Girona i Cia bajo el maestro Miquel Bosch i Camps. En 1844 compró más casas dominicanas tras la desamortización de Mendizábal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Girona"
+   ],
+   "confidence": "medium (single Catalan source; partially conserved)"
+  },
+  "Q18696010": {
+   "title": {
+    "en": "Casa Magarola",
+    "pt": "Casa Magarola",
+    "es": "Casa Magarola"
+   },
+   "en": {
+    "hook": "On Tallers this neoclassical block began as an indianes works for the Magarola brothers and silk dyer Eudald Llorens. When did they buy the first plot?",
+    "more": "In 1756, a year after forming the company. Master Marià Enrich built the vat and loom sheds; a full street front rebuild was sought in 1779."
+   },
+   "pt": {
+    "hook": "Nos Tallers este bloco neoclássico começou como fábrica de indianas dos irmãos Magarola e do tintureiro Eudald Llorens. Quando compraram o primeiro lote?",
+    "more": "Em 1756, um ano após formar a sociedade. O mestre Marià Enrich ergueu as naves de cubas e teares; pediram reedificação completa da frente em 1779."
+   },
+   "es": {
+    "hook": "En Tallers este bloque neoclásico empezó como fábrica de indianas de los hermanos Magarola y el tintorero Eudald Llorens. ¿Cuándo compraron el primer solar?",
+    "more": "En 1756, un año después de formar la sociedad. El maestro Marià Enrich alzó las naves de tinas y telares; pidieron reedificar toda la fachada en 1779."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Magarola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903351": {
+   "title": {
+    "en": "Casa del Gremi de Revenedors",
+    "pt": "Casa do Gremi de Revenedors",
+    "es": "Casa del Gremio de Revenedores"
+   },
+   "en": {
+    "hook": "On Plaça del Pi the retailers' guild raised its house beside the Oliveras plot. How high did they take it in 1781?",
+    "more": "To 94.5 palms. In 1916 the ground floor became one shop with the present display façade; late-20th-century sgraffito restoration simplified some top-floor urns."
+   },
+   "pt": {
+    "hook": "Na Plaça del Pi o grêmio dos revendedores ergueu a casa ao lado do lote Oliveras. Até que altura a levaram em 1781?",
+    "more": "Até 94,5 palmos. Em 1916 o rés do chão virou um só comércio com a fachada-vitrine atual; a restauração de esgrafitos no fim do século XX simplificou alguns vasos do último piso."
+   },
+   "es": {
+    "hook": "En la Plaça del Pi el gremio de revendedores alzó su casa junto al solar Oliveras. ¿Hasta qué altura la llevaron en 1781?",
+    "more": "Hasta 94,5 palmos. En 1916 la planta baja pasó a un solo local con la fachada-escaparate actual; la restauración de esgrafiados a finales del XX simplificó algunas urnas del último piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Gremi_de_Revenedors"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q24343595": {
+   "title": {
+    "en": "Ganiveteria Roca",
+    "pt": "Ganiveteria Roca",
+    "es": "Cuchillería Roca"
+   },
+   "en": {
+    "hook": "On Plaça del Pi this cutlery shop opened here in 1916 after Ramon Roca trained in Solingen and Nogent. What tool did he import that still survives?",
+    "more": "An anvil for working metal. Founded in 1911 and passed through generations, the firm became a sharers' company of cutlers in 2000 and still keeps a sharpening space."
+   },
+   "pt": {
+    "hook": "Na Plaça del Pi esta cutelaria abriu aqui em 1916 depois que Ramon Roca se formou em Solingen e Nogent. Que ferramenta ele trouxe e ainda se conserva?",
+    "more": "Uma bigorna para trabalhar o metal. Fundada em 1911 e passada por gerações, a firma virou sociedade de cutileiros em 2000 e ainda mantém espaço de afiação."
+   },
+   "es": {
+    "hook": "En la Plaça del Pi esta cuchillería abrió aquí en 1916 tras formarse Ramon Roca en Solingen y Nogent. ¿Qué herramienta trajo y aún se conserva?",
+    "more": "Un yunque para trabajar el metal. Fundada en 1911 y transmitida por generaciones, la firma pasó a una sociedad de cuchilleros en 2000 y aún guarda un espacio de afilado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ganiveteria_Roca"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living cutlery shop: verify it still trades here before narrating as open"
+  },
+  "Q81330280": {
+   "title": {
+    "en": "Casa Salvador Puig",
+    "pt": "Casa Salvador Puig",
+    "es": "Casa Salvador Puig"
+   },
+   "en": {
+    "hook": "On Blanqueria a merchant rebuilt the street front in 1774. Who later widened the warehouse door on Carrer dels Cecs in 1806?",
+    "more": "Colonial-goods trader Gabriel Colom i Llansó, under master Joan Garrido i Julià. He had already added a pantry over the third floor in 1795."
+   },
+   "pt": {
+    "hook": "Na Blanqueria um comerciante reconstruiu a fachada em 1774. Quem depois alargou a porta do armazém na Carrer dels Cecs em 1806?",
+    "more": "O comerciante de produtos coloniais Gabriel Colom i Llansó, sob o mestre Joan Garrido i Julià. Já acrescentara uma despensa sobre o terceiro andar em 1795."
+   },
+   "es": {
+    "hook": "En Blanqueria un comerciante reedificó el frente en 1774. ¿Quién ensanchó luego la puerta del almacén en el carrer dels Cecs en 1806?",
+    "more": "El comerciante de productos coloniales Gabriel Colom i Llansó, bajo el maestro Joan Garrido i Julià. Ya había añadido una despensa sobre el tercer piso en 1795."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Salvador_Puig"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11912838": {
+   "title": {
+    "en": "Casa del Gremi de Velers",
+    "pt": "Casa del Gremi de Velers",
+    "es": "Casa de la Seda"
+   },
+   "en": {
+    "hook": "At Sant Pere Més Alt and Via Laietana this silk-weavers' guild house rose between 1758 and 1763. Who won the design contest?",
+    "more": "Architect Joan Garrido i Bertran, against Marià Vallescà. Velers means silk-veil weavers, not sailmakers; since 1834 it houses the Col·legi de l'Art Major de la Seda."
+   },
+   "pt": {
+    "hook": "Na Sant Pere Més Alt com Via Laietana esta casa do grêmio dos tecelões de seda subiu entre 1758 e 1763. Quem ganhou o concurso de projeto?",
+    "more": "O arquiteto Joan Garrido i Bertran, contra Marià Vallescà. Velers são tecelões de véus de seda, não de velas; desde 1834 sedía o Col·legi de l'Art Major de la Seda."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Alt con Via Laietana esta casa del gremio de tejedores de seda se alzó entre 1758 y 1763. ¿Quién ganó el concurso de proyecto?",
+    "more": "El arquitecto Joan Garrido i Bertran, frente a Marià Vallescà. Velers son tejedores de velos de seda, no de velas; desde 1834 sede del Col·legi de l'Art Major de la Seda."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Gremi_de_Velers",
+    "https://es.wikipedia.org/wiki/Casa_de_la_Seda"
+   ],
+   "confidence": "high"
+  },
+  "Q116188777": {
+   "title": {
+    "en": "Casa Cordelles",
+    "pt": "Casa Cordelles",
+    "es": "Casa Cordelles"
+   },
+   "en": {
+    "hook": "On Sant Pere Més Baix this palace now holds Espai Francesca Bonnemaison. Who founded the Cordelles pious cause in his 1564 will?",
+    "more": "Jaume de Cordelles, naming nephew Miquel as patron; that line later raised the Col·legi de Cordelles on the Rambla in 1593. The Diputació space gathers the women's library and school."
+   },
+   "pt": {
+    "hook": "Na Sant Pere Més Baix este palácio hoje abriga o Espai Francesca Bonnemaison. Quem instituiu a causa pia Cordelles no testamento de 1564?",
+    "more": "Jaume de Cordelles, nomeando o sobrinho Miquel como padroeiro; essa linha depois ergueu o Col·legi de Cordelles na Rambla em 1593. O espaço da Diputació reúne a biblioteca e a escola de mulheres."
+   },
+   "es": {
+    "hook": "En Sant Pere Més Baix este palacio alberga hoy el Espai Francesca Bonnemaison. ¿Quién instituyó la causa pía Cordelles en el testamento de 1564?",
+    "more": "Jaume de Cordelles, nombrando patrón a su sobrino Miquel; esa línea alzó luego el Col·legi de Cordelles en la Rambla en 1593. El espacio de la Diputació reúne la biblioteca y la escuela de mujeres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Cordelles"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q112707591": {
+   "skip": "disappeared casa-fàbrica; site redeveloped"
+  },
+  "Q81100695": {
+   "title": {
+    "en": "Casa Josepa Nadal",
+    "pt": "Casa Josepa Nadal",
+    "es": "Casa Josepa Nadal"
+   },
+   "en": {
+    "hook": "On the Rambla-Portaferrissa corner a baker gathered wall and house plots in the 1770s. Who remade the Rambla door and rooftop mirador in 1897?",
+    "more": "Master Pere Bassegoda i Mateu, for Josepa Nadal i Garcia. Her mother Josepa Garcia, widow Nadal, had bought the property from Martí Masdeu's executors in 1824."
+   },
+   "pt": {
+    "hook": "Na esquina Rambla-Portaferrissa um padeiro reuniu lotes de muralha e casas nos anos 1770. Quem refez a porta da Rambla e o mirante do terraço em 1897?",
+    "more": "O mestre Pere Bassegoda i Mateu, para Josepa Nadal i Garcia. A mãe Josepa Garcia, viúva Nadal, comprara a propriedade dos albaceas de Martí Masdeu em 1824."
+   },
+   "es": {
+    "hook": "En la esquina Rambla-Portaferrissa un panadero reunió solares de muralla y casas en los años 1770. ¿Quién rehizo la puerta de la Rambla y el mirador de la azotea en 1897?",
+    "more": "El maestro Pere Bassegoda i Mateu, para Josepa Nadal i Garcia. Su madre Josepa Garcia, viuda Nadal, compró la finca a los albaceas de Martí Masdeu en 1824."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josepa_Nadal"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99484779": {
+   "title": {
+    "en": "Font de la Portaferrissa",
+    "pt": "Fonte de la Portaferrissa",
+    "es": "Fuente de la Portaferrissa"
+   },
+   "en": {
+    "hook": "At the Rambla start of Portaferrissa this fountain moved here so the Jesuits could rebuild Betlem church. When was the ceramic panel set?",
+    "more": "On 24 September 1959, by Joan Baptista Guivernau with a text by Pere Voltes, showing 18th-century street bustle and Saint Josep Oriol. The basin itself was shifted from Carrer del Carme in 1680."
+   },
+   "pt": {
+    "hook": "No início da Portaferrissa na Rambla esta fonte veio para cá para os jesuítas reconstruírem a igreja de Betlem. Quando se colocou o painel de cerâmica?",
+    "more": "Em 24 de setembro de 1959, de Joan Baptista Guivernau com texto de Pere Voltes, mostrando o bulício setecentista e Sant Josep Oriol. A bacia veio da Carrer del Carme em 1680."
+   },
+   "es": {
+    "hook": "Al inicio de Portaferrissa en la Rambla esta fuente se trasladó para que los jesuitas reedificaran Betlem. ¿Cuándo se colocó el panel cerámico?",
+    "more": "El 24 de septiembre de 1959, de Joan Baptista Guivernau con texto de Pere Voltes, mostrando el bullicio dieciochesco y Sant Josep Oriol. La pila vino del carrer del Carme en 1680."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_la_Portaferrissa"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
