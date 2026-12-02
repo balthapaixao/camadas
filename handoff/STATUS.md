@@ -1,44 +1,38 @@
 # STATUS
 
-Last updated: 2026-12-01 22:41 UTC · by balthazar via Cursor + Composer · checkpoint `handoff/checkpoints/2026-12-01-2241_balthazar_cursor_memory-bcn-001-010.md`
+Last updated: 2026-12-01 23:16 UTC · by balthazar via Cursor + Composer · checkpoint `handoff/checkpoints/2026-12-01-2316_balthazar_cursor_parallel-memory-waves.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
 ## Phase
-Field prototype + field test. Question being tested: do people prefer a guide that **converses** (short hook with a question, more on request) over one that narrates, and do they go deep (layers 2–3)? Plan and pass/fail criteria: `docs/field-test-plan.pt.md` (Portuguese). Calendar **under review**: Balthazar asked to advance the build first (D20).
+Field prototype + field test. City memory coverage = product (D26). Parallel batch writing (D27) for the full boxes is **done as PRs**; review + merge into `*.hooks.json` next.
 
 ## Live
-- App: https://balthapaixao.github.io/camadas/ — **v3.5** on `main` (silent outside city memory; like/dislike; PT/EN/ES; Overpass back-off).
-- City memory on `main`: 15 Lisbon + 27 Barcelona hooks along the routes (`memoria/places/*.hooks.json`) — **not reviewed** yet.
-- Tools: `scripts/sim_check.py`, `tools/collect.html`, `scripts/memory.py` (collect · plan · sources · check · merge · status), skill `memory-batch`.
-- City curiosity memory: Barcelona v1 (reviewed) · Lisbon v0 (draft).
+- App: https://balthapaixao.github.io/camadas/ — **v3.5** on `main`.
+- On `main`: original 15 lis + 27 bcn hooks (unreviewed) + batches **bcn-001..010** + full place lists and all todos.
 
 ## In progress (branches / PRs)
-| Branch | Owner | What | State |
-|---|---|---|---|
-| `balthazar/memory-bcn-001-010` | balthazar | Full bcn/lis place lists + batch plan; sources + hooks for **bcn-001..010** (153 written / 47 skipped) | PR open — review texts vs sources |
+All remaining batches have open PRs (`reviewed: false`):
+
+| PRs | Coverage |
+|---|---|
+| #7–#8 | bcn-011..020 (P0 route) |
+| #9–#10 | lis-001..010 (full Lisbon box) |
+| #11–#23 | bcn-021..086 (rest of Barcelona box) |
 
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Review PR `memory: bcn-001..010` (facts, tone, pt/es vs `sources/`); human sets `"reviewed": true` per batch if OK | balthazar | next |
-| 2 | Assign more batches in parallel (`bcn-011…`, `lis-001…`) with skill `memory-batch` | balthazar + any tools | now |
-| 3 | After batch PRs merge: `memory.py merge bcn` (alone), then `sim_check.py` | any agent | after 1 |
-| 4 | Review original 42 texts in `lis.hooks.json` / `bcn.hooks.json` | balthazar | soon |
-| 5 | Re-plan the field-test calendar; both cities on the same version | balthazar | after phone listen |
-| 6 | Calibration walk in Barcelona: hook length, depth control, radius, voice; then tag `teste-bcn` | balthazar | per new calendar |
-| 7 | Recruit 5 + 5 participants; review `memoria/lis.md` | balthazar | per new calendar |
-| 8 | When Overpass is back: widen the OSM cache (backlog 13) | balthazar | when Overpass answers |
-| 9 | Add the partner as collaborator; optionally protect `main` | balthazar | any time |
+| 1 | Review memory PRs #7–#23 (vs `sources/`); human sets `reviewed` | balthazar | next |
+| 2 | Merge those PRs to `main` | balthazar | after 1 |
+| 3 | `memory.py merge lis` then `merge bcn` (alone), then `sim_check.py` | any agent | after 2 |
+| 4 | Re-plan field-test calendar; calibration walk BCN | balthazar | later |
+| 5 | Partner collaborator / protect `main` | balthazar | any time |
 
 ## Open questions
-- English pivot rewrite vs closer to the source wording: Balthazar decides after reviewing batch PRs.
-- Batch size 20, nearest-to-route first: right? (balthazar)
-- Centre Excursionista (bcn-007 Q3753211): place story or skip as institution? (balthazar)
-- Thresholds per city and language outside the boxes? (balthazar)
-- Spoken "Conta mais" cue only on the first story, or the first 2–3? (balthazar)
-- New field-test dates; is the Lisbon trip still 2026-12-11–13? (balthazar)
-- Partner GitHub handle; does the partner join sessions? (balthazar + partner)
+- English pivot rewrite vs closer to source wording (after sampling PRs)
+- Field-test dates; Lisbon trip still 2026-12-11–13?
+- Partner GitHub handle
 
 ## Do not
-- Push to `main` directly. Change the CSV column order. Regenerate `osm/` by hand. Commit secrets. Run the two cities on different app versions. Hard-code UI text outside `I18N`. Write a memory text without opening its sources, or tick `reviewed` as an agent. Run `memory.py merge` in parallel with another merge.
+- Push to `main` directly. Run `memory.py merge` in parallel or before review. Tick `reviewed` as an agent. Write memory text without sources.
