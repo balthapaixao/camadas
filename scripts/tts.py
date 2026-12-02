@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-generate the city memory as natural speech with Kokoro (D29).
+"""Pre-generate the city memory as natural speech with Kokoro (D30).
 
 Every text the app speaks lives in memoria/places/<city>.hooks.json, so the audio can be made once,
 offline, and served as static MP3 files: no server and no key in the app. The app plays a file when

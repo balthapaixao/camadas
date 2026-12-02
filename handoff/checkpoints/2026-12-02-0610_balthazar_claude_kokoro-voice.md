@@ -15,14 +15,14 @@ Balthazar (07:05): "Siga com mudanças pras vozes do Kokoro, mas deixe a anotaç
 ## Done
 - `scripts/tts.py`: Kokoro-82M through kokoro-onnx (model files from the kokoro-onnx GitHub release, cached in `~/.cache/camadas-tts/`); voices pt `pf_dora`, en `af_heart`, es `ef_dora`; MP3 mono 24 kHz 32 kb/s; manifest `audio/<city>.json` with an FNV-1a hash per text (incremental, resumable); `ui` for interface phrases; `--near-route`, `--dry-run`, `--limit`.
 - Audio generated: interface phrases (12); Lisbon places ≤ 60 m from the simulated route (16 places × 3 languages × hook + more = 96 files); Barcelona places ≤ 25 m from the simulated Gòtic route (270 files); **Balthazar's practical walk (D28)**: places with text within 60 m of Poble Sec → Balmes, **Portuguese only** (44 places, 88 files) — the walker's language first.
-- Merged `main` (PR #26, v3.6 missed stories and D28, made in a parallel Claude session) into this branch: the voice became **v3.7 / D29**; conflicts resolved in `index.html` (playNow uses `hush()`), DECISIONS, EVENT-LOG, BACKLOG (their reorganisation kept, row 6 = this voice work), STATUS.
+- Merged `main` (PR #26, v3.6 missed stories and D28, made in a parallel Claude session) into this branch: the voice became **v3.7 / D30**; conflicts resolved in `index.html` (playNow uses `hush()`), DECISIONS, EVENT-LOG, BACKLOG (their reorganisation kept, row 6 = this voice work), STATUS.
 - `index.html` v3.7: `say()` plays parts in sequence (hook + cue), natural file when present and its hash matches, else device voice; single `<audio>` unlocked by the "Começar" tap; `hush()` stops both; Media Session (earphone / lock screen: next = skip, pause, play); setting "Voz natural (Kokoro) quando houver" (on); `tts` field on narrated/deeper.
 - `sim_check.py`: mocks `playAudio`, checks the files it would play exist; fixed a Playwright quirk (an evaluate string ending in a function gets called).
-- Docs: D29; backlog 6 keeps **Google Cloud TTS** as the next improvement (prices, free tier, blind comparison, pt-PT voice); EVENT-LOG (`tts`); README; AGENTS (command, `audio/`).
+- Docs: D30; backlog 6 keeps **Google Cloud TTS** as the next improvement (prices, free tier, blind comparison, pt-PT voice); EVENT-LOG (`tts`); README; AGENTS (command, `audio/`).
 - Sent Balthazar five samples (pt Dora / pt Alex / es Dora / en Heart / en-GB Emma) of the Praça do Comércio hook.
 
 ## Decisions
-- D29 — Kokoro audio pre-generated from the memory; Google Cloud as the next step. (Numbered D29 because the parallel session took D28 for the Barcelona walk.)
+- D30 — Kokoro audio pre-generated from the memory; Google Cloud as the next step. (Numbered D30 because parallel sessions took D28 for the Barcelona walk and D29 for keeping the participant sessions.)
 
 ## State after this session
 - Branch `balthazar/kokoro-voice`, PR #27 open (v3.7 after merging main).

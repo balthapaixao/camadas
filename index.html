@@ -254,7 +254,7 @@ const SKIP_GEO_TYPES = /^(city|adm|country|state|region|continent|globe|railways
 // ---------- Estado ----------
 const S = {
   lang:"pt", radius:35, rate:1.0, osm:true, osmNoText:false, simSpeed:6, voices:{},
-  natural:true, // v3.7 (D29): voz natural pré-gerada (Kokoro) quando existe o arquivo; senão, a voz do aparelho
+  natural:true, // v3.7 (D30): voz natural pré-gerada (Kokoro) quando existe o arquivo; senão, a voz do aparelho
   live:false, // v3.5 (D26): só a memória da cidade fala; true = fora da memória, Wikipédia e OSM ao vivo (para testes) // voices: idioma -> voiceURI ("" = automática)
   thresholds:{...DEFAULT_THRESHOLDS},
   activeLayers:new Set([0,1,2,3]),
@@ -786,7 +786,7 @@ async function play(p,trigger,deeper){
     // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
     S.current=null; S.gapUntil=Date.now()+800; setTimeout(()=>{ if(!S.current) next(); check() },800)} });
 }
-// ---------- Voz natural pré-gerada (v3.7, D29) ----------
+// ---------- Voz natural pré-gerada (v3.7, D30) ----------
 // scripts/tts.py gera MP3 com Kokoro para cada texto da memória e frases da interface; audio/<cidade>.json
 // guarda o arquivo e o hash do texto. Toca o arquivo se existir e o texto não mudou; senão, a voz do aparelho.
 // Um único elemento <audio>: o primeiro play() acontece no toque em "Começar", o que libera o som no iPhone.
