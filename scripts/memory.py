@@ -224,7 +224,8 @@ def cmd_rewrite_plan(a):
             and pid not in planned and pid in byid]
     todo.sort(key=lambda pid: (round(dist_to_route((byid[pid]["lat"], byid[pid]["lon"]), walk)), -byid[pid]["total"]))
     nums = [int(m.group(1)) for f in BATCHES.glob(f"{a.city}-r*.json") if (m := re.search(r"-r(\d+)\.", f.name))]
-    start = max(nums, default=0) + 1
+    # ponytail: merge deletes batch files, so numbering restarts after a merge; pass --start (next free number, see git log) until merge keeps a record
+    start = a.start or max(nums, default=0) + 1
     made = 0
     for i in range(0, len(todo), a.size):
         if a.max and made >= a.max: break
@@ -342,7 +343,8 @@ def main():
     p = sp.add_parser("sources"); p.add_argument("batch"); p.add_argument("--sentences", type=int, default=8); p.set_defaults(f=cmd_sources)
     p = sp.add_parser("check"); p.add_argument("files", nargs="*"); p.set_defaults(f=cmd_check)
     p = sp.add_parser("rewrite-plan"); p.add_argument("city", choices=CITY); p.add_argument("--size", type=int, default=20)
-    p.add_argument("--max", type=int, default=0); p.set_defaults(f=cmd_rewrite_plan)
+    p.add_argument("--max", type=int, default=0)
+    p.add_argument("--start", type=int, default=0, help="first batch number (needed after a merge removed earlier batches)"); p.set_defaults(f=cmd_rewrite_plan)
     p = sp.add_parser("merge"); p.add_argument("city", choices=CITY); p.set_defaults(f=cmd_merge)
     p = sp.add_parser("status"); p.add_argument("city", nargs="?", choices=CITY); p.set_defaults(f=cmd_status)
     a = ap.parse_args()
