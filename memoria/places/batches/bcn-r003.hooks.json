@@ -1,0 +1,337 @@
+{
+ "batch": "bcn-r003",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q30505974": {
+   "title": {
+    "en": "Gran Cine Bohemia",
+    "pt": "Gran Cine Bohemia",
+    "es": "Gran Cine Bohemia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This cinema was born from a dance hall around the corner, La Bohemia Modernista on Carrer de Casanova. Its film nights were so popular that the owners built a real cinema.",
+    "more": "They built it on the plot next door, where the Teatre de les Arts had stood. The films that packed the dance hall included Napoleon and Joan of Arc. Later the cinema was renamed Florida."
+   },
+   "pt": {
+    "hook": "Este cinema nasceu de um salão de baile ali na esquina, La Bohemia Modernista, na Carrer de Casanova. As sessões de cinema faziam tanto sucesso que os donos construíram um cinema de verdade.",
+    "more": "Construíram no terreno ao lado, onde antes ficava o Teatre de les Arts. Entre os filmes que lotavam o salão estavam Napoleão e Joana d'Arc. Mais tarde o cinema passou a se chamar Florida."
+   },
+   "es": {
+    "hook": "Este cine nació de una sala de baile a la vuelta de la esquina, La Bohemia Modernista, en la calle Casanova. Sus sesiones de cine tenían tanto éxito que los dueños construyeron un cine de verdad.",
+    "more": "Lo levantaron en el solar de al lado, donde había estado el Teatre de les Arts. Entre las películas que llenaban la sala estaban Napoleón y Juana de Arco. Más tarde el cine pasó a llamarse Florida."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Gran_Cine_Bohemia"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q111601731": {
+   "title": {
+    "en": "Cristalleria Buxeres",
+    "pt": "Cristalleria Buxeres",
+    "es": "Cristalería Buxeres"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Where this square is now, there was a glass factory that made stained glass for the buildings of the art nouveau years. Emili Buxeres had it designed by Antoni Serrallach in 1909.",
+    "more": "The factory was sold in 1930 and torn down in 1975. An old advert on a wall in Carrer d'en Ferlandina outlived it."
+   },
+   "pt": {
+    "hook": "Onde hoje está esta praça havia uma fábrica de vidro que fazia vitrais para os prédios da época do art nouveau. Emili Buxeres encomendou o projeto a Antoni Serrallach em 1909.",
+    "more": "A fábrica foi vendida em 1930 e demolida em 1975. Um velho anúncio num muro da Carrer d'en Ferlandina sobreviveu a ela."
+   },
+   "es": {
+    "hook": "Donde hoy está esta plaza había una fábrica de vidrio que hacía vidrieras para los edificios modernistas. Emili Buxeres encargó el proyecto a Antoni Serrallach en 1909.",
+    "more": "La fábrica se vendió en 1930 y se derribó en 1975. Un viejo anuncio en una pared de la calle Ferlandina le sobrevivió."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cristalleria_Buxeres"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q116446155": {
+   "title": {
+    "en": "Casa-fàbrica Tey",
+    "pt": "Casa-fábrica Tey",
+    "es": "Casa-fábrica Tey"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1839 a group of noodle makers signed a deal with an English engineer. He would bring a steam engine from England for their flour mill within six months.",
+    "more": "The price was 3,900 duros. The next spring they took a plot at the end of Carrer d'en Ferlandina and asked permission to build. The factory is gone now."
+   },
+   "pt": {
+    "hook": "Em 1839 um grupo de fabricantes de macarrão fechou um acordo com um engenheiro inglês. Ele traria da Inglaterra uma máquina a vapor para o moinho de farinha deles em seis meses.",
+    "more": "O preço era 3.900 duros. Na primavera seguinte, eles pegaram um terreno no fim da Carrer d'en Ferlandina e pediram licença para construir. A fábrica já não existe."
+   },
+   "es": {
+    "hook": "En 1839 un grupo de fideeros firmó un trato con un ingeniero inglés. Él traería de Inglaterra una máquina de vapor para su molino harinero en seis meses.",
+    "more": "El precio era de 3.900 duros. La primavera siguiente tomaron un terreno al final de la calle Ferlandina y pidieron permiso para construir. La fábrica ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Tey"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q20054353": {
+   "title": {
+    "en": "Casa del General",
+    "pt": "Casa del General",
+    "es": "Casa del General"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A stone on one corner bears the year 1563. This house was built to collect taxes on goods coming into the city through the Sant Antoni gate.",
+    "more": "On the twelfth of September 1714, Antoni de Villarroel signed the city's surrender here to the Bourbon troops. Since 1816 the house has been part of the Escola Pia school."
+   },
+   "pt": {
+    "hook": "Uma pedra numa das esquinas tem o ano de 1563. Esta casa foi construída para cobrar impostos das mercadorias que entravam na cidade pelo portal de Sant Antoni.",
+    "more": "Em doze de setembro de 1714, Antoni de Villarroel assinou aqui a rendição da cidade às tropas dos Bourbon. Desde 1816 a casa faz parte da escola dos padres escolápios."
+   },
+   "es": {
+    "hook": "Una piedra en una esquina lleva el año 1563. Esta casa se construyó para cobrar impuestos a las mercancías que entraban en la ciudad por el portal de Sant Antoni.",
+    "more": "El doce de septiembre de 1714, Antoni de Villarroel firmó aquí la capitulación de la ciudad ante las tropas borbónicas. Desde 1816 forma parte de la Escuela Pía de los escolapios."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_General_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1714 surrender: state it as fact, serious tone, no political reading"
+  },
+  "Q113921131": {
+   "title": {
+    "en": "Casa-fàbrica Molins",
+    "pt": "Casa-fábrica Molins",
+    "es": "Casa-fábrica Molins"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was once an orchard with a few small houses. When new streets were planned through it in 1839, they got animal names: Lion, Tiger, Dove and Deer.",
+    "more": "In 1850 Josep Molins presented the plans for this building, a ground floor and four storeys. A few years later he asked to install a steam engine for a flour mill, below street level."
+   },
+   "pt": {
+    "hook": "Aqui antes havia uma horta com algumas casinhas. Quando planejaram ruas novas por aqui em 1839, elas ganharam nomes de animais: leão, tigre, pomba e cervo.",
+    "more": "Em 1850 Josep Molins apresentou o projeto deste prédio, térreo e quatro andares. Alguns anos depois pediu licença para instalar uma máquina a vapor para um moinho de farinha, abaixo do nível da rua."
+   },
+   "es": {
+    "hook": "Aquí antes había un huerto con unas casitas. Cuando se trazaron calles nuevas en 1839, recibieron nombres de animales: León, Tigre, Paloma y Ciervo.",
+    "more": "En 1850 Josep Molins presentó el proyecto de este edificio, planta baja y cuatro pisos. Unos años después pidió permiso para instalar una máquina de vapor para un molino harinero, bajo el nivel de la calle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Molins"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5046076": {
+   "title": {
+    "en": "Carrer de Pelai",
+    "pt": "Carrer de Pelai",
+    "es": "Carrer de Pelai"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This busy shopping street marks the border between the old city and the Eixample. It is named after Pelagius, the first king of Asturias.",
+    "more": "At number 54 stands the old El Siglo department store, built in 1915. And at number 28, La Vanguardia had its newsroom from 1903 to 2004."
+   },
+   "pt": {
+    "hook": "Esta rua de comércio movimentada marca a fronteira entre a cidade velha e o Eixample. O nome homenageia Pelágio, o primeiro rei das Astúrias.",
+    "more": "No número 54 fica o antigo prédio da loja de departamentos El Siglo, de 1915. E no número 28 o jornal La Vanguardia teve sua redação de 1903 a 2004."
+   },
+   "es": {
+    "hook": "Esta concurrida calle comercial marca la frontera entre la ciudad vieja y el Eixample. Lleva el nombre de don Pelayo, el primer rey de Asturias.",
+    "more": "En el número 54 está el antiguo edificio de los almacenes El Siglo, de 1915. Y en el número 28 tuvo su redacción La Vanguardia, de 1903 a 2004."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Pelayo_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Carrer_de_Pelai%2C_Barcelona"
+   ],
+   "confidence": "high",
+   "validity": "C&A occupancy at former El Siglo: verify before naming the present chain"
+  },
+  "Q2600537": {
+   "title": {
+    "en": "Avinguda del Paral·lel",
+    "pt": "Avinguda del Paral·lel",
+    "es": "Avenida del Paralelo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This avenue owes its name to geography. It runs along a line of latitude, parallel to the equator, something no other street in Barcelona does.",
+    "more": "It was officially opened in October 1894. Its official name changed several times, but people always called it the Paral·lel, and it became the city's great street of theatres and cabarets."
+   },
+   "pt": {
+    "hook": "Esta avenida deve o nome à geografia. Ela segue uma linha de latitude, paralela ao equador, coisa que nenhuma outra rua de Barcelona faz.",
+    "more": "Foi inaugurada oficialmente em outubro de 1894. O nome oficial mudou várias vezes, mas o povo sempre a chamou de Paral·lel, e ela virou a grande rua dos teatros e cabarés da cidade."
+   },
+   "es": {
+    "hook": "Esta avenida debe su nombre a la geografía. Sigue una línea de latitud, paralela al ecuador, algo que no hace ninguna otra calle de Barcelona.",
+    "more": "Se inauguró oficialmente en octubre de 1894. Su nombre oficial cambió varias veces, pero la gente siempre la llamó el Paralelo, y se convirtió en la gran calle de teatros y cabarets de la ciudad."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Avenida_del_Paralelo",
+    "https://en.wikipedia.org/wiki/Avinguda_del_Paral%C2%B7lel"
+   ],
+   "confidence": "high (es/en; date conflict noted)"
+  },
+  "Q47171094": {
+   "title": {
+    "en": "Adoratrius church and convent",
+    "pt": "Igreja e convento das Adoratrius",
+    "es": "Iglesia y convento de las Adoratrices"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This convent and church were finished in 1875, for a community of nuns. Twice in the twentieth century they were attacked and set on fire.",
+    "more": "The first time was in 1909, during the Tragic Week, and the convent was soon restored. The second was in 1936, at the start of the Civil War. Only the church front and the spire survived, and it was rebuilt between 1942 and 1945."
+   },
+   "pt": {
+    "hook": "Este convento e esta igreja ficaram prontos em 1875, para uma comunidade de freiras. Duas vezes, no século vinte, foram atacados e incendiados.",
+    "more": "A primeira foi em 1909, na Semana Trágica, e o convento logo foi restaurado. A segunda foi em 1936, no início da Guerra Civil. Só a fachada da igreja e a agulha da torre se salvaram, e tudo foi reconstruído entre 1942 e 1945."
+   },
+   "es": {
+    "hook": "Este convento y esta iglesia se terminaron en 1875, para una comunidad de monjas. Dos veces, en el siglo veinte, fueron asaltados e incendiados.",
+    "more": "La primera fue en 1909, durante la Semana Trágica, y el convento se restauró pronto. La segunda fue en 1936, al empezar la Guerra Civil. Solo se salvaron la fachada de la iglesia y la aguja del campanario, y se reconstruyó entre 1942 y 1945."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_i_Convent_de_les_Adoratrius"
+   ],
+   "confidence": "medium (single Catalan source; war damage stated factually)",
+   "care": "1909 and 1936 attacks: state them as fact, serious tone, no political side"
+  },
+  "Q610740": {
+   "title": {
+    "en": "Poble Sec metro station",
+    "pt": "Estação Poble Sec",
+    "es": "Estación Poble Sec"
+   },
+   "style": 2,
+   "en": {
+    "hook": "When this station opened in 1975, it was called Parlamento, like the street beside it. It belonged to a separate line that ran on its own back then.",
+    "more": "In 1982 that line was joined to the green line, and the station took the name of the neighbourhood, Poble Sec. Its two platforms lie side by side, separated by a wall."
+   },
+   "pt": {
+    "hook": "Quando esta estação abriu, em 1975, ela se chamava Parlamento, como a rua ao lado. Fazia parte de uma linha separada, que na época funcionava sozinha.",
+    "more": "Em 1982 essa linha foi unida à linha verde, e a estação ganhou o nome do bairro, Poble Sec. As duas plataformas ficam lado a lado, separadas por uma parede."
+   },
+   "es": {
+    "hook": "Cuando esta estación abrió, en 1975, se llamaba Parlamento, como la calle de al lado. Era parte de una línea separada, que entonces funcionaba por su cuenta.",
+    "more": "En 1982 esa línea se unió a la línea verde, y la estación tomó el nombre del barrio, Poble Sec. Sus dos andenes están uno junto al otro, separados por una pared."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Poble_Sec",
+    "https://en.wikipedia.org/wiki/Poble_Sec_station"
+   ],
+   "confidence": "high (ca/en)"
+  },
+  "Q11913811": {
+   "title": {
+    "en": "Cine Alexandra",
+    "pt": "Cine Alexandra",
+    "es": "Cine Alexandra"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This cinema opened in 1949 with 1,051 seats. Its name starting with A was no accident: it put the cinema near the top of the entertainment listings.",
+    "more": "It was a trick the Castañé family used in their other cinemas too. The first film shown was Sitting Pretty, a Fox comedy, and for years this was one of the smartest cinemas in town."
+   },
+   "pt": {
+    "hook": "Este cinema abriu em 1949, com 1.051 lugares. O nome começar com A não era por acaso: assim ele aparecia entre os primeiros nas listas de programação.",
+    "more": "Era um truque que a família Castañé usava também nos outros cinemas. O primeiro filme foi Sitting Pretty, uma comédia da Fox, e por muitos anos este foi um dos cinemas mais elegantes da cidade."
+   },
+   "es": {
+    "hook": "Este cine abrió en 1949, con 1.051 butacas. Que el nombre empezara por A no era casualidad: así salía entre los primeros en la cartelera.",
+    "more": "Era un truco que la familia Castañé usaba también en sus otros cines. La primera película fue Sitting Pretty, una comedia de la Fox, y durante años fue uno de los cines más distinguidos de la ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Alexandra"
+   ],
+   "confidence": "medium (single Catalan source; cinema closed—confirm before saying open)"
+  },
+  "Q3449012": {
+   "title": {
+    "en": "Carrer de Mallorca",
+    "pt": "Carrer de Mallorca",
+    "es": "Calle de Mallorca"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In Cerdà's plan for the Eixample, this street was simply called J. In 1863 it was named Mallorca, after the island conquered by King Jaume the First in 1229.",
+    "more": "The names came from a list drawn up by Víctor Balaguer. Under the street, from Passeig de Sant Joan to El Clot, runs the high-speed rail tunnel to France, which caused a big row over fears for the Sagrada Família."
+   },
+   "pt": {
+    "hook": "No plano de Cerdà para o Eixample, esta rua se chamava apenas J. Em 1863 ganhou o nome de Mallorca, a ilha conquistada pelo rei Jaime Primeiro em 1229.",
+    "more": "Os nomes vieram de uma lista preparada por Víctor Balaguer. Embaixo da rua, do Passeig de Sant Joan até El Clot, passa o túnel do trem de alta velocidade para a França, que gerou muita polêmica pelo medo de danos à Sagrada Família."
+   },
+   "es": {
+    "hook": "En el plan de Cerdà para el Eixample, esta calle se llamaba solo J. En 1863 recibió el nombre de Mallorca, la isla conquistada por Jaime Primero en 1229.",
+    "more": "Los nombres salieron de una lista de Víctor Balaguer. Bajo la calle, del paseo de Sant Joan hasta El Clot, pasa el túnel del tren de alta velocidad hacia Francia, que causó mucha polémica por el miedo a daños en la Sagrada Família."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_Mallorca"
+   ],
+   "confidence": "medium (single Catalan source; street-scale)"
+  },
+  "Q19367604": {
+   "title": {
+    "en": "Alexandra Teatre",
+    "pt": "Alexandra Teatre",
+    "es": "Alexandra Teatro"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 2010 the Alexandra cinemas tried something new: films and live shows under one roof. Two of the screens were rebuilt with dressing rooms and a stage.",
+    "more": "In the biggest room the front row of seats was removed to make space for the stage, leaving 360 seats. The opening show was Hermanos de baile, a dance mix of tap, flamenco and hip hop."
+   },
+   "pt": {
+    "hook": "Em 2010 os cinemas Alexandra tentaram algo novo: filmes e espetáculos ao vivo no mesmo lugar. Duas das salas ganharam camarins e palco.",
+    "more": "Na sala maior tiraram a primeira fila de poltronas para abrir espaço para o palco, e ficaram 360 lugares. O espetáculo de estreia foi Hermanos de baile, uma mistura de sapateado, flamenco e hip hop."
+   },
+   "es": {
+    "hook": "En 2010 los cines Alexandra probaron algo nuevo: cine y espectáculos en directo bajo el mismo techo. Dos de las salas se reformaron con camerinos y escenario.",
+    "more": "En la sala grande quitaron la primera fila de butacas para hacer sitio al escenario, y quedaron 360 localidades. El espectáculo de estreno fue Hermanos de baile, una mezcla de claqué, flamenco y hip hop."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Alexandra_Teatre",
+    "https://es.wikipedia.org/wiki/Alexandra_Teatro"
+   ],
+   "confidence": "medium (ca richer than es)",
+   "validity": "venue may be closed: verify before recommending shows"
+  },
+  "Q19256048": {
+   "skip": "thin source: only a facade description, no story worth telling aloud"
+  },
+  "Q47170510": {
+   "skip": "thin source: only a facade description, no story worth telling aloud"
+  },
+  "Q18006431": {
+   "title": {
+    "en": "Ronda de la Universitat",
+    "pt": "Ronda de la Universitat",
+    "es": "Ronda de la Universitat"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This avenue follows the line of the old medieval wall, the stretch beside today's Raval. It links Plaça de Catalunya with Plaça de la Universitat.",
+    "more": "It was paved in 1872 and named after the university, whose main building stands at the far end. Only in 1989 did its official name become Catalan."
+   },
+   "pt": {
+    "hook": "Esta avenida segue o traçado da antiga muralha medieval, o trecho ao lado do Raval de hoje. Ela liga a Plaça de Catalunya à Plaça de la Universitat.",
+    "more": "Foi pavimentada em 1872 e leva o nome da universidade, cujo prédio principal fica no fim dela. Só em 1989 o nome oficial passou a ser em catalão."
+   },
+   "es": {
+    "hook": "Esta avenida sigue el trazado de la antigua muralla medieval, el tramo junto al Raval de hoy. Une la plaza de Catalunya con la plaza de la Universitat.",
+    "more": "Se pavimentó en 1872 y lleva el nombre de la universidad, cuyo edificio principal está al final. Solo en 1989 su nombre oficial pasó a ser en catalán."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ronda_de_la_Universitat%2C_Barcelona"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q113997529": {
+   "skip": "source truncated: only the plot history, already told at Casa-fàbrica Molins next door"
+  }
+ }
+}

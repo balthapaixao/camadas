@@ -1,0 +1,382 @@
+{
+ "batch": "bcn-r002",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q47170507": {
+   "skip": "thin source: only a facade description, no story worth telling aloud"
+  },
+  "Q124471158": {
+   "title": {
+    "en": "Casa-fàbrica Pagès",
+    "pt": "Casa-fábrica Pagès",
+    "es": "Casa-fábrica Pagès"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was a home and a factory at once, built at the very edge of the city, right against the wall. The tanner Rafael Pagès asked permission to build it in 1854.",
+    "more": "Two years later he was advertising it in the press: big stables and a large yard, good for a factory, a dye works or warehouses, in the last house of the street, facing the wall."
+   },
+   "pt": {
+    "hook": "Isto era casa e fábrica ao mesmo tempo, construída bem na beira da cidade, encostada na muralha. O curtidor Rafael Pagès pediu licença para construí-la em 1854.",
+    "more": "Dois anos depois ele já anunciava no jornal: estábulos grandes e um pátio amplo, bom para fábrica, tinturaria ou armazém, na última casa da rua, de frente para a muralha."
+   },
+   "es": {
+    "hook": "Esto era casa y fábrica a la vez, levantada justo en el borde de la ciudad, pegada a la muralla. El curtidor Rafael Pagès pidió permiso para construirla en 1854.",
+    "more": "Dos años después ya lo anunciaba en la prensa: cuadras grandes y un patio amplio, propio para fábrica, tintorería o almacenes, en la última casa de la calle, frente a la muralla."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pag%C3%A8s"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21044533": {
+   "title": {
+    "en": "Sala Price",
+    "pt": "Sala Price",
+    "es": "Sala Price"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On this corner stood the Gran Price, a hall for boxing, wrestling and basketball. In 1970 it hosted a night that is still a legend of Catalan progressive music.",
+    "more": "Pau Riba presented his album Dioptria here, after the Palau de la Música refused to host it. Debts closed the hall in 1972, and that same year the demolition began."
+   },
+   "pt": {
+    "hook": "Nesta esquina ficava o Gran Price, um salão de boxe, luta livre e basquete. Em 1970 ele recebeu uma noite que até hoje é lenda da música progressiva catalã.",
+    "more": "Pau Riba lançou aqui o disco Dioptria, depois que o Palau de la Música se recusou a recebê-lo. As dívidas fecharam o salão em 1972, e no mesmo ano começou a demolição."
+   },
+   "es": {
+    "hook": "En esta esquina estaba el Gran Price, una sala de boxeo, lucha libre y baloncesto. En 1970 acogió una noche que todavía es leyenda de la música progresiva catalana.",
+    "more": "Pau Riba presentó aquí su disco Dioptria, después de que el Palau de la Música se negara a acogerlo. Las deudas cerraron la sala en 1972, y ese mismo año empezó el derribo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sala_Price"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q17152407": {
+   "title": {
+    "en": "Teatre Calderón (Ronda de Sant Antoni)",
+    "pt": "Teatre Calderón (Ronda de Sant Antoni)",
+    "es": "Teatro Calderón (Ronda de Sant Antoni)"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Between 1968 and 1975, this old cinema on the Ronda was a theatre, the Calderón. It opened on the first of November 1968 with a play by Cervantes.",
+    "more": "In its first two years it was home to the city's national theatre. The last show was on the sixth of January 1975, and then the building went back to being a cinema."
+   },
+   "pt": {
+    "hook": "Entre 1968 e 1975, este antigo cinema da Ronda foi um teatro, o Calderón. Abriu em primeiro de novembro de 1968 com uma peça de Cervantes.",
+    "more": "Nos dois primeiros anos foi a sede do teatro nacional da cidade. A última apresentação foi em seis de janeiro de 1975, e depois o prédio voltou a ser cinema."
+   },
+   "es": {
+    "hook": "Entre 1968 y 1975, este antiguo cine de la Ronda fue un teatro, el Calderón. Abrió el uno de noviembre de 1968 con una obra de Cervantes.",
+    "more": "Sus dos primeros años fue la sede del Teatro Nacional de la Ciudad de Barcelona. La última función fue el seis de enero de 1975, y después el edificio volvió a ser cine."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Calder%C3%B3n_%28Ronda_de_Sant_Antoni%29"
+   ],
+   "confidence": "medium (single Catalan source; venue closed)"
+  },
+  "Q47165676": {
+   "title": {
+    "en": "Cine Walkyria",
+    "pt": "Cine Walkyria",
+    "es": "Cine Walkyria"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Before it was a theatre, this was the Walkyria cinema, opened in 1911. With just over a thousand seats, it was one of the best-loved cinemas in Sant Antoni and the Raval.",
+    "more": "After the Civil War, in 1940, the Franco regime's rules forced it to drop the name. It became Cine Rondas, showing films already released elsewhere, two in a row, nonstop."
+   },
+   "pt": {
+    "hook": "Antes de ser teatro, aqui era o cinema Walkyria, aberto em 1911. Com pouco mais de mil lugares, era um dos cinemas mais queridos de Sant Antoni e do Raval.",
+    "more": "Depois da Guerra Civil, em 1940, as regras do regime de Franco obrigaram a trocar o nome. Virou o Cine Rondas, que passava filmes já lançados em outras salas, dois seguidos, sem parar."
+   },
+   "es": {
+    "hook": "Antes de ser teatro, aquí estaba el cine Walkyria, abierto en 1911. Con algo más de mil butacas, era uno de los cines más queridos de Sant Antoni y el Raval.",
+    "more": "Tras la Guerra Civil, en 1940, las normas del régimen franquista le obligaron a cambiar de nombre. Pasó a ser el Cine Rondas, de reestreno, con dos películas seguidas en sesión continua."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Walkyria"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q6034557": {
+   "title": {
+    "en": "Geological Museum of the Barcelona Seminary",
+    "pt": "Museu Geológico do Seminário de Barcelona",
+    "es": "Museo Geológico del Seminario de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Inside the seminary there is a museum founded in 1874. Despite its name, it is less about rocks than about fossils, especially of animals without a backbone.",
+    "more": "In 1885 its first director, Jaume Almera, began a geological map of the province of Barcelona that is still in use. The Civil War caused the collection heavy losses."
+   },
+   "pt": {
+    "hook": "Dentro do seminário há um museu fundado em 1874. Apesar do nome, ele é menos sobre rochas e mais sobre fósseis, principalmente de animais sem coluna vertebral.",
+    "more": "Em 1885 o primeiro diretor, Jaume Almera, começou um mapa geológico da província de Barcelona que ainda é usado. A Guerra Civil causou grandes perdas ao acervo."
+   },
+   "es": {
+    "hook": "Dentro del seminario hay un museo fundado en 1874. A pesar del nombre, va menos de rocas que de fósiles, sobre todo de animales sin columna vertebral.",
+    "more": "En 1885 su primer director, Jaume Almera, empezó un mapa geológico de la provincia de Barcelona que todavía se usa. La Guerra Civil le causó grandes pérdidas a la colección."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_del_Seminario_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Museu_Geol%C3%B2gic_del_Seminari_de_Barcelona"
+   ],
+   "confidence": "high (es/en)",
+   "validity": "confirm museum still open to visitors before use"
+  },
+  "Q127510165": {
+   "title": {
+    "en": "Cases Bertrand",
+    "pt": "Cases Bertrand",
+    "es": "Casas Bertrand"
+   },
+   "style": 2,
+   "en": {
+    "hook": "These buildings held the office and warehouse of a textile business run by two brothers, Joan and Josep Bertrand. Enric Sagnier designed them in 1902 and 1903.",
+    "more": "Look at the reddish plaster on the sides and the big reliefs under the balconies. Today the ground floor of number 48 is a museum of Catalan modernisme, the local art nouveau."
+   },
+   "pt": {
+    "hook": "Estes prédios abrigavam o escritório e o armazém de uma empresa têxtil de dois irmãos, Joan e Josep Bertrand. Enric Sagnier os projetou em 1902 e 1903.",
+    "more": "Repare no reboco avermelhado das laterais e nos grandes relevos sob as varandas. Hoje o térreo do número 48 é um museu do modernismo catalão, o art nouveau daqui."
+   },
+   "es": {
+    "hook": "Estos edificios eran la oficina y el almacén de una empresa textil de dos hermanos, Joan y Josep Bertrand. Enric Sagnier los proyectó en 1902 y 1903.",
+    "more": "Fíjate en el estuco rojizo de los lados y en los grandes relieves bajo los balcones. Hoy la planta baja del número 48 es un museo del modernismo catalán."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Bertrand_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "confirm MMCAT still at Balmes 48 before use"
+  },
+  "Q18008292": {
+   "title": {
+    "en": "Teatre Goya",
+    "pt": "Teatro Goya",
+    "es": "Teatro Goya"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This theatre opened in 1916, inside the Aragonese centre. In 1927 it saw the very first performance of a play by Federico García Lorca.",
+    "more": "It was Mariana Pineda, with Margarita Xirgu, one of the leading actresses of the time, whose company often played here. Carlos Gardel also performed on this stage."
+   },
+   "pt": {
+    "hook": "Este teatro abriu em 1916, dentro do centro aragonês. Em 1927 ele viu a primeiríssima apresentação de uma peça de Federico García Lorca.",
+    "more": "Era Mariana Pineda, com Margarita Xirgu, uma das grandes atrizes da época, cuja companhia se apresentava muito aqui. Carlos Gardel também passou por este palco."
+   },
+   "es": {
+    "hook": "Este teatro abrió en 1916, dentro del centro aragonés. En 1927 acogió el estreno absoluto de una obra de Federico García Lorca.",
+    "more": "Fue Mariana Pineda, con Margarita Xirgu, una de las grandes actrices de la época, cuya compañía actuaba aquí a menudo. Carlos Gardel también pasó por este escenario."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Teatro_Goya"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "working theatre: confirm still programming before use"
+  },
+  "Q58903566": {
+   "title": {
+    "en": "Church of Mare de Déu dels Àngels",
+    "pt": "Igreja da Mare de Déu dels Àngels",
+    "es": "Iglesia de la Mare de Déu dels Àngels"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The parish was founded in 1868, but it waited a long time for this church. The plans were drawn in 1932, and building only began after the Civil War, in 1942.",
+    "more": "The church opened in 1950, still missing part of its decoration, and was consecrated in 1955. On the corner it stands apart from its lower neighbours, so it can be seen from the street."
+   },
+   "pt": {
+    "hook": "A paróquia foi fundada em 1868, mas esperou muito por esta igreja. Os planos ficaram prontos em 1932, e a obra só começou depois da Guerra Civil, em 1942.",
+    "more": "A igreja abriu em 1950, ainda sem parte da decoração, e foi consagrada em 1955. Na esquina, ela se afasta dos vizinhos mais baixos, para ser bem vista da rua."
+   },
+   "es": {
+    "hook": "La parroquia se fundó en 1868, pero esperó mucho por esta iglesia. Los planos se presentaron en 1932, y las obras no empezaron hasta después de la Guerra Civil, en 1942.",
+    "more": "La iglesia abrió en 1950, todavía sin parte de la decoración, y se consagró en 1955. En la esquina se separa de los vecinos, más bajos, para verse bien desde la calle."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15735772": {
+   "title": {
+    "en": "Museum of Catalan Modernism",
+    "pt": "Museu do Modernismo Catalão",
+    "es": "Museo del Modernismo Catalán"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was the first museum of Catalan modernisme, the local art nouveau, to open to the public, in 2010. Most of its pieces come from one couple's private collection.",
+    "more": "The couple are Fernando Pinós and María Guirao, antique dealers. There are 350 works by 42 artists, many never shown before, and upstairs, furniture by Gaudí, Gaspar Homar and Joan Busquets."
+   },
+   "pt": {
+    "hook": "Este foi o primeiro museu do modernismo catalão, o art nouveau daqui, aberto ao público, em 2010. A maior parte das peças vem da coleção particular de um casal.",
+    "more": "O casal são Fernando Pinós e María Guirao, antiquários. São 350 obras de 42 artistas, muitas nunca expostas antes, e no andar de cima, móveis de Gaudí, Gaspar Homar e Joan Busquets."
+   },
+   "es": {
+    "hook": "Fue el primer museo del modernismo catalán abierto al público, en 2010. La mayoría de sus piezas viene de la colección privada de un matrimonio.",
+    "more": "Son Fernando Pinós y María Guirao, anticuarios. Hay 350 obras de 42 artistas, muchas nunca expuestas, y en la planta de arriba, muebles de Gaudí, Gaspar Homar y Joan Busquets."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_del_Modernismo_Catal%C3%A1n",
+    "https://en.wikipedia.org/wiki/Museum_of_Modernism_Barcelona"
+   ],
+   "confidence": "high (es/en)",
+   "validity": "private museum: confirm still open at Balmes 48 before use"
+  },
+  "Q8772074": {
+   "title": {
+    "en": "Historic building of the University of Barcelona",
+    "pt": "Edifício histórico da Universidade de Barcelona",
+    "es": "Edificio histórico de la Universidad de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "After 128 years of exile in Cervera, the university came back to Barcelona in 1842. It needed a home, and this building, begun in 1863, became it.",
+    "more": "The architect Elies Rogent gave it the look of a medieval building. Classes began in 1871, the works ended in 1889, and people still call it La Central."
+   },
+   "pt": {
+    "hook": "Depois de 128 anos de exílio em Cervera, a universidade voltou a Barcelona em 1842. Precisava de uma casa, e este prédio, começado em 1863, virou essa casa.",
+    "more": "O arquiteto Elies Rogent deu a ele um ar de construção medieval. As aulas começaram em 1871, a obra terminou em 1889, e até hoje todo mundo o chama de La Central."
+   },
+   "es": {
+    "hook": "Tras 128 años de exilio en Cervera, la universidad volvió a Barcelona en 1842. Necesitaba una casa, y este edificio, empezado en 1863, fue esa casa.",
+    "more": "El arquitecto Elies Rogent le dio aire de edificio medieval. Las clases empezaron en 1871, las obras acabaron en 1889, y todavía se le llama La Central."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_hist%C3%B2ric_de_la_Universitat_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Edificio_de_la_Universidad_de_Barcelona"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q26776970": {
+   "title": {
+    "en": "FCC headquarters building",
+    "pt": "Sede da Fomento de Construcciones y Contratas",
+    "es": "Sede de Fomento de Construcciones y Contratas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This stone office block was designed in 1924 as the head office of a building firm, Foment d'Obres i Construccions. A year later it won the city's prize for artistic buildings.",
+    "more": "The plaque from that prize can still be seen. The stone comes from Montjuïc, and the front is sober and classical, with flat columns dividing it into three parts."
+   },
+   "pt": {
+    "hook": "Este prédio de escritórios em pedra foi projetado em 1924 como sede de uma construtora. Um ano depois, ganhou o prêmio da prefeitura para prédios artísticos.",
+    "more": "A placa desse prêmio ainda está lá. A pedra veio de Montjuïc, e a fachada é sóbria e clássica, com colunas achatadas na parede que a dividem em três partes."
+   },
+   "es": {
+    "hook": "Este edificio de oficinas de piedra se proyectó en 1924 como sede de una constructora, Foment d'Obres i Construccions. Un año después ganó el premio municipal de edificios artísticos.",
+    "more": "La placa de aquel premio todavía se ve. La piedra es de Montjuïc, y la fachada es sobria y clásica, con pilastras que la dividen en tres partes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_de_Fomento_de_Construcciones_y_Contratas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "office tenants change: verify current occupants before naming companies"
+  },
+  "Q127510168": {
+   "title": {
+    "en": "Institut Català de la Salut building",
+    "pt": "Edifício do Institut Català de la Salut",
+    "es": "Edificio del Institut Català de la Salut"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Three houses once stood on this corner of Gran Via and Balmes. They were destroyed in the bombing of March 1938, during the Civil War.",
+    "more": "In 1946 the architect Lluís Bonet i Garí designed this office building for the national social insurance institute. Today it is the seat of the Catalan Health Institute."
+   },
+   "pt": {
+    "hook": "Nesta esquina da Gran Via com Balmes havia três casas. Elas foram destruídas no bombardeio de março de 1938, durante a Guerra Civil.",
+    "more": "Em 1946 o arquiteto Lluís Bonet i Garí projetou este prédio de escritórios para o instituto nacional de previdência. Hoje ele é a sede do Instituto Catalão de Saúde."
+   },
+   "es": {
+    "hook": "En esta esquina de la Gran Vía con Balmes había tres casas. Fueron destruidas en el bombardeo de marzo de 1938, durante la Guerra Civil.",
+    "more": "En 1946 el arquitecto Lluís Bonet i Garí proyectó este edificio de oficinas para el Instituto Nacional de Previsión. Hoy es la sede del Institut Català de la Salut."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_de_l%27Institut_Catal%C3%A0_de_la_Salut"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "war damage: serious tone; state the 1938 bombing as fact without a guessing question"
+  },
+  "Q51971655": {
+   "title": {
+    "en": "Edifici La Vanguardia",
+    "pt": "Edifício La Vanguardia",
+    "es": "Edificio La Vanguardia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is where the newspaper La Vanguardia was once written and printed. In 1902 Ramon Godó commissioned its new home from the architect Josep Majó i Ribas.",
+    "more": "A year later Godó asked permission to install three electric motors and two printing presses on the Tallers street side. Today the building is a hotel."
+   },
+   "pt": {
+    "hook": "Aqui o jornal La Vanguardia era escrito e impresso. Em 1902 Ramon Godó encomendou a nova sede ao arquiteto Josep Majó i Ribas.",
+    "more": "Um ano depois, Godó pediu licença para instalar três motores elétricos e duas impressoras do lado da rua Tallers. Hoje o prédio é um hotel."
+   },
+   "es": {
+    "hook": "Aquí se escribía y se imprimía el diario La Vanguardia. En 1902 Ramon Godó encargó la nueva sede al arquitecto Josep Majó i Ribas.",
+    "more": "Un año después, Godó pidió permiso para instalar tres motores eléctricos y dos imprentas en el lado de la calle Tallers. Hoy el edificio es un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_La_Vanguardia"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel use may change: confirm Catalonia Ramblas still here before use"
+  },
+  "Q19632118": {
+   "title": {
+    "en": "Centre Aragonès de Barcelona",
+    "pt": "Centre Aragonès de Barcelona",
+    "es": "Centro Aragonés de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "When works began here in 1914, the first stones came from Aragon. One was from the Roman wall of Zaragoza, the others from the old walls of Teruel and Huesca.",
+    "more": "The centre opened in 1916 with a big celebration and a lunch for 500 guests. Later it asked the city to rename the street after the Aragonese jurist Joaquín Costa, which happened in 1923."
+   },
+   "pt": {
+    "hook": "Quando a obra começou aqui, em 1914, as primeiras pedras vieram de Aragão. Uma era da muralha romana de Saragoça, as outras das velhas muralhas de Teruel e Huesca.",
+    "more": "O centro abriu em 1916 com uma grande festa e um almoço para 500 convidados. Depois pediu que a rua ganhasse o nome do jurista aragonês Joaquín Costa, o que aconteceu em 1923."
+   },
+   "es": {
+    "hook": "Cuando empezaron las obras aquí, en 1914, las primeras piedras vinieron de Aragón. Una era de la muralla romana de Zaragoza, las otras de las viejas murallas de Teruel y Huesca.",
+    "more": "El centro se inauguró en 1916 con una gran fiesta y una comida para 500 invitados. Después pidió que la calle llevara el nombre del jurista aragonés Joaquín Costa, y así fue en 1923."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Centre_Aragon%C3%A8s_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3753734": {
+   "title": {
+    "en": "Mercat de Sant Antoni",
+    "pt": "Mercat de Sant Antoni",
+    "es": "Mercado de San Antonio"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the biggest market in Barcelona, and the first one built outside the old city. It opened in 1882, inspired by Les Halles in Paris.",
+    "more": "It is really three markets: fresh food, clothes, and books on Sundays. During its long refurbishment, digs found remains going back to the city's Roman beginnings, and you can visit them today."
+   },
+   "pt": {
+    "hook": "Este é o maior mercado de Barcelona, e o primeiro construído fora da cidade velha. Abriu em 1882, inspirado no Les Halles de Paris.",
+    "more": "Na verdade são três mercados: comida fresca, roupa e livros aos domingos. Na longa reforma, as escavações acharam restos que vão até as origens romanas da cidade, e hoje dá para visitá-los."
+   },
+   "es": {
+    "hook": "Es el mercado más grande de Barcelona, y el primero que se construyó fuera de la ciudad antigua. Abrió en 1882, inspirado en Les Halles de París.",
+    "more": "En realidad son tres mercados: alimentos frescos, ropa y libros los domingos. En la larga reforma aparecieron restos que llegan hasta los orígenes romanos de la ciudad, y hoy se pueden visitar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mercat_de_Sant_Antoni",
+    "https://es.wikipedia.org/wiki/Mercado_de_San_Antonio_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  }
+ }
+}
