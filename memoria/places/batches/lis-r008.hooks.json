@@ -1,0 +1,400 @@
+{
+ "batch": "lis-r008",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q99642": {
+   "title": {
+    "en": "Lavra Funicular",
+    "pt": "Elevador do Lavra",
+    "es": "Elevador de Lavra"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the oldest funicular in Lisbon, opened in 1884. It climbs Calçada do Lavra, from Rua Câmara Pestana up to Largo da Anunciada.",
+    "more": "It goes from seventeen to fifty-nine metres above sea level. It belongs to Carris, the city's transport company, and has been a National Monument since 2002."
+   },
+   "pt": {
+    "hook": "Este é o elevador mais antigo de Lisboa, inaugurado em 1884. Ele sobe a Calçada do Lavra, da Rua Câmara Pestana até o Largo da Anunciada.",
+    "more": "Ele vai de dezessete a cinquenta e nove metros de altitude. Pertence à Carris, a empresa de transportes da cidade, e é Monumento Nacional desde 2002."
+   },
+   "es": {
+    "hook": "Es el funicular más antiguo de Lisboa, inaugurado en 1884. Sube la Calçada do Lavra, de la Rua Câmara Pestana al Largo da Anunciada.",
+    "more": "Va de diecisiete a cincuenta y nueve metros de altitud. Es de Carris, la empresa de transportes de la ciudad, y es Monumento Nacional desde 2002."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Elevador_do_Lavra"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living funicular: verify Lavra still runs before narrating as open"
+  },
+  "Q1567082": {
+   "title": {
+    "en": "Palace of the Counts of Azambuja",
+    "pt": "Palácio dos Condes da Azambuja",
+    "es": "Palacio de los Condes de Azambuja"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A palace already stood here in the sixteenth century, and the 1755 earthquake destroyed it. The one you see was rebuilt afterwards.",
+    "more": "From 1925 it held the offices of a newspaper, A Lucta. In 2004 its interiors were turned into ten flats."
+   },
+   "pt": {
+    "hook": "Já havia um palácio aqui no século dezesseis, e o terremoto de 1755 o destruiu. O que você vê foi reconstruído depois.",
+    "more": "A partir de 1925 abrigou a redação de um jornal, A Lucta. Em 2004 o interior foi transformado em dez apartamentos."
+   },
+   "es": {
+    "hook": "Ya había un palacio aquí en el siglo dieciséis, y el terremoto de 1755 lo destruyó. El que ves se reconstruyó después.",
+    "more": "Desde 1925 acogió la redacción de un periódico, A Lucta. En 2004 su interior se convirtió en diez pisos."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palace_of_the_Counts_of_Azambuja"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q2464248": {
+   "title": {
+    "en": "Rossio Tunnel",
+    "pt": "Túnel do Rossio",
+    "es": "Túnel de Rossio"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Beneath this part of the city runs the tunnel that brings trains from Campolide to Rossio station. It is 2,613 metres long, the same length as the 25 de Abril Bridge.",
+    "more": "It carries two tracks under an arched roof about eight metres wide and six high, and it drops some 24 metres toward the Baixa."
+   },
+   "pt": {
+    "hook": "Por baixo desta parte da cidade passa o túnel que leva os trens de Campolide até a estação do Rossio. Ele tem 2.613 metros, o mesmo comprimento da Ponte 25 de Abril.",
+    "more": "Ele tem duas linhas sob uma abóbada de uns oito metros de largura e seis de altura, e desce cerca de 24 metros em direção à Baixa."
+   },
+   "es": {
+    "hook": "Bajo esta parte de la ciudad pasa el túnel que lleva los trenes de Campolide a la estación del Rossio. Mide 2.613 metros, lo mismo que el puente 25 de Abril.",
+    "more": "Tiene vía doble bajo una bóveda de unos ocho metros de ancho y seis de alto, y baja unos 24 metros hacia la Baixa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/T%C3%BAnel_de_Rossio"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q23020255": {
+   "title": {
+    "en": "Assassination of Sidónio Pais",
+    "pt": "Assassinato de Sidónio Pais",
+    "es": "Asesinato de Sidónio Pais"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the fourteenth of December 1918, the President of the Republic, Sidónio Pais, was shot here at Rossio station, on his way to a train for Porto.",
+    "more": "He had dined in the Chiado and came with his brother and his son. The shots were fired by José Júlio da Costa, a left-wing political activist, and the president died of his wounds."
+   },
+   "pt": {
+    "hook": "Em 14 de dezembro de 1918, o Presidente da República, Sidónio Pais, foi baleado aqui na estação do Rossio, a caminho de um trem para o Porto.",
+    "more": "Ele tinha jantado no Chiado e vinha com o irmão e o filho. Os tiros foram disparados por José Júlio da Costa, um ativista político de esquerda, e o presidente morreu dos ferimentos."
+   },
+   "es": {
+    "hook": "El 14 de diciembre de 1918, el Presidente de la República, Sidónio Pais, fue tiroteado aquí, en la estación del Rossio, camino de un tren a Oporto.",
+    "more": "Había cenado en el Chiado y venía con su hermano y su hijo. Los disparos los hizo José Júlio da Costa, un activista político de izquierda, y el presidente murió de las heridas."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Assassinato_de_Sid%C3%B3nio_Pais",
+    "https://en.wikipedia.org/wiki/Assassination_of_Sid%C3%B3nio_Pais"
+   ],
+   "confidence": "high",
+   "care": "political assassination: serious tone, no guessing question, no political side"
+  },
+  "Q99630": {
+   "title": {
+    "en": "Bica Funicular",
+    "pt": "Ascensor da Bica",
+    "es": "Elevador de la Bica"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This funicular climbs from Rua de São Paulo up toward Calçada do Combro. It has run almost without a break for more than a century.",
+    "more": "Raoul Mesnier du Ponsard designed it in 1888. Its two cars hang from the same cable over a pulley at the top, so the one going down helps pull the other up."
+   },
+   "pt": {
+    "hook": "Este elevador sobe da Rua de São Paulo em direção à Calçada do Combro. Funciona quase sem parar há mais de um século.",
+    "more": "Raoul Mesnier du Ponsard o projetou em 1888. Os dois carros estão presos ao mesmo cabo, que passa por uma roldana lá no alto, e o que desce ajuda a puxar o que sobe."
+   },
+   "es": {
+    "hook": "Este funicular sube de la Rua de São Paulo hacia la Calçada do Combro. Funciona casi sin interrupción desde hace más de un siglo.",
+    "more": "Raoul Mesnier du Ponsard lo proyectó en 1888. Sus dos vagones cuelgan del mismo cable, que pasa por una polea arriba, y el que baja ayuda a subir al otro."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascensor_da_Bica"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living funicular: verify Bica still runs before narrating as open"
+  },
+  "Q20060497": {
+   "title": {
+    "en": "Ludovice Palace",
+    "pt": "Palácio Ludovice",
+    "es": "Palacio Ludovice"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This palace was finished in 1747 by João Frederico Ludovice, the architect of the great palace and convent of Mafra. He built it with stone left over from Mafra.",
+    "more": "In its upper floors he used a wooden cage against earthquakes, a technique taught at Mafra. After 1755 the same idea was used to rebuild the whole Baixa."
+   },
+   "pt": {
+    "hook": "Este palácio foi terminado em 1747 por João Frederico Ludovice, o arquiteto do palácio-convento de Mafra. Ele o construiu com as sobras de pedra das obras de Mafra.",
+    "more": "Nos andares de cima ele usou uma gaiola de madeira contra terremotos, técnica ensinada em Mafra. Depois de 1755, a mesma ideia foi usada para reconstruir toda a Baixa."
+   },
+   "es": {
+    "hook": "Este palacio lo terminó en 1747 João Frederico Ludovice, el arquitecto del palacio convento de Mafra. Lo construyó con la piedra sobrante de las obras de Mafra.",
+    "more": "En los pisos altos usó una jaula de madera contra los terremotos, una técnica que se enseñaba en Mafra. Después de 1755, la misma idea sirvió para reconstruir toda la Baixa."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Ludovice"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q7922575": {
+   "title": {
+    "en": "Verride Palace",
+    "pt": "Palácio de Verride",
+    "es": "Palacio de Verride"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This eighteenth-century palace stands in Santa Catarina, above the river. In December 2017 it reopened as a small luxury hotel.",
+    "more": "It has nineteen rooms and a rooftop bar looking over the Tagus. Back in 2010 it was briefly the home of an urban art project, POP UP LISBOA."
+   },
+   "pt": {
+    "hook": "Este palácio do século dezoito fica em Santa Catarina, acima do rio. Em dezembro de 2017 reabriu como um pequeno hotel de luxo.",
+    "more": "Tem dezenove quartos e um bar no terraço com vista para o Tejo. Em 2010, por pouco tempo, foi a sede de um projeto de arte urbana, o POP UP LISBOA."
+   },
+   "es": {
+    "hook": "Este palacio del siglo dieciocho está en Santa Catarina, sobre el río. En diciembre de 2017 reabrió como un pequeño hotel de lujo.",
+    "more": "Tiene diecinueve habitaciones y un bar en la azotea con vistas al Tajo. En 2010, por poco tiempo, fue la sede de un proyecto de arte urbano, POP UP LISBOA."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Verride_Palace"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living hotel: verify Verride Palácio de Santa Catarina still operates before narrating as open"
+  },
+  "Q9299839": {
+   "title": {
+    "en": "Pharmacy Museum",
+    "pt": "Museu da Farmácia",
+    "es": "Museo de la Farmacia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This museum opened in June 1996, in the building of the National Association of Pharmacies. Its first pieces were a gift from Doctor Salgueiro Basso.",
+    "more": "Its collection covers five thousand years of the history of health, from ancient Egypt, Rome and Mesopotamia on. Whole historic pharmacies have been rebuilt inside."
+   },
+   "pt": {
+    "hook": "Este museu abriu em junho de 1996, no prédio da Associação Nacional das Farmácias. As primeiras peças foram uma doação do doutor Salgueiro Basso.",
+    "more": "O acervo cobre cinco mil anos de história da saúde, do Egito, de Roma e da Mesopotâmia em diante. Lá dentro há farmácias históricas inteiras remontadas."
+   },
+   "es": {
+    "hook": "Este museo abrió en junio de 1996, en el edificio de la Asociación Nacional de Farmacias. Sus primeras piezas fueron una donación del doctor Salgueiro Basso.",
+    "more": "Su colección abarca cinco mil años de historia de la salud, desde Egipto, Roma y Mesopotamia. Dentro hay farmacias históricas enteras reconstruidas."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_de_la_Farmacia_de_Santa_Catarina_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living museum: verify Museu da Farmácia still open before narrating as open"
+  },
+  "Q6672039": {
+   "title": {
+    "en": "São Pedro de Alcântara Garden",
+    "pt": "Jardim de São Pedro de Alcântara",
+    "es": "Jardín de São Pedro de Alcântara"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This garden was laid out in 1864 on two terraces. From its viewpoint you look east over the Baixa, to the castle and the south bank of the Tagus.",
+    "more": "By the balustrade there is a tile map that helps you name the landmarks, toward the castle, the cathedral and São Vicente. The garden also has a small pond."
+   },
+   "pt": {
+    "hook": "Este jardim foi feito em 1864, em dois socalcos. Do miradouro se vê, a leste, a Baixa, o castelo e a margem sul do Tejo.",
+    "more": "Junto à balaustrada há um mapa de azulejos que ajuda a reconhecer o que se vê, em direção ao castelo, à Sé e a São Vicente. O jardim tem também um pequeno lago."
+   },
+   "es": {
+    "hook": "Este jardín se hizo en 1864, en dos terrazas. Desde su mirador se ve, al este, la Baixa, el castillo y la orilla sur del Tajo.",
+    "more": "Junto a la balaustrada hay un mapa de azulejos que ayuda a reconocer lo que se ve, hacia el castillo, la catedral y São Vicente. El jardín tiene también un pequeño estanque."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Jardim_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara",
+    "https://es.wikipedia.org/wiki/Jard%C3%ADn_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara"
+   ],
+   "confidence": "high"
+  },
+  "Q17390180": {
+   "title": {
+    "en": "Palácio do Cunhal das Bolas",
+    "pt": "Palácio do Cunhal das Bolas",
+    "es": "Palacio del Cunhal das Bolas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Look at the corner of this Renaissance palace: big carved stone balls stick out from it. Tradition says they were once covered in real gold.",
+    "more": "From the end of the seventeenth century, Portuguese nobles began to sponsor the study of classical culture. In the early 1700s one of those learned societies met here, the Academia dos Generosos."
+   },
+   "pt": {
+    "hook": "Repare na esquina deste palácio renascentista: grandes bolas de pedra esculpida saem dela. Diz-se que eram revestidas de ouro verdadeiro.",
+    "more": "A partir do fim do século dezessete, os nobres portugueses passaram a patrocinar o estudo da cultura clássica. No começo do século dezoito se reunia aqui uma dessas academias, a Academia dos Generosos."
+   },
+   "es": {
+    "hook": "Fíjate en la esquina de este palacio renacentista: de ella salen grandes bolas de piedra tallada. Se dice que estaban cubiertas de oro de verdad.",
+    "more": "Desde finales del siglo diecisiete, los nobles portugueses empezaron a patrocinar el estudio de la cultura clásica. A principios del siglo dieciocho se reunía aquí una de esas academias, la Academia dos Generosos."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_do_Cunhal_das_Bolas"
+   ],
+   "confidence": "medium (single Portuguese source; gold cladding as tradition)"
+  },
+  "Q1233617": {
+   "title": {
+    "en": "Pena",
+    "pt": "Pena",
+    "es": "Pena"
+   },
+   "style": 2,
+   "en": {
+    "hook": "You are in Pena, an old parish created in 1564 when Santa Justa was split in two. At first it was called Sant'Ana.",
+    "more": "Later its church took the name of Our Lady of Pena. In 2012 Lisbon redrew its parishes, and Pena became part of Arroios."
+   },
+   "pt": {
+    "hook": "Você está na Pena, uma freguesia criada em 1564, quando a antiga freguesia de Santa Justa foi dividida. No começo ela se chamava Sant'Ana.",
+    "more": "Mais tarde a igreja passou a se chamar Nossa Senhora da Pena. Em 2012 Lisboa redesenhou as freguesias, e a Pena passou a fazer parte de Arroios."
+   },
+   "es": {
+    "hook": "Estás en la Pena, una parroquia creada en 1564, cuando se dividió la antigua parroquia de Santa Justa. Al principio se llamaba Sant'Ana.",
+    "more": "Más tarde la iglesia tomó el nombre de Nuestra Señora de la Pena. En 2012 Lisboa rehízo sus parroquias, y la Pena pasó a formar parte de Arroios."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pena%2C_Lisbon"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q10305546": {
+   "title": {
+    "en": "Braamcamp Freire Garden",
+    "pt": "Jardim Braamcamp Freire",
+    "es": "Jardín Braamcamp Freire"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This garden fills the southern half of Campo dos Mártires da Pátria. It has lakes, an outdoor café, protected old trees and exotic birds.",
+    "more": "The statue that stands out is of Doctor Sousa Martins. Before it was a garden, this ground held a slaughterhouse, a bullring and the Feira da Ladra."
+   },
+   "pt": {
+    "hook": "Este jardim ocupa a metade sul do Campo dos Mártires da Pátria. Tem lagos, uma esplanada, árvores antigas classificadas e aves exóticas.",
+    "more": "A estátua que se destaca é a do doutor Sousa Martins. Antes de ser jardim, este terreno já foi matadouro, praça de touros e lugar da Feira da Ladra."
+   },
+   "es": {
+    "hook": "Este jardín ocupa la mitad sur del Campo dos Mártires da Pátria. Tiene estanques, una terraza, árboles antiguos protegidos y aves exóticas.",
+    "more": "La estatua que destaca es la del doctor Sousa Martins. Antes de ser jardín, este terreno fue matadero, plaza de toros y sitio de la Feira da Ladra."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Jardim_Braamcamp_Freire"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q9678396": {
+   "title": {
+    "en": "Campo dos Mártires da Pátria",
+    "pt": "Campo dos Mártires da Pátria",
+    "es": "Campo dos Mártires da Pátria"
+   },
+   "style": 2,
+   "en": {
+    "hook": "For a long time this high square was called Campo de Santana. In 1879 it was renamed the Field of the Martyrs of the Homeland.",
+    "more": "The name remembers eleven men hanged here on the eighteenth of October 1817, companions of General Gomes Freire. Today most of the square is gardens."
+   },
+   "pt": {
+    "hook": "Por muito tempo esta praça no alto da colina se chamou Campo de Santana. Em 1879 ganhou o nome de Campo dos Mártires da Pátria.",
+    "more": "O nome lembra onze homens enforcados aqui em 18 de outubro de 1817, companheiros do general Gomes Freire. Hoje boa parte da praça é jardim."
+   },
+   "es": {
+    "hook": "Durante mucho tiempo esta plaza en lo alto de la colina se llamó Campo de Santana. En 1879 recibió el nombre de Campo de los Mártires de la Patria.",
+    "more": "El nombre recuerda a once hombres ahorcados aquí el 18 de octubre de 1817, compañeros del general Gomes Freire. Hoy buena parte de la plaza es jardín."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Campo_dos_M%C3%A1rtires_da_P%C3%A1tria"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "care": "political executions of 1817: serious tone, no guessing question"
+  },
+  "Q1817021": {
+   "title": {
+    "en": "Santa Catarina",
+    "pt": "Santa Catarina",
+    "es": "Santa Catarina"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was the parish of Santa Catarina, created on the ninth of October 1559 from parts of Loreto and Mártires.",
+    "more": "Its slope ran from Príncipe Real down to Boavista, mixing noble houses and ordinary people. In 2012 it became part of the Misericórdia parish."
+   },
+   "pt": {
+    "hook": "Esta era a freguesia de Santa Catarina, criada em 9 de outubro de 1559 com pedaços do Loreto e dos Mártires.",
+    "more": "A encosta ia do Príncipe Real até a Boavista, misturando casas nobres e gente do povo. Em 2012 passou a fazer parte da freguesia da Misericórdia."
+   },
+   "es": {
+    "hook": "Esta era la parroquia de Santa Catarina, creada el 9 de octubre de 1559 con partes del Loreto y de los Mártires.",
+    "more": "Su ladera iba del Príncipe Real a Boavista, mezclando casas nobles y gente del pueblo. En 2012 pasó a formar parte de la parroquia de Misericórdia."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Catarina%2C_Lisbon"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q48861047": {
+   "title": {
+    "en": "Church of São José dos Carpinteiros",
+    "pt": "Igreja de São José dos Carpinteiros",
+    "es": "Iglesia de São José dos Carpinteiros"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This church belonged to the carpenters and stonemasons, under the banner of Saint Joseph. It became a parish church in 1567, on the site of an old chapel.",
+    "more": "After the 1755 earthquake it was rebuilt following the instructions of the master mason Caetano Tomás. Next door was once the Casa dos Vinte e Quatro."
+   },
+   "pt": {
+    "hook": "Esta igreja era dos carpinteiros e pedreiros, sob a bandeira de São José. Virou igreja paroquial em 1567, no lugar de uma antiga ermida.",
+    "more": "Depois do terremoto de 1755 foi reconstruída segundo as instruções do mestre-pedreiro Caetano Tomás. No prédio ao lado funcionou a Casa dos Vinte e Quatro."
+   },
+   "es": {
+    "hook": "Esta iglesia era de los carpinteros y canteros, bajo la bandera de San José. Se convirtió en parroquia en 1567, donde había una antigua ermita.",
+    "more": "Tras el terremoto de 1755 se reconstruyó según las instrucciones del maestro cantero Caetano Tomás. En el edificio de al lado funcionó la Casa dos Vinte e Quatro."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jos%C3%A9_dos_Carpinteiros"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1657860": {
+   "title": {
+    "en": "Church of Santa Catarina",
+    "pt": "Igreja de Santa Catarina",
+    "es": "Iglesia de Santa Catarina"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was the church of the Paulist convent, built in the seventeenth century. The 1755 earthquake and the fire that followed destroyed much of it.",
+    "more": "The rebuilding was finished in 1763. Its organ, from the early 1700s, survived the earthquake and was restored in 2018."
+   },
+   "pt": {
+    "hook": "Esta era a igreja do Convento dos Paulistas, construída no século dezessete. O terremoto de 1755 e o incêndio que veio depois destruíram boa parte dela.",
+    "more": "A reconstrução terminou em 1763. O órgão, do começo do século dezoito, sobreviveu ao terremoto e foi restaurado em 2018."
+   },
+   "es": {
+    "hook": "Era la iglesia del convento de los Paulistas, construida en el siglo diecisiete. El terremoto de 1755 y el incendio posterior destruyeron buena parte.",
+    "more": "La reconstrucción terminó en 1763. Su órgano, de principios del siglo dieciocho, sobrevivió al terremoto y se restauró en 2018."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_Santa_Catarina_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  }
+ }
+}

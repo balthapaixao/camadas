@@ -1,0 +1,488 @@
+{
+ "batch": "lis-r009",
+ "city": "lis",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q6839958",
+   "walk_m": 1111,
+   "layer": 3,
+   "sources_file": "lis-008.json",
+   "current": {
+    "title": {
+     "en": "Praça da Alegria",
+     "pt": "Praça da Alegria",
+     "es": "Praça da Alegria"
+    },
+    "en": {
+     "hook": "Before 1755 this was farm land called Cotovia de Baixo. Which flea market stage sat here until 1835?",
+     "more": "The Feira da Alegria, a post-quake home of the Feira da Ladra before it moved to Campo de Santana. In 2019 the pavement became a theatre Walk of Fame with 35 names."
+    },
+    "pt": {
+     "hook": "Antes de 1755 isto era campo, a Cotovia de Baixo. Que etapa da feira da ladra ficou aqui até 1835?",
+     "more": "A Feira da Alegria, casa da Feira da Ladra depois do terremoto, antes de ir para o Campo de Santana. Em 2019 a calçada virou Passeio da Fama do teatro com 35 nomes."
+    },
+    "es": {
+     "hook": "Antes de 1755 esto era campo, la Cotovia de Baixo. ¿Qué etapa del mercadillo estuvo aquí hasta 1835?",
+     "more": "La Feira da Alegria, sede de la Feira da Ladra tras el terremoto, antes de pasar al Campo de Santana. En 2019 el pavimento se volvió Paseo de la Fama del teatro con 35 nombres."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Pra%C3%A7a_da_Alegria_%28Lisboa%29"
+    ],
+    "confidence": "medium (single Portuguese source)"
+   }
+  },
+  {
+   "id": "Q1683439",
+   "walk_m": 1111,
+   "layer": 3,
+   "sources_file": "lis-008.json",
+   "current": {
+    "title": {
+     "en": "Alfredo Keil Garden",
+     "pt": "Jardim Alfredo Keil",
+     "es": "Jardín Alfredo Keil"
+    },
+    "en": {
+     "hook": "This romantic terrace garden fills Praça da Alegria. Who does the west-side bust honour?",
+     "more": "Alfredo Keil, composer of the music of A Portuguesa, Portugal's national anthem. The garden holds classified exotic trees around a fountain lake."
+    },
+    "pt": {
+     "hook": "Este jardim romântico em socalco ocupa a Praça da Alegria. A quem homenageia o busto do lado poente?",
+     "more": "Alfredo Keil, compositor da música de A Portuguesa, o hino nacional. O jardim tem árvores exóticas classificadas em volta de um lago com repuxo."
+    },
+    "es": {
+     "hook": "Este jardín romántico en terraza llena la Praça da Alegria. ¿A quién honra el busto del lado oeste?",
+     "more": "Alfredo Keil, compositor de la música de A Portuguesa, el himno nacional. El jardín tiene árboles exóticos catalogados en torno a un estanque con surtidor."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Jardim_Alfredo_Keil"
+    ],
+    "confidence": "medium (single Portuguese source)"
+   }
+  },
+  {
+   "id": "Q1343207",
+   "walk_m": 1167,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Hot Club of Portugal",
+     "pt": "Hot Clube de Portugal",
+     "es": "Hot Clube de Portugal"
+    },
+    "en": {
+     "hook": "Europe's longest continuously running jazz club started here in 1948. Where does it sit now after the 2009 cellar fire?",
+     "more": "Still on Praça da Alegria, at number 48 instead of 39. DownBeat lists it among the world's top 100 jazz clubs; its school has trained most Portuguese jazz players since the early 1980s."
+    },
+    "pt": {
+     "hook": "O clube de jazz com funcionamento contínuo mais longo da Europa começou aqui em 1948. Onde fica agora depois do incêndio da cave em 2009?",
+     "more": "Ainda na Praça da Alegria, no nº 48 em vez do 39. A DownBeat coloca-o entre os 100 melhores clubes de jazz do mundo; a escola forma a maior parte dos jazzistas portugueses desde o início dos anos 1980."
+    },
+    "es": {
+     "hook": "El club de jazz con actividad continua más larga de Europa empezó aquí en 1948. ¿Dónde está ahora tras el incendio de la cave en 2009?",
+     "more": "Sigue en Praça da Alegria, en el nº 48 en lugar del 39. DownBeat lo sitúa entre los 100 mejores clubs de jazz del mundo; su escuela ha formado a la mayoría de jazzistas portugueses desde inicios de los años 1980."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Hot_Clube_de_Portugal",
+     "https://en.wikipedia.org/wiki/Hot_Club_of_Portugal"
+    ],
+    "confidence": "high",
+    "validity": "living jazz club: verify Hot Clube still operates on Praça da Alegria before narrating as open"
+   }
+  },
+  {
+   "id": "Q10332162",
+   "walk_m": 1200,
+   "layer": 2,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Monument to the Fallen in the Great War",
+     "pt": "Monumento aos Mortos da Grande Guerra",
+     "es": "Monumento a los Caídos de la Gran Guerra"
+    },
+    "en": {
+     "hook": "This Avenida da Liberdade memorial honours Portuguese soldiers who died in the First World War. When was it unveiled?",
+     "more": "22 November 1931, before President Óscar Carmona. Architects Guilherme and Carlos Rebelo de Andrade designed it; Maximiano Alves sculpted the Pátria crowning the soldier."
+    },
+    "pt": {
+     "hook": "Este memorial na Avenida da Liberdade homenageia soldados portugueses mortos na Primeira Guerra Mundial. Quando foi inaugurado?",
+     "more": "Em 22 de novembro de 1931, perante o presidente Óscar Carmona. Os arquitetos Guilherme e Carlos Rebelo de Andrade projetaram-no; Maximiano Alves esculpiu a Pátria a coroar o soldado."
+    },
+    "es": {
+     "hook": "Este memorial en la Avenida da Liberdade honra a soldados portugueses muertos en la Primera Guerra Mundial. ¿Cuándo se inauguró?",
+     "more": "El 22 de noviembre de 1931, ante el presidente Óscar Carmona. Los arquitectos Guilherme y Carlos Rebelo de Andrade lo diseñaron; Maximiano Alves esculpió a la Pátria coronando al soldado."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Monumento_aos_Mortos_da_Grande_Guerra",
+     "https://en.wikipedia.org/wiki/Monument_to_the_Fallen_in_the_Great_War"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q959578",
+   "walk_m": 1219,
+   "layer": 2,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Lima Mayer Palace",
+     "pt": "Palácio Lima Mayer",
+     "es": "Palacio Lima Mayer"
+    },
+    "en": {
+     "hook": "Adolfo de Lima Mayer hired Italian architect Nicola Bigaglia for this house in 1899. What prize did it win first?",
+     "more": "The inaugural Valmor Prize, in 1902. Its garden became Parque Mayer in 1921; the building later houses Spanish diplomatic services."
+    },
+    "pt": {
+     "hook": "Adolfo de Lima Mayer contratou o arquiteto italiano Nicola Bigaglia para esta casa em 1899. Que prémio ela ganhou em primeiro lugar?",
+     "more": "O primeiro Prémio Valmor, em 1902. O jardim virou Parque Mayer em 1921; o edifício depois aloja serviços diplomáticos de Espanha."
+    },
+    "es": {
+     "hook": "Adolfo de Lima Mayer encargó al arquitecto italiano Nicola Bigaglia esta casa en 1899. ¿Qué premio ganó en primer lugar?",
+     "more": "El primer Premio Valmor, en 1902. Su jardín se convirtió en Parque Mayer en 1921; el edificio aloja luego servicios diplomáticos de España."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Lima_Mayer",
+     "https://en.wikipedia.org/wiki/Palacete_Mayer"
+    ],
+    "confidence": "high",
+    "validity": "diplomatic use: verify Spanish consular/embassy services still occupy the palace before narrating current use"
+   }
+  },
+  {
+   "id": "Q10378939",
+   "walk_m": 1228,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Teatro Variedades",
+     "pt": "Teatro Variedades",
+     "es": "Teatro Variedades"
+    },
+    "en": {
+     "hook": "This Parque Mayer revue house opened on 8 July 1926 with Pó de Arroz. Who designed the building begun in 1924?",
+     "more": "Urbano de Castro, for impresario Luís Galhardo. It has been unused since 1992; plans have aimed to rebuild on the site while keeping parts of the old fabric."
+    },
+    "pt": {
+     "hook": "Esta casa de revista do Parque Mayer abriu em 8 de julho de 1926 com Pó de Arroz. Quem desenhou o prédio começado em 1924?",
+     "more": "Urbano de Castro, para o empresário Luís Galhardo. Está sem uso desde 1992; há planos de reconstruir no sítio mantendo partes do edifício antigo."
+    },
+    "es": {
+     "hook": "Esta casa de revista del Parque Mayer abrió el 8 de julio de 1926 con Pó de Arroz. ¿Quién diseñó el edificio iniciado en 1924?",
+     "more": "Urbano de Castro, para el empresario Luís Galhardo. Está sin uso desde 1992; hay planes de reconstruir en el solar conservando partes del edificio antiguo."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Teatro_Variedades%2C_Lisbon",
+     "https://ca.wikipedia.org/wiki/Teatro_Variedades"
+    ],
+    "confidence": "high",
+    "validity": "closed since 1992: do not narrate as an active theatre"
+   }
+  },
+  {
+   "id": "Q3775604",
+   "walk_m": 1238,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Lisbon Academy of Sciences",
+     "pt": "Academia das Ciências de Lisboa",
+     "es": "Academia de las Ciencias de Lisboa"
+    },
+    "en": {
+     "hook": "Queen Maria I chartered this academy on 24 December 1779. In which former convent does it sit today?",
+     "more": "The Convento de Jesus in lower Bairro Alto. Its first president was the Duke of Lafões; after the 1910 republic it dropped the word Royal from the name."
+    },
+    "pt": {
+     "hook": "D. Maria I criou esta academia em 24 de dezembro de 1779. Em que antigo convento fica hoje?",
+     "more": "No Convento de Jesus, na parte baixa do Bairro Alto. O primeiro presidente foi o Duque de Lafões; após a República de 1910 tirou-se a palavra Real do nome."
+    },
+    "es": {
+     "hook": "La reina María I fundó esta academia el 24 de diciembre de 1779. ¿En qué antiguo convento está hoy?",
+     "more": "En el Convento de Jesús, en la parte baja del Bairro Alto. Su primer presidente fue el Duque de Lafões; tras la República de 1910 se quitó la palabra Real del nombre."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Academia_de_las_Ciencias_de_Lisboa"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q61929567",
+   "walk_m": 1239,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Convent of Nossa Senhora de Jesus",
+     "pt": "Convento de Nossa Senhora de Jesus",
+     "es": "Convento de Nossa Senhora de Jesus"
+    },
+    "en": {
+     "hook": "Franciscan Third Order friars founded this convent on the west side of Bairro Alto in 1595. Who sponsored the post-1755 rebuild?",
+     "more": "The future Marquis of Pombal, with provincial friars Teixeira and Jesus Maria. After 1834 the academy and geological museum took over the complex."
+    },
+    "pt": {
+     "hook": "Frades da Ordem Terceira fundaram este convento a poente do Bairro Alto em 1595. Quem patrocinou a reedificação após 1755?",
+     "more": "O futuro Marquês de Pombal, com os provinciais Teixeira e Jesus Maria. Depois de 1834 a academia e o museu geológico ocuparam o conjunto."
+    },
+    "es": {
+     "hook": "Frailes de la Orden Tercera fundaron este convento al oeste del Bairro Alto en 1595. ¿Quién patrocinó la reedificación tras 1755?",
+     "more": "El futuro Marqués de Pombal, con los provinciales Teixeira y Jesus Maria. Tras 1834 la academia y el museo geológico ocuparon el conjunto."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Convento_de_Nossa_Senhora_de_Jesus"
+    ],
+    "confidence": "medium (single Portuguese source)"
+   }
+  },
+  {
+   "id": "Q10345195",
+   "walk_m": 1259,
+   "layer": 2,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Parque Mayer",
+     "pt": "Parque Mayer",
+     "es": "Parque Mayer"
+    },
+    "en": {
+     "hook": "Luís Galhardo turned the Lima Mayer gardens into Lisbon's revue park in 1922. Which theatre opened first, on 1 July that year?",
+     "more": "Teatro Maria Vitória, named for a fado singer who had died young. By 2025 three theatres and a few restaurants remained after decades of decline."
+    },
+    "pt": {
+     "hook": "Luís Galhardo transformou os jardins Lima Mayer no parque de revista de Lisboa em 1922. Que teatro abriu primeiro, em 1 de julho desse ano?",
+     "more": "O Teatro Maria Vitória, em homenagem a uma fadista morta jovem. Em 2025 restavam três teatros e alguns restaurantes após décadas de decadência."
+    },
+    "es": {
+     "hook": "Luís Galhardo convirtió los jardines Lima Mayer en el parque de revista de Lisboa en 1922. ¿Qué teatro abrió primero, el 1 de julio de ese año?",
+     "more": "El Teatro Maria Vitória, en honor a una fadista muerta joven. En 2025 quedaban tres teatros y algunos restaurantes tras décadas de decadencia."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Parque_Mayer",
+     "https://en.wikipedia.org/wiki/Parque_Mayer%2C_Lisbon"
+    ],
+    "confidence": "high",
+    "validity": "living entertainment district: verify which theatres and venues still operate before narrating"
+   }
+  },
+  {
+   "id": "Q10333493",
+   "walk_m": 1265,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Lisbon Geological Museum",
+     "pt": "Museu Geológico de Lisboa",
+     "es": "Museo Geológico de Lisboa"
+    },
+    "en": {
+     "hook": "Portuguese geology was born in these rooms from 1857. What period style still shapes the display cases?",
+     "more": "A nineteenth-century layout, rare in Europe. Fossils, prehistoric archaeology and minerals fill two halls in the Academy of Sciences building."
+    },
+    "pt": {
+     "hook": "A geologia portuguesa nasceu nestas salas a partir de 1857. Que estilo de época ainda marca as vitrines?",
+     "more": "Uma montagem oitocentista, rara na Europa. Fósseis, arqueologia pré-histórica e minerais enchem duas salas no edifício da Academia das Ciências."
+    },
+    "es": {
+     "hook": "La geología portuguesa nació en estas salas desde 1857. ¿Qué estilo de época sigue marcando las vitrinas?",
+     "more": "Una disposición decimonónica, rara en Europa. Fósiles, arqueología prehistórica y minerales llenan dos salas en el edificio de la Academia de Ciencias."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_de_Lisboa"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living museum: verify Museu Geológico still open before narrating as open"
+   }
+  },
+  {
+   "id": "Q10378812",
+   "walk_m": 1268,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Cineteatro Capitólio",
+     "pt": "Cineteatro Capitólio",
+     "es": "Cineteatro Capitólio"
+    },
+    "en": {
+     "hook": "Luís Cristino da Silva's 1931 modernist hall in Parque Mayer reopened in 2016. How many seated places does it hold now?",
+     "more": "Four hundred, or about 1,500 standing when the stalls retract. It is an Imóvel de Interesse Público and won the 2016 Valmor Prize after Alberto de Souza Oliveira's rehab."
+    },
+    "pt": {
+     "hook": "A sala modernista de Luís Cristino da Silva de 1931 no Parque Mayer reabriu em 2016. Quantos lugares sentados tem agora?",
+     "more": "Quatrocentos, ou cerca de 1 500 em pé quando a plateia recolhe. É Imóvel de Interesse Público e ganhou o Valmor de 2016 após a reabilitação de Alberto de Souza Oliveira."
+    },
+    "es": {
+     "hook": "La sala modernista de Luís Cristino da Silva de 1931 en Parque Mayer reabrió en 2016. ¿Cuántos asientos tiene ahora?",
+     "more": "Cuatrocientos, o unos 1 500 de pie cuando se recoge la platea. Es Inmueble de Interés Público y ganó el Valmor de 2016 tras la rehabilitación de Alberto de Souza Oliveira."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Cineteatro_Capit%C3%B3lio"
+    ],
+    "confidence": "medium (single Portuguese source)",
+    "validity": "living venue: verify Capitólio still presents shows before narrating as open"
+   }
+  },
+  {
+   "id": "Q3516762",
+   "walk_m": 1272,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Teatro Maria Vitória",
+     "pt": "Teatro Maria Vitória",
+     "es": "Teatro Maria Vitória"
+    },
+    "en": {
+     "hook": "Parque Mayer's first theatre opened on 1 July 1922 with the revue Lua Nova. Whom is it named after?",
+     "more": "Fado singer Maria Vitória, who died young in 1915. A 1986 fire destroyed the building; the company later returned, and it remains the park's main working stage."
+    },
+    "pt": {
+     "hook": "O primeiro teatro do Parque Mayer abriu em 1 de julho de 1922 com a revista Lua Nova. A quem deve o nome?",
+     "more": "À fadista Maria Vitória, morta jovem em 1915. Um incêndio em 1986 destruiu o prédio; a companhia voltou depois, e continua a ser o palco ativo principal do parque."
+    },
+    "es": {
+     "hook": "El primer teatro del Parque Mayer abrió el 1 de julio de 1922 con la revista Lua Nova. ¿A quién debe el nombre?",
+     "more": "A la fadista Maria Vitória, muerta joven en 1915. Un incendio en 1986 destruyó el edificio; la compañía regresó después, y sigue siendo el escenario activo principal del parque."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Teatro_Maria_Vit%C3%B3ria",
+     "https://ca.wikipedia.org/wiki/Teatro_Maria_Vit%C3%B3ria"
+    ],
+    "confidence": "high",
+    "validity": "living theatre: verify Maria Vitória still operates before narrating as open"
+   }
+  },
+  {
+   "id": "Q790492",
+   "walk_m": 1285,
+   "layer": 0,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Avenida da Liberdade",
+     "pt": "Avenida da Liberdade",
+     "es": "Avenida da Liberdade"
+    },
+    "en": {
+     "hook": "This 90-metre-wide boulevard replaced the old Passeio Público between 1879 and 1886. Which Paris avenue was the model?",
+     "more": "The Champs-Élysées. Engineer Frederico Ressano Garcia laid it out from Restauradores to Marquês de Pombal; the walls that once kept the park elite-only fell in 1821."
+    },
+    "pt": {
+     "hook": "Este boulevard de 90 metros de largura substituiu o Passeio Público entre 1879 e 1886. Que avenida de Paris serviu de modelo?",
+     "more": "Os Campos Elísios. O engenheiro Frederico Ressano Garcia traçou-a dos Restauradores ao Marquês de Pombal; os muros que reservavam o passeio à elite caíram em 1821."
+    },
+    "es": {
+     "hook": "Este bulevar de 90 metros de ancho sustituyó el Passeio Público entre 1879 y 1886. ¿Qué avenida de París fue el modelo?",
+     "more": "Los Campos Elíseos. El ingeniero Frederico Ressano Garcia lo trazó desde Restauradores hasta Marquês de Pombal; los muros que reservaban el paseo a la élite cayeron en 1821."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Avenida_da_Liberdade",
+     "https://es.wikipedia.org/wiki/Avenida_da_Liberdade_%28Lisboa%29"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q2145587",
+   "walk_m": 1344,
+   "layer": 3,
+   "sources_file": "lis-009.json",
+   "current": {
+    "title": {
+     "en": "Patriarchal Reservoir",
+     "pt": "Reservatório da Patriarcal",
+     "es": "Reservatorio de la Patriarcal"
+    },
+    "en": {
+     "hook": "Under Praça do Príncipe Real lies an 1860s water tank of 880 cubic metres. Who designed it in 1856?",
+     "more": "French engineer Louis-Charles Mary. Thirty-one pillars hold the vaults; it is now one of EPAL's Water Museum sites and hosts exhibitions."
+    },
+    "pt": {
+     "hook": "Sob a Praça do Príncipe Real fica um depósito de água dos anos 1860 com 880 m³. Quem o projetou em 1856?",
+     "more": "O engenheiro francês Louis-Charles Mary. Trinta e um pilares sustentam as abóbadas; hoje é um núcleo do Museu da Água da EPAL e acolhe exposições."
+    },
+    "es": {
+     "hook": "Bajo la Praça do Príncipe Real hay un depósito de agua de los años 1860 con 880 m³. ¿Quién lo proyectó en 1856?",
+     "more": "El ingeniero francés Louis-Charles Mary. Treinta y un pilares sostienen las bóvedas; hoy es una sede del Museo del Agua de EPAL y acoge exposiciones."
+    },
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Reservat%C3%B3rio_da_Patriarcal"
+    ],
+    "confidence": "medium (single Portuguese source)",
+    "validity": "museum site: verify visit hours/access before narrating as open"
+   }
+  },
+  {
+   "id": "Q943407",
+   "walk_m": 1421,
+   "layer": 3,
+   "sources_file": "lis-010.json",
+   "current": {
+    "title": {
+     "en": "Lisbon University Botanical Garden",
+     "pt": "Jardim Botânico da Universidade de Lisboa",
+     "es": "Jardín Botánico de la Universidad de Lisboa"
+    },
+    "en": {
+     "hook": "This university garden covers about four hectares between Rato and Bairro Alto. Which museum does it belong to?",
+     "more": "The National Museum of Natural History of the University of Lisbon. It sits on Rua da Escola Politécnica and is open to the public."
+    },
+    "pt": {
+     "hook": "Este jardim da universidade cobre cerca de quatro hectares entre o Rato e o Bairro Alto. A que museu pertence?",
+     "more": "Ao Museu Nacional de História Natural da Universidade de Lisboa. Fica na Rua da Escola Politécnica e está aberto ao público."
+    },
+    "es": {
+     "hook": "Este jardín de la universidad cubre unas cuatro hectáreas entre Rato y el Bairro Alto. ¿A qué museo pertenece?",
+     "more": "Al Museo Nacional de Historia Natural de la Universidad de Lisboa. Está en la Rua da Escola Politécnica y abre al público."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_la_Universidad_de_Lisboa"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living garden: verify opening hours before narrating as open"
+   }
+  },
+  {
+   "id": "Q10372760",
+   "walk_m": 1601,
+   "layer": 3,
+   "sources_file": "lis-010.json",
+   "current": {
+    "title": {
+     "en": "National Society of Fine Arts",
+     "pt": "Sociedade Nacional de Belas Artes",
+     "es": "Sociedad Nacional de Bellas Artes"
+    },
+    "en": {
+     "hook": "Artists merged two older associations to found this society on 16 March 1901. Who was its first president?",
+     "more": "Painter José Malhoa. It has run free courses, pioneered sociology of art teaching in Portugal in 1965, and keeps a large collection and archives."
+    },
+    "pt": {
+     "hook": "Artistas fundiram duas associações antigas para criar esta sociedade em 16 de março de 1901. Quem foi o primeiro presidente?",
+     "more": "O pintor José Malhoa. Deu cursos livres, pioneirou o ensino da sociologia da arte em Portugal em 1965 e guarda um grande acervo e arquivo."
+    },
+    "es": {
+     "hook": "Artistas fusionaron dos asociaciones antiguas para fundar esta sociedad el 16 de marzo de 1901. ¿Quién fue su primer presidente?",
+     "more": "El pintor José Malhoa. Ha dado cursos libres, pionera en la enseñanza de la sociología del arte en Portugal en 1965, y guarda una gran colección y archivo."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/National_Society_of_Fine_Arts"
+    ],
+    "confidence": "medium (single English source)",
+    "validity": "living association: verify SNBA still active at this address before narrating as open"
+   }
+  }
+ ]
+}
