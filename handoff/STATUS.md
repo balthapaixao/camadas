@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-02 19:45 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-1937_balthazar_claude_rewrite-lis-all.md`
+Last updated: 2026-12-02 20:35 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-2010_balthazar_claude_audio-lis.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -15,14 +15,13 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 | Branch | Owner | What | State |
 |---|---|---|---|
 | `balthazar/rewrite-bcn` | balthazar | bcn-r002..r005: 60 places rewritten, 4 skips; `memory.py check` fix | PR #30, review |
-| `balthazar/rewrite-lis` | balthazar | **All of Lisbon**: lis-r001..r009, 144 places rewritten, 0 skips | PR, review |
-| `balthazar/audio-lis` | balthazar | Stacked on rewrite-lis: `merge lis` + Kokoro audio (864 MP3s) | PR after audio finishes |
+| `balthazar/audio-lis` | balthazar | All of Lisbon (PR #31, merged) folded into `lis.hooks.json` + Kokoro audio (864 MP3s, 20 MB) | PR, merge |
 
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Review and merge PR #30 (bcn) and the Lisbon rewrite PR | balthazar | now |
-| 2 | Merge the `audio-lis` PR (rerun `tts.py lis --style 2` first if texts changed in review) | balthazar | after 1 |
+| 1 | Merge the `audio-lis` PR; listen to Lisbon in the app | balthazar | now |
+| 2 | Review and merge PR #30 (bcn) | balthazar | now |
 | 3 | `memory.py merge bcn` + `tts.py bcn --style 2` on its own branch | Claude Code on the Mac | after 1 |
 | 4 | Before Lisbon: check the `validity` places (Glória funicular, Time Out, A Brasileira, Hot Clube, theatres) | balthazar | before the trip |
 | 5 | More bcn rewrite batches from bcn-r006 (~1,120 places left) | Claude / tools in parallel | after 1 |
