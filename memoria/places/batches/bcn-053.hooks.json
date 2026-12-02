@@ -1,0 +1,380 @@
+{
+ "batch": "bcn-053",
+ "pivot": "en",
+ "written": "2026-12-01 by Cursor",
+ "reviewed": false,
+ "places": {
+  "Q131767250": {
+   "title": {
+    "en": "Casa-fàbrica Solà-Grau",
+    "pt": "Casa-fàbrica Solà-Grau",
+    "es": "Casa-fábrica Solà-Grau"
+   },
+   "en": {
+    "hook": "In 1795 dyer Maurici Solà took a Sant Pere Més Baix plot in emphyteusis and rebuilt it. Who drew the four-storey house?",
+    "more": "Master builder Jaume Flaquer. Only the Sant Pere Més Baix wing survives of the former Séquia and Basses complex."
+   },
+   "pt": {
+    "hook": "Em 1795 o tintureiro Maurici Solà tomou em enfiteuse um solar em Sant Pere Més Baix e o reedificou. Quem desenhou a casa de quatro andares?",
+    "more": "O mestre de obras Jaume Flaquer. Só resta a ala de Sant Pere Més Baix do antigo conjunto da Séquia e Basses."
+   },
+   "es": {
+    "hook": "En 1795 el tintorero Maurici Solà tomó en enfiteusis un solar en Sant Pere Més Baix y lo reedificó. ¿Quién dibujó la casa de cuatro pisos?",
+    "more": "El maestro de obras Jaume Flaquer. Solo sobrevive el cuerpo de Sant Pere Més Baix del antiguo conjunto de la Séquia y Basses."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sol%C3%A0-Grau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4650839": {
+   "skip": "institution: Editorial Actar publisher HQ, not a street-facing place story"
+  },
+  "Q115956401": {
+   "title": {
+    "en": "Fonda de Sant Agustí",
+    "pt": "Fonda de Sant Agustí",
+    "es": "Fonda de Sant Agustí"
+   },
+   "en": {
+    "hook": "This Raval inn fills the former library of Sant Agustí Nou convent, sold after the 1836 disentailment. What theatre sat here first?",
+    "more": "Teatre Odeon from 1850 until it closed in 1887; Maurici Augé then remodelled the building as a fonda."
+   },
+   "pt": {
+    "hook": "Esta hospedaria do Raval ocupa a antiga biblioteca do convento de Sant Agustí Nou, vendida após a desamortização de 1836. Que teatro houve antes?",
+    "more": "O Teatre Odeon de 1850 até fechar em 1887; Maurici Augé então remodelou o edifício como fonda."
+   },
+   "es": {
+    "hook": "Esta fonda del Raval ocupa la antigua biblioteca del convento de Sant Agustí Nou, vendida tras la desamortización de 1836. ¿Qué teatro hubo antes?",
+    "more": "El Teatre Odeon desde 1850 hasta cerrar en 1887; Maurici Augé remodeló entonces el edificio como fonda."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Fonda_de_Sant_Agust%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living lodging business: verify still operating as fonda/hotel before use"
+  },
+  "Q219615": {
+   "skip": "institution: University of Barcelona as organisation; historic building covered separately"
+  },
+  "Q8772074": {
+   "title": {
+    "en": "Historic building of the University of Barcelona",
+    "pt": "Edifício histórico da Universidade de Barcelona",
+    "es": "Edificio histórico de la Universidad de Barcelona"
+   },
+   "en": {
+    "hook": "Facing Plaça de la Universitat, this neo-Romanesque campus was begun in 1863. Who was the architect?",
+    "more": "Elies Rogent, by royal commission after the university returned from Cervera. Teaching started here in 1871; works finished in 1889."
+   },
+   "pt": {
+    "hook": "De frente à Plaça de la Universitat, este campus neorromânico começou em 1863. Quem foi o arquiteto?",
+    "more": "Elies Rogent, por encargo real após a universidade voltar de Cervera. As aulas começaram aqui em 1871; as obras terminaram em 1889."
+   },
+   "es": {
+    "hook": "Frente a la Plaça de la Universitat, este campus neorrománico se inició en 1863. ¿Quién fue el arquitecto?",
+    "more": "Elies Rogent, por encargo real tras el retorno de la universidad desde Cervera. Las clases empezaron aquí en 1871; las obras acabaron en 1889."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_hist%C3%B2ric_de_la_Universitat_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Edificio_de_la_Universidad_de_Barcelona"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q683875": {
+   "title": {
+    "en": "Hospital de la Santa Creu",
+    "pt": "Hospital de la Santa Creu",
+    "es": "Hospital de la Santa Cruz"
+   },
+   "en": {
+    "hook": "On 1 February 1401 the city and cathedral chapter agreed to merge six hospitals into one. When was the first stone laid?",
+    "more": "13 February 1401, before King Martí l'Humà. Guillem Abiell later built the cloister; the site now holds cultural institutions."
+   },
+   "pt": {
+    "hook": "Em 1 de fevereiro de 1401 a cidade e o cabido da catedral acordaram fundir seis hospitais num só. Quando se colocou a primeira pedra?",
+    "more": "Em 13 de fevereiro de 1401, perante o rei Martí l'Humà. Guillem Abiell depois ergueu o claustro; o sítio hoje abriga instituições culturais."
+   },
+   "es": {
+    "hook": "El 1 de febrero de 1401 la ciudad y el cabildo catedralicio acordaron unificar seis hospitales en uno. ¿Cuándo se puso la primera piedra?",
+    "more": "El 13 de febrero de 1401, ante el rey Martí l'Humà. Guillem Abiell levantó luego el claustro; el solar alberga hoy instituciones culturales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hospital_de_la_Santa_Creu_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Hospital_de_la_Santa_Cruz",
+    "https://en.wikipedia.org/wiki/Old_Hospital_de_la_Santa_Creu%2C_Barcelona"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q47166140": {
+   "title": {
+    "en": "Crèdit Mercantil building",
+    "pt": "Edifício do Crèdit Mercantil",
+    "es": "Edificio del Crédito Mercantil"
+   },
+   "en": {
+    "hook": "Joan Martorell designed this Ample 11 seat for the Crèdit Mercantil society from 1897 to 1900. What prize did it win that year?",
+    "more": "The municipal artistic buildings contest. It later held the Chamber of Commerce and, from 1997 to 2010, Elisava design school."
+   },
+   "pt": {
+    "hook": "Joan Martorell projetou esta sede do Crèdit Mercantil no Ample 11 entre 1897 e 1900. Que prêmio ganhou naquele ano?",
+    "more": "O concurso municipal de edifícios artísticos. Depois abrigou a Câmara de Comércio e, de 1997 a 2010, a escola de design Elisava."
+   },
+   "es": {
+    "hook": "Joan Martorell diseñó esta sede del Crèdit Mercantil en Ample 11 entre 1897 y 1900. ¿Qué premio ganó aquel año?",
+    "more": "El concurso municipal de edificios artísticos. Luego alojó la Cámara de Comercio y, de 1997 a 2010, la escuela de diseño Elisava."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_del_Cr%C3%A8dit_Mercantil"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "now Palau Martorell exhibition space: confirm current use before speaking"
+  },
+  "Q119947932": {
+   "title": {
+    "en": "Casa-fàbrica Jaume Aimar",
+    "pt": "Casa-fàbrica Jaume Aimar",
+    "es": "Casa-fábrica Jaume Aimar"
+   },
+   "en": {
+    "hook": "In 1793 dyer Jaume Aimar asked to rebuild his Basses de Sant Pere frontage toward the Rec Comtal. Who drew the project?",
+    "more": "His uncle, architect and master builder Josep Ribes i Margarit, after the 1792 façade threatened ruin."
+   },
+   "pt": {
+    "hook": "Em 1793 o tintureiro Jaume Aimar pediu para reedificar a fachada das Basses de Sant Pere voltada ao Rec Comtal. Quem desenhou o projeto?",
+    "more": "O tio, arquiteto e mestre de obras Josep Ribes i Margarit, após a fachada ameaçar ruína em 1792."
+   },
+   "es": {
+    "hook": "En 1793 el tintorero Jaume Aimar pidió reedificar el frontis de Basses de Sant Pere hacia el Rec Comtal. ¿Quién dibujó el proyecto?",
+    "more": "Su tío, arquitecto y maestro de obras Josep Ribes i Margarit, tras amenazar ruina la fachada en 1792."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Jaume_Aimar"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4931395": {
+   "skip": "institution: Board of the Parliament of Catalonia, not a place"
+  },
+  "Q23857286": {
+   "title": {
+    "en": "Casa Malagrida",
+    "pt": "Casa Malagrida",
+    "es": "Casa Malagrida"
+   },
+   "en": {
+    "hook": "Tobacco entrepreneur Manuel Malagrida had this Passeig de Gràcia 27 house built from 1905 to 1908. Who designed it?",
+    "more": "Master builder Joaquim Codina i Matalí. Tradition says a young Antoni Clavé later helped repaint the dome in 1927."
+   },
+   "pt": {
+    "hook": "O empresário do tabaco Manuel Malagrida mandou construir esta casa no Passeig de Gràcia 27 entre 1905 e 1908. Quem a projetou?",
+    "more": "O mestre de obras Joaquim Codina i Matalí. Conta-se que um jovem Antoni Clavé ajudou a repintar a cúpula em 1927."
+   },
+   "es": {
+    "hook": "El empresario tabaquero Manuel Malagrida mandó construir esta casa en el Passeig de Gràcia 27 entre 1905 y 1908. ¿Quién la diseñó?",
+    "more": "El maestro de obras Joaquim Codina i Matalí. Se dice que un joven Antoni Clavé ayudó a repintar la cúpula en 1927."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Malagrida"
+   ],
+   "confidence": "medium (single Catalan source; Clavé anecdote as tradition)"
+  },
+  "Q24091736": {
+   "title": {
+    "en": "Casa de Convalescència",
+    "pt": "Casa de Convalescència",
+    "es": "Casa de Convalescencia"
+   },
+   "en": {
+    "hook": "The first stone of this Carme convalescent house was laid on 25 March 1629. What institution sits here today?",
+    "more": "The Institut d'Estudis Catalans. Serious building only began in 1655 thanks to merchant Pau Ferran's legacy."
+   },
+   "pt": {
+    "hook": "A primeira pedra desta casa de convalescença no Carme foi colocada em 25 de março de 1629. Que instituição fica aqui hoje?",
+    "more": "O Institut d'Estudis Catalans. A obra séria só começou em 1655 graças ao legado do mercador Pau Ferran."
+   },
+   "es": {
+    "hook": "La primera piedra de esta casa de convalecencia en el Carme se puso el 25 de marzo de 1629. ¿Qué institución hay hoy?",
+    "more": "El Institut d'Estudis Catalans. La obra en serio solo empezó en 1655 gracias al legado del mercader Pau Ferran."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_Convalesc%C3%A8ncia_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1542370": {
+   "skip": "disappeared: temporary Hotel Internacional for the 1888 Expo, demolished after the fair"
+  },
+  "Q18120931": {
+   "title": {
+    "en": "Fountain of Diana",
+    "pt": "Fonte de Diana",
+    "es": "Fuente de Diana"
+   },
+   "en": {
+    "hook": "Venanci Vallmitjana's Diana fountain reached Gran Via and Roger de Llúria in 1919. Why did the sculptor add a tunic?",
+    "more": "The conservative city council disliked the original nude shown in 1898. The fountain was inaugurated on 12 December 1919."
+   },
+   "pt": {
+    "hook": "A fonte de Diana de Venanci Vallmitjana chegou à Gran Via com Roger de Llúria em 1919. Por que o escultor acrescentou uma túnica?",
+    "more": "O consistório conservador não gostava da nudez original mostrada em 1898. A fonte foi inaugurada em 12 de dezembro de 1919."
+   },
+   "es": {
+    "hook": "La fuente de Diana de Venanci Vallmitjana llegó a Gran Via con Roger de Llúria en 1919. ¿Por qué el escultor añadió una túnica?",
+    "more": "Al consistorio conservador no le gustaba el desnudo original mostrado en 1898. La fuente se inauguró el 12 de diciembre de 1919."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Diana",
+    "https://es.wikipedia.org/wiki/Fuente_de_Diana"
+   ],
+   "confidence": "high (ca/es/pt)"
+  },
+  "Q7142570": {
+   "title": {
+    "en": "Passeig de Lluís Companys",
+    "pt": "Passeig de Lluís Companys",
+    "es": "Paseo de Lluís Companys"
+   },
+   "en": {
+    "hook": "This broad approach to Ciutadella Park was once the Saló de Sant Joan for the 1888 Exposition. The City renamed it on 20 December 1979.",
+    "more": "It honours President Lluís Companys, executed in 1940. Under Franco it had been called Salón de Víctor Pradera."
+   },
+   "pt": {
+    "hook": "Este amplo acesso ao Parc de la Ciutadella foi o Saló de Sant Joan da Exposição de 1888. A Câmara o renomeou em 20 de dezembro de 1979.",
+    "more": "Homenageia o presidente Lluís Companys, executado em 1940. Sob Franco chamava-se Salón de Víctor Pradera."
+   },
+   "es": {
+    "hook": "Este amplio acceso al Parc de la Ciutadella fue el Saló de Sant Joan de la Exposición de 1888. El Ayuntamiento lo renombró el 20 de diciembre de 1979.",
+    "more": "Honra al presidente Lluís Companys, ejecutado en 1940. Bajo Franco se llamó Salón de Víctor Pradera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passeig_de_Llu%C3%ADs_Companys",
+    "https://es.wikipedia.org/wiki/Paseo_de_Llu%C3%ADs_Companys",
+    "https://en.wikipedia.org/wiki/Passeig_de_Llu%C3%ADs_Companys%2C_Barcelona"
+   ],
+   "confidence": "high (ca/es/en)",
+   "care": "execution of Companys in 1940: serious tone, no guessing question, no political side"
+  },
+  "Q128800407": {
+   "title": {
+    "en": "Casa-fàbrica Baladia",
+    "pt": "Casa-fàbrica Baladia",
+    "es": "Casa-fábrica Baladia"
+   },
+   "en": {
+    "hook": "In 1781 tanner's son Lleí Baladia asked to rebuild a Rec Comtal house with three floors. Who later bridged Carrer dels Ocells?",
+    "more": "His son Josep Baladia i Masferrer, who also took a Cantarell plot opposite in 1795 and asked for a bridge in 1800."
+   },
+   "pt": {
+    "hook": "Em 1781 o filho do branqueador Lleí Baladia pediu para reedificar uma casa no Rec Comtal com três andares. Quem depois ponteou o Carrer dels Ocells?",
+    "more": "O filho Josep Baladia i Masferrer, que também tomou um solar Cantarell em frente em 1795 e pediu uma ponte em 1800."
+   },
+   "es": {
+    "hook": "En 1781 el hijo del blanquero Lleí Baladia pidió reedificar una casa del Rec Comtal con tres pisos. ¿Quién luego puenteó el carrer dels Ocells?",
+    "more": "Su hijo Josep Baladia i Masferrer, que también tomó un solar Cantarell enfrente en 1795 y pidió un puente en 1800."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Baladia"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q24543": {
+   "skip": "institution: Pompeu Fabra University as organisation, not a single place story"
+  },
+  "Q21568975": {
+   "title": {
+    "en": "Grup Escolar Milà i Fontanals",
+    "pt": "Grup Escolar Milà i Fontanals",
+    "es": "Grupo Escolar Milà i Fontanals"
+   },
+   "en": {
+    "hook": "This Raval school by Josep Goday opened on Palm Sunday 1931 on the former Mínimes convent site. Who was its first head?",
+    "more": "Pedagogue Rosa Sensat. A 1916 legacy from Lluïsa Cura helped fund the building after a pause under Primo de Rivera."
+   },
+   "pt": {
+    "hook": "Esta escola do Raval de Josep Goday abriu no Domingo de Ramos de 1931 no antigo solar das Mínimas. Quem foi a primeira diretora?",
+    "more": "A pedagoga Rosa Sensat. Um legado de 1916 de Lluïsa Cura ajudou a financiar o edifício após a pausa sob Primo de Rivera."
+   },
+   "es": {
+    "hook": "Esta escuela del Raval de Josep Goday abrió el Domingo de Ramos de 1931 en el solar de las Mínimas. ¿Quién fue su primera directora?",
+    "more": "La pedagoga Rosa Sensat. Un legado de 1916 de Lluïsa Cura ayudó a financiar el edificio tras la pausa bajo Primo de Rivera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Grup_Escolar_Mil%C3%A0_i_Fontanals"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "still a working school (CEIP/IES): verify names and access before use"
+  },
+  "Q2594019": {
+   "title": {
+    "en": "Plaça de la Universitat",
+    "pt": "Plaça de la Universitat",
+    "es": "Plaza de la Universidad"
+   },
+   "en": {
+    "hook": "This square at Gran Via and the Rondes faces the historic University campus. Who laid out the plaza in 1874?",
+    "more": "Architect Elies Rogent, as the Eixample rose after the walls fell. Universitat metro (L1 and L2) sits beneath it."
+   },
+   "pt": {
+    "hook": "Esta praça na Gran Via e nas Rondes fica de frente ao campus histórico da Universidade. Quem desenhou a praça em 1874?",
+    "more": "O arquiteto Elies Rogent, enquanto o Eixample crescia após a queda das muralhas. O metro Universitat (L1 e L2) fica abaixo."
+   },
+   "es": {
+    "hook": "Esta plaza en Gran Via y las Rondas mira al campus histórico de la Universidad. ¿Quién trazó la plaza en 1874?",
+    "more": "El arquitecto Elies Rogent, mientras crecía el Ensanche tras caer las murallas. El metro Universitat (L1 y L2) está debajo."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pla%C3%A7a_de_la_Universitat%2C_Barcelona",
+    "https://es.wikipedia.org/wiki/Plaza_de_la_Universidad_%28Barcelona%29"
+   ],
+   "confidence": "high (en/es)"
+  },
+  "Q5046078": {
+   "title": {
+    "en": "Carrer del Carme",
+    "pt": "Carrer del Carme",
+    "es": "Calle del Carmen"
+   },
+   "en": {
+    "hook": "This Raval street runs from the Rambla to Plaça del Pedró. What vanished convent gave it its name?",
+    "more": "The shod Carmelites' house, documented before 1294. Burned in 1835, it briefly held the university before demolition in 1876."
+   },
+   "pt": {
+    "hook": "Esta rua do Raval vai da Rambla à Plaça del Pedró. Que convento desaparecido lhe deu o nome?",
+    "more": "A casa dos carmelitas calçados, documentada antes de 1294. Queimada em 1835, abrigou brevemente a universidade antes da demolição em 1876."
+   },
+   "es": {
+    "hook": "Esta calle del Raval va de la Rambla a la Plaça del Pedró. ¿Qué convento desaparecido le dio el nombre?",
+    "more": "La casa de los carmelitas calzados, documentada antes de 1294. Quemada en 1835, alojó brevemente la universidad antes del derribo de 1876."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Carme_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Calle_del_Carmen_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q124623325": {
+   "title": {
+    "en": "Casa-fàbrica Cantarell",
+    "pt": "Casa-fàbrica Cantarell",
+    "es": "Casa-fábrica Cantarell"
+   },
+   "en": {
+    "hook": "Cloth dyer Lluís Cantarell bought this Rec Comtal property at auction in 1708. What rare fabric did his grandson claim to make alone in 1786?",
+    "more": "Serafines. The Guerra Gran of 1793 broke the firm; he went bankrupt in 1795 and parts of the estate were split off."
+   },
+   "pt": {
+    "hook": "O tintureiro Lluís Cantarell comprou esta propriedade do Rec Comtal em leilão em 1708. Que tecido raro o neto dizia fabricar sozinho em 1786?",
+    "more": "Serafines. A Guerra Gran de 1793 quebrou a firma; ele faliu em 1795 e partes da propriedade foram segregadas."
+   },
+   "es": {
+    "hook": "El tintorero Lluís Cantarell compró esta finca del Rec Comtal en subasta en 1708. ¿Qué tejido raro decía fabricar solo su nieto en 1786?",
+    "more": "Serafines. La Guerra Gran de 1793 truncó la firma; quebró en 1795 y se segregaron partes de la finca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Cantarell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}
