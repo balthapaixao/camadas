@@ -67,6 +67,7 @@ Use the skill `session-checkpoint`. In short:
 | `scripts/handoff.py` | `start` · `checkpoint` · `check` · `sync-skills` |
 | `scripts/sim_check.py` | Automated check of both simulated routes (Playwright) |
 | `scripts/memory.py` | City memory pipeline in batches (collect, plan, sources, check, merge) |
+| `audio/` | Pre-generated natural voice (Kokoro MP3) + manifests `audio/<city>.json`, `audio/ui.json` (scripts/tts.py) |
 | `memoria/places/` | What the app speaks: `<city>.json` facts, `<city>.hooks.json` text, `batches/`, `sources/` |
 | `.agents/skills/` | Canonical skills (mirrored to `.claude/skills/`, `.github/skills/`) |
 
@@ -81,6 +82,7 @@ python3 scripts/osm_cache.py              # regenerate OSM cache (needs internet
 python3 analise/analisa.py dados/*.csv    # analyse field-test logs
 python3 scripts/sim_check.py --shots shots # both simulated routes in headless Chrome (needs playwright)
 python3 scripts/memory.py status           # city memory: collect · plan · sources · check · merge (skill memory-batch)
+python3 scripts/tts.py lis --dry-run        # natural voice (Kokoro) audio for the memory; incremental (needs kokoro-onnx, ffmpeg)
 ```
 
 There is no build. Verification = `python3 scripts/sim_check.py` (both simulated routes, light and dark, Wikipedia mocked) plus a look on a real phone over HTTPS (see skill `prototype-change`).

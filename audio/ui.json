@@ -1,0 +1,79 @@
+{
+"bitrate": "32k",
+"items": {
+"ui": {
+"en": {
+"cue": {
+"f": "ui/en/cue.mp3",
+"h": "f56ab396",
+"s": 1.7
+},
+"cueAnswer": {
+"f": "ui/en/cueAnswer.mp3",
+"h": "6de88978",
+"s": 2.0
+},
+"go": {
+"f": "ui/en/go.mp3",
+"h": "484add54",
+"s": 0.9
+},
+"noMore": {
+"f": "ui/en/noMore.mp3",
+"h": "401a51f5",
+"s": 2.2
+}
+},
+"es": {
+"cue": {
+"f": "ui/es/cue.mp3",
+"h": "e52749fb",
+"s": 1.9
+},
+"cueAnswer": {
+"f": "ui/es/cueAnswer.mp3",
+"h": "687475c2",
+"s": 2.2
+},
+"go": {
+"f": "ui/es/go.mp3",
+"h": "82ac5984",
+"s": 0.9
+},
+"noMore": {
+"f": "ui/es/noMore.mp3",
+"h": "fea3ee42",
+"s": 2.8
+}
+},
+"pt": {
+"cue": {
+"f": "ui/pt/cue.mp3",
+"h": "c2f72442",
+"s": 1.9
+},
+"cueAnswer": {
+"f": "ui/pt/cueAnswer.mp3",
+"h": "741203a4",
+"s": 2.0
+},
+"go": {
+"f": "ui/pt/go.mp3",
+"h": "7bb740e5",
+"s": 0.9
+},
+"noMore": {
+"f": "ui/pt/noMore.mp3",
+"h": "92cdd1d6",
+"s": 2.8
+}
+}
+}
+},
+"model": "Kokoro-82M v1.0 (kokoro-onnx)",
+"voices": {
+"en": "af_heart",
+"es": "ef_dora",
+"pt": "pf_dora"
+}
+}

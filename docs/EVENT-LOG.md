@@ -67,3 +67,6 @@ Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes fr
 ### v3.3–v3.4 notes
 - `like` / `dislike` (v3.3): one per story (a second tap on the same button logs nothing). A `dislike` on the story that is playing stops it and plays the next; count it as an end, like `skip`.
 - `mem` stories (v3.4): `narrated` is the written hook; the first `deeper` plays the written second part (`part` = 1); further taps say there is nothing more and are still logged as `deeper` without `part`. Layers of `mem` stories come from the city memory (summed views across languages), not from the per-language thresholds.
+
+### v3.6 notes
+- `narrated` and `deeper` carry `tts`: `kokoro` when a pre-generated natural-voice file plays, `device` when the phone's own voice speaks (no file yet, text changed since generation, or the setting is off). If a file fails to load, that part falls back to the device voice and the event keeps `kokoro`.

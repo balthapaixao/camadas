@@ -172,3 +172,14 @@ Balthazar's answers:
 - `handoff.py check` now runs `memory.py check`, so a broken batch cannot reach `main`.
 - Network: `collect` and `sources` need https to *.wikipedia.org (a laptop terminal, Cursor, Codex with internet). The Claude workspace here cannot reach Wikipedia; it writes from sources files others fetched, or collects through the browser.
 - **[Hypothesis]** About 20 places per batch per agent session; the Barcelona box (~1,700 places, many one-sentence Catalan stubs that will end as `skip`) is roughly 85 batches.
+
+## 2026-12-02 — Natural voice (Balthazar + Claude)
+
+### D28. Natural voice: Kokoro audio generated once from the memory (v3.6)
+- Balthazar asked for less robotic voices; options given: device voices, Kokoro pre-generated, paid cloud. Decision (07:05): **go with Kokoro**, and keep Google Cloud TTS noted as the next improvement (backlog 6).
+- Why it fits: every spoken text is fixed in `memoria/places/`, so audio is made once offline and served as static MP3; no server and no key in the app. **[Fact]** Kokoro-82M weights are Apache 2.0 (https://huggingface.co/hexgrad/Kokoro-82M) and include Spanish, Brazilian Portuguese and English voices.
+- `scripts/tts.py` (kokoro-onnx; model files from its GitHub release): voices pt `pf_dora`, en `af_heart`, es `ef_dora`; MP3 mono 24 kHz 32 kb/s; manifest with an FNV-1a hash of each text, so changed texts are regenerated and the app never plays stale audio. Interface phrases (go, cue, noMore) too.
+- App: one `<audio>` element unlocked by the "Começar" tap (iPhone); plays the file when present, else the device voice; Media Session gives earphone and lock-screen controls; setting "Voz natural (Kokoro) quando houver" (on).
+- **[Measured]** in the Claude workspace (2 CPUs): about real time (7.2 s to make 9.3 s of speech); ~4 KB per second of audio. The whole memory (1.15 M characters) is ~23 h of speech, ~330 MB: too heavy for this repo in one go. This PR ships the route corridors (Lisbon ≤ 60 m, Barcelona ≤ 25 m); the rest is generated on Balthazar's Mac, and hosting for the full set is an open question (repo vs release assets vs object storage).
+- Kokoro has no European Portuguese voice: Lisbon in PT is read with a Brazilian voice (noted in backlog 6).
+- Undo: setting off, or delete `audio/`; the app falls back to device voices.
