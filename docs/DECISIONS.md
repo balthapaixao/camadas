@@ -200,3 +200,16 @@ Balthazar's answers:
 - `finished` now carries `part` when it closes a "Conta mais" part (0 = "nothing more"), and `analisa.py` counts completion only on hooks (it summed "Conta mais" endings and showed 300%).
 - Undo: restore `setDepth()` from v3.7 (`338d8cd`).
 
+
+### D32. Audio: MP3 16 kb/s, all three languages, in this repo for now, made on Balthazar's Mac
+- Balthazar (2026-12-02) after listening to four samples of the same text: MP3 32 kb/s sounds best, but use **MP3 mono 16 kHz at 16 kb/s** to save space; improve later. **[Measured]** ~2 KB per second of speech, ~170 MB for the whole memory in pt, en and es (backlog 6 has the other formats). MP3 plays in every browser; Opus would need Safari 17.4+ on iPhone.
+- The audio stays in **this repo**, in `audio/`, kept self-contained (manifests + files, `audio/README.md`) so it can move to its own repo later by changing `AUDIO_BASE` in `index.html`.
+- `scripts/tts.py` stores the format per file (`q`); a file in another format is made again, so the earlier 32 kb/s files are replaced as texts are regenerated.
+- Generation runs on Balthazar's Mac, in the Claude desktop Linux VM (4 ARM cores), from a scratch clone; results come back as one archive and are committed from here.
+- Undo: set `RATE, BITRATE` back to `"24000", "32k"` in `scripts/tts.py` and regenerate.
+
+### D33. Memory texts talk, they do not quiz (backlog 16)
+- **[Measured]** 1,245 of 1,306 hooks ended with a question; the pilot texts were dense with jargon and figures. Balthazar (2026-12-02): "procure sempre deixar fluido como uma conversa, e perguntas, nem sempre necessário, quem normalmente irá perguntar é o usuário".
+- Rule (skills `city-memory`, `memory-batch`): a friend who lives here, spoken rhythm, one surprising fact told well, no closing question, plain words, no new facts. Entries rewritten this way carry `"style": 2`; `memory.py check` fails a style-2 hook that ends with "?".
+- Pipeline: `memory.py rewrite-plan <city>` makes rewrite batches `<city>-rNNN` nearest the walk first (the walk as walked in the pilot); `merge` replaces the entries. Order: rewrite before generating audio, so audio is not made twice.
+- First batch `bcn-r001` (16 places along the walk) written by Claude and merged; `reviewed` stays false for Balthazar.
