@@ -1,0 +1,407 @@
+{
+ "batch": "lis-r003",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q10344003": {
+   "title": {
+    "en": "Palácio da Rosa",
+    "pt": "Palácio da Rosa",
+    "es": "Palacio da Rosa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1393 the city council allowed a knight, Afonso Anes Nogueira, to build houses here. That was the start of this palace on Largo da Rosa, in the Mouraria.",
+    "more": "It was almost ruined in the 1755 earthquake and rebuilt afterwards. Today it is protected together with the church of São Lourenço and the whole garden, and the city council owns it."
+   },
+   "pt": {
+    "hook": "Em 1393 a câmara de Lisboa autorizou um cavaleiro, Afonso Anes Nogueira, a construir casas aqui. Foi o começo deste palácio no Largo da Rosa, na Mouraria.",
+    "more": "Ficou quase em ruínas no terremoto de 1755 e foi refeito depois. Hoje é protegido junto com a Igreja de São Lourenço e todo o jardim, e pertence à câmara municipal."
+   },
+   "es": {
+    "hook": "En 1393 el concejo de Lisboa autorizó a un caballero, Afonso Anes Nogueira, a construir casas aquí. Fue el comienzo de este palacio del Largo da Rosa, en la Mouraria.",
+    "more": "Quedó casi en ruinas con el terremoto de 1755 y se rehízo después. Hoy está protegido junto con la iglesia de São Lourenço y todo el jardín, y es del Ayuntamiento."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_da_Rosa"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q25430506": {
+   "title": {
+    "en": "Porta de São Pedro",
+    "pt": "Porta de São Pedro",
+    "es": "Puerta de São Pedro"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A gate of the Moorish wall stood here, facing the main door of the church of São Pedro de Alfama. Where that church door was is now shop number 113 on Rua da Adiça.",
+    "more": "After the 1755 earthquake the parish moved to Alcântara. You can still see a tower here, and traces of the wall that climbed toward the Porta do Sol."
+   },
+   "pt": {
+    "hook": "Aqui ficava uma porta da cerca moura, em frente à porta principal da Igreja de São Pedro de Alfama. Onde era a porta da igreja hoje é a loja número 113 da Rua da Adiça.",
+    "more": "Depois do terremoto de 1755 a paróquia mudou para Alcântara. Ainda se vê aqui uma torre, e sinais da muralha que subia até a Porta do Sol."
+   },
+   "es": {
+    "hook": "Aquí estaba una puerta de la muralla musulmana, frente a la puerta principal de la iglesia de São Pedro de Alfama. Donde estaba esa puerta hoy hay una tienda, el número 113 de la Rua da Adiça.",
+    "more": "Tras el terremoto de 1755 la parroquia se trasladó a Alcântara. Aún se ve aquí una torre, y restos de la muralla que subía hacia la Porta do Sol."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_de_S%C3%A3o_Pedro"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q25430499": {
+   "title": {
+    "en": "Porta da Alfôfa",
+    "pt": "Porta da Alfôfa",
+    "es": "Puerta da Alfôfa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A gate of the Moorish wall stood here, at the top of Calçada de São Crispim. Two big niches are cut into the walls, one on each side.",
+    "more": "One of them holds a tile painting of Saint Anthony. In the other, also tiled, there used to be a cross. The houses by Saint Anthony's niche keep a famous cistern."
+   },
+   "pt": {
+    "hook": "Aqui ficava uma porta da cerca moura, no alto da Calçada de São Crispim. Dois grandes nichos estão cavados nas paredes, um de cada lado.",
+    "more": "Num deles há uma pintura de Santo Antônio em azulejo. No outro, também azulejado, havia uma cruz. Nas casas do nicho de Santo Antônio fica uma cisterna famosa."
+   },
+   "es": {
+    "hook": "Aquí estaba una puerta de la muralla musulmana, en lo alto de la Calçada de São Crispim. Hay dos grandes hornacinas excavadas en las paredes, una a cada lado.",
+    "more": "En una hay una pintura de San Antonio en azulejos. En la otra, también de azulejos, hubo una cruz. En las casas de la hornacina de San Antonio hay una cisterna célebre."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_da_Alf%C3%B4fa"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q20059161": {
+   "title": {
+    "en": "Lisbon City Hall",
+    "pt": "Paços do Concelho de Lisboa",
+    "es": "Ayuntamiento de Lisboa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the fifth of October 1910, the Republic was proclaimed from the balcony of this building.",
+    "more": "The earlier city hall burned down in 1863. This one, in a grand classical style, was built between 1865 and 1880. Inside there is a remarkable central staircase."
+   },
+   "pt": {
+    "hook": "Em cinco de outubro de 1910, a República foi proclamada da varanda deste prédio.",
+    "more": "A antiga câmara pegou fogo em 1863. Esta, num estilo clássico grandioso, foi construída entre 1865 e 1880. Lá dentro há uma escadaria central notável."
+   },
+   "es": {
+    "hook": "El cinco de octubre de 1910, la República se proclamó desde el balcón de este edificio.",
+    "more": "El antiguo ayuntamiento ardió en 1863. Este, de un estilo clásico grandioso, se construyó entre 1865 y 1880. Dentro tiene una escalera central notable."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lisbon_City_Hall",
+    "https://es.wikipedia.org/wiki/Ayuntamiento_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Lisbon_Municipal_Chamber"
+   ],
+   "confidence": "high"
+  },
+  "Q5994220": {
+   "title": {
+    "en": "Church of Santo Estêvão",
+    "pt": "Igreja de Santo Estêvão",
+    "es": "Iglesia de Santo Estêvão"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A church has stood here since the twelfth century. In 1733 the architect Manuel da Costa Negreiros rebuilt it in the baroque style, turned north to south so it would stand out more.",
+    "more": "The 1755 earthquake damaged it badly. It was repaired and reopened in 1773, and it has been a National Monument since 1918."
+   },
+   "pt": {
+    "hook": "Há uma igreja aqui desde o século doze. Em 1733 o arquiteto Manuel da Costa Negreiros a reconstruiu em estilo barroco, virada de norte para sul para se destacar mais.",
+    "more": "O terremoto de 1755 a danificou muito. Ela foi reparada e reaberta em 1773, e é Monumento Nacional desde 1918."
+   },
+   "es": {
+    "hook": "Hay una iglesia aquí desde el siglo doce. En 1733 el arquitecto Manuel da Costa Negreiros la reconstruyó en estilo barroco, orientada de norte a sur para que destacara más.",
+    "more": "El terremoto de 1755 la dañó mucho. Se reparó y reabrió en 1773, y es Monumento Nacional desde 1918."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_Santo_Est%C3%AAv%C3%A3o_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Igreja_de_Santo_Est%C3%AAv%C3%A3o_%28Lisbon%29",
+    "https://es.wikipedia.org/wiki/Iglesia_de_Santo_Est%C3%AAv%C3%A3o_%28Lisboa%29"
+   ],
+   "confidence": "high"
+  },
+  "Q28678581": {
+   "title": {
+    "en": "Palácio Vila Flor",
+    "pt": "Palácio Vila Flor",
+    "es": "Palacio Vila Flor"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This manor house from the 1600s and 1700s was first known simply as the houses of Costa do Castelo. Look at the carefully carved stone around its windows and doors.",
+    "more": "It got its present name at the end of the monarchy, in the early twentieth century, when the last counts of Vila Flor bought it and came to live here. It still belongs to them."
+   },
+   "pt": {
+    "hook": "Este solar dos séculos dezessete e dezoito era conhecido primeiro só como as Casas da Costa do Castelo. Repare na pedra trabalhada em volta das janelas e portas.",
+    "more": "Ganhou o nome atual no fim da monarquia, no começo do século vinte, quando os últimos condes de Vila Flor o compraram e vieram morar aqui. Ainda pertence a eles."
+   },
+   "es": {
+    "hook": "Esta casa señorial de los siglos diecisiete y dieciocho se conocía al principio solo como las casas de la Costa do Castelo. Fíjate en la piedra labrada de ventanas y puertas.",
+    "more": "Tomó su nombre actual al final de la monarquía, a principios del siglo veinte, cuando los últimos condes de Vila Flor la compraron y vinieron a vivir aquí. Todavía les pertenece."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Vila_Flor"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "privately owned palace: do not claim public access without checking"
+  },
+  "Q17118524": {
+   "title": {
+    "en": "Church of São Cristóvão",
+    "pt": "Igreja de São Cristóvão",
+    "es": "Iglesia de São Cristóvão"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Tradition says this Mouraria church stands where an old chapel stood in the time of the Christian reconquest. The parish church rose here in the early thirteenth century.",
+    "more": "It is one of the rare buildings in Lisbon whose artworks largely escaped the 1755 earthquake. It needs so much care that it was put on the World Monuments Watch list."
+   },
+   "pt": {
+    "hook": "Diz a tradição que esta igreja da Mouraria fica onde havia uma antiga ermida da época da reconquista cristã. A igreja paroquial surgiu aqui no começo do século treze.",
+    "more": "É um dos raros prédios de Lisboa cujas obras de arte escaparam em boa parte ao terremoto de 1755. Precisa de tanto cuidado que entrou na lista do World Monuments Watch."
+   },
+   "es": {
+    "hook": "Cuenta la tradición que esta iglesia de la Mouraria está donde hubo una antigua ermita de la época de la reconquista cristiana. La iglesia parroquial se levantó aquí a principios del siglo trece.",
+    "more": "Es uno de los raros edificios de Lisboa cuyas obras de arte se salvaron en buena parte del terremoto de 1755. Necesita tanto cuidado que entró en la lista del World Monuments Watch."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Crist%C3%B3v%C3%A3o_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q25430504": {
+   "title": {
+    "en": "Porta do Chafariz de El-Rei",
+    "pt": "Porta do Chafariz de El-Rei",
+    "es": "Puerta do Chafariz de El-Rei"
+   },
+   "style": 2,
+   "en": {
+    "hook": "One of the old gates of the Moorish wall is still here, joined to the wall of the King's Fountain, the Chafariz de El-Rei.",
+    "more": "The passage through it was once called the Alley of Flies, Beco das Moscas. Today it is Travessa de São João da Praça."
+   },
+   "pt": {
+    "hook": "Uma das antigas portas da cerca moura ainda está aqui, unida à parede do Chafariz de El-Rei.",
+    "more": "A passagem já se chamou Beco das Moscas. Hoje é a Travessa de São João da Praça."
+   },
+   "es": {
+    "hook": "Una de las antiguas puertas de la muralla musulmana sigue aquí, unida a la pared de la Fuente del Rey, el Chafariz de El-Rei.",
+    "more": "El paso se llamó antes Beco das Moscas, el callejón de las moscas. Hoy es la Travessa de São João da Praça."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Porta_do_Chafariz_de_El-Rei"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1508253": {
+   "title": {
+    "en": "Terreiro do Paço ferry terminal",
+    "pt": "Terminal Fluvial do Terreiro do Paço",
+    "es": "Terminal fluvial del Terreiro do Paço"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This riverside station opened on the twenty-eighth of May 1932. It had no trains, yet it counted as a railway station: passengers took the boat here to meet their trains in Barreiro.",
+    "more": "It lost that role in 1999, when trains began to cross the Tagus on the 25 de Abril Bridge. The building was designed by Cottinelli Telmo."
+   },
+   "pt": {
+    "hook": "Esta estação à beira do rio abriu em 28 de maio de 1932. Não tinha trens, mas contava como estação ferroviária: os passageiros pegavam aqui o barco para os trens do Barreiro.",
+    "more": "Perdeu esse papel em 1999, quando os trens passaram a cruzar o Tejo pela Ponte 25 de Abril. O prédio foi projetado por Cottinelli Telmo."
+   },
+   "es": {
+    "hook": "Esta estación junto al río abrió el 28 de mayo de 1932. No tenía trenes, pero contaba como estación de ferrocarril: aquí se tomaba el barco hacia los trenes de Barreiro.",
+    "more": "Perdió ese papel en 1999, cuando los trenes empezaron a cruzar el Tajo por el puente 25 de Abril. El edificio lo proyectó Cottinelli Telmo."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Terminal_Fluvial_do_Terreiro_do_Pa%C3%A7o",
+    "https://en.wikipedia.org/wiki/South_and_Southeast_railway_station"
+   ],
+   "confidence": "high",
+   "validity": "working ferry terminal: verify current river services before narrating routes"
+  },
+  "Q10348128": {
+   "title": {
+    "en": "Pillory of Lisbon",
+    "pt": "Pelourinho de Lisboa",
+    "es": "Picota de Lisboa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Lisbon probably had its first pillory in 1179, when Afonso Henriques granted the city its charter. That one, like so much else, was lost in the 1755 earthquake.",
+    "more": "This one was designed afterwards by Eugénio dos Santos, in iron, marble and stone. Look at the column: three pieces twist together in a spiral."
+   },
+   "pt": {
+    "hook": "Lisboa provavelmente teve seu primeiro pelourinho em 1179, quando Dom Afonso Henriques deu à cidade o seu foral. Aquele, como tanta coisa, se perdeu no terremoto de 1755.",
+    "more": "Este foi projetado depois por Eugénio dos Santos, em ferro, mármore e pedra. Repare na coluna: três peças se enrolam numa espiral."
+   },
+   "es": {
+    "hook": "Lisboa tuvo probablemente su primera picota en 1179, cuando Afonso Henriques concedió a la ciudad su fuero. Aquella, como tantas cosas, se perdió con el terremoto de 1755.",
+    "more": "Esta la proyectó después Eugénio dos Santos, en hierro, mármol y piedra. Fíjate en la columna: tres piezas se enroscan en espiral."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pelourinho_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Pillory_of_Lisbon",
+    "https://es.wikipedia.org/wiki/Picota_de_Lisboa"
+   ],
+   "confidence": "high"
+  },
+  "Q1954395": {
+   "title": {
+    "en": "Fado Museum",
+    "pt": "Museu do Fado",
+    "es": "Museo del Fado"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This museum of fado and the Portuguese guitar opened in 1998 in an old water pumping station, built in 1868.",
+    "more": "Besides the exhibition, it has a school, a workshop where guitars are made, and a sound archive going back to the early twentieth century. It helped fado's bid to become intangible heritage of humanity, approved in 2011."
+   },
+   "pt": {
+    "hook": "Este museu do fado e da guitarra portuguesa abriu em 1998 numa antiga estação elevatória de águas, construída em 1868.",
+    "more": "Além da exposição, tem uma escola, uma oficina onde se fazem guitarras e um arquivo sonoro com gravações do começo do século vinte. Ajudou na candidatura do fado a patrimônio imaterial da humanidade, aprovada em 2011."
+   },
+   "es": {
+    "hook": "Este museo del fado y de la guitarra portuguesa abrió en 1998 en una antigua estación de bombeo de agua, construida en 1868.",
+    "more": "Además de la exposición, tiene una escuela, un taller donde se construyen guitarras y un archivo sonoro con grabaciones de principios del siglo veinte. Ayudó a la candidatura del fado como patrimonio inmaterial de la humanidad, aprobada en 2011."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Museu_do_Fado",
+    "https://en.wikipedia.org/wiki/Fado_Museum",
+    "https://es.wikipedia.org/wiki/Museo_del_Fado"
+   ],
+   "confidence": "high",
+   "validity": "municipal museum: verify opening hours before narrating a visit"
+  },
+  "Q9630871": {
+   "title": {
+    "en": "Ribeira das Naus",
+    "pt": "Ribeira das Naus",
+    "es": "Ribeira das Naus"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Next to the royal palace that King Manuel the First built by the river, this was the shipyard of the age of the Discoveries.",
+    "more": "At that time Portugal's empire reached across America, Africa and Asia, and its ships were built right here. The 1755 earthquake forced the yard to be rebuilt."
+   },
+   "pt": {
+    "hook": "Ao lado do palácio real que Dom Manuel Primeiro construiu à beira do rio, aqui ficava o estaleiro da época dos Descobrimentos.",
+    "more": "Naquele tempo o império português se espalhava pela América, pela África e pela Ásia, e os navios eram construídos bem aqui. O terremoto de 1755 obrigou a reconstruir o estaleiro."
+   },
+   "es": {
+    "hook": "Junto al palacio real que Manuel Primero construyó a orillas del río, aquí estaba el astillero de la época de los Descubrimientos.",
+    "more": "Entonces el imperio portugués se extendía por América, África y Asia, y sus barcos se construían justo aquí. El terremoto de 1755 obligó a reconstruir el astillero."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ribeira_das_Naus"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5166335": {
+   "title": {
+    "en": "Monastery of the Mónicas",
+    "pt": "Mosteiro das Mónicas",
+    "es": "Monasterio de las Mónicas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was a convent of Augustinian nuns, dedicated to Saint Monica, the mother of Saint Augustine. Maria de Abranches founded it in 1585, on her father's land.",
+    "more": "The first stone was laid on the first of January 1586, and the first nuns arrived that October. Much later the convent became a prison."
+   },
+   "pt": {
+    "hook": "Este era um convento de freiras agostinianas, dedicado a Santa Mônica, mãe de Santo Agostinho. Maria de Abranches o fundou em 1585, nas terras do pai.",
+    "more": "A primeira pedra foi colocada em primeiro de janeiro de 1586, e as primeiras freiras chegaram em outubro. Muito depois o convento virou prisão."
+   },
+   "es": {
+    "hook": "Era un convento de monjas agustinas, dedicado a Santa Mónica, la madre de San Agustín. Maria de Abranches lo fundó en 1585, en tierras de su padre.",
+    "more": "La primera piedra se puso el uno de enero de 1586, y las primeras monjas llegaron en octubre. Mucho después el convento se convirtió en cárcel."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monastery_of_the_M%C3%B3nicas"
+   ],
+   "confidence": "medium (single English source; later prison use noted without detail)"
+  },
+  "Q987548": {
+   "title": {
+    "en": "Mouraria",
+    "pt": "Mouraria",
+    "es": "Mouraria"
+   },
+   "style": 2,
+   "en": {
+    "hook": "After taking Lisbon in 1147, Afonso Henriques set this quarter aside for the Muslims who stayed. That is where the name Mouraria comes from.",
+    "more": "Many believe the sorrow in its people's songs gave birth to fado. Maria Severa, remembered as the first great fado singer, was born on Rua do Capelão."
+   },
+   "pt": {
+    "hook": "Depois de tomar Lisboa em 1147, Dom Afonso Henriques reservou este bairro para os muçulmanos que ficaram. Daí vem o nome Mouraria.",
+    "more": "Muitos acreditam que a dor das canções da gente daqui deu origem ao fado. Maria Severa, lembrada como a primeira grande fadista, nasceu na Rua do Capelão."
+   },
+   "es": {
+    "hook": "Tras tomar Lisboa en 1147, Afonso Henriques reservó este barrio para los musulmanes que se quedaron. De ahí viene el nombre de Mouraria.",
+    "more": "Muchos creen que el dolor de las canciones de su gente dio origen al fado. Maria Severa, recordada como la primera gran fadista, nació en la Rua do Capelão."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mouraria"
+   ],
+   "confidence": "medium (single Catalan source; fado origin told as considered)"
+  },
+  "Q1725451": {
+   "title": {
+    "en": "Rua Áurea",
+    "pt": "Rua Áurea",
+    "es": "Rua Áurea"
+   },
+   "style": 2,
+   "en": {
+    "hook": "After the 1755 earthquake, a decree of 1760 ordered the city's goldsmiths to set up along this street. That is why it is the Golden Street, Rua Áurea, or simply Rua do Ouro.",
+    "more": "It runs about 535 metres, from Rossio to Praça do Comércio. The shops the goldsmiths did not take became cloth stores, inns, bookshops and watchmakers."
+   },
+   "pt": {
+    "hook": "Depois do terremoto de 1755, uma portaria de 1760 mandou os ourives da cidade se instalarem ao longo desta rua. Por isso ela se chama Rua Áurea, ou simplesmente Rua do Ouro.",
+    "more": "Ela tem cerca de 535 metros, do Rossio à Praça do Comércio. As lojas que os ourives não ocuparam viraram armazéns de tecidos, estalagens, livrarias e relojoarias."
+   },
+   "es": {
+    "hook": "Tras el terremoto de 1755, un decreto de 1760 mandó a los orfebres de la ciudad instalarse en esta calle. Por eso se llama Rua Áurea, o simplemente Rua do Ouro.",
+    "more": "Tiene unos 535 metros, del Rossio a la Praça do Comércio. Las tiendas que no ocuparon los orfebres se convirtieron en almacenes de telas, posadas, librerías y relojerías."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Rua_%C3%81urea"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living commercial street: shop types change; verify before naming specific businesses"
+  },
+  "Q804032": {
+   "title": {
+    "en": "Baixa Pombalina",
+    "pt": "Baixa de Lisboa",
+    "es": "Baixa de Lisboa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "After the 1755 earthquake, the Marquis of Pombal had this whole district rebuilt on a grid of straight streets. To test the new houses, troops marched around models to imitate a quake.",
+    "more": "Inside the walls there is a wooden frame, the Pombaline cage, built to spread the force of a quake. The district covers about 255 hectares, between the river, the Rossio and the castle hill."
+   },
+   "pt": {
+    "hook": "Depois do terremoto de 1755, o Marquês de Pombal mandou refazer todo este bairro em ruas retas. Para testar as casas novas, tropas marchavam em volta de maquetes para imitar um tremor.",
+    "more": "Dentro das paredes há uma estrutura de madeira, a gaiola pombalina, feita para espalhar a força de um tremor. O bairro tem cerca de 255 hectares, entre o rio, o Rossio e a colina do castelo."
+   },
+   "es": {
+    "hook": "Tras el terremoto de 1755, el marqués de Pombal mandó rehacer todo este barrio con calles rectas. Para probar las casas nuevas, las tropas marchaban alrededor de maquetas para imitar un temblor.",
+    "more": "Dentro de los muros hay una estructura de madera, la jaula pombalina, pensada para repartir la fuerza de un temblor. El barrio ocupa unas 255 hectáreas, entre el río, el Rossio y la colina del castillo."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Baixa_de_Lisboa",
+    "https://en.wikipedia.org/wiki/Lisbon_Baixa",
+    "https://ca.wikipedia.org/wiki/Baixa_de_Lisboa"
+   ],
+   "confidence": "high"
+  }
+ }
+}
