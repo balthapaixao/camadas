@@ -18,7 +18,7 @@ Run in the macOS Terminal, not inside a Claude sandbox (the sandbox kills a job 
 ```bash
 cd ~/Desktop/baltha/study/codes.nosync/camadas
 git switch main && git pull                      # after the rewrite batches are merged
-python3 -m venv .venv-tts && source .venv-tts/bin/activate
+python3.12 -m venv .venv-tts && source .venv-tts/bin/activate   # onnxruntime on Apple silicon: Python 3.11–3.14 only (brew install python@3.12)
 pip install kokoro-onnx soundfile                # once; ffmpeg: brew install ffmpeg
 caffeinate -i python3 scripts/tts.py bcn --style 2   # only rewritten places (D33); drop --style 2 for all
 caffeinate -i python3 scripts/tts.py lis --style 2
