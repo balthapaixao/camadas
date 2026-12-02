@@ -1,0 +1,406 @@
+{
+ "batch": "lis-r007",
+ "pivot": "en",
+ "written": "2026-12-02 by Claude Opus 5.5 (rewrite, D33)",
+ "reviewed": false,
+ "places": {
+  "Q959567": {
+   "title": {
+    "en": "Restauradores Square",
+    "pt": "Praça dos Restauradores",
+    "es": "Praça dos Restauradores"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This square celebrates the first of December 1640, when Portugal broke free after sixty years of Spanish rule. In the middle rises a thirty-metre obelisk.",
+    "more": "Around the square stand the Palácio Foz and the old Éden cinema, with its Art Deco front from the 1930s."
+   },
+   "pt": {
+    "hook": "Esta praça celebra o primeiro de dezembro de 1640, quando Portugal se libertou depois de sessenta anos de domínio espanhol. No meio se ergue um obelisco de trinta metros.",
+    "more": "Em volta da praça ficam o Palácio Foz e o antigo cinema Éden, com a fachada art déco dos anos 1930."
+   },
+   "es": {
+    "hook": "Esta plaza celebra el uno de diciembre de 1640, cuando Portugal se liberó tras sesenta años de dominio español. En el centro se alza un obelisco de treinta metros.",
+    "more": "Alrededor de la plaza están el Palacio Foz y el antiguo cine Éden, con su fachada art déco de los años treinta."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pra%C3%A7a_dos_Restauradores",
+    "https://en.wikipedia.org/wiki/Restauradores_Square"
+   ],
+   "confidence": "high"
+  },
+  "Q16990265": {
+   "title": {
+    "en": "Monument to the Restorers",
+    "pt": "Monumento aos Restauradores",
+    "es": "Monumento de los Restauradores"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This obelisk was paid for by public subscriptions opened in Portugal and in Brazil. It was unveiled in 1886.",
+    "more": "On its sides are the names and dates of the battles of the Restoration War, from 1640 to 1668. At the base, bronze figures stand for Victory, with a palm and a crown, and for Freedom."
+   },
+   "pt": {
+    "hook": "Este obelisco foi pago por subscrições públicas abertas em Portugal e no Brasil. Foi inaugurado em 1886.",
+    "more": "Nos lados estão os nomes e as datas das batalhas da Guerra da Restauração, de 1640 a 1668. Na base, figuras de bronze representam a Vitória, com uma palma e uma coroa, e a Liberdade."
+   },
+   "es": {
+    "hook": "Este obelisco se pagó con suscripciones populares abiertas en Portugal y en Brasil. Se inauguró en 1886.",
+    "more": "En sus lados están los nombres y las fechas de las batallas de la Guerra de Restauración, de 1640 a 1668. En la base, figuras de bronce representan la Victoria, con una palma y una corona, y la Libertad."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Monumento_aos_Restauradores",
+    "https://en.wikipedia.org/wiki/Monument_to_the_Restorers"
+   ],
+   "confidence": "high"
+  },
+  "Q1775733": {
+   "title": {
+    "en": "Convent of Nossa Senhora do Desterro",
+    "pt": "Convento do Desterro",
+    "es": "Convento del Desterro"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was a monastery of Bernardine monks, begun in 1591. Its first design is credited to the Italian architect Filippo Terzi.",
+    "more": "The order was dissolved in 1834, and the building became the Desterro Hospital. The 1755 earthquake had already wrecked much of it, but a sober front and marble inside survive."
+   },
+   "pt": {
+    "hook": "Este era um mosteiro dos monges de São Bernardo, começado em 1591. O primeiro projeto é atribuído ao arquiteto italiano Filippo Terzi.",
+    "more": "A ordem foi extinta em 1834, e o prédio virou o Hospital do Desterro. O terremoto de 1755 já tinha arruinado boa parte dele, mas restam uma fachada sóbria e mármores lá dentro."
+   },
+   "es": {
+    "hook": "Era un monasterio de monjes bernardos, empezado en 1591. El primer proyecto se atribuye al arquitecto italiano Filippo Terzi.",
+    "more": "La orden se extinguió en 1834, y el edificio pasó a ser el Hospital do Desterro. El terremoto de 1755 ya había arruinado buena parte, pero quedan una fachada sobria y mármoles en el interior."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Convento_de_Nossa_Senhora_do_Desterro_%28Lisboa%29"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q1092430": {
+   "title": {
+    "en": "Cinema Odéon",
+    "pt": "Cinema Odéon",
+    "es": "Cinema Odéon"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This cinema opened on the twenty-first of September 1927, and it is considered the cinema with the most history in Lisbon.",
+    "more": "It was the only theatre in the city with Art Deco touches, above all the decorated frame over its stage. After it closed, the building became flats and a shop, keeping the balconies and that stage front."
+   },
+   "pt": {
+    "hook": "Este cinema abriu em 21 de setembro de 1927, e é considerado o cinema com mais história de Lisboa.",
+    "more": "Era a única sala da cidade com toques art déco, principalmente o frontão decorado sobre o palco. Depois de fechar, o prédio virou apartamentos e uma loja, mantendo os balcões e esse frontão."
+   },
+   "es": {
+    "hook": "Este cine abrió el 21 de septiembre de 1927, y se considera el cine con más historia de Lisboa.",
+    "more": "Era la única sala de la ciudad con toques art déco, sobre todo el frontón decorado sobre el escenario. Tras cerrar, el edificio se convirtió en pisos y una tienda, conservando los palcos y ese frontón."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Cinema_Od%C3%A9on"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q96406468": {
+   "title": {
+    "en": "Statue of António Vieira",
+    "pt": "Estátua de António Vieira",
+    "es": "Estatua de António Vieira"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This bronze from 2017 shows António Vieira, a Jesuit preacher and missionary in colonial Brazil in the 1600s. It stands in front of the Church of São Roque.",
+    "more": "The city and the Santa Casa da Misericórdia had planned it since 2009. Soon after the unveiling, protesters questioned Vieira's role in colonial Brazil, and it remains a subject of debate."
+   },
+   "pt": {
+    "hook": "Este bronze de 2017 mostra António Vieira, pregador jesuíta e missionário no Brasil colonial do século dezessete. Ele fica em frente à Igreja de São Roque.",
+    "more": "O monumento foi planejado desde 2009 pela câmara e pela Santa Casa da Misericórdia. Pouco depois da inauguração, manifestantes contestaram o papel de Vieira no Brasil colonial, e o tema segue em debate."
+   },
+   "es": {
+    "hook": "Este bronce de 2017 representa a António Vieira, predicador jesuita y misionero en el Brasil colonial del siglo diecisiete. Está frente a la iglesia de São Roque.",
+    "more": "El Ayuntamiento y la Santa Casa da Misericórdia lo planeaban desde 2009. Poco después de inaugurarse, unos manifestantes cuestionaron el papel de Vieira en el Brasil colonial, y el tema sigue en debate."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Ant%C3%B3nio_Vieira"
+   ],
+   "confidence": "medium (single English source)",
+   "care": "colonialism and slavery debate: serious tone, no guessing question, no political side"
+  },
+  "Q55246778": {
+   "title": {
+    "en": "Almirante Reis, 2-2K",
+    "pt": "Almirante Reis, 2-2K",
+    "es": "Almirante Reis, 2-2K"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This corner building won the Valmor Prize, Lisbon's architecture award, in 1908. Look at its tiled fronts in the art nouveau style, with peacocks among the tiles.",
+    "more": "It was designed by Arnaldo Adães Bermudes for Guilherme Augusto Coelho, with shops below and flats above. A heavy dome crowns its curved end on Largo do Intendente."
+   },
+   "pt": {
+    "hook": "Este prédio de esquina ganhou o Prêmio Valmor, o prêmio de arquitetura de Lisboa, em 1908. Repare nas fachadas de azulejo art nouveau, com pavões.",
+    "more": "Foi projetado por Arnaldo Adães Bermudes para Guilherme Augusto Coelho, com lojas embaixo e apartamentos em cima. Uma cúpula pesada coroa a ponta curva, no Largo do Intendente."
+   },
+   "es": {
+    "hook": "Este edificio de esquina ganó el Premio Valmor, el premio de arquitectura de Lisboa, en 1908. Fíjate en sus fachadas de azulejos modernistas, con pavos reales.",
+    "more": "Lo proyectó Arnaldo Adães Bermudes para Guilherme Augusto Coelho, con tiendas abajo y pisos arriba. Una pesada cúpula corona su extremo curvo, en el Largo do Intendente."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Almirante_Reis%2C_2-2K"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q431458": {
+   "title": {
+    "en": "Rossio railway station",
+    "pt": "Gare do Rossio",
+    "es": "Estación de Rossio"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This station's carved stone front imitates the Manueline style of the 1500s. It was once called Central Station, and those words are still on its façade.",
+    "more": "Trains reach it through a tunnel more than 2.9 kilometres long. It opened in 1891, on the line to Sintra, and was the city's main passenger station until 1957."
+   },
+   "pt": {
+    "hook": "A fachada de pedra lavrada desta estação imita o estilo manuelino do século dezesseis. Ela já se chamou Estação Central, e essas palavras ainda estão na fachada.",
+    "more": "Os trens chegam aqui por um túnel de mais de 2,9 quilômetros. Ela abriu em 1891, na linha de Sintra, e foi a principal estação de passageiros da cidade até 1957."
+   },
+   "es": {
+    "hook": "La fachada de piedra labrada de esta estación imita el estilo manuelino del siglo dieciséis. Se llamó Estación Central, y esas palabras siguen en la fachada.",
+    "more": "Los trenes llegan por un túnel de más de 2,9 kilómetros. Abrió en 1891, en la línea de Sintra, y fue la principal estación de pasajeros de la ciudad hasta 1957."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria_do_Rossio",
+    "https://en.wikipedia.org/wiki/Rossio_railway_station"
+   ],
+   "confidence": "high"
+  },
+  "Q10298561": {
+   "title": {
+    "en": "Hospital do Desterro",
+    "pt": "Hospital do Desterro",
+    "es": "Hospital do Desterro"
+   },
+   "style": 2,
+   "en": {
+    "hook": "From 1591 until 2007, this old convent took in the sick. In 1856 it officially became part of the São José Hospital.",
+    "more": "It had worked as a hospital long before that. In 1750, after a fire at the All Saints Hospital, patients were brought here."
+   },
+   "pt": {
+    "hook": "De 1591 até 2007, este antigo convento recebeu doentes. Em 1856 passou oficialmente a fazer parte do Hospital de São José.",
+    "more": "Ele já funcionava como hospital muito antes. Em 1750, depois de um incêndio no Hospital de Todos-os-Santos, os doentes foram trazidos para cá."
+   },
+   "es": {
+    "hook": "De 1591 a 2007, este antiguo convento acogió a enfermos. En 1856 pasó oficialmente a formar parte del Hospital de São José.",
+    "more": "Ya funcionaba como hospital mucho antes. En 1750, tras un incendio en el Hospital de Todos los Santos, los enfermos fueron traídos aquí."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Hospital_do_Desterro"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q28226115": {
+   "title": {
+    "en": "Time Out Market Lisboa",
+    "pt": "Time Out Market Lisboa",
+    "es": "Time Out Market Lisboa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Since May 2014, half of the old Ribeira market has been a food hall. It was the first of the food halls opened by Time Out magazine.",
+    "more": "Around 36 restaurants and kiosks sell things like Azeitão sheep's cheese, Alentejo ham, custard tarts, shellfish and grilled fish."
+   },
+   "pt": {
+    "hook": "Desde maio de 2014, metade do antigo Mercado da Ribeira virou um salão de comida. Foi o primeiro dos mercados gastronômicos abertos pela revista Time Out.",
+    "more": "Cerca de 36 restaurantes e quiosques vendem coisas como queijo de Azeitão, presunto do Alentejo, pastéis de nata, mariscos e peixe grelhado."
+   },
+   "es": {
+    "hook": "Desde mayo de 2014, la mitad del antiguo Mercado da Ribeira es un mercado gastronómico. Fue el primero de los que abrió la revista Time Out.",
+    "more": "Unos 36 restaurantes y quioscos venden cosas como queso de Azeitão, jamón del Alentejo, pasteles de nata, marisco y pescado a la brasa."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_Out_Market_Lisboa"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living food hall: verify Time Out Market still operates in Mercado da Ribeira before narrating as open"
+  },
+  "Q9647985": {
+   "title": {
+    "en": "Banhos de São Paulo",
+    "pt": "Banhos de São Paulo",
+    "es": "Baños de São Paulo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1829, building works near the Arsenal uncovered a spring of salty, sulphurous water. The Santa Casa then built these public baths, between 1850 and 1858.",
+    "more": "The plans were by Pedro José Pézerat. Today the building is the headquarters of the Order of Architects."
+   },
+   "pt": {
+    "hook": "Em 1829, obras perto do Arsenal revelaram uma fonte de água cloretada e sulfurosa. A Santa Casa construiu então estes banhos públicos, entre 1850 e 1858.",
+    "more": "O projeto é de Pedro José Pézerat. Hoje o prédio é a sede da Ordem dos Arquitectos."
+   },
+   "es": {
+    "hook": "En 1829, unas obras cerca del Arsenal sacaron a la luz un manantial de agua clorurada y sulfurosa. La Santa Casa levantó entonces estos baños públicos, entre 1850 y 1858.",
+    "more": "Los planos son de Pedro José Pézerat. Hoy el edificio es la sede de la Orden de los Arquitectos."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Banhos_de_S%C3%A3o_Paulo"
+   ],
+   "confidence": "medium (single Portuguese source)"
+  },
+  "Q10286950": {
+   "title": {
+    "en": "Viúva Lamego ceramics factory",
+    "pt": "Fábrica Viúva Lamego",
+    "es": "Fábrica Viúva Lamego"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This tile factory was built between 1849 and 1865 by António da Costa Lamego, where he already had a pottery workshop. Its whole front is covered in tiles.",
+    "more": "They were painted by Luís Ferreira, Ferreira of the Signboards, the same artist as the tiled house in the Chiado. Allegories of Commerce and Industry stand beside the door."
+   },
+   "pt": {
+    "hook": "Esta fábrica de cerâmica foi construída entre 1849 e 1865 por António da Costa Lamego, onde ele já tinha uma olaria. A fachada inteira é coberta de azulejos.",
+    "more": "Foram pintados por Luís Ferreira, o Ferreira das Tabuletas, o mesmo artista da casa de azulejos do Chiado. Alegorias do Comércio e da Indústria ladeiam a porta."
+   },
+   "es": {
+    "hook": "Esta fábrica de cerámica la construyó entre 1849 y 1865 António da Costa Lamego, donde ya tenía un taller de alfarería. Toda su fachada está cubierta de azulejos.",
+    "more": "Los pintó Luís Ferreira, el Ferreira das Tabuletas, el mismo artista de la casa de azulejos del Chiado. Alegorías del Comercio y la Industria flanquean la puerta."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/F%C3%A1brica_de_Cer%C3%A2mica_da_Vi%C3%BAva_Lamego"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "validity": "living ceramics firm/shopfront: verify Viúva Lamego still trades here before narrating as open"
+  },
+  "Q1078864": {
+   "title": {
+    "en": "Church of São Roque",
+    "pt": "Igreja de São Roque",
+    "es": "Iglesia de San Roque"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This was the first Jesuit church in Portugal, and one of the first anywhere in the world. For more than two hundred years it was the order's main church in the country.",
+    "more": "It came through the 1755 earthquake remarkably well. Afterwards it was given to the Santa Casa da Misericórdia, to replace their own church, which the quake had destroyed."
+   },
+   "pt": {
+    "hook": "Esta foi a primeira igreja dos jesuítas em Portugal, e uma das primeiras do mundo. Por mais de duzentos anos foi a igreja principal da Companhia no país.",
+    "more": "Ela atravessou o terremoto de 1755 surpreendentemente bem. Depois foi entregue à Santa Casa da Misericórdia, para substituir a igreja dela, que o terremoto destruiu."
+   },
+   "es": {
+    "hook": "Fue la primera iglesia de los jesuitas en Portugal, y una de las primeras del mundo. Durante más de doscientos años fue la iglesia principal de la Compañía en el país.",
+    "more": "Resistió el terremoto de 1755 sorprendentemente bien. Después se cedió a la Santa Casa da Misericórdia, para sustituir su iglesia, que el terremoto destruyó."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Roque_%28Lisboa%29",
+    "https://en.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Roque"
+   ],
+   "confidence": "high"
+  },
+  "Q652613": {
+   "title": {
+    "en": "Bairro Alto",
+    "pt": "Bairro Alto",
+    "es": "Barrio Alto"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This quarter was laid out in straight streets from the early 1500s, outside the old walls. It was first called Vila Nova de Andrade.",
+    "more": "Until the 1970s and 80s many newspapers had their offices here. Since then its narrow streets have filled at night with bars, restaurants and fado houses."
+   },
+   "pt": {
+    "hook": "Este bairro foi traçado em ruas retas a partir do começo do século dezesseis, fora das antigas muralhas. No início se chamava Vila Nova de Andrade.",
+    "more": "Até os anos 1970 e 80 muitos jornais tinham suas redações aqui. Desde então as ruas estreitas se enchem à noite de bares, restaurantes e casas de fado."
+   },
+   "es": {
+    "hook": "Este barrio se trazó con calles rectas desde principios del siglo dieciséis, fuera de las antiguas murallas. Al principio se llamaba Vila Nova de Andrade.",
+    "more": "Hasta los años setenta y ochenta muchos periódicos tenían aquí sus redacciones. Desde entonces sus calles estrechas se llenan de noche de bares, restaurantes y casas de fado."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Bairro_Alto",
+    "https://en.wikipedia.org/wiki/Bairro_Alto"
+   ],
+   "confidence": "high"
+  },
+  "Q25430174": {
+   "title": {
+    "en": "Cais do Sodré disaster",
+    "pt": "Desastre do Cais do Sodré",
+    "es": "Desastre de Cais do Sodré"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the twenty-eighth of May 1963, the roof over the platforms of this station collapsed while people were boarding the trains.",
+    "more": "Forty-nine people died and sixty-nine were injured. The new iron and concrete roof had only just replaced an older one, so that more tracks could be added."
+   },
+   "pt": {
+    "hook": "Em 28 de maio de 1963, a cobertura das plataformas desta estação desabou enquanto as pessoas embarcavam nos trens.",
+    "more": "Morreram quarenta e nove pessoas e sessenta e nove ficaram feridas. A nova cobertura de ferro e concreto tinha acabado de substituir uma mais antiga, para abrir espaço a mais linhas."
+   },
+   "es": {
+    "hook": "El 28 de mayo de 1963, la cubierta de los andenes de esta estación se derrumbó mientras la gente subía a los trenes.",
+    "more": "Murieron cuarenta y nueve personas y sesenta y nueve resultaron heridas. La nueva cubierta de hierro y hormigón acababa de sustituir a otra más antigua, para poder añadir más vías."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Desastre_do_Cais_do_Sodr%C3%A9"
+   ],
+   "confidence": "medium (single Portuguese source)",
+   "care": "fatal accident: serious tone, no guessing question"
+  },
+  "Q1517035": {
+   "title": {
+    "en": "Mercado da Ribeira",
+    "pt": "Mercado da Ribeira",
+    "es": "Mercado de la Ribeira"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This covered market opened by the river on the first of January 1882. It still has about ten thousand square metres under its roof.",
+    "more": "A fire destroyed its eastern side in 1893. The wholesale trade ended in 2000, and in 2010 the city gave Time Out the right to run half of it."
+   },
+   "pt": {
+    "hook": "Este mercado coberto abriu à beira do rio em primeiro de janeiro de 1882. Ainda tem cerca de dez mil metros quadrados sob o telhado.",
+    "more": "Um incêndio destruiu o lado nascente em 1893. O comércio por atacado acabou em 2000, e em 2010 a câmara deu à Time Out o direito de explorar metade dele."
+   },
+   "es": {
+    "hook": "Este mercado cubierto abrió junto al río el uno de enero de 1882. Todavía tiene unos diez mil metros cuadrados bajo techo.",
+    "more": "Un incendio destruyó su lado este en 1893. El comercio mayorista terminó en 2000, y en 2010 el Ayuntamiento dio a Time Out el derecho a explotar la mitad."
+   },
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Mercado_da_Ribeira",
+    "https://es.wikipedia.org/wiki/Mercado_de_la_Ribeira"
+   ],
+   "confidence": "high",
+   "validity": "living market: verify Mercado da Ribeira / Time Out still operate before narrating as open"
+  },
+  "Q99636": {
+   "title": {
+    "en": "Glória Funicular",
+    "pt": "Ascensor da Glória",
+    "es": "Elevador de la Gloria"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Since 1885 this funicular has climbed from Restauradores to the São Pedro de Alcântara garden, in the Bairro Alto. It has run on electricity since 1915.",
+    "more": "It was built by the engineer Raoul Mesnier du Ponsard. On the third of September 2025, one of its cars derailed and struck a building, and sixteen people died."
+   },
+   "pt": {
+    "hook": "Desde 1885 este elevador sobe dos Restauradores até o Jardim de São Pedro de Alcântara, no Bairro Alto. Funciona com eletricidade desde 1915.",
+    "more": "Foi construído pelo engenheiro Raoul Mesnier du Ponsard. Em 3 de setembro de 2025, um dos carros descarrilou e bateu num prédio, e dezesseis pessoas morreram."
+   },
+   "es": {
+    "hook": "Desde 1885 este funicular sube de Restauradores al jardín de São Pedro de Alcântara, en el Barrio Alto. Funciona con electricidad desde 1915.",
+    "more": "Lo construyó el ingeniero Raoul Mesnier du Ponsard. El 3 de septiembre de 2025, uno de sus vagones descarriló y chocó contra un edificio, y murieron dieciséis personas."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascensor_da_Gl%C3%B3ria",
+    "https://es.wikipedia.org/wiki/Elevador_de_la_Gloria"
+   ],
+   "confidence": "high",
+   "care": "fatal derailment in 2025: serious tone, no guessing question; verify service status before narrating as running",
+   "validity": "verify whether the Glória funicular is operating after the 2025 accident before narrating as open"
+  }
+ }
+}
