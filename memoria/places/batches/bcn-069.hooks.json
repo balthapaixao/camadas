@@ -1,0 +1,472 @@
+{
+  "batch": "bcn-069",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q116446155": {
+      "title": {
+        "en": "Casa-fàbrica Tey",
+        "pt": "Casa-fábrica Tey",
+        "es": "Casa-fábrica Tey"
+      },
+      "en": {
+        "hook": "On Ferlandina and Paloma, Manuel Tey and partners ordered an English steam engine in 1839. How many CV did Michael de Bergue promise?",
+        "more": "Twelve CV for a flour mill within six months, for 3,900 duros. In March 1840 they leased the corner plot and sought leave for two low buildings and a temporary 12–14 CV engine."
+      },
+      "pt": {
+        "hook": "Em Ferlandina e Paloma, Manuel Tey e sócios pediram um vapor inglês em 1839. Quantos CV Michael de Bergue prometeu?",
+        "more": "Doze CV para um moinho de farinha em seis meses, por 3.900 duros. Em março de 1840 arrendaram o canto e pediram dois prédios baixos e um vapor provisório de 12–14 CV."
+      },
+      "es": {
+        "hook": "En Ferlandina y Paloma, Manuel Tey y socios pidieron un vapor inglés en 1839. ¿Cuántos CV prometió Michael de Bergue?",
+        "more": "Doce CV para un molino harinero en seis meses, por 3.900 duros. En marzo de 1840 arrendaron la esquina y pidieron dos edificios bajos y un vapor provisional de 12–14 CV."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Tey"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q18328090": {
+      "title": {
+        "en": "Casa Antònia Burés",
+        "pt": "Casa Antònia Burés",
+        "es": "Casa Antonia Burés"
+      },
+      "en": {
+        "hook": "On Ausiàs Marc 42–46, stone tree trunks seem to hold the side tribunes. Who signed the 1903–06 Modernista plans?",
+        "more": "Juli Batllevell i Arús of Sabadell; contractor Enric Pi i Cabañas long took the credit, and the Burés family even claimed a Gaudí gift. The lift by Ascensores Boetticher y Navarro is a highlight."
+      },
+      "pt": {
+        "hook": "Na Ausiàs Marc 42–46, troncos de pedra parecem segurar as tribunas laterais. Quem assinou os planos modernistas de 1903–06?",
+        "more": "Juli Batllevell i Arús de Sabadell; o empreiteiro Enric Pi i Cabañas levou o crédito por muito tempo, e a família Burés até falou de um presente de Gaudí. O elevador da Boetticher y Navarro destaca-se."
+      },
+      "es": {
+        "hook": "En Ausiàs Marc 42–46, troncos de piedra parecen sostener las tribunas laterales. ¿Quién firmó los planos modernistas de 1903–06?",
+        "more": "Juli Batllevell i Arús de Sabadell; el contratista Enric Pi i Cabañas se llevó el crédito largo tiempo, y la familia Burés incluso habló de un regalo de Gaudí. Destaca el ascensor de Boetticher y Navarro."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Ant%C3%B2nia_Bur%C3%A9s",
+        "https://es.wikipedia.org/wiki/Casa_Antonia_Bur%C3%A9s"
+      ],
+      "confidence": "medium (attribution disputed: Batllevell vs Pi vs Gaudí claim)"
+    },
+    "Q114988586": {
+      "title": {
+        "en": "Casa-fàbrica Olivé",
+        "pt": "Casa-fábrica Olivé",
+        "es": "Casa-fábrica Olivé"
+      },
+      "en": {
+        "hook": "Cotton spinner Antoni Olivé built a house-factory on Cadena and Sant Martí in 1828. Who drew the first two-storey plans?",
+        "more": "Master builder Josep Pedrerol. Two months later Olivé sought a third floor by the same author; the Napoleonic war had delayed this Martí-family street grid."
+      },
+      "pt": {
+        "hook": "O fiandeiro Antoni Olivé ergueu uma casa-fábrica em Cadena e Sant Martí em 1828. Quem desenhou os primeiros planos de dois andares?",
+        "more": "O mestre de obras Josep Pedrerol. Dois meses depois Olivé pediu um terceiro piso pelo mesmo autor; a guerra napoleônica atrasara essa malha da família Martí."
+      },
+      "es": {
+        "hook": "El hilador Antoni Olivé levantó una casa-fábrica en Cadena y Sant Martí en 1828. ¿Quién dibujó los primeros planos de dos pisos?",
+        "more": "El maestro de obras Josep Pedrerol. Dos meses después Olivé pidió un tercer piso del mismo autor; la guerra napoleónica había retrasado esa trama de la familia Martí."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Oliv%C3%A9"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    },
+    "Q23862264": {
+      "title": {
+        "en": "Casa Enric Laplana",
+        "pt": "Casa Enric Laplana",
+        "es": "Casa Enric Laplana"
+      },
+      "en": {
+        "hook": "At Passeig de Sant Joan 6, a stone tribune with multilobed arches marks the first floor. Who designed Casa Laplana or Estapé?",
+        "more": "Architect Bernardí Martorell i Puig. The block has ground floor, five storeys and a façade-aligned attic; the ground floor in stone opens with five segmental arches."
+      },
+      "pt": {
+        "hook": "No Passeig de Sant Joan 6, uma tribuna de pedra com arcos multilobados marca o primeiro piso. Quem projetou a Casa Laplana ou Estapé?",
+        "more": "O arquiteto Bernardí Martorell i Puig. O bloco tem térreo, cinco andares e ático alinhado à fachada; o térreo em pedra abre com cinco arcos abatidos."
+      },
+      "es": {
+        "hook": "En el Passeig de Sant Joan 6, una tribuna de piedra con arcos polilobulados marca el primer piso. ¿Quién diseñó la Casa Laplana o Estapé?",
+        "more": "El arquitecto Bernardí Martorell i Puig. El bloque tiene planta baja, cinco pisos y ático alineado a fachada; la planta baja de piedra abre con cinco arcos escarzanos."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Enric_Laplana"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q47171090": {
+      "title": {
+        "en": "Moritz beer factory",
+        "pt": "Fábrica de cerveja Moritz",
+        "es": "Fábrica de cerveza Moritz"
+      },
+      "en": {
+        "hook": "Alsace master Louis Moritz opened a new brewery on Casanova and Floridablanca in 1864. Whose earlier plant had he bought in 1859?",
+        "more": "German brewer Joan Maurer's, next door. Moritz arrived in 1851, joined Ganivet i Cia in 1855, then ran Luis Moritz y Cia from Portal de Santa Madrona; Cases Moritz still stand."
+      },
+      "pt": {
+        "hook": "O mestre alsaciano Louis Moritz abriu nova cervejaria em Casanova e Floridablanca em 1864. De quem era a fábrica que comprou em 1859?",
+        "more": "Do alemão Joan Maurer, ao lado. Moritz chegou em 1851, entrou na Ganivet i Cia em 1855 e depois dirigiu Luis Moritz y Cia no Portal de Santa Madrona; as Cases Moritz ainda existem."
+      },
+      "es": {
+        "hook": "El maestro alsaciano Louis Moritz abrió nueva cervecería en Casanova y Floridablanca en 1864. ¿De quién era la fábrica que compró en 1859?",
+        "more": "Del alemán Joan Maurer, al lado. Moritz llegó en 1851, entró en Ganivet i Cia en 1855 y luego dirigió Luis Moritz y Cia en Portal de Santa Madrona; las Cases Moritz aún existen."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_cervesa_Moritz"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "Moritz brand still active elsewhere; verify what remains on this corner"
+    },
+    "Q17587720": {
+      "title": {
+        "en": "Baluard de Migdia",
+        "pt": "Baluarte de Migdia",
+        "es": "Baluarte de Migdia"
+      },
+      "en": {
+        "hook": "This sea-wall bastion near Pla de Palau covered the Portal de Mar. Violent fighting took place here on 11 September 1714; remains were rediscovered in 2008.",
+        "more": "It was one of eleven bastions of the modern walls before mid-19th-century demolition. The sea curtain began in the 16th century; the last bastion rose after the 1697 siege."
+      },
+      "pt": {
+        "hook": "Este baluarte da muralha marítima junto ao Pla de Palau cobria o Portal de Mar. Houve combates violentos aqui em 11 de setembro de 1714; restos reapareceram em 2008.",
+        "more": "Foi um dos onze baluartes das muralhas modernas antes da demolição de meados do século XIX. A cortina do mar começou no século XVI; o último baluarte subiu após o cerco de 1697."
+      },
+      "es": {
+        "hook": "Este baluarte de la muralla marítima junto al Pla de Palau cubría el Portal de Mar. Hubo combates violentos aquí el 11 de septiembre de 1714; restos reaparecieron en 2008.",
+        "more": "Fue uno de los once baluartes de las murallas modernas antes del derribo de mediados del siglo XIX. La cortina de mar empezó en el siglo XVI; el último baluarte se alzó tras el sitio de 1697."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Baluard_de_Migdia"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "care": "1714 siege combat: serious tone, no guessing question, no political side"
+    },
+    "Q47171047": {
+      "title": {
+        "en": "Modern walls of Barcelona",
+        "pt": "Muralhas modernas de Barcelona",
+        "es": "Murallas modernas de Barcelona"
+      },
+      "en": {
+        "hook": "Barcelona's early-modern defences closed the sea wall in the 16th century and added bastions at the gates. What heritage status do the remains hold?",
+        "more": "Bé Cultural d'Interès Nacional. Some stretches survive inside later buildings; other bastions and fosses lie underground and have been documented in recent digs."
+      },
+      "pt": {
+        "hook": "As defesas modernas de Barcelona fecharam a muralha do mar no século XVI e acrescentaram baluartes nos portais. Que status patrimonial têm os restos?",
+        "more": "Bé Cultural d'Interès Nacional. Alguns trechos sobrevivem dentro de prédios posteriores; outros baluartes e fossos ficam no subsolo e foram documentados em escavações recentes."
+      },
+      "es": {
+        "hook": "Las defensas modernas de Barcelona cerraron la muralla de mar en el siglo XVI y añadieron baluartes en los portales. ¿Qué estatus patrimonial tienen los restos?",
+        "more": "Bien Cultural de Interés Nacional. Algunos tramos sobreviven dentro de fincas posteriores; otros baluartes y fosos quedan bajo tierra y se han documentado en excavaciones recientes."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Muralles_modernes_de_Barcelona"
+      ],
+      "confidence": "medium (single Catalan source; city-scale remains)"
+    },
+    "Q18325487": {
+      "title": {
+        "en": "Casa Martí Ventosa",
+        "pt": "Casa Martí Ventosa",
+        "es": "Casa Martí Ventosa"
+      },
+      "en": {
+        "hook": "On Joan de Borbó and Mar in Barceloneta, a curved corner balcony ends in a small cupola. How many floors sit above the mezzanine?",
+        "more": "Five storeys plus a pitched attic. The doorway uses fluted pilasters and a pediment with marine motifs; shops fill most of the ground floor under a frieze."
+      },
+      "pt": {
+        "hook": "Em Joan de Borbó e Mar na Barceloneta, uma varanda curva de esquina termina em cúpulazinha. Quantos andares há acima do mezanino?",
+        "more": "Cinco pisos mais um ático em telhado inclinado. A porta usa pilastras estriadas e frontão com motivos marinhos; lojas ocupam quase todo o térreo sob um friso."
+      },
+      "es": {
+        "hook": "En Joan de Borbó y Mar en la Barceloneta, un balcón curvo de esquina acaba en una pequeña cúpula. ¿Cuántos pisos hay sobre el entresuelo?",
+        "more": "Cinco plantas más un ático a dos aguas. La puerta usa pilastras estriadas y frontón con motivos marinos; las tiendas llenan casi toda la planta baja bajo un friso."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Mart%C3%AD_Ventosa"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q23504147": {
+      "title": {
+        "en": "Sant Miquel 39 housing",
+        "pt": "Habitações Sant Miquel 39",
+        "es": "Viviendas Sant Miquel 39"
+      },
+      "en": {
+        "hook": "Beside Sant Miquel church on Barceloneta square, this twin block has shops below and two housing floors. What arch type repeats on every opening?",
+        "more": "Segmental arches; ground-floor ones carry a floral keystone. First-floor balconies share a continuous balcony with richer ironwork than the simpler second floor."
+      },
+      "pt": {
+        "hook": "Ao lado da igreja de Sant Miquel na praça da Barceloneta, este bloco gêmeo tem lojas abaixo e dois pisos. Que tipo de arco se repete em cada vão?",
+        "more": "Arcos abatidos; os do térreo têm chave floral. As varandas do primeiro piso unem-se numa balconada com ferragem mais rica que a do segundo, mais simples."
+      },
+      "es": {
+        "hook": "Junto a la iglesia de Sant Miquel en la plaza de la Barceloneta, este bloque gemelo tiene tiendas abajo y dos pisos. ¿Qué arco se repite en cada hueco?",
+        "more": "Arcos escarzanos; los de planta baja llevan clave floral. Los balcones del primer piso se unen en una balconada con forja más rica que la del segundo, más sencilla."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_d%27habitatges_al_carrer_Sant_Miquel%2C_39_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source; note: ca text briefly mislabels twin as 41)"
+    },
+    "Q23504124": {
+      "title": {
+        "en": "Sant Miquel 41 housing",
+        "pt": "Habitações Sant Miquel 41",
+        "es": "Viviendas Sant Miquel 41"
+      },
+      "en": {
+        "hook": "On the other side of Sant Miquel church, twin number 41 mirrors its neighbour. How do the first-floor balcony irons differ from the second?",
+        "more": "First-floor forges are more elaborate and complex; second-floor ones are simple and straight. Both façades use segmental arches with floral keys."
+      },
+      "pt": {
+        "hook": "Do outro lado da igreja de Sant Miquel, o nº 41 espelha o vizinho. Como a ferragem do primeiro piso difere da do segundo?",
+        "more": "No primeiro piso a forja é mais elaborada e complexa; no segundo é simples e reta. Ambas as fachadas usam arcos abatidos com chaves florais."
+      },
+      "es": {
+        "hook": "Al otro lado de la iglesia de Sant Miquel, el nº 41 refleja al vecino. ¿Cómo difiere la forja del primer piso de la del segundo?",
+        "more": "En el primer piso la forja es más elaborada y compleja; en el segundo, sencilla y rectilínea. Ambas fachadas usan arcos escarzanos con claves florales."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Edifici_d%27habitatges_al_carrer_Sant_Miquel%2C_41_%28Barcelona%29"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q11944537": {
+      "title": {
+        "en": "Rambla del Raval",
+        "pt": "Rambla del Raval",
+        "es": "Rambla del Raval"
+      },
+      "en": {
+        "hook": "This 317 m boulevard through El Raval runs from Hospital to Sant Pau. On which date was it inaugurated?",
+        "more": "21 September 2000. It sits in Ciutat Vella where Cerdà's reform had long imagined cuts through the dense industrial Raval fabric."
+      },
+      "pt": {
+        "hook": "Este boulevard de 317 m pelo Raval vai de Hospital a Sant Pau. Em que data foi inaugurado?",
+        "more": "21 de setembro de 2000. Fica em Ciutat Vella, onde a reforma de Cerdà há muito imaginava cortes no tecido industrial denso do Raval."
+      },
+      "es": {
+        "hook": "Este bulevar de 317 m por El Raval va de Hospital a Sant Pau. ¿En qué fecha se inauguró?",
+        "more": "21 de septiembre de 2000. Está en Ciutat Vella, donde la reforma de Cerdà imaginaba desde hacía tiempo cortes en el tejido industrial denso del Raval."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Rambla_del_Raval"
+      ],
+      "confidence": "medium (single Spanish source)"
+    },
+    "Q124886873": {
+      "title": {
+        "en": "Casa Antoni Ramon",
+        "pt": "Casa Antoni Ramon",
+        "es": "Casa Antoni Ramon"
+      },
+      "en": {
+        "hook": "On Sant Ramon 6, indianes maker Antoni Ramon built a three-door house after 1791 street openings. Who opened Sant Ramon and Marquès de Barberà?",
+        "more": "Marquès de Barberà Josep Esteve Galceran de Pinós, who leased hort plots that year and cut new 32-palm streets through the land above Nou de la Rambla."
+      },
+      "pt": {
+        "hook": "Na Sant Ramon 6, o fabricante de indianas Antoni Ramon ergueu casa de três portais após as ruas de 1791. Quem abriu Sant Ramon e Marquès de Barberà?",
+        "more": "O marquês de Barberà Josep Esteve Galceran de Pinós, que arrendou hortas naquele ano e cortou ruas novas de 32 palmos acima da Nou de la Rambla."
+      },
+      "es": {
+        "hook": "En Sant Ramon 6, el fabricante de indianas Antoni Ramon levantó una casa de tres portales tras las calles de 1791. ¿Quién abrió Sant Ramon y Marquès de Barberà?",
+        "more": "El marqués de Barberà Josep Esteve Galceran de Pinós, que arrendó huertos ese año y abrió calles nuevas de 32 palmos sobre Nou de la Rambla."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Antoni_Ramon"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q99484793": {
+      "title": {
+        "en": "Font del carrer Nou de la Rambla",
+        "pt": "Fonte da Nou de la Rambla",
+        "es": "Fuente de Nou de la Rambla"
+      },
+      "en": {
+        "hook": "Under a stone vault at Nou de la Rambla 45, a cylindrical fountain still carries Barcelona's arms. When was it inaugurated?",
+        "more": "7 September 1826, among the first to take Montcada water. Lightning struck it on 14 September 1879; neighbours' protests kept it when the City wanted it gone; restored for a 1986 children's centre."
+      },
+      "pt": {
+        "hook": "Sob uma abóbada de pedra na Nou de la Rambla 45, uma fonte cilíndrica ainda traz as armas de Barcelona. Quando foi inaugurada?",
+        "more": "7 de setembro de 1826, entre as primeiras com água de Montcada. Um raio a atingiu em 14 de setembro de 1879; protestos de vizinhos a salvaram; restaurada para um casal infantil de 1986."
+      },
+      "es": {
+        "hook": "Bajo una bóveda de piedra en Nou de la Rambla 45, una fuente cilíndrica aún lleva las armas de Barcelona. ¿Cuándo se inauguró?",
+        "more": "7 de septiembre de 1826, entre las primeras con agua de Montcada. Un rayo la golpeó el 14 de septiembre de 1879; protestas vecinales la salvaron; restaurada para un casal infantil de 1986."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Font_del_carrer_Nou_de_la_Rambla"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q125096992": {
+      "title": {
+        "en": "Casa Eudalda Iglésias",
+        "pt": "Casa Eudalda Iglésias",
+        "es": "Casa Eudalda Iglésias"
+      },
+      "en": {
+        "hook": "Only the façade of Nou de la Rambla 45 survives, built over the street fountain. Who sought the house of ground floor and two storeys in 1831?",
+        "more": "Eudalda Iglésias i Lladó, granddaughter of hortolan Anton Iglésias who parcelled the street after 1789. She died in 1836; sons Domènec and Joan Ignasi later leased most of the plot."
+      },
+      "pt": {
+        "hook": "Só a fachada da Nou de la Rambla 45 sobrevive, erguida sobre a fonte. Quem pediu a casa de térreo e dois pisos em 1831?",
+        "more": "Eudalda Iglésias i Lladó, neta do hortelão Anton Iglésias que parcelou a rua após 1789. Morreu em 1836; os filhos Domènec e Joan Ignasi depois arrendaram quase todo o lote."
+      },
+      "es": {
+        "hook": "Solo sobrevive la fachada de Nou de la Rambla 45, alzada sobre la fuente. ¿Quién pidió la casa de planta baja y dos pisos en 1831?",
+        "more": "Eudalda Iglésias i Lladó, nieta del hortelano Anton Iglésias que parceló la calle tras 1789. Murió en 1836; los hijos Domènec y Joan Ignasi luego arrendaron casi todo el solar."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Eudalda_Igl%C3%A9sias"
+      ],
+      "confidence": "medium (single Catalan source; façade only)"
+    },
+    "Q19256058": {
+      "title": {
+        "en": "Casa Fabra",
+        "pt": "Casa Fabra",
+        "es": "Casa Fabra"
+      },
+      "en": {
+        "hook": "On Diputació 329, five vertical axes frame a monumental central doorway. Who designed this 1891 house for Josep Fabra?",
+        "more": "Enric Sagnier i Villavecchia. Ground floor, principal and four storeys rise around a rectangular light well with the stair and lift; five street portals open the base."
+      },
+      "pt": {
+        "hook": "Na Diputació 329, cinco eixos verticais emmolduram um portal central monumental. Quem projetou esta casa de 1891 para Josep Fabra?",
+        "more": "Enric Sagnier i Villavecchia. Térreo, principal e quatro pisos sobem em torno de um poço retangular com escada e elevador; cinco portais abrem a base à rua."
+      },
+      "es": {
+        "hook": "En Diputació 329, cinco ejes verticales enmarcan un portal central monumental. ¿Quién diseñó esta casa de 1891 para Josep Fabra?",
+        "more": "Enric Sagnier i Villavecchia. Planta baja, principal y cuatro pisos suben en torno a un patio rectangular con escalera y ascensor; cinco portales abren la base a la calle."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Fabra"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q47170397": {
+      "title": {
+        "en": "Casa Joan Ors",
+        "pt": "Casa Joan Ors",
+        "es": "Casa Joan Ors"
+      },
+      "en": {
+        "hook": "This Barceloneta corner on Comte de Santa Clara and Sant Carles still reads as ground floor plus one storey. What later style remade its crowning?",
+        "more": "Modernisme remade the crown, yet the original low Barceloneta type remains clear. A commercial local fills almost the whole ground floor; a stone-framed door leads upstairs."
+      },
+      "pt": {
+        "hook": "Esta esquina da Barceloneta em Comte de Santa Clara e Sant Carles ainda se lê como térreo mais um piso. Que estilo posterior refez o coroamento?",
+        "more": "O modernismo refez o coroamento, mas o tipo baixo original da Barceloneta continua legível. Um comércio ocupa quase todo o térreo; uma porta em pedra sobe ao piso."
+      },
+      "es": {
+        "hook": "Esta esquina de la Barceloneta en Comte de Santa Clara y Sant Carles aún se lee como planta baja y un piso. ¿Qué estilo posterior rehizo el coronamiento?",
+        "more": "El modernismo rehizo el coronamiento, pero el tipo bajo original de la Barceloneta sigue legible. Un local comercial llena casi toda la planta baja; una puerta de piedra sube al piso."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Joan_Ors"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q6139621": {
+      "title": {
+        "en": "Teatre CAPSA",
+        "pt": "Teatre CAPSA",
+        "es": "Teatro CAPSA"
+      },
+      "en": {
+        "hook": "At Pau Claris 134, Pau Garsaball ran an independent theatre from 1969 in the bakers' CAPSA building. Which hit stayed a year?",
+        "more": "El retaule del flautista by Jordi Teixidor. Commercial opening was 20 November 1969 with Alberti's El adefesio directed by Mario Gas; from 1977 it was Cinema CAPSA until 1998."
+      },
+      "pt": {
+        "hook": "Na Pau Claris 134, Pau Garsaball dirigiu teatro independente desde 1969 no prédio CAPSA dos padeiros. Qual sucesso ficou um ano?",
+        "more": "El retaule del flautista de Jordi Teixidor. A abertura comercial foi em 20 de novembro de 1969 com El adefesio de Alberti, direção Mario Gas; de 1977 a 1998 foi Cinema CAPSA."
+      },
+      "es": {
+        "hook": "En Pau Claris 134, Pau Garsaball dirigió teatro independiente desde 1969 en el edificio CAPSA de los panaderos. ¿Qué éxito duró un año?",
+        "more": "El retaule del flautista de Jordi Teixidor. La apertura comercial fue el 20 de noviembre de 1969 con El adefesio de Alberti, dirección Mario Gas; de 1977 a 1998 fue Cinema CAPSA."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Teatre_CAPSA",
+        "https://es.wikipedia.org/wiki/Teatro_CAPSA"
+      ],
+      "confidence": "high (ca/es agree on Garsaball and hit play)"
+    },
+    "Q81100458": {
+      "title": {
+        "en": "Casa Felip de Miquel",
+        "pt": "Casa Felip de Miquel",
+        "es": "Casa Felip de Miquel"
+      },
+      "en": {
+        "hook": "Josep Anselm Clavé 3 stands on an older Sotelo–Valencià house later held by Walloon Guard officers. Who received the Blondel de l'Estany title in 1789?",
+        "more": "Lluís de Blondel-Drouhot i Caulaincourt, captain of the Walloon Guard, from Charles IV via his wife's Bellcaire estate. The listed housing block keeps that layered noble history."
+      },
+      "pt": {
+        "hook": "Josep Anselm Clavé 3 ergue-se sobre a antiga casa Sotelo–Valencià depois ligada a oficiais da Guarda Valona. Quem recebeu o título Blondel de l'Estany em 1789?",
+        "more": "Lluís de Blondel-Drouhot i Caulaincourt, capitão da Guarda Valona, de Carlos IV via o domínio de Bellcaire da esposa. O bloco residencial listado guarda essa história nobre em camadas."
+      },
+      "es": {
+        "hook": "Josep Anselm Clavé 3 se alza sobre la antigua casa Sotelo–Valencià luego ligada a oficiales de la Guardia Valona. ¿Quién recibió el título Blondel de l'Estany en 1789?",
+        "more": "Lluís de Blondel-Drouhot i Caulaincourt, capitán de la Guardia Valona, de Carlos IV vía el dominio de Bellcaire de su esposa. El bloque residencial catalogado guarda esa historia noble en capas."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Felip_de_Miquel"
+      ],
+      "confidence": "medium (single Catalan source; dense genealogy)"
+    },
+    "Q119744332": {
+      "title": {
+        "en": "Casa-fàbrica Domènec Solà",
+        "pt": "Casa-fábrica Domènec Solà",
+        "es": "Casa-fábrica Domènec Solà"
+      },
+      "en": {
+        "hook": "On Sant Erasme, Domènec Solà moved his Escudo de Hierro press works from Carme in 1857. Who leased him the Ca l'Erasme plot?",
+        "more": "Erasme de Janer i de Gònima. Master builder Antoni Valls i Galí signed the house-factory; Solà kept dwelling and office on Rambla de Sant Josep 12."
+      },
+      "pt": {
+        "hook": "Em Sant Erasme, Domènec Solà mudou a oficina Escudo de Hierro da Carme em 1857. Quem lhe arrendou o lote de Ca l'Erasme?",
+        "more": "Erasme de Janer i de Gònima. O mestre de obras Antoni Valls i Galí assinou a casa-fábrica; Solà manteve moradia e escritório na Rambla de Sant Josep 12."
+      },
+      "es": {
+        "hook": "En Sant Erasme, Domènec Solà trasladó el taller Escudo de Hierro desde Carme en 1857. ¿Quién le arrendó el solar de Ca l'Erasme?",
+        "more": "Erasme de Janer i de Gònima. El maestro de obras Antoni Valls i Galí firmó la casa-fábrica; Solà mantuvo vivienda y despacho en la Rambla de Sant Josep 12."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dom%C3%A8nec_Sol%C3%A0"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q114996636": {
+      "title": {
+        "en": "Casa-fàbrica Coy i López",
+        "pt": "Casa-fábrica Coy i López",
+        "es": "Casa-fábrica Coy i López"
+      },
+      "en": {
+        "hook": "On vanished Sant Jeroni 13, carpenter Andreu Coy built a four-storey house after 1828. Who first held the Cadena-front plot before him?",
+        "more": "Nail-maker Simó Puxant, who soon passed it by agnició to Coy. Coy then leased a Sant Jeroni parcel in 1830 and sought leave to build there too."
+      },
+      "pt": {
+        "hook": "Na desaparecida Sant Jeroni 13, o carpinteiro Andreu Coy ergueu casa de quatro pisos após 1828. Quem teve antes o lote com frente à Cadena?",
+        "more": "O craveiro Simó Puxant, que logo o passou por agnição a Coy. Coy depois arrendou um lote em Sant Jeroni em 1830 e pediu licença para construir ali também."
+      },
+      "es": {
+        "hook": "En la desaparecida Sant Jeroni 13, el carpintero Andreu Coy levantó una casa de cuatro pisos tras 1828. ¿Quién tuvo antes el solar con frente a Cadena?",
+        "more": "El clavetero Simó Puxant, que pronto lo pasó por agnición a Coy. Coy luego arrendó una parcela en Sant Jeroni en 1830 y pidió permiso para construir allí también."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Coy_i_L%C3%B3pez"
+      ],
+      "confidence": "medium (single Catalan source; demolished)"
+    }
+  }
+}

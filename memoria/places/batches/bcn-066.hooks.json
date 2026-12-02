@@ -1,0 +1,397 @@
+{
+  "batch": "bcn-066",
+  "pivot": "en",
+  "written": "2026-12-01 by Cursor",
+  "reviewed": false,
+  "places": {
+    "Q8206183": {
+      "skip": "event: 1917 Assembly of Parliamentarians meetings, not a place"
+    },
+    "Q112960174": {
+      "title": {
+        "en": "Balcells Warehouse",
+        "pt": "Armazém Balcells",
+        "es": "Almacén Balcells"
+      },
+      "en": {
+        "hook": "This Raval warehouse on Guàrdia and Arc del Teatre is gone. Who rebuilt it for the Balcells family in 1905?",
+        "more": "Indiano Bonaventura Balcells died in 1903; in 1905 his son Josep hired Sabadell architect Juli Batllevell to remodel the old cotton house-factory."
+      },
+      "pt": {
+        "hook": "Este armazém do Raval em Guàrdia e Arc del Teatre já não existe. Quem o reformou para a família Balcells em 1905?",
+        "more": "O indiano Bonaventura Balcells morreu em 1903; em 1905 o filho Josep encarregou o arquiteto de Sabadell Juli Batllevell da reforma da antiga casa-fábrica de algodão."
+      },
+      "es": {
+        "hook": "Este almacén del Raval en Guàrdia y Arc del Teatre ya no existe. ¿Quién lo reformó para la familia Balcells en 1905?",
+        "more": "El indiano Bonaventura Balcells murió en 1903; en 1905 su hijo Josep encargó al arquitecto de Sabadell Juli Batllevell la reforma de la antigua casa-fábrica de algodón."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Magatzem_Balcells"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q17588604": {
+      "title": {
+        "en": "Lion Hunter",
+        "pt": "Caçador de lleons",
+        "es": "Cazador de leones"
+      },
+      "en": {
+        "hook": "This white-marble group in Parc de la Ciutadella was set up on 21 September 1883. Who sculpted it for the City?",
+        "more": "Agapit Vallmitjana i Abarca, under a City contract signed 30 April that year, ahead of the 1888 Universal Exposition. The figure alone is about 1.23 by 1.14 m."
+      },
+      "pt": {
+        "hook": "Este grupo de mármore branco no Parc de la Ciutadella foi colocado em 21 de setembro de 1883. Quem o esculpiu para a cidade?",
+        "more": "Agapit Vallmitjana i Abarca, por contrato municipal de 30 de abril daquele ano, antes da Exposição Universal de 1888. A figura mede cerca de 1,23 por 1,14 m."
+      },
+      "es": {
+        "hook": "Este grupo de mármol blanco en el Parc de la Ciutadella se colocó el 21 de septiembre de 1883. ¿Quién lo esculpió para la ciudad?",
+        "more": "Agapit Vallmitjana i Abarca, por contrato municipal del 30 de abril de ese año, antes de la Exposición Universal de 1888. La figura mide unos 1,23 por 1,14 m."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Ca%C3%A7ador_de_lleons"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q19367823": {
+      "title": {
+        "en": "Comas Foundry",
+        "pt": "Fundição Comas",
+        "es": "Fundición Comas"
+      },
+      "en": {
+        "hook": "This Raval house-factory later cast huge bronzes. Which city monuments came out of the Comas foundry?",
+        "more": "Under Comas Germans it cast Espartero (1886), the Columbus monument (1888) and General Prim (1892). Josep Comas began the house-factory in 1845."
+      },
+      "pt": {
+        "hook": "Esta casa-fábrica do Raval depois fundiu bronzes enormes. Quais monumentos da cidade saíram da fundição Comas?",
+        "more": "Como Comas Germans fundiu Espartero (1886), o monumento a Colombo (1888) e o general Prim (1892). Josep Comas começou a casa-fábrica em 1845."
+      },
+      "es": {
+        "hook": "Esta casa-fábrica del Raval luego fundió bronces enormes. ¿Qué monumentos de la ciudad salieron de la fundición Comas?",
+        "more": "Como Comas Germans fundió Espartero (1886), el monumento a Colón (1888) y el general Prim (1892). Josep Comas empezó la casa-fábrica en 1845."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Foneria_Comas"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q47171120": {
+      "title": {
+        "en": "Madrid-Barcelona Restaurant",
+        "pt": "Restaurante Madrid-Barcelona",
+        "es": "Restaurante Madrid-Barcelona"
+      },
+      "en": {
+        "hook": "At Carrer d'Aragó 282 the street front joins two doors under one lintel. What lights the restaurant's name?",
+        "more": "A sign drawn with incandescent bulbs sits on the lintel; black marble with white veins forms the socle, edged by a white marble frame."
+      },
+      "pt": {
+        "hook": "No Carrer d'Aragó 282 a fachada une duas portas sob uma lintel. O que ilumina o nome do restaurante?",
+        "more": "Um letreiro desenhado com lâmpadas incandescentes fica na lintel; o rodapé é de mármore negro com veios brancos, emoldurado em mármore branco."
+      },
+      "es": {
+        "hook": "En el Carrer d'Aragó 282 el frente une dos puertas bajo un dintel. ¿Qué ilumina el nombre del restaurante?",
+        "more": "Un rótulo dibujado con bombillas incandescentes está en el dintel; el zócalo es de mármol negro con vetas blancas, bordeado de mármol blanco."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Restaurant_Madrid-Barcelona"
+      ],
+      "confidence": "medium (single Catalan source; inventory description)",
+      "validity": "living restaurant: confirm it still operates and name on the façade before speaking"
+    },
+    "Q44692942": {
+      "title": {
+        "en": "Convent of Santa Mònica",
+        "pt": "Convento de Santa Mònica",
+        "es": "Convento de Santa Mònica"
+      },
+      "en": {
+        "hook": "Barefoot Augustinians settled by the Santa Madrona gate in 1619; the definitive church rose between 1626 and 1636. The 1936 Civil War fire destroyed that church.",
+        "more": "Joan Martorell rebuilt the façade in 1887. After the fire a modern church replaced it; the complex is now the Centre d'Arts Santa Mònica, listed as national interest."
+      },
+      "pt": {
+        "hook": "Agostinhos descalços se instalaram junto ao portal de Santa Madrona em 1619; a igreja definitiva subiu entre 1626 e 1636. O incêndio de 1936 na Guerra Civil destruiu aquela igreja.",
+        "more": "Joan Martorell reformou a fachada em 1887. Após o fogo uma igreja moderna a substituiu; o conjunto é hoje o Centre d'Arts Santa Mònica, bem de interesse nacional."
+      },
+      "es": {
+        "hook": "Los agustinos descalzos se asentaron junto al portal de Santa Madrona en 1619; la iglesia definitiva se alzó entre 1626 y 1636. El incendio de 1936 en la Guerra Civil destruyó aquella iglesia.",
+        "more": "Joan Martorell reformó la fachada en 1887. Tras el fuego una iglesia moderna la sustituyó; el conjunto es hoy el Centre d'Arts Santa Mònica, bien de interés nacional."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Convent_de_Santa_M%C3%B2nica"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "care": "Civil War church burning: serious tone, no question, no political framing"
+    },
+    "Q129571472": {
+      "title": {
+        "en": "Casa Agustí Gil",
+        "pt": "Casa Agustí Gil",
+        "es": "Casa Agustí Gil"
+      },
+      "en": {
+        "hook": "At Josep Anselm Clavé 15-17 this building is also known as Hostal Nilo. What stood behind the 1861 houses?",
+        "more": "An interior-block garden with laundry yards reached by a passage. The Gil–Esteve widows' houses and a soap factory next door negotiated new boundaries before rebuilding."
+      },
+      "pt": {
+        "hook": "No Josep Anselm Clavé 15-17 este edifício também é conhecido como Hostal Nilo. O que havia atrás das casas de 1861?",
+        "more": "Um horto no interior da quadra com tanques de lavar, acessado por um passadiço. As casas das viúvas Gil–Esteve e a fábrica de sabão vizinha renegociaram limites antes de reconstruir."
+      },
+      "es": {
+        "hook": "En Josep Anselm Clavé 15-17 este edificio también se conoce como Hostal Nilo. ¿Qué había detrás de las casas de 1861?",
+        "more": "Un huerto en el interior de manzana con lavaderos, accesible por un pasaje. Las casas de las viudas Gil–Esteve y la fábrica de jabón vecina renegociaron límites antes de reedificar."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Agust%C3%AD_Gil"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "hotel use: confirm current lodging name before calling it Hostal Nilo"
+    },
+    "Q136482124": {
+      "title": {
+        "en": "Ballès House-Factory",
+        "pt": "Casa-fábrica Ballès",
+        "es": "Casa-fábrica Ballès"
+      },
+      "en": {
+        "hook": "This vanished Raval house-factory sat on Sadurní 13 and Robador 32. Who bought it from the Ballès sisters in 1897?",
+        "more": "Barcelona City Council, which put the 5th district mayor's office there. Weaver Joan Ballès had bought the plot in 1828; Elies Rogent rebuilt the Robador house in 1865."
+      },
+      "pt": {
+        "hook": "Esta casa-fábrica desaparecida do Raval ficava em Sadurní 13 e Robador 32. Quem a comprou das irmãs Ballès em 1897?",
+        "more": "A Câmara de Barcelona, que ali pôs a tenência de alcaidia do 5.º distrito. O tecelão Joan Ballès comprara o solar em 1828; Elies Rogent reconstruiu a casa de Robador em 1865."
+      },
+      "es": {
+        "hook": "Esta casa-fábrica desaparecida del Raval estaba en Sadurní 13 y Robador 32. ¿Quién la compró a las hermanas Ballès en 1897?",
+        "more": "El Ayuntamiento de Barcelona, que puso allí la tenencia de alcaldía del distrito V. El tejedor Joan Ballès compró el solar en 1828; Elies Rogent reconstruyó la casa de Robador en 1865."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Ball%C3%A8s"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q15817402": {
+      "title": {
+        "en": "Monument to Rafael Casanova",
+        "pt": "Monumento a Rafael Casanova",
+        "es": "Monumento a Rafael Casanova"
+      },
+      "en": {
+        "hook": "Rossend Nobas cast this bronze in 1888 for the Universal Exposition avenue of illustrious Catalans. Floral offerings mark the Diada at its feet.",
+        "more": "Casanova holds Santa Eulàlia's banner and a sword in councillor dress. Alexandre Soler i March designed the stone pedestal; Josep Llimona cut the front relief of two women."
+      },
+      "pt": {
+        "hook": "Rossend Nobas fundiu este bronze em 1888 para a avenida de catalães ilustres da Exposição Universal. Oferendas florais marcam a Diada a seus pés.",
+        "more": "Casanova segura o pendão de Santa Eulàlia e uma espada com traje de conselheiro. Alexandre Soler i March desenhou o pedestal de pedra; Josep Llimona fez o relevo frontal de duas mulheres."
+      },
+      "es": {
+        "hook": "Rossend Nobas fundió este bronce en 1888 para la avenida de catalanes ilustres de la Exposición Universal. Ofrendas florales marcan la Diada a sus pies.",
+        "more": "Casanova sujeta el pendón de Santa Eulalia y una espada con traje de consejero. Alexandre Soler i March diseñó el pedestal de piedra; Josep Llimona talló el relieve frontal de dos mujeres."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Monument_a_Rafael_Casanova",
+        "https://es.wikipedia.org/wiki/A_Rafael_Casanova"
+      ],
+      "confidence": "high (ca/es agree on Nobas 1888 and Diada offerings)",
+      "care": "contested Catalanist symbol: serious tone, no question, no political side"
+    },
+    "Q11939851": {
+      "title": {
+        "en": "Palau Marc",
+        "pt": "Palau Marc",
+        "es": "Palacio Marc"
+      },
+      "en": {
+        "hook": "At Rambla 8 this palace now houses Catalonia's Culture Department. Who built it for Reus merchant Salvador de March?",
+        "more": "Joan Soler i Faneca, hired in 1775; façade works were permitted in 1776 and masonry ran to September 1780. March funded it from wine and spirits trade profits."
+      },
+      "pt": {
+        "hook": "Na Rambla 8 este palácio hoje abriga o Departamento de Cultura da Catalunha. Quem o construiu para o comerciante de Reus Salvador de March?",
+        "more": "Joan Soler i Faneca, contratado em 1775; a fachada foi autorizada em 1776 e a alvenaria durou até setembro de 1780. March pagou com lucros do comércio de vinho e aguardente."
+      },
+      "es": {
+        "hook": "En la Rambla 8 este palacio alberga hoy el Departamento de Cultura de Cataluña. ¿Quién lo construyó para el comerciante de Reus Salvador de March?",
+        "more": "Joan Soler i Faneca, contratado en 1775; la fachada se autorizó en 1776 y la albañilería duró hasta septiembre de 1780. March lo pagó con beneficios del comercio de vino y aguardiente."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Palau_Marc"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "public office seat: confirm Culture Department still uses Palau Marc"
+    },
+    "Q20103547": {
+      "title": {
+        "en": "Madame Petit",
+        "pt": "Madame Petit",
+        "es": "Madame Petit"
+      },
+      "en": {
+        "hook": "Barcelona's most famous brothel stood at Arc del Teatre 6 from around the 1888 Exposition. When did the law finally shut it?",
+        "more": "It closed in 1956 after prostitution was abolished, already past its World War I peak. The building later became a pensión and was demolished in the 1990s; the plot was still empty in 2019."
+      },
+      "pt": {
+        "hook": "O bordel mais famoso de Barcelona ficava no Arc del Teatre 6 desde cerca da Exposição de 1888. Quando a lei finalmente o fechou?",
+        "more": "Fechou em 1956 após a abolição da prostituição, já longe do auge da Primeira Guerra. O prédio virou pensão e foi demolido nos anos 1990; o lote ainda estava vazio em 2019."
+      },
+      "es": {
+        "hook": "El burdel más famoso de Barcelona estuvo en Arc del Teatre 6 desde hacia la Exposición de 1888. ¿Cuándo lo cerró por fin la ley?",
+        "more": "Cerró en 1956 tras abolirse la prostitución, ya lejos del auge de la Primera Guerra. El edificio pasó a pensión y se demolió en los años 1990; el solar seguía vacío en 2019."
+      },
+      "sources": [
+        "https://es.wikipedia.org/wiki/Madame_Petit",
+        "https://en.wikipedia.org/wiki/Madame_Petit"
+      ],
+      "confidence": "high (es/en agree on location, peak, 1956 closure)"
+    },
+    "Q64124": {
+      "skip": "whole district: Eixample already covered as city-scale area, not a single place story"
+    },
+    "Q19367831": {
+      "title": {
+        "en": "Soler House-Factory",
+        "pt": "Casa-fábrica Soler",
+        "es": "Casa-fábrica Soler"
+      },
+      "en": {
+        "hook": "Carpenter Eulogi Soler built this vanished Raval house-factory on Sant Josep Oriol and Sadurní. What powered the sawmill in 1846?",
+        "more": "A 3 CV steam engine for Antoni Soler i Cia, planned by architect Josep Fontserè i Domènech. By 1863 an elastic-ribbon factory of Ramon Ferreras occupied Sadurní 17."
+      },
+      "pt": {
+        "hook": "O carpinteiro Eulogi Soler ergueu esta casa-fábrica desaparecida do Raval em Sant Josep Oriol e Sadurní. O que movia a serraria em 1846?",
+        "more": "Uma máquina a vapor de 3 CV para Antoni Soler i Cia, projetada pelo arquiteto Josep Fontserè i Domènech. Em 1863 a fábrica de fitas elásticas de Ramon Ferreras ocupava Sadurní 17."
+      },
+      "es": {
+        "hook": "El carpintero Eulogi Soler levantó esta casa-fábrica desaparecida del Raval en Sant Josep Oriol y Sadurní. ¿Qué movía el aserradero en 1846?",
+        "more": "Una máquina de vapor de 3 CV para Antoni Soler i Cia, proyectada por el arquitecto Josep Fontserè i Domènech. En 1863 la fábrica de cintas elásticas de Ramon Ferreras ocupaba Sadurní 17."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Soler"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q44835798": {
+      "title": {
+        "en": "Crèdit i Docks Bank Seat",
+        "pt": "Sede da Banca Crèdit i Docks",
+        "es": "Sede de la Banca Crédito y Docks"
+      },
+      "en": {
+        "hook": "At the end of Passatge de la Banca this octagonal-plaza building has housed the Wax Museum since 1973. Who bought it in 1916?",
+        "more": "Banca Crèdit i Docks paid the Bank of Barcelona 150,000 pesetas. Domènec Balet built the ground floor in 1873 for the Vilumara circle; a floor was added in 1892."
+      },
+      "pt": {
+        "hook": "No fundo do Passatge de la Banca este edifício da praça octogonal abriga o Museu de Cera desde 1973. Quem o comprou em 1916?",
+        "more": "A Banca Crèdit i Docks pagou ao Banc de Barcelona 150.000 pesetas. Domènec Balet fez o rés-do-chão em 1873 para o círculo Vilumara; um piso foi acrescentado em 1892."
+      },
+      "es": {
+        "hook": "Al fondo del Passatge de la Banca este edificio de la plaza octogonal alberga el Museo de Cera desde 1973. ¿Quién lo compró en 1916?",
+        "more": "La Banca Crédito y Docks pagó al Banco de Barcelona 150.000 pesetas. Domènec Balet hizo la planta baja en 1873 para el círculo Vilumara; se añadió un piso en 1892."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Seu_de_la_Banca_Cr%C3%A8dit_i_Docks"
+      ],
+      "confidence": "medium (single Catalan source)",
+      "validity": "museum tenancy: confirm Museu de Cera still occupies the building"
+    },
+    "Q123899196": {
+      "title": {
+        "en": "Casa Pere Moragas",
+        "pt": "Casa Pere Moragas",
+        "es": "Casa Pere Moragas"
+      },
+      "en": {
+        "hook": "On Carrer de la Lluna 23 starch maker Pere Moragas finished a house after a failed 1853 joint venture. How much did he pay for the unfinished lot?",
+        "more": "180 duros for the rest of the parcel plus foundations, and 200 more to the stonecutter and mason. His starch factory ran there for some years; son Jaume later inherited."
+      },
+      "pt": {
+        "hook": "No Carrer de la Lluna 23 o fabricante de amido Pere Moragas concluiu uma casa após um fracasso societário em 1853. Quanto pagou pelo lote inacabado?",
+        "more": "180 duros pelo restante da parcela e fundações, e mais 200 ao canteiro e ao pedreiro. A fábrica de amido funcionou ali alguns anos; o filho Jaume herdou depois."
+      },
+      "es": {
+        "hook": "En el Carrer de la Lluna 23 el fabricante de almidón Pere Moragas terminó una casa tras un fracaso societario en 1853. ¿Cuánto pagó por el solar a medias?",
+        "more": "180 duros por el resto de la parcela y cimientos, y 200 más al cantero y al albañil. Su fábrica de almidón funcionó allí unos años; el hijo Jaume heredó después."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Pere_Moragas"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q140677651": {
+      "title": {
+        "en": "Gassó i Martí House-Factory",
+        "pt": "Casa-fábrica Gassó i Martí",
+        "es": "Casa-fábrica Gassó i Martí"
+      },
+      "en": {
+        "hook": "This vanished heptagonal house-factory on Lluna 11 and Cardona 10 once cast lead pipes. What steam power did Fèlix Maria Portals install?",
+        "more": "A 3 CV engine. In 1861–62 the plot changed hands from Portals and Mullerat to Andreu Carbonell, then to Piera i Rosselló with the machine priced at 4,000 of 5,500 duros."
+      },
+      "pt": {
+        "hook": "Esta casa-fábrica heptagonal desaparecida em Lluna 11 e Cardona 10 chegou a fundir tubos de chumbo. Que vapor instalou Fèlix Maria Portals?",
+        "more": "Uma máquina de 3 CV. Em 1861–62 o solar passou de Portals e Mullerat a Andreu Carbonell e depois a Piera i Rosselló, com a máquina avaliada em 4.000 dos 5.500 duros."
+      },
+      "es": {
+        "hook": "Esta casa-fábrica heptagonal desaparecida en Lluna 11 y Cardona 10 llegó a fundir tubos de plomo. ¿Qué vapor instaló Fèlix Maria Portals?",
+        "more": "Una máquina de 3 CV. En 1861–62 el solar pasó de Portals y Mullerat a Andreu Carbonell y luego a Piera i Rosselló, con la máquina valorada en 4.000 de los 5.500 duros."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3_i_Mart%C3%AD"
+      ],
+      "confidence": "medium (single Catalan source; building demolished)"
+    },
+    "Q24084624": {
+      "skip": "not a place: university castellers group (Trempats de la UPF), not a fixed site story"
+    },
+    "Q11683292": {
+      "skip": "institution: private foundation INEHCA (Unió Democràtica), not a visit-place story"
+    },
+    "Q117089759": {
+      "title": {
+        "en": "Casa Rafael de Llança",
+        "pt": "Casa Rafael de Llança",
+        "es": "Casa Rafael de Llança"
+      },
+      "en": {
+        "hook": "At Sant Pau 59 this four-storey house traces to artillery colonel Claudi Tardí's 1759 plot. Who added two floors in 1860?",
+        "more": "Lawyer Rafael de Llança i Esquivel, after the Llança brothers bought the house in 1824 for 6,300 pounds. Felip Ubach signed the remount project."
+      },
+      "pt": {
+        "hook": "No Sant Pau 59 esta casa de quatro andares vem do solar de 1759 do coronel de artilharia Claudi Tardí. Quem acrescentou dois pisos em 1860?",
+        "more": "O advogado Rafael de Llança i Esquivel, depois de os irmãos Llança comprarem a casa em 1824 por 6.300 libras. Felip Ubach assinou o projeto da remonta."
+      },
+      "es": {
+        "hook": "En Sant Pau 59 esta casa de cuatro plantas viene del solar de 1759 del coronel de artillería Claudi Tardí. ¿Quién añadió dos pisos en 1860?",
+        "more": "El abogado Rafael de Llança i Esquivel, tras comprar los hermanos Llança la casa en 1824 por 6.300 libras. Felip Ubach firmó el proyecto de la remonta."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Casa_Rafael_de_Llan%C3%A7a"
+      ],
+      "confidence": "medium (single Catalan source)"
+    },
+    "Q17587411": {
+      "title": {
+        "en": "Avinguda de Vilanova",
+        "pt": "Avinguda de Vilanova",
+        "es": "Avenida de Vilanova"
+      },
+      "en": {
+        "hook": "This avenue honours medieval physician Arnau de Vilanova (c.1238–1311). Which two landmarks sit on it?",
+        "more": "The former Central Catalana d'Electricitat, now a Fecsa-Endesa seat, and Estació del Nord, also called Vilanova or Vilanova Saragossa station."
+      },
+      "pt": {
+        "hook": "Esta avenida homenageia o médico medieval Arnau de Vilanova (c.1238–1311). Quais dois marcos ficam nela?",
+        "more": "A antiga Central Catalana d'Electricitat, hoje sede da Fecsa-Endesa, e a Estació del Nord, também chamada estação de Vilanova ou Vilanova Saragossa."
+      },
+      "es": {
+        "hook": "Esta avenida homenajea al médico medieval Arnau de Vilanova (c.1238–1311). ¿Qué dos hitos hay en ella?",
+        "more": "La antigua Central Catalana d'Electricitat, hoy sede de Fecsa-Endesa, y la Estació del Nord, también llamada estación de Vilanova o Vilanova Saragossa."
+      },
+      "sources": [
+        "https://ca.wikipedia.org/wiki/Avinguda_de_Vilanova"
+      ],
+      "confidence": "medium (single Catalan source; short)",
+      "validity": "utility HQ name: confirm current Fecsa-Endesa / Enel branding on the old central"
+    }
+  }
+}
