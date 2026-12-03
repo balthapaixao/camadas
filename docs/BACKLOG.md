@@ -3,7 +3,7 @@
 Nothing here is built before the field test (`docs/field-test-plan.pt.md`) says it is worth it, except what the test itself needs. Ambition: validate cheaply first (D13).
 **[Fact]** = verified with a source · **[Hypothesis]** = needs validation · **[Measured]** = observed in this project.
 
-**Numbers are fixed IDs, not priority.** Other files cite them ("backlog 16"); never renumber. New items take the next free number (next: 18). Priority is the section and the order inside it.
+**Numbers are fixed IDs, not priority.** Other files cite them ("backlog 16"); never renumber. New items take the next free number (next: 26). Priority is the section and the order inside it.
 
 ## Before the field test (the test needs these)
 
@@ -27,6 +27,21 @@ Nothing here is built before the field test (`docs/field-test-plan.pt.md`) says 
 | 8 | **Personas** (historian, local, storyteller, family guide) | Decided 2026-12-01: after the test; one voice ("local resident") during it. **[Fact]** Narrator choice exists (Pocket Tour Guide, What's That). Here only a tone over the same cards. | 1 |
 | 9 | **Works with the app closed** (proximity notification, locked screen) | Web-app limit on iPhone: GPS and voice stop. Needs a native app. | Decision to continue |
 | 10 | **Achievements per place visited** (gamification) | Idea of 2026-12-01 ("10 neighbourhood stories", "Gòtic complete"). **[Fact]** Collecting places exists (Landmark Identifier: AI Scan; TourLingo). No nagging notifications, no incentive to walk staring at the screen. Would bias the test (D11). | Test result |
+
+## Proposed by the UX study of 2026-12-03 (not decided)
+
+Details, evidence and sources in `docs/UX-STUDY-2026-12.md` (P = proposal number there). Balthazar decides; nothing here is built yet.
+
+| # | Item | Why / note | When (proposed) |
+|---|---|---|---|
+| 18 | **Pacing rule** (P2): minimum quiet time and distance between stories; pick among active layers instead of icons first | **[Measured, simulation]** Barcelona session route: guide speaking ~65 % of the walk, 58 stories in 16 min, the 5 dropped all layer 3; Lisbon ~19 %. Biases H3. | Before the participant sessions; calibrate once, freeze |
+| 19 | **Log `dwell`** (P3): standing still after a hook; later, dwell = "Conta mais" | **[Measured]** pilot: 5 "Conta mais" taps on the 3 stories heard phone in hand, 0 on the 3 after the background gap. | Logging before the sessions; behaviour after |
+| 20 | **Welcome screen** (P5): one screen, three lines, one "Começar" that asks location and unlocks audio | First screen explains nothing; the Lisbon tester needs `docs/guia-lisboa.pt.md`. | Before the Lisbon tester if possible |
+| 21 | **"Seu passeio" summary** (P9): route, stories per layer, deepest one, missed ones to hear at home | Recall aid after the free-recall question in the sessions; product loop. | Before the sessions if time, else after |
+| 22 | **Layer earcons + lock-screen artwork** (P4, P8): a short tone per layer, pitch down with depth; gauge image as Media Session artwork; seek back | Layers are only visible today; audio is the product. | After the test |
+| 23 | **Player: progress ring, "A seguir", "Repetir 10 s"** (P6) | No sense of length, of what comes next, no replay in street noise. | After the test |
+| 24 | **Quieter basemap, focus on the playing story** (P7) | OSM POI icons compete with 529 story dots near Pl. Catalunya. | After the test |
+| 25 | **"O que é isso à frente?"** (P10): name the next 1–3 stories in the walking direction, pick one | Interactivity without free-form AI (Soundscape "Ahead of Me"). | After the test |
 
 ## When there is a reason
 
