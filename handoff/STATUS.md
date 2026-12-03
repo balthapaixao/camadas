@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-03 19:30 UTC · by balthazar via Claude Opus 5.5 (claude.ai) · checkpoint `handoff/checkpoints/2026-12-03-1926_balthazar_claude_v39-pacing-welcome-summary.md`
+Last updated: 2026-12-03 20:50 UTC · by balthazar via Claude Opus 5.5 (claude.ai) · checkpoint `handoff/checkpoints/2026-12-03-2045_balthazar_claude_bcn-session-route.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -16,12 +16,12 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 | Branch | Owner | What | State |
 |---|---|---|---|
 | `balthazar/pacing-onboarding-summary` | balthazar | **v3.9** (D34, D35): 20 s quiet, layers take turns, `dwell` log, welcome screen, "Ver seu passeio" | PR: check the preview on the iPhone, merge |
-| `balthazar/bcn-session-route` | balthazar | P1: style-2 rewrite of the Barcelona session route (Pl. Catalunya → Born) | in progress |
+| `balthazar/bcn-session-route` | balthazar | P1: Barcelona session route in style 2 (82/82, 0 questions) + Kokoro audio pt/en/es; stacked on v3.9 | PR: merge after v3.9 |
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
 | 1 | Check v3.9 on the iPhone (preview link in the PR), merge; then send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
-| 1b | **P1**: merge the Barcelona session-route rewrite, then `tts.py bcn` on the Mac for its audio | any agent + balthazar | before the sessions |
+| 1b | **P1**: merge the Barcelona session-route PR (texts and audio done); review the 6 batches and listen in the Gòtic | balthazar | before the sessions |
 | 2 | Lisbon tester walks Baixa → Chiado (code `L0`) and sends the CSV | Lisbon tester | no date |
 | 3 | Walk Poble Sec → Balmes again | balthazar | any time |
 | 4 | More bcn batches: `rewrite-plan bcn --size 16 --max 4 --start 10` (~1,060 places left) | Claude / tools in parallel | any time |
