@@ -107,6 +107,33 @@ dialog h3{font-size:19px;margin:0 0 12px}
 .missed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-height:60vh;overflow:auto}
 .missed li{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .missed .at{display:block;font-size:13px;color:var(--muted)}
+/* Settings: inputs fit a 375 px screen (v3.9; before, the dialog was 22 px wider than its box). */
+.grid{grid-template-columns:minmax(0,1fr) auto}
+.grid label{overflow-wrap:anywhere}
+.grid input[type=number]{width:96px}
+.grid input[type=checkbox]{justify-self:start;width:24px;height:24px}
+#voice{max-width:130px}
+/* v3.9 (D35): welcome, one screen and one tap (UX study P5). */
+dialog.welcome{width:min(420px,94vw);padding:28px 22px 18px;text-align:left}
+.strata{display:grid;gap:6px;width:96px;margin:0 auto 16px}
+.strata i{display:block;height:16px;border-radius:8px;background:var(--c)}
+dialog.welcome h3{font-size:28px;text-align:center;margin:0}
+.welcome .sub{text-align:center;color:var(--muted);margin:2px 0 18px}
+.wlist{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-direction:column;gap:14px}
+.wlist li{display:flex;gap:12px;align-items:flex-start}
+.wlist .ic{flex:none;width:36px;height:36px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:#1f2b2a}
+.wlist svg{width:20px;height:20px}
+.welcome .go{width:100%;min-height:52px;font-size:18px;margin-top:6px}
+.welcome .later{width:100%;margin-top:4px;color:var(--muted)}
+/* v3.9 (D35): after the walk, "Seu passeio" (UX study P9). */
+#btnSummary{flex:none;white-space:nowrap}
+.sumroute{display:block;width:100%;height:auto;background:var(--bg);border-radius:12px;margin:4px 0 12px}
+.label{font-weight:700;margin:0 0 6px}
+.bars{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.bars div{display:flex;align-items:center;gap:10px;font-size:14px}
+.bars i{display:block;height:22px;border-radius:7px;background:var(--c);min-width:6px}
+.deep{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0}
+.deep span{display:block;font-size:13px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -132,6 +159,7 @@ dialog h3{font-size:19px;margin:0 0 12px}
     <button id="btnStart" class="act" type="button" data-i18n="start">Começar passeio</button>
     <span class="status" id="status" hidden></span>
     <button id="btnMissed" type="button" hidden></button>
+    <button id="btnSummary" type="button" hidden data-i18n="sumBtn">Ver seu passeio</button>
     <button id="btnStop" type="button" hidden data-i18n="pause">Pausar</button>
   </div>
   <div class="now" id="now" hidden>
@@ -152,7 +180,7 @@ dialog h3{font-size:19px;margin:0 0 12px}
   <h3 data-i18n="settings">Ajustes</h3>
   <div class="grid">
     <label for="voice" data-i18n="voice">Voz</label>
-    <span class="row" style="gap:6px;flex-wrap:nowrap"><select id="voice" style="max-width:170px"></select><button id="btnVoiceTest" type="button" data-i18n-aria="voiceTest">▶</button></span>
+    <span class="row" style="gap:6px;flex-wrap:nowrap"><select id="voice"></select><button id="btnVoiceTest" type="button" data-i18n-aria="voiceTest">▶</button></span>
     <label for="rate" data-i18n="rate">Velocidade da voz</label>
     <input id="rate" type="number" min="0.6" max="1.6" step="0.1">
     <label for="radius" data-i18n="radius">Distância para tocar (m)</label>
@@ -177,6 +205,7 @@ dialog h3{font-size:19px;margin:0 0 12px}
   <p class="hint" data-i18n="hintLayers">A camada vem das visitas ao artigo na Wikipédia no último mês. Abaixo de "Da cidade", vai para o bairro.</p>
   <p class="hint" data-i18n="hintIos">iPhone: vozes melhores em Ajustes › Acessibilidade › Conteúdo Falado › Vozes.</p>
   <div class="row end">
+    <button id="btnHow" type="button" data-i18n="howTo">Como funciona</button>
     <button id="btnLog" type="button" data-i18n="log">Registro do teste</button>
     <button id="btnCloseSettings" class="act" type="button" data-i18n="save">Salvar ajustes</button>
   </div>
@@ -187,6 +216,34 @@ dialog h3{font-size:19px;margin:0 0 12px}
   <p class="hint" style="margin:0 0 12px" data-i18n="missedHint">Ficaram para trás enquanto outra história tocava.</p>
   <ul id="missedList" class="missed"></ul>
   <div class="row end"><button id="btnCloseMissed" class="act" type="button" data-i18n="close">Fechar</button></div>
+</dialog>
+
+<dialog id="dlgWelcome" class="welcome" aria-labelledby="wTitle">
+  <div class="strata" aria-hidden="true"><i style="--c:var(--l0)"></i><i style="--c:var(--l1)"></i><i style="--c:var(--l2)"></i><i style="--c:var(--l3)"></i></div>
+  <h3 id="wTitle">Camadas</h3>
+  <p class="sub" data-i18n="wSub">A cidade contada do ícone ao bairro.</p>
+  <ul class="wlist">
+    <li><span class="ic" style="--c:var(--l0)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></span><span data-i18n="w1">Ponha o fone. As histórias tocam sozinhas quando você passa perto.</span></li>
+    <li><span class="ic" style="--c:var(--l2)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 6h14M5 11h14M5 16h14"/><path d="M5 21h14" opacity=".35"/></svg></span><span data-i18n="w2">Quatro camadas, do ícone ao segredo do bairro. Ligue só as que quiser.</span></li>
+    <li><span class="ic" style="--c:var(--l3)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span data-i18n="w3">Para ouvir o resto de uma história, toque em Conta mais.</span></li>
+  </ul>
+  <p class="hint" style="margin:0 0 12px" data-i18n="wTest">Durante o teste, deixe a tela ligada: apagada, o celular para de acompanhar o GPS.</p>
+  <button id="btnWelcomeGo" class="act go" type="button" data-i18n="start">Começar passeio</button>
+  <button id="btnWelcomeLater" class="quiet later" type="button" data-i18n="wLater">Ver o mapa antes</button>
+</dialog>
+
+<dialog id="dlgSummary">
+  <h3 data-i18n="sumTitle">Seu passeio</h3>
+  <p id="sumLine" class="hint" style="margin:0 0 8px"></p>
+  <svg id="sumRoute" class="sumroute" viewBox="0 0 320 120" role="img" data-i18n-aria="sumRoute"></svg>
+  <p class="label" data-i18n="sumDepth">Até onde você desceu</p>
+  <div id="sumBars" class="bars"></div>
+  <p id="sumDeep" class="deep"></p>
+  <div class="row end">
+    <button id="btnSumMissed" type="button" hidden></button>
+    <button id="btnSumShare" type="button" hidden data-i18n="share">Compartilhar</button>
+    <button id="btnCloseSum" class="act" type="button" data-i18n="close">Fechar</button>
+  </div>
 </dialog>
 
 <dialog id="dlgLog">
@@ -215,7 +272,14 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.8-2026-12-02";
+const APP_VERSION = "v3.9-2026-12-03";
+// v3.9 (D34, UX study P2): 20 s de silêncio depois de cada história (escolha do Balthazar, 2026-12-03).
+// Na simulação o tempo anda S.simSpeed vezes mais rápido, então a pausa encolhe na mesma proporção.
+const GAP_MS = 20000;
+// v3.9 (D34, P3): "parou na frente". Só registra (evento dwell); não muda o que toca.
+// Parado = todas as leituras dos últimos DWELL_MIN_S segundos a menos de DWELL_MAX_M metros entre si,
+// a até DWELL_NEAR_M da história, enquanto ela toca ou até DWELL_AFTER_S depois do fim.
+const DWELL_MIN_S = 8, DWELL_MAX_M = 6, DWELL_NEAR_M = 40, DWELL_AFTER_S = 30;
 // Limites de visitas/30 dias por idioma (hipóteses, editáveis em Ajustes).
 // v2: medidos com a API real em 01/12/2026 nos roteiros de Lisboa e Barcelona (see docs/DECISIONS.md, D3).
 // Os da v1 (pt ≥8.000) eram ~5x altos: nem o Castelo de São Jorge (≈1.600/30d) chegava à camada 0.
@@ -263,7 +327,10 @@ const S = {
   pois:new Map(),         // key -> poi
   heard:new Set(), queue:[], current:null, missed:new Map(), // missed: key -> {p, t}
   running:false, mode:"here", watchId:null, simTimer:null, simIdx:0,
-  log:[], tester:"",
+  played:[0,0,0,0],      // v3.9: histórias tocadas por camada nesta sessão (escolha da próxima, D34)
+  fixes:[], watch:null,  // v3.9: últimas posições e a história observada para "dwell"
+  trail:[], walkM:0, runMs:0, runAt:0, // v3.9: trajeto, metros andados e tempo andando (resumo, P9)
+  log:[], tester:"", walkFrom:0,
 };
 const store = {
   get(k,d){try{const v=localStorage.getItem("camadas."+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
@@ -277,7 +344,7 @@ const store = {
     // v3.8 (D31): camadas independentes de novo; o conjunto salvo volta como está.
     if(saved.layers?.length) S.activeLayers=new Set(saved.layers.filter(l=>[0,1,2,3].includes(l)));
     if(!["pt","en","es"].includes(S.lang)) S.lang="es"; } // v3.2: catalão saiu; quem usava ca passa a espanhol
-  S.log=store.get("log",[]); S.tester=store.get("tester","");
+  S.log=store.get("log",[]); S.tester=store.get("tester",""); S.walkFrom=S.log.length;
 })();
 function saveSettings(){store.set("settings",{natural:S.natural,live:S.live,lang:S.lang,radius:S.radius,rate:S.rate,osm:S.osm,osmNoText:S.osmNoText,voices:S.voices,simSpeed:S.simSpeed,thresholds:S.thresholds,thv:THRESHOLDS_VERSION,layers:[...S.activeLayers]})}
 
@@ -318,6 +385,14 @@ pt:{cityHere:"Onde estou", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona"
   kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Oratório",ruins:"Ruínas",archaeological_site:"Sítio arqueológico",building:"Edifício histórico",other:"Marco histórico"},
   missedBtn:n=>n===1?"Ver 1 perdida":`Ver ${n} perdidas`, missedTitle:"Histórias perdidas",
   missedHint:"Ficaram para trás enquanto outra história tocava.", missedAt:h=>`Passou aqui às ${h}.`,
+  wSub:"A cidade contada do ícone ao bairro.", w1:"Ponha o fone. As histórias tocam sozinhas quando você passa perto.",
+  w2:"Quatro camadas, do ícone ao segredo do bairro. Ligue só as que quiser.", w3:"Para ouvir o resto de uma história, toque em Conta mais.",
+  wTest:"Durante o teste, deixe a tela ligada: apagada, o celular para de acompanhar o GPS.", wLater:"Ver o mapa antes", howTo:"Como funciona",
+  sumBtn:"Ver seu passeio", sumTitle:"Seu passeio", sumDepth:"Até onde você desceu", sumRoute:"Trajeto do passeio", share:"Compartilhar",
+  stories2:n=>n===1?"1 história":`${n} histórias`, sumLine:(min,km,n)=>`${min} min, ${km} km, ${T().stories2(n)}.`,
+  sumDeep:"A mais funda", sumMore:"Você pediu para ouvir mais.", sumNone:"Nenhuma história ainda.",
+  sumMissed:n=>n===1?"Ouvir a que ficou para trás":`Ouvir as ${n} que ficaram para trás`,
+  shareText:(km,n,layers)=>{const s=T().stories2(n); return `Andei ${km} km com o Camadas e ouvi ${s}: ${layers}.`},
   events:n=>`${n} eventos.`, perLayer:(l,n,f,lk,dl,sk)=>`C${l}: ${n} ouvidos, ${f} até o fim, ${lk} gostei, ${dl} não curti, ${sk} pulados`},
 en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelona", city:"City", language:"Language",
   settings:"Settings", depth:"Layers", start:"Start walk", resume:"Continue walk", pause:"Pause",
@@ -347,6 +422,14 @@ en:{cityHere:"Where I am", cityLis:"Simulate Lisbon", cityBcn:"Simulate Barcelon
   kinds:{plaque:"Plaque",memorial:"Memorial",monument:"Monument",tile:"Tile panel",wayside_shrine:"Wayside shrine",ruins:"Ruins",archaeological_site:"Archaeological site",building:"Historic building",other:"Historic marker"},
   missedBtn:n=>`See ${n} missed`, missedTitle:"Missed stories",
   missedHint:"Left behind while another story was playing.", missedAt:h=>`Passed here at ${h}.`,
+  wSub:"The city told from its icons to its neighbourhoods.", w1:"Put your earphones in. Stories play by themselves as you walk past.",
+  w2:"Four layers, from the icons to the neighbourhood's secrets. Switch on only the ones you want.", w3:"To hear the rest of a story, tap Tell me more.",
+  wTest:"During the test, keep the screen on: with it off, the phone stops following the GPS.", wLater:"Look at the map first", howTo:"How it works",
+  sumBtn:"See your walk", sumTitle:"Your walk", sumDepth:"How deep you went", sumRoute:"Route of the walk", share:"Share",
+  stories2:n=>n===1?"1 story":`${n} stories`, sumLine:(min,km,n)=>`${min} min, ${km} km, ${T().stories2(n)}.`,
+  sumDeep:"The deepest", sumMore:"You asked to hear more.", sumNone:"No stories yet.",
+  sumMissed:n=>n===1?"Hear the one left behind":`Hear the ${n} left behind`,
+  shareText:(km,n,layers)=>{const s=T().stories2(n); return `I walked ${km} km with Camadas and heard ${s}: ${layers}.`},
   events:n=>`${n} events.`, perLayer:(l,n,f,lk,dl,sk)=>`L${l}: ${n} heard, ${f} to the end, ${lk} liked, ${dl} not for me, ${sk} skipped`},
 es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelona", city:"Ciudad", language:"Idioma",
   settings:"Ajustes", depth:"Capas", start:"Empezar paseo", resume:"Seguir paseo", pause:"Pausar",
@@ -376,6 +459,14 @@ es:{cityHere:"Dónde estoy", cityLis:"Simular Lisboa", cityBcn:"Simular Barcelon
   kinds:{plaque:"Placa",memorial:"Memorial",monument:"Monumento",tile:"Azulejo",wayside_shrine:"Hornacina",ruins:"Ruinas",archaeological_site:"Yacimiento arqueológico",building:"Edificio histórico",other:"Hito histórico"},
   missedBtn:n=>n===1?"Ver 1 perdida":`Ver ${n} perdidas`, missedTitle:"Historias perdidas",
   missedHint:"Se quedaron atrás mientras sonaba otra historia.", missedAt:h=>`Pasaste por aquí a las ${h}.`,
+  wSub:"La ciudad contada del icono al barrio.", w1:"Ponte los auriculares. Las historias suenan solas cuando pasas cerca.",
+  w2:"Cuatro capas, del icono al secreto del barrio. Enciende solo las que quieras.", w3:"Para oír el resto de una historia, toca Cuéntame más.",
+  wTest:"Durante la prueba, deja la pantalla encendida: apagada, el móvil deja de seguir el GPS.", wLater:"Ver el mapa antes", howTo:"Cómo funciona",
+  sumBtn:"Ver tu paseo", sumTitle:"Tu paseo", sumDepth:"Hasta dónde bajaste", sumRoute:"Recorrido del paseo", share:"Compartir",
+  stories2:n=>n===1?"1 historia":`${n} historias`, sumLine:(min,km,n)=>`${min} min, ${km} km, ${T().stories2(n)}.`,
+  sumDeep:"La más honda", sumMore:"Pediste oír más.", sumNone:"Todavía ninguna historia.",
+  sumMissed:n=>n===1?"Oír la que se quedó atrás":`Oír las ${n} que se quedaron atrás`,
+  shareText:(km,n,layers)=>{const s=T().stories2(n); return `Caminé ${km} km con Camadas y oí ${s}: ${layers}.`},
   events:n=>`${n} eventos.`, perLayer:(l,n,f,lk,dl,sk)=>`C${l}: ${n} escuchadas, ${f} hasta el final, ${lk} me gusta, ${dl} no me gusta, ${sk} saltadas`},
 };
 const T = ()=>I18N[S.lang]||I18N.pt;
@@ -639,7 +730,8 @@ function drawPois(){
   }
 }
 function setPos(lat,lon){
-  S.pos=[lat,lon];
+  const prev=S.pos; S.pos=[lat,lon];
+  if(S.running){ track(prev); S.fixes.push({t:Date.now(),lat,lon}); while(S.fixes.length&&Date.now()-S.fixes[0].t>60000) S.fixes.shift() }
   if(!meMarker){meMarker=L.marker(S.pos,{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[18,18]})}).addTo(map);
     meCircle=L.circle(S.pos,{radius:S.radius,color:cssVar("--fg"),weight:1,dashArray:"4 4",fillOpacity:.05}).addTo(map);}
   meMarker.setLatLng(S.pos); meCircle.setLatLng(S.pos); meCircle.setRadius(S.radius);
@@ -685,7 +777,8 @@ function check(){
     const r=p.layer===0?S.radius*2:S.radius; // ícones são grandes
     const d=dist(S.pos,[p.lat,p.lon]); if(d<=r) near.push({p,d});
   }
-  near.sort((a,b)=>a.p.layer-b.p.layer||a.d-b.d);
+  // v3.9 (D34): a fila não põe mais os ícones na frente; quem escolhe a próxima é pickNext().
+  near.sort((a,b)=>a.d-b.d);
   for(const {p} of near) S.queue.push(p);
   // descarta da fila o que ficou para trás
   // v3.6: o que sai da fila sem tocar vai para "perdidas", para ouvir depois (backlog 3)
@@ -697,7 +790,7 @@ function addMissed(p){
   if(S.heard.has(p.key)||S.missed.has(p.key)) return;
   S.missed.set(p.key,{p,t:Date.now()}); logEvent("missed",p); updateMissed();
 }
-function updateMissed(){ const n=S.missed.size, b=$("btnMissed"); b.hidden=!n; b.textContent=n?T().missedBtn(n):"" }
+function updateMissed(){ const n=S.missed.size, b=$("btnMissed"); b.hidden=!n||!S.running; b.textContent=n?T().missedBtn(n):"" } // v3.9: pausado, as perdidas ficam no resumo
 function clearMissed(){ S.missed.clear(); updateMissed() }
 function openMissed(){
   const ul=$("missedList"); ul.textContent="";
@@ -712,9 +805,18 @@ function openMissed(){
   }
   $("dlgMissed").showModal();
 }
+// v3.9 (D34): a próxima é a da camada que menos tocou nesta sessão (entre as que estão na fila);
+// empate, a mais perto. Antes era sempre ícone primeiro, e no Gòtic a camada 3 ficava para trás (UX study §2.2).
+function pickNext(){
+  let bi=-1, best=null;
+  S.queue.forEach((p,i)=>{ const sc=[S.played[p.layer]||0, S.pos?dist(S.pos,[p.lat,p.lon]):0];
+    if(!best||sc[0]<best[0]||(sc[0]===best[0]&&sc[1]<best[1])){ best=sc; bi=i } });
+  return bi<0?null:S.queue.splice(bi,1)[0];
+}
+const gapMs=()=>S.mode==="here"?GAP_MS:Math.round(GAP_MS/Math.max(1,S.simSpeed));
 async function next(){
-  const p=S.queue.shift(); if(!p){S.current=null;return}
-  await play(p,"auto");
+  const n=S.queue.length, p=pickNext(); if(!p){S.current=null;return}
+  S.queueN=n; await play(p,"auto");
 }
 async function playNow(p,trigger){
   // v3.6: trocar a história que está tocando por outra ("Ouvir agora") conta como fim dela (D7: nada some sem registro)
@@ -745,6 +847,8 @@ async function play(p,trigger,deeper){
   const id=S.playId=(S.playId||0)+1;
   S.current=p; S.heard.add(p.key); if(S.missed.delete(p.key)) updateMissed(); drawPois();
   let text="", spoken="", extra={trigger}, parts=null;
+  if(!deeper){ S.played[p.layer]=(S.played[p.layer]||0)+1; if(trigger==="auto") extra.queue_n=S.queueN??"" }
+  if(S.watch?.p!==p) S.watch={p,endAt:0,done:false}; else S.watch.endAt=0;
   if(p.src==="mem"){
     // v3.4: texto da memória da cidade; "Conta mais" toca a segunda parte escrita, depois acaba.
     if(!deeper){ text=p.mem.hook; p.shown=text; p.parts=0; spoken=`${p.title}. ${text}`;
@@ -784,10 +888,11 @@ async function play(p,trigger,deeper){
   say(parts,ok=>{ if(S.current===p&&S.playId===id){
     // "finished" = ouviu até o fim (ou a voz falhou: ok=0). Junto com "skip" dá a taxa de conclusão por camada.
     logEvent("finished",p,{trigger,ok:ok?1:0,listen_s:Math.round((Date.now()-t0)/1000),chars:spoken.length,part:deeper?(extra.part??0):""});
-    // Pausa de 0,8 s entre histórias. Na v1 o check() da posição seguinte podia começar outra
-    // história nesse intervalo e o setTimeout começava mais uma por cima, cortando a primeira
-    // sem registro de "skip" (no teste simulado, 7 de 26 narrações foram cortadas assim).
-    S.current=null; S.gapUntil=Date.now()+800; setTimeout(()=>{ if(!S.current) next(); check() },800)} });
+    // v3.9 (D34): 20 s de silêncio entre histórias (era 0,8 s). Só check() começa a próxima, quando a pausa
+    // acaba; na v1 um setTimeout chamava next() por cima e cortava histórias sem "skip" (D7).
+    if(S.watch?.p===p) S.watch.endAt=Date.now();
+    const gap=gapMs(); S.current=null; S.gapUntil=Date.now()+gap;
+    clearTimeout(S.gapTimer); S.gapTimer=setTimeout(()=>{ if(!S.current) check() },gap+50)} });
 }
 // ---------- Voz natural pré-gerada (v3.7, D30) ----------
 // scripts/tts.py gera MP3 com Kokoro para cada texto da memória e frases da interface; audio/<cidade>.json
@@ -926,6 +1031,88 @@ function logSummary(){
   return T().events(S.log.length)+"\n"+perLayer.join("\n");
 }
 
+// ---------- Parou na frente (v3.9, D34, UX study P3) ----------
+// Só registra. Se for comum parar no fim do gancho, isso vira o "Conta mais" sem as mãos (depois do teste).
+function checkDwell(){
+  const w=S.watch; if(!S.running||!w||w.done||!S.pos) return;
+  const now=Date.now();
+  if(w.endAt&&now-w.endAt>DWELL_AFTER_S*1000){ S.watch=null; return }
+  const f=S.fixes; if(!f.length) return;
+  const last=f[f.length-1]; let i=f.length-1;
+  while(i>0&&dist([f[i-1].lat,f[i-1].lon],[last.lat,last.lon])<=DWELL_MAX_M) i--;
+  const still=(now-f[i].t)/1000; // sem leitura nova = não saiu do lugar
+  if(still>=DWELL_MIN_S&&dist(S.pos,[w.p.lat,w.p.lon])<=DWELL_NEAR_M){
+    w.done=true; logEvent("dwell",w.p,{dwell_s:Math.round(still),phase:w.endAt?"after":"playing"});
+  }
+}
+
+// ---------- Seu passeio (v3.9, D35, UX study P9) ----------
+// Trajeto e tempo andando; o resumo abre só quando a pessoa toca em "Ver seu passeio" (no teste,
+// o entrevistador mostra depois da pergunta de lembrança livre, C3).
+let trailLine=null; const trailLines=[];
+function track(prev){
+  const step=prev?dist(prev,S.pos):Infinity;
+  if(step>200||!S.trail.length){ S.trail.push([S.pos]); trailLine=null } // salto (teleporte, GPS voltando): novo trecho
+  else { S.walkM+=step; S.trail[S.trail.length-1].push(S.pos) }
+  const seg=S.trail[S.trail.length-1];
+  if(!trailLine){ trailLine=L.polyline(seg,{color:cssVar("--fg"),weight:4,opacity:.3,interactive:false}).addTo(map); trailLines.push(trailLine) }
+  else trailLine.setLatLngs(seg);
+}
+function sessionStories(){
+  const by=new Map();
+  for(const e of S.log.slice(S.walkFrom||0)){ if(e.session!==S.session) continue;
+    if(e.type==="narrated"&&!by.has(e.key)) by.set(e.key,{key:e.key,title:e.title,layer:+e.layer,more:0});
+    if(e.type==="deeper"&&by.has(e.key)) by.get(e.key).more++; }
+  return [...by.values()];
+}
+function updateSummaryBtn(){ $("btnSummary").hidden=S.running||!sessionStories().length; updateMissed() }
+function openSummary(){
+  const st=sessionStories(), counts=[0,0,0,0]; st.forEach(x=>counts[x.layer]++);
+  const ms=S.runMs+(S.running?Date.now()-S.runAt:0), km=(S.walkM/1000).toLocaleString(NUM_LOCALE[S.lang]||"pt-BR",{maximumFractionDigits:1});
+  $("sumLine").textContent=T().sumLine(Math.max(1,Math.round(ms/60000)),km,st.length);
+  // Trajeto em miniatura: trechos andados e as histórias ouvidas, na cor da camada.
+  const svg=$("sumRoute"); svg.textContent="";
+  const pts=S.trail.flat(), heardPts=st.map(x=>({x,p:S.pois.get(x.key)})).filter(o=>o.p);
+  const all=[...pts,...heardPts.map(o=>[o.p.lat,o.p.lon])];
+  if(all.length){
+    const lat0=all.reduce((a,p)=>a+p[0],0)/all.length, k=Math.cos(lat0*Math.PI/180);
+    const xs=all.map(p=>p[1]*k), ys=all.map(p=>-p[0]);
+    const x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.min(...ys), y1=Math.max(...ys);
+    const sc=Math.min(296/((x1-x0)||1e-9),96/((y1-y0)||1e-9)), ox=12+(296-(x1-x0)*sc)/2, oy=12+(96-(y1-y0)*sc)/2;
+    const P=p=>[(ox+(p[1]*k-x0)*sc).toFixed(1),(oy+(-p[0]-y0)*sc).toFixed(1)];
+    const NS="http://www.w3.org/2000/svg";
+    for(const seg of S.trail){ if(seg.length<2) continue;
+      const path=document.createElementNS(NS,"polyline"); path.setAttribute("points",seg.map(p=>P(p).join(",")).join(" "));
+      path.setAttribute("fill","none"); path.setAttribute("stroke","var(--fg)"); path.setAttribute("stroke-width","3");
+      path.setAttribute("stroke-linecap","round"); path.setAttribute("stroke-linejoin","round"); svg.appendChild(path) }
+    for(const o of heardPts){ const c=document.createElementNS(NS,"circle"), [cx,cy]=P([o.p.lat,o.p.lon]);
+      c.setAttribute("cx",cx); c.setAttribute("cy",cy); c.setAttribute("r","5.5"); c.setAttribute("fill",`var(${LAYERS[o.x.layer].color})`);
+      c.setAttribute("stroke","var(--stroke)"); c.setAttribute("stroke-width","1.2"); svg.appendChild(c) }
+  }
+  svg.hidden=!all.length;
+  const bars=$("sumBars"); bars.textContent=""; const mx=Math.max(1,...counts);
+  for(const l of LAYERS){ const row=document.createElement("div"), bar=document.createElement("i"), lab=document.createElement("span");
+    bar.style.setProperty("--c",`var(${l.color})`); bar.style.width=`${Math.round(150*counts[l.id]/mx)}px`;
+    lab.textContent=`${T().layerShort[l.id]}: ${counts[l.id]}`; row.append(bar,lab); bars.appendChild(row) }
+  const deep=st.slice().sort((a,b)=>b.layer-a.layer||b.more-a.more)[0], box=$("sumDeep"); box.textContent="";
+  if(deep){ const t=document.createElement("b"), m=document.createElement("span");
+    t.textContent=`${T().sumDeep}: ${deep.title}`; m.textContent=T().layer[deep.layer]+(deep.more?`. ${T().sumMore}`:".");
+    box.append(t,m) } else box.textContent=T().sumNone;
+  const nm=S.missed.size, bm=$("btnSumMissed"); bm.hidden=!nm; bm.textContent=nm?T().sumMissed(nm):"";
+  $("btnSumShare").hidden=!navigator.share||!st.length;
+  S.shareText=T().shareText(km,st.length,LAYERS.filter(l=>counts[l.id]).map(l=>`${counts[l.id]} ${T().layer[l.id].toLowerCase()}`).join(", "));
+  logEvent("summary",null,{walk_m:Math.round(S.walkM),run_s:Math.round(ms/1000),stories:st.length});
+  $("dlgSummary").showModal();
+}
+$("btnSummary").onclick=openSummary;
+$("btnCloseSum").onclick=()=>$("dlgSummary").close();
+$("btnSumMissed").onclick=()=>{ $("dlgSummary").close(); openMissed() };
+$("btnSumShare").onclick=()=>{ navigator.share?.({title:"Camadas",text:S.shareText}).catch(()=>{}) };
+
+// "session" no CSV continua sendo um id por carregamento da página; o passeio do resumo começa em walkFrom.
+function resetWalk(){ S.played=[0,0,0,0]; S.trail=[]; S.walkM=0; S.runMs=0; S.runAt=S.running?Date.now():0;
+  trailLines.forEach(l=>l.remove()); trailLines.length=0; trailLine=null; S.walkFrom=S.log.length; updateSummaryBtn() }
+
 // ---------- Simulação ----------
 function startSim(cityKey){
   const c=CITIES[cityKey]; S.simIdx=0; let seg=0, t=0;
@@ -966,10 +1153,12 @@ function startGps(){
 // ---------- Controles ----------
 function start(){
   S.running=true; S.paused=false; $("btnStart").hidden=true; $("btnStop").hidden=false;
+  S.gapUntil=0; S.runAt=Date.now(); S.fixes=[]; S.watch=null; trailLine=null; updateSummaryBtn();
+  clearInterval(S.dwellTimer); S.dwellTimer=setInterval(checkDwell,2000);
   S.mode=$("city").value;
   // desbloqueia o áudio no iOS com uma fala curta, iniciada pelo toque
   say([{text:T().go,url:audioUrl("ui","go")}]); // dentro do toque: libera o áudio no iPhone
-  keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""}); // city vem da posição; o modo está em "mode"
+  keepAwake(); logEvent("start",null,{thresholds:(S.thresholds[S.lang]||[]).join("/"),radius:S.radius,osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||"",gap_s:gapMs()/1000}); // city vem da posição; o modo está em "mode"
   if(S.mode==="here"){ setStatus(T().locating); startGps() }
   else { setStatus(T().sim); startSim(S.mode) }
 }
@@ -978,13 +1167,16 @@ function stop(){
   hush(); S.current=null; S.queue=[];
   if(S.watchId!=null){navigator.geolocation.clearWatch(S.watchId);S.watchId=null}
   clearInterval(S.simTimer); wakeLock?.release?.().catch(()=>{}); logEvent("stop",null);
-  setStatus("");
+  clearTimeout(S.gapTimer); clearInterval(S.dwellTimer); S.watch=null;
+  if(S.runAt){ S.runMs+=Date.now()-S.runAt; S.runAt=0 }
+  setStatus(""); updateSummaryBtn();
 }
 $("btnStart").onclick=start; $("btnStop").onclick=stop;
 $("btnMissed").onclick=openMissed; $("btnCloseMissed").onclick=()=>$("dlgMissed").close();
 $("city").onchange=()=>{
   const v=$("city").value; if(S.running) stop();
   S.pois.clear(); S.heard.clear(); clearMissed(); resetFetchState(); poiLayer.clearLayers();
+  resetWalk(); // v3.9: outra cidade, outro passeio (resumo e escolha por camada recomeçam)
   // v3.2: a cidade não muda mais o idioma; quem escolhe é a pessoa (D23).
   if(v!=="here"){ map.setView(CITIES[v].center,16); S.pos=null; setPos(...CITIES[v].route[0]); }
   $("btnStart").textContent=T().start; S.paused=false; setStatus(""); updateChips();
@@ -997,7 +1189,7 @@ function react(kind){
   if(p.reaction===kind) return;                    // um toque basta; o segundo não duplica o evento
   p.reaction=kind; logEvent(kind,p); markReaction(p);
   navigator.vibrate?.(15);
-  if(kind==="dislike"&&S.current===p){ S.current=null; hush(); setStatus(T().dislikedNext); next() }
+  if(kind==="dislike"&&S.current===p){ S.current=null; S.watch=null; hush(); setStatus(T().dislikedNext); next() }
   else setStatus(kind==="like"?T().liked:T().disliked);
 }
 function markReaction(p){
@@ -1006,7 +1198,7 @@ function markReaction(p){
 }
 $("btnLike").onclick=()=>react("like");
 $("btnDislike").onclick=()=>react("dislike");
-$("btnSkip").onclick=()=>{const p=S.current; S.current=null; hush(); if(p){logEvent("skip",p); next()}};
+$("btnSkip").onclick=()=>{const p=S.current; S.current=null; S.watch=null; hush(); if(p){logEvent("skip",p); next()}};
 $("btnDeeper").onclick=()=>{const p=lastShown(); if(p&&p.src!=="osm") play(p,"manual",true)};
 function lastShown(){const t=$("nowTitle").textContent; for(const p of S.pois.values()) if(p.title===t) return p; return null}
 
@@ -1020,7 +1212,7 @@ function setLang(l){
   if(!LANGS.includes(l)||l===S.lang) return;
   const was=S.running; if(was){ hush(); S.current=null; S.queue=[] }
   S.lang=l; S.cueDone=false; saveSettings(); applyI18n();
-  S.pois.clear(); S.heard.clear(); clearMissed(); resetFetchState(); poiLayer.clearLayers(); $("now").hidden=true;
+  S.pois.clear(); S.heard.clear(); clearMissed(); resetFetchState(); poiLayer.clearLayers(); $("now").hidden=true; S.played=[0,0,0,0];
   updateChips(); drawPois(); if(S.pos) refresh(true);
   logEvent("settings",null,{radius:S.radius,thresholds:(S.thresholds[S.lang]||[]).join("/"),osm_no_text:S.osmNoText?1:0,voice:currentVoice(S.lang)?.name||""});
 }
@@ -1053,7 +1245,16 @@ $("btnClearLog").onclick=()=>{ if($("btnClearLog").dataset.armed){S.log=[];store
 
 // As vozes chegam depois do carregamento (Chrome/Safari); atualiza a lista se Ajustes estiver aberto.
 if("speechSynthesis" in window) speechSynthesis.onvoiceschanged=()=>{ if($("dlgSettings").open) fillVoices(S.lang) };
+// ---------- Boas-vindas (v3.9, D35, UX study P5) ----------
+// Uma tela, um toque: "Começar passeio" aqui é o mesmo start() (pede a localização e libera o som no iPhone).
+// Aparece só na primeira vez; depois, em Ajustes › Como funciona.
+function showWelcome(){ applyI18n(); $("dlgWelcome").showModal() }
+$("btnWelcomeGo").onclick=()=>{ store.set("welcomed",true); $("dlgWelcome").close(); logEvent("welcome",null,{action:"start"}); start() };
+$("btnWelcomeLater").onclick=()=>{ store.set("welcomed",true); $("dlgWelcome").close(); logEvent("welcome",null,{action:"later"}) };
+$("btnHow").onclick=()=>{ $("dlgSettings").close(); showWelcome() };
+
 applyI18n(); updateChips();
+if(!store.get("welcomed",false)) showWelcome();
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@ Obrigado por testar. O Camadas é um guia que conta, em voz alta, histórias dos
 
 ## Antes de sair
 - Celular com mais de 70% de bateria e fone de ouvido.
-- Abra **https://balthapaixao.github.io/camadas/** no Chrome (Android) ou no Safari (iPhone).
+- Abra **https://balthapaixao.github.io/camadas/** no Chrome (Android) ou no Safari (iPhone). Na primeira vez aparece uma tela de boas-vindas: toque em **Ver o mapa antes** para fazer os ajustes abaixo.
 - Quando o navegador pedir, **permita a localização**.
 - Toque em **⚙︎ Ajustes**:
   - **Idioma**: português (ou o que preferir).
@@ -27,15 +27,18 @@ Pode desviar à vontade; as histórias tocam onde você estiver.
 
 ## Durante
 - Toque em **Começar passeio** e guarde o celular, com a **tela ligada**. Se a tela bloquear, o navegador perde o GPS e as histórias param.
+- Entre uma história e outra há uns 20 segundos de silêncio. É de propósito.
 - Quando uma história terminar e você quiser saber mais, toque em **Conta mais**.
 - **Pular** corta a história atual. **Gostei** e **Não curti** ajudam muito: use sempre que tiver uma opinião.
 - Se perceber que perdeu alguma, ela aparece em **Histórias perdidas**.
 
 ## Depois: três perguntas
-Anote as respostas como quiser (pode ser um áudio no WhatsApp):
+No fim, toque em **Pausar**. Antes de olhar o celular, anote as respostas como quiser (pode ser um áudio no WhatsApp):
 1. Quais histórias você lembra, sem olhar o celular?
 2. Teve algum momento em que quis desligar? Por quê?
 3. Você usaria isso sozinho em outro bairro ou cidade?
+
+Só depois de responder, toque em **Ver seu passeio** para ver o trajeto e as histórias por camada. Se quiser, mande um print.
 
 ## Mandar o registro
 - **⚙︎ Ajustes → Registro do teste → Baixar CSV**.

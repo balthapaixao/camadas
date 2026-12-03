@@ -3,7 +3,7 @@
 > **English summary:** two-week field test (2026-12-02 → 12-13) with 5 participants per city (Barcelona, then Lisbon). Each session = 20 min of app narration + 20 min of Balthazar acting as a conversational guide by phone (Wizard of Oz), then a short interview. Pass/fail criteria are fixed in §6 (6a: is conversation the differentiator? 6b: do deep layers interest people?). This file stays in Portuguese because it is read live during sessions.
 
 Período: quarta 2/12 a domingo 13/12/2026. Decisão: segunda 14/12.
-Versão do app: v3.0 (`balthapaixao.github.io/camadas`): ganchos curtos, "Conta mais" por trechos, controle de profundidade. Teste com a mesma versão nas duas cidades. Registro e análise: `analise/analisa.py`.
+Versão do app: v3.9 ou posterior (`balthapaixao.github.io/camadas`): ganchos curtos, "Conta mais" por trechos, camadas independentes, 20 s de silêncio entre histórias, resumo do passeio. Teste com a mesma versão nas duas cidades. Registro e análise: `analise/analisa.py`.
 
 **Premissa:** você vai a Lisboa no fim de semana de 11 a 13/12. Se não der, veja "Plano B" no fim.
 
@@ -99,6 +99,7 @@ Depois disso, **congele**: os mesmos limites, raio e versão para as 5 sessões 
 
 **Depois (até 10 min), nesta ordem:**
 1. "Me conta uma ou duas histórias que você ouviu." (lembrança **sem pista**: anote o título; depois você marca a camada e a metade.)
+   Só **depois** desta pergunta, toque em **Ver seu passeio** no celular da pessoa e mostre o resumo (trajeto, histórias por camada). Antes, ele daria pistas e estragaria a lembrança livre (v3.9, D35).
 2. "Qual metade você preferiu, a que só contava ou a que conversava? Por quê?"
 3. "Teve algum momento em que você quis desligar ou que a pergunta incomodou? Por quê?"
 4. "Teve alguma que você queria ouvir mais?"
@@ -120,6 +121,8 @@ Do CSV (`python3 analise/analisa.py dados/*.csv`). As taxas são por pessoa e re
 | **Pulos** por camada | `skip` ÷ `narrated` | Rejeição ativa. |
 | **Saldo** por camada | (`like` − `dislike`) ÷ `narrated` | Gosto declarado. Espere poucos cliques. |
 | **Conta mais** por camada | `deeper` ÷ `narrated` (e quantos trechos por história: `part`) | Sinal de profundidade desejada. Na v3 é o principal: o gancho é curto de propósito. |
+| **Parou perto** por camada | `dwell` ÷ `narrated` (v3.9, D34; coluna "parou_perto" do `analisa.py`) | Interesse sem toque: a pessoa parou na frente do lugar. Só registro; o app não muda. Confira com as suas anotações (o GPS a pé tem ruído). |
+| **Perdidas** por camada | `missed` | Com 20 s de silêncio entre histórias (v3.9), mais histórias ficam para trás no Gòtic; agora repartidas entre as camadas. |
 | **Profundidade escolhida** | último `layer_toggle` de cada pessoa (na v3.8 cada camada liga e desliga sozinha, D31) | Se sobem para ícones e não voltam ao bairro, a tese cai. |
 | **Densidade** | narrações e pontos com texto da camada 3 por 10 min | Responde a H1 (barata): há conteúdo profundo suficiente? |
 | **Confiabilidade** | eventos `fetch` com `fetch_err`; `fetch_via` | Separar "não gostou" de "não carregou". |

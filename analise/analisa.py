@@ -68,6 +68,11 @@ def per_person(rows):
         if r.get("src") == "osm" and r.get("has_text") == "0":
             l = "3sem_texto"
             stats[key].setdefault(l, defaultdict(int))
+        # v3.9: "dwell" (parou perto da história) e "missed" contam à parte e não mudam o "último evento"
+        # da história (um dwell durante o gancho não pode esconder o finished que vem depois).
+        if t in ("dwell", "missed"):
+            stats[key][l][t] += 1
+            continue
         story = (r.get("session"), r.get("key"))
         prev, last[story] = last.get(story), t
         # "finished" conta para "até o fim" só quando fecha o gancho (narrated). Um "Conta mais" ouvido até
@@ -95,11 +100,11 @@ def summarize(stats, toggles_off):
     for c in cities:
         people = [k for k in stats if k[0] == c]
         print(f"\n=== {c}  ({len(people)} pessoas) ===")
-        print("camada  ouvidas  até_fim  pulou  gostei-não_curti/ouvidas  quero_mais  (medianas por pessoa)")
+        print("camada  ouvidas  até_fim  pulou  gostei-não_curti/ouvidas  quero_mais  parou_perto  perdidas  (medianas por pessoa; perdidas = total)")
         report[c] = {}
         layer_keys = LAYERS + ["3sem_texto"]
         for l in layer_keys:
-            fins, skips, nets, deeps, ns = [], [], [], [], []
+            fins, skips, nets, deeps, dwells, ns = [], [], [], [], [], []
             for k in people:
                 s = stats[k].get(l)
                 if not s:
@@ -112,11 +117,13 @@ def summarize(stats, toggles_off):
                 skips.append(rate(s["skip"], n))
                 nets.append(rate(s["like"] - s["dislike"], n))
                 deeps.append(rate(s["deeper"], n))
+                dwells.append(rate(s["dwell"], n))
             if not ns or sum(ns) == 0:
                 continue
             m = lambda xs: median(xs) if xs else None
-            report[c][l] = dict(n=sum(ns), fin=m(fins), skip=m(skips), net=m(nets), deep=m(deeps))
-            print(f"{str(l):>10}  {sum(ns):5d}  {fmt(m(fins))}  {fmt(m(skips))}  {fmt(m(nets)):>18}  {fmt(m(deeps)):>10}")
+            missed = sum(stats[k][l]["missed"] for k in people if stats[k].get(l))
+            report[c][l] = dict(n=sum(ns), fin=m(fins), skip=m(skips), net=m(nets), deep=m(deeps), dwell=m(dwells), missed=missed)
+            print(f"{str(l):>10}  {sum(ns):5d}  {fmt(m(fins))}  {fmt(m(skips))}  {fmt(m(nets)):>18}  {fmt(m(deeps)):>10}  {fmt(m(dwells)):>11}  {missed:8d}")
         off = defaultdict(int)
         for k in people:
             for l in toggles_off.get(k, ()):

@@ -34,10 +34,10 @@ Details, evidence and sources in `docs/UX-STUDY-2026-12.md` (P = proposal number
 
 | # | Item | Why / note | When (proposed) |
 |---|---|---|---|
-| 18 | **Pacing rule** (P2): minimum quiet time and distance between stories; pick among active layers instead of icons first | **[Measured, simulation]** Barcelona session route: guide speaking ~65 % of the walk, 58 stories in 16 min, the 5 dropped all layer 3; Lisbon ~19 %. Biases H3. | Before the participant sessions; calibrate once, freeze |
-| 19 | **Log `dwell`** (P3): standing still after a hook; later, dwell = "Conta mais" | **[Measured]** pilot: 5 "Conta mais" taps on the 3 stories heard phone in hand, 0 on the 3 after the background gap. | Logging before the sessions; behaviour after |
-| 20 | **Welcome screen** (P5): one screen, three lines, one "Começar" that asks location and unlocks audio | First screen explains nothing; the Lisbon tester needs `docs/guia-lisboa.pt.md`. | Before the Lisbon tester if possible |
-| 21 | **"Seu passeio" summary** (P9): route, stories per layer, deepest one, missed ones to hear at home | Recall aid after the free-recall question in the sessions; product loop. | Before the sessions if time, else after |
+| 18 | **Pacing rule** (P2) — **done in v3.9 (D34/D35)**: minimum quiet time and distance between stories; pick among active layers instead of icons first | **[Measured, simulation]** Barcelona session route: guide speaking ~65 % of the walk, 58 stories in 16 min, the 5 dropped all layer 3; Lisbon ~19 %. Biases H3. | Before the participant sessions; calibrate once, freeze |
+| 19 | **Log `dwell`** (P3) — **done in v3.9 (D34/D35)**: standing still after a hook; later, dwell = "Conta mais" | **[Measured]** pilot: 5 "Conta mais" taps on the 3 stories heard phone in hand, 0 on the 3 after the background gap. | Logging before the sessions; behaviour after |
+| 20 | **Welcome screen** (P5) — **done in v3.9 (D34/D35)**: one screen, three lines, one "Começar" that asks location and unlocks audio | First screen explains nothing; the Lisbon tester needs `docs/guia-lisboa.pt.md`. | Before the Lisbon tester if possible |
+| 21 | **"Seu passeio" summary** (P9) — **done in v3.9 (D34/D35)**: route, stories per layer, deepest one, missed ones to hear at home | Recall aid after the free-recall question in the sessions; product loop. | Before the sessions if time, else after |
 | 22 | **Layer earcons + lock-screen artwork** (P4, P8): a short tone per layer, pitch down with depth; gauge image as Media Session artwork; seek back | Layers are only visible today; audio is the product. | After the test |
 | 23 | **Player: progress ring, "A seguir", "Repetir 10 s"** (P6) | No sense of length, of what comes next, no replay in street noise. | After the test |
 | 24 | **Quieter basemap, focus on the playing story** (P7) | OSM POI icons compete with 529 story dots near Pl. Catalunya. | After the test |
