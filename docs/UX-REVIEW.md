@@ -102,3 +102,7 @@ Asked by Balthazar: use taste-skill, pastel tones, redesign now, shorter texts f
 
 - The v3 depth control ("até onde descer", D21) answered a research question, not the walker's: Balthazar wanted to hear only layer 2 or only layer 3 and could not. v3.8 returns to four independent buttons (D31); the last one on cannot be switched off, so the walk never goes silent without explanation.
 - Open: whether people need a one-tap "só esta camada" (long press). Not built; watch the `layer_toggle` sequences in the field test.
+
+## 10. UX study (2026-12-03)
+
+References, measured findings and ten proposals (pacing, dwell, welcome screen, walk summary, layer earcons, lock screen, player, map, "O que é isso à frente?", native shell): `docs/UX-STUDY-2026-12.md`, sketches in `docs/ux/`. Backlog 18–25.
