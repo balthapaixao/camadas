@@ -1,8 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-02 22:15 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-2215_balthazar_claude_audio-bcn-2-lisbon-guide.md`
-Last updated: 2026-12-02 19:10 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-1902_balthazar_claude_rewrite-bcn-r002-r005.md`
-Last updated: 2026-12-02 19:45 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-02-1937_balthazar_claude_rewrite-lis-all.md`
+Last updated: 2026-12-03 17:55 UTC · by balthazar via Claude Opus 5.5 (claude.ai) · checkpoint `handoff/checkpoints/2026-12-03-1751_balthazar_claude_ux-study.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -17,17 +15,19 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/audio-bcn-2` | balthazar | bcn-r006..r009 merged + 378 MP3s; Lisbon tester guide `docs/guia-lisboa.pt.md` | PR, merge |
+| `balthazar/ux-study` | balthazar | UX study: `docs/UX-STUDY-2026-12.md`, sketches `docs/ux/`, backlog 18–25. Docs only | PR, read §0 and §6, merge |
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Merge `audio-bcn-2`; send the guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the Lisbon tester | balthazar | now |
+| 1 | Read the UX study §0 and §6, answer its four questions, merge `ux-study`; send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
+| 1b | If agreed: **P1** rewrite the Barcelona **session route** in style 2 (0 of 92 nearby stories rewritten, 89 quiz) + audio; **P2** pacing rule and **P3** `dwell` log before the participant sessions | any agent + balthazar | before the sessions |
 | 2 | Lisbon tester walks Baixa → Chiado (code `L0`) and sends the CSV | Lisbon tester | no date |
 | 3 | Walk Poble Sec → Balmes again | balthazar | any time |
 | 4 | More bcn batches: `rewrite-plan bcn --size 16 --max 4 --start 10` (~1,060 places left) | Claude / tools in parallel | any time |
 | 5 | **Backlog 17**: memory along the rest of the walk (Aragó → Pl. Kennedy) | any agent + balthazar | any time |
 | 6 | Participant sessions (D29), Barcelona and Lisbon: re-plan, recruit | balthazar | after the walk works |
 ## Open questions
+- UX study (`docs/UX-STUDY-2026-12.md` §6): P1/P2 before the Barcelona sessions? Quiet ~20 s between stories? Native shell now or only if the test says continue? Which of P3/P5/P9 before the Lisbon tester? (balthazar)
 - Lisbon: field test by a person who lives there (Balthazar, 2026-12-02), route Baixa → Chiado, no dates. Will that person also run the 5 Lisbon sessions? (balthazar)
 - Description-only houses: always `skip`, or one line about what to look at? (balthazar)
 - Voices: Dora (f) or Alex (m) for pt/es; Heart (US) or Emma (UK) for en? (balthazar)
