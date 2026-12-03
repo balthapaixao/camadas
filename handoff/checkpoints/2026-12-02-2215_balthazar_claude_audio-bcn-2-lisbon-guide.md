@@ -1,0 +1,441 @@
+---
+date_utc: 2026-12-02 22:15
+author: balthazar
+tool: Claude Code + Claude Opus 5.5
+branch: balthazar/audio-bcn-2
+base_commit: 3e2bf35
+head_commit: b0d6503
+---
+
+# Audio bcn 2 lisbon guide
+
+## Goal
+After PR #34 was merged: merge and voice bcn-r006..r009. Balthazar also said there is a person in Lisbon who will test there ("tenho alguem em lisboa"; "n coloque datas, baixa chiado, prepare o guia").
+
+## Done
+- `memory.py merge bcn` (bcn-r006..r009) and `tts.py bcn --style 2`: 378 MP3s, about 72 min of speech, generated in 14 min. The dry-run afterwards shows 0 left. Barcelona now has 139 places in style 2, all with audio.
+- `sim_check.py`: OK on both routes, light and dark.
+- `docs/guia-lisboa.pt.md`: a one-page guide in Portuguese for the Lisbon tester. It covers phone setup (participant code `L0`), the Baixa → Chiado route in 7 stops (Praça do Comércio, Rua Augusta, Rossio, Santa Justa or Rua do Carmo, Largo do Carmo, Rua Garrett/A Brasileira, Chiado/Camões), what to do during the walk (screen on, Conta mais, Gostei/Não curti), three questions afterwards, sending the CSV, and common problems. No dates.
+
+## Decisions
+Balthazar, 2026-12-02: Lisbon is tested by a person who lives there (this is Plan B "best" in `docs/field-test-plan.pt.md` §7). Route Baixa → Chiado. No dates in the plan.
+
+## State after this session
+Branch `balthazar/audio-bcn-2` (PR). After it is merged, the guide is readable at github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md.
+
+## Next steps
+1. Balthazar: merge the PR; send the guide link to the Lisbon tester.
+2. Balthazar: say whether the Lisbon tester will also run the 5 participant sessions. If yes, write a short version of `field-test-plan.pt.md` §4 for them.
+3. Next bcn batches: `memory.py rewrite-plan bcn --size 16 --max 4 --start 10` (about 1,060 places left).
+
+## Open questions
+- Will the Lisbon tester only walk, or also run the 5 sessions (D29)? (balthazar)
+- Description-only houses: still `skip` by default. (balthazar)
+
+## How to verify
+```
+python3 scripts/memory.py check
+.venv-tts/bin/python scripts/tts.py bcn --style 2 --dry-run   # 0 to generate
+python3 scripts/sim_check.py
+python3 scripts/handoff.py check
+```
+Read `docs/guia-lisboa.pt.md` and follow it with Simular Lisboa: every label it names must exist in the app.
+
+## Notes for the next agent
+- The UI labels in the guide (Ajustes, Registro do teste, Código do participante, Baixar CSV, Voz natural, Onde estou, Histórias perdidas) were copied from the `I18N.pt` strings in `index.html` v3.8. Update the guide if they change.
+- When creating a checkpoint, commit first and only then name the file in the trailer, or rename the file to match the trailer (done here).
+
+## Commits in this session
+- `4bc98c3` Merge bcn-r006..r009 into bcn.hooks.json; Kokoro audio for the 63 rewritten places
+- `b0d6503` docs: guide for the Lisbon tester (Baixa -> Chiado walk, in Portuguese)
+
+## Files changed
+- M	audio/bcn.json
+- A	audio/bcn/en/Q111598640.hook.mp3
+- A	audio/bcn/en/Q111598640.more.mp3
+- A	audio/bcn/en/Q114797450.hook.mp3
+- A	audio/bcn/en/Q114797450.more.mp3
+- A	audio/bcn/en/Q114906282.hook.mp3
+- A	audio/bcn/en/Q114906282.more.mp3
+- A	audio/bcn/en/Q115120639.hook.mp3
+- A	audio/bcn/en/Q115120639.more.mp3
+- A	audio/bcn/en/Q115690032.hook.mp3
+- A	audio/bcn/en/Q115690032.more.mp3
+- A	audio/bcn/en/Q11681784.hook.mp3
+- A	audio/bcn/en/Q11681784.more.mp3
+- A	audio/bcn/en/Q11908700.hook.mp3
+- A	audio/bcn/en/Q11908700.more.mp3
+- A	audio/bcn/en/Q11912727.hook.mp3
+- A	audio/bcn/en/Q11912727.more.mp3
+- A	audio/bcn/en/Q11920577.hook.mp3
+- A	audio/bcn/en/Q11920577.more.mp3
+- A	audio/bcn/en/Q11951003.hook.mp3
+- A	audio/bcn/en/Q11951003.more.mp3
+- A	audio/bcn/en/Q11951004.hook.mp3
+- A	audio/bcn/en/Q11951004.more.mp3
+- A	audio/bcn/en/Q11951057.hook.mp3
+- A	audio/bcn/en/Q11951057.more.mp3
+- A	audio/bcn/en/Q123899196.hook.mp3
+- A	audio/bcn/en/Q123899196.more.mp3
+- A	audio/bcn/en/Q124814329.hook.mp3
+- A	audio/bcn/en/Q124814329.more.mp3
+- A	audio/bcn/en/Q125127853.hook.mp3
+- A	audio/bcn/en/Q125127853.more.mp3
+- A	audio/bcn/en/Q127324974.hook.mp3
+- A	audio/bcn/en/Q127324974.more.mp3
+- A	audio/bcn/en/Q128124600.hook.mp3
+- A	audio/bcn/en/Q128124600.more.mp3
+- A	audio/bcn/en/Q130302198.hook.mp3
+- A	audio/bcn/en/Q130302198.more.mp3
+- A	audio/bcn/en/Q131932570.hook.mp3
+- A	audio/bcn/en/Q131932570.more.mp3
+- A	audio/bcn/en/Q133797067.hook.mp3
+- A	audio/bcn/en/Q133797067.more.mp3
+- A	audio/bcn/en/Q134435042.hook.mp3
+- A	audio/bcn/en/Q134435042.more.mp3
+- A	audio/bcn/en/Q140677651.hook.mp3
+- A	audio/bcn/en/Q140677651.more.mp3
+- A	audio/bcn/en/Q141727383.hook.mp3
+- A	audio/bcn/en/Q141727383.more.mp3
+- A	audio/bcn/en/Q17598779.hook.mp3
+- A	audio/bcn/en/Q17598779.more.mp3
+- A	audio/bcn/en/Q17606792.hook.mp3
+- A	audio/bcn/en/Q17606792.more.mp3
+- A	audio/bcn/en/Q18695970.hook.mp3
+- A	audio/bcn/en/Q18695970.more.mp3
+- A	audio/bcn/en/Q18696010.hook.mp3
+- A	audio/bcn/en/Q18696010.more.mp3
+- A	audio/bcn/en/Q19256203.hook.mp3
+- A	audio/bcn/en/Q19256203.more.mp3
+- A	audio/bcn/en/Q19367829.hook.mp3
+- A	audio/bcn/en/Q19367829.more.mp3
+- A	audio/bcn/en/Q20105758.hook.mp3
+- A	audio/bcn/en/Q20105758.more.mp3
+- A	audio/bcn/en/Q20106539.hook.mp3
+- A	audio/bcn/en/Q20106539.more.mp3
+- A	audio/bcn/en/Q21568890.hook.mp3
+- A	audio/bcn/en/Q21568890.more.mp3
+- A	audio/bcn/en/Q22337853.hook.mp3
+- A	audio/bcn/en/Q22337853.more.mp3
+- A	audio/bcn/en/Q23855569.hook.mp3
+- A	audio/bcn/en/Q23855569.more.mp3
+- A	audio/bcn/en/Q2456037.hook.mp3
+- A	audio/bcn/en/Q2456037.more.mp3
+- A	audio/bcn/en/Q24653511.hook.mp3
+- A	audio/bcn/en/Q24653511.more.mp3
+- A	audio/bcn/en/Q26722833.hook.mp3
+- A	audio/bcn/en/Q26722833.more.mp3
+- A	audio/bcn/en/Q26821310.hook.mp3
+- A	audio/bcn/en/Q26821310.more.mp3
+- A	audio/bcn/en/Q26821344.hook.mp3
+- A	audio/bcn/en/Q26821344.more.mp3
+- A	audio/bcn/en/Q26836433.hook.mp3
+- A	audio/bcn/en/Q26836433.more.mp3
+- A	audio/bcn/en/Q26836770.hook.mp3
+- A	audio/bcn/en/Q26836770.more.mp3
+- A	audio/bcn/en/Q28125554.hook.mp3
+- A	audio/bcn/en/Q28125554.more.mp3
+- A	audio/bcn/en/Q28710750.hook.mp3
+- A	audio/bcn/en/Q28710750.more.mp3
+- A	audio/bcn/en/Q28711434.hook.mp3
+- A	audio/bcn/en/Q28711434.more.mp3
+- A	audio/bcn/en/Q30037349.hook.mp3
+- A	audio/bcn/en/Q30037349.more.mp3
+- A	audio/bcn/en/Q37517457.hook.mp3
+- A	audio/bcn/en/Q37517457.more.mp3
+- A	audio/bcn/en/Q47166688.hook.mp3
+- A	audio/bcn/en/Q47166688.more.mp3
+- A	audio/bcn/en/Q47170395.hook.mp3
+- A	audio/bcn/en/Q47170395.more.mp3
+- A	audio/bcn/en/Q47170515.hook.mp3
+- A	audio/bcn/en/Q47170515.more.mp3
+- A	audio/bcn/en/Q47170521.hook.mp3
+- A	audio/bcn/en/Q47170521.more.mp3
+- A	audio/bcn/en/Q47170824.hook.mp3
+- A	audio/bcn/en/Q47170824.more.mp3
+- A	audio/bcn/en/Q47170845.hook.mp3
+- A	audio/bcn/en/Q47170845.more.mp3
+- A	audio/bcn/en/Q47171092.hook.mp3
+- A	audio/bcn/en/Q47171092.more.mp3
+- A	audio/bcn/en/Q5638091.hook.mp3
+- A	audio/bcn/en/Q5638091.more.mp3
+- A	audio/bcn/en/Q5755089.hook.mp3
+- A	audio/bcn/en/Q5755089.more.mp3
+- A	audio/bcn/en/Q60166658.hook.mp3
+- A	audio/bcn/en/Q60166658.more.mp3
+- A	audio/bcn/en/Q6034057.hook.mp3
+- A	audio/bcn/en/Q6034057.more.mp3
+- A	audio/bcn/en/Q63536451.hook.mp3
+- A	audio/bcn/en/Q63536451.more.mp3
+- A	audio/bcn/en/Q8341599.hook.mp3
+- A	audio/bcn/en/Q8341599.more.mp3
+- A	audio/bcn/en/Q8341626.hook.mp3
+- A	audio/bcn/en/Q8341626.more.mp3
+- A	audio/bcn/en/Q965351.hook.mp3
+- A	audio/bcn/en/Q965351.more.mp3
+- A	audio/bcn/en/Q99459646.hook.mp3
+- A	audio/bcn/en/Q99459646.more.mp3
+- A	audio/bcn/en/Q99459905.hook.mp3
+- A	audio/bcn/en/Q99459905.more.mp3
+- A	audio/bcn/es/Q111598640.hook.mp3
+- A	audio/bcn/es/Q111598640.more.mp3
+- A	audio/bcn/es/Q114797450.hook.mp3
+- A	audio/bcn/es/Q114797450.more.mp3
+- A	audio/bcn/es/Q114906282.hook.mp3
+- A	audio/bcn/es/Q114906282.more.mp3
+- A	audio/bcn/es/Q115120639.hook.mp3
+- A	audio/bcn/es/Q115120639.more.mp3
+- A	audio/bcn/es/Q115690032.hook.mp3
+- A	audio/bcn/es/Q115690032.more.mp3
+- A	audio/bcn/es/Q11681784.hook.mp3
+- A	audio/bcn/es/Q11681784.more.mp3
+- A	audio/bcn/es/Q11908700.hook.mp3
+- A	audio/bcn/es/Q11908700.more.mp3
+- A	audio/bcn/es/Q11912727.hook.mp3
+- A	audio/bcn/es/Q11912727.more.mp3
+- A	audio/bcn/es/Q11920577.hook.mp3
+- A	audio/bcn/es/Q11920577.more.mp3
+- A	audio/bcn/es/Q11951003.hook.mp3
+- A	audio/bcn/es/Q11951003.more.mp3
+- A	audio/bcn/es/Q11951004.hook.mp3
+- A	audio/bcn/es/Q11951004.more.mp3
+- A	audio/bcn/es/Q11951057.hook.mp3
+- A	audio/bcn/es/Q11951057.more.mp3
+- A	audio/bcn/es/Q123899196.hook.mp3
+- A	audio/bcn/es/Q123899196.more.mp3
+- A	audio/bcn/es/Q124814329.hook.mp3
+- A	audio/bcn/es/Q124814329.more.mp3
+- A	audio/bcn/es/Q125127853.hook.mp3
+- A	audio/bcn/es/Q125127853.more.mp3
+- A	audio/bcn/es/Q127324974.hook.mp3
+- A	audio/bcn/es/Q127324974.more.mp3
+- A	audio/bcn/es/Q128124600.hook.mp3
+- A	audio/bcn/es/Q128124600.more.mp3
+- A	audio/bcn/es/Q130302198.hook.mp3
+- A	audio/bcn/es/Q130302198.more.mp3
+- A	audio/bcn/es/Q131932570.hook.mp3
+- A	audio/bcn/es/Q131932570.more.mp3
+- A	audio/bcn/es/Q133797067.hook.mp3
+- A	audio/bcn/es/Q133797067.more.mp3
+- A	audio/bcn/es/Q134435042.hook.mp3
+- A	audio/bcn/es/Q134435042.more.mp3
+- A	audio/bcn/es/Q140677651.hook.mp3
+- A	audio/bcn/es/Q140677651.more.mp3
+- A	audio/bcn/es/Q141727383.hook.mp3
+- A	audio/bcn/es/Q141727383.more.mp3
+- A	audio/bcn/es/Q17598779.hook.mp3
+- A	audio/bcn/es/Q17598779.more.mp3
+- A	audio/bcn/es/Q17606792.hook.mp3
+- A	audio/bcn/es/Q17606792.more.mp3
+- A	audio/bcn/es/Q18695970.hook.mp3
+- A	audio/bcn/es/Q18695970.more.mp3
+- A	audio/bcn/es/Q18696010.hook.mp3
+- A	audio/bcn/es/Q18696010.more.mp3
+- A	audio/bcn/es/Q19256203.hook.mp3
+- A	audio/bcn/es/Q19256203.more.mp3
+- A	audio/bcn/es/Q19367829.hook.mp3
+- A	audio/bcn/es/Q19367829.more.mp3
+- A	audio/bcn/es/Q20105758.hook.mp3
+- A	audio/bcn/es/Q20105758.more.mp3
+- A	audio/bcn/es/Q20106539.hook.mp3
+- A	audio/bcn/es/Q20106539.more.mp3
+- A	audio/bcn/es/Q21568890.hook.mp3
+- A	audio/bcn/es/Q21568890.more.mp3
+- A	audio/bcn/es/Q22337853.hook.mp3
+- A	audio/bcn/es/Q22337853.more.mp3
+- A	audio/bcn/es/Q23855569.hook.mp3
+- A	audio/bcn/es/Q23855569.more.mp3
+- A	audio/bcn/es/Q2456037.hook.mp3
+- A	audio/bcn/es/Q2456037.more.mp3
+- A	audio/bcn/es/Q24653511.hook.mp3
+- A	audio/bcn/es/Q24653511.more.mp3
+- A	audio/bcn/es/Q26722833.hook.mp3
+- A	audio/bcn/es/Q26722833.more.mp3
+- A	audio/bcn/es/Q26821310.hook.mp3
+- A	audio/bcn/es/Q26821310.more.mp3
+- A	audio/bcn/es/Q26821344.hook.mp3
+- A	audio/bcn/es/Q26821344.more.mp3
+- A	audio/bcn/es/Q26836433.hook.mp3
+- A	audio/bcn/es/Q26836433.more.mp3
+- A	audio/bcn/es/Q26836770.hook.mp3
+- A	audio/bcn/es/Q26836770.more.mp3
+- A	audio/bcn/es/Q28125554.hook.mp3
+- A	audio/bcn/es/Q28125554.more.mp3
+- A	audio/bcn/es/Q28710750.hook.mp3
+- A	audio/bcn/es/Q28710750.more.mp3
+- A	audio/bcn/es/Q28711434.hook.mp3
+- A	audio/bcn/es/Q28711434.more.mp3
+- A	audio/bcn/es/Q30037349.hook.mp3
+- A	audio/bcn/es/Q30037349.more.mp3
+- A	audio/bcn/es/Q37517457.hook.mp3
+- A	audio/bcn/es/Q37517457.more.mp3
+- A	audio/bcn/es/Q47166688.hook.mp3
+- A	audio/bcn/es/Q47166688.more.mp3
+- A	audio/bcn/es/Q47170395.hook.mp3
+- A	audio/bcn/es/Q47170395.more.mp3
+- A	audio/bcn/es/Q47170515.hook.mp3
+- A	audio/bcn/es/Q47170515.more.mp3
+- A	audio/bcn/es/Q47170521.hook.mp3
+- A	audio/bcn/es/Q47170521.more.mp3
+- A	audio/bcn/es/Q47170824.hook.mp3
+- A	audio/bcn/es/Q47170824.more.mp3
+- A	audio/bcn/es/Q47170845.hook.mp3
+- A	audio/bcn/es/Q47170845.more.mp3
+- A	audio/bcn/es/Q47171092.hook.mp3
+- A	audio/bcn/es/Q47171092.more.mp3
+- A	audio/bcn/es/Q5638091.hook.mp3
+- A	audio/bcn/es/Q5638091.more.mp3
+- A	audio/bcn/es/Q5755089.hook.mp3
+- A	audio/bcn/es/Q5755089.more.mp3
+- A	audio/bcn/es/Q60166658.hook.mp3
+- A	audio/bcn/es/Q60166658.more.mp3
+- A	audio/bcn/es/Q6034057.hook.mp3
+- A	audio/bcn/es/Q6034057.more.mp3
+- A	audio/bcn/es/Q63536451.hook.mp3
+- A	audio/bcn/es/Q63536451.more.mp3
+- A	audio/bcn/es/Q8341599.hook.mp3
+- A	audio/bcn/es/Q8341599.more.mp3
+- A	audio/bcn/es/Q8341626.hook.mp3
+- A	audio/bcn/es/Q8341626.more.mp3
+- A	audio/bcn/es/Q965351.hook.mp3
+- A	audio/bcn/es/Q965351.more.mp3
+- A	audio/bcn/es/Q99459646.hook.mp3
+- A	audio/bcn/es/Q99459646.more.mp3
+- A	audio/bcn/es/Q99459905.hook.mp3
+- A	audio/bcn/es/Q99459905.more.mp3
+- A	audio/bcn/pt/Q111598640.hook.mp3
+- A	audio/bcn/pt/Q111598640.more.mp3
+- M	audio/bcn/pt/Q114797450.hook.mp3
+- M	audio/bcn/pt/Q114797450.more.mp3
+- A	audio/bcn/pt/Q114906282.hook.mp3
+- A	audio/bcn/pt/Q114906282.more.mp3
+- A	audio/bcn/pt/Q115120639.hook.mp3
+- A	audio/bcn/pt/Q115120639.more.mp3
+- A	audio/bcn/pt/Q115690032.hook.mp3
+- A	audio/bcn/pt/Q115690032.more.mp3
+- A	audio/bcn/pt/Q11681784.hook.mp3
+- A	audio/bcn/pt/Q11681784.more.mp3
+- A	audio/bcn/pt/Q11908700.hook.mp3
+- A	audio/bcn/pt/Q11908700.more.mp3
+- A	audio/bcn/pt/Q11912727.hook.mp3
+- A	audio/bcn/pt/Q11912727.more.mp3
+- M	audio/bcn/pt/Q11920577.hook.mp3
+- M	audio/bcn/pt/Q11920577.more.mp3
+- A	audio/bcn/pt/Q11951003.hook.mp3
+- A	audio/bcn/pt/Q11951003.more.mp3
+- A	audio/bcn/pt/Q11951004.hook.mp3
+- A	audio/bcn/pt/Q11951004.more.mp3
+- M	audio/bcn/pt/Q11951057.hook.mp3
+- M	audio/bcn/pt/Q11951057.more.mp3
+- M	audio/bcn/pt/Q123899196.hook.mp3
+- M	audio/bcn/pt/Q123899196.more.mp3
+- M	audio/bcn/pt/Q124814329.hook.mp3
+- M	audio/bcn/pt/Q124814329.more.mp3
+- A	audio/bcn/pt/Q125127853.hook.mp3
+- A	audio/bcn/pt/Q125127853.more.mp3
+- A	audio/bcn/pt/Q127324974.hook.mp3
+- A	audio/bcn/pt/Q127324974.more.mp3
+- M	audio/bcn/pt/Q128124600.hook.mp3
+- M	audio/bcn/pt/Q128124600.more.mp3
+- M	audio/bcn/pt/Q130302198.hook.mp3
+- M	audio/bcn/pt/Q130302198.more.mp3
+- M	audio/bcn/pt/Q131932570.hook.mp3
+- M	audio/bcn/pt/Q131932570.more.mp3
+- M	audio/bcn/pt/Q133797067.hook.mp3
+- M	audio/bcn/pt/Q133797067.more.mp3
+- A	audio/bcn/pt/Q134435042.hook.mp3
+- A	audio/bcn/pt/Q134435042.more.mp3
+- M	audio/bcn/pt/Q140677651.hook.mp3
+- M	audio/bcn/pt/Q140677651.more.mp3
+- M	audio/bcn/pt/Q141727383.hook.mp3
+- M	audio/bcn/pt/Q141727383.more.mp3
+- A	audio/bcn/pt/Q17598779.hook.mp3
+- A	audio/bcn/pt/Q17598779.more.mp3
+- A	audio/bcn/pt/Q17606792.hook.mp3
+- A	audio/bcn/pt/Q17606792.more.mp3
+- A	audio/bcn/pt/Q18695970.hook.mp3
+- A	audio/bcn/pt/Q18695970.more.mp3
+- A	audio/bcn/pt/Q18696010.hook.mp3
+- A	audio/bcn/pt/Q18696010.more.mp3
+- A	audio/bcn/pt/Q19256203.hook.mp3
+- A	audio/bcn/pt/Q19256203.more.mp3
+- A	audio/bcn/pt/Q19367829.hook.mp3
+- A	audio/bcn/pt/Q19367829.more.mp3
+- A	audio/bcn/pt/Q20105758.hook.mp3
+- A	audio/bcn/pt/Q20105758.more.mp3
+- M	audio/bcn/pt/Q20106539.hook.mp3
+- M	audio/bcn/pt/Q20106539.more.mp3
+- A	audio/bcn/pt/Q21568890.hook.mp3
+- A	audio/bcn/pt/Q21568890.more.mp3
+- M	audio/bcn/pt/Q22337853.hook.mp3
+- M	audio/bcn/pt/Q22337853.more.mp3
+- A	audio/bcn/pt/Q23855569.hook.mp3
+- A	audio/bcn/pt/Q23855569.more.mp3
+- A	audio/bcn/pt/Q2456037.hook.mp3
+- A	audio/bcn/pt/Q2456037.more.mp3
+- A	audio/bcn/pt/Q24653511.hook.mp3
+- A	audio/bcn/pt/Q24653511.more.mp3
+- A	audio/bcn/pt/Q26722833.hook.mp3
+- A	audio/bcn/pt/Q26722833.more.mp3
+- A	audio/bcn/pt/Q26821310.hook.mp3
+- A	audio/bcn/pt/Q26821310.more.mp3
+- A	audio/bcn/pt/Q26821344.hook.mp3
+- A	audio/bcn/pt/Q26821344.more.mp3
+- A	audio/bcn/pt/Q26836433.hook.mp3
+- A	audio/bcn/pt/Q26836433.more.mp3
+- A	audio/bcn/pt/Q26836770.hook.mp3
+- A	audio/bcn/pt/Q26836770.more.mp3
+- A	audio/bcn/pt/Q28125554.hook.mp3
+- A	audio/bcn/pt/Q28125554.more.mp3
+- A	audio/bcn/pt/Q28710750.hook.mp3
+- A	audio/bcn/pt/Q28710750.more.mp3
+- A	audio/bcn/pt/Q28711434.hook.mp3
+- A	audio/bcn/pt/Q28711434.more.mp3
+- A	audio/bcn/pt/Q30037349.hook.mp3
+- A	audio/bcn/pt/Q30037349.more.mp3
+- A	audio/bcn/pt/Q37517457.hook.mp3
+- A	audio/bcn/pt/Q37517457.more.mp3
+- A	audio/bcn/pt/Q47166688.hook.mp3
+- A	audio/bcn/pt/Q47166688.more.mp3
+- M	audio/bcn/pt/Q47170395.hook.mp3
+- M	audio/bcn/pt/Q47170395.more.mp3
+- A	audio/bcn/pt/Q47170515.hook.mp3
+- A	audio/bcn/pt/Q47170515.more.mp3
+- A	audio/bcn/pt/Q47170521.hook.mp3
+- A	audio/bcn/pt/Q47170521.more.mp3
+- A	audio/bcn/pt/Q47170824.hook.mp3
+- A	audio/bcn/pt/Q47170824.more.mp3
+- A	audio/bcn/pt/Q47170845.hook.mp3
+- A	audio/bcn/pt/Q47170845.more.mp3
+- A	audio/bcn/pt/Q47171092.hook.mp3
+- A	audio/bcn/pt/Q47171092.more.mp3
+- A	audio/bcn/pt/Q5638091.hook.mp3
+- A	audio/bcn/pt/Q5638091.more.mp3
+- M	audio/bcn/pt/Q5755089.hook.mp3
+- M	audio/bcn/pt/Q5755089.more.mp3
+- A	audio/bcn/pt/Q60166658.hook.mp3
+- A	audio/bcn/pt/Q60166658.more.mp3
+- A	audio/bcn/pt/Q6034057.hook.mp3
+- A	audio/bcn/pt/Q6034057.more.mp3
+- A	audio/bcn/pt/Q63536451.hook.mp3
+- A	audio/bcn/pt/Q63536451.more.mp3
+- A	audio/bcn/pt/Q8341599.hook.mp3
+- A	audio/bcn/pt/Q8341599.more.mp3
+- A	audio/bcn/pt/Q8341626.hook.mp3
+- A	audio/bcn/pt/Q8341626.more.mp3
+- A	audio/bcn/pt/Q965351.hook.mp3
+- A	audio/bcn/pt/Q965351.more.mp3
+- A	audio/bcn/pt/Q99459646.hook.mp3
+- A	audio/bcn/pt/Q99459646.more.mp3
+- A	audio/bcn/pt/Q99459905.hook.mp3
+- A	audio/bcn/pt/Q99459905.more.mp3
+- A	docs/guia-lisboa.pt.md
+- D	memoria/places/batches/bcn-r006.hooks.json
+- D	memoria/places/batches/bcn-r006.todo.json
+- D	memoria/places/batches/bcn-r007.hooks.json
+- D	memoria/places/batches/bcn-r007.todo.json
+- D	memoria/places/batches/bcn-r008.hooks.json
+- D	memoria/places/batches/bcn-r008.todo.json
+- D	memoria/places/batches/bcn-r009.hooks.json
+- D	memoria/places/batches/bcn-r009.todo.json
+- M	memoria/places/bcn.hooks.json
