@@ -44,10 +44,10 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 
 | `type` | When | Extra columns |
 |---|---|---|
-| `start` | Start/continue pressed | `thresholds` (a/b/c), `radius`, `osm_no_text`, `voice` |
+| `start` | Start/continue pressed | `thresholds` (a/b/c), `radius`, `osm_no_text`, `voice`, `gap_s` (v3.9: quiet seconds after each story; 20 with real GPS, 20 ÷ simulation speed in simulation) |
 | `stop` | Pause pressed | — |
 | `fetch` | A data source finished (or failed) | `fetch_src` (wiki/osm), `fetch_via` (live/cache), `fetch_ms`, `fetch_new`, `fetch_l0..fetch_l3`, `coverage_m`, `fetch_err` |
-| `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual; `missed` = played from the missed list, v3.6), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3) |
+| `narrated` | A story started. From v3 this is the **short hook** only (2 sentences, ≤ 260 characters) | `trigger` (auto/manual; `missed` = played from the missed list, v3.6), `cue` (1 on the first wiki story of a session, when the voice adds "Quer mais? Toque em Conta mais."; v3), `queue_n` (v3.9, auto only: stories waiting in the queue when this one was picked) |
 | `finished` | A story (or a "Conta mais" part) played to the end | `trigger`, `ok` (1 = voice ended normally), `listen_s`, `chars` (from v3: characters actually spoken in that turn), `part` (v3.8: set when it closes a "Conta mais" part; 0 = the "nothing more" phrase) |
 | `like` / `dislike` | Buttons | — |
 | `skip` | Skip button. v3.6: also logged with `trigger` = `replaced` when "Ouvir agora" (map or missed list) cuts the story that was playing | `trigger` (only `replaced`) |
@@ -55,6 +55,9 @@ CSV columns are the union of keys in first-seen order. Every row has the base co
 | `deeper` | "Conta mais" (v3; "Quero mais deste" before). v3: plays the next short part (≤ 320 characters); v2: re-read a longer extract | `trigger`, `part` (1, 2, … per story; v3) |
 | `layer_toggle` | A layer switched on or off. v3–v3.7: the depth control could switch several at once (one event per layer); v3.8: one tap, one layer (D31) | `layer`, `on` (true/false) |
 | `hidden` / `visible` | v3.8: during a walk, the app left the screen / came back (browser in the background gets no GPS) | `away_s` on `visible` (seconds away) |
+| `dwell` | v3.9 (D34): the person stood still near the story (all GPS fixes of the last ≥ 8 s within 6 m of each other, ≤ 40 m from the story) while it played or up to 30 s after it ended. Once per story; **logged only, nothing changes in the app** | `dwell_s` (seconds still), `phase` (`playing` / `after`) |
+| `welcome` | v3.9 (D35): the welcome screen was closed | `action` (`start` = "Começar passeio" there; `later` = "Ver o mapa antes") |
+| `summary` | v3.9 (D35): "Ver seu passeio" opened the walk summary | `walk_m` (metres walked since the city was chosen, jumps > 200 m left out), `run_s` (seconds walking, pauses left out), `stories` (distinct stories heard) |
 | `settings` | Settings applied | `radius`, `thresholds`, `osm_no_text`, `voice` |
 | `teleport` | Map tapped in simulation | — |
 
@@ -82,3 +85,9 @@ Filter by `app`. In **v3** a `narrated` story is a short hook and depth comes fr
 - `finished` after a `deeper` is the end of a "Conta mais" part, not of the story; completion counts only a `finished` whose previous event for that story was `narrated` (`analisa.py` does this, also for older CSVs).
 - `hidden` / `visible`: sum `away_s` per session to see how much of a walk ran without GPS.
 
+
+### v3.9 notes (D34, D35)
+- **Pacing changed:** 20 s of quiet after a story ends (was 0.8 s), and the next story is the one from the **least-played layer** in the queue (ties: nearest), not icons first. So in dense areas fewer stories play and more go to `missed`, spread across layers. Rates per layer are comparable within v3.9 only; do not mix v3.8 and v3.9 rows (the pilot CSV is v3.8).
+- "Pular" and "Não curti" still play the next story at once (the person asked to move on); only a story that ends by itself starts the quiet gap.
+- `missed` per layer is now meaningful for H3: with icons-first, it was almost all layer 3 (UX study §2.2).
+- `dwell` ÷ `narrated` per layer is printed by `analisa.py` ("parou_perto"); it is a hint of interest that needs no tap. GPS jitter at walking pace can hide a stop or invent one; read it with the session notes.

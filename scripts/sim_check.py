@@ -152,8 +152,25 @@ def run(args):
                 page.wait_for_load_state("domcontentloaded")
                 page.evaluate("localStorage.clear()")
                 if scheme == "light" and city == "lis":
+                    # v3.9 (D35): the welcome screen shows once, and "Ver o mapa antes" closes it for good.
+                    page.reload()
+                    page.wait_for_timeout(300)
+                    if not page.evaluate("document.getElementById('dlgWelcome').open"):
+                        fails.append("first visit: welcome screen not shown")
+                    if shots:
+                        page.screenshot(path=str(shots / "welcome-light.png"))
+                    page.click("#btnWelcomeLater")
+                    page.reload()
+                    page.wait_for_timeout(300)
+                    if page.evaluate("document.getElementById('dlgWelcome').open"):
+                        fails.append("welcome screen shown again after 'Ver o mapa antes'")
+                    if not page.evaluate("S.log.some(e=>e.type==='welcome'&&e.action==='later')"):
+                        fails.append("welcome: no 'welcome' event with action=later")
+                    notes.append("welcome: shown once, closed, logged")
+                    page.evaluate("localStorage.clear()")
+                if scheme == "light" and city == "lis":
                     # D31: layers are independent again; a saved set with gaps loads as it is.
-                    page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({layers:[1,3]}))""")
+                    page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({layers:[1,3]})); localStorage.setItem('camadas.welcomed','true')""")
                     page.reload()
                     page.wait_for_timeout(300)
                     got = page.evaluate("[...S.activeLayers].sort()")
@@ -161,7 +178,7 @@ def run(args):
                         fails.append(f"saved layers [1,3] loaded as {got}, expected [1,3]")
                     page.evaluate("localStorage.clear()")
                 # Run the routes in Portuguese (the default follows the device language).
-                page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({lang:'pt'}))""")
+                page.evaluate("""localStorage.setItem('camadas.settings', JSON.stringify({lang:'pt'})); localStorage.setItem('camadas.welcomed','true')""")
                 page.reload()
                 page.wait_for_timeout(500)
                 if scheme == "light" and city == "lis":
@@ -280,6 +297,24 @@ def run(args):
                 # The short walk rarely drops one, so queue a far, unheard story and let check() drop it.
                 page.evaluate("""(()=>{ const p=[...S.pois.values()].find(p=>!S.heard.has(p.key)&&p.src==='mem'
                     &&dist(S.pos,[p.lat,p.lon])>S.radius*5); if(p){ S.queue.push(p); check() } })()""")
+                if scheme == "light" and city == "bcn":
+                    # v3.9 (D34): the next story is the least-played layer in the queue, not the icon.
+                    r = page.evaluate("""(()=>{ const ps=[...S.pois.values()]; const a=ps.find(p=>p.layer===0), b=ps.find(p=>p.layer===3);
+                        if(!a||!b) return null; const keep=[S.queue,S.played]; S.queue=[a,b]; S.played=[0,5,5,1];
+                        const first=pickNext().layer; S.played=[3,5,5,1]; S.queue=[a,b]; const second=pickNext().layer;
+                        S.queue=keep[0]; S.played=keep[1]; return [first,second] })()""")
+                    if r is not None and r != [0, 3]:
+                        fails.append(f"pickNext: expected layer 0 then 3 by play counts, got {r}")
+                    notes.append(f"pickNext by layer balance: {r}")
+                    # v3.9 (D34): standing still near the story logs one dwell event.
+                    r = page.evaluate("""(()=>{ clearInterval(S.simTimer); const p=[...S.pois.values()].find(p=>p.src==='mem');
+                        S.pos=[p.lat,p.lon]; S.watch={p,endAt:Date.now(),done:false};
+                        S.fixes=[{t:Date.now()-10000,lat:p.lat,lon:p.lon},{t:Date.now()-5000,lat:p.lat+0.00002,lon:p.lon}];
+                        checkDwell(); checkDwell();
+                        return S.log.filter(e=>e.type==='dwell').map(e=>[e.key===p.key,e.phase,e.dwell_s]) })()""")
+                    if len(r) != 1 or not r[0][0] or r[0][1] != "after" or r[0][2] < 8:
+                        fails.append(f"dwell: expected one event after the story, got {r}")
+                    notes.append(f"dwell: {r}")
                 n_missed = page.evaluate("S.missed.size")
                 if not n_missed:
                     fails.append(f"{scheme}/{city}: a story dropped from the queue did not go to missed")
@@ -299,6 +334,31 @@ def run(args):
                 notes.append(f"{scheme}/{city}: missed={n_missed}")
                 page.click("#btnStop")
                 page.wait_for_timeout(300)
+                # v3.9 (D35): after a pause, "Ver seu passeio" opens the summary (route, layers, deepest story).
+                if not page.is_visible("#btnSummary"):
+                    fails.append(f"{scheme}/{city}: no 'Ver seu passeio' after the pause")
+                else:
+                    page.click("#btnSummary")
+                    page.wait_for_timeout(200)
+                    r = page.evaluate("""({open:document.getElementById('dlgSummary').open, bars:document.querySelectorAll('#sumBars div').length,
+                        line:document.getElementById('sumLine').textContent, deep:document.getElementById('sumDeep').textContent,
+                        route:document.querySelectorAll('#sumRoute polyline, #sumRoute circle').length,
+                        ev:S.log.filter(e=>e.type==='summary').length})""")
+                    if not (r["open"] and r["bars"] == 4 and r["ev"] == 1 and r["route"] > 0 and "km" in r["line"]):
+                        fails.append(f"{scheme}/{city}: summary incomplete: {r}")
+                    if shots:
+                        page.screenshot(path=str(shots / f"summary-{city}-{scheme}.png"))
+                    w = page.evaluate("(()=>{const d=document.getElementById('dlgSummary'); return d.scrollWidth-d.clientWidth})()")
+                    if w > 1:
+                        fails.append(f"{scheme}/{city}: summary dialog {w}px wider than its box")
+                    page.click("#btnCloseSum")
+                    notes.append(f"{scheme}/{city}: summary '{r['line']}' / '{r['deep']}'")
+                if scheme == "light" and city == "lis":
+                    page.click("#btnSettings")
+                    w = page.evaluate("(()=>{const d=document.getElementById('dlgSettings'); return d.scrollWidth-d.clientWidth})()")
+                    if w > 1:
+                        fails.append(f"settings dialog {w}px wider than its box at 375 px")
+                    page.click("#btnCloseSettings")
                 log = page.evaluate("JSON.parse(localStorage.getItem('camadas.log')||'[]')")
                 header = page.evaluate("toCsv(S.log).split('\\n')[0].split(',')")
                 audio_urls = page.evaluate("window.__audio||[]")
@@ -349,6 +409,25 @@ def run(args):
                     fails.append(f"{scheme}/{city}: no story played from the city memory")
                 elif not all(str(e.get("key", "")).startswith("m:Q") for e in mem):
                     fails.append(f"{scheme}/{city}: memory stories without a Wikidata key")
+                # v3.9 (D34): an automatic story never starts during the quiet gap after the previous one.
+                gap_s = next((float(e["gap_s"]) for e in by("start") if e.get("gap_s") not in (None, "")), None)
+                if gap_s is None:
+                    fails.append(f"{scheme}/{city}: start event without gap_s")
+                else:
+                    from datetime import datetime
+                    ts = lambda e: datetime.fromisoformat(e["t"].replace("Z", "+00:00")).timestamp()
+                    last_end, short = None, 0
+                    for e in log:
+                        if e["type"] in ("finished",):
+                            last_end = ts(e)
+                        elif e["type"] in ("skip", "dislike", "stop"):
+                            last_end = None
+                        elif e["type"] == "narrated":
+                            if e.get("trigger") == "auto" and last_end is not None and ts(e) - last_end < gap_s - 0.15:
+                                short += 1
+                            last_end = None
+                    if short:
+                        fails.append(f"{scheme}/{city}: {short} automatic stories started inside the {gap_s}s gap")
                 apps = {e.get("app") for e in log}
                 real_errors = [e for e in errors if "net::ERR" not in e and "Failed to load resource" not in e]
                 if real_errors:

@@ -213,3 +213,20 @@ Balthazar's answers:
 - Rule (skills `city-memory`, `memory-batch`): a friend who lives here, spoken rhythm, one surprising fact told well, no closing question, plain words, no new facts. Entries rewritten this way carry `"style": 2`; `memory.py check` fails a style-2 hook that ends with "?".
 - Pipeline: `memory.py rewrite-plan <city>` makes rewrite batches `<city>-rNNN` nearest the walk first (the walk as walked in the pilot); `merge` replaces the entries. Order: rewrite before generating audio, so audio is not made twice.
 - First batch `bcn-r001` (16 places along the walk) written by Claude and merged; `reviewed` stays false for Balthazar.
+
+### D34. Pacing: 20 s of quiet, layers take turns, "dwell" logged; Barcelona session route rewritten first (v3.9)
+- Balthazar's answers (2026-12-03, by phone) to the open questions of `docs/UX-STUDY-2026-12.md` §6: (1) yes, rewrite the Barcelona **session route** in style 2 and change the pacing **before** the participant sessions; (2) **20 s of silence** between stories; (3) the native shell only if the test says continue; (4) the `dwell` log, the welcome screen and the walk summary all before the Lisbon tester.
+- **[Measured]** why (UX study §2.1–2.2): 0 of 92 stories near the Barcelona session route were in style 2 (89 quiz endings) while Lisbon's were 16 of 16; a simulation of the queue gave ~65 % talk time in the Gòtic vs ~19 % in Lisbon, with the dropped stories all of layer 3 because the queue put icons first.
+- v3.9: after a story ends by itself, 20 s of quiet (`GAP_MS`; in simulation divided by the simulation speed); "Pular" and "Não curti" still go straight to the next. The queue no longer sorts icons first: `pickNext()` takes the story of the **layer played least so far in this session**, ties by distance. The study proposed "rotation or random among layers"; least-played is the agent's choice of rotation, because it also balances exposure per layer, which is what H3 compares.
+- `dwell` (UX study P3): logged when the person stands still near the story, during it or up to 30 s after; **no behaviour change**. If dwell after a hook turns out common, it becomes a hands-free "Conta mais" after the test.
+- P1 (session-route rewrite + audio) is a separate PR (city memory batches); its audio is generated on the Mac (D32).
+- Undo: `GAP_MS = 800` and restore the layer-first sort in `check()` / `S.queue.shift()` in `next()` (v3.8, `84bd75a`).
+
+### D35. Welcome screen and walk summary (v3.9)
+- Balthazar (2026-12-03): both before the Lisbon tester (answer 4 above). UX study P5 and P9.
+- **Welcome:** shown once on first open: three lines (earphones, the four layers, "Conta mais") and "Começar passeio", the same `start()` (asks location and unlocks audio on the iPhone in one tap); "Ver o mapa antes" closes it. During the test it also says to keep the screen on (web apps lose GPS with the screen off, D31). Reopen from Ajustes › Como funciona. Logged as `welcome`.
+- **Summary ("Ver seu passeio"):** a button that appears when the walk is paused; never opens by itself, so in the sessions the interviewer shows it only **after** the free-recall question (C3). Shows time, distance, a small drawing of the route with the stories heard in their layer colour, stories per layer, the deepest one, the missed ones to hear later, and Share where the phone supports it. Logged as `summary`. While paused, the missed-stories button moves into the summary (the top row has room for two buttons at 375 px).
+- The walked route is also drawn on the map, faintly, while walking.
+- Ajustes no longer overflows a 375 px screen (**[Measured]** was 22 px wider than its box at v3.8, 32 px with the new button; 0 now).
+- Undo: remove `dlgWelcome` / `dlgSummary` and their handlers; the CSV keeps the event types for old rows.
+

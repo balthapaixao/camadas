@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-03 17:55 UTC · by balthazar via Claude Opus 5.5 (claude.ai) · checkpoint `handoff/checkpoints/2026-12-03-1751_balthazar_claude_ux-study.md`
+Last updated: 2026-12-03 19:30 UTC · by balthazar via Claude Opus 5.5 (claude.ai) · checkpoint `handoff/checkpoints/2026-12-03-1926_balthazar_claude_v39-pacing-welcome-summary.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -8,26 +8,27 @@ One page. Rewrite (do not append) at the end of every session.
 Field prototype + field test. The app speaks only from the city memory (D26), so memory coverage = product. Barcelona: Balthazar's own walk Poble Sec → Balmes first (D28), then the participant sessions as planned (D29). First pilot walk done (2026-12-02); fixes in D31, shipped in v3.8.
 
 ## Live
-- App: https://balthapaixao.github.io/camadas/ — **v3.8** on `main`. Memory: Lisbon 203 places with text, Barcelona 1,732; `reviewed: false`.
+- App: https://balthapaixao.github.io/camadas/ — **v3.8** on `main`; **v3.9** in PR (D34, D35). UX study merged (`docs/UX-STUDY-2026-12.md`, PR #36); Balthazar answered its questions (D34). Memory: Lisbon 203 places with text, Barcelona 1,732; `reviewed: false`.
 - **Lisbon complete in style 2**: all 144 places with text, Kokoro audio in pt, en and es (PRs #31, #32).
 - Barcelona style 2 on `main`: 16 walk places with audio; 139 places in style 2 with audio after `audio-bcn-2` (PRs #33, #34). Kokoro runs on the Mac (`.venv-tts`, Python 3.12.14).
 
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/ux-study` | balthazar | UX study: `docs/UX-STUDY-2026-12.md`, sketches `docs/ux/`, backlog 18–25. Docs only | PR, read §0 and §6, merge |
+| `balthazar/pacing-onboarding-summary` | balthazar | **v3.9** (D34, D35): 20 s quiet, layers take turns, `dwell` log, welcome screen, "Ver seu passeio" | PR: check the preview on the iPhone, merge |
+| `balthazar/bcn-session-route` | balthazar | P1: style-2 rewrite of the Barcelona session route (Pl. Catalunya → Born) | in progress |
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Read the UX study §0 and §6, answer its four questions, merge `ux-study`; send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
-| 1b | If agreed: **P1** rewrite the Barcelona **session route** in style 2 (0 of 92 nearby stories rewritten, 89 quiz) + audio; **P2** pacing rule and **P3** `dwell` log before the participant sessions | any agent + balthazar | before the sessions |
+| 1 | Check v3.9 on the iPhone (preview link in the PR), merge; then send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
+| 1b | **P1**: merge the Barcelona session-route rewrite, then `tts.py bcn` on the Mac for its audio | any agent + balthazar | before the sessions |
 | 2 | Lisbon tester walks Baixa → Chiado (code `L0`) and sends the CSV | Lisbon tester | no date |
 | 3 | Walk Poble Sec → Balmes again | balthazar | any time |
 | 4 | More bcn batches: `rewrite-plan bcn --size 16 --max 4 --start 10` (~1,060 places left) | Claude / tools in parallel | any time |
 | 5 | **Backlog 17**: memory along the rest of the walk (Aragó → Pl. Kennedy) | any agent + balthazar | any time |
 | 6 | Participant sessions (D29), Barcelona and Lisbon: re-plan, recruit | balthazar | after the walk works |
 ## Open questions
-- UX study (`docs/UX-STUDY-2026-12.md` §6): P1/P2 before the Barcelona sessions? Quiet ~20 s between stories? Native shell now or only if the test says continue? Which of P3/P5/P9 before the Lisbon tester? (balthazar)
+- v3.9 picks the least-played layer first (D34). Keep it, or plain nearest-first? (balthazar)
 - Lisbon: field test by a person who lives there (Balthazar, 2026-12-02), route Baixa → Chiado, no dates. Will that person also run the 5 Lisbon sessions? (balthazar)
 - Description-only houses: always `skip`, or one line about what to look at? (balthazar)
 - Voices: Dora (f) or Alex (m) for pt/es; Heart (US) or Emma (UK) for en? (balthazar)
