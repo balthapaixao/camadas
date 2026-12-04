@@ -219,9 +219,12 @@ def cmd_rewrite_plan(a):
     for f in SOURCES.glob(f"{a.city}-*.json"):
         for pid in load(f).get("places", {}): src[pid] = f.name
     byid = {p["id"]: p for p in facts["places"]}
-    walk = CITY[a.city].get("walk") or CITY[a.city]["route"]
+    # --along route: the participant-session route (D29, D34) instead of Balthazar's walk.
+    walk = CITY[a.city]["route"] if a.along == "route" else (CITY[a.city].get("walk") or CITY[a.city]["route"])
     todo = [pid for pid, h in hooks.items() if not h.get("skip") and h.get("style") != STYLE
             and pid not in planned and pid in byid]
+    if a.within:
+        todo = [pid for pid in todo if dist_to_route((byid[pid]["lat"], byid[pid]["lon"]), walk) <= a.within]
     todo.sort(key=lambda pid: (round(dist_to_route((byid[pid]["lat"], byid[pid]["lon"]), walk)), -byid[pid]["total"]))
     nums = [int(m.group(1)) for f in BATCHES.glob(f"{a.city}-r*.json") if (m := re.search(r"-r(\d+)\.", f.name))]
     # ponytail: merge deletes batch files, so numbering restarts after a merge; pass --start (next free number, see git log) until merge keeps a record
@@ -344,7 +347,9 @@ def main():
     p = sp.add_parser("check"); p.add_argument("files", nargs="*"); p.set_defaults(f=cmd_check)
     p = sp.add_parser("rewrite-plan"); p.add_argument("city", choices=CITY); p.add_argument("--size", type=int, default=20)
     p.add_argument("--max", type=int, default=0)
-    p.add_argument("--start", type=int, default=0, help="first batch number (needed after a merge removed earlier batches)"); p.set_defaults(f=cmd_rewrite_plan)
+    p.add_argument("--start", type=int, default=0, help="first batch number (needed after a merge removed earlier batches)")
+    p.add_argument("--along", choices=["walk", "route"], default="walk", help="order by Balthazar's walk (default) or by the session route")
+    p.add_argument("--within", type=int, default=0, help="only places within N metres of that line"); p.set_defaults(f=cmd_rewrite_plan)
     p = sp.add_parser("merge"); p.add_argument("city", choices=CITY); p.set_defaults(f=cmd_merge)
     p = sp.add_parser("status"); p.add_argument("city", nargs="?", choices=CITY); p.set_defaults(f=cmd_status)
     a = ap.parse_args()
