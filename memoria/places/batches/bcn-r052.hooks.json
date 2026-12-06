@@ -1,0 +1,417 @@
+{
+ "batch": "bcn-r052",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q2549147": {
+   "title": {
+    "en": "La Rambla | Drassanes station",
+    "pt": "Estação La Rambla | Drassanes",
+    "es": "Estación La Rambla | Drassanes"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Under the old city gate of Santa Madrona lies the metro station closest to the port. It opened on the fourteenth of December 1968, called Atarazanas, the Spanish word for shipyards.",
+    "more": "It took the Catalan name Drassanes in 1982, and La Rambla Drassanes in 2022. Being low and near the sea, it has flooded in the past, and it was completely rebuilt in 2007."
+   },
+   "pt": {
+    "hook": "Debaixo do antigo portal de Santa Madrona fica a estação de metrô mais perto do porto. Abriu em quatorze de dezembro de 1968, com o nome de Atarazanas, estaleiros em espanhol.",
+    "more": "Ganhou o nome catalão Drassanes em 1982, e La Rambla Drassanes em 2022. Por ser baixa e perto do mar, já sofreu inundações, e foi totalmente reconstruída em 2007."
+   },
+   "es": {
+    "hook": "Bajo el antiguo portal de Santa Madrona está la estación de metro más cercana al puerto. Abrió el catorce de diciembre de 1968 con el nombre de Atarazanas.",
+    "more": "Tomó el nombre catalán Drassanes en 1982, y La Rambla Drassanes en 2022. Por estar baja y cerca del mar, se ha inundado alguna vez, y se reconstruyó por completo en 2007."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_La_Rambla_-_Drassanes",
+    "https://en.wikipedia.org/wiki/Drassanes_station"
+   ],
+   "confidence": "high (ca/en agree on 1968 opening and renames)"
+  },
+  "Q21903391": {
+   "title": {
+    "en": "Caixa d'Estalvis i Mont de Pietat seat",
+    "pt": "Sede da Caixa d'Estalvis i Mont de Pietat",
+    "es": "Sede de la Caixa d'Estalvis i Mont de Pietat"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Jaume",
+   "en": {
+    "hook": "Plaça de Sant Jaume. This was the headquarters of the city's savings bank and pawn office, designed in 1899 by August Font and finished in 1902.",
+    "more": "It stands where the old Taula de Comuns Dipòsits, the city's deposit bank, once was, and it won the prize for artistic buildings the following year. The bank moved out in 1973, and the Generalitat bought the building in 1998."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Jaume. Esta era a sede da caixa de poupança e monte de piedade da cidade, projetada em 1899 por August Font e pronta em 1902.",
+    "more": "Fica onde antes era o antigo banco de depósitos da cidade, e ganhou o prêmio de edifícios artísticos no ano seguinte. O banco saiu em 1973, e a Generalitat comprou o prédio em 1998."
+   },
+   "es": {
+    "hook": "Plaça de Sant Jaume. Esta era la sede de la Caja de Ahorros y Monte de Piedad de Barcelona, proyectada en 1899 por August Font y terminada en 1902.",
+    "more": "Está donde estuvo la antigua Taula de Comuns Dipòsits, y ganó el concurso de edificios artísticos del año siguiente. La caja se fue en 1973, y la Generalitat compró el edificio en 1998."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Seu_de_la_Caixa_d%27Estalvis_i_Mont_de_Pietat_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q123235289": {
+   "title": {
+    "en": "Immobiliària Catalana building",
+    "pt": "Edifício da Immobiliària Catalana",
+    "es": "Edificio de la Immobiliària Catalana"
+   },
+   "style": 2,
+   "address": "Via Laietana, 28",
+   "en": {
+    "hook": "Via Laietana, number 28. Francesc Cambó ordered this office block in 1925 from Adolf Florensa, at the same time as his own house next door.",
+    "more": "It was the headquarters of his property company, Immobiliària Catalana. From 1927 it also housed the Casa de América of Barcelona."
+   },
+   "pt": {
+    "hook": "Via Laietana, número 28. Francesc Cambó encomendou este prédio de escritórios em 1925 a Adolf Florensa, ao mesmo tempo que a casa dele ao lado.",
+    "more": "Era a sede da sua imobiliária, a Immobiliària Catalana. A partir de 1927 também abrigou a Casa de América de Barcelona."
+   },
+   "es": {
+    "hook": "Via Laietana, número 28. Francesc Cambó encargó este edificio de oficinas en 1925 a Adolf Florensa, a la vez que su propia casa de al lado.",
+    "more": "Era la sede de su inmobiliaria, Immobiliària Catalana. Desde 1927 también acogió la Casa de América de Barcelona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_de_la_Immobili%C3%A0ria_Catalana"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124424588": {
+   "title": {
+    "en": "Casa-fàbrica Faura",
+    "pt": "Casa-fàbrica Faura",
+    "es": "Casa-fábrica Faura"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt, 57",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt, number 57. By 1842 Antoni Faura had a cotton weaving mill here, and in 1850 it had twenty-six looms and fifty-one workers.",
+    "more": "An advert from 1863 promised all kinds of ticking, in every width and price, shipped anywhere. In 1871 he built a new building on the Carrer de Trafalgar side."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt, número 57. Em 1842 Antoni Faura tinha aqui uma tecelagem de algodão, e em 1850 ela tinha vinte e seis teares e cinquenta e um operários.",
+    "more": "Um anúncio de 1863 prometia todo tipo de tecido para colchão, de todas as larguras e preços, com envio para qualquer lugar. Em 1871 ele construiu um prédio novo do lado do Carrer de Trafalgar."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt, número 57. En 1842 Antoni Faura tenía aquí una fábrica de tejidos de algodón, y en 1850 tenía veintiséis telares y cincuenta y un trabajadores.",
+    "more": "Un anuncio de 1863 prometía cutíes de todas clases, anchos y precios, con envíos a todas partes. En 1871 construyó un edificio nuevo en el lado de la calle de Trafalgar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Faura"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1607260": {
+   "title": {
+    "en": "Femme",
+    "pt": "Femme",
+    "es": "Femme"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Jaume",
+   "en": {
+    "hook": "Plaça de Sant Jaume. In the entrance hall of the City Hall stands Femme, a bronze woman by Joan Miró, cast in 1981.",
+    "more": "He gave it to his city in 1983, shortly before he died. Look at the shape: a cone, with two little curved stubs instead of arms."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Jaume. No vestíbulo da prefeitura fica Femme, uma mulher de bronze de Joan Miró, fundida em 1981.",
+    "more": "Ele a deu à sua cidade em 1983, pouco antes de morrer. Repare na forma: um cone, com dois pequenos tocos curvos no lugar dos braços."
+   },
+   "es": {
+    "hook": "Plaça de Sant Jaume. En el vestíbulo del Ayuntamiento está Femme, una mujer de bronce de Joan Miró, fundida en 1981.",
+    "more": "La regaló a su ciudad en 1983, poco antes de morir. Fíjate en la forma: un cono, con dos pequeños muñones curvos en lugar de brazos."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Femme_%28escultura%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q46752158": {
+   "title": {
+    "en": "Granja Vendrell",
+    "pt": "Granja Vendrell",
+    "es": "Granja Vendrell"
+   },
+   "style": 2,
+   "address": "Carrer de Girona, 59",
+   "en": {
+    "hook": "Carrer de Girona, number 59. Demetri Vendrell, who had worked at another famous milk bar, opened this one in 1921.",
+    "more": "The front has been changed, but inside some original things survive: the windows of the mezzanine where the family and workers lived, and wall mirrors with bevelled edges."
+   },
+   "pt": {
+    "hook": "Carrer de Girona, número 59. Demetri Vendrell, que tinha trabalhado em outra leiteria famosa, abriu esta em 1921.",
+    "more": "A fachada foi mudada, mas dentro sobrevivem coisas originais: as janelas da sobreloja onde moravam a família e os empregados, e espelhos de parede com bordas biseladas."
+   },
+   "es": {
+    "hook": "Carrer de Girona, número 59. Demetri Vendrell, que había trabajado en otra granja famosa, abrió esta en 1921.",
+    "more": "La fachada ha cambiado, pero dentro se conservan cosas originales: las ventanas del altillo donde vivían la familia y los trabajadores, y espejos de pared biselados."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Granja_Vendrell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living food shop: confirm still open before naming current trade"
+  },
+  "Q6157296": {
+   "title": {
+    "en": "Urà",
+    "pt": "Urà",
+    "es": "Urano"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Jaume",
+   "en": {
+    "hook": "Plaça de Sant Jaume. Inside the City Hall stands a cast of Urà, by Pau Gargallo, a bronze from 1933.",
+    "more": "It began as sketches of a woman circus rider. Gargallo changed her into a naked man on horseback, and in the last months of his life the horse grew wings."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Jaume. Dentro da prefeitura fica uma cópia de Urà, de Pau Gargallo, um bronze de 1933.",
+    "more": "Começou como esboços de uma amazona de circo. Gargallo a trocou por um homem nu a cavalo, e nos últimos meses de vida dele o cavalo ganhou asas."
+   },
+   "es": {
+    "hook": "Plaça de Sant Jaume. Dentro del Ayuntamiento hay una copia de Urà, de Pau Gargallo, un bronce de 1933.",
+    "more": "Empezó como bocetos de una amazona de circo. Gargallo la cambió por un hombre desnudo a caballo, y en los últimos meses de su vida el caballo ganó alas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ur%C3%A0_%28Pau_Gargallo%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6005997": {
+   "title": {
+    "en": "Matèria i Forma",
+    "pt": "Matèria i Forma",
+    "es": "Materia y Forma"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Jaume",
+   "en": {
+    "hook": "Plaça de Sant Jaume. In a small room off the entrance hall of the City Hall, near the grand staircase, is Matter and Form, by Josep Maria Subirachs.",
+    "more": "Carved in travertine in 1980, it shows Adam and Eve separating out of raw matter, a man and a woman taking shape. Man and woman as opposites or partners run through his whole work. He gave it to the city in 1984."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Jaume. Numa salinha do vestíbulo da prefeitura, perto da escadaria de honra, fica Matéria e Forma, de Josep Maria Subirachs.",
+    "more": "Esculpida em travertino em 1980, mostra Adão e Eva se separando da matéria bruta, um homem e uma mulher tomando forma. Homem e mulher como opostos ou parceiros percorrem toda a obra dele. Ele a deu à cidade em 1984."
+   },
+   "es": {
+    "hook": "Plaça de Sant Jaume. En una pequeña sala del vestíbulo del Ayuntamiento, cerca de la escalera de honor, está Materia y Forma, de Josep Maria Subirachs.",
+    "more": "Tallada en travertino en 1980, muestra a Adán y Eva separándose de la materia, un hombre y una mujer tomando forma. Hombre y mujer como opuestos o complementos recorren toda su obra. La regaló a la ciudad en 1984."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mat%C3%A8ria_i_Forma"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q5658141": {
+   "title": {
+    "en": "Teatre Principal",
+    "pt": "Teatre Principal",
+    "es": "Teatro Principal"
+   },
+   "style": 2,
+   "address": "La Rambla",
+   "en": {
+    "hook": "La Rambla. This is the oldest theatre in the city, founded in 1579 and first built between 1597 and 1603 on land given to the Hospital de la Santa Creu.",
+    "more": "The idea was that ticket money would help pay for the hospital, and the theatre had the sole right to put on plays in the city. It burned in 1787 and was rebuilt several times. It closed for good in February 2017."
+   },
+   "pt": {
+    "hook": "La Rambla. Este é o teatro mais antigo da cidade, fundado em 1579 e construído pela primeira vez entre 1597 e 1603 num terreno doado ao Hospital de la Santa Creu.",
+    "more": "A ideia era que o dinheiro das entradas ajudasse a pagar o hospital, e o teatro tinha a exclusividade das peças na cidade. Pegou fogo em 1787 e foi reconstruído várias vezes. Fechou de vez em fevereiro de 2017."
+   },
+   "es": {
+    "hook": "La Rambla. Es el teatro más antiguo de la ciudad, fundado en 1579 y construido por primera vez entre 1597 y 1603 en un terreno donado al Hospital de la Santa Creu.",
+    "more": "La idea era que las entradas ayudaran a pagar el hospital, y el teatro tenía la exclusiva de las representaciones en la ciudad. Ardió en 1787 y se reconstruyó varias veces. Cerró definitivamente en febrero de 2017."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Principal_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Principal_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Teatre_Principal_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en; privilege year from ca)",
+   "validity": "closed February 2017: confirm current status before use"
+  },
+  "Q117075884": {
+   "title": {
+    "en": "Casa Antoni Brusi i Ferrer",
+    "pt": "Casa Antoni Brusi i Ferrer",
+    "es": "Casa Antoni Brusi i Ferrer"
+   },
+   "style": 2,
+   "address": "Carrer de la Llibreteria, 22",
+   "en": {
+    "hook": "Carrer de la Llibreteria, number 22. Booksellers ran a printing press on this corner from 1676.",
+    "more": "After the war against Napoleon, King Ferdinand the Seventh rewarded the printer Antoni Brusi with the ownership of the Diario de Barcelona. He and his wife, Eulàlia Ferrer, edited it. Their son rebuilt the house in 1849 for the new Carrer de Jaume I."
+   },
+   "pt": {
+    "hook": "Carrer de la Llibreteria, número 22. Livreiros tiveram uma tipografia nesta esquina desde 1676.",
+    "more": "Depois da guerra contra Napoleão, o rei Fernando Sétimo recompensou o impressor Antoni Brusi com a propriedade do Diario de Barcelona. Ele e a esposa, Eulàlia Ferrer, o editaram. O filho reconstruiu a casa em 1849 para a nova Carrer de Jaume I."
+   },
+   "es": {
+    "hook": "Carrer de la Llibreteria, número 22. Unos libreros tuvieron una imprenta en esta esquina desde 1676.",
+    "more": "Tras la guerra contra Napoleón, el rey Fernando Séptimo recompensó al impresor Antoni Brusi con la propiedad del Diario de Barcelona. Él y su esposa, Eulàlia Ferrer, lo editaron. Su hijo reconstruyó la casa en 1849 para la nueva calle de Jaume I."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_Brusi_i_Ferrer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170390": {
+   "title": {
+    "en": "Casa Xuriguer",
+    "pt": "Casa Xuriguer",
+    "es": "Casa Xuriguer"
+   },
+   "style": 2,
+   "address": "La Rambla, 29",
+   "en": {
+    "hook": "La Rambla, number 29. Next to the Teatre Principal stood a college of the Mercedarian friars, founded in 1642 and abandoned in 1827.",
+    "more": "When church property was sold off by the state, Antoni Xuriguer bought this plot in 1842, and in 1847 the architect Francesc Daniel Molina reformed the building and added floors."
+   },
+   "pt": {
+    "hook": "La Rambla, número 29. Ao lado do Teatre Principal ficava um colégio dos frades mercedários, fundado em 1642 e abandonado em 1827.",
+    "more": "Quando o Estado vendeu os bens da Igreja, Antoni Xuriguer comprou este lote em 1842, e em 1847 o arquiteto Francesc Daniel Molina reformou o prédio e o fez subir."
+   },
+   "es": {
+    "hook": "La Rambla, número 29. Junto al Teatre Principal estaba un colegio de los mercedarios, fundado en 1642 y abandonado en 1827.",
+    "more": "Con la desamortización, Antoni Xuriguer compró esta parcela en 1842, y en 1847 el arquitecto Francesc Daniel Molina reformó el edificio y le añadió pisos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Xuriguer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4894418": {
+   "title": {
+    "en": "Filmoteca de Catalunya",
+    "pt": "Filmoteca de Catalunya",
+    "es": "Filmoteca de Catalunya"
+   },
+   "style": 2,
+   "address": "Plaça de Salvador Seguí, 1-9",
+   "en": {
+    "hook": "Plaça de Salvador Seguí, numbers 1 to 9. This is the home of the Catalan film archive. The building opened on the nineteenth of February 2012, with cinemas, exhibitions and a film library.",
+    "more": "It began in 1963 as the Barcelona branch of the Spanish film archive. In 1981, with democracy back, it passed to the Catalan government. The films themselves are kept and restored in Terrassa."
+   },
+   "pt": {
+    "hook": "Plaça de Salvador Seguí, números 1 a 9. Esta é a sede da Filmoteca da Catalunha. O prédio abriu em dezenove de fevereiro de 2012, com salas de cinema, exposições e uma biblioteca de cinema.",
+    "more": "Ela começou em 1963 como filial em Barcelona da filmoteca espanhola. Em 1981, com a volta da democracia, passou para o governo catalão. Os filmes são guardados e restaurados em Terrassa."
+   },
+   "es": {
+    "hook": "Plaça de Salvador Seguí, números 1 a 9. Esta es la sede de la Filmoteca de Catalunya. El edificio se inauguró el diecinueve de febrero de 2012, con salas de cine, exposiciones y biblioteca.",
+    "more": "Empezó en 1963 como delegación en Barcelona de la Filmoteca Nacional. En 1981, recuperada la democracia, pasó a la Generalitat. Las películas se conservan y restauran en Terrassa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Filmoteca_de_Catalu%C3%B1a",
+    "https://en.wikipedia.org/wiki/Filmoteca_de_Catalunya"
+   ],
+   "confidence": "high (es/en agree on 1981 transfer and 2012 seat)",
+   "validity": "living institution; verify director name and programme before quoting"
+  },
+  "Q114067729": {
+   "title": {
+    "en": "Casa-fàbrica Pons",
+    "pt": "Casa-fàbrica Pons",
+    "es": "Casa-fábrica Pons"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt, 59",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt, number 59. Antoni Pons came from a family of textile makers in Manresa, and by marrying Paula Pla in 1850 he took over her father's firm.",
+    "more": "In 1899 he pulled down the old houses here and built new ones, designed by Eduard Mercader. His brother Josep founded the Pons mill village in Puig-reig."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt, número 59. Antoni Pons vinha de uma família de fabricantes têxteis de Manresa, e ao se casar com Paula Pla, em 1850, assumiu a firma do pai dela.",
+    "more": "Em 1899 derrubou as casas velhas daqui e construiu novas, com projeto de Eduard Mercader. O irmão dele, Josep, fundou a colônia Pons em Puig-reig."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt, número 59. Antoni Pons venía de una familia de fabricantes textiles de Manresa, y al casarse con Paula Pla en 1850 pasó a dirigir la empresa de su suegro.",
+    "more": "En 1899 derribó las casas viejas de aquí y construyó otras nuevas, con proyecto de Eduard Mercader. Su hermano Josep fundó la colonia Pons en Puig-reig."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pons"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113481643": {
+   "title": {
+    "en": "Casa-fàbrica Vernis-Cantarell",
+    "pt": "Casa-fàbrica Vernis-Cantarell",
+    "es": "Casa-fábrica Vernis-Cantarell"
+   },
+   "style": 2,
+   "address": "Carrer d'en Mònec, 14",
+   "en": {
+    "hook": "Carrer d'en Mònec, number 14. From the 1770s a wool cloth maker, Vicenç Vernis, kept buying houses here to grow his factory.",
+    "more": "In 1786 the English traveller Joseph Townsend praised it. By 1829 another maker, Lluís Cantarell, ran thirty-two looms here."
+   },
+   "pt": {
+    "hook": "Carrer d'en Mònec, número 14. A partir dos anos 1770 um fabricante de tecidos de lã, Vicenç Vernis, foi comprando casas aqui para aumentar a fábrica.",
+    "more": "Em 1786 o viajante inglês Joseph Townsend a elogiou. Em 1829 outro fabricante, Lluís Cantarell, tinha aqui trinta e dois teares."
+   },
+   "es": {
+    "hook": "Carrer d'en Mònec, número 14. Desde la década de 1770 un fabricante de paños, Vicenç Vernis, fue comprando casas aquí para ampliar su fábrica.",
+    "more": "En 1786 el viajero inglés Joseph Townsend la elogió. En 1829 otro fabricante, Lluís Cantarell, tenía aquí treinta y dos telares."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vernis-Cantarell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q118753436": {
+   "title": {
+    "en": "Casa Laribal",
+    "pt": "Casa Laribal",
+    "es": "Casa Laribal"
+   },
+   "style": 2,
+   "address": "Carrer de l'Avinyó, 11-13",
+   "en": {
+    "hook": "Carrer de l'Avinyó, numbers 11 to 13. In 1902 Josep Laribal, director of the newspaper El Diluvio, asked to build a new home for it here: offices, newsroom and printing works under one roof.",
+    "more": "The design is credited to the city architect Pere Falqués. Laribal died in 1904 without seeing it finished. Later it became a telephone exchange, and today it is a hostel."
+   },
+   "pt": {
+    "hook": "Carrer de l'Avinyó, números 11 a 13. Em 1902 Josep Laribal, diretor do jornal El Diluvio, pediu para construir aqui uma sede nova: escritórios, redação e oficinas de impressão sob o mesmo teto.",
+    "more": "O projeto é atribuído ao arquiteto municipal Pere Falqués. Laribal morreu em 1904 sem vê-lo pronto. Depois virou central telefônica, e hoje é um albergue."
+   },
+   "es": {
+    "hook": "Carrer de l'Avinyó, números 11 a 13. En 1902 Josep Laribal, director del diario El Diluvio, pidió construir aquí una sede nueva: administración, redacción y talleres bajo el mismo techo.",
+    "more": "El proyecto se atribuye al arquitecto municipal Pere Falqués. Laribal murió en 1904 sin verlo acabado. Después fue central telefónica, y hoy es un hostal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Laribal"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "building now a hostel: verify current street use before claiming press or phone history as present activity"
+  },
+  "Q18007461": {
+   "title": {
+    "en": "Mercat de Santa Caterina",
+    "pt": "Mercado de Santa Caterina",
+    "es": "Mercado de Santa Catalina"
+   },
+   "style": 2,
+   "address": "Avinguda de Francesc Cambó",
+   "en": {
+    "hook": "Avinguda de Francesc Cambó. This is the oldest covered market in the city, built from 1844 to 1848 on the land of a convent pulled down in 1837.",
+    "more": "Its classical walls from 1848 still stand, but in 2005 the architects Enric Miralles and Benedetta Tagliabue gave it a new, wavy roof. It reopened on the tenth of May 2005."
+   },
+   "pt": {
+    "hook": "Avinguda de Francesc Cambó. Este é o mercado coberto mais antigo da cidade, construído de 1844 a 1848 no terreno de um convento derrubado em 1837.",
+    "more": "As paredes clássicas de 1848 continuam de pé, mas em 2005 os arquitetos Enric Miralles e Benedetta Tagliabue lhe deram um teto novo, ondulado. Reabriu em dez de maio de 2005."
+   },
+   "es": {
+    "hook": "Avinguda de Francesc Cambó. Es el mercado cubierto más antiguo de la ciudad, construido de 1844 a 1848 en el terreno de un convento derribado en 1837.",
+    "more": "Sus muros clásicos de 1848 siguen en pie, pero en 2005 los arquitectos Enric Miralles y Benedetta Tagliabue le dieron un techo nuevo, ondulado. Reabrió el diez de mayo de 2005."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mercat_de_Santa_Caterina",
+    "https://es.wikipedia.org/wiki/Mercado_de_Santa_Catalina"
+   ],
+   "confidence": "high",
+   "validity": "working market: treat roof remodel date as fixed; hours may change"
+  }
+ }
+}

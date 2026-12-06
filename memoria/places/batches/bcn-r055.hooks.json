@@ -1,0 +1,415 @@
+{
+ "batch": "bcn-r055",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q11939839": {
+   "title": {
+    "en": "Palau Alòs",
+    "pt": "Palau Alòs",
+    "es": "Palacio Alòs"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Baix, 55",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Baix, number 55. A cloth merchant, Pau Amat, put together five medieval plots here between 1603 and 1638.",
+    "more": "His son turned them into a family residence from 1640, in the middle of the Reapers' War. In 1738 it was bought by the man who became the first Marquis of Puertonuevo. Since 2011 the palace has held three spaces for social use."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Baix, número 55. Um comerciante de tecidos, Pau Amat, juntou aqui cinco terrenos medievais entre 1603 e 1638.",
+    "more": "O filho os transformou em residência da família a partir de 1640, em plena Guerra dos Segadores. Em 1738 o comprou o homem que seria o primeiro marquês de Puertonuevo. Desde 2011 o palácio abriga três espaços de uso social."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Baix, número 55. Un comerciante de paños, Pau Amat, reunió aquí cinco parcelas medievales entre 1603 y 1638.",
+    "more": "Su hijo las convirtió en residencia familiar desde 1640, en plena Guerra dels Segadors. En 1738 lo compró el que sería primer marqués de Puertonuevo. Desde 2011 el palacio acoge tres espacios de uso social."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Al%C3%B2s"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "social-use tenants may change: confirm current programmes before use"
+  },
+  "Q124623954": {
+   "title": {
+    "en": "Casa Napoleon",
+    "pt": "Casa Napoleon",
+    "es": "Casa Napoleon"
+   },
+   "style": 2,
+   "address": "La Rambla, 18",
+   "en": {
+    "hook": "La Rambla, number 18. In December 1896 Barcelona's first cinema opened here, and it ran until 1910.",
+    "more": "The building was the studio and home of a photographer, Antonio Fernández, known as Napoleon, opened in 1893. His studio had a half-round gallery of iron and glass, with blue panes at the top and blinds to control the light. Today it holds a sports hall."
+   },
+   "pt": {
+    "hook": "La Rambla, número 18. Em dezembro de 1896 o primeiro cinema de Barcelona abriu aqui, e funcionou até 1910.",
+    "more": "O prédio era o estúdio e a casa de um fotógrafo, Antonio Fernández, chamado Napoleon, inaugurado em 1893. O estúdio tinha uma galeria em meio círculo de ferro e vidro, com vidros azuis em cima e toldos para controlar a luz. Hoje abriga um ginásio."
+   },
+   "es": {
+    "hook": "La Rambla, número 18. En diciembre de 1896 abrió aquí el primer cinematógrafo de Barcelona, que funcionó hasta 1910.",
+    "more": "El edificio era el estudio y la casa de un fotógrafo, Antonio Fernández, llamado Napoleon, inaugurado en 1893. El estudio tenía una galería semicircular de hierro y vidrio, con cristales azules arriba y toldos para regular la luz. Hoy acoge un frontón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Napoleon"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "Frontó Colom sports use: verify current activity"
+  },
+  "Q21903368": {
+   "title": {
+    "en": "Casa Pau de Barnola",
+    "pt": "Casa Pau de Barnola",
+    "es": "Casa Pau de Barnola"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 5-9",
+   "en": {
+    "hook": "Carrer dels Escudellers, numbers 5 to 9. In 1847 Pau de Barnola built a new house at number 9, and then extended it to number 7 in 1852 and to number 5 in 1857.",
+    "more": "Three builders signed the three stages, but the result reads as one building, laid out evenly around a central courtyard with the stair."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, números 5 a 9. Em 1847 Pau de Barnola construiu uma casa nova no número 9, e depois a estendeu ao número 7 em 1852 e ao número 5 em 1857.",
+    "more": "Três construtores assinaram as três etapas, mas o resultado parece um prédio só, organizado em volta de um pátio central com a escada."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, números 5 a 9. En 1847 Pau de Barnola construyó una casa nueva en el número 9, y después la amplió al número 7 en 1852 y al número 5 en 1857.",
+    "more": "Tres constructores firmaron las tres fases, pero el resultado se lee como un solo edificio, ordenado alrededor de un patio central con la escalera."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_de_Barnola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21281785": {
+   "title": {
+    "en": "Palau Moxó",
+    "pt": "Palau Moxó",
+    "es": "Palacio Moxó"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Just",
+   "en": {
+    "hook": "Plaça de Sant Just. This palace belonged to the Castelló family from 1587, and passed by marriage to the Graell family.",
+    "more": "In the eighteenth century Francesc de Graell had it rebuilt for a fixed price of sixteen thousand eight hundred pounds. Later it passed to the Moxó family, and in 1893 they received the title Marquis of Sant Mori. In 2017 it was sold to become luxury flats."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Just. Este palácio era da família Castelló desde 1587 e passou por casamento à família Graell.",
+    "more": "No século dezoito Francesc de Graell o mandou reconstruir por um preço fixo de dezesseis mil e oitocentas libras. Depois passou à família Moxó, que em 1893 recebeu o título de marquês de Sant Mori. Em 2017 foi vendido para virar apartamentos de luxo."
+   },
+   "es": {
+    "hook": "Plaça de Sant Just. Este palacio fue de la familia Castelló desde 1587 y pasó por matrimonio a los Graell.",
+    "more": "En el siglo dieciocho Francesc de Graell lo hizo reconstruir por un precio cerrado de dieciséis mil ochocientas libras. Después pasó a los Moxó, que en 1893 recibieron el título de marqués de Sant Mori. En 2017 se vendió para hacer pisos de lujo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Mox%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "sold in 2017 for luxury flats: confirm public access before promising a visit"
+  },
+  "Q99509415": {
+   "title": {
+    "en": "Font del Bacallà",
+    "pt": "Fonte do Bacallà",
+    "es": "Fuente del Bacallà"
+   },
+   "style": 2,
+   "address": "Carrer de Colomines",
+   "en": {
+    "hook": "Carrer de Colomines. On the back wall of the market is a fountain that recalls the well of the old Santa Caterina convent. People believed its water cured fevers.",
+    "more": "So the water would not be spoiled, people fetched it in a brand new clay jug, and that is why a jug fair was held here. The fountain, by the artist Jacint Todó, opened in November 2006, when the jug fair came back."
+   },
+   "pt": {
+    "hook": "Carrer de Colomines. Na parede dos fundos do mercado há uma fonte que lembra o poço do antigo convento de Santa Caterina. O povo acreditava que a água curava febres.",
+    "more": "Para a água não se contaminar, buscavam-na num cântaro de barro novo, e por isso se fazia aqui uma feira de cântaros. A fonte, do artista Jacint Todó, abriu em novembro de 2006, quando a feira voltou."
+   },
+   "es": {
+    "hook": "Carrer de Colomines. En la pared trasera del mercado hay una fuente que recuerda el pozo del antiguo convento de Santa Caterina. Se creía que su agua curaba las fiebres.",
+    "more": "Para que el agua no se contaminara, se iba a buscarla con un botijo nuevo, y por eso se hacía aquí una feria del càntir. La fuente, del artista Jacint Todó, se inauguró en noviembre de 2006, cuando volvió la feria."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_del_Bacall%C3%A0_%28Santa_Caterina%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q127417959": {
+   "title": {
+    "en": "UPF buildings on the Rambla",
+    "pt": "Edifícios da UPF na Rambla",
+    "es": "Edificios de la UPF en la Rambla"
+   },
+   "style": 2,
+   "address": "La Rambla / Carrer dels Escudellers",
+   "en": {
+    "hook": "Corner of La Rambla and Carrer dels Escudellers. In 1779 an innkeeper hung a painted wooden sign here with a star and a falcon, and the inn became the Fonda del Falcón.",
+    "more": "In 1879 it was rebuilt and reopened. The ground floor was a café, a white marble stair led up, and in the cellars were nineteen billiard tables. Today the building holds the Elisava design school."
+   },
+   "pt": {
+    "hook": "Esquina de La Rambla com Carrer dels Escudellers. Em 1779 um estalajadeiro pendurou aqui uma placa de madeira pintada com uma estrela e um falcão, e a hospedaria virou a Fonda del Falcón.",
+    "more": "Em 1879 foi reconstruída e reaberta. O térreo era um café, uma escada de mármore branco subia aos andares, e no porão havia dezenove mesas de bilhar. Hoje o prédio abriga a escola de design Elisava."
+   },
+   "es": {
+    "hook": "Esquina de La Rambla con Carrer dels Escudellers. En 1779 un fondista colgó aquí un rótulo de madera pintada con una estrella y un halcón, y la fonda pasó a llamarse del Falcón.",
+    "more": "En 1879 se reconstruyó y reabrió. La planta baja era un café, una escalera de mármol blanco subía a los pisos, y en los sótanos había diecinueve mesas de billar. Hoy el edificio acoge la escuela de diseño Elisava."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edificis_de_la_Universitat_Pompeu_Fabra_a_la_Rambla"
+   ],
+   "confidence": "medium (single Catalan source; article truncated before later history)",
+   "validity": "confirm ELISAVA still occupies these Rambla buildings before use",
+   "care": "Civil War use of the building by the POUM is left out; if added, plain fact, no side"
+  },
+  "Q21684222": {
+   "title": {
+    "en": "Carrer del Vidre",
+    "pt": "Carrer del Vidre",
+    "es": "Calle del Vidrio"
+   },
+   "style": 2,
+   "address": "Carrer del Vidre, 1",
+   "en": {
+    "hook": "Carrer del Vidre, number 1. The street takes its name from an old glass workshop. At this number is the oldest herb shop in Barcelona.",
+    "more": "It was first called Linneana, and in 1858 it became supplier to the royal household, hence its name, the King's Herb Shop. Inside, a marble fountain is crowned by a bust that looks like King Charles the Third, but is really the Swedish naturalist Carl Linnaeus, in a wig."
+   },
+   "pt": {
+    "hook": "Carrer del Vidre, número 1. A rua tem o nome de uma antiga oficina de vidro. Neste número fica a loja de ervas mais antiga de Barcelona.",
+    "more": "Primeiro se chamava Linneana, e em 1858 virou fornecedora da casa real, daí o nome, Herboristeria del Rei. Dentro, uma fonte de mármore é coroada por um busto que parece o rei Carlos Terceiro, mas é o naturalista sueco Carl Linnaeus, de peruca."
+   },
+   "es": {
+    "hook": "Carrer del Vidre, número 1. La calle debe su nombre a un antiguo obrador de vidrio. En este número está la herboristería más antigua de Barcelona.",
+    "more": "Primero se llamaba Linneana, y en 1858 fue nombrada proveedora de la casa real, de ahí su nombre, Herboristeria del Rei. Dentro, una fuente de mármol está coronada por un busto que parece de Carlos Tercero, pero es el naturalista sueco Carl von Linné, con peluca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Vidre"
+   ],
+   "confidence": "medium (single Catalan source; oldest claim is from the source)",
+   "validity": "living shop: confirm Herboristeria del Rei still open before use"
+  },
+  "Q81330314": {
+   "title": {
+    "en": "Casa Jacint Vives",
+    "pt": "Casa Jacint Vives",
+    "es": "Casa Jacint Vives"
+   },
+   "style": 2,
+   "address": "Carrer de la Bòria",
+   "en": {
+    "hook": "Carrer de la Bòria. A ribbon maker, Jacint Vives, put this corner property together through several purchases.",
+    "more": "His grandson, a merchant also named Jacint Vives, rebuilt the house in 1786. One arch on the ground floor still opens into a vaulted passage, the Volta d'en Colomines."
+   },
+   "pt": {
+    "hook": "Carrer de la Bòria. Um fabricante de fitas, Jacint Vives, juntou esta propriedade de esquina em várias compras.",
+    "more": "O neto, um comerciante também chamado Jacint Vives, reconstruiu a casa em 1786. Um arco do térreo ainda se abre para uma passagem abobadada, a Volta d'en Colomines."
+   },
+   "es": {
+    "hook": "Carrer de la Bòria. Un fabricante de cintas, Jacint Vives, reunió esta finca de esquina con varias compras.",
+    "more": "Su nieto, un comerciante también llamado Jacint Vives, reconstruyó la casa en 1786. Un arco de la planta baja aún se abre a un pasaje abovedado, la Volta d'en Colomines."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Jacint_Vives"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903371": {
+   "title": {
+    "en": "Església de l'Esperança",
+    "pt": "Igreja de l'Esperança",
+    "es": "Iglesia de l'Esperança"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Just",
+   "en": {
+    "hook": "Plaça de Sant Just. In 1740 the military governor of Barcelona founded a religious brotherhood of Our Lady of Hope here.",
+    "more": "In 1749 it decided to set up a pawn bank, on the model of the one in Madrid, and King Ferdinand the Sixth approved it in 1751. Inside is a small church with Baroque side chapels. Since 2013 a foundation here runs a shelter for vulnerable young women next door."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Just. Em 1740 o governador militar de Barcelona fundou aqui uma congregação de Nossa Senhora da Esperança.",
+    "more": "Em 1749 ela decidiu criar um monte de piedade, uma casa de penhores, no modelo do de Madri, e o rei Fernando Sexto o aprovou em 1751. Dentro há uma igrejinha com capelas laterais barrocas. Desde 2013 uma fundação daqui mantém ao lado um abrigo para mulheres jovens vulneráveis."
+   },
+   "es": {
+    "hook": "Plaça de Sant Just. En 1740 el gobernador militar de Barcelona fundó aquí una congregación de Nuestra Señora de la Esperanza.",
+    "more": "En 1749 decidió crear un Monte de Piedad, a ejemplo del de Madrid, y el rey Fernando Sexto lo aprobó en 1751. Dentro hay una pequeña iglesia con capillas laterales barrocas. Desde 2013 una fundación tiene al lado un centro de acogida para mujeres jóvenes vulnerables."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_l%27Esperan%C3%A7a_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100427": {
+   "title": {
+    "en": "Casa-fàbrica Saguí",
+    "pt": "Casa-fábrica Saguí",
+    "es": "Casa-fábrica Saguí"
+   },
+   "style": 2,
+   "address": "La Rambla, 12-16",
+   "en": {
+    "hook": "La Rambla, numbers 12 to 16. In 1767 a merchant, Josep Francesc Saguí, took two houses with gardens here, beside the old city wall, and built a factory for printed cotton cloth.",
+    "more": "In 1768 it had twenty-five looms, and a year later forty-eight. In 1776 that stretch of wall was pulled down to make the Rambla a straight boulevard, and new buildings had to follow its rules."
+   },
+   "pt": {
+    "hook": "La Rambla, números 12 a 16. Em 1767 um comerciante, Josep Francesc Saguí, ficou com duas casas com horta aqui, junto à antiga muralha, e construiu uma fábrica de tecido de algodão estampado.",
+    "more": "Em 1768 ela tinha vinte e cinco teares, e um ano depois quarenta e oito. Em 1776 aquele trecho da muralha foi derrubado para fazer da Rambla um bulevar reto, e os prédios novos tinham de seguir as regras dele."
+   },
+   "es": {
+    "hook": "La Rambla, números 12 a 16. En 1767 un comerciante, Josep Francesc Saguí, se quedó con dos casas con huerto aquí, junto a la vieja muralla, y construyó una fábrica de indianas.",
+    "more": "En 1768 tenía veinticinco telares, y un año después cuarenta y ocho. En 1776 se derribó ese tramo de muralla para hacer de la Rambla un bulevar recto, y los edificios nuevos tuvieron que seguir sus normas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sagu%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q123943424": {
+   "title": {
+    "en": "Casa Ramon de Càrcer",
+    "pt": "Casa Ramon de Càrcer",
+    "es": "Casa Ramon de Càrcer"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 6",
+   "en": {
+    "hook": "Carrer dels Escudellers, number 6. In the 1780s Marià de Càrcer made a door narrower here, widened the main entrance and added two balconies.",
+    "more": "In 1847 his grandson, Ramon de Càrcer, pulled the house down and had the architect Joan Soler i Mestres build it anew."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, número 6. Nos anos 1780 Marià de Càrcer estreitou uma porta aqui, alargou o portal principal e acrescentou duas varandas.",
+    "more": "Em 1847 o neto, Ramon de Càrcer, derrubou a casa e pediu ao arquiteto Joan Soler i Mestres que a construísse de novo."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, número 6. En la década de 1780 Marià de Càrcer estrechó una puerta aquí, ensanchó el portal principal y añadió dos balcones.",
+    "more": "En 1847 su nieto, Ramon de Càrcer, derribó la casa y encargó al arquitecto Joan Soler i Mestres construirla de nuevo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ramon_de_C%C3%A0rcer"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18005344": {
+   "title": {
+    "en": "Palau Requesens",
+    "pt": "Palau Requesens",
+    "es": "Palacio Requesens"
+   },
+   "style": 2,
+   "address": "Carrer del Bisbe Caçador, 3",
+   "en": {
+    "hook": "Carrer del Bisbe Caçador, number 3. This palace leans against the Roman wall. It is called the Requesens palace, but it never belonged to that family: the name is a mix-up by historians.",
+    "more": "A deed of 1551 shows that a duke sold the houses here to a knight, Pere Caçador. Today it is the home of the Royal Academy of Good Letters, and of the Gallery of Illustrious Catalans."
+   },
+   "pt": {
+    "hook": "Carrer del Bisbe Caçador, número 3. Este palácio se apoia na muralha romana. É chamado palácio Requesens, mas nunca pertenceu a essa família: o nome é uma confusão dos historiadores.",
+    "more": "Uma escritura de 1551 mostra que um duque vendeu as casas daqui a um cavaleiro, Pere Caçador. Hoje é a sede da Real Academia de Bones Lletres e da Galeria de Catalães Ilustres."
+   },
+   "es": {
+    "hook": "Carrer del Bisbe Caçador, número 3. Este palacio se apoya en la muralla romana. Se llama palacio Requesens, pero nunca fue de esa familia: el nombre es una confusión de los historiadores.",
+    "more": "Una escritura de 1551 muestra que un duque vendió las casas de aquí a un caballero, Pere Caçador. Hoy es la sede de la Real Academia de Buenas Letras y de la Galería de Catalanes Ilustres."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Requesens_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q130391582": {
+   "title": {
+    "en": "Casa-fàbrica Romà",
+    "pt": "Casa-fábrica Romà",
+    "es": "Casa-fábrica Romà"
+   },
+   "style": 2,
+   "address": "Carrer de Jaume Giralt, 49",
+   "en": {
+    "hook": "Carrer de Jaume Giralt, number 49. In 1803 a merchant from Malta, Joan Baptista Dimech, took this house and added a fourth floor.",
+    "more": "From 1839 it belonged to two textile makers. The city archive keeps a drawing from 1849 of the steam engine, boilers and chimney they installed here."
+   },
+   "pt": {
+    "hook": "Carrer de Jaume Giralt, número 49. Em 1803 um comerciante de Malta, Joan Baptista Dimech, ficou com esta casa e acrescentou um quarto andar.",
+    "more": "A partir de 1839 ela pertenceu a dois fabricantes têxteis. O arquivo da cidade guarda um desenho de 1849 da máquina a vapor, das caldeiras e da chaminé que eles instalaram aqui."
+   },
+   "es": {
+    "hook": "Carrer de Jaume Giralt, número 49. En 1803 un comerciante maltés, Joan Baptista Dimech, se quedó con esta casa y le añadió un cuarto piso.",
+    "more": "Desde 1839 fue de dos fabricantes textiles. El archivo de la ciudad conserva un plano de 1849 de la máquina de vapor, las calderas y la chimenea que instalaron aquí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rom%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11922366": {
+   "title": {
+    "en": "Font de Sant Just",
+    "pt": "Fonte de Sant Just",
+    "es": "Fuente de Sant Just"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Just",
+   "en": {
+    "hook": "Plaça de Sant Just. A historian says this public fountain began to flow in 1427.",
+    "more": "Legend tells it differently: Joan Fiveller found the spring while hunting in the Collserola hills, and the fountain opened in 1367. Its classical front with a clay balustrade was added in 1831."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Just. Um historiador diz que esta fonte pública começou a jorrar em 1427.",
+    "more": "A lenda conta outra coisa: Joan Fiveller achou a nascente enquanto caçava nos morros de Collserola, e a fonte foi inaugurada em 1367. A fachada clássica com balaustrada de barro foi acrescentada em 1831."
+   },
+   "es": {
+    "hook": "Plaça de Sant Just. Un historiador dice que esta fuente pública empezó a manar en 1427.",
+    "more": "La leyenda lo cuenta de otro modo: Joan Fiveller encontró el manantial cazando en la sierra de Collserola, y la fuente se inauguró en 1367. Su frente clásico con balaustrada de terracota se añadió en 1831."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Sant_Just"
+   ],
+   "confidence": "medium (single Catalan source; legend flagged as legend)"
+  },
+  "Q21604356": {
+   "title": {
+    "en": "Plaça de la Verònica",
+    "pt": "Plaça de la Verònica",
+    "es": "Plaza de la Verònica"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Here Carrer d'Avinyó widens into a little square paved in black and white tiles. It is named after Veronica, who in the Gospel story wiped Jesus's face on the way to Calvary.",
+    "more": "Tradition says one of these houses showed a scene of the Stations of the Cross, or kept the figures for the Holy Week processions. Look for the house of the Four Rivers, famous for its scratched plaster pictures."
+   },
+   "pt": {
+    "hook": "Aqui o Carrer d'Avinyó se alarga numa pracinha de ladrilhos pretos e brancos. Tem o nome de Verônica, que no relato do Evangelho enxugou o rosto de Jesus a caminho do Calvário.",
+    "more": "A tradição diz que uma destas casas mostrava uma cena da Via-Sacra, ou guardava as figuras para as procissões da Semana Santa. Procure a casa dos Quatro Rios, famosa pelas pinturas em reboco riscado."
+   },
+   "es": {
+    "hook": "Aquí la calle d'Avinyó se ensancha en una placita de baldosas blancas y negras. Lleva el nombre de la Verónica, que según el Evangelio enjugó el rostro de Jesús camino del Calvario.",
+    "more": "La tradición dice que en una de estas casas había una escena del Vía Crucis, o se guardaba ese misterio para las procesiones de Semana Santa. Busca la casa de los Cuatro Ríos, famosa por sus esgrafiados."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_la_Ver%C3%B2nica"
+   ],
+   "confidence": "medium (single Catalan source; naming as tradition)"
+  },
+  "Q113801800": {
+   "title": {
+    "en": "Casa Codorniu",
+    "pt": "Casa Codorniu",
+    "es": "Casa Codorniu"
+   },
+   "style": 2,
+   "address": "La Rambla, 10",
+   "en": {
+    "hook": "La Rambla, number 10. Two brothers, Pau and Jaume Codorniu, built this house in 1776, right after the old wall on this part of the Rambla was pulled down.",
+    "more": "From 1860 to 1907 it was home to the Círculo Ecuestre. Under the Republic it held a shop workers' association, and on the sixth of October 1934 it was shelled by cannon. Today it is a trade union office."
+   },
+   "pt": {
+    "hook": "La Rambla, número 10. Dois irmãos, Pau e Jaume Codorniu, construíram esta casa em 1776, logo depois que a velha muralha deste trecho da Rambla foi derrubada.",
+    "more": "De 1860 a 1907 abrigou o Círculo Ecuestre. Na República foi sede de uma associação de empregados do comércio, e em seis de outubro de 1934 foi bombardeada por canhões. Hoje é uma sede sindical."
+   },
+   "es": {
+    "hook": "La Rambla, número 10. Dos hermanos, Pau y Jaume Codorniu, construyeron esta casa en 1776, justo después de derribarse la vieja muralla de este tramo de la Rambla.",
+    "more": "De 1860 a 1907 acogió el Círculo Ecuestre. Durante la República fue sede de una asociación de dependientes del comercio, y el seis de octubre de 1934 fue cañoneada. Hoy es una sede sindical."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Codorniu"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "1934 CADCI attack and Civil War aftermath: serious tone, no guessing question, no political side",
+   "validity": "UGT occupancy: verify current use"
+  }
+ }
+}

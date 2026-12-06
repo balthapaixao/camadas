@@ -1,0 +1,478 @@
+{
+ "batch": "bcn-r056",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q19256272",
+   "walk_m": 1036,
+   "layer": 3,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Casa Tomàs Roger",
+     "pt": "Casa Tomàs Roger",
+     "es": "Casa Tomàs Roger"
+    },
+    "en": {
+     "hook": "At Ausiàs Marc 37-39 Enric Sagnier built twin façades for Tomàs Roger between 1892 and 1895. What factory once filled the block?",
+     "more": "A steam works of Josep Claramunt i Cia, later Claudi Aranyó's. Number 37 rose first against Casa Antoni Roger; the shared crowning is now gone."
+    },
+    "pt": {
+     "hook": "Em Ausiàs Marc 37-39 Enric Sagnier fez fachadas gémeas para Tomàs Roger entre 1892 e 1895. Que fábrica ocupava a quadra?",
+     "more": "Uma fábrica a vapor de Josep Claramunt i Cia, depois de Claudi Aranyó. O nº 37 subiu primeiro junto à Casa Antoni Roger; o coroamento comum já não existe."
+    },
+    "es": {
+     "hook": "En Ausiàs Marc 37-39 Enric Sagnier hizo fachadas gemelas para Tomàs Roger entre 1892 y 1895. ¿Qué fábrica ocupaba la manzana?",
+     "more": "Una fábrica de vapor de Josep Claramunt i Cia, luego de Claudi Aranyó. El nº 37 se alzó primero junto a la Casa Antoni Roger; el coronamiento común ya no existe."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Tom%C3%A0s_Roger"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170739",
+   "walk_m": 1037,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Casa Sagrera",
+     "pt": "Casa Sagrera",
+     "es": "Casa Sagrera"
+    },
+    "en": {
+     "hook": "On Palma de Sant Just the Sagrera lineage from Sallent held this house. Which widow asked in 1779 for first-floor balconies?",
+     "more": "Lucía de Merlo, widow of dragoon captain Joan de Sagrera i Melonda, whom she had married in Buenos Aires in 1738. In 1792 the family leased most of the property to merchant Josep Gasset."
+    },
+    "pt": {
+     "hook": "Na Palma de Sant Just a linhagem Sagrera de Sallent detinha esta casa. Que viúva pediu em 1779 varandas no primeiro andar?",
+     "more": "Lucía de Merlo, viúva do capitão de dragões Joan de Sagrera i Melonda, com quem se casara em Buenos Aires em 1738. Em 1792 a família deu quase toda a propriedade em enfiteuse ao mercador Josep Gasset."
+    },
+    "es": {
+     "hook": "En Palma de Sant Just el linaje Sagrera de Sallent tenía esta casa. ¿Qué viuda pidió en 1779 balcones en el primer piso?",
+     "more": "Lucía de Merlo, viuda del capitán de dragones Joan de Sagrera i Melonda, con quien se había casado en Buenos Aires en 1738. En 1792 la familia dio casi toda la propiedad en enfiteusis al mercader Josep Gasset."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Sagrera_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q98636644",
+   "walk_m": 1038,
+   "layer": 3,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Grill Room",
+     "pt": "Grill Room",
+     "es": "Grill Room"
+    },
+    "en": {
+     "hook": "In 1902 Turin salesman Flaminio Mezzalama opened Petit Torino on Escudellers to push Martini vermouth. Who decorated the café?",
+     "more": "Ricard de Capmany i Roura, with artisans for tapestry, sculpture, wood, marble and stained glass. It became Grill Room in 1916."
+    },
+    "pt": {
+     "hook": "Em 1902 o torinês Flaminio Mezzalama abriu o Petit Torino em Escudellers para lançar o vermute Martini. Quem decorou o café?",
+     "more": "Ricard de Capmany i Roura, com artesãos de tapeçaria, escultura, madeira, mármore e vitral. Passou a Grill Room em 1916."
+    },
+    "es": {
+     "hook": "En 1902 el torinés Flaminio Mezzalama abrió el Petit Torino en Escudellers para introducir el vermut Martini. ¿Quién decoró el café?",
+     "more": "Ricard de Capmany i Roura, con artesanos de tapicería, escultura, madera, mármol y vidriera. Pasó a Grill Room en 1916."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Grill_Room"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living café/restaurant: verify still open under this name before use"
+   }
+  },
+  {
+   "id": "Q21903369",
+   "walk_m": 1038,
+   "layer": 3,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Casa Roura i Carnesoltes",
+     "pt": "Casa Roura i Carnesoltes",
+     "es": "Casa Roura i Carnesoltes"
+    },
+    "en": {
+     "hook": "Indiano Fèlix Carnesoltes and son-in-law Esteve Roura rebuilt Escudellers 8 from 1848. Who later designed the attic?",
+     "more": "Lluís Domènech i Montaner in 1893, for Francesca Roura. The façade stucco of 1892 was likely by her son Ricard de Capmany."
+    },
+    "pt": {
+     "hook": "O indiano Fèlix Carnesoltes e o genro Esteve Roura reedificaram Escudellers 8 a partir de 1848. Quem depois projetou o ático?",
+     "more": "Lluís Domènech i Montaner em 1893, para Francesca Roura. O estuque da fachada de 1892 foi provavelmente do filho Ricard de Capmany."
+    },
+    "es": {
+     "hook": "El indiano Fèlix Carnesoltes y el yerno Esteve Roura reedificaron Escudellers 8 desde 1848. ¿Quién diseñó luego el ático?",
+     "more": "Lluís Domènech i Montaner en 1893, para Francesca Roura. El estuco de la fachada de 1892 fue probablemente de su hijo Ricard de Capmany."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Roura_i_Carnesoltes"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170733",
+   "walk_m": 1042,
+   "layer": 2,
+   "sources_file": "bcn-034.json",
+   "current": {
+    "title": {
+     "en": "Casino Mercantil",
+     "pt": "Casino Mercantil",
+     "es": "Casino Mercantil"
+    },
+    "en": {
+     "hook": "Avinyó at Plaça de la Verònica holds the Borsí built for exchange brokers. Who designed it between 1881 and 1883?",
+     "more": "Master builder Tiberi Sabater i Carné. After the 1914 crash it revived as a free market; from 1940 it housed fine-arts schools until a ceiling collapse closed it in 2009."
+    },
+    "pt": {
+     "hook": "Avinyó na Plaça de la Verònica guarda o Borsí feito para corretores. Quem o projetou entre 1881 e 1883?",
+     "more": "O mestre de obras Tiberi Sabater i Carné. Após a crise de 1914 reviveu como mercado livre; desde 1940 abrigou escolas de belas artes até um desabamento fechá-lo em 2009."
+    },
+    "es": {
+     "hook": "Avinyó en la Plaça de la Verònica guarda el Borsí hecho para corredores. ¿Quién lo proyectó entre 1881 y 1883?",
+     "more": "El maestro de obras Tiberi Sabater i Carné. Tras la crisis de 1914 revivió como mercado libre; desde 1940 alojó escuelas de bellas artes hasta un derrumbe que lo cerró en 2009."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casino_Mercantil"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "building closed since 2009 ceiling collapse: verify access and current plans before use"
+   }
+  },
+  {
+   "id": "Q21903355",
+   "walk_m": 1042,
+   "layer": 3,
+   "sources_file": "bcn-049.json",
+   "current": {
+    "title": {
+     "en": "Casa Joan Cabot",
+     "pt": "Casa Joan Cabot",
+     "es": "Casa Joan Cabot"
+    },
+    "en": {
+     "hook": "Escudellers 31 was designed in 1847 by Josep Fontserè i Domènech for Joan Cabot's hardware and umbrella trade. What brand name did the umbrella factory use?",
+     "more": "La Española, advertising silk and cotton umbrellas made to order in two hours, plus canes and small metal goods. A fifth floor was added later."
+    },
+    "pt": {
+     "hook": "O Escudellers 31 foi projetado em 1847 por Josep Fontserè i Domènech para o comércio de quinquilharia e guarda-chuvas de Joan Cabot. Que marca usava a fábrica?",
+     "more": "La Española, anunciando guarda-chuvas de seda e algodão sob medida em duas horas, além de bengalas e miudezas. Um quinto andar foi acrescentado depois."
+    },
+    "es": {
+     "hook": "Escudellers 31 lo proyectó en 1847 Josep Fontserè i Domènech para el comercio de quincallería y paraguas de Joan Cabot. ¿Qué marca usaba la fábrica de paraguas?",
+     "more": "La Española, anunciando paraguas de seda y algodón a medida en dos horas, más bastones y quincalla. Más tarde se añadió un quinto piso."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Joan_Cabot"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21903353",
+   "walk_m": 1043,
+   "layer": 2,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa dels Quatre Rius",
+     "pt": "Casa dels Quatre Rius",
+     "es": "Casa dels Quatre Rius"
+    },
+    "en": {
+     "hook": "Avinyó at Plaça de la Verònica shows famous sgraffiti on a 1779–81 rebuild. Who drove that campaign after buying in 1779?",
+     "more": "Grocer Antoni Nadal i de Casanovas, with master builder Jaume Fàbregas; works cost 6,677 pounds. The house is now a hotel."
+    },
+    "pt": {
+     "hook": "Avinyó na Plaça de la Verònica mostra esgrafitos famosos numa reconstrução de 1779–81. Quem impulsionou essa campanha após comprar em 1779?",
+     "more": "O droguista Antoni Nadal i de Casanovas, com o mestre Jaume Fàbregas; as obras custaram 6.677 libras. A casa hoje é um hotel."
+    },
+    "es": {
+     "hook": "Avinyó en la Plaça de la Verònica muestra esgrafiados famosos en una reedificación de 1779–81. ¿Quién impulsó esa campaña tras comprar en 1779?",
+     "more": "El droguero Antoni Nadal i de Casanovas, con el maestro Jaume Fàbregas; las obras costaron 6.677 libras. La casa es hoy un hotel."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_dels_Quatre_Rius"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel use may change: verify current lodging before use"
+   }
+  },
+  {
+   "id": "Q47462646",
+   "walk_m": 1043,
+   "layer": 2,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Plaça de la Llana",
+     "pt": "Plaça de la Llana",
+     "es": "Plaza de la Llana"
+    },
+    "en": {
+     "hook": "This square between Santa Caterina, Bòria and Sant Cugat was a market from 1513. What was sold first?",
+     "more": "Plates and pots, then wool — hence the name. A carving of a woman spinning on one wall recalls how female spinners dominated the trade in the early 1300s."
+    },
+    "pt": {
+     "hook": "Esta praça entre Santa Caterina, Bòria e Sant Cugat foi mercado desde 1513. O que se vendia primeiro?",
+     "more": "Pratos e panelas, depois lã — daí o nome. Um relevo de mulher fiando numa parede lembra como as fiandeiras dominavam o ofício no início do século XIV."
+    },
+    "es": {
+     "hook": "Esta plaza entre Santa Caterina, Bòria y Sant Cugat fue mercado desde 1513. ¿Qué se vendía primero?",
+     "more": "Platos y ollas, luego lana — de ahí el nombre. Un relieve de mujer hilando en un muro recuerda cómo las hilanderas dominaban el oficio a principios del XIV."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_la_Llana"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81332087",
+   "walk_m": 1043,
+   "layer": 3,
+   "sources_file": "bcn-051.json",
+   "current": {
+    "title": {
+     "en": "Casa Gaietà Ordeix",
+     "pt": "Casa Gaietà Ordeix",
+     "es": "Casa Gaietà Ordeix"
+    },
+    "en": {
+     "hook": "After marrying into the Ivern line, Gaietà Ordeix had Sant Pere Més Baix 61 remodelled in 1865. Who did the work?",
+     "more": "Master builders Pau Martorell and Josep Comas i d'Argemir opened a stair door and redistributed the interior."
+    },
+    "pt": {
+     "hook": "Após casar-se na linhagem Ivern, Gaietà Ordeix mandou reformar Sant Pere Més Baix 61 em 1865. Quem fez a obra?",
+     "more": "Os mestres de obras Pau Martorell e Josep Comas i d'Argemir abriram uma porta de escada e redistribuíram o interior."
+    },
+    "es": {
+     "hook": "Tras casarse en la línea Ivern, Gaietà Ordeix mandó reformar Sant Pere Més Baix 61 en 1865. ¿Quién hizo la obra?",
+     "more": "Los maestros de obras Pau Martorell y Josep Comas i d'Argemir abrieron una puerta de escalera y redistribuyeron el interior."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Gaiet%C3%A0_Ordeix"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11939851",
+   "walk_m": 1045,
+   "layer": 2,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Palau Marc",
+     "pt": "Palau Marc",
+     "es": "Palacio Marc"
+    },
+    "en": {
+     "hook": "At Rambla 8 this palace now houses Catalonia's Culture Department. Who built it for Reus merchant Salvador de March?",
+     "more": "Joan Soler i Faneca, hired in 1775; façade works were permitted in 1776 and masonry ran to September 1780. March funded it from wine and spirits trade profits."
+    },
+    "pt": {
+     "hook": "Na Rambla 8 este palácio hoje abriga o Departamento de Cultura da Catalunha. Quem o construiu para o comerciante de Reus Salvador de March?",
+     "more": "Joan Soler i Faneca, contratado em 1775; a fachada foi autorizada em 1776 e a alvenaria durou até setembro de 1780. March pagou com lucros do comércio de vinho e aguardente."
+    },
+    "es": {
+     "hook": "En la Rambla 8 este palacio alberga hoy el Departamento de Cultura de Cataluña. ¿Quién lo construyó para el comerciante de Reus Salvador de March?",
+     "more": "Joan Soler i Faneca, contratado en 1775; la fachada se autorizó en 1776 y la albañilería duró hasta septiembre de 1780. March lo pagó con beneficios del comercio de vino y aguardiente."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Marc"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "public office seat: confirm Culture Department still uses Palau Marc"
+   }
+  },
+  {
+   "id": "Q81100607",
+   "walk_m": 1046,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Casa Bacardí",
+     "pt": "Casa Bacardí",
+     "es": "Casa Bacardí"
+    },
+    "en": {
+     "hook": "An ennobled merchant bought Lledó 3 in 1771 for 9,400 pounds. Who was he?",
+     "more": "Baltasar de Bacardí i Clavell. The money helped fund his new Canuda house; his grandson Ramon raised a third floor on Lledó in 1845."
+    },
+    "pt": {
+     "hook": "Um mercador enobrecido comprou Lledó 3 em 1771 por 9.400 libras. Quem foi ele?",
+     "more": "Baltasar de Bacardí i Clavell. O dinheiro ajudou a financiar a casa nova na Canuda; o neto Ramon elevou um terceiro piso em Lledó em 1845."
+    },
+    "es": {
+     "hook": "Un mercader ennoblecido compró Lledó 3 en 1771 por 9.400 libras. ¿Quién fue?",
+     "more": "Baltasar de Bacardí i Clavell. El dinero ayudó a financiar su nueva casa en Canuda; su nieto Ramon alzó un tercer piso en Lledó en 1845."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bacard%C3%AD"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166645",
+   "walk_m": 1049,
+   "layer": 2,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Joan Asbornà",
+     "pt": "Casa Joan Asbornà",
+     "es": "Casa Joan Asbornà"
+    },
+    "en": {
+     "hook": "On Escudellers at Plaça George Orwell, a baker rebuilt two houses in 1777. Who was that baker?",
+     "more": "Joan Asbornà i Sidós. He had taken them in emphyteusis from Sant Miquel and from Mercè heirs, with a duty to invest 200 pounds in improvements within five years."
+    },
+    "pt": {
+     "hook": "Nos Escudellers na Plaça George Orwell, um padeiro reedificou duas casas em 1777. Quem foi esse padeiro?",
+     "more": "Joan Asbornà i Sidós. Tomara-as em enfiteuse de Sant Miquel e dos herdeiros da Mercè, com obrigação de investir 200 libras em melhorias em cinco anos."
+    },
+    "es": {
+     "hook": "En Escudellers junto a la plaza George Orwell, un panadero reedificó dos casas en 1777. ¿Quién fue ese panadero?",
+     "more": "Joan Asbornà i Sidós. Las tomó en enfiteusis de Sant Miquel y de herederos de la Mercè, con la obligación de invertir 200 libras en mejoras en cinco años."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Joan_Asborn%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q18328090",
+   "walk_m": 1050,
+   "layer": 2,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa Antònia Burés",
+     "pt": "Casa Antònia Burés",
+     "es": "Casa Antonia Burés"
+    },
+    "en": {
+     "hook": "On Ausiàs Marc 42–46, stone tree trunks seem to hold the side tribunes. Who signed the 1903–06 Modernista plans?",
+     "more": "Juli Batllevell i Arús of Sabadell; contractor Enric Pi i Cabañas long took the credit, and the Burés family even claimed a Gaudí gift. The lift by Ascensores Boetticher y Navarro is a highlight."
+    },
+    "pt": {
+     "hook": "Na Ausiàs Marc 42–46, troncos de pedra parecem segurar as tribunas laterais. Quem assinou os planos modernistas de 1903–06?",
+     "more": "Juli Batllevell i Arús de Sabadell; o empreiteiro Enric Pi i Cabañas levou o crédito por muito tempo, e a família Burés até falou de um presente de Gaudí. O elevador da Boetticher y Navarro destaca-se."
+    },
+    "es": {
+     "hook": "En Ausiàs Marc 42–46, troncos de piedra parecen sostener las tribunas laterales. ¿Quién firmó los planos modernistas de 1903–06?",
+     "more": "Juli Batllevell i Arús de Sabadell; el contratista Enric Pi i Cabañas se llevó el crédito largo tiempo, y la familia Burés incluso habló de un regalo de Gaudí. Destaca el ascensor de Boetticher y Navarro."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Ant%C3%B2nia_Bur%C3%A9s",
+     "https://es.wikipedia.org/wiki/Casa_Antonia_Bur%C3%A9s"
+    ],
+    "confidence": "medium (attribution disputed: Batllevell vs Pi vs Gaudí claim)"
+   }
+  },
+  {
+   "id": "Q81332092",
+   "walk_m": 1053,
+   "layer": 3,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Bosch-Masriera",
+     "pt": "Casa-fàbrica Bosch-Masriera",
+     "es": "Casa-fábrica Bosch-Masriera"
+    },
+    "en": {
+     "hook": "In 1789 master builder Esteve Bosch took Sant Pere Més Baix 63 in emphyteusis and added a third floor. What did he hang there?",
+     "more": "Calico drying frames for his print works. The plot had passed through inquisitors and army commissioners before him."
+    },
+    "pt": {
+     "hook": "Em 1789 o mestre de obras Esteve Bosch tomou Sant Pere Més Baix 63 em enfiteuse e acrescentou um terceiro andar. O que ele colocou lá?",
+     "more": "Estendedores de indianas da sua fábrica. O solar tinha passado por inquisidores e comissários de guerra antes dele."
+    },
+    "es": {
+     "hook": "En 1789 el maestro de obras Esteve Bosch tomó Sant Pere Més Baix 63 en enfiteusis y añadió un tercer piso. ¿Qué colgó allí?",
+     "more": "Tendederos de indianas de su fábrica. El solar había pasado por inquisidores y comisarios de guerra antes que él."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Bosch-Masriera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q10975785",
+   "walk_m": 1054,
+   "layer": 2,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Carrer d'Avinyó",
+     "pt": "Carrer d'Avinyó",
+     "es": "Calle de Avinyó"
+    },
+    "en": {
+     "hook": "This Gothic Quarter street takes its name from a medieval Catalan family. Which Picasso painting is tied to a brothel here?",
+     "more": "Les Demoiselles d'Avignon (1907), inspired by Ca la Mercè at number 44—not the French city of Avignon, despite the usual spelling."
+    },
+    "pt": {
+     "hook": "Esta rua do Bairro Gótico toma o nome de uma família catalã medieval. Que quadro de Picasso se liga a um bordel daqui?",
+     "more": "Les Demoiselles d'Avignon (1907), inspirado em Ca la Mercè no nº 44 — não na cidade francesa de Avignon, apesar da grafia usual."
+    },
+    "es": {
+     "hook": "Esta calle del Barrio Gótico toma el nombre de una familia catalana medieval. ¿Qué cuadro de Picasso se liga a un burdel de aquí?",
+     "more": "Las señoritas de Avignon (1907), inspirado en Ca la Mercè en el nº 44 — no en la ciudad francesa de Aviñón, pese a la grafía habitual."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Calle_de_Aviny%C3%B3"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q15817402",
+   "walk_m": 1055,
+   "layer": 1,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Monument to Rafael Casanova",
+     "pt": "Monumento a Rafael Casanova",
+     "es": "Monumento a Rafael Casanova"
+    },
+    "en": {
+     "hook": "Rossend Nobas cast this bronze in 1888 for the Universal Exposition avenue of illustrious Catalans. Floral offerings mark the Diada at its feet.",
+     "more": "Casanova holds Santa Eulàlia's banner and a sword in councillor dress. Alexandre Soler i March designed the stone pedestal; Josep Llimona cut the front relief of two women."
+    },
+    "pt": {
+     "hook": "Rossend Nobas fundiu este bronze em 1888 para a avenida de catalães ilustres da Exposição Universal. Oferendas florais marcam a Diada a seus pés.",
+     "more": "Casanova segura o pendão de Santa Eulàlia e uma espada com traje de conselheiro. Alexandre Soler i March desenhou o pedestal de pedra; Josep Llimona fez o relevo frontal de duas mulheres."
+    },
+    "es": {
+     "hook": "Rossend Nobas fundió este bronce en 1888 para la avenida de catalanes ilustres de la Exposición Universal. Ofrendas florales marcan la Diada a sus pies.",
+     "more": "Casanova sujeta el pendón de Santa Eulalia y una espada con traje de consejero. Alexandre Soler i March diseñó el pedestal de piedra; Josep Llimona talló el relieve frontal de dos mujeres."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Monument_a_Rafael_Casanova",
+     "https://es.wikipedia.org/wiki/A_Rafael_Casanova"
+    ],
+    "confidence": "high (ca/es agree on Nobas 1888 and Diada offerings)",
+    "care": "contested Catalanist symbol: serious tone, no question, no political side"
+   }
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "batch": "bcn-r053",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q18644199",
+   "walk_m": 965,
+   "layer": 2,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Carrer de Girona",
+     "pt": "Carrer de Girona",
+     "es": "Calle de Gerona"
+    },
+    "en": {
+     "hook": "Cerdà's street 33 honours the Catalan capital Girona in Balaguer's Eixample names. When was the name finally approved?",
+     "more": "On 1 January 1900, though Balaguer had proposed it around 1865."
+    },
+    "pt": {
+     "hook": "A rua 33 de Cerdà homenageia a capital catalã Girona nos nomes do Eixample de Balaguer. Quando o nome foi aprovado de fato?",
+     "more": "Em 1 de janeiro de 1900, embora Balaguer a tivesse proposto por volta de 1865."
+    },
+    "es": {
+     "hook": "La calle 33 de Cerdà honra a la capital catalana Girona en los nombres del Ensanche de Balaguer. ¿Cuándo se aprobó el nombre?",
+     "more": "El 1 de enero de 1900, aunque Balaguer lo había propuesto hacia 1865."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Calle_de_Gerona_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q129759007",
+   "walk_m": 965,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Joan Sisteré",
+     "pt": "Casa Francesc Joan Sisteré",
+     "es": "Casa Francesc Joan Sisteré"
+    },
+    "en": {
+     "hook": "A Barceloneta shipwright rebuilt this Jaume I corner after the street was extended. Who was he?",
+     "more": "Francesc Joan Sisteré i Faura, who took the remaining plot in emphyteusis in 1847 and hired master builder Antoni Valls i Galí. It now holds Hotel Barcino."
+    },
+    "pt": {
+     "hook": "Um mestre de machado da Barceloneta reconstruiu esta esquina de Jaume I após o prolongamento da rua. Quem foi ele?",
+     "more": "Francesc Joan Sisteré i Faura, que tomou o solar restante em enfiteuse em 1847 e contratou o mestre Antoni Valls i Galí. Hoje abriga o Hotel Barcino."
+    },
+    "es": {
+     "hook": "Un maestro de hacha de la Barceloneta reedificó esta esquina de Jaume I tras prolongar la calle. ¿Quién fue?",
+     "more": "Francesc Joan Sisteré i Faura, que tomó el solar restante en enfiteusis en 1847 y encargó al maestro Antoni Valls i Galí. Hoy alberga el Hotel Barcino."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Joan_Sister%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel use: confirm Hotel Barcino still here before use"
+   }
+  },
+  {
+   "id": "Q2606185",
+   "walk_m": 966,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Girona metro station",
+     "pt": "Estação Girona",
+     "es": "Estación Girona"
+    },
+    "en": {
+     "hook": "This L4 stop under Consell de Cent opened in 1973 on the first Joanic–Jaume I stretch. Why is it called Girona?",
+     "more": "Victor Balaguer's Eixample street names honour Girona's resistance in the 1808–09 Napoleonic sieges. The station was Gerona until the 1982 metro renames."
+    },
+    "pt": {
+     "hook": "Esta parada da L4 sob Consell de Cent abriu em 1973 no primeiro trecho Joanic–Jaume I. Por que se chama Girona?",
+     "more": "Os nomes de Víctor Balaguer no Eixample homenageiam a resistência de Girona nos sítios napoleônicos de 1808–09. A estação foi Gerona até as renomeações de 1982."
+    },
+    "es": {
+     "hook": "Esta parada de la L4 bajo Consell de Cent abrió en 1973 en el primer tramo Joanic–Jaume I. ¿Por qué se llama Girona?",
+     "more": "Los nombres de Víctor Balaguer en el Eixample honran la resistencia de Girona en los sitios napoleónicos de 1808–09. La estación fue Gerona hasta los cambios de 1982."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Girona_%28Metro_de_Barcelona%29",
+     "https://en.wikipedia.org/wiki/Girona_station_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/en)"
+   }
+  },
+  {
+   "id": "Q114135434",
+   "walk_m": 967,
+   "layer": 3,
+   "sources_file": "bcn-048.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Calafell",
+     "pt": "Casa-fàbrica Calafell",
+     "es": "Casa-fábrica Calafell"
+    },
+    "en": {
+     "hook": "Around Sant Pere Mitjà, Mònec and Sant Pere Més Baix, indianes maker Joan Calafell assembled a house-factory block from 1813. What stood here before he bought in?",
+     "more": "Linen weaver Josep Albafull's rebuilt houses from 1805. By mid-century Calafell's widow-and-son firm spun cotton; later finishing and mixed-weave shops shared the addresses."
+    },
+    "pt": {
+     "hook": "Em torno de Sant Pere Mitjà, Mònec e Sant Pere Més Baix, o fabricante de indianas Joan Calafell reuniu um bloco casa-fábrica a partir de 1813. O que havia antes da compra dele?",
+     "more": "Casas reconstruídas do tecelão de linho Josep Albafull em 1805. Em meados do século a firma da viúva e filho de Calafell fiava algodão; depois oficinas de acabamento e tecidos mistos dividiram os endereços."
+    },
+    "es": {
+     "hook": "En torno a Sant Pere Mitjà, Mònec y Sant Pere Més Baix, el fabricante de indianas Joan Calafell reunió un bloque casa-fábrica desde 1813. ¿Qué había antes de su compra?",
+     "more": "Casas reconstruidas del tejedor de lino Josep Albafull en 1805. A mediados de siglo la firma de la viuda e hijo de Calafell hilaba algodón; luego talleres de acabados y tejidos mixtos compartieron las direcciones."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Calafell"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q1286354",
+   "walk_m": 968,
+   "layer": 1,
+   "sources_file": "bcn-077.json",
+   "current": {
+    "title": {
+     "en": "Museu Marítim de Barcelona",
+     "pt": "Museu Marítim de Barcelona",
+     "es": "Museo Marítimo de Barcelona"
+    },
+    "en": {
+     "hook": "The Maritime Museum fills the Gothic Royal Shipyards at Port Vell. When did the military hand the sheds to the city?",
+     "more": "In 1935; the museum opened there in 1941 and is a Catalan museum of national interest, declared historic-artistic in 1962."
+    },
+    "pt": {
+     "hook": "O Museu Marítim ocupa as Drassanes Reials góticas no Port Vell. Quando os militares entregaram os galpões à cidade?",
+     "more": "Em 1935; o museu abriu ali em 1941 e é museu de interesse nacional catalão, monumento histórico-artístico desde 1962."
+    },
+    "es": {
+     "hook": "El Museo Marítimo ocupa las Drassanes Reials góticas del Port Vell. ¿Cuándo entregaron los militares los tinglados a la ciudad?",
+     "more": "En 1935; el museo abrió allí en 1941 y es museo de interés nacional catalán, monumento histórico-artístico desde 1962."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_Mar%C3%ADtimo_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Maritime_Museum_of_Barcelona"
+    ],
+    "confidence": "high (es + en agree on shipyard site and national interest)",
+    "validity": "museum hours and galleries: verify before sessions"
+   }
+  },
+  {
+   "id": "Q130545367",
+   "walk_m": 968,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Casa Vendrell",
+     "pt": "Casa Vendrell",
+     "es": "Casa Vendrell"
+    },
+    "en": {
+     "hook": "On the Tragí–Massanet corner a stone date marks a master builder's rebuild. What year is cut at first-floor height?",
+     "more": "1679. Pere Màrtir Vendrell the elder took neighbouring Tragí houses in emphyteusis from the Margarit line in 1671 and, with his son, spent triple the required 500 pounds on the front and corner."
+    },
+    "pt": {
+     "hook": "No canto Tragí–Massanet uma data na pedra marca a reconstrução de um mestre de obras. Que ano está gravado à altura do primeiro andar?",
+     "more": "1679. Pere Màrtir Vendrell o velho tomou casas vizinhas no Tragí em enfiteuse da linha Margarit em 1671 e, com o filho, gastou o triplo das 500 libras exigidas no frontispício e na esquina."
+    },
+    "es": {
+     "hook": "En la esquina Tragí–Massanet una fecha en piedra marca la reconstrucción de un maestro de obras. ¿Qué año está grabado a la altura del primer piso?",
+     "more": "1679. Pere Màrtir Vendrell el mayor tomó casas vecinas en Tragí en enfiteusis de la línea Margarit en 1671 y, con su hijo, gastó el triple de las 500 libras exigidas en el frontis y la esquina."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Vendrell_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q23817658",
+   "walk_m": 969,
+   "layer": 3,
+   "sources_file": "bcn-038.json",
+   "current": {
+    "title": {
+     "en": "Farmàcia Padrell",
+     "pt": "Farmàcia Padrell",
+     "es": "Farmacia Padrell"
+    },
+    "en": {
+     "hook": "At Sant Pere Més Baix 52 a stained-glass tympanum still reads Founded in 1561. Why did the pharmacy move here?",
+     "more": "After 1714 much of La Ribera was cleared for the Ciutadella. In 1894 Miquel Escuder had Joan Espinagosa make a pioneering printed-glass window of medicinal plants."
+    },
+    "pt": {
+     "hook": "No Sant Pere Més Baix 52 um tímpano de vitral ainda diz Fundada em 1561. Por que a farmácia veio para cá?",
+     "more": "Após 1714 grande parte da Ribera foi derrubada para a Ciutadella. Em 1894 Miquel Escuder mandou Joan Espinagosa fazer um vitral pioneiro de vidro impresso com plantas medicinais."
+    },
+    "es": {
+     "hook": "En Sant Pere Més Baix 52 un tímpano de vidriera aún dice Fundada en 1561. ¿Por qué se trasladó aquí la farmacia?",
+     "more": "Tras 1714 gran parte de la Ribera se derribó para la Ciudadela. En 1894 Miquel Escuder encargó a Joan Espinagosa una vidriera pionera de vidrio impreso con plantas medicinales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Padrell"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living pharmacy: confirm Farmàcia Padrell is still open before use"
+   }
+  },
+  {
+   "id": "Q81084299",
+   "walk_m": 971,
+   "layer": 3,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Casa Domínica Juera",
+     "pt": "Casa Domínica Juera",
+     "es": "Casa Domínica Juera"
+    },
+    "en": {
+     "hook": "At Rambla 17 widow Domínica Juera, born in Sant Feliu de Guíxols, invested Cuban capital in a new house. Who designed it, finished by late 1864?",
+     "more": "Master builder Felip Ubach, on a plot of more than 660 m² assembled from three purchases in 1860, for over 250,000 pesetas."
+    },
+    "pt": {
+     "hook": "Na Rambla 17 a viúva Domínica Juera, nascida em Sant Feliu de Guíxols, investiu capital de Cuba numa casa nova. Quem a projetou, pronta no fim de 1864?",
+     "more": "O mestre Felip Ubach, num solar de mais de 660 m² reunido em três compras em 1860, por mais de 250.000 pesetas."
+    },
+    "es": {
+     "hook": "En Rambla 17 la viuda Domínica Juera, nacida en Sant Feliu de Guíxols, invirtió capital de Cuba en una casa nueva. ¿Quién la proyectó, lista a finales de 1864?",
+     "more": "El maestro Felip Ubach, en un solar de más de 660 m² reunido en tres compras en 1860, por más de 250.000 pesetas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Dom%C3%ADnica_Juera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q44692942",
+   "walk_m": 973,
+   "layer": 3,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Convent of Santa Mònica",
+     "pt": "Convento de Santa Mònica",
+     "es": "Convento de Santa Mònica"
+    },
+    "en": {
+     "hook": "Barefoot Augustinians settled by the Santa Madrona gate in 1619; the definitive church rose between 1626 and 1636. The 1936 Civil War fire destroyed that church.",
+     "more": "Joan Martorell rebuilt the façade in 1887. After the fire a modern church replaced it; the complex is now the Centre d'Arts Santa Mònica, listed as national interest."
+    },
+    "pt": {
+     "hook": "Agostinhos descalços se instalaram junto ao portal de Santa Madrona em 1619; a igreja definitiva subiu entre 1626 e 1636. O incêndio de 1936 na Guerra Civil destruiu aquela igreja.",
+     "more": "Joan Martorell reformou a fachada em 1887. Após o fogo uma igreja moderna a substituiu; o conjunto é hoje o Centre d'Arts Santa Mònica, bem de interesse nacional."
+    },
+    "es": {
+     "hook": "Los agustinos descalzos se asentaron junto al portal de Santa Madrona en 1619; la iglesia definitiva se alzó entre 1626 y 1636. El incendio de 1936 en la Guerra Civil destruyó aquella iglesia.",
+     "more": "Joan Martorell reformó la fachada en 1887. Tras el fuego una iglesia moderna la sustituyó; el conjunto es hoy el Centre d'Arts Santa Mònica, bien de interés nacional."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_de_Santa_M%C3%B2nica"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "Civil War church burning: serious tone, no question, no political framing"
+   }
+  },
+  {
+   "id": "Q15623876",
+   "walk_m": 975,
+   "layer": 2,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Fundació Vila Casas",
+     "pt": "Fundació Vila Casas",
+     "es": "Fundación Vila Casas"
+    },
+    "en": {
+     "hook": "Since 1998 this foundation's HQ has been on the first floor of modernist Casa Felip at Ausiàs Marc 20. Who founded it, and when?",
+     "more": "Pharmaceutical entrepreneur Antoni Vila Casas in 1986, to promote contemporary Catalan art across five exhibition spaces."
+    },
+    "pt": {
+     "hook": "Desde 1998 a sede desta fundação fica no primeiro andar da Casa Felip modernista em Ausiàs Marc 20. Quem a fundou e quando?",
+     "more": "O empresário farmacêutico Antoni Vila Casas em 1986, para promover a arte contemporânea catalã em cinco espaços."
+    },
+    "es": {
+     "hook": "Desde 1998 la sede de esta fundación está en el primer piso de la Casa Felip modernista en Ausiàs Marc 20. ¿Quién la fundó y cuándo?",
+     "more": "El empresario farmacéutico Antoni Vila Casas en 1986, para promover el arte contemporáneo catalán en cinco espacios."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Vila_Casas",
+     "https://en.wikipedia.org/wiki/Fundaci%C3%B3_Vila_Casas"
+    ],
+    "confidence": "high (es/en)"
+   }
+  },
+  {
+   "id": "Q5646332",
+   "walk_m": 976,
+   "layer": 2,
+   "sources_file": "bcn-077.json",
+   "current": {
+    "title": {
+     "en": "Casa Isabel Pomar",
+     "pt": "Casa Isabel Pomar",
+     "es": "Casa Pomar"
+    },
+    "en": {
+     "hook": "Joan Rubió, a Gaudí pupil, squeezed Casa Pomar onto narrow Girona 86 in 1904–1906. What sits under the stepped first-floor tribune?",
+     "more": "A green ceramic base with wrought iron, topped by a neo-Gothic-inspired crown. The City's artistic buildings contest noted it in 1907."
+    },
+    "pt": {
+     "hook": "Joan Rubió, aluno de Gaudí, encaixou a Casa Pomar no estreito Girona 86 em 1904–1906. O que há sob a tribuna escalonada do primeiro andar?",
+     "more": "Uma base de cerâmica verde com ferro forjado, sob um remate de inspiração neogótica. O concurso de edifícios artísticos da cidade a notou em 1907."
+    },
+    "es": {
+     "hook": "Joan Rubió, discípulo de Gaudí, encajó la Casa Pomar en el estrecho Girona 86 en 1904–1906. ¿Qué hay bajo la tribuna escalonada del primer piso?",
+     "more": "Una base de cerámica verde con hierro forjado, bajo un remate de inspiración neogótica. El concurso de edificios artísticos de la ciudad la señaló en 1907."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Isabel_Pomar",
+     "https://es.wikipedia.org/wiki/Casa_Pomar",
+     "https://en.wikipedia.org/wiki/Casa_Pomar"
+    ],
+    "confidence": "high (ca/es/en agree on Rubió, 1904–1906, green ceramic tribune)"
+   }
+  },
+  {
+   "id": "Q19256674",
+   "walk_m": 978,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Forn de la Concepció",
+     "pt": "Forno de la Concepció",
+     "es": "Horno de la Concepció"
+    },
+    "en": {
+     "hook": "Josep Suñer's circa-1900 modernist bakery shop fronts Girona 74. Why do historians like this ordinary bakery?",
+     "more": "It shows modernisme reached everyday trade, not only bourgeois mansions. The painted glass panels and carved counter survive though baking stopped."
+    },
+    "pt": {
+     "hook": "A padaria modernista de cerca de 1900 de Josep Suñer fica no Girona 74. Por que historiadores gostam desta padaria comum?",
+     "more": "Mostra que o modernismo chegou ao comércio cotidiano, não só a mansões burguesas. Os painéis de vidro pintado e o balcão esculpido restam, sem mais assar pão."
+    },
+    "es": {
+     "hook": "La panadería modernista de hacia 1900 de Josep Suñer está en Girona 74. ¿Por qué gusta a los historiadores esta panadería corriente?",
+     "more": "Muestra que el modernismo llegó al comercio diario, no solo a mansiones burguesas. Los paneles de vidrio pintado y el mostrador tallado siguen, aunque ya no se hornea."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Forn_de_la_Concepci%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "shop no longer a bakery: verify current use"
+   }
+  },
+  {
+   "id": "Q21903383",
+   "walk_m": 978,
+   "layer": 3,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Hotel de les Quatre Nacions",
+     "pt": "Hotel de les Quatre Nacions",
+     "es": "Hotel de las Cuatro Naciones"
+    },
+    "en": {
+     "hook": "The Bacardí family turned this Rambla block into an inn and, in 1854, opened a covered passage. Who designed that Passatge de Bacardí?",
+     "more": "Architect Francesc Daniel Molina, who also rebuilt number 38 in 1848. Shops soon lined the walk to Plaça Reial."
+    },
+    "pt": {
+     "hook": "A família Bacardí transformou este quarteirão da Rambla em hospedaria e, em 1854, abriu um passadiço coberto. Quem projetou o Passatge de Bacardí?",
+     "more": "O arquiteto Francesc Daniel Molina, que também reedificou o número 38 em 1848. Lojas logo alinharam o caminho até a Plaça Reial."
+    },
+    "es": {
+     "hook": "La familia Bacardí convirtió esta manzana de la Rambla en fonda y, en 1854, abrió un pasaje cubierto. ¿Quién diseñó el Passatge de Bacardí?",
+     "more": "El arquitecto Francesc Daniel Molina, que también reedificó el número 38 en 1848. Tiendas pronto alinearon el paso hacia la Plaça Reial."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hotel_de_les_Quatre_Nacions"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel and passage shops change: verify current names before use"
+   }
+  },
+  {
+   "id": "Q123058986",
+   "walk_m": 978,
+   "layer": 3,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Hostal de Girona",
+     "pt": "Hostal de Girona",
+     "es": "Hostal de Girona"
+    },
+    "en": {
+     "hook": "This house on Carrer de l'Oli was bought by innkeeper Josep Figueras in 1714. What occupies it since 2023?",
+     "more": "Mater, Casa Museu de la Plaça de l'Oli. In 1802–1804 Josep Bordas rebuilt the façade after demolishing an overhang, to plans by Joan Massanes."
+    },
+    "pt": {
+     "hook": "Esta casa na Carrer de l'Oli foi comprada pelo hospedeiro Josep Figueras em 1714. O que há nela desde 2023?",
+     "more": "Mater, Casa Museu de la Plaça de l'Oli. Em 1802–1804 Josep Bordas reconstruiu a fachada após derrubar o beiral, com projeto de Joan Massanes."
+    },
+    "es": {
+     "hook": "Esta casa en la calle de l'Oli la compró el hostalero Josep Figueras en 1714. ¿Qué hay en ella desde 2023?",
+     "more": "Mater, Casa Museu de la Plaça de l'Oli. En 1802–1804 Josep Bordas reconstruyó la fachada tras derribar el voladizo, según Joan Massanes."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hostal_de_Girona"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "museum/gallery use may change: confirm Mater is still there before use"
+   }
+  },
+  {
+   "id": "Q2309299",
+   "walk_m": 979,
+   "layer": 1,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Barcelona City Hall",
+     "pt": "Casa de la Ciutat",
+     "es": "Casa de la Ciudad"
+    },
+    "en": {
+     "hook": "City Hall faces the Generalitat across Plaça de Sant Jaume. Who designed the Gothic façade on Carrer de la Ciutat?",
+     "more": "Arnau Bargués in 1399; it was the main front until Josep Mas i Vila's neoclassical façade on the square in 1847. The Gothic-Renaissance courtyard dates from 1391."
+    },
+    "pt": {
+     "hook": "A Casa de la Ciutat fica de frente à Generalitat na Plaça de Sant Jaume. Quem desenhou a fachada gótica da Carrer de la Ciutat?",
+     "more": "Arnau Bargués em 1399; foi a principal até a fachada neoclássica de Josep Mas i Vila na praça, em 1847. O pátio gótico-renascentista data de 1391."
+    },
+    "es": {
+     "hook": "La Casa de la Ciudad mira a la Generalitat en la Plaça de Sant Jaume. ¿Quién diseñó la fachada gótica del carrer de la Ciutat?",
+     "more": "Arnau Bargués en 1399; fue la principal hasta la fachada neoclásica de Josep Mas i Vila en la plaza, en 1847. El patio gótico-renacentista data de 1391."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_de_la_Ciutat_%28Barcelona%29",
+     "https://en.wikipedia.org/wiki/Barcelona_City_Hall"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q18005307",
+   "walk_m": 979,
+   "layer": 2,
+   "sources_file": "bcn-027.json",
+   "current": {
+    "title": {
+     "en": "Palau Centelles",
+     "pt": "Palau Centelles",
+     "es": "Palacio Centelles"
+    },
+    "en": {
+     "hook": "Lluís de Centelles rebuilt this Baixada de Sant Miquel palace from the foundations after 1514. What Italian-leaning look did it take?",
+     "more": "A unitary new design close to Italian novelties of the day, in Montjuïc stone. In the 1800s it was known as the Dukes of Solferino palace."
+    },
+    "pt": {
+     "hook": "Lluís de Centelles reconstruiu este palácio da Baixada de Sant Miquel desde os alicerces após 1514. Que ar italianizante tomou?",
+     "more": "Um desenho unitário próximo das novidades italianas da época, em pedra de Montjuïc. No século XIX era conhecido como palácio dos Duques de Solferino."
+    },
+    "es": {
+     "hook": "Lluís de Centelles reconstruyó este palacio de la Baixada de Sant Miquel desde los cimientos tras 1514. ¿Qué aire italianizante tomó?",
+     "more": "Un diseño unitario cercano a las novedades italianas del momento, en piedra de Montjuïc. En el siglo XIX se conocía como palacio de los Duques de Solferino."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Centelles"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

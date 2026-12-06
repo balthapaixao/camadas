@@ -1,0 +1,414 @@
+{
+ "batch": "bcn-r051",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q3819019": {
+   "title": {
+    "en": "Temple of Augustus",
+    "pt": "Templo de Augusto",
+    "es": "Templo de Augusto"
+   },
+   "style": 2,
+   "address": "Carrer del Paradís, 10",
+   "en": {
+    "hook": "Carrer del Paradís, number 10. Inside this building stand four tall fluted Roman columns, what is left of the temple that crowned the forum of Barcino.",
+    "more": "Over the centuries people had wild ideas about them: the tomb of a legendary king, of Hercules, or part of an aqueduct. Today they are known as the Temple of Augustus, probably begun under the emperor Tiberius."
+   },
+   "pt": {
+    "hook": "Carrer del Paradís, número 10. Dentro deste prédio ficam quatro colunas romanas altas e caneladas, o que sobrou do templo que coroava o fórum de Barcino.",
+    "more": "Ao longo dos séculos inventaram de tudo sobre elas: o túmulo de um rei lendário, o de Hércules, ou parte de um aqueduto. Hoje são conhecidas como Templo de Augusto, provavelmente começado no tempo do imperador Tibério."
+   },
+   "es": {
+    "hook": "Carrer del Paradís, número 10. Dentro de este edificio hay cuatro altas columnas romanas estriadas, lo que queda del templo que coronaba el foro de Barcino.",
+    "more": "Durante siglos se dijo de todo sobre ellas: la tumba de un rey legendario, la de Hércules, o parte de un acueducto. Hoy se conocen como Templo de Augusto, probablemente empezado bajo el emperador Tiberio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Temple_d%27August_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Templo_de_Augusto_%28Barcelona%29",
+    "https://pt.wikipedia.org/wiki/Templo_de_Augusto_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/pt agree; dedication to Augustus is traditional, not proven)"
+  },
+  "Q549314": {
+   "title": {
+    "en": "Mont Tàber",
+    "pt": "Mont Tàber",
+    "es": "Mont Tàber"
+   },
+   "style": 2,
+   "address": "Carrer del Paradís",
+   "en": {
+    "hook": "Carrer del Paradís. You are on top of Mont Tàber, the low hill where Roman Barcino began. It is only sixteen point nine metres above the sea.",
+    "more": "Buildings hide it, but you can feel the slope in some streets. Look down at the pavement in front of number 10: a millstone marks the top of the hill."
+   },
+   "pt": {
+    "hook": "Carrer del Paradís. Você está no alto do Mont Tàber, a colina baixa onde começou a Barcino romana. Ela tem só dezesseis vírgula nove metros acima do mar.",
+    "more": "Os prédios a escondem, mas dá para sentir a subida em algumas ruas. Olhe para o chão em frente ao número 10: uma mó de moinho marca o topo da colina."
+   },
+   "es": {
+    "hook": "Carrer del Paradís. Estás en lo alto del Mont Tàber, la colina baja donde empezó la Barcino romana. Está solo a dieciséis coma nueve metros sobre el mar.",
+    "more": "Los edificios la esconden, pero se nota la pendiente en algunas calles. Mira el suelo frente al número 10: una rueda de molino marca la cima."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mont_T%C3%A0ber"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131850301": {
+   "title": {
+    "en": "Portal de Santa Madrona",
+    "pt": "Portal de Santa Madrona",
+    "es": "Portal de Santa Madrona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the only gate of the medieval city wall still standing. It was built from 1378, at the same time the royal shipyards next to it were enlarged.",
+    "more": "It led out to the road to Montjuïc and the fields where the Poble Sec is now. When the walls came down from 1854, it was spared because the shipyards were still in army hands. Look for the slots of the old drawbridge on the tower."
+   },
+   "pt": {
+    "hook": "Este é o único portal da muralha medieval que continua de pé. Foi construído a partir de 1378, junto com a ampliação dos estaleiros reais ao lado.",
+    "more": "Ele dava para o caminho de Montjuïc e para os campos onde hoje é o Poble Sec. Quando as muralhas caíram, a partir de 1854, ele foi poupado porque os estaleiros ainda eram do exército. Procure na torre as ranhuras da antiga ponte levadiça."
+   },
+   "es": {
+    "hook": "Este es el único portal de la muralla medieval que sigue en pie. Se construyó desde 1378, a la vez que se ampliaban las atarazanas reales de al lado.",
+    "more": "Daba al camino de Montjuïc y a los campos donde hoy está el Poble Sec. Cuando cayeron las murallas, desde 1854, se salvó porque las atarazanas seguían en manos del ejército. Busca en la torre las ranuras del antiguo puente levadizo."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Portal_de_Santa_Madrona"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q21569068": {
+   "title": {
+    "en": "Medieval walls of Barcelona",
+    "pt": "Muralhas medievais de Barcelona",
+    "es": "Murallas medievales de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In the late Middle Ages Barcelona's walls reached far beyond the Roman ones, with towers and gates. The first new ring, in the thirteenth century, took in the suburbs that had grown outside.",
+    "more": "Its northern line ran just south of today's Plaça de Catalunya, along Fontanella and Urquinaona. The Raval and the sea front got their walls in the second half of the fourteenth century and in the fifteenth."
+   },
+   "pt": {
+    "hook": "No fim da Idade Média as muralhas de Barcelona iam muito além das romanas, com torres e portais. O primeiro anel novo, no século treze, abraçou os bairros que tinham crescido do lado de fora.",
+    "more": "A linha norte passava logo ao sul da atual Plaça de Catalunya, por Fontanella e Urquinaona. O Raval e a frente do mar ganharam muralhas na segunda metade do século quatorze e no quinze."
+   },
+   "es": {
+    "hook": "A finales de la Edad Media las murallas de Barcelona iban mucho más allá de las romanas, con torres y portales. El primer anillo nuevo, del siglo trece, abrazó los arrabales crecidos fuera.",
+    "more": "Su línea norte pasaba justo al sur de la actual plaza de Catalunya, por Fontanella y Urquinaona. El Raval y el frente marítimo tuvieron murallas en la segunda mitad del siglo catorce y en el quince."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Muralles_medievals_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source; city-scale BCIN)"
+  },
+  "Q112625161": {
+   "title": {
+    "en": "Casa-fàbrica Girona",
+    "pt": "Casa-fábrica Girona",
+    "es": "Casa-fábrica Girona"
+   },
+   "style": 2,
+   "address": "Carrer de les Freixures, 4-6",
+   "en": {
+    "hook": "Carrer de les Freixures, numbers 4 to 6. In 1827 the friars of the Santa Caterina convent built a new wing on this street, with eleven shops and a library upstairs.",
+    "more": "Look at the front of number 6: the convent's shield and the date 1828 are still there. From 1829 a businessman, Ignasi Girona, bought it after a loan went unpaid, and set up a fabric printing works."
+   },
+   "pt": {
+    "hook": "Carrer de les Freixures, números 4 a 6. Em 1827 os frades do convento de Santa Caterina construíram uma ala nova nesta rua, com onze lojas e uma biblioteca em cima.",
+    "more": "Olhe a fachada do número 6: o escudo do convento e a data de 1828 ainda estão lá. A partir de 1829 um empresário, Ignasi Girona, ficou com ela por um empréstimo não pago e montou uma estamparia."
+   },
+   "es": {
+    "hook": "Carrer de les Freixures, números 4 a 6. En 1827 los frailes del convento de Santa Caterina construyeron un ala nueva en esta calle, con once tiendas y una biblioteca arriba.",
+    "more": "Mira la fachada del número 6: el escudo del convento y la fecha de 1828 siguen ahí. Desde 1829 un empresario, Ignasi Girona, se quedó con ella por un préstamo impagado y montó una fábrica de estampados."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Girona"
+   ],
+   "confidence": "medium (single Catalan source; partially conserved)"
+  },
+  "Q5338045": {
+   "title": {
+    "en": "Edifici Colón",
+    "pt": "Edifici Colón",
+    "es": "Edificio Colón"
+   },
+   "style": 2,
+   "address": "Avinguda de les Drassanes / Carrer del Portal de Santa Madrona",
+   "en": {
+    "hook": "Corner of Avinguda de les Drassanes and Carrer del Portal de Santa Madrona. Built in 1970, this office tower was the first building in Barcelona over a hundred metres.",
+    "more": "It is a hundred and ten metres tall, with twenty-eight floors, in three parts: a base, a shaft and a crown. It stayed the tallest in the city until the two towers of the Olympic Port."
+   },
+   "pt": {
+    "hook": "Esquina de Avinguda de les Drassanes com Carrer del Portal de Santa Madrona. Construída em 1970, esta torre de escritórios foi o primeiro prédio de Barcelona com mais de cem metros.",
+    "more": "Tem cento e dez metros e vinte e oito andares, em três partes: base, corpo e coroamento. Continuou a mais alta da cidade até as duas torres do Porto Olímpico."
+   },
+   "es": {
+    "hook": "Esquina de Avinguda de les Drassanes con Carrer del Portal de Santa Madrona. Construida en 1970, esta torre de oficinas fue el primer edificio de Barcelona de más de cien metros.",
+    "more": "Mide ciento diez metros y tiene veintiocho plantas, en tres partes: base, fuste y coronación. Fue la más alta de la ciudad hasta las dos torres del Puerto Olímpico."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Colon",
+    "https://es.wikipedia.org/wiki/Edificio_Col%C3%B3n",
+    "https://en.wikipedia.org/wiki/Edificio_Col%C3%B3n"
+   ],
+   "confidence": "high (ca/es/en agree on 110 m, 28 floors, 1970)"
+  },
+  "Q3753211": {
+   "title": {
+    "en": "Centre Excursionista de Catalunya",
+    "pt": "Centro Excursionista da Catalunha",
+    "es": "Centro Excursionista de Cataluña"
+   },
+   "style": 2,
+   "address": "Carrer del Paradís, 10",
+   "en": {
+    "hook": "Carrer del Paradís, number 10. This is the home of the Centre Excursionista de Catalunya, a club for hiking and for studying the country, formed in 1891.",
+    "more": "It grew out of a group of friends who, after an outing in 1876, decided to explore Catalonia's science, literature and culture on foot. A split followed, and in 1890 the two groups agreed to join again."
+   },
+   "pt": {
+    "hook": "Carrer del Paradís, número 10. Esta é a sede do Centre Excursionista de Catalunya, um clube de caminhadas e de estudo do país, formado em 1891.",
+    "more": "Ele nasceu de um grupo de amigos que, depois de uma excursão em 1876, resolveu explorar a pé a ciência, a literatura e a cultura da Catalunha. Veio uma divisão, e em 1890 os dois grupos decidiram se juntar de novo."
+   },
+   "es": {
+    "hook": "Carrer del Paradís, número 10. Esta es la sede del Centre Excursionista de Catalunya, un club de excursionismo y de estudio del país, formado en 1891.",
+    "more": "Nació de un grupo de amigos que, tras una excursión en 1876, decidió explorar a pie la ciencia, la literatura y la cultura de Cataluña. Hubo una escisión, y en 1890 los dos grupos acordaron volver a unirse."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Centro_Excursionista_de_Catalu%C3%B1a",
+    "https://pt.wikipedia.org/wiki/Centro_Excursionista_da_Catalunha_%28CEC%29"
+   ],
+   "confidence": "high (es/pt; pt says founded 1890, es 1891 — merger agreed 1890, name from 1891)"
+  },
+  "Q26912008": {
+   "title": {
+    "en": "Casa Cambó",
+    "pt": "Casa Cambó",
+    "es": "Casa Cambó"
+   },
+   "style": 2,
+   "address": "Via Laietana, 30",
+   "en": {
+    "hook": "Via Laietana, number 30. On a trip to Chicago, the businessman and politician Francesc Cambó was struck by the new buildings there, and above all by their roof gardens.",
+    "more": "Back home he wanted the same: this block was built from 1923 to 1925, with offices below and his own home on the top floor, wrapped in a big garden. The architect was Adolf Florensa."
+   },
+   "pt": {
+    "hook": "Via Laietana, número 30. Numa viagem a Chicago, o empresário e político Francesc Cambó ficou impressionado com os prédios novos de lá, sobretudo com os jardins nos terraços.",
+    "more": "De volta, quis o mesmo: este prédio foi construído de 1923 a 1925, com escritórios embaixo e a casa dele no último andar, cercada por um grande jardim. O arquiteto foi Adolf Florensa."
+   },
+   "es": {
+    "hook": "Via Laietana, número 30. En un viaje a Chicago, el empresario y político Francesc Cambó quedó impresionado por los edificios nuevos de allí, sobre todo por sus jardines en la azotea.",
+    "more": "De vuelta quiso lo mismo: este edificio se construyó de 1923 a 1925, con oficinas abajo y su propia casa en el último piso, rodeada de un gran jardín. El arquitecto fue Adolf Florensa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Camb%C3%B3",
+    "https://es.wikipedia.org/wiki/Edificio_Casa_de_Francesc_Camb%C3%B3_i_Batlle"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q60166166": {
+   "title": {
+    "en": "Bar el Pastís",
+    "pt": "Bar el Pastís",
+    "es": "Bar el Pastís"
+   },
+   "style": 2,
+   "address": "Carrer de Santa Mònica",
+   "en": {
+    "hook": "Carrer de Santa Mònica. This tiny bar opened in 1947, set up by the Folch couple to bring back the feel of the bars in the port of Marseille.",
+    "more": "It serves pastis, an anise and liquorice drink from southern France. The paintings on the walls were painted by the first owner, in an existentialist mood."
+   },
+   "pt": {
+    "hook": "Carrer de Santa Mònica. Este bar minúsculo abriu em 1947, montado pelo casal Folch para trazer de volta o clima dos bares do porto de Marselha.",
+    "more": "Serve pastis, uma bebida de anis e alcaçuz do sul da França. Os quadros das paredes foram pintados pelo primeiro dono, num clima existencialista."
+   },
+   "es": {
+    "hook": "Carrer de Santa Mònica. Este bar diminuto abrió en 1947, montado por el matrimonio Folch para recuperar el ambiente de los bares del puerto de Marsella.",
+    "more": "Sirve pastís, una bebida de anís y regaliz del sur de Francia. Los cuadros de las paredes los pintó el primer dueño, con aire existencialista."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bar_el_Past%C3%ADs"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: confirm Pastís still open on Santa Mònica before speaking"
+  },
+  "Q113203569": {
+   "title": {
+    "en": "Casa Edmond Bebié",
+    "pt": "Casa Edmond Bebié",
+    "es": "Casa Edmond Bebié"
+   },
+   "style": 2,
+   "address": "Gran Via de les Corts Catalanes / Carrer de Girona",
+   "en": {
+    "hook": "Corner of Gran Via de les Corts Catalanes and Carrer de Girona. Around 1895 a Swiss engineer, Edmond Bebié, founded a textile mill village on the river Ter, known as the colony of the Swiss.",
+    "more": "His son bought this corner house in Barcelona, and in 1923 had Miquel Madorell remodel it as the company's headquarters. Look at the grille of the main door for the initials E.B."
+   },
+   "pt": {
+    "hook": "Esquina de Gran Via de les Corts Catalanes com Carrer de Girona. Por volta de 1895 um engenheiro suíço, Edmond Bebié, fundou uma colônia têxtil no rio Ter, que o povo chamava de colônia dos suíços.",
+    "more": "O filho comprou esta casa de esquina em Barcelona e em 1923 pediu a Miquel Madorell que a reformasse como sede da empresa. Repare na grade da porta principal: tem as iniciais E.B."
+   },
+   "es": {
+    "hook": "Esquina de Gran Via de les Corts Catalanes con Carrer de Girona. Hacia 1895 un ingeniero suizo, Edmond Bebié, fundó una colonia textil junto al río Ter, que la gente llamaba la colonia de los suizos.",
+    "more": "Su hijo compró esta casa de esquina en Barcelona y en 1923 encargó a Miquel Madorell reformarla como sede de la empresa. Fíjate en la reja de la puerta principal: lleva las iniciales E.B."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Edmond_Bebi%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114066788": {
+   "title": {
+    "en": "Passatge de Sert",
+    "pt": "Passatge de Sert",
+    "es": "Pasaje de Sert"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt. This passage leads into a block where a blanket and scarf maker, Bonaventura Solà, built a new factory from 1862.",
+    "more": "His brothers-in-law, Domènec and Josep Sert, joined the firm, and it grew fast, with mills in Gràcia, Mataró and other towns."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt. Esta passagem entra num quarteirão onde um fabricante de cobertores e lenços, Bonaventura Solà, construiu uma fábrica nova a partir de 1862.",
+    "more": "Os cunhados dele, Domènec e Josep Sert, entraram na firma, e ela cresceu rápido, com fábricas em Gràcia, Mataró e outras cidades."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt. Este pasaje entra en una manzana donde un fabricante de mantas y pañuelos, Bonaventura Solà, construyó una fábrica nueva desde 1862.",
+    "more": "Sus cuñados, Domènec y Josep Sert, entraron en la empresa, y creció deprisa, con fábricas en Gràcia, Mataró y otros pueblos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_de_Sert"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19256058": {
+   "title": {
+    "en": "Casa Fabra",
+    "pt": "Casa Fabra",
+    "es": "Casa Fabra"
+   },
+   "style": 2,
+   "address": "Carrer de la Diputació, 329",
+   "en": {
+    "hook": "Carrer de la Diputació, number 329. Enric Sagnier designed this house in 1891 for Josep Fabra.",
+    "more": "Look at how the front is built around the middle: five doors at street level, a grand central one framed by tall pilasters, and a round medallion in the centre of the floors above."
+   },
+   "pt": {
+    "hook": "Carrer de la Diputació, número 329. Enric Sagnier projetou esta casa em 1891 para Josep Fabra.",
+    "more": "Repare como a fachada se organiza em torno do centro: cinco portas na rua, uma central imponente entre pilastras altas, e um medalhão redondo no meio dos andares de cima."
+   },
+   "es": {
+    "hook": "Carrer de la Diputació, número 329. Enric Sagnier proyectó esta casa en 1891 para Josep Fabra.",
+    "more": "Fíjate en cómo la fachada se ordena en torno al centro: cinco portales a pie de calle, uno central monumental entre altas pilastras, y un medallón redondo en el centro de los pisos de arriba."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Fabra"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81332069": {
+   "title": {
+    "en": "Casa-fàbrica Vilumara",
+    "pt": "Casa-fàbrica Vilumara",
+    "es": "Casa-fábrica Vilumara"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Baix, 42",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Baix, number 42. In the eighteenth century this was the city house of a monastery, Sant Jeroni de la Murtra, with a niche for the image of Saint Jerome.",
+    "more": "The monks lost it for good in 1835. In 1847 it passed to a silk weaver, Ramon Vilumara, and his son later built a mill inside the block."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Baix, número 42. No século dezoito esta era a casa na cidade de um mosteiro, Sant Jeroni de la Murtra, com um nicho para a imagem de São Jerônimo.",
+    "more": "Os monges a perderam de vez em 1835. Em 1847 ela passou a um tecelão de seda, Ramon Vilumara, e o filho depois construiu uma fábrica no miolo do quarteirão."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Baix, número 42. En el siglo dieciocho esta era la casa en la ciudad de un monasterio, Sant Jeroni de la Murtra, con una hornacina para la imagen de San Jerónimo.",
+    "more": "Los monjes la perdieron para siempre en 1835. En 1847 pasó a un tejedor de seda, Ramon Vilumara, y su hijo construyó después una fábrica en el interior de la manzana."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilumara"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124307481": {
+   "title": {
+    "en": "Casa Pau Llord",
+    "pt": "Casa Pau Llord",
+    "es": "Casa Pau Llord"
+   },
+   "style": 2,
+   "address": "Carrer dels Mercaders, 24",
+   "en": {
+    "hook": "Carrer dels Mercaders, number 24. In 1484 the friars of Santa Caterina leased a house on this corner to a German sculptor, Michael Lochner, who lived here until he died in 1490.",
+    "more": "The building you see is later, with five lines of windows and balconies on Carrer dels Mercaders, and scratched plaster that imitates stone blocks."
+   },
+   "pt": {
+    "hook": "Carrer dels Mercaders, número 24. Em 1484 os frades de Santa Caterina arrendaram uma casa nesta esquina a um escultor alemão, Michael Lochner, que morou aqui até morrer, em 1490.",
+    "more": "O prédio que você vê é posterior, com cinco linhas de janelas e varandas no Carrer dels Mercaders, e reboco riscado imitando blocos de pedra."
+   },
+   "es": {
+    "hook": "Carrer dels Mercaders, número 24. En 1484 los frailes de Santa Caterina arrendaron una casa en esta esquina a un escultor alemán, Michael Lochner, que vivió aquí hasta su muerte en 1490.",
+    "more": "El edificio que ves es posterior, con cinco líneas de ventanas y balcones a la calle de Mercaders, y un esgrafiado que imita sillares."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_Llord"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q65212496": {
+   "title": {
+    "en": "Mesón del Café",
+    "pt": "Mesón del Café",
+    "es": "Mesón del Café"
+   },
+   "style": 2,
+   "address": "Carrer de la Llibreteria, 16",
+   "en": {
+    "hook": "Carrer de la Llibreteria, number 16. Joan Romagosa founded this café in 1909. Its front copies the gable of a country farmhouse, whitewashed, with a little two-sided roof.",
+    "more": "Inside, the old furniture is still there: the long bottle cabinet behind the counter and the stand for the old coffee machine."
+   },
+   "pt": {
+    "hook": "Carrer de la Llibreteria, número 16. Joan Romagosa fundou este café em 1909. A fachada imita a empena de uma casa de fazenda, caiada, com um telhadinho de duas águas.",
+    "more": "Dentro, os móveis antigos continuam lá: o longo armário de garrafas atrás do balcão e o móvel da antiga máquina de café."
+   },
+   "es": {
+    "hook": "Carrer de la Llibreteria, número 16. Joan Romagosa fundó este café en 1909. Su fachada imita el hastial de una masía, encalada, con un tejadillo a dos aguas.",
+    "more": "Dentro sigue el mobiliario antiguo: el largo botellero detrás de la barra y el mueble de la antigua máquina de café."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mes%C3%B3n_del_Caf%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café: confirm it is still open at Llibreteria 16 before use"
+  },
+  "Q1295951": {
+   "title": {
+    "en": "Ictíneo I",
+    "pt": "Ictíneo I",
+    "es": "Ictíneo I"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In Barcelona, on the twenty-eighth of June 1859, Narcís Monturiol launched the Ictíneo, one of the first submarines built for peaceful use, to make coral diving safer.",
+    "more": "It was seven metres long, with a round inner hull inside a fish-shaped outer one, and four men turned its fin-shaped propeller. It made many dives before it was accidentally destroyed in the harbour in January 1862."
+   },
+   "pt": {
+    "hook": "Em Barcelona, em vinte e oito de junho de 1859, Narcís Monturiol lançou o Ictíneo, um dos primeiros submarinos feitos para uso pacífico, para tornar mais segura a pesca de coral.",
+    "more": "Tinha sete metros, um casco interno redondo dentro de outro em forma de peixe, e quatro homens moviam a hélice em forma de barbatana. Fez muitos mergulhos até ser destruído por acidente no porto em janeiro de 1862."
+   },
+   "es": {
+    "hook": "En Barcelona, el veintiocho de junio de 1859, Narcís Monturiol botó el Ictíneo, uno de los primeros submarinos para uso civil, para hacer más segura la pesca del coral.",
+    "more": "Medía siete metros, con un casco interior redondo dentro de otro con forma de pez, y cuatro hombres movían su propulsor en forma de aleta. Hizo muchas inmersiones hasta que se destruyó por accidente en el puerto en enero de 1862."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ict%C3%ADneo_I",
+    "https://en.wikipedia.org/wiki/Ict%C3%ADneo_I"
+   ],
+   "confidence": "high (ca/en; vessel itself destroyed—site is commemorative context)"
+  }
+ }
+}

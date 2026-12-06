@@ -1,0 +1,476 @@
+{
+ "batch": "bcn-r057",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q16620211",
+   "walk_m": 1055,
+   "layer": 2,
+   "sources_file": "bcn-038.json",
+   "current": {
+    "title": {
+     "en": "Plaça de George Orwell",
+     "pt": "Plaça de George Orwell",
+     "es": "Plaza de George Orwell"
+    },
+    "en": {
+     "hook": "This hard granite square opened in 1990 after a block was cleared. What did locals call it before 1996?",
+     "more": "Plaça del Tripi, for Leandre Cristòfol's surreal monument and the nightlife. In 2001 it became Barcelona's first public space with round-the-clock municipal CCTV."
+    },
+    "pt": {
+     "hook": "Esta praça dura de granito abriu em 1990 após derrubar um quarteirão. Como o povo a chamava antes de 1996?",
+     "more": "Plaça del Tripi, pelo monumento surreal de Leandre Cristòfol e a noite do bairro. Em 2001 foi o primeiro espaço público de Barcelona com câmeras municipais 24 horas."
+    },
+    "es": {
+     "hook": "Esta plaza dura de granito abrió en 1990 tras derribar una manzana. ¿Cómo la llamaba la gente antes de 1996?",
+     "more": "Plaza del Tripi, por el monumento surreal de Leandre Cristòfol y la noche del barrio. En 2001 fue el primer espacio público de Barcelona con cámaras municipales las 24 horas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_George_Orwell",
+     "https://es.wikipedia.org/wiki/Plaza_de_George_Orwell"
+    ],
+    "confidence": "high (ca/es agree on 1989–90 opening, popular name and 2001 cameras)"
+   }
+  },
+  {
+   "id": "Q121157792",
+   "walk_m": 1057,
+   "layer": 3,
+   "sources_file": "bcn-020.json",
+   "current": {
+    "title": {
+     "en": "Casa Sarriera",
+     "pt": "Casa Sarriera",
+     "es": "Casa Sarriera"
+    },
+    "en": {
+     "hook": "Merchant Antoni Sarriera i Manzano asked in 1789 to rebuild the house he had just bought on Bellafila and Palma de Sant Just. What arches mark the Bellafila shops?",
+     "more": "Three segmental-arched portals for shops plus a smaller stair door, and a voussoired doorway likely reused from the earlier house. Balconies use Montjuïc stone slabs and wrought-iron rails."
+    },
+    "pt": {
+     "hook": "O comerciante Antoni Sarriera i Manzano pediu em 1789 para reconstruir a casa que acabara de comprar em Bellafila e Palma de Sant Just. Que arcos marcam as lojas da Bellafila?",
+     "more": "Três portais de arco abatido para lojas e uma porta menor da escada, mais um portal adovelado provavelmente reaproveitado da casa anterior. Os balcões usam lajes de Montjuïc e grades de ferro forjado."
+    },
+    "es": {
+     "hook": "El comerciante Antoni Sarriera i Manzano pidió en 1789 reedificar la casa que acababa de comprar en Bellafila y Palma de Sant Just. ¿Qué arcos marcan las tiendas de Bellafila?",
+     "more": "Tres portales de arco carpanel para tiendas y una puerta menor de la escalera, más un portal adovelado probablemente reaproveitado de la casa anterior. Los balcones usan losas de Montjuïc y barandillas de hierro forjado."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Sarriera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q9023922",
+   "walk_m": 1059,
+   "layer": 2,
+   "sources_file": "bcn-050.json",
+   "current": {
+    "title": {
+     "en": "Los Caracoles",
+     "pt": "Los Caracoles",
+     "es": "Los Caracoles"
+    },
+    "en": {
+     "hook": "At Escudellers 14, Los Caracoles—also Casa Bofarull—opened in 1835 and still serves Barcelona cooking. Why the name?",
+     "more": "Snails were an early house specialty as a tapa with wine. The Bofarull family has run it for nearly five generations; roast chicken is another staple."
+    },
+    "pt": {
+     "hook": "No Escudellers 14, o Los Caracoles—também Casa Bofarull—abriu em 1835 e ainda serve cozinha de Barcelona. Por que o nome?",
+     "more": "Os caracóis eram especialidade desde o início, em tapa com vinho. A família Bofarull o dirige há quase cinco gerações; o frango no espeto é outro clássico."
+    },
+    "es": {
+     "hook": "En Escudellers 14, Los Caracoles—también Casa Bofarull—abrió en 1835 y sigue sirviendo cocina de Barcelona. ¿Por qué el nombre?",
+     "more": "Los caracoles fueron especialidad desde el inicio, en tapa con vino. La familia Bofarull lo lleva desde hace casi cinco generaciones; el pollo al ast es otro clásico."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Los_Caracoles"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living restaurant: confirm still open before use"
+   }
+  },
+  {
+   "id": "Q81331614",
+   "walk_m": 1059,
+   "layer": 3,
+   "sources_file": "bcn-026.json",
+   "current": {
+    "title": {
+     "en": "Casa Taxonera",
+     "pt": "Casa Taxonera",
+     "es": "Casa Taxonera"
+    },
+    "en": {
+     "hook": "In 1771 change broker Josep Taxonera took this Tarròs house on emphyteusis. What spending duty came with the lease?",
+     "more": "He had to invest 6,800 pounds in improvements. Earlier Magí Barrera had raised the noble stair and a raised garden over a medieval porch."
+    },
+    "pt": {
+     "hook": "Em 1771 o corretor de câmbio Josep Taxonera tomou esta casa de Tarròs em enfiteuse. Que obrigação de gasto veio com o contrato?",
+     "more": "Investir 6.800 libras em melhorias. Antes Magí Barrera já tinha erguido a escada nobre e um jardim elevado sobre um pórtico medieval."
+    },
+    "es": {
+     "hook": "En 1771 el corredor de cambios Josep Taxonera tomó esta casa de Tarròs en enfiteusis. ¿Qué obligación de gasto traía el contrato?",
+     "more": "Invertir 6.800 libras en mejoras. Antes Magí Barrera ya había alzado la escalera noble y un jardín elevado sobre un porche medieval."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Taxonera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81331621",
+   "walk_m": 1059,
+   "layer": 3,
+   "sources_file": "bcn-011.json",
+   "current": {
+    "title": {
+     "en": "Casa Pasqual Puigrubí",
+     "pt": "Casa Pasqual Puigrubí",
+     "es": "Casa Pasqual Puigrubí"
+    },
+    "en": {
+     "hook": "A tinsmith built this Plaça de la Llana corner in 1806. Who drew the project for Pasqual Puigrubí?",
+     "more": "Master builder Marià Enrich. With Bonaventura Pallés, Puigrubí had cast Cardedeu's church bell, blessed in 1801; a wood lintel still spans the Candeles passage under the flats."
+    },
+    "pt": {
+     "hook": "Um funileiro ergueu este canto da Plaça de la Llana em 1806. Quem desenhou o projeto para Pasqual Puigrubí?",
+     "more": "O mestre de obras Marià Enrich. Com Bonaventura Pallés, Puigrubí havia fundido o sino da igreja de Cardedeu, benzido em 1801; uma verga de madeira ainda cobre o passo de Candeles sob os andares."
+    },
+    "es": {
+     "hook": "Un hojalatero levantó esta esquina de Plaça de la Llana en 1806. ¿Quién dibujó el proyecto para Pasqual Puigrubí?",
+     "more": "El maestro de obras Marià Enrich. Con Bonaventura Pallés, Puigrubí había fundido la campana de la iglesia de Cardedeu, bendecida en 1801; un dintel de madera aún cubre el paso de Candeles bajo los pisos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pasqual_Puigrub%C3%AD"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q28710783",
+   "walk_m": 1060,
+   "layer": 2,
+   "sources_file": "bcn-051.json",
+   "current": {
+    "title": {
+     "en": "Casa Felip de Riquer",
+     "pt": "Casa Felip de Riquer",
+     "es": "Casa Felip de Riquer"
+    },
+    "en": {
+     "hook": "In 1772 the 4th Marquis of Benavent rebuilt Escudellers 12 with two floors. Who directed the works?",
+     "more": "Architect Joan Garrido i Bertran, with master builder Joan Oliver. Painter Manuel Tramulles decorated it in 1774–1775."
+    },
+    "pt": {
+     "hook": "Em 1772 o 4.º marquês de Benavent reedificou Escudellers 12 com dois andares. Quem dirigiu as obras?",
+     "more": "O arquiteto Joan Garrido i Bertran, com o mestre de obras Joan Oliver. O pintor Manuel Tramulles decorou em 1774–1775."
+    },
+    "es": {
+     "hook": "En 1772 el 4.º marqués de Benavent reedificó Escudellers 12 con dos pisos. ¿Quién dirigió las obras?",
+     "more": "El arquitecto Joan Garrido i Bertran, con el maestro de obras Joan Oliver. El pintor Manuel Tramulles decoró en 1774–1775."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Felip_de_Riquer"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100420",
+   "walk_m": 1060,
+   "layer": 2,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Casa Manuel de Compte",
+     "pt": "Casa Manuel de Compte",
+     "es": "Casa Manuel de Compte"
+    },
+    "en": {
+     "hook": "After buying the Palau Reial Menor in 1857, Manuel de Compte had Elies Rogent design this Palau street house. What German style did Rogent import?",
+     "more": "Rundbogenstil, after his 1855 travels in German lands. Together with neighbour Casa Buxeres it is among the first Catalan examples of that historicist round-arch look."
+    },
+    "pt": {
+     "hook": "Após comprar o Palau Reial Menor em 1857, Manuel de Compte mandou Elies Rogent projetar esta casa da rua del Palau. Que estilo alemão Rogent importou?",
+     "more": "O Rundbogenstil, após a viagem de 1855 por terras alemãs. Com a vizinha Casa Buxeres é um dos primeiros exemplos catalães desse historicismo de arco pleno."
+    },
+    "es": {
+     "hook": "Tras comprar el Palau Reial Menor en 1857, Manuel de Compte encargó a Elies Rogent esta casa de la calle del Palau. ¿Qué estilo alemán importó Rogent?",
+     "more": "El Rundbogenstil, tras su viaje de 1855 por tierras alemanas. Con la vecina Casa Buxeres es uno de los primeros ejemplos catalanes de ese historicismo de arco de medio punto."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Manuel_de_Compte"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100295",
+   "walk_m": 1062,
+   "layer": 3,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Passatge de la Banca",
+     "pt": "Passatge de la Banca",
+     "es": "Pasaje de la Banca"
+    },
+    "en": {
+     "hook": "This passage from the Rambla to Josep Anselm Clavé cuts the old cannon foundry site. Which credit company shaped it in the 1860s?",
+     "more": "Companyia General de Crèdit El Comercio, founded in 1865 by Ignasi Girona, Miquel Martorell and Marià Casi after buying Fontanellas bank lands next to Banc de Barcelona."
+    },
+    "pt": {
+     "hook": "Esta passagem da Rambla a Josep Anselm Clavé corta o antigo terreno da fundição de canhões. Qual companhia de crédito a moldou nos anos 1860?",
+     "more": "Companyia General de Crèdit El Comercio, fundada em 1865 por Ignasi Girona, Miquel Martorell e Marià Casi após comprar terras bancárias Fontanellas junto ao Banc de Barcelona."
+    },
+    "es": {
+     "hook": "Este pasaje de la Rambla a Josep Anselm Clavé corta el antiguo solar de la fundición de cañones. ¿Qué compañía de crédito lo formó en los años 1860?",
+     "more": "Compañía General de Crédito El Comercio, fundada en 1865 por Ignasi Girona, Miquel Martorell y Marià Casi tras comprar tierras bancarias Fontanellas junto al Banco de Barcelona."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Passatge_de_la_Banca"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170731",
+   "walk_m": 1065,
+   "layer": 2,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Capella del Palau",
+     "pt": "Capela del Palau",
+     "es": "Capilla del Palau"
+    },
+    "en": {
+     "hook": "On Ataülf this church is the only standing piece of the lost Palau Reial Menor. Who first held the site in the 1200s?",
+     "more": "The Knights Templar, after Ramon Massanet's gift of a battlemented house on the Roman wall near Castell del Regomir. Works may have begun around 1245 under commander Pere Gil."
+    },
+    "pt": {
+     "hook": "Na Ataülf esta igreja é a única parte em pé do desaparecido Palau Reial Menor. Quem ocupou o sítio no século XIII?",
+     "more": "Os Templários, após a doação de Ramon Massanet de uma casa ameada sobre a muralha romana junto ao Castell del Regomir. As obras podem ter começado por volta de 1245 sob o comandante Pere Gil."
+    },
+    "es": {
+     "hook": "En Ataülf esta iglesia es la única pieza en pie del desaparecido Palau Reial Menor. ¿Quién ocupó el solar en el siglo XIII?",
+     "more": "Los Templarios, tras la donación de Ramon Massanet de una casa almenada sobre la muralla romana junto al Castell del Regomir. Las obras podrían haber empezado hacia 1245 bajo el comendador Pere Gil."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Capella_del_Palau"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q125121432",
+   "walk_m": 1065,
+   "layer": 3,
+   "sources_file": "bcn-006.json",
+   "current": {
+    "title": {
+     "en": "Casa Salvi Noguera",
+     "pt": "Casa Salvi Noguera",
+     "es": "Casa Salvi Noguera"
+    },
+    "en": {
+     "hook": "A leather tanner rebuilt this corner when Carrer de la Princesa was cut through. Who designed the new house in 1857?",
+     "more": "Master builder Jeroni Granell i Barrera, for Salvi Noguera i Rovira. The City had started expropriating part of his tannery plot in 1852."
+    },
+    "pt": {
+     "hook": "Um curtidor reconstruiu esta esquina quando abriram a Carrer de la Princesa. Quem projetou a casa nova em 1857?",
+     "more": "O mestre de obras Jeroni Granell i Barrera, para Salvi Noguera i Rovira. A Câmara já havia começado a expropriar parte do terreno da curtume em 1852."
+    },
+    "es": {
+     "hook": "Un curtidor reedificó esta esquina al abrir la calle de la Princesa. ¿Quién proyectó la casa nueva en 1857?",
+     "more": "El maestro de obras Jeroni Granell i Barrera, para Salvi Noguera i Rovira. El Ayuntamiento había empezado a expropiar parte de su solar de tenería en 1852."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Salvi_Noguera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100408",
+   "walk_m": 1066,
+   "layer": 2,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Gertrudis Zorrilla",
+     "pt": "Casa Gertrudis Zorrilla",
+     "es": "Casa Gertrudis Zorrilla"
+    },
+    "en": {
+     "hook": "Escudellers 44 joins older houses on Còdols once held by an officer of the War of Succession.",
+     "more": "Francesc de Pomareda i Macià took the paired houses in emphyteusis in 1695. He was wounded in the 1706 siege of Barcelona and taken prisoner in 1709."
+    },
+    "pt": {
+     "hook": "Escudellers 44 une casas antigas nos Còdols que foram de um oficial da Guerra de Sucessão.",
+     "more": "Francesc de Pomareda i Macià tomou as duas casas em enfiteuse em 1695. Foi ferido no cerco de Barcelona de 1706 e preso em 1709."
+    },
+    "es": {
+     "hook": "Escudellers 44 une casas antiguas en Còdols que fueron de un oficial de la Guerra de Sucesión.",
+     "more": "Francesc de Pomareda i Macià tomó las dos casas en enfiteusis en 1695. Fue herido en el sitio de Barcelona de 1706 y preso en 1709."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Gertrudis_Zorrilla"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "war biography: serious tone on the siege and captivity; no partisan framing"
+   }
+  },
+  {
+   "id": "Q98636668",
+   "walk_m": 1068,
+   "layer": 3,
+   "sources_file": "bcn-006.json",
+   "current": {
+    "title": {
+     "en": "El Rei de la Màgia",
+     "pt": "El Rei de la Màgia",
+     "es": "El Rei de la Màgia"
+    },
+    "en": {
+     "hook": "This magic shop on Carrer de la Princesa was founded in 1895 by Joaquim Partagàs. Why does the façade say 1881?",
+     "more": "His disciple Karl Bucheli put that year for prestige: a palindrome with esoteric appeal. Partagàs first acted in Barcelona in 1878."
+    },
+    "pt": {
+     "hook": "Esta loja de mágica na Carrer de la Princesa foi fundada em 1895 por Joaquim Partagàs. Por que a fachada diz 1881?",
+     "more": "O discípulo Karl Bucheli colocou esse ano por prestígio: um palíndromo com apelo esotérico. Partagàs atuou em Barcelona pela primeira vez em 1878."
+    },
+    "es": {
+     "hook": "Esta tienda de magia en la calle de la Princesa la fundó en 1895 Joaquim Partagàs. ¿Por qué la fachada dice 1881?",
+     "more": "Su discípulo Karl Bucheli puso ese año por prestigio: un palíndromo con aura esotérica. Partagàs actuó por primera vez en Barcelona en 1878."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/El_Rei_de_la_M%C3%A0gia"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living magic shop: confirm it is still open at Princesa 11 before use"
+   }
+  },
+  {
+   "id": "Q61756672",
+   "walk_m": 1068,
+   "layer": 3,
+   "sources_file": "bcn-019.json",
+   "current": {
+    "title": {
+     "en": "Bodega la Palma",
+     "pt": "Bodega la Palma",
+     "es": "Bodega la Palma"
+    },
+    "en": {
+     "hook": "This Palma de Sant Just corner began as a grocery in 1935 and became a bodega five years later. What did it sell in bulk?",
+     "more": "Ice, wine and oil, under the earlier name La botiga de la senyora Maria. Inside, a timber barrel rack and a marble-topped wooden bar survive from the original décor."
+    },
+    "pt": {
+     "hook": "Esta esquina da Palma de Sant Just começou como mercearia em 1935 e virou bodega cinco anos depois. O que vendia a granel?",
+     "more": "Gelo, vinho e azeite, sob o nome anterior La botiga de la senyora Maria. Dentro, uma armação de barris de madeira e um balcão de madeira com tampo de mármore ainda restam da decoração original."
+    },
+    "es": {
+     "hook": "Esta esquina de la Palma de Sant Just empezó como tienda de ultramarinos en 1935 y pasó a bodega cinco años después. ¿Qué vendía a granel?",
+     "more": "Hielo, vino y aceite, bajo el nombre anterior La botiga de la senyora Maria. Dentro, un armazón de barriles de madera y una barra de madera con mármol conservan parte del decorado original."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Bodega_la_Palma"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living bodega: verify it still trades here before narrating as open"
+   }
+  },
+  {
+   "id": "Q21903386",
+   "walk_m": 1070,
+   "layer": 3,
+   "sources_file": "bcn-047.json",
+   "current": {
+    "title": {
+     "en": "Passatge del Rellotge",
+     "pt": "Passatge del Rellotge",
+     "es": "Pasaje del Reloj"
+    },
+    "en": {
+     "hook": "This T-shaped passage between Escudellers and Còdols opens under big stone arches with iron grilles. What year is on the grille?",
+     "more": "1864. The painted wood ceilings and the PASAJE DEL RELOJ lintel mark a mid-19th-century reuse of a deep plot, like Passatge de Sert and Passatge de la Pau."
+    },
+    "pt": {
+     "hook": "Este passage em T entre Escudellers e Còdols abre sob grandes arcos de pedra com grades de ferro. Que ano está na grade?",
+     "more": "1864. Os tetos de madeira pintados e o lintel PASAJE DEL RELOJ marcam o reaproveitamento oitocentista de uma parcela profunda, como o Passatge de Sert e o de la Pau."
+    },
+    "es": {
+     "hook": "Este pasaje en T entre Escudellers y Còdols se abre bajo grandes arcos de piedra con rejas de hierro. ¿Qué año hay en la reja?",
+     "more": "1864. Los techos de madera pintados y el dintel PASAJE DEL RELOJ marcan el reaprovechamiento ochocentista de una parcela profunda, como el Passatge de Sert y el de la Pau."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Passatge_del_Rellotge"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q115864203",
+   "walk_m": 1071,
+   "layer": 3,
+   "sources_file": "bcn-051.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Ribes i Margarit",
+     "pt": "Casa Josep Ribes i Margarit",
+     "es": "Casa Josep Ribes i Margarit"
+    },
+    "en": {
+     "hook": "On Sant Pere Més Baix 82 a master builder's son asked in 1795 to rebuild with four floors. Who was he?",
+     "more": "Josep Ribes i Margarit. The stone ground floor and frames still mark the house; later generations of Ribes lived here."
+    },
+    "pt": {
+     "hook": "No Sant Pere Més Baix 82 o filho de um mestre de obras pediu em 1795 para reedificar com quatro andares. Quem foi?",
+     "more": "Josep Ribes i Margarit. O rés do chão e os enquadramentos em pedra ainda marcam a casa; gerações Ribes moraram aqui."
+    },
+    "es": {
+     "hook": "En Sant Pere Més Baix 82 el hijo de un maestro de obras pidió en 1795 reedificar con cuatro pisos. ¿Quién fue?",
+     "more": "Josep Ribes i Margarit. La planta baja y los enmarcamientos de piedra aún marcan la casa; generaciones Ribes vivieron aquí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Ribes_i_Margarit"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170754",
+   "walk_m": 1072,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Palau Pallejà",
+     "pt": "Palau Pallejà",
+     "es": "Palacio Pallejà"
+    },
+    "en": {
+     "hook": "Formerly Armengol, this Lledó palace passed through knights and jurists for centuries. Who spent 2,000 pounds on works after 1712?",
+     "more": "Widow Maria Padrell, after jurist Salvador Graell i Berenguer died in 1706. Their heir Francesc de Graell i Padrell was knighted in 1740; the Pallejà name entered with the next generation."
+    },
+    "pt": {
+     "hook": "Antigo Armengol, este palácio da Lledó passou por cavaleiros e juristas durante séculos. Quem gastou 2.000 libras em obras após 1712?",
+     "more": "A viúva Maria Padrell, depois que o jurista Salvador Graell i Berenguer morreu em 1706. O herdeiro Francesc de Graell i Padrell foi feito cavaleiro em 1740; o nome Pallejà entrou na geração seguinte."
+    },
+    "es": {
+     "hook": "Antiguo Armengol, este palacio de Lledó pasó por caballeros y juristas durante siglos. ¿Quién gastó 2.000 libras en obras tras 1712?",
+     "more": "La viuda Maria Padrell, tras morir el jurista Salvador Graell i Berenguer en 1706. El heredero Francesc de Graell i Padrell fue nombrado caballero en 1740; el nombre Pallejà entró en la generación siguiente."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Pallej%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

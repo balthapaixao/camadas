@@ -1,0 +1,479 @@
+{
+ "batch": "bcn-r058",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q20102772",
+   "walk_m": 1077,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Torre Bayer",
+     "pt": "Torre Bayer",
+     "es": "Torre Bayer"
+    },
+    "en": {
+     "hook": "Eduard Mercader designed this freestanding Eixample chalet for Andreu de Sard in 1897. Why is it called Torre Bayer?",
+     "more": "It later held offices of Bayer's Spanish chemicals and Behring serum subsidiaries. Since 1978 the Escola Santa Anna occupies the former garden plot on Bailèn and Diputació."
+    },
+    "pt": {
+     "hook": "Eduard Mercader projetou este chalé isolado do Eixample para Andreu de Sard em 1897. Por que se chama Torre Bayer?",
+     "more": "Depois abrigou escritórios das filiais químicas e de soros Behring da Bayer. Desde 1978 a Escola Santa Anna ocupa o antigo jardim em Bailèn e Diputació."
+    },
+    "es": {
+     "hook": "Eduard Mercader proyectó este chalet aislado del Eixample para Andreu de Sard en 1897. ¿Por qué se llama Torre Bayer?",
+     "more": "Luego alojó oficinas de las filiales químicas y de sueros Behring de Bayer. Desde 1978 la Escola Santa Anna ocupa el antiguo jardín en Bailèn y Diputació."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Torre_Bayer"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "school occupancy: confirm current use before naming"
+   }
+  },
+  {
+   "id": "Q21903343",
+   "walk_m": 1079,
+   "layer": 2,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Old Cannon Foundry",
+     "pt": "Antiga Fundição de Canhões",
+     "es": "Antigua Fundición de Cañones"
+    },
+    "en": {
+     "hook": "Charles V ordered a royal cannon foundry on the Rambla in 1537. After 1714, what famous cathedral bells were cast here instead?",
+     "more": "Tomassa and Honorata, by bell-founder Josep Barnola in 1758, once Philip V banned local artillery making. The later building faces Passatge de la Banca and Josep Anselm Clavé."
+    },
+    "pt": {
+     "hook": "Carlos V ordenou uma fundição real de canhões na Rambla em 1537. Depois de 1714, quais sinos famosos da catedral foram fundidos aqui?",
+     "more": "Tomassa e Honorata, pelo sineiro Josep Barnola em 1758, quando Filipe V proibiu a artilharia local. O prédio posterior dá para o Passatge de la Banca e Josep Anselm Clavé."
+    },
+    "es": {
+     "hook": "Carlos V ordenó una fundición real de cañones en la Rambla en 1537. Tras 1714, ¿qué campanas famosas de la catedral se fundieron aquí?",
+     "more": "Tomassa y Honorata, por el campanero Josep Barnola en 1758, cuando Felipe V prohibió la artillería local. El edificio posterior da a Passatge de la Banca y Josep Anselm Clavé."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Antiga_Foneria_de_Canons",
+     "https://es.wikipedia.org/wiki/Antigua_Fundici%C3%B3n_de_Ca%C3%B1ones"
+    ],
+    "confidence": "high (ca/es agree on 1537 order and bells)"
+   }
+  },
+  {
+   "id": "Q118711799",
+   "walk_m": 1082,
+   "layer": 3,
+   "sources_file": "bcn-024.json",
+   "current": {
+    "title": {
+     "en": "Casa Antoni Codina",
+     "pt": "Casa Antoni Codina",
+     "es": "Casa Antoni Codina"
+    },
+    "en": {
+     "hook": "On Carrer de la Ciutat this house ties to Swiss soldier-engraver Samuel Bertschinger's playing-card factory. Who became his partner and son-in-law?",
+     "more": "Antoni Codina i Augerolas, married to daughter Rosa. From 1824 they traded as Bertschinger i Codina before later moves along Sant Pere Més Baix."
+    },
+    "pt": {
+     "hook": "Na Carrer de la Ciutat esta casa liga-se à fábrica de baralhos do gravador suíço Samuel Bertschinger. Quem virou sócio e genro?",
+     "more": "Antoni Codina i Augerolas, casado com a filha Rosa. Desde 1824 comerciavam como Bertschinger i Codina antes de mudarem pela Sant Pere Més Baix."
+    },
+    "es": {
+     "hook": "En el carrer de la Ciutat esta casa liga a la fábrica de naipes del grabador suizo Samuel Bertschinger. ¿Quién fue su socio y yerno?",
+     "more": "Antoni Codina i Augerolas, casado con la hija Rosa. Desde 1824 comerciaban como Bertschinger i Codina antes de mudarse por Sant Pere Més Baix."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Antoni_Codina"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100294",
+   "walk_m": 1083,
+   "layer": 3,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Antoni Buxeres",
+     "pt": "Casa Josep Antoni Buxeres",
+     "es": "Casa Josep Antoni Buxeres"
+    },
+    "en": {
+     "hook": "Lawyer Josep Antoni Buxeres bought a plot from the broken-up Palau Reial Menor and hired Elies Rogent. Whose death does a façade plaque recall?",
+     "more": "Pedagogue and palaeographer Esteve Paluzie i Cantalozella, who died here on 9 July 1873. The round-arched street door and stucco ashlar belong to Rogent's Rundbogenstil."
+    },
+    "pt": {
+     "hook": "O advogado Josep Antoni Buxeres comprou um lote do Palau Reial Menor desmembrado e contratou Elies Rogent. De quem a placa na fachada lembra a morte?",
+     "more": "O pedagogo e paleógrafo Esteve Paluzie i Cantalozella, morto aqui em 9 de julho de 1873. O portal de arco pleno e o estuque de cantaria são do Rundbogenstil de Rogent."
+    },
+    "es": {
+     "hook": "El abogado Josep Antoni Buxeres compró un solar del Palau Reial Menor desmembrado y encargó a Elies Rogent. ¿De quién recuerda la muerte una placa en la fachada?",
+     "more": "El pedagogo y paleógrafo Esteve Paluzie i Cantalozella, muerto aquí el 9 de julio de 1873. El portal de medio punto y el estuco de sillería son del Rundbogenstil de Rogent."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Antoni_Buxeres"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166648",
+   "walk_m": 1083,
+   "layer": 3,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Palau Benet-Desvilar",
+     "pt": "Palau Benet-Desvilar",
+     "es": "Palacio Benet-Desvilar"
+    },
+    "en": {
+     "hook": "On Lledó this palace roots in a cathedral benefice founded in 1217. Who founded that Santa Maria and Santa Eulàlia benefice?",
+     "more": "Archdeacon Ponç Desvilar. By the early 14th century the house belonged to a Desvilar; Francesca's marriage to merchant Bernat Benet joined the two names still on the palace."
+    },
+    "pt": {
+     "hook": "Na Lledó este palácio remonta a um benefício da catedral fundado em 1217. Quem fundou esse benefício de Santa Maria e Santa Eulàlia?",
+     "more": "O arquidiácono Ponç Desvilar. No início do século XIV a casa era de um Desvilar; o casamento de Francesca com o mercador Bernat Benet uniu os dois nomes que ainda batizam o palácio."
+    },
+    "es": {
+     "hook": "En Lledó este palacio remonta a un beneficio catedralicio fundado en 1217. ¿Quién fundó ese beneficio de Santa Maria y Santa Eulàlia?",
+     "more": "El arcediano Ponç Desvilar. A inicios del siglo XIV la casa era de un Desvilar; el matrimonio de Francesca con el mercader Bernat Benet unió los dos nombres que aún dan título al palacio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Benet-Desvilar"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q131370283",
+   "walk_m": 1084,
+   "layer": 3,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Pariera",
+     "pt": "Casa Josep Pariera",
+     "es": "Casa Josep Pariera"
+    },
+    "en": {
+     "hook": "Escudellers 48–50 on Plaça George Orwell was rebuilt as one house in 1854. How much did the works cost?",
+     "more": "12,380 duros, split among mason, carpenter, smith, glazier and painter. Josep Pariera had bought number 48 in 1846 for a hardware trade and joined number 50 in 1851."
+    },
+    "pt": {
+     "hook": "Escudellers 48–50 na Plaça George Orwell foi reedificado como uma casa em 1854. Quanto custaram as obras?",
+     "more": "12.380 duros, repartidos entre pedreiro, carpinteiro, ferreiro, vidraceiro e pintor. Josep Pariera comprara o número 48 em 1846 para funilaria e uniu o 50 em 1851."
+    },
+    "es": {
+     "hook": "Escudellers 48–50 en la plaza George Orwell se reedificó como una casa en 1854. ¿Cuánto costaron las obras?",
+     "more": "12.380 duros, repartidos entre albañil, carpintero, herrero, vidriero y pintor. Josep Pariera compró el número 48 en 1846 para quincallería y unió el 50 en 1851."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Pariera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q124407186",
+   "walk_m": 1086,
+   "layer": 3,
+   "sources_file": "bcn-055.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Bonaplata",
+     "pt": "Casa-fàbrica Bonaplata",
+     "es": "Casa-fábrica Bonaplata"
+    },
+    "en": {
+     "hook": "This thousand-square-metre Sant Pere parcel once held a calico print works between Més Baix and Mitjà. Who assembled the plot in the 1700s?",
+     "more": "The Just family of clothiers, buying towards the Rec Comtal from 1661 and adding neighbours through 1765 under Francesc Just."
+    },
+    "pt": {
+     "hook": "Este solar de mais de mil m² em Sant Pere já abrigou uma fábrica de indianas entre Més Baix e Mitjà. Quem reuniu a parcela no século XVIII?",
+     "more": "A família Just de paraires, comprando rumo ao Rec Comtal desde 1661 e somando vizinhos até 1765 sob Francesc Just."
+    },
+    "es": {
+     "hook": "Este solar de más de mil m² en Sant Pere alojó una fábrica de indianas entre Més Baix y Mitjà. ¿Quién reunió la parcela en el siglo XVIII?",
+     "more": "La familia Just de paraires, comprando hacia el Rec Comtal desde 1661 y sumando vecinos hasta 1765 bajo Francesc Just."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Bonaplata"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q117005245",
+   "walk_m": 1088,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Casa Pau Manich",
+     "pt": "Casa Pau Manich",
+     "es": "Casa Pau Manich"
+    },
+    "en": {
+     "hook": "A cotton-braid maker rebuilt Candeles 5 after moving his steam engine out. Which year is on the neighbours' grille?",
+     "more": "1859, though the last digit is worn. Pau Manich i Cabanellas rebuilt in 1858 after shifting the factory to Jaume Giralt in 1856."
+    },
+    "pt": {
+     "hook": "Um fabricante de tranças de algodão reconstruiu Candeles 5 depois de tirar a máquina a vapor. Que ano está na grade dos vizinhos?",
+     "more": "1859, embora o último dígito esteja gasto. Pau Manich i Cabanellas reconstruiu em 1858 após mudar a fábrica para Jaume Giralt em 1856."
+    },
+    "es": {
+     "hook": "Un fabricante de trenzas de algodón reedificó Candeles 5 tras sacar la máquina de vapor. ¿Qué año hay en la reja de vecinos?",
+     "more": "1859, aunque el último dígito está gastado. Pau Manich i Cabanellas reedificó en 1858 tras trasladar la fábrica a Jaume Giralt en 1856."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pau_Manich"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q44835798",
+   "walk_m": 1089,
+   "layer": 3,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Crèdit i Docks Bank Seat",
+     "pt": "Sede da Banca Crèdit i Docks",
+     "es": "Sede de la Banca Crédito y Docks"
+    },
+    "en": {
+     "hook": "At the end of Passatge de la Banca this octagonal-plaza building has housed the Wax Museum since 1973. Who bought it in 1916?",
+     "more": "Banca Crèdit i Docks paid the Bank of Barcelona 150,000 pesetas. Domènec Balet built the ground floor in 1873 for the Vilumara circle; a floor was added in 1892."
+    },
+    "pt": {
+     "hook": "No fundo do Passatge de la Banca este edifício da praça octogonal abriga o Museu de Cera desde 1973. Quem o comprou em 1916?",
+     "more": "A Banca Crèdit i Docks pagou ao Banc de Barcelona 150.000 pesetas. Domènec Balet fez o rés-do-chão em 1873 para o círculo Vilumara; um piso foi acrescentado em 1892."
+    },
+    "es": {
+     "hook": "Al fondo del Passatge de la Banca este edificio de la plaza octogonal alberga el Museo de Cera desde 1973. ¿Quién lo compró en 1916?",
+     "more": "La Banca Crédito y Docks pagó al Banco de Barcelona 150.000 pesetas. Domènec Balet hizo la planta baja en 1873 para el círculo Vilumara; se añadió un piso en 1892."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Seu_de_la_Banca_Cr%C3%A8dit_i_Docks"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "museum tenancy: confirm Museu de Cera still occupies the building"
+   }
+  },
+  {
+   "id": "Q24344774",
+   "walk_m": 1091,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Farmàcia Santa Caterina",
+     "pt": "Farmàcia Santa Caterina",
+     "es": "Farmacia Santa Caterina"
+    },
+    "en": {
+     "hook": "This Carders corner pharmacy, once Dr Diví's, still wears a listed shopfront. When did Nieves Úbeda take the current name?",
+     "more": "From 2007. Josep Diví i March bought it in 1904 after years as Farmacia Modelo; three Diví generations followed. Guides of 1857 already note Segimon Bertran's drugstore here."
+    },
+    "pt": {
+     "hook": "Esta farmácia da esquina dos Carders, antes do Dr. Diví, ainda tem vitrine catalogada. Quando Nieves Úbeda assumiu o nome atual?",
+     "more": "Desde 2007. Josep Diví i March a comprou em 1904 após anos como Farmacia Modelo; três gerações Diví seguiram. Guias de 1857 já notam a drogaria de Segimon Bertran aqui."
+    },
+    "es": {
+     "hook": "Esta farmacia de la esquina de Carders, antes del Dr. Diví, aún luce escaparate catalogado. ¿Cuándo tomó Nieves Úbeda el nombre actual?",
+     "more": "Desde 2007. Josep Diví i March la compró en 1904 tras años como Farmacia Modelo; tres generaciones Diví siguieron. Guías de 1857 ya anotan la droguería de Segimon Bertran aquí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Santa_Caterina"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living pharmacy: verify it still trades here under this name"
+   }
+  },
+  {
+   "id": "Q876794",
+   "walk_m": 1092,
+   "layer": 2,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Barcelona Wax Museum",
+     "pt": "Museu de Cera de Barcelona",
+     "es": "Museo de Cera de Barcelona"
+    },
+    "en": {
+     "hook": "The Nuevo Museo de Cera shows more than 150 figures in 28 scenes and was fully renovated in 2020. What was the 1873 building first built for?",
+     "more": "Compañía General de Crédito El Comercio, founded by Ignacio Girona. Domènec Balet raised the ground floor; later floors served Caixa Vilumara and Crédito y Docks."
+    },
+    "pt": {
+     "hook": "O Nuevo Museo de Cera mostra mais de 150 figuras em 28 cenários e foi renovado por completo em 2020. Para que se construiu o edifício de 1873?",
+     "more": "A Compañía General de Crédito El Comercio, de Ignacio Girona. Domènec Balet fez o rés-do-chão; pisos posteriores serviram à Caixa Vilumara e ao Crédito y Docks."
+    },
+    "es": {
+     "hook": "El Nuevo Museo de Cera muestra más de 150 figuras en 28 escenarios y se renovó por completo en 2020. ¿Para qué se construyó el edificio de 1873?",
+     "more": "La Compañía General de Crédito El Comercio, de Ignacio Girona. Domènec Balet hizo la planta baja; pisos posteriores sirvieron a la Caixa Vilumara y a Crédito y Docks."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_de_Cera_de_Barcelona"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living museum: confirm renovation claims and ticket offer before speaking"
+   }
+  },
+  {
+   "id": "Q21903382",
+   "walk_m": 1093,
+   "layer": 2,
+   "sources_file": "bcn-015.json",
+   "current": {
+    "title": {
+     "en": "Palau Mercader",
+     "pt": "Palau Mercader",
+     "es": "Palacio Mercader"
+    },
+    "en": {
+     "hook": "On Lledó, 11 the Rubí marquesses held this palace before a 1759 sale. Who bought it from the third Marquès de Rubí for 9,400 pounds?",
+     "more": "Jeroni de Sadurní i Cànovas, heir of ennobled merchant Josep de Sadurní i Nadal. Earlier owners included jurist Ramon Rubí i Coll from 1611 and Josep Antoni de Rubí, first marquess in 1694."
+    },
+    "pt": {
+     "hook": "Na Lledó, 11 os marqueses de Rubí detiveram este palácio antes da venda de 1759. Quem o comprou ao terceiro marquês por 9.400 libras?",
+     "more": "Jeroni de Sadurní i Cànovas, herdeiro do mercador enobrecido Josep de Sadurní i Nadal. Donos anteriores incluem o jurista Ramon Rubí i Coll desde 1611 e Josep Antoni de Rubí, primeiro marquês em 1694."
+    },
+    "es": {
+     "hook": "En Lledó, 11 los marqueses de Rubí tuvieron este palacio antes de la venta de 1759. ¿Quién lo compró al tercer marqués por 9.400 libras?",
+     "more": "Jeroni de Sadurní i Cànovas, heredero del mercader ennoblecido Josep de Sadurní i Nadal. Dueños anteriores incluyen al jurista Ramon Rubí i Coll desde 1611 y a Josep Antoni de Rubí, primer marqués en 1694."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Mercader"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q133875242",
+   "walk_m": 1094,
+   "layer": 1,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Sant Pere de les Puel·les",
+     "pt": "Sant Pere de les Puel·les",
+     "es": "San Pedro de las Puellas"
+    },
+    "en": {
+     "hook": "Only the church remains of this Benedictine nunnery on Plaça de Sant Pere, consecrated on 16 June 945. Who founded it?",
+     "more": "Count Sunyer I and Richilda of Toulouse beside an older Saint Saturnin church. First abbess was Adelaide; Almanzor's troops attacked the house in 985."
+    },
+    "pt": {
+     "hook": "Só resta a igreja deste mosteiro beneditino feminino na Plaça de Sant Pere, consagrado em 16 de junho de 945. Quem o fundou?",
+     "more": "O conde Sunyer I e Richilda de Toulouse junto a uma igreja antiga de São Saturnino. A primeira abadessa foi Adelaide; as tropas de Almançor atacaram a casa em 985."
+    },
+    "es": {
+     "hook": "Solo queda la iglesia de este monasterio benedictino femenino en la Plaça de Sant Pere, consagrado el 16 de junio de 945. ¿Quién lo fundó?",
+     "more": "El conde Suñer I y Riquilda de Tolosa junto a una iglesia antigua de San Saturnino. La primera abadesa fue Adelaida; las tropas de Almanzor atacaron la casa en 985."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Sant_Pere_de_les_Puel%C2%B7les",
+     "https://es.wikipedia.org/wiki/Monasterio_de_San_Pedro_de_las_Puellas",
+     "https://en.wikipedia.org/wiki/Sant_Pere_de_les_Puelles"
+    ],
+    "confidence": "high (ca/es/en)"
+   }
+  },
+  {
+   "id": "Q131767250",
+   "walk_m": 1094,
+   "layer": 3,
+   "sources_file": "bcn-053.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Solà-Grau",
+     "pt": "Casa-fàbrica Solà-Grau",
+     "es": "Casa-fábrica Solà-Grau"
+    },
+    "en": {
+     "hook": "In 1795 dyer Maurici Solà took a Sant Pere Més Baix plot in emphyteusis and rebuilt it. Who drew the four-storey house?",
+     "more": "Master builder Jaume Flaquer. Only the Sant Pere Més Baix wing survives of the former Séquia and Basses complex."
+    },
+    "pt": {
+     "hook": "Em 1795 o tintureiro Maurici Solà tomou em enfiteuse um solar em Sant Pere Més Baix e o reedificou. Quem desenhou a casa de quatro andares?",
+     "more": "O mestre de obras Jaume Flaquer. Só resta a ala de Sant Pere Més Baix do antigo conjunto da Séquia e Basses."
+    },
+    "es": {
+     "hook": "En 1795 el tintorero Maurici Solà tomó en enfiteusis un solar en Sant Pere Més Baix y lo reedificó. ¿Quién dibujó la casa de cuatro pisos?",
+     "more": "El maestro de obras Jaume Flaquer. Solo sobrevive el cuerpo de Sant Pere Més Baix del antiguo conjunto de la Séquia y Basses."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sol%C3%A0-Grau"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q112575772",
+   "walk_m": 1094,
+   "layer": 3,
+   "sources_file": "bcn-050.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Ribes i Margarit",
+     "pt": "Casa-fàbrica Ribes i Margarit",
+     "es": "Casa-fábrica Ribes i Margarit"
+    },
+    "en": {
+     "hook": "At Llàstics 5, master builder Josep Ribes and cloth-dyer kin formed Josep Aimar i Cia in 1762 for cotton and calicoes. Where did they put the factory?",
+     "more": "In an old pile Ribes bought from silversmith Antoni Riera for 1,700 pounds, next to his own houses. The firm closed in 1773 and leased the plant to Joan Gallissà."
+    },
+    "pt": {
+     "hook": "No Llàstics 5, o mestre de obras Josep Ribes e parentes tintureiros formaram Josep Aimar i Cia em 1762 para algodão e indianas. Onde instalaram a fábrica?",
+     "more": "Num casarão que Ribes comprou do ourives Antoni Riera por 1.700 libras, ao lado das suas casas. A firma fechou em 1773 e alugou a planta a Joan Gallissà."
+    },
+    "es": {
+     "hook": "En Llàstics 5, el maestro de obras Josep Ribes y parientes tintoreros formaron Josep Aimar i Cia en 1762 para algodón e indianas. ¿Dónde pusieron la fábrica?",
+     "more": "En un caserón que Ribes compró al platero Antoni Riera por 1.700 libras, junto a sus casas. La firma cerró en 1773 y alquiló la planta a Joan Gallissà."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Ribes_i_Margarit"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q8262593",
+   "walk_m": 1095,
+   "layer": 1,
+   "sources_file": "bcn-022.json",
+   "current": {
+    "title": {
+     "en": "Capella d'en Marcús",
+     "pt": "Capela d'en Marcús",
+     "es": "Capilla de Marcús"
+    },
+    "en": {
+     "hook": "This Romanesque corner chapel on Carders once sat with a travellers' hostel and poor hospital. Who funded the works?",
+     "more": "Burgher Bernat Marcús. The bishop authorised it in 1147; building seems to have run from 1166 to 1188. It later housed the confraternity of horse and foot couriers, an early postal body."
+    },
+    "pt": {
+     "hook": "Esta capela românica na esquina dos Carders ficava com albergue de viajantes e hospital de pobres. Quem financiou as obras?",
+     "more": "O burguês Bernat Marcús. O bispo autorizou em 1147; as obras teriam corrido de 1166 a 1188. Depois sediou a confraria dos correios a cavalo e a pé, organização postal precoce."
+    },
+    "es": {
+     "hook": "Esta capilla románica en la esquina de Carders iba con un albergue de viajeros y hospital de pobres. ¿Quién sufragó las obras?",
+     "more": "El burgués Bernat Marcús. El obispo autorizó en 1147; las obras parecen ir de 1166 a 1188. Luego sedió la cofradía de correos a caballo y a pie, organización postal temprana."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Capella_d%27en_Marc%C3%BAs",
+     "https://en.wikipedia.org/wiki/Marc%C3%B9s_Chapel"
+    ],
+    "confidence": "high"
+   }
+  }
+ ]
+}

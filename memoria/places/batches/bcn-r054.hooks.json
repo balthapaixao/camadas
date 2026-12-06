@@ -1,0 +1,421 @@
+{
+ "batch": "bcn-r054",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q81100867": {
+   "title": {
+    "en": "Casa Miquel Clavé",
+    "pt": "Casa Miquel Clavé",
+    "es": "Casa Miquel Clavé"
+   },
+   "style": 2,
+   "address": "Carrer d'Avinyó, 20",
+   "en": {
+    "hook": "Carrer d'Avinyó, number 20. In 1856 a merchant, Miquel Clavé, bought a strip of land and this house, and had the architect Josep Buxareu design a new building.",
+    "more": "Clavé was a partner in a silk firm and consul of Ecuador. Since the early twentieth century the building has held a school run by nuns of the Holy Family of Urgell."
+   },
+   "pt": {
+    "hook": "Carrer d'Avinyó, número 20. Em 1856 um comerciante, Miquel Clavé, comprou uma faixa de terreno e esta casa, e pediu ao arquiteto Josep Buxareu um prédio novo.",
+    "more": "Clavé era sócio de uma firma de seda e cônsul do Equador. Desde o começo do século vinte o prédio abriga uma escola das freiras da Sagrada Família de Urgell."
+   },
+   "es": {
+    "hook": "Carrer d'Avinyó, número 20. En 1856 un comerciante, Miquel Clavé, compró una franja de terreno y esta casa, y encargó un edificio nuevo al arquitecto Josep Buxareu.",
+    "more": "Clavé era socio de una casa de sedas y cónsul de Ecuador. Desde principios del siglo veinte el edificio acoge un colegio de las religiosas de la Sagrada Familia de Urgell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Clav%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "school occupancy may change: confirm Sagrada Família d'Urgell still here before use"
+  },
+  "Q130391581": {
+   "title": {
+    "en": "Casa Genís Català",
+    "pt": "Casa Genís Català",
+    "es": "Casa Genís Català"
+   },
+   "style": 2,
+   "address": "Carrer d'en Mònec, 4",
+   "en": {
+    "hook": "Carrer d'en Mònec, number 4. In 1790 a tavern keeper, Genís Català, took this corner house and rebuilt it from 1793.",
+    "more": "He even swapped a passage with a spiral stair for a stable under the house next door, belonging to a marquis. In 1847 a cotton weaver, Josep Margall, bought it. His grandson was the poet Joan Maragall."
+   },
+   "pt": {
+    "hook": "Carrer d'en Mònec, número 4. Em 1790 um taberneiro, Genís Català, ficou com esta casa de esquina e a reconstruiu a partir de 1793.",
+    "more": "Ele chegou a trocar uma passagem com escada em caracol por um estábulo debaixo da casa vizinha, que era de um marquês. Em 1847 um tecelão de algodão, Josep Margall, a comprou. O neto dele foi o poeta Joan Maragall."
+   },
+   "es": {
+    "hook": "Carrer d'en Mònec, número 4. En 1790 un tabernero, Genís Català, se quedó con esta casa de esquina y la reconstruyó desde 1793.",
+    "more": "Llegó a cambiar un pasillo con escalera de caracol por un establo bajo la casa vecina, de un marqués. En 1847 la compró un tejedor de algodón, Josep Margall. Su nieto fue el poeta Joan Maragall."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Gen%C3%ADs_Catal%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100455": {
+   "title": {
+    "en": "Casa Llauder",
+    "pt": "Casa Llauder",
+    "es": "Casa Llauder"
+   },
+   "style": 2,
+   "address": "Carrer d'Hèrcules, 3",
+   "en": {
+    "hook": "Carrer d'Hèrcules, number 3. The first known owner of this house appears in a hearth count of 1448: a knight, Arnau Guillem Pastor, who governed the Barcelona district.",
+    "more": "He was declared a rebel against King John the Second, and his rents went to his son-in-law, a Requesens. That is how the house came to the Requesens family."
+   },
+   "pt": {
+    "hook": "Carrer d'Hèrcules, número 3. O primeiro dono conhecido desta casa aparece num censo de fogos de 1448: um cavaleiro, Arnau Guillem Pastor, que governava o distrito de Barcelona.",
+    "more": "Ele foi declarado rebelde contra o rei João Segundo, e as rendas dele passaram ao genro, um Requesens. Foi assim que a casa chegou à família Requesens."
+   },
+   "es": {
+    "hook": "Carrer d'Hèrcules, número 3. El primer dueño conocido de esta casa aparece en un fogaje de 1448: un caballero, Arnau Guillem Pastor, que regía la veguería de Barcelona.",
+    "more": "Fue declarado rebelde contra el rey Juan Segundo, y sus rentas pasaron a su yerno, un Requesens. Así llegó la casa a la familia Requesens."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Llauder"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170741": {
+   "title": {
+    "en": "Casa Francesc Andreu",
+    "pt": "Casa Francesc Andreu",
+    "es": "Casa Francesc Andreu"
+   },
+   "style": 2,
+   "address": "Carrer de Jaume I, 14",
+   "en": {
+    "hook": "Carrer de Jaume I, number 14. In 1839 a lawyer, Francesc Andreu, bought part of an old house with six doors on a small square here.",
+    "more": "In 1844 the city began taking part of it to extend the street that is now Carrer de Jaume I, and he had the architect Francesc Daniel Molina design a new house. Today it is a hotel."
+   },
+   "pt": {
+    "hook": "Carrer de Jaume I, número 14. Em 1839 um advogado, Francesc Andreu, comprou parte de uma casa antiga de seis portas numa pracinha daqui.",
+    "more": "Em 1844 a cidade começou a desapropriar parte dela para prolongar a rua que hoje é o Carrer de Jaume I, e ele pediu ao arquiteto Francesc Daniel Molina uma casa nova. Hoje é um hotel."
+   },
+   "es": {
+    "hook": "Carrer de Jaume I, número 14. En 1839 un abogado, Francesc Andreu, compró parte de una casa antigua de seis portales en una placita de aquí.",
+    "more": "En 1844 la ciudad empezó a expropiar parte de ella para prolongar la calle que hoy es la de Jaume I, y él encargó una casa nueva al arquitecto Francesc Daniel Molina. Hoy es un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Andreu"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "now a hotel per source: verify current use before naming the business"
+  },
+  "Q20875090": {
+   "title": {
+    "en": "Domus Avinyó",
+    "pt": "Domus Avinyó",
+    "es": "Domus Avinyó"
+   },
+   "style": 2,
+   "address": "Carrer d'Avinyó, 15",
+   "en": {
+    "hook": "Carrer d'Avinyó, number 15. Under this building lies a Roman house, just outside the wall of Barcino. It opened to visitors in April 2015 as part of the City History Museum.",
+    "more": "This was a suburb of homes, workshops and vineyards. Inside the wall ran a street that circled the town, and over time a large bread oven took over part of it."
+   },
+   "pt": {
+    "hook": "Carrer d'Avinyó, número 15. Debaixo deste prédio fica uma casa romana, logo do lado de fora da muralha de Barcino. Abriu para visitas em abril de 2015, como parte do Museu de História da cidade.",
+    "more": "Isto era um subúrbio de casas, oficinas e vinhedos. Do lado de dentro da muralha corria uma rua que contornava a cidade, e com o tempo um grande forno de pão ocupou parte dela."
+   },
+   "es": {
+    "hook": "Carrer d'Avinyó, número 15. Bajo este edificio hay una casa romana, justo fuera de la muralla de Barcino. Abrió a las visitas en abril de 2015, como parte del Museo de Historia de la ciudad.",
+    "more": "Esto era un arrabal de casas, talleres y viñas. Por dentro de la muralla corría una calle que rodeaba la ciudad, y con el tiempo un gran horno de pan ocupó parte de ella."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Domus_Aviny%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "museum site: confirm opening hours before use"
+  },
+  "Q8218981": {
+   "title": {
+    "en": "Casa Francesc Burés",
+    "pt": "Casa Francesc Burés",
+    "es": "Casa Burés"
+   },
+   "style": 2,
+   "address": "Carrer d'Ausiàs Marc / Carrer de Girona",
+   "en": {
+    "hook": "Corner of Carrer d'Ausiàs Marc and Carrer de Girona. A textile businessman, Francesc Burés, ordered this house in 1900 from Francesc Berenguer, a close helper of Gaudí.",
+    "more": "Berenguer never got his architect's title, so another man signed the plans. It was built by 1905, and Burés had his home, his company's offices and its warehouses here."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer d'Ausiàs Marc com Carrer de Girona. Um empresário têxtil, Francesc Burés, encomendou esta casa em 1900 a Francesc Berenguer, colaborador próximo de Gaudí.",
+    "more": "Berenguer nunca obteve o título de arquiteto, então outro homem assinou o projeto. Ficou pronta em 1905, e Burés teve aqui a casa, os escritórios da empresa e os armazéns."
+   },
+   "es": {
+    "hook": "Esquina de Carrer d'Ausiàs Marc con Carrer de Girona. Un industrial textil, Francesc Burés, encargó esta casa en 1900 a Francesc Berenguer, estrecho colaborador de Gaudí.",
+    "more": "Berenguer nunca obtuvo el título de arquitecto, así que otro firmó el proyecto. Se terminó en 1905, y Burés tuvo aquí su casa, las oficinas de su empresa y sus almacenes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Bur%C3%A9s",
+    "https://es.wikipedia.org/wiki/Casa_Bur%C3%A9s"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q47166667": {
+   "title": {
+    "en": "Casa del Col·legi d'Adroguers i Confiters",
+    "pt": "Casa do Col·legi d'Adroguers i Confiters",
+    "es": "Casa del Col·legi d'Adroguers i Confiters"
+   },
+   "style": 2,
+   "address": "Carrer de l'Arc de Sant Silvestre, 4",
+   "en": {
+    "hook": "Carrer de l'Arc de Sant Silvestre, number 4. The guild of grocers and confectioners set up a chocolate works in 1656.",
+    "more": "In 1664 a group of French chocolate makers came to study its machines and made a model, and a copy of it is still kept in Paris. The house itself is from 1767, and in 1846 a small steam engine replaced the four horses that drove the machines."
+   },
+   "pt": {
+    "hook": "Carrer de l'Arc de Sant Silvestre, número 4. O grêmio dos merceeiros e confeiteiros montou uma fábrica de chocolate em 1656.",
+    "more": "Em 1664 um grupo de chocolateiros franceses veio estudar as máquinas e fez um modelo, cuja cópia ainda está em Paris. A casa é de 1767, e em 1846 uma pequena máquina a vapor substituiu os quatro cavalos que moviam as máquinas."
+   },
+   "es": {
+    "hook": "Carrer de l'Arc de Sant Silvestre, número 4. El colegio de drogueros y confiteros montó una fábrica de chocolate en 1656.",
+    "more": "En 1664 un grupo de chocolateros franceses vino a estudiar su maquinaria e hizo un modelo, del que se conserva una copia en París. La casa es de 1767, y en 1846 una pequeña máquina de vapor sustituyó a los cuatro caballos que movían la maquinaria."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Col%C2%B7legi_d%27Adroguers_i_Confiters"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3781326": {
+   "title": {
+    "en": "Arts Santa Mònica",
+    "pt": "Arts Santa Mònica",
+    "es": "Arts Santa Mònica"
+   },
+   "style": 2,
+   "address": "La Rambla, 7",
+   "en": {
+    "hook": "La Rambla, number 7. This contemporary art centre opened in 1988, partly in a new building and partly in the old Santa Mònica convent of the Augustinian friars.",
+    "more": "The convent was one of several that settled along the Rambla after the mid sixteenth century and helped turn it into a city street. Entrance is free."
+   },
+   "pt": {
+    "hook": "La Rambla, número 7. Este centro de arte contemporânea abriu em 1988, em parte num prédio novo e em parte no antigo convento agostiniano de Santa Mònica.",
+    "more": "O convento foi um dos vários que se instalaram ao longo da Rambla a partir de meados do século dezesseis e ajudaram a transformá-la em rua da cidade. A entrada é gratuita."
+   },
+   "es": {
+    "hook": "La Rambla, número 7. Este centro de arte contemporáneo abrió en 1988, en parte en un edificio nuevo y en parte en el antiguo convento agustino de Santa Mònica.",
+    "more": "El convento fue uno de los que se instalaron en la Rambla desde mediados del siglo dieciséis y ayudaron a urbanizarla. La entrada es gratuita."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Arts_Santa_M%C3%B2nica",
+    "https://en.wikipedia.org/wiki/Centre_d%27Art_Santa_M%C3%B2nica"
+   ],
+   "confidence": "medium (build year 1636 vs 1626 across languages)"
+  },
+  "Q18156044": {
+   "title": {
+    "en": "A Frederic Soler",
+    "pt": "A Frederic Soler",
+    "es": "A Frederic Soler"
+   },
+   "style": 2,
+   "address": "Plaça del Teatre",
+   "en": {
+    "hook": "Plaça del Teatre. This monument honours the playwright Frederic Soler, known as Serafí Pitarra and seen as the founder of Catalan theatre.",
+    "more": "Work began in 1897, soon after his death, and took nine years. It was unveiled on the twenty-sixth of December 1906, with his two children there. The sculpture is by Agustí Querol."
+   },
+   "pt": {
+    "hook": "Plaça del Teatre. Este monumento homenageia o dramaturgo Frederic Soler, conhecido como Serafí Pitarra e visto como o fundador do teatro catalão.",
+    "more": "A obra começou em 1897, logo depois da morte dele, e levou nove anos. Foi inaugurado em vinte e seis de dezembro de 1906, com os dois filhos dele presentes. A escultura é de Agustí Querol."
+   },
+   "es": {
+    "hook": "Plaça del Teatre. Este monumento homenajea al dramaturgo Frederic Soler, conocido como Serafí Pitarra y considerado el fundador del teatro catalán.",
+    "more": "Las obras empezaron en 1897, poco después de su muerte, y duraron nueve años. Se inauguró el veintiséis de diciembre de 1906, con sus dos hijos presentes. La escultura es de Agustí Querol."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_Frederic_Soler",
+    "https://es.wikipedia.org/wiki/A_Frederic_Soler"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q81330359": {
+   "title": {
+    "en": "Casa Francesc Tusquets",
+    "pt": "Casa Francesc Tusquets",
+    "es": "Casa Francesc Tusquets"
+   },
+   "style": 2,
+   "address": "Carrer dels Mercaders, 10",
+   "en": {
+    "hook": "Carrer dels Mercaders, number 10. This house sits on top of an old vaulted passage, the Volta d'en Cirera, now Carrer de Sidé.",
+    "more": "In 1805 the owners rebuilt the part that was about to fall down, with a whole team: master builder, carpenter, locksmith, glazier, painter and gilder. In 1830 the widow and her son repaired the roof terrace."
+   },
+   "pt": {
+    "hook": "Carrer dels Mercaders, número 10. Esta casa fica em cima de uma antiga passagem abobadada, a Volta d'en Cirera, hoje Carrer de Sidé.",
+    "more": "Em 1805 os donos reconstruíram a parte que ameaçava cair, com uma equipe inteira: mestre de obras, carpinteiro, serralheiro, vidraceiro, pintor e dourador. Em 1830 a viúva e o filho consertaram o terraço."
+   },
+   "es": {
+    "hook": "Carrer dels Mercaders, número 10. Esta casa está encima de un antiguo pasaje abovedado, la Volta d'en Cirera, hoy calle de Sidé.",
+    "more": "En 1805 los dueños reconstruyeron la parte que amenazaba ruina, con todo un equipo: maestro de obras, carpintero, cerrajero, vidriero, pintor y dorador. En 1830 la viuda y su hijo repararon la azotea."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Tusquets"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20104302": {
+   "title": {
+    "en": "Per sempre i un dia",
+    "pt": "Per sempre i un dia",
+    "es": "Per sempre i un dia"
+   },
+   "style": 2,
+   "address": "Plaça de Joan Capri",
+   "en": {
+    "hook": "Plaça de Joan Capri. In front of the market stands a bench that is also a sculpture, by the artist Lawrence Weiner. Its name means Forever and a Day.",
+    "more": "He gave it to the city through a foundation against AIDS, and it was unveiled in March 2014. It is made of recycled materials, meant as a place to meet, and to say there is no logic in exclusion."
+   },
+   "pt": {
+    "hook": "Plaça de Joan Capri. Em frente ao mercado fica um banco que também é escultura, do artista Lawrence Weiner. O nome quer dizer Para Sempre e Um Dia.",
+    "more": "Ele o doou à cidade por meio de uma fundação contra a aids, e foi inaugurado em março de 2014. É feito de materiais reciclados, pensado como lugar de encontro e para dizer que não há lógica na exclusão."
+   },
+   "es": {
+    "hook": "Plaça de Joan Capri. Frente al mercado hay un banco que también es escultura, del artista Lawrence Weiner. Su nombre significa Para siempre y un día.",
+    "more": "Lo donó a la ciudad a través de una fundación contra el sida, y se inauguró en marzo de 2014. Está hecho con materiales reciclados, pensado como lugar de encuentro y para decir que no hay lógica en la exclusión."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Per_sempre_i_un_dia"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6430822": {
+   "title": {
+    "en": "Basilica of Saints Justus and Pastor",
+    "pt": "Basílica dos Santos Justo e Pastor",
+    "es": "Basílica de los Santos Justo y Pastor"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Just",
+   "en": {
+    "hook": "Plaça de Sant Just. This Gothic church was begun on the first of February 1342 and took until 1574. It was the last of the city's great Gothic churches.",
+    "more": "It stands on a very old place of worship. When the Visigoth kings settled here in the fifth century, the Catholic bishop is said to have moved to Sant Just. Digs in 2012 and 2013 found the remains of a sixth century apse and baptismal pool."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Just. Esta igreja gótica foi começada em primeiro de fevereiro de 1342 e levou até 1574. Foi a última das grandes igrejas góticas da cidade.",
+    "more": "Fica num lugar de culto muito antigo. Quando os reis visigodos se instalaram aqui, no século cinco, diz-se que o bispo católico se mudou para Sant Just. Escavações em 2012 e 2013 acharam restos de uma abside e de uma piscina batismal do século seis."
+   },
+   "es": {
+    "hook": "Plaça de Sant Just. Esta iglesia gótica se empezó el uno de febrero de 1342 y tardó hasta 1574. Fue el último de los grandes templos góticos de la ciudad.",
+    "more": "Está sobre un lugar de culto muy antiguo. Cuando los reyes visigodos se instalaron aquí, en el siglo cinco, se dice que el obispo católico se trasladó a Sant Just. Las excavaciones de 2012 y 2013 hallaron restos de un ábside y una piscina bautismal del siglo seis."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_dels_Sants_Just_i_Pastor",
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_los_Santos_Justo_y_Pastor",
+    "https://en.wikipedia.org/wiki/Basilica_of_Saints_Justus_and_Pastor"
+   ],
+   "confidence": "high (ca/es/en; tradition flagged as tradition)"
+  },
+  "Q47166677": {
+   "title": {
+    "en": "Casa Aleix Noguera",
+    "pt": "Casa Aleix Noguera",
+    "es": "Casa Aleix Noguera"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Baix, 62",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Baix, number 62. In the 1670s this property passed from one doctor to another, and later to a notary, Aleix Noguera, grandson of one of them.",
+    "more": "He rebuilt the house between 1790 and 1792. In 1837 it was sold to a widow of the Viura family. Today the whole building is a hotel."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Baix, número 62. Nos anos 1670 esta propriedade passou de um médico a outro, e depois a um tabelião, Aleix Noguera, neto de um deles.",
+    "more": "Ele reconstruiu a casa entre 1790 e 1792. Em 1837 ela foi vendida a uma viúva da família Viura. Hoje o prédio inteiro é um hotel."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Baix, número 62. En la década de 1670 esta finca pasó de un médico a otro, y después a un notario, Aleix Noguera, nieto de uno de ellos.",
+    "more": "Reconstruyó la casa entre 1790 y 1792. En 1837 se vendió a una viuda de la familia Viura. Hoy todo el edificio es un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Aleix_Noguera"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel tenancy may change: confirm current use before use"
+  },
+  "Q15089062": {
+   "title": {
+    "en": "ELISAVA",
+    "pt": "ELISAVA",
+    "es": "Elisava"
+   },
+   "style": 2,
+   "address": "La Rambla",
+   "en": {
+    "hook": "La Rambla. Elisava, founded in 1961, was the first design school in Spain. Its campus is here on the Rambla, with thousands of students in design and engineering.",
+    "more": "It was linked to Pompeu Fabra University from 1995 to 2021, and is now with the University of Vic. In 2013 the magazine Domus named it among the best design and architecture schools in Europe."
+   },
+   "pt": {
+    "hook": "La Rambla. A Elisava, fundada em 1961, foi a primeira escola de design da Espanha. O campus fica aqui na Rambla, com milhares de alunos de design e engenharia.",
+    "more": "Foi ligada à Universidade Pompeu Fabra de 1995 a 2021, e agora à Universidade de Vic. Em 2013 a revista Domus a pôs entre as melhores escolas de design e arquitetura da Europa."
+   },
+   "es": {
+    "hook": "La Rambla. Elisava, fundada en 1961, fue la primera escuela de diseño de España. Su campus está aquí en la Rambla, con miles de estudiantes de diseño e ingeniería.",
+    "more": "Estuvo vinculada a la Universidad Pompeu Fabra de 1995 a 2021, y ahora a la Universidad de Vic. En 2013 la revista Domus la situó entre las mejores escuelas de diseño y arquitectura de Europa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Elisava",
+    "https://en.wikipedia.org/wiki/ELISAVA"
+   ],
+   "confidence": "high (es/en)",
+   "validity": "confirm campus still on La Rambla and current university link before use"
+  },
+  "Q263924": {
+   "title": {
+    "en": "Drassanes Reials",
+    "pt": "Drassanes Reiais",
+    "es": "Atarazanas Reales"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Royal Shipyards are one of the finest civil Gothic buildings in Catalonia. They were begun in the late thirteenth century to build galleys for the fleet of the Crown of Aragon.",
+    "more": "Digs in 2012 showed that the present building is a rebuild of the late sixteenth century, set on top of the medieval yards, and they also found a Roman graveyard. The army handed them to the city in 1935."
+   },
+   "pt": {
+    "hook": "Os Estaleiros Reais são um dos melhores edifícios civis góticos da Catalunha. Foram começados no fim do século treze para construir as galeras da frota da Coroa de Aragão.",
+    "more": "Escavações em 2012 mostraram que o prédio atual é uma reconstrução do fim do século dezesseis, sobre os estaleiros medievais, e acharam também um cemitério romano. O exército os entregou à cidade em 1935."
+   },
+   "es": {
+    "hook": "Las Atarazanas Reales son una de las grandes obras del gótico civil catalán. Se empezaron a finales del siglo trece para construir las galeras de la flota de la Corona de Aragón.",
+    "more": "Las excavaciones de 2012 mostraron que el edificio actual es una reconstrucción de finales del siglo dieciséis, sobre las atarazanas medievales, y hallaron también un cementerio romano. El ejército las cedió a la ciudad en 1935."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Drassanes_Reials_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Atarazanas_Reales_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Barcelona_Royal_Shipyard"
+   ],
+   "confidence": "high (ca/es/en agree on Gothic yards and museum use)",
+   "validity": "museum access inside: verify before sessions"
+  },
+  "Q131764965": {
+   "title": {
+    "en": "Casa Josep Buch",
+    "pt": "Casa Josep Buch",
+    "es": "Casa Josep Buch"
+   },
+   "style": 2,
+   "address": "Carrer d'Avinyó, 24",
+   "en": {
+    "hook": "Carrer d'Avinyó, number 24. In 1773 a braid maker, Josep Buch, bought this house and rebuilt it at once.",
+    "more": "After the family's creditors forced a sale, a pharmacist, Raimon Fors, bought it at auction in 1836. Look at the balconies: their undersides are faced with tiles."
+   },
+   "pt": {
+    "hook": "Carrer d'Avinyó, número 24. Em 1773 um fabricante de galões, Josep Buch, comprou esta casa e a reconstruiu na hora.",
+    "more": "Depois que os credores da família forçaram a venda, um farmacêutico, Raimon Fors, a arrematou em leilão em 1836. Repare nas varandas: a parte de baixo é revestida de azulejos."
+   },
+   "es": {
+    "hook": "Carrer d'Avinyó, número 24. En 1773 un galonero, Josep Buch, compró esta casa y la reconstruyó enseguida.",
+    "more": "Tras forzar la venta los acreedores de la familia, un farmacéutico, Raimon Fors, la compró en subasta en 1836. Fíjate en los balcones: tienen la parte inferior revestida de azulejos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Buch"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

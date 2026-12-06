@@ -1,0 +1,480 @@
+{
+ "batch": "bcn-r051",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q3819019",
+   "walk_m": 907,
+   "layer": 1,
+   "sources_file": "bcn-006.json",
+   "current": {
+    "title": {
+     "en": "Temple of Augustus",
+     "pt": "Templo de Augusto",
+     "es": "Templo de Augusto"
+    },
+    "en": {
+     "hook": "Four fluted Corinthian columns stand inside the Centre Excursionista building on Mont Tàber. What temple were they once part of?",
+     "more": "Tradition calls it the Temple of Augustus at the forum of Barcino. Building likely began under Tiberius; today the columns belong to the City History Museum."
+    },
+    "pt": {
+     "hook": "Quatro colunas coríntias estriadas ficam dentro do Centre Excursionista, no Mont Tàber. De que templo elas faziam parte?",
+     "more": "A tradição chama de Templo de Augusto, no fórum de Bàrcino. A construção provavelmente começou sob Tibério; hoje as colunas são do Museu de História da Cidade."
+    },
+    "es": {
+     "hook": "Cuatro columnas corintias estriadas están dentro del Centre Excursionista, en el Mont Tàber. ¿De qué templo formaban parte?",
+     "more": "La tradición lo llama Templo de Augusto, en el foro de Barcino. La construcción probablemente empezó bajo Tiberio; hoy las columnas son del Museo de Historia de la Ciudad."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Temple_d%27August_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Templo_de_Augusto_%28Barcelona%29",
+     "https://pt.wikipedia.org/wiki/Templo_de_Augusto_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es/pt agree; dedication to Augustus is traditional, not proven)"
+   }
+  },
+  {
+   "id": "Q549314",
+   "walk_m": 907,
+   "layer": 2,
+   "sources_file": "bcn-006.json",
+   "current": {
+    "title": {
+     "en": "Mont Tàber",
+     "pt": "Mont Tàber",
+     "es": "Mont Tàber"
+    },
+    "en": {
+     "hook": "Roman Barcino began on this low hill in the Gothic Quarter. How high is the summit marked in the pavement?",
+     "more": "16.9 m above sea level, shown by a millstone set in Carrer del Paradís in front of the Centre Excursionista, which also holds the Temple of Augustus columns."
+    },
+    "pt": {
+     "hook": "A Bàrcino romana começou neste monte baixo do Bairro Gótico. Qual a altura do cume marcada no chão?",
+     "more": "16,9 m acima do nível do mar, marcada por uma roda de moinho na Carrer del Paradís, diante do Centre Excursionista, que também guarda as colunas do Templo de Augusto."
+    },
+    "es": {
+     "hook": "La Barcino romana empezó en este monte bajo del Barrio Gótico. ¿A qué altura está la cima marcada en el suelo?",
+     "more": "16,9 m sobre el nivel del mar, señalada por una rueda de molino en la calle del Paradís, frente al Centre Excursionista, que también guarda las columnas del Templo de Augusto."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Mont_T%C3%A0ber"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q131850301",
+   "walk_m": 910,
+   "layer": 2,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Portal de Santa Madrona",
+     "pt": "Portal de Santa Madrona",
+     "es": "Portal de Santa Madrona"
+    },
+    "en": {
+     "hook": "Built from 1378 beside the expanding Drassanes, Santa Madrona is the sole surviving gate of Barcelona's medieval wall. Where did it face?",
+     "more": "The road to Montjuïc, the Santa Madrona hermitage and extramural fields that became Poble Sec. The tower was remodelled in 1664 for artillery."
+    },
+    "pt": {
+     "hook": "Erguido a partir de 1378 junto às Drassanes em expansão, Santa Madrona é o único portal restante da muralha medieval de Barcelona. Para onde olhava?",
+     "more": "O caminho a Montjuïc, a ermida de Santa Madrona e os campos extramuros que viraram Poble Sec. A torre foi remodelada em 1664 para artilharia."
+    },
+    "es": {
+     "hook": "Levantado desde 1378 junto a las Drassanes en expansión, Santa Madrona es el único portal que queda de la muralla medieval de Barcelona. ¿Hacia dónde miraba?",
+     "more": "El camino a Montjuïc, la ermita de Santa Madrona y los campos extramuros que fueron Poble Sec. La torre se remodeló en 1664 para artillería."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Portal_de_Santa_Madrona"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q21569068",
+   "walk_m": 911,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Medieval walls of Barcelona",
+     "pt": "Muralhas medievais de Barcelona",
+     "es": "Murallas medievales de Barcelona"
+    },
+    "en": {
+     "hook": "Late-medieval walls pushed far beyond the Roman circuit, with towers and gates. In which centuries did the Raval and sea front get their new perimeter?",
+     "more": "Second half of the 14th and the 15th. The 13th-century ring already enclosed new burgs; the line ran south of Plaça de Catalunya and east of the Rambla toward Portal de la Pau."
+    },
+    "pt": {
+     "hook": "As muralhas baixomedievais avançaram muito além do circuito romano, com torres e portais. Em que séculos o Raval e a frente marítima ganharam o novo perímetro?",
+     "more": "Segunda metade do século XIV e o XV. O anel do século XIII já cercava novos burgs; a linha ia ao sul da Plaça de Catalunya e a leste da Rambla até o Portal de la Pau."
+    },
+    "es": {
+     "hook": "Las murallas bajomedievales avanzaron mucho más allá del circuito romano, con torres y portales. ¿En qué siglos el Raval y el frente marítimo ganaron el nuevo perímetro?",
+     "more": "Segunda mitad del siglo XIV y el XV. El anillo del siglo XIII ya cercaba nuevos burgs; la línea iba al sur de Plaça de Catalunya y al este de la Rambla hasta Portal de la Pau."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Muralles_medievals_de_Barcelona"
+    ],
+    "confidence": "medium (single Catalan source; city-scale BCIN)"
+   }
+  },
+  {
+   "id": "Q112625161",
+   "walk_m": 912,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Girona",
+     "pt": "Casa-fábrica Girona",
+     "es": "Casa-fábrica Girona"
+    },
+    "en": {
+     "hook": "On Freixures a convent wing of 1828 still shows the Dominican shield and date. Who bought it for a print works after a bad loan in 1829?",
+     "more": "Ignasi Girona i Targa, who also raised Freixures 8 in 1831 as Girona i Cia under master Miquel Bosch i Camps. In 1844 he bought more Dominican houses after Mendizábal's disentailment."
+    },
+    "pt": {
+     "hook": "Nas Freixures uma ala conventual de 1828 ainda mostra o escudo dominicano e a data. Quem a comprou para estamparia após um empréstimo falhado em 1829?",
+     "more": "Ignasi Girona i Targa, que também ergueu Freixures 8 em 1831 como Girona i Cia sob o mestre Miquel Bosch i Camps. Em 1844 comprou mais casas dominicanas após a desamortização de Mendizábal."
+    },
+    "es": {
+     "hook": "En Freixures un ala conventual de 1828 aún muestra el escudo dominico y la fecha. ¿Quién la compró para estampados tras un préstamo fallido en 1829?",
+     "more": "Ignasi Girona i Targa, que también alzó Freixures 8 en 1831 como Girona i Cia bajo el maestro Miquel Bosch i Camps. En 1844 compró más casas dominicanas tras la desamortización de Mendizábal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Girona"
+    ],
+    "confidence": "medium (single Catalan source; partially conserved)"
+   }
+  },
+  {
+   "id": "Q5338045",
+   "walk_m": 913,
+   "layer": 1,
+   "sources_file": "bcn-071.json",
+   "current": {
+    "title": {
+     "en": "Edifici Colón",
+     "pt": "Edifici Colón",
+     "es": "Edificio Colón"
+    },
+    "en": {
+     "hook": "Josep Ribas i González's office tower by the port rose in 1970 as Barcelona's first building over 100 metres. How tall is it?",
+     "more": "110 metres over 28 floors, in three parts—base, shaft and crown—with five lifts from a double-street lobby. It held the city height record until Hotel Arts and Torre Mapfre."
+    },
+    "pt": {
+     "hook": "A torre de escritórios de Josep Ribas i González junto ao porto subiu em 1970 como o primeiro prédio de Barcelona acima de 100 m. Qual a altura?",
+     "more": "110 metros em 28 andares, em três corpos—base, torre e coroação—com cinco elevadores num vestíbulo de duas ruas. Segurou o recorde até o Hotel Arts e a Torre Mapfre."
+    },
+    "es": {
+     "hook": "La torre de oficinas de Josep Ribas i González junto al puerto se alzó en 1970 como el primer edificio de Barcelona sobre 100 m. ¿Cuánto mide?",
+     "more": "110 metros en 28 plantas, en tres cuerpos—base, torre y coronación—con cinco ascensores desde un vestíbulo a dos calles. Mantuvo el récord hasta el Hotel Arts y la Torre Mapfre."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_Colon",
+     "https://es.wikipedia.org/wiki/Edificio_Col%C3%B3n",
+     "https://en.wikipedia.org/wiki/Edificio_Col%C3%B3n"
+    ],
+    "confidence": "high (ca/es/en agree on 110 m, 28 floors, 1970)"
+   }
+  },
+  {
+   "id": "Q3753211",
+   "walk_m": 913,
+   "layer": 2,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Centre Excursionista de Catalunya",
+     "pt": "Centro Excursionista da Catalunha",
+     "es": "Centro Excursionista de Cataluña"
+    },
+    "en": {
+     "hook": "This hiking club was formed when two Catalanist excursion associations merged. In which year did it take its present name?",
+     "more": "1891, after an 1890 agreement by the two presidents under Antoni Rubió i Lluch. Since 1891 it has published its bulletin and helped start speleology in Catalonia."
+    },
+    "pt": {
+     "hook": "Este clube de montanha nasceu da fusão de duas associações excursionistas catalanistas. Em que ano adotou o nome atual?",
+     "more": "Em 1891, após um acordo de 1890 dos dois presidentes sob Antoni Rubió i Lluch. Desde 1891 publica o boletim e ajudou a iniciar a espeleologia na Catalunha."
+    },
+    "es": {
+     "hook": "Este club de montaña nació al fusionar dos asociaciones excursionistas catalanistas. ¿En qué año tomó su nombre actual?",
+     "more": "En 1891, tras un acuerdo de 1890 de los dos presidentes bajo Antoni Rubió i Lluch. Desde 1891 publica su boletín y ayudó a iniciar la espeleología en Cataluña."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Centro_Excursionista_de_Catalu%C3%B1a",
+     "https://pt.wikipedia.org/wiki/Centro_Excursionista_da_Catalunha_%28CEC%29"
+    ],
+    "confidence": "high (es/pt; pt says founded 1890, es 1891 — merger agreed 1890, name from 1891)"
+   }
+  },
+  {
+   "id": "Q26912008",
+   "walk_m": 917,
+   "layer": 2,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Casa Cambó",
+     "pt": "Casa Cambó",
+     "es": "Casa Cambó"
+    },
+    "en": {
+     "hook": "Via Laietana 30 was inspired by Chicago roof gardens that impressed Francesc Cambó. Who designed the building and the roof garden?",
+     "more": "Adolf Florensa for the house (1923–1925, extended 1930–1931) and Nicolau Rubió i Tudurí for the garden, later remade by Joan Mirambell after the Civil War."
+    },
+    "pt": {
+     "hook": "Via Laietana 30 foi inspirada nos jardins de terraço de Chicago que impressionaram Francesc Cambó. Quem projetou o prédio e o jardim?",
+     "more": "Adolf Florensa para a casa (1923–1925, ampliada 1930–1931) e Nicolau Rubió i Tudurí para o jardim, depois refeito por Joan Mirambell após a Guerra Civil."
+    },
+    "es": {
+     "hook": "Via Laietana 30 se inspiró en los roof gardens de Chicago que impresionaron a Francesc Cambó. ¿Quién diseñó el edificio y el jardín?",
+     "more": "Adolf Florensa la casa (1923–1925, ampliada 1930–1931) y Nicolau Rubió i Tudurí el jardín, rehecho luego por Joan Mirambell tras la Guerra Civil."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Camb%C3%B3",
+     "https://es.wikipedia.org/wiki/Edificio_Casa_de_Francesc_Camb%C3%B3_i_Batlle"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q60166166",
+   "walk_m": 917,
+   "layer": 3,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Bar el Pastís",
+     "pt": "Bar el Pastís",
+     "es": "Bar el Pastís"
+    },
+    "en": {
+     "hook": "On Carrer de Santa Mònica this tiny bar has served Occitan pastis since the Folch couple opened it in 1947. What look did they want?",
+     "more": "A French port-bar feel recalling Marseille, with existentialist-style paintings by the first owner still on the walls and a single street opening beside the door."
+    },
+    "pt": {
+     "hook": "No Carrer de Santa Mònica este bar minúsculo serve pastis occitano desde que o casal Folch o abriu em 1947. Que estética eles queriam?",
+     "more": "Clima de bar de porto francês à la Marselha, com quadros de inspiração existencialista do primeiro dono ainda nas paredes e uma só abertura na fachada ao lado da porta."
+    },
+    "es": {
+     "hook": "En el Carrer de Santa Mònica este bar minúsculo sirve pastis occitano desde que el matrimonio Folch lo abrió en 1947. ¿Qué estética querían?",
+     "more": "Ambiente de bar de puerto francés a lo Marsella, con cuadros de inspiración existencialista del primer dueño aún en las paredes y una sola abertura en fachada junto a la puerta."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Bar_el_Past%C3%ADs"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living bar: confirm Pastís still open on Santa Mònica before speaking"
+   }
+  },
+  {
+   "id": "Q113203569",
+   "walk_m": 919,
+   "layer": 3,
+   "sources_file": "bcn-065.json",
+   "current": {
+    "title": {
+     "en": "Casa Edmond Bebié",
+     "pt": "Casa Edmond Bebié",
+     "es": "Casa Edmond Bebié"
+    },
+    "en": {
+     "hook": "On Gran Via at Girona Edmond Bebié had Miquel Madorell remodel this corner house as company HQ. In which year?",
+     "more": "1923, adding a floor, wrought-iron balconies and a mixtilinear crown. The main-door grille shows the initials E.B. and a Bebié medallion."
+    },
+    "pt": {
+     "hook": "Na Gran Via com Girona Edmond Bebié mandou Miquel Madorell reformar esta casa de esquina como sede. Em que ano?",
+     "more": "1923, com mais um andar, balcões de ferro e coroamento mixtilíneo. A grade da porta mostra as iniciais E.B. e um medalhão Bebié."
+    },
+    "es": {
+     "hook": "En Gran Via con Girona Edmond Bebié encargó a Miquel Madorell reformar esta casa de esquina como sede. ¿En qué año?",
+     "more": "1923, con un piso más, balcones de hierro y coronamiento mixtilíneo. La reja de la puerta muestra las iniciales E.B. y un medallón Bebié."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Edmond_Bebi%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q114066788",
+   "walk_m": 924,
+   "layer": 2,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Passatge de Sert",
+     "pt": "Passatge de Sert",
+     "es": "Pasaje de Sert"
+    },
+    "en": {
+     "hook": "Blanket maker Bonaventura Solà built an island mill between Sant Pere Més Alt and Trafalgar in the 1860s. Which in-laws joined the firm?",
+     "more": "The Sert brothers Domènec and Josep. Master builders Jeroni Granell and Narcís Nuet raised the factory and street houses."
+    },
+    "pt": {
+     "hook": "O fabricante de mantas Bonaventura Solà ergueu uma fábrica no interior da ilha entre Sant Pere Més Alt e Trafalgar nos anos 1860. Que cunhados entraram na firma?",
+     "more": "Os irmãos Sert Domènec e Josep. Os mestres Jeroni Granell e Narcís Nuet levantaram a fábrica e as casas da rua."
+    },
+    "es": {
+     "hook": "El fabricante de mantas Bonaventura Solà levantó una fábrica en el interior de manzana entre Sant Pere Més Alt y Trafalgar en los años 1860. ¿Qué cuñados entraron en la firma?",
+     "more": "Los hermanos Sert Domènec y Josep. Los maestros Jeroni Granell y Narcís Nuet levantaron la fábrica y las casas de la calle."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Passatge_de_Sert"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19256058",
+   "walk_m": 924,
+   "layer": 3,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa Fabra",
+     "pt": "Casa Fabra",
+     "es": "Casa Fabra"
+    },
+    "en": {
+     "hook": "On Diputació 329, five vertical axes frame a monumental central doorway. Who designed this 1891 house for Josep Fabra?",
+     "more": "Enric Sagnier i Villavecchia. Ground floor, principal and four storeys rise around a rectangular light well with the stair and lift; five street portals open the base."
+    },
+    "pt": {
+     "hook": "Na Diputació 329, cinco eixos verticais emmolduram um portal central monumental. Quem projetou esta casa de 1891 para Josep Fabra?",
+     "more": "Enric Sagnier i Villavecchia. Térreo, principal e quatro pisos sobem em torno de um poço retangular com escada e elevador; cinco portais abrem a base à rua."
+    },
+    "es": {
+     "hook": "En Diputació 329, cinco ejes verticales enmarcan un portal central monumental. ¿Quién diseñó esta casa de 1891 para Josep Fabra?",
+     "more": "Enric Sagnier i Villavecchia. Planta baja, principal y cuatro pisos suben en torno a un patio rectangular con escalera y ascensor; cinco portales abren la base a la calle."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Fabra"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81332069",
+   "walk_m": 935,
+   "layer": 2,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Vilumara",
+     "pt": "Casa-fàbrica Vilumara",
+     "es": "Casa-fábrica Vilumara"
+    },
+    "en": {
+     "hook": "Sant Pere Més Baix 42 was once the Sant Jeroni de la Murtra procurator's house. Who took it for a silk works after 1846?",
+     "more": "Ramon Vilumara i Broquetas, via Antoni Sala's good-faith claim. Son Josep later built a neo-medieval mill in the block interior with Josep Simó i Fontcuberta."
+    },
+    "pt": {
+     "hook": "Sant Pere Més Baix 42 foi a casa do procurador de Sant Jeroni de la Murtra. Quem a tomou para uma seda após 1846?",
+     "more": "Ramon Vilumara i Broquetas, via agnição de boa-fé de Antoni Sala. O filho Josep depois ergueu uma quadra neomedieval no miolo com Josep Simó i Fontcuberta."
+    },
+    "es": {
+     "hook": "Sant Pere Més Baix 42 fue la casa del procurador de Sant Jeroni de la Murtra. ¿Quién la tomó para una seda tras 1846?",
+     "more": "Ramon Vilumara i Broquetas, vía agnición de buena fe de Antoni Sala. El hijo Josep levantó luego una cuadra neomedieval en el interior con Josep Simó i Fontcuberta."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilumara"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q124307481",
+   "walk_m": 935,
+   "layer": 3,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Casa Pau Llord",
+     "pt": "Casa Pau Llord",
+     "es": "Casa Pau Llord"
+    },
+    "en": {
+     "hook": "On Mercaders a German sculptor once lived and worked on this corner. Who received the emphyteusis from Santa Caterina's monks in 1484?",
+     "more": "Michael Lochner, until his death in 1490. The present block has ground floor plus four storeys around a light well, with sgraffito that imitates ashlar on the Mercaders front."
+    },
+    "pt": {
+     "hook": "Na Mercaders um escultor alemão viveu e trabalhou neste canto. Quem recebeu o enfiteuse dos monges de Santa Caterina em 1484?",
+     "more": "Michael Lochner, até morrer em 1490. O bloco atual tem rés do chão e quatro andares em torno de um poço de luz, com esgrafito que imita silharia na fachada da Mercaders."
+    },
+    "es": {
+     "hook": "En Mercaders un escultor alemán vivió y trabajó en esta esquina. ¿Quién recibió el enfiteusis de los monjes de Santa Caterina en 1484?",
+     "more": "Michael Lochner, hasta su muerte en 1490. El bloque actual tiene planta baja y cuatro pisos en torno a un patio de luces, con esgrafiado que imita sillería en la fachada de Mercaders."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pau_Llord"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q65212496",
+   "walk_m": 936,
+   "layer": 3,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Mesón del Café",
+     "pt": "Mesón del Café",
+     "es": "Mesón del Café"
+    },
+    "en": {
+     "hook": "This café on Carrer de la Llibreteria was founded in 1909 by Joan Romagosa. What does the façade imitate?",
+     "more": "The gable of a masia: rustic white render and a two-slope roof over a centred door. Inside it keeps the original bottle cabinet and coffee-machine furniture."
+    },
+    "pt": {
+     "hook": "Este café na Carrer de la Llibreteria foi fundado em 1909 por Joan Romagosa. O que a fachada imita?",
+     "more": "O frontão de uma masia: reboco rústico branco e telhado de duas águas sobre a porta central. Dentro guarda o móvel das garrafas e o da antiga máquina de café."
+    },
+    "es": {
+     "hook": "Este café en la calle de la Llibreteria lo fundó en 1909 Joan Romagosa. ¿Qué imita la fachada?",
+     "more": "El hastial de una masía: enfoscado rústico blanco y cubierta a dos aguas sobre la puerta centrada. Dentro conserva el botellero y el mueble de la antigua máquina de café."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Mes%C3%B3n_del_Caf%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living café: confirm it is still open at Llibreteria 16 before use"
+   }
+  },
+  {
+   "id": "Q1295951",
+   "walk_m": 938,
+   "layer": 1,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Ictíneo I",
+     "pt": "Ictíneo I",
+     "es": "Ictíneo I"
+    },
+    "en": {
+     "hook": "Narcís Monturiol launched this double-hull submarine in Barcelona on 28 June 1859 to aid coral divers. How big was it?",
+     "more": "About 7 metres long, 2.5 wide and 3.5 deep, with a 7 m³ spherical inner hull, ballast tanks and a four-man fin propeller. It made many dives before accidental destruction in harbour in January 1862."
+    },
+    "pt": {
+     "hook": "Narcís Monturiol lançou este submarino de casco duplo em Barcelona em 28 de junho de 1859 para ajudar mergulhadores de coral. Qual o tamanho?",
+     "more": "Cerca de 7 m de comprimento, 2,5 de largura e 3,5 de profundidade, com casco interno esférico de 7 m³, tanques de lastro e hélice de aleta para quatro homens. Muitos mergulhos até destruir-se no porto em janeiro de 1862."
+    },
+    "es": {
+     "hook": "Narcís Monturiol botó este submarino de doble casco en Barcelona el 28 de junio de 1859 para ayudar a buzos de coral. ¿Qué tamaño tenía?",
+     "more": "Unos 7 m de largo, 2,5 de ancho y 3,5 de profundidad, con casco interior esférico de 7 m³, tanques de lastre y hélice de aleta para cuatro hombres. Muchas inmersiones hasta destruirse en el puerto en enero de 1862."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Ict%C3%ADneo_I",
+     "https://en.wikipedia.org/wiki/Ict%C3%ADneo_I"
+    ],
+    "confidence": "high (ca/en; vessel itself destroyed—site is commemorative context)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "batch": "bcn-r056",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q19256272": {
+   "title": {
+    "en": "Casa Tomàs Roger",
+    "pt": "Casa Tomàs Roger",
+    "es": "Casa Tomàs Roger"
+   },
+   "style": 2,
+   "address": "Carrer d'Ausiàs Marc, 37-39",
+   "en": {
+    "hook": "Carrer d'Ausiàs Marc, numbers 37 to 39. This block once held a steam-powered factory. In 1892 the owner's widow sold part of the land to Tomàs Roger.",
+    "more": "Enric Sagnier built two houses for him here by 1895, first number 37 and then 39, with one shared front. They once had a crown in the centre like the house next door, now gone."
+   },
+   "pt": {
+    "hook": "Carrer d'Ausiàs Marc, números 37 a 39. Este quarteirão já abrigou uma fábrica a vapor. Em 1892 a viúva do dono vendeu parte do terreno a Tomàs Roger.",
+    "more": "Enric Sagnier construiu aqui duas casas para ele até 1895, primeiro o número 37 e depois o 39, com uma fachada única. Elas tinham um coroamento no centro parecido com o da casa vizinha, que não existe mais."
+   },
+   "es": {
+    "hook": "Carrer d'Ausiàs Marc, números 37 a 39. En esta manzana hubo una fábrica de vapor. En 1892 la viuda del dueño vendió parte del solar a Tomàs Roger.",
+    "more": "Enric Sagnier le construyó aquí dos casas hasta 1895, primero el número 37 y luego el 39, con una sola fachada. Tenían un remate central parecido al de la casa vecina, hoy desaparecido."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Tom%C3%A0s_Roger"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170739": {
+   "title": {
+    "en": "Casa Sagrera",
+    "pt": "Casa Sagrera",
+    "es": "Casa Sagrera"
+   },
+   "style": 2,
+   "address": "Carrer de la Palma de Sant Just, 4",
+   "en": {
+    "hook": "Carrer de la Palma de Sant Just, number 4. This was the house of the Sagrera family, from the town of Sallent, nobles since the seventeenth century.",
+    "more": "In 1738 one son, a dragoon captain, married Lucía de Merlo in Buenos Aires. In 1779, already widowed, she asked for leave to put balconies on the first floor."
+   },
+   "pt": {
+    "hook": "Carrer de la Palma de Sant Just, número 4. Esta era a casa da família Sagrera, da vila de Sallent, nobres desde o século dezessete.",
+    "more": "Em 1738 um dos filhos, capitão de dragões, se casou com Lucía de Merlo em Buenos Aires. Em 1779, já viúva, ela pediu licença para pôr varandas no primeiro andar."
+   },
+   "es": {
+    "hook": "Carrer de la Palma de Sant Just, número 4. Esta era la casa de la familia Sagrera, de la villa de Sallent, nobles desde el siglo diecisiete.",
+    "more": "En 1738 uno de los hijos, capitán de dragones, se casó con Lucía de Merlo en Buenos Aires. En 1779, ya viuda, ella pidió permiso para poner balcones en el primer piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Sagrera_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q98636644": {
+   "title": {
+    "en": "Grill Room",
+    "pt": "Grill Room",
+    "es": "Grill Room"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 8",
+   "en": {
+    "hook": "Carrer dels Escudellers, number 8. In 1902 a man from Turin, Flaminio Mezzalama, opened a café here called Petit Torino, to bring Martini vermouth to Barcelona.",
+    "more": "Ricard de Capmany decorated it, with tapestries of grape harvests, sculpture, fine woodwork, marble and stained glass. Most of it is lost. It changed hands several times and became the Grill Room in 1916."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, número 8. Em 1902 um homem de Turim, Flaminio Mezzalama, abriu aqui um café chamado Petit Torino, para trazer o vermute Martini a Barcelona.",
+    "more": "Ricard de Capmany o decorou, com tapeçarias de vindimas, esculturas, marcenaria fina, mármore e vitrais. Quase tudo se perdeu. Mudou de dono várias vezes e virou o Grill Room em 1916."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, número 8. En 1902 un turinés, Flaminio Mezzalama, abrió aquí un café llamado Petit Torino, para introducir el vermut Martini en Barcelona.",
+    "more": "Lo decoró Ricard de Capmany, con tapices de vendimias, escultura, ebanistería, mármol y vidrieras. Casi todo se ha perdido. Cambió varias veces de dueño y en 1916 pasó a ser el Grill Room."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Grill_Room"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living café/restaurant: verify still open under this name before use"
+  },
+  "Q21903369": {
+   "title": {
+    "en": "Casa Roura i Carnesoltes",
+    "pt": "Casa Roura i Carnesoltes",
+    "es": "Casa Roura i Carnesoltes"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 8",
+   "en": {
+    "hook": "Carrer dels Escudellers, number 8. In 1848 a man from Canet de Mar who had made his fortune in the Americas, Fèlix Carnesoltes, and his son-in-law, Esteve Roura, bought this house and rebuilt it.",
+    "more": "In 1862 they rebuilt it again to line up with the new Escudellers passage behind. Later, in 1893, Lluís Domènech i Montaner designed the top floor for Roura's daughter, Francesca."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, número 8. Em 1848 um homem de Canet de Mar que fez fortuna nas Américas, Fèlix Carnesoltes, e o genro, Esteve Roura, compraram esta casa e a reconstruíram.",
+    "more": "Em 1862 a reconstruíram de novo para alinhá-la com a nova passagem dos Escudellers, atrás. Mais tarde, em 1893, Lluís Domènech i Montaner projetou o último andar para a filha de Roura, Francesca."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, número 8. En 1848 un indiano de Canet de Mar, Fèlix Carnesoltes, y su yerno, Esteve Roura, compraron esta casa y la reconstruyeron.",
+    "more": "En 1862 la reconstruyeron otra vez para alinearla con el nuevo pasaje de Escudellers, detrás. Más tarde, en 1893, Lluís Domènech i Montaner proyectó el ático para la hija de Roura, Francesca."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Roura_i_Carnesoltes"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170733": {
+   "title": {
+    "en": "Casino Mercantil",
+    "pt": "Casino Mercantil",
+    "es": "Casino Mercantil"
+   },
+   "style": 2,
+   "address": "Plaça de la Verònica",
+   "en": {
+    "hook": "Plaça de la Verònica. This was the Borsí, built from 1881 to 1883 for an association of exchange brokers, bankers and businessmen, who traded shares here.",
+    "more": "The system collapsed at the start of the First World War, but the free market revived here and until 1936 it traded more than the official stock exchange. From 1940 it held art schools, until part of a ceiling fell in December 2009 and it closed."
+   },
+   "pt": {
+    "hook": "Plaça de la Verònica. Este era o Borsí, construído de 1881 a 1883 para uma associação de corretores de câmbio, banqueiros e homens de negócios, que negociavam ações aqui.",
+    "more": "O sistema desabou no começo da Primeira Guerra Mundial, mas o mercado livre renasceu aqui e até 1936 negociou mais que a bolsa oficial. A partir de 1940 abrigou escolas de arte, até que parte de um teto caiu, em dezembro de 2009, e ele fechou."
+   },
+   "es": {
+    "hook": "Plaça de la Verònica. Este era el Borsí, construido de 1881 a 1883 para una asociación de corredores de cambio, banqueros y hombres de negocios, que operaban aquí.",
+    "more": "El sistema se hundió al empezar la Primera Guerra Mundial, pero el mercado libre revivió aquí y hasta 1936 movió más que la bolsa oficial. Desde 1940 acogió escuelas de arte, hasta que en diciembre de 2009 se desplomó parte de un techo y se cerró."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casino_Mercantil"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "building closed since 2009 ceiling collapse: verify access and current plans before use"
+  },
+  "Q21903355": {
+   "title": {
+    "en": "Casa Joan Cabot",
+    "pt": "Casa Joan Cabot",
+    "es": "Casa Joan Cabot"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 31",
+   "en": {
+    "hook": "Carrer dels Escudellers, number 31. In 1847 Joan Cabot had the architect Josep Fontserè design this house, where he and his sons sold hardware and made umbrellas and walking sticks.",
+    "more": "Their factory was called La Española. An old advert promised silk and cotton umbrellas made to the buyer's taste in just two hours."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, número 31. Em 1847 Joan Cabot pediu ao arquiteto Josep Fontserè esta casa, onde ele e os filhos vendiam ferragens e faziam guarda-chuvas e bengalas.",
+    "more": "A fábrica se chamava La Española. Um anúncio antigo prometia guarda-chuvas de seda e algodão feitos ao gosto do comprador em apenas duas horas."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, número 31. En 1847 Joan Cabot encargó al arquitecto Josep Fontserè esta casa, donde él y sus hijos vendían quincalla y hacían paraguas y bastones.",
+    "more": "Su fábrica se llamaba La Española. Un viejo anuncio prometía paraguas de seda y algodón hechos al gusto del comprador en solo dos horas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Cabot"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903353": {
+   "title": {
+    "en": "Casa dels Quatre Rius",
+    "pt": "Casa dels Quatre Rius",
+    "es": "Casa dels Quatre Rius"
+   },
+   "style": 2,
+   "address": "Plaça de la Verònica",
+   "en": {
+    "hook": "Plaça de la Verònica. This corner house is famous for its scratched plaster pictures. It was rebuilt between September 1779 and March 1781.",
+    "more": "A grocer, Antoni Nadal, bought it in 1779 and pushed the works on, at a cost of 6,677 pounds. Today the house is a hotel."
+   },
+   "pt": {
+    "hook": "Plaça de la Verònica. Esta casa de esquina é famosa pelas pinturas em reboco riscado. Foi reconstruída entre setembro de 1779 e março de 1781.",
+    "more": "Um merceeiro, Antoni Nadal, a comprou em 1779 e tocou as obras, que custaram 6.677 libras. Hoje a casa é um hotel."
+   },
+   "es": {
+    "hook": "Plaça de la Verònica. Esta casa de esquina es famosa por sus esgrafiados. Se reconstruyó entre septiembre de 1779 y marzo de 1781.",
+    "more": "Un droguero, Antoni Nadal, la compró en 1779 e impulsó las obras, que costaron 6.677 libras. Hoy la casa es un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_dels_Quatre_Rius"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel use may change: verify current lodging before use"
+  },
+  "Q47462646": {
+   "title": {
+    "en": "Plaça de la Llana",
+    "pt": "Plaça de la Llana",
+    "es": "Plaza de la Llana"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This square has been a market since at least 1513, first for plates and pots and then for wool, which gave it its name, Wool Square.",
+    "more": "In the early fourteenth century most of the spinners were women. Look for the carving of a woman spinning, kept on one of the walls of the square."
+   },
+   "pt": {
+    "hook": "Esta praça é um mercado desde pelo menos 1513, primeiro de pratos e panelas e depois de lã, que lhe deu o nome, Praça da Lã.",
+    "more": "No começo do século quatorze a maioria das fiandeiras eram mulheres. Procure o relevo de uma mulher fiando, guardado numa das paredes da praça."
+   },
+   "es": {
+    "hook": "Esta plaza es un mercado desde al menos 1513, primero de platos y ollas y después de lana, que le dio el nombre, plaza de la Lana.",
+    "more": "A principios del siglo catorce la mayoría de las hilanderas eran mujeres. Busca el grabado de una mujer hilando que se conserva en una de las paredes de la plaza."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_la_Llana"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81332087": {
+   "title": {
+    "en": "Casa Gaietà Ordeix",
+    "pt": "Casa Gaietà Ordeix",
+    "es": "Casa Gaietà Ordeix"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Baix, 61",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Baix, number 61. In 1752 a master builder, Marc Ivern, bought this house, and his son, an architect, lived here until he died in 1803.",
+    "more": "In 1864 Joana Volart, of the same family, married Gaietà Ordeix, and in 1865 he had the house remodelled, with a new door to the stairs and the inside laid out again."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Baix, número 61. Em 1752 um mestre de obras, Marc Ivern, comprou esta casa, e o filho dele, arquiteto, morou aqui até morrer, em 1803.",
+    "more": "Em 1864 Joana Volart, da mesma família, se casou com Gaietà Ordeix, e em 1865 ele mandou reformar a casa, com uma porta nova para a escada e o interior redistribuído."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Baix, número 61. En 1752 un maestro de obras, Marc Ivern, compró esta casa, y su hijo, arquitecto, vivió aquí hasta su muerte en 1803.",
+    "more": "En 1864 Joana Volart, de la misma familia, se casó con Gaietà Ordeix, y en 1865 él hizo reformar la casa, con una puerta nueva a la escalera y el interior redistribuido."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Gaiet%C3%A0_Ordeix"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11939851": {
+   "title": {
+    "en": "Palau Marc",
+    "pt": "Palau Marc",
+    "es": "Palacio Marc"
+   },
+   "style": 2,
+   "address": "La Rambla, 8",
+   "en": {
+    "hook": "La Rambla, number 8. A merchant from Reus, Salvador de March, grew rich importing cloth and exporting wine and brandy, together with a German partner.",
+    "more": "He put the profits into this palace on the Rambla, designed by Joan Soler i Faneca. The front was approved in 1776 and the stone work went on until 1780. Today it is the home of the Catalan Culture Department."
+   },
+   "pt": {
+    "hook": "La Rambla, número 8. Um comerciante de Reus, Salvador de March, enriqueceu importando tecidos e exportando vinho e aguardente, junto com um sócio alemão.",
+    "more": "Investiu os lucros neste palácio na Rambla, projetado por Joan Soler i Faneca. A fachada foi aprovada em 1776 e a obra de pedra foi até 1780. Hoje é a sede do Departamento de Cultura catalão."
+   },
+   "es": {
+    "hook": "La Rambla, número 8. Un comerciante de Reus, Salvador de March, se enriqueció importando tejidos y exportando vino y aguardiente, junto a un socio alemán.",
+    "more": "Invirtió los beneficios en este palacio de la Rambla, proyectado por Joan Soler i Faneca. La fachada se aprobó en 1776 y la obra de cantería duró hasta 1780. Hoy es la sede del Departamento de Cultura catalán."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Marc"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "public office seat: confirm Culture Department still uses Palau Marc"
+  },
+  "Q81100607": {
+   "title": {
+    "en": "Casa Bacardí",
+    "pt": "Casa Bacardí",
+    "es": "Casa Bacardí"
+   },
+   "style": 2,
+   "address": "Carrer de Lledó, 3",
+   "en": {
+    "hook": "Carrer de Lledó, number 3. In 1771 a merchant made noble, Baltasar de Bacardí, bought this house for nine thousand four hundred pounds.",
+    "more": "Before that it had passed through several noble families, one of them made counts by the Archduke Charles in 1707. In 1845 Bacardí's grandson Ramon added a third floor on Carrer de Lledó."
+   },
+   "pt": {
+    "hook": "Carrer de Lledó, número 3. Em 1771 um comerciante enobrecido, Baltasar de Bacardí, comprou esta casa por nove mil e quatrocentas libras.",
+    "more": "Antes ela tinha passado por várias famílias nobres, uma delas feita condessa pelo arquiduque Carlos em 1707. Em 1845 o neto de Bacardí, Ramon, acrescentou um terceiro andar no Carrer de Lledó."
+   },
+   "es": {
+    "hook": "Carrer de Lledó, número 3. En 1771 un comerciante ennoblecido, Baltasar de Bacardí, compró esta casa por nueve mil cuatrocientas libras.",
+    "more": "Antes había pasado por varias familias nobles, una de ellas hecha condal por el archiduque Carlos en 1707. En 1845 el nieto de Bacardí, Ramon, añadió un tercer piso en la calle de Lledó."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bacard%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166645": {
+   "title": {
+    "en": "Casa Joan Asbornà",
+    "pt": "Casa Joan Asbornà",
+    "es": "Casa Joan Asbornà"
+   },
+   "style": 2,
+   "address": "Carrer dels Escudellers, 59",
+   "en": {
+    "hook": "Carrer dels Escudellers, number 59. A baker, Joan Asbornà, took two houses here in 1770 and 1772, with the duty to spend two hundred pounds on them within five years.",
+    "more": "So in 1777 he asked to rebuild them. The house looks onto Plaça de George Orwell."
+   },
+   "pt": {
+    "hook": "Carrer dels Escudellers, número 59. Um padeiro, Joan Asbornà, ficou com duas casas aqui em 1770 e 1772, com a obrigação de gastar duzentas libras nelas em cinco anos.",
+    "more": "Por isso em 1777 pediu para reconstruí-las. A casa dá para a Plaça de George Orwell."
+   },
+   "es": {
+    "hook": "Carrer dels Escudellers, número 59. Un panadero, Joan Asbornà, se quedó con dos casas aquí en 1770 y 1772, con la obligación de gastar doscientas libras en cinco años.",
+    "more": "Así que en 1777 pidió reconstruirlas. La casa da a la plaza de George Orwell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Asborn%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18328090": {
+   "title": {
+    "en": "Casa Antònia Burés",
+    "pt": "Casa Antònia Burés",
+    "es": "Casa Antonia Burés"
+   },
+   "style": 2,
+   "address": "Carrer d'Ausiàs Marc, 42-46",
+   "en": {
+    "hook": "Carrer d'Ausiàs Marc, numbers 42 to 46. Look at the two bay windows at the sides: they seem to rest on the tops of two stone trees growing out of the pavement.",
+    "more": "Antònia Burés, from a family of textile makers, had it built from 1903 to 1906. The plans were signed by Juli Batllevell, and it is seen as his finest work in Barcelona."
+   },
+   "pt": {
+    "hook": "Carrer d'Ausiàs Marc, números 42 a 46. Repare nas duas tribunas dos lados: parecem apoiadas na copa de duas árvores de pedra que saem da calçada.",
+    "more": "Antònia Burés, de uma família de fabricantes têxteis, a mandou construir de 1903 a 1906. O projeto foi assinado por Juli Batllevell, e é visto como a melhor obra dele em Barcelona."
+   },
+   "es": {
+    "hook": "Carrer d'Ausiàs Marc, números 42 a 46. Fíjate en las dos tribunas laterales: parecen apoyarse en la copa de dos árboles de piedra que salen de la acera.",
+    "more": "Antònia Burés, de una familia de fabricantes textiles, la hizo construir de 1903 a 1906. Los planos los firmó Juli Batllevell, y se considera su obra más lograda en Barcelona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ant%C3%B2nia_Bur%C3%A9s",
+    "https://es.wikipedia.org/wiki/Casa_Antonia_Bur%C3%A9s"
+   ],
+   "confidence": "medium (attribution disputed: Batllevell vs Pi vs Gaudí claim)"
+  },
+  "Q81332092": {
+   "title": {
+    "en": "Casa-fàbrica Bosch-Masriera",
+    "pt": "Casa-fàbrica Bosch-Masriera",
+    "es": "Casa-fábrica Bosch-Masriera"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Baix, 63",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Baix, number 63. Two houses here were damaged in the siege of 1713 and 1714 and rebuilt.",
+    "more": "Later owners included an officer of the Inquisition court and an army war commissioner. In 1789 a master builder, Esteve Bosch, took the property, added a third floor, and hung racks to dry the cloth from his printed cotton works."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Baix, número 63. Duas casas daqui foram danificadas no cerco de 1713 e 1714 e reconstruídas.",
+    "more": "Entre os donos seguintes houve um oficial da Inquisição e um comissário de guerra. Em 1789 um mestre de obras, Esteve Bosch, ficou com a propriedade, subiu um terceiro andar e pendurou varais para secar o tecido da sua estamparia."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Baix, número 63. Dos casas de aquí quedaron dañadas en el sitio de 1713 y 1714 y se reconstruyeron.",
+    "more": "Entre sus dueños hubo un alguacil de la Inquisición y un comisario de guerra. En 1789 un maestro de obras, Esteve Bosch, se quedó con la finca, subió un tercer piso y colgó tendederos para su fábrica de indianas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Bosch-Masriera"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q10975785": {
+   "title": {
+    "en": "Carrer d'Avinyó",
+    "pt": "Carrer d'Avinyó",
+    "es": "Calle de Avinyó"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This Gothic Quarter street is named after a medieval family. It runs along what was the western edge of Roman Barcino, and inside a restaurant at number 19 there are remains of a wall tower.",
+    "more": "At number 44 was a brothel, Ca la Mercè, said to have inspired Picasso's painting Les Demoiselles d'Avignon of 1907. The name points to this street, not to the French city."
+   },
+   "pt": {
+    "hook": "Esta rua do Bairro Gótico tem o nome de uma família medieval. Ela corre pelo que era a borda oeste da Barcino romana, e dentro de um restaurante no número 19 há restos de uma torre da muralha.",
+    "more": "No número 44 havia um bordel, Ca la Mercè, que teria inspirado o quadro de Picasso Les Demoiselles d'Avignon, de 1907. O nome aponta para esta rua, e não para a cidade francesa."
+   },
+   "es": {
+    "hook": "Esta calle del Barrio Gótico lleva el nombre de una familia medieval. Sigue el antiguo borde oeste de la Barcino romana, y en un restaurante del número 19 hay restos de una torre de la muralla.",
+    "more": "En el número 44 había un burdel, Ca la Mercè, que habría inspirado el cuadro de Picasso Les Demoiselles d'Avignon, de 1907. El nombre remite a esta calle, no a la ciudad francesa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Aviny%C3%B3"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q15817402": {
+   "title": {
+    "en": "Monument to Rafael Casanova",
+    "pt": "Monumento a Rafael Casanova",
+    "es": "Monumento a Rafael Casanova"
+   },
+   "style": 2,
+   "address": "Ronda de Sant Pere / Carrer d'Alí Bei",
+   "en": {
+    "hook": "Corner of Ronda de Sant Pere and Carrer d'Alí Bei. This bronze, from 1888, is Rafael Casanova, the last chief councillor of Barcelona during the siege of 1714.",
+    "more": "It was made for the Universal Exhibition of that year by the sculptor Rossend Nobas. Casanova wears the long robe of the city councillors and holds the banner of Saint Eulalia and a sword. Flowers are laid here every year on the Catalan national day."
+   },
+   "pt": {
+    "hook": "Esquina de Ronda de Sant Pere com Carrer d'Alí Bei. Este bronze, de 1888, é Rafael Casanova, o último conselheiro-chefe de Barcelona durante o cerco de 1714.",
+    "more": "Foi feito para a Exposição Universal daquele ano pelo escultor Rossend Nobas. Casanova veste a túnica longa dos conselheiros da cidade e segura o estandarte de Santa Eulália e uma espada. Todo ano se depositam flores aqui no dia nacional da Catalunha."
+   },
+   "es": {
+    "hook": "Esquina de Ronda de Sant Pere con Carrer d'Alí Bei. Este bronce, de 1888, es Rafael Casanova, el último conseller en cap de Barcelona durante el sitio de 1714.",
+    "more": "Se hizo para la Exposición Universal de ese año, obra del escultor Rossend Nobas. Casanova viste la gramalla de los consellers y sostiene el pendón de Santa Eulalia y una espada. Cada año se depositan flores aquí en la Diada de Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Monument_a_Rafael_Casanova",
+    "https://es.wikipedia.org/wiki/A_Rafael_Casanova"
+   ],
+   "confidence": "high (ca/es agree on Nobas 1888 and Diada offerings)",
+   "care": "contested Catalanist symbol: serious tone, no question, no political side"
+  }
+ }
+}

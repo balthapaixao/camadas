@@ -1,0 +1,485 @@
+{
+ "batch": "bcn-r054",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q81100867",
+   "walk_m": 979,
+   "layer": 3,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Casa Miquel Clavé",
+     "pt": "Casa Miquel Clavé",
+     "es": "Casa Miquel Clavé"
+    },
+    "en": {
+     "hook": "Avinyó 20, a local interest house, has held a Sagrada Família d'Urgell school since the early 1900s. Who built the merchant's deposit here?",
+     "more": "Miquel Clavé i Espanya, Ecuador's consul and silk partner in Dotres, Clavé i Fabra, after buying the strip and no. 20; Josep Buxareu designed it."
+    },
+    "pt": {
+     "hook": "Avinyó 20, bem de interesse local, abriga uma escola da Sagrada Família d'Urgell desde o início do século XX. Quem fez o depósito do comerciante aqui?",
+     "more": "Miquel Clavé i Espanya, cônsul do Equador e sócio de sedas em Dotres, Clavé i Fabra, após comprar a faixa e o nº 20; Josep Buxareu projetou."
+    },
+    "es": {
+     "hook": "Avinyó 20, bien de interés local, alberga un colegio de la Sagrada Família d'Urgell desde principios del siglo XX. ¿Quién hizo aquí el depósito del comerciante?",
+     "more": "Miquel Clavé i Espanya, cónsul de Ecuador y socio de sedas en Dotres, Clavé i Fabra, tras comprar la franja y el nº 20; Josep Buxareu lo diseñó."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Miquel_Clav%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "school occupancy may change: confirm Sagrada Família d'Urgell still here before use"
+   }
+  },
+  {
+   "id": "Q130391581",
+   "walk_m": 981,
+   "layer": 3,
+   "sources_file": "bcn-050.json",
+   "current": {
+    "title": {
+     "en": "Casa Genís Català",
+     "pt": "Casa Genís Català",
+     "es": "Casa Genís Català"
+    },
+    "en": {
+     "hook": "At Mònec and Sant Pere Mitjà, tavern keeper Genís Català rebuilt this corner house from 1793. Who bought it in 1847?",
+     "more": "Cotton weaver Josep Margall i Garriga, for 6,000 pounds. His grandson, poet Joan Maragall, was born in 1860 at the family's Jaume Giralt factory-home."
+    },
+    "pt": {
+     "hook": "No Mònec e Sant Pere Mitjà, o taberneiro Genís Català reconstruiu esta casa de esquina a partir de 1793. Quem a comprou em 1847?",
+     "more": "O tecelão de algodão Josep Margall i Garriga, por 6.000 libras. O neto, o poeta Joan Maragall, nasceu em 1860 na casa-fábrica da família em Jaume Giralt."
+    },
+    "es": {
+     "hook": "En Mònec y Sant Pere Mitjà, el tabernero Genís Català reconstruyó esta casa de esquina desde 1793. ¿Quién la compró en 1847?",
+     "more": "El tejedor de algodón Josep Margall i Garriga, por 6.000 libras. Su nieto, el poeta Joan Maragall, nació en 1860 en la casa-fábrica familiar de Jaume Giralt."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Gen%C3%ADs_Catal%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100455",
+   "walk_m": 985,
+   "layer": 2,
+   "sources_file": "bcn-011.json",
+   "current": {
+    "title": {
+     "en": "Casa Llauder",
+     "pt": "Casa Llauder",
+     "es": "Casa Llauder"
+    },
+    "en": {
+     "hook": "Also called Requesens, this Hèrcules house traces to a 1448 fogatge entry. Who was the first known owner?",
+     "more": "Knight Arnau Guillem Pastor, veguer of Barcelona and Vallès by recommendation of Galceran de Requesens. His daughter's marriage pulled the house into the Requesens line."
+    },
+    "pt": {
+     "hook": "Também chamada Requesens, esta casa de Hèrcules remonta a um fogatge de 1448. Quem foi o primeiro dono conhecido?",
+     "more": "O cavaleiro Arnau Guillem Pastor, veguer de Barcelona e do Vallès por recomendação de Galceran de Requesens. O casamento da filha puxou a casa para a linhagem Requesens."
+    },
+    "es": {
+     "hook": "También llamada Requesens, esta casa de Hèrcules remonta a un fogatge de 1448. ¿Quién fue el primer dueño conocido?",
+     "more": "El caballero Arnau Guillem Pastor, veguer de Barcelona y del Vallès por recomendación de Galceran de Requesens. El matrimonio de su hija llevó la casa a la línea Requesens."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Llauder"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170741",
+   "walk_m": 985,
+   "layer": 3,
+   "sources_file": "bcn-005.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Andreu",
+     "pt": "Casa Francesc Andreu",
+     "es": "Casa Francesc Andreu"
+    },
+    "en": {
+     "hook": "Lawyer Francesc Andreu bought into this Jaume I block in 1839 just as the street was being prolonged. Who designed his rebuild?",
+     "more": "Architect Francesc Daniel Molina, while neighbour Sangerman used master builder Ignasi Serrallach. The City had begun expropriating for the Ferran VII extension—today Carrer de Jaume I—in 1844."
+    },
+    "pt": {
+     "hook": "O advogado Francesc Andreu entrou neste quarteirão de Jaume I em 1839 justamente quando a rua era prolongada. Quem projetou a reedificação dele?",
+     "more": "O arquiteto Francesc Daniel Molina, enquanto o vizinho Sangerman usou o mestre Ignasi Serrallach. A Câmara começara a expropriar para o prolongamento de Ferran VII—hoje Carrer de Jaume I—em 1844."
+    },
+    "es": {
+     "hook": "El abogado Francesc Andreu entró en esta manzana de Jaume I en 1839 justo cuando se prolongaba la calle. ¿Quién diseñó su reedificación?",
+     "more": "El arquitecto Francesc Daniel Molina, mientras el vecino Sangerman usó al maestro Ignasi Serrallach. El Ayuntamiento había empezado a expropiar para la prolongación de Ferran VII—hoy calle de Jaume I—en 1844."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Andreu"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "now a hotel per source: verify current use before naming the business"
+   }
+  },
+  {
+   "id": "Q20875090",
+   "walk_m": 989,
+   "layer": 2,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Domus Avinyó",
+     "pt": "Domus Avinyó",
+     "es": "Domus Avinyó"
+    },
+    "en": {
+     "hook": "Under Avinyó 15 a Roman suburban house opened as a MUHBA site in April 2015. What large oven grew into the old intervallum street?",
+     "more": "A bread oven taking part of the roughly 7.5 m intramural street once lined with a porch outside Barcino's wall, in a suburb of homes, workshops and vineyards."
+    },
+    "pt": {
+     "hook": "Sob Avinyó 15 uma casa romana suburbana abriu como sede do MUHBA em abril de 2015. Que forno grande avançou sobre a antiga rua do intervallum?",
+     "more": "Um forno de pão tomando parte da rua intramuros de cerca de 7,5 m que um dia teve pórtico fora da muralha de Bàrcino, num subúrbio de casas, oficinas e vinhas."
+    },
+    "es": {
+     "hook": "Bajo Avinyó 15 una casa romana suburbana abrió como sede del MUHBA en abril de 2015. ¿Qué horno grande avanzó sobre la antigua calle del intervallum?",
+     "more": "Un horno de pan que tomó parte de la calle intramuros de unos 7,5 m que un día tuvo porche fuera de la muralla de Barcino, en un suburbio de casas, talleres y viñas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Domus_Aviny%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "museum site: confirm opening hours before use"
+   }
+  },
+  {
+   "id": "Q8218981",
+   "walk_m": 990,
+   "layer": 2,
+   "sources_file": "bcn-064.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Burés",
+     "pt": "Casa Francesc Burés",
+     "es": "Casa Burés"
+    },
+    "en": {
+     "hook": "At Ausiàs Marc and Girona textile industrialist Francesc Burés ordered this modernista house in 1900. Who really designed it, though another signed?",
+     "more": "Francesc Berenguer i Mestres; Miquel Pascual i Tintorer signed because Berenguer never held the architect's title. Built 1900–1905."
+    },
+    "pt": {
+     "hook": "Na Ausiàs Marc e Girona o industrial têxtil Francesc Burés encomendou esta casa modernista em 1900. Quem de fato projetou, embora outro assinasse?",
+     "more": "Francesc Berenguer i Mestres; Miquel Pascual i Tintorer assinou porque Berenguer nunca teve o título. Construída em 1900–1905."
+    },
+    "es": {
+     "hook": "En Ausiàs Marc y Girona el industrial textil Francesc Burés encargó esta casa modernista en 1900. ¿Quién la diseñó de verdad, aunque firmara otro?",
+     "more": "Francesc Berenguer i Mestres; Miquel Pascual i Tintorer firmó porque Berenguer nunca tuvo el título. Construida en 1900–1905."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Bur%C3%A9s",
+     "https://es.wikipedia.org/wiki/Casa_Bur%C3%A9s"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q47166667",
+   "walk_m": 991,
+   "layer": 3,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Casa del Col·legi d'Adroguers i Confiters",
+     "pt": "Casa do Col·legi d'Adroguers i Confiters",
+     "es": "Casa del Col·legi d'Adroguers i Confiters"
+    },
+    "en": {
+     "hook": "The grocers' and confectioners' college ran a chocolate works here from 1656. Who came in 1664 to study the machinery?",
+     "more": "A commission of French chocolate makers; a copy of the model they took still sits in Paris. Cadastre dates the house to 1767; in 1846 a 3 CV steam engine replaced four horses."
+    },
+    "pt": {
+     "hook": "O colégio de merceeiros e confeiteiros teve uma fábrica de chocolate aqui desde 1656. Quem veio em 1664 estudar as máquinas?",
+     "more": "Uma comissão de chocolateiros franceses; uma cópia do modelo que levaram ainda está em Paris. O cadastro data a casa de 1767; em 1846 uma máquina a vapor de 3 CV substituiu quatro cavalos."
+    },
+    "es": {
+     "hook": "El colegio de drogueros y confiteros tuvo una fábrica de chocolate aquí desde 1656. ¿Quién vino en 1664 a estudiar la maquinaria?",
+     "more": "Una comisión de chocolateros franceses; una copia del modelo que se llevaron aún está en París. El catastro data la casa en 1767; en 1846 una máquina de vapor de 3 CV sustituyó a cuatro caballos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Col%C2%B7legi_d%27Adroguers_i_Confiters"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3781326",
+   "walk_m": 994,
+   "layer": 2,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Arts Santa Mònica",
+     "pt": "Arts Santa Mònica",
+     "es": "Arts Santa Mònica"
+    },
+    "en": {
+     "hook": "This Rambla art centre opened in 1988 inside a Discalced Augustinian convent. In which year was that convent built?",
+     "more": "1636 (English source says 1626 Renaissance convent; Catalan/Spanish stress 1636). Declared a national-interest monument in 1984; free entry for contemporary shows."
+    },
+    "pt": {
+     "hook": "Este centro de arte da Rambla abriu em 1988 num convento agostinho descalço. Em que ano o convento foi construído?",
+     "more": "1636 (a fonte inglesa diz convento renascentista de 1626; ca/es enfatizam 1636). Monumento de interesse nacional em 1984; entrada gratuita nas mostras contemporâneas."
+    },
+    "es": {
+     "hook": "Este centro de arte de la Rambla abrió en 1988 en un convento agustino descalzo. ¿En qué año se construyó el convento?",
+     "more": "1636 (la fuente inglesa dice convento renacentista de 1626; ca/es destacan 1636). Monumento de interés nacional en 1984; entrada gratuita a las muestras contemporáneas."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Arts_Santa_M%C3%B2nica",
+     "https://en.wikipedia.org/wiki/Centre_d%27Art_Santa_M%C3%B2nica"
+    ],
+    "confidence": "medium (build year 1636 vs 1626 across languages)"
+   }
+  },
+  {
+   "id": "Q18156044",
+   "walk_m": 995,
+   "layer": 2,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "A Frederic Soler",
+     "pt": "A Frederic Soler",
+     "es": "A Frederic Soler"
+    },
+    "en": {
+     "hook": "On Pla del Teatre this 1906 monument honours the playwright known as Serafí Pitarra. Who carved the sculpture?",
+     "more": "Agustí Querol, with architecture by Pere Falqués. It replaced the Font del Vell and was opened on 26 December 1906 by mayor Domènec Sanllehy."
+    },
+    "pt": {
+     "hook": "No Pla del Teatre este monumento de 1906 homenageia o dramaturgo conhecido como Serafí Pitarra. Quem esculpiu a figura?",
+     "more": "Agustí Querol, com arquitetura de Pere Falqués. Substituiu a Font del Vell e foi inaugurado em 26 de dezembro de 1906 pelo prefeito Domènec Sanllehy."
+    },
+    "es": {
+     "hook": "En el Pla del Teatre este monumento de 1906 homenajea al dramaturgo conocido como Serafí Pitarra. ¿Quién talló la escultura?",
+     "more": "Agustí Querol, con arquitectura de Pere Falqués. Sustituyó la Font del Vell y se inauguró el 26 de diciembre de 1906 por el alcalde Domènec Sanllehy."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/A_Frederic_Soler",
+     "https://es.wikipedia.org/wiki/A_Frederic_Soler"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q81330359",
+   "walk_m": 998,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Tusquets",
+     "pt": "Casa Francesc Tusquets",
+     "es": "Casa Francesc Tusquets"
+    },
+    "en": {
+     "hook": "This Mercaders–Sidé house sits over the old Volta d'en Cirera. Who repaired the roof terrace in 1830?",
+     "more": "Widow Francesca Comaduran and her son Francesc Tusquets i Comaduran-Delaforge, with master builder Antoni Blanch and carpenter Miquel Botey."
+    },
+    "pt": {
+     "hook": "Esta casa Mercaders–Sidé fica sobre a antiga Volta d'en Cirera. Quem reparou o terraço em 1830?",
+     "more": "A viúva Francesca Comaduran e o filho Francesc Tusquets i Comaduran-Delaforge, com o mestre Antoni Blanch e o carpinteiro Miquel Botey."
+    },
+    "es": {
+     "hook": "Esta casa Mercaders–Sidé se alza sobre la antigua Volta d'en Cirera. ¿Quién reparó la azotea en 1830?",
+     "more": "La viuda Francesca Comaduran y su hijo Francesc Tusquets i Comaduran-Delaforge, con el maestro Antoni Blanch y el carpintero Miquel Botey."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Tusquets"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q20104302",
+   "walk_m": 998,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Per sempre i un dia",
+     "pt": "Per sempre i un dia",
+     "es": "Per sempre i un dia"
+    },
+    "en": {
+     "hook": "Facing Mercat de Santa Caterina, Lawrence Weiner's sculpture-bench invites sitting and talk. Who helped gift it to the city?",
+     "more": "Fundació ArtAids mediated the artist's donation; it was placed in February and inaugurated in March 2014 with Banc Sabadell sponsorship. Weiner framed it as a meeting place against exclusion."
+    },
+    "pt": {
+     "hook": "De frente ao Mercat de Santa Caterina, o banco-escultura de Lawrence Weiner convida a sentar e conversar. Quem ajudou a doá-lo à cidade?",
+     "more": "A Fundació ArtAids mediou a doação do artista; colocou-se em fevereiro e inaugurou-se em março de 2014 com patrocínio do Banc Sabadell. Weiner o pensou como ponto de encontro contra a exclusão."
+    },
+    "es": {
+     "hook": "Frente al Mercat de Santa Caterina, el banco-escultura de Lawrence Weiner invita a sentarse y hablar. ¿Quién ayudó a donarlo a la ciudad?",
+     "more": "La Fundació ArtAids medió la donación del artista; se colocó en febrero y se inauguró en marzo de 2014 con patrocinio del Banc Sabadell. Weiner lo pensó como lugar de encuentro contra la exclusión."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Per_sempre_i_un_dia"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q6430822",
+   "walk_m": 999,
+   "layer": 1,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Basilica of Saints Justus and Pastor",
+     "pt": "Basílica dos Santos Justo e Pastor",
+     "es": "Basílica de los Santos Justo y Pastor"
+    },
+    "en": {
+     "hook": "Gothic Sant Just rose on a much older cult site facing the square. When did the present church's construction begin?",
+     "more": "1 February 1342, lasting until 1574 as Barcelona's last great Gothic temple. Tradition places Bishop Pacian's burial here; digs in 2012–2013 found sixth-century apse remains and a baptismal pool."
+    },
+    "pt": {
+     "hook": "O Sant Just gótico ergueu-se sobre um culto bem mais antigo na praça. Quando começou a construção da igreja atual?",
+     "more": "Em 1º de fevereiro de 1342, até 1574, último grande templo gótico de Barcelona. A tradição situa aqui o enterro do bispo Pacià; escavações de 2012–2013 acharam restos de ábside do século VI e uma piscina batismal."
+    },
+    "es": {
+     "hook": "El Sant Just gótico se alzó sobre un culto mucho más antiguo en la plaza. ¿Cuándo empezó la construcción de la iglesia actual?",
+     "more": "El 1 de febrero de 1342, hasta 1574, último gran templo gótico de Barcelona. La tradición sitúa aquí el enterramiento del obispo Paciano; excavaciones de 2012–2013 hallaron restos de ábside del siglo VI y una piscina bautismal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_dels_Sants_Just_i_Pastor",
+     "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_los_Santos_Justo_y_Pastor",
+     "https://en.wikipedia.org/wiki/Basilica_of_Saints_Justus_and_Pastor"
+    ],
+    "confidence": "high (ca/es/en; tradition flagged as tradition)"
+   }
+  },
+  {
+   "id": "Q47166677",
+   "walk_m": 999,
+   "layer": 3,
+   "sources_file": "bcn-047.json",
+   "current": {
+    "title": {
+     "en": "Casa Aleix Noguera",
+     "pt": "Casa Aleix Noguera",
+     "es": "Casa Aleix Noguera"
+    },
+    "en": {
+     "hook": "Sant Pere Més Baix 62 was rebuilt between 1790 and 1792 for notary Aleix Noguera i Jaumar. What occupies the whole building now?",
+     "more": "A hotel. The plot had been set in emphyteusis in 1672; later owner Joan Viura i Carreras moved out to Via Laietana in 1889."
+    },
+    "pt": {
+     "hook": "O Sant Pere Més Baix 62 foi reconstruído entre 1790 e 1792 para o notário Aleix Noguera i Jaumar. O que ocupa o prédio inteiro agora?",
+     "more": "Um hotel. A parcela tinha sido estabelecida em enfiteuse em 1672; o dono posterior Joan Viura i Carreras mudou-se para a Via Laietana em 1889."
+    },
+    "es": {
+     "hook": "Sant Pere Més Baix 62 se reconstruyó entre 1790 y 1792 para el notario Aleix Noguera i Jaumar. ¿Qué ocupa ahora todo el edificio?",
+     "more": "Un hotel. La parcela se había establecido en enfiteusis en 1672; el dueño posterior Joan Viura i Carreras se mudó a Via Laietana en 1889."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Aleix_Noguera"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel tenancy may change: confirm current use before use"
+   }
+  },
+  {
+   "id": "Q15089062",
+   "walk_m": 1003,
+   "layer": 1,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "ELISAVA",
+     "pt": "ELISAVA",
+     "es": "Elisava"
+    },
+    "en": {
+     "hook": "Spain's first design school opened in Barcelona in 1961 and sits on La Rambla. Which university is it federated with now?",
+     "more": "University of Vic–Central University of Catalonia, after affiliation with Pompeu Fabra from 1995 to 2021. Domus ranked it among Europe's top design schools in 2013."
+    },
+    "pt": {
+     "hook": "A primeira escola de design da Espanha abriu em Barcelona em 1961 e fica na Rambla. A qual universidade está federada agora?",
+     "more": "Universidade de Vic–Universidade Central da Catalunha, após afiliação à Pompeu Fabra de 1995 a 2021. A Domus a colocou entre as melhores da Europa em 2013."
+    },
+    "es": {
+     "hook": "La primera escuela de diseño de España abrió en Barcelona en 1961 y está en La Rambla. ¿A qué universidad está federada ahora?",
+     "more": "Universidad de Vic–Universidad Central de Cataluña, tras la adscripción a la Pompeu Fabra de 1995 a 2021. Domus la situó entre las mejores de Europa en 2013."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Elisava",
+     "https://en.wikipedia.org/wiki/ELISAVA"
+    ],
+    "confidence": "high (es/en)",
+    "validity": "confirm campus still on La Rambla and current university link before use"
+   }
+  },
+  {
+   "id": "Q263924",
+   "walk_m": 1008,
+   "layer": 1,
+   "sources_file": "bcn-078.json",
+   "current": {
+    "title": {
+     "en": "Drassanes Reials",
+     "pt": "Drassanes Reiais",
+     "es": "Atarazanas Reales"
+    },
+    "en": {
+     "hook": "Barcelona's Royal Shipyards are prime Catalan civil Gothic, begun under Peter the Great in the late 1200s. When did digs show a 16th-century rebuild?",
+     "more": "In 2012: a new structure rose over the medieval yards, and a Roman graveyard appeared. The Maritime Museum reopened here in 2014."
+    },
+    "pt": {
+     "hook": "As Drassanes Reiais são gótico civil catalão de primeira, iniciadas sob Pedro o Grande no fim do século XIII. Quando escavações revelaram reforma do século XVI?",
+     "more": "Em 2012: uma estrutura nova sobre o estaleiro medieval, e apareceu um cemitério romano. O Museu Marítim reabriu aqui em 2014."
+    },
+    "es": {
+     "hook": "Las Drassanes Reials son gótico civil catalán de primer orden, iniciadas bajo Pedro el Grande a finales del XIII. ¿Cuándo mostraron las excavaciones una reconstrucción del XVI?",
+     "more": "En 2012: una estructura nueva sobre los astilleros medievales, y apareció un cementerio romano. El Museo Marítimo reabrió aquí en 2014."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Drassanes_Reials_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Atarazanas_Reales_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Barcelona_Royal_Shipyard"
+    ],
+    "confidence": "high (ca/es/en agree on Gothic yards and museum use)",
+    "validity": "museum access inside: verify before sessions"
+   }
+  },
+  {
+   "id": "Q131764965",
+   "walk_m": 1013,
+   "layer": 3,
+   "sources_file": "bcn-034.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Buch",
+     "pt": "Casa Josep Buch",
+     "es": "Casa Josep Buch"
+    },
+    "en": {
+     "hook": "Avinyó 24 is a four-storey house with Valencia-tile balcony slabs. Who rebuilt it after buying in 1773?",
+     "more": "Ribbon-maker Josep Buch i Pla. Pharmacist Raimon Fors bought it at auction in 1836 after creditors forced a sale of Buch properties."
+    },
+    "pt": {
+     "hook": "Avinyó 24 é uma casa de quatro andares com lajes de balcão de azulejo de Valência. Quem a reconstruiu após comprar em 1773?",
+     "more": "O galoeiro Josep Buch i Pla. O farmacêutico Raimon Fors a comprou em hasta em 1836 após credores forçarem a venda dos bens Buch."
+    },
+    "es": {
+     "hook": "Avinyó 24 es una casa de cuatro pisos con losas de balcón de azulejo de Valencia. ¿Quién la reedificó tras comprarla en 1773?",
+     "more": "El galonero Josep Buch i Pla. El farmacéutico Raimon Fors la compró en subasta en 1836 tras forzar los acreedores la venta de bienes Buch."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Buch"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}
