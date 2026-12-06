@@ -1,0 +1,419 @@
+{
+ "batch": "bcn-r045",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q21903349": {
+   "title": {
+    "en": "Casa del Gremi dels Calderers",
+    "pt": "Casa do Gremi dels Calderers",
+    "es": "Casa del Gremio de Caldereros"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Felip Neri",
+   "en": {
+    "hook": "Plaça de Sant Felip Neri. This guild house of the boilermakers has moved twice. It first stood by Plaça de l'Àngel, with an arch over a side street.",
+    "more": "The new Via Laietana took it down in 1911, and its front was rebuilt far away, in Plaça de Lesseps. In 1959 it was moved again, to this square, which had been badly hit by bombing in the Civil War."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Felip Neri. Esta casa do grêmio dos caldeireiros já mudou de lugar duas vezes. Primeiro ficava perto da Plaça de l'Àngel, com um arco sobre uma rua lateral.",
+    "more": "A nova Via Laietana a derrubou em 1911, e a fachada foi refeita longe, na Plaça de Lesseps. Em 1959 mudou de novo, para esta praça, que tinha sido muito atingida pelos bombardeios da Guerra Civil."
+   },
+   "es": {
+    "hook": "Plaça de Sant Felip Neri. Esta casa del gremio de los caldereros se ha mudado dos veces. Primero estaba junto a la plaza de l'Àngel, con un arco sobre una calle lateral.",
+    "more": "La nueva Via Laietana la derribó en 1911, y su fachada se rehízo lejos, en la plaza de Lesseps. En 1959 se trasladó otra vez, a esta plaza, muy castigada por los bombardeos de la Guerra Civil."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Gremi_dels_Calderers"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q123149429": {
+   "title": {
+    "en": "Cases Francesc Moragas",
+    "pt": "Cases Francesc Moragas",
+    "es": "Cases Francesc Moragas"
+   },
+   "style": 2,
+   "address": "Via Laietana, 46-48",
+   "en": {
+    "hook": "Via Laietana, numbers 46 to 48. In 1925 the director of the savings bank La Caixa, Francesc Moragas, presented these buildings, designed by Enric Sagnier.",
+    "more": "The next year came the side toward Sant Pere Més Baix. It took in an older building from the late eighteenth century, by a military engineer, Juan Martín Cermeño."
+   },
+   "pt": {
+    "hook": "Via Laietana, números 46 a 48. Em 1925 o diretor da caixa de poupança La Caixa, Francesc Moragas, apresentou estes prédios, projetados por Enric Sagnier.",
+    "more": "No ano seguinte veio o lado da Sant Pere Més Baix. Ele incorporou um prédio mais antigo, do fim do século dezoito, de um engenheiro militar, Juan Martín Cermeño."
+   },
+   "es": {
+    "hook": "Via Laietana, números 46 a 48. En 1925 el director de la caja de ahorros La Caixa, Francesc Moragas, presentó estos edificios, proyectados por Enric Sagnier.",
+    "more": "Al año siguiente llegó el lado de Sant Pere Més Baix. Incorporó un edificio más antiguo, de finales del siglo dieciocho, de un ingeniero militar, Juan Martín Cermeño."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Francesc_Moragas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131819865": {
+   "title": {
+    "en": "Casa Pau Maria Tintoré",
+    "pt": "Casa Pau Maria Tintoré",
+    "es": "Casa Pau Maria Tintoré"
+   },
+   "style": 2,
+   "address": "Carrer de la Junta de Comerç, 19",
+   "en": {
+    "hook": "Carrer de la Junta de Comerç, number 19. A shipowner, Pau Maria Tintoré, built this house in 1863, on land of an old convent, and his shipping company had its office here.",
+    "more": "In 1901 Isabel Güell bought it, and Gaudí redid her flat. The writer Josep Carner told how her grand piano would not fit, and Gaudí advised her to take up the violin."
+   },
+   "pt": {
+    "hook": "Carrer de la Junta de Comerç, número 19. Um armador, Pau Maria Tintoré, construiu esta casa em 1863, no terreno de um antigo convento, e a companhia de navegação dele tinha escritório aqui.",
+    "more": "Em 1901 Isabel Güell a comprou, e Gaudí reformou o apartamento dela. O escritor Josep Carner contou que o piano de cauda dela não cabia, e Gaudí aconselhou que ela passasse a tocar violino."
+   },
+   "es": {
+    "hook": "Carrer de la Junta de Comerç, número 19. Un naviero, Pau Maria Tintoré, construyó esta casa en 1863, en el terreno de un antiguo convento, y su naviera tuvo aquí la oficina.",
+    "more": "En 1901 la compró Isabel Güell, y Gaudí reformó su piso. El escritor Josep Carner contó que su piano de cola no cabía, y Gaudí le aconsejó que tocara el violín."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_Maria_Tintor%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source; piano anecdote attributed to Carner)"
+  },
+  "Q19256590": {
+   "title": {
+    "en": "Basilica of the Immaculate Conception",
+    "pt": "Basílica da Concepció",
+    "es": "Basílica de la Purísima Concepción"
+   },
+   "style": 2,
+   "address": "Carrer d'Aragó / Carrer de Roger de Llúria",
+   "en": {
+    "hook": "Corner of Carrer d'Aragó and Carrer de Roger de Llúria. This church and its cloister came from the old Jonqueres monastery, moved here stone by stone.",
+    "more": "They were rebuilt here and opened in June 1871. A few years later, the bell tower of another church that was being pulled down, Sant Miquel, was added too. In 2009 the Pope made it a minor basilica."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer d'Aragó com Carrer de Roger de Llúria. Esta igreja e o claustro vieram do antigo mosteiro de Jonqueres, trazidos para cá pedra por pedra.",
+    "more": "Foram remontados aqui e inaugurados em junho de 1871. Alguns anos depois, também trouxeram o campanário de outra igreja que estava sendo derrubada, a de Sant Miquel. Em 2009 o papa a fez basílica menor."
+   },
+   "es": {
+    "hook": "Esquina de Carrer d'Aragó con Carrer de Roger de Llúria. Esta iglesia y su claustro vinieron del antiguo monasterio de Jonqueres, trasladados aquí piedra a piedra.",
+    "more": "Se reconstruyeron aquí y se inauguraron en junio de 1871. Unos años después, se trajo también el campanario de otra iglesia que iban a derribar, la de Sant Miquel. En 2009 el papa la hizo basílica menor."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_la_Concepci%C3%B3_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Pur%C3%ADsima_Concepci%C3%B3n_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Basilica_of_the_Immaculate_Conception_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en on basilica date and move)"
+  },
+  "Q120647423": {
+   "title": {
+    "en": "Fàbrica de sabó Manning-Cabanellas",
+    "pt": "Fábrica de sabão Manning-Cabanellas",
+    "es": "Fábrica de jabón Manning-Cabanellas"
+   },
+   "style": 2,
+   "address": "Carrer de l'Arc del Teatre, 63",
+   "en": {
+    "hook": "Carrer de l'Arc del Teatre, number 63. Around 1800 an Englishman from Ipswich, Samuel Manning, built a soap factory here, on a leased orchard.",
+    "more": "He was a partner in a trading firm with a man from Jersey and another from Cognac, at the centre of a group of businesses that made and exported brandy. In 1846 the factory was sold at auction to other soap makers. The buildings are gone."
+   },
+   "pt": {
+    "hook": "Carrer de l'Arc del Teatre, número 63. Por volta de 1800 um inglês de Ipswich, Samuel Manning, construiu aqui uma fábrica de sabão, numa horta arrendada.",
+    "more": "Ele era sócio de uma firma comercial com um homem de Jersey e outro de Cognac, no centro de um grupo de empresas que fabricavam e exportavam aguardente. Em 1846 a fábrica foi leiloada para outros saboeiros. Os prédios não existem mais."
+   },
+   "es": {
+    "hook": "Carrer de l'Arc del Teatre, número 63. Hacia 1800 un inglés de Ipswich, Samuel Manning, construyó aquí una fábrica de jabón, en un huerto arrendado.",
+    "more": "Era socio de una casa de comercio con un hombre de Jersey y otro de Cognac, en el centro de un grupo de empresas que fabricaban y exportaban aguardiente. En 1846 la fábrica se subastó a otros jaboneros. Los edificios ya no existen."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_de_sab%C3%B3_Manning-Cabanellas"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q19256237": {
+   "title": {
+    "en": "Casa Salvadó",
+    "pt": "Casa Salvadó",
+    "es": "Casa Salvadó"
+   },
+   "style": 2,
+   "address": "Carrer de Casp, 46",
+   "en": {
+    "hook": "Carrer de Casp, number 46. The architect Juli Batllevell designed this house in 1902 for Antoni Salvadó, and it was built by 1907.",
+    "more": "Modernisme was at its height, but Batllevell looked further back, to the Renaissance and the Baroque. Look for the stone balustrades and the curved tops over two balconies on the first floor."
+   },
+   "pt": {
+    "hook": "Carrer de Casp, número 46. O arquiteto Juli Batllevell projetou esta casa em 1902 para Antoni Salvadó, e ela ficou pronta em 1907.",
+    "more": "O modernismo estava no auge, mas Batllevell olhou mais para trás, para o Renascimento e o Barroco. Procure as balaustradas de pedra e os frontões curvos sobre duas varandas do primeiro andar."
+   },
+   "es": {
+    "hook": "Carrer de Casp, número 46. El arquitecto Juli Batllevell proyectó esta casa en 1902 para Antoni Salvadó, y se terminó en 1907.",
+    "more": "El modernismo estaba en pleno auge, pero Batllevell miró más atrás, al Renacimiento y al Barroco. Busca las balaustradas de piedra y los frontones curvos sobre dos balcones del primer piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Salvad%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q6510727": {
+   "title": {
+    "en": "Church of Sant Agustí Nou",
+    "pt": "Igreja de Sant Agustí Nou",
+    "es": "Iglesia de San Agustín Nuevo"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Agustí",
+   "en": {
+    "hook": "Plaça de Sant Agustí. When the Ciutadella fortress was built from 1716, it ruined the Augustinian friars' old convent in the Ribera.",
+    "more": "In 1727 King Philip the Fifth gave them this land, where seven houses were pulled down. The first stone was laid in December 1728, and the friars moved in at the end of 1750. Part of the old library is now a hotel."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Agustí. Quando a fortaleza da Ciutadella foi construída, a partir de 1716, ela arruinou o antigo convento dos frades agostinianos na Ribera.",
+    "more": "Em 1727 o rei Filipe Quinto deu a eles este terreno, onde sete casas foram derrubadas. A primeira pedra foi posta em dezembro de 1728, e os frades se mudaram no fim de 1750. Parte da antiga biblioteca hoje é um hotel."
+   },
+   "es": {
+    "hook": "Plaça de Sant Agustí. Cuando se construyó la fortaleza de la Ciutadella, desde 1716, arruinó el antiguo convento de los agustinos en la Ribera.",
+    "more": "En 1727 el rey Felipe Quinto les dio este terreno, donde se derribaron siete casas. La primera piedra se puso en diciembre de 1728, y los frailes se instalaron a finales de 1750. Parte de la antigua biblioteca es hoy un hotel."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Agust%C3%AD_Nou",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Agust%C3%ADn_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q327940": {
+   "title": {
+    "en": "Palau de la Música Catalana",
+    "pt": "Palau de la Música Catalana",
+    "es": "Palacio de la Música Catalana"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt. Lluís Domènech i Montaner built this concert hall from 1905 to 1908 for the Orfeó Català, a choir founded in 1891.",
+    "more": "It was paid for mainly by the choir, with help from the city's wealthy families. It opened in February 1908, won the city's prize for the best building of the year, and in 1997 UNESCO made it World Heritage."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt. Lluís Domènech i Montaner construiu esta sala de concertos de 1905 a 1908 para o Orfeó Català, um coral fundado em 1891.",
+    "more": "Foi paga principalmente pelo coral, com ajuda das famílias ricas da cidade. Inaugurou em fevereiro de 1908, ganhou o prêmio da cidade de melhor edifício do ano e em 1997 a UNESCO a declarou Patrimônio Mundial."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt. Lluís Domènech i Montaner construyó esta sala de conciertos de 1905 a 1908 para el Orfeó Català, un coro fundado en 1891.",
+    "more": "La pagó sobre todo el coro, con ayuda de las familias ricas de la ciudad. Se inauguró en febrero de 1908, ganó el premio de la ciudad al mejor edificio del año y en 1997 la UNESCO la declaró Patrimonio Mundial."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+    "https://es.wikipedia.org/wiki/Palacio_de_la_M%C3%BAsica_Catalana",
+    "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q44836560": {
+   "title": {
+    "en": "Casa del Gremi dels Sabaters",
+    "pt": "Casa do Gremi dels Sabaters",
+    "es": "Casa del Gremio de Zapateros"
+   },
+   "style": 2,
+   "address": "Plaça de Sant Felip Neri",
+   "en": {
+    "hook": "Plaça de Sant Felip Neri. The shoemakers' guild house was built in 1565 on another street, in front of the cathedral steps.",
+    "more": "In 1943 the new cathedral avenue took it down, and its front was rebuilt here, on the plot of houses destroyed by Civil War bombing. From 1970 to 2015 it held a shoe museum."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Felip Neri. A casa do grêmio dos sapateiros foi construída em 1565 em outra rua, diante das escadarias da catedral.",
+    "more": "Em 1943 a nova avenida da catedral a derrubou, e a fachada foi refeita aqui, no terreno de casas destruídas pelos bombardeios da Guerra Civil. De 1970 a 2015 abrigou um museu do calçado."
+   },
+   "es": {
+    "hook": "Plaça de Sant Felip Neri. La casa del gremio de zapateros se construyó en 1565 en otra calle, frente a las escaleras de la catedral.",
+    "more": "En 1943 la nueva avenida de la catedral la derribó, y su fachada se rehízo aquí, en el solar de casas destruidas por los bombardeos de la Guerra Civil. De 1970 a 2015 acogió un museo del calzado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Gremi_dels_Sabaters",
+    "https://es.wikipedia.org/wiki/Casa_del_Gremio_de_Zapateros"
+   ],
+   "confidence": "high (ca/es; rebuild dates 1950 ca / 1963 inauguration es)"
+  },
+  "Q11930972": {
+   "title": {
+    "en": "La cançó popular",
+    "pt": "La cançó popular",
+    "es": "La canción popular"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt / Carrer d'Amadeu Vives",
+   "en": {
+    "hook": "Corner of Carrer de Sant Pere Més Alt and Carrer d'Amadeu Vives. Look up at the corner of the concert hall: a sculpture five metres tall juts out like the bow of a ship.",
+    "more": "It is Catalan Folk Song, by Miquel Blay, from 1909. A young woman stands for the song, surrounded by people of all ages and trades, and above them all is Saint George, patron of Catalonia."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer de Sant Pere Més Alt com Carrer d'Amadeu Vives. Olhe para a esquina da sala de concertos: uma escultura de cinco metros se projeta como a proa de um navio.",
+    "more": "É A Canção Popular, de Miquel Blay, de 1909. Uma jovem representa a canção, cercada de gente de todas as idades e ofícios, e acima de todos está São Jorge, padroeiro da Catalunha."
+   },
+   "es": {
+    "hook": "Esquina de Carrer de Sant Pere Més Alt con Carrer d'Amadeu Vives. Mira la esquina de la sala de conciertos: una escultura de cinco metros sobresale como la proa de un barco.",
+    "more": "Es La Canción Popular, de Miquel Blay, de 1909. Una joven representa la canción, rodeada de gente de todas las edades y oficios, y sobre todos está San Jorge, patrón de Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/La_can%C3%A7%C3%B3_popular"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q116220817": {
+   "title": {
+    "en": "Casa Lluís Guarro",
+    "pt": "Casa Lluís Guarro",
+    "es": "Casa Lluís Guarro"
+   },
+   "style": 2,
+   "address": "Via Laietana, 37",
+   "en": {
+    "hook": "Via Laietana, number 37. A paper maker, Lluís Guarro, had the architect Puig i Cadafalch design this office block in 1922.",
+    "more": "It borrows from the big American office buildings of the time and mixes in classical and Baroque details. At street level, columns hold a heavy stone band, and above it the mezzanine opens in five round arches."
+   },
+   "pt": {
+    "hook": "Via Laietana, número 37. Um fabricante de papel, Lluís Guarro, pediu ao arquiteto Puig i Cadafalch este prédio de escritórios em 1922.",
+    "more": "Ele se inspira nos grandes prédios de escritórios americanos da época e mistura detalhes clássicos e barrocos. Na rua, colunas sustentam uma faixa pesada de pedra, e acima dela a sobreloja se abre em cinco arcos redondos."
+   },
+   "es": {
+    "hook": "Via Laietana, número 37. Un fabricante de papel, Lluís Guarro, encargó al arquitecto Puig i Cadafalch este edificio de oficinas en 1922.",
+    "more": "Toma ideas de los grandes edificios de oficinas americanos de la época y mezcla detalles clásicos y barrocos. A pie de calle, unas columnas sostienen un potente entablamento, y encima el entresuelo se abre en cinco arcos de medio punto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Llu%C3%ADs_Guarro"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21903374": {
+   "title": {
+    "en": "Font del Pla de la Boqueria",
+    "pt": "Fonte do Pla de la Boqueria",
+    "es": "Fuente del Pla de la Boqueria"
+   },
+   "style": 2,
+   "address": "Pla de la Boqueria",
+   "en": {
+    "hook": "Pla de la Boqueria. One of the gates of the city wall stood here, on the Rambla. Street sellers and farmers met here to sell outside the walls, so they did not pay the tax on goods coming in.",
+    "more": "This fountain was built in 1830, replacing an older one pulled down in 1818 along with a stretch of the wall. It sits inside a big round-arched niche."
+   },
+   "pt": {
+    "hook": "Pla de la Boqueria. Aqui ficava uma das portas da muralha, na Rambla. Ambulantes e camponeses vendiam aqui do lado de fora, sem pagar o imposto sobre as mercadorias que entravam.",
+    "more": "Esta fonte foi construída em 1830, no lugar de uma mais antiga derrubada em 1818 junto com um trecho da muralha. Ela fica dentro de um grande nicho em arco redondo."
+   },
+   "es": {
+    "hook": "Pla de la Boqueria. Aquí estaba una de las puertas de la muralla, en la Rambla. Vendedores ambulantes y campesinos se reunían aquí para vender fuera, sin pagar el impuesto de entrada de mercancías.",
+    "more": "Esta fuente se construyó en 1830, en lugar de otra más antigua derribada en 1818 junto con un tramo de muralla. Está dentro de una gran hornacina de medio punto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_del_Pla_de_la_Boqueria"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q120155084": {
+   "title": {
+    "en": "Hotel Internacional (Pla de la Boqueria)",
+    "pt": "Hotel Internacional (Pla de la Boqueria)",
+    "es": "Hotel Internacional (Pla de la Boqueria)"
+   },
+   "style": 2,
+   "address": "Pla de la Boqueria",
+   "en": {
+    "hook": "Pla de la Boqueria. After 1714 a notary who lived on this corner, Antoni Navarro, wrote in secret to exiles who had lost the war of succession.",
+    "more": "He hid seventeen of their letters inside the spine of a book of deeds. Nobody found them for almost three centuries, until 2002, in the city's archive of notarial records."
+   },
+   "pt": {
+    "hook": "Pla de la Boqueria. Depois de 1714 um tabelião que morava nesta esquina, Antoni Navarro, escrevia em segredo para exilados que tinham perdido a guerra de sucessão.",
+    "more": "Ele escondeu dezessete cartas dentro da lombada de um livro de escrituras. Ninguém as encontrou por quase três séculos, até 2002, no arquivo de protocolos notariais da cidade."
+   },
+   "es": {
+    "hook": "Pla de la Boqueria. Después de 1714 un notario que vivía en esta esquina, Antoni Navarro, escribía en secreto a exiliados que habían perdido la guerra de sucesión.",
+    "more": "Escondió diecisiete cartas dentro del lomo de un libro de escrituras. Nadie las encontró en casi tres siglos, hasta 2002, en el archivo de protocolos notariales de la ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hotel_Internacional_%28Pla_de_la_Boqueria%29"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "post-1714 exiles: tell as a hidden-letters story, no side"
+  },
+  "Q57270176": {
+   "title": {
+    "en": "Llibreria Editorial Millà",
+    "pt": "Llibreria Editorial Millà",
+    "es": "Librería Editorial Millà"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 21",
+   "en": {
+    "hook": "Carrer de Sant Pau, number 21. This bookshop was founded in 1901 by two brothers, a printer and an actor, to rent and sell plays to theatre companies all over Catalonia.",
+    "more": "After the Civil War, from 1939 to 1946, the grandson Lluís Millà hid every book written in Catalan in the storeroom and walled it up. In 1946 he started publishing in Catalan again."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau, número 21. Esta livraria foi fundada em 1901 por dois irmãos, um tipógrafo e um ator, para alugar e vender peças às companhias de teatro de toda a Catalunha.",
+    "more": "Depois da Guerra Civil, de 1939 a 1946, o neto, Lluís Millà, escondeu no depósito todos os livros escritos em catalão e emparedou a porta. Em 1946 voltou a publicar em catalão."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau, número 21. Esta librería la fundaron en 1901 dos hermanos, un tipógrafo y un actor, para alquilar y vender obras de teatro a las compañías de toda Cataluña.",
+    "more": "Después de la Guerra Civil, de 1939 a 1946, el nieto, Lluís Millà, escondió en el almacén todos los libros escritos en catalán y lo tapió. En 1946 volvió a editar en catalán."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Llibreria_Editorial_Mill%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Franco-era language repression: serious tone, no guessing question, no political side",
+   "validity": "living shop: confirm still open before use"
+  },
+  "Q17516889": {
+   "title": {
+    "en": "Mercat del Carme",
+    "pt": "Mercado del Carme",
+    "es": "Mercado del Carme"
+   },
+   "style": 2,
+   "address": "Carrer de l'Arc del Teatre",
+   "en": {
+    "hook": "Carrer de l'Arc del Teatre. After the Civil War a market of poverty grew up in the lower Raval, near the old shipyards, and the city wanted to give it a proper home.",
+    "more": "So on the ninth of May 1950 the Carme market opened here, named after an image of Our Lady of Carmel in a niche at the entrance. Its roof was used as a car park. The building is gone."
+   },
+   "pt": {
+    "hook": "Carrer de l'Arc del Teatre. Depois da Guerra Civil surgiu um mercado da miséria no baixo Raval, perto dos antigos estaleiros, e a cidade quis dar a ele um lugar.",
+    "more": "Assim, em nove de maio de 1950 abriu aqui o mercado do Carme, com o nome de uma imagem de Nossa Senhora do Carmo num nicho da entrada. O teto servia de estacionamento. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Carrer de l'Arc del Teatre. Después de la Guerra Civil surgió un mercado de la miseria en el bajo Raval, cerca de las Drassanes, y el Ayuntamiento quiso darle un sitio.",
+    "more": "Así, el nueve de mayo de 1950 se abrió aquí el mercado del Carme, con el nombre de una imagen de la Virgen del Carmen en una hornacina de la entrada. La azotea servía de aparcamiento. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mercat_del_Carme"
+   ],
+   "confidence": "medium (single Catalan source; market demolished)"
+  },
+  "Q1046405": {
+   "title": {
+    "en": "Casa Calvet",
+    "pt": "Casa Calvet",
+    "es": "Casa Calvet"
+   },
+   "style": 2,
+   "address": "Carrer de Casp, 48",
+   "en": {
+    "hook": "Carrer de Casp, number 48. Gaudí built this house from 1898 to 1900 for the widow of a textile maker. The business was downstairs, and the floors above were homes.",
+    "more": "Experts call it his most conventional work, squeezed between older buildings on an elegant street. Still, look for the curved double top, and the mushrooms over the central bay, a nod to the owner's favourite hobby."
+   },
+   "pt": {
+    "hook": "Carrer de Casp, número 48. Gaudí construiu esta casa de 1898 a 1900 para a viúva de um fabricante têxtil. O negócio ficava embaixo, e os andares de cima eram moradias.",
+    "more": "Os especialistas a chamam de sua obra mais convencional, espremida entre prédios mais antigos numa rua elegante. Mesmo assim, procure o remate duplo curvo e os cogumelos sobre a tribuna central, uma piscadela ao passatempo preferido do dono."
+   },
+   "es": {
+    "hook": "Carrer de Casp, número 48. Gaudí construyó esta casa de 1898 a 1900 para la viuda de un fabricante textil. El negocio estaba abajo, y los pisos de arriba eran viviendas.",
+    "more": "Los expertos la llaman su obra más convencional, encajada entre edificios más antiguos en una calle elegante. Aun así, busca el doble remate curvo y las setas sobre la tribuna central, un guiño a la afición favorita del dueño."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Calvet",
+    "https://es.wikipedia.org/wiki/Casa_Calvet",
+    "https://en.wikipedia.org/wiki/Casa_Calvet"
+   ],
+   "confidence": "high (ca/es/en/pt)"
+  }
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "batch": "bcn-r046",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q11952309": {
+   "title": {
+    "en": "Torre de les Aigües (Eixample)",
+    "pt": "Torre de les Aigües (Eixample)",
+    "es": "Torre de les Aigües (Eixample)"
+   },
+   "style": 2,
+   "address": "Carrer de Roger de Llúria, 56",
+   "en": {
+    "hook": "Carrer de Roger de Llúria, number 56. Through this door, inside the block, stands a six-sided water tower twenty-four metres tall, from the early days of the new city.",
+    "more": "The city architect first said no, because the limit was twenty metres. In May 1867 the mayor signed anyway: the tower had to be taller than the houses to give them water pressure. A steam engine pumped the water up from a well."
+   },
+   "pt": {
+    "hook": "Carrer de Roger de Llúria, número 56. Por esta porta, no miolo do quarteirão, fica uma torre de água de seis lados e vinte e quatro metros, dos primeiros tempos da cidade nova.",
+    "more": "O arquiteto da cidade disse não, porque o limite era de vinte metros. Em maio de 1867 o prefeito assinou mesmo assim: a torre tinha de ser mais alta que as casas para dar pressão à água. Uma máquina a vapor bombeava a água de um poço."
+   },
+   "es": {
+    "hook": "Carrer de Roger de Llúria, número 56. Por esta puerta, en el interior de la manzana, hay una torre de agua hexagonal de veinticuatro metros, de los primeros tiempos de la ciudad nueva.",
+    "more": "El arquitecto municipal dijo que no, porque el límite era de veinte metros. En mayo de 1867 el alcalde firmó igualmente: la torre tenía que ser más alta que las casas para darles presión. Una máquina de vapor subía el agua de un pozo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Torre_de_les_Aig%C3%BCes_%28Eixample%29",
+    "https://es.wikipedia.org/wiki/Jardines_de_la_Torre_de_les_Aig%C3%BCes"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q130533206": {
+   "title": {
+    "en": "Casa Carles Ramon",
+    "pt": "Casa Carles Ramon",
+    "es": "Casa Carles Ramon"
+   },
+   "style": 2,
+   "address": "Via Laietana, 44",
+   "en": {
+    "hook": "Via Laietana, number 44. The architect Antoni Millàs designed this corner block in 1932, seven floors high with a sloping roof on top.",
+    "more": "Look at the corner: there the balconies join into one long balcony, while elsewhere each window has its own. The second and sixth floors have stone balustrades, the rest metal railings."
+   },
+   "pt": {
+    "hook": "Via Laietana, número 44. O arquiteto Antoni Millàs projetou este prédio de esquina em 1932, com sete andares e um telhado inclinado no alto.",
+    "more": "Repare na esquina: ali as varandas se juntam numa só, comprida, enquanto no resto cada janela tem a sua. O segundo e o sexto andar têm balaustradas de pedra, o resto grades de metal."
+   },
+   "es": {
+    "hook": "Via Laietana, número 44. El arquitecto Antoni Millàs proyectó este edificio de esquina en 1932, de siete pisos con una mansarda arriba.",
+    "more": "Fíjate en la esquina: allí los balcones se unen en uno corrido, mientras que en el resto cada ventana tiene el suyo. El segundo y el sexto piso tienen balaustradas, el resto barandillas metálicas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Carles_Ramon"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170350": {
+   "title": {
+    "en": "Former Casa Cotchet-Xancó",
+    "pt": "Antiga Casa Cotchet-Xancó",
+    "es": "Antigua Casa Cotchet-Xancó"
+   },
+   "style": 2,
+   "address": "La Rambla, 78-80",
+   "en": {
+    "hook": "La Rambla, numbers 78 to 80. This shopfront still shows the year it was founded, 1820, and over the door a sign that says fixed price.",
+    "more": "Antoni Cotchet founded it, and later his nephew Josep Xancó ran it. The signs in the windows offer knitwear, swimsuits and made-to-measure shirts. Inside, the furniture dates from about 1912."
+   },
+   "pt": {
+    "hook": "La Rambla, números 78 a 80. Esta fachada ainda mostra o ano da fundação, 1820, e em cima da porta uma placa que diz preço fixo.",
+    "more": "Antoni Cotchet a fundou, e depois o sobrinho, Josep Xancó, a tocou. As placas das vitrines oferecem malhas, roupas de banho e camisas sob medida. Dentro, os móveis são de por volta de 1912."
+   },
+   "es": {
+    "hook": "La Rambla, números 78 a 80. Esta fachada aún muestra el año de su fundación, 1820, y sobre la puerta un rótulo que dice precio fijo.",
+    "more": "La fundó Antoni Cotchet, y después la llevó su sobrino Josep Xancó. Los rótulos de los escaparates ofrecen géneros de punto, bañadores y camisería a medida. Dentro, el mobiliario es de hacia 1912."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Antiga_Casa_Cotchet-Xanc%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "historic shopfront: confirm the premises and signage still match before use"
+  },
+  "Q21707465": {
+   "title": {
+    "en": "Plaça del Milicià Desconegut",
+    "pt": "Plaça del Milicià Desconegut",
+    "es": "Plaza del Miliciano Desconocido"
+   },
+   "style": 2,
+   "address": "Placeta del Pi, 2",
+   "en": {
+    "hook": "Placeta del Pi, number 2. Between this little square and Plaça de Sant Josep Oriol, an old hand-painted sign on the wall still reads Square of the Unknown Militiaman.",
+    "more": "That was this square's name from 1937 to 1939, and the painting survived the forty years of the dictatorship. In 2004 the city put up a bronze plaque here, in memory of those who gave their lives defending their ideals."
+   },
+   "pt": {
+    "hook": "Placeta del Pi, número 2. Entre esta pracinha e a Plaça de Sant Josep Oriol, uma pintura antiga feita à mão na parede ainda diz Praça do Miliciano Desconhecido.",
+    "more": "Esse foi o nome da praça de 1937 a 1939, e a pintura sobreviveu aos quarenta anos de ditadura. Em 2004 a prefeitura pôs aqui uma placa de bronze, em memória dos que deram a vida em defesa dos seus ideais."
+   },
+   "es": {
+    "hook": "Placeta del Pi, número 2. Entre esta placita y la plaza de Sant Josep Oriol, una vieja pintada a mano en la pared aún dice Plaza del Miliciano Desconocido.",
+    "more": "Ese fue el nombre de la plaza de 1937 a 1939, y la pintada sobrevivió a los cuarenta años de dictadura. En 2004 el Ayuntamiento puso aquí una placa de bronce, en memoria de los que dieron su vida en defensa de sus ideales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_al_Milici%C3%A0_Desconegut"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Civil War and dictatorship memory: serious tone; no question; quote plaque wording; no political side"
+  },
+  "Q120756670": {
+   "title": {
+    "en": "Casa Agustí Valentí",
+    "pt": "Casa Agustí Valentí",
+    "es": "Casa Agustí Valentí"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt, 13",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt, number 13. The Valentís were a family of goldsmiths, started by a man from Mallorca who settled in Barcelona around 1825.",
+    "more": "Their shop was on Carrer d'en Burgés, a street later swept away by Via Laietana. In 1905 Agustí Valentí bought this plot, from a convent pulled down, and in 1907 he put seven electric motors in the ground floor workshop."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt, número 13. Os Valentí eram uma família de ourives, começada por um maiorquino que se instalou em Barcelona por volta de 1825.",
+    "more": "A loja deles ficava no Carrer d'en Burgés, uma rua que depois a Via Laietana engoliu. Em 1905 Agustí Valentí comprou este terreno, de um convento derrubado, e em 1907 instalou sete motores elétricos na oficina do térreo."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt, número 13. Los Valentí eran una familia de orfebres, iniciada por un mallorquín que se instaló en Barcelona hacia 1825.",
+    "more": "Su tienda estaba en la calle d'en Burgés, que después se llevó la Via Laietana. En 1905 Agustí Valentí compró este solar, de un convento derribado, y en 1907 puso siete motores eléctricos en el taller de la planta baja."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Agust%C3%AD_Valent%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47171058": {
+   "title": {
+    "en": "Magatzems Serra i Balet",
+    "pt": "Armazéns Serra i Balet",
+    "es": "Almacenes Serra i Balet"
+   },
+   "style": 2,
+   "address": "Carrer d'Ortigosa, 10-12",
+   "en": {
+    "hook": "Carrer d'Ortigosa, numbers 10 to 12. These four warehouse halls side by side were built in 1904 for the manager of the match company.",
+    "more": "The plan was for five halls, but only four were built. Look at the decorated fronts, rich for a warehouse. In 1927 a company, Manufactures Serra i Balet, bought them."
+   },
+   "pt": {
+    "hook": "Carrer d'Ortigosa, números 10 a 12. Estes quatro galpões lado a lado foram construídos em 1904 para o gerente da companhia de fósforos.",
+    "more": "O projeto previa cinco, mas só quatro foram feitos. Repare nas fachadas decoradas, ricas para um armazém. Em 1927 uma firma, a Serra i Balet, os comprou."
+   },
+   "es": {
+    "hook": "Carrer d'Ortigosa, números 10 a 12. Estas cuatro naves de almacén en paralelo se construyeron en 1904 para el gerente de la compañía de cerillas.",
+    "more": "El proyecto preveía cinco, pero solo se hicieron cuatro. Fíjate en las fachadas decoradas, ricas para un almacén. En 1927 las compró una sociedad, Manufactures Serra i Balet."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Magatzems_Serra_i_Balet"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100307": {
+   "title": {
+    "en": "Casa Francesc Pau i Claret",
+    "pt": "Casa Francesc Pau i Claret",
+    "es": "Casa Francesc Pau i Claret"
+   },
+   "style": 2,
+   "address": "Carrer de la Boqueria, 8",
+   "en": {
+    "hook": "Carrer de la Boqueria, number 8. In 1785 an apothecary, Francesc Pau i Claret, rebuilt this house, and its two fronts carry delicate scratched plaster pictures of the four seasons.",
+    "more": "Summer and winter face Carrer de la Boqueria, and spring and autumn face Carrer de n'Aroles, round the corner. They may be by the painter and engraver Manuel Tramulles."
+   },
+   "pt": {
+    "hook": "Carrer de la Boqueria, número 8. Em 1785 um boticário, Francesc Pau i Claret, reconstruiu esta casa, e as duas fachadas têm delicadas pinturas em reboco riscado das quatro estações.",
+    "more": "O verão e o inverno dão para o Carrer de la Boqueria, e a primavera e o outono para o Carrer de n'Aroles, virando a esquina. Talvez sejam do pintor e gravador Manuel Tramulles."
+   },
+   "es": {
+    "hook": "Carrer de la Boqueria, número 8. En 1785 un boticario, Francesc Pau i Claret, reconstruyó esta casa, y sus dos fachadas llevan delicados esgrafiados de las cuatro estaciones.",
+    "more": "El verano y el invierno dan a la calle de la Boqueria, y la primavera y el otoño a la de n'Aroles, doblando la esquina. Quizá sean del pintor y grabador Manuel Tramulles."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Pau_i_Claret"
+   ],
+   "confidence": "medium (single Catalan source; artist attribution tentative)"
+  },
+  "Q18172411": {
+   "title": {
+    "en": "Casa Santurce",
+    "pt": "Casa Santurce",
+    "es": "Casa Santurce"
+   },
+   "style": 2,
+   "address": "Carrer de València, 293-295",
+   "en": {
+    "hook": "Carrer de València, numbers 293 to 295. Miquel Madorell designed this house in 1902 for Pablo Ubarri, a railway businessman who made his fortune in Puerto Rico. It was finished in 1905.",
+    "more": "In the twentieth century the writers Román de Saavedra and his daughter Anna Maria lived here, and their descendants stayed until 2013. Princess Alexia of Greece and Denmark also lived here, until 2003."
+   },
+   "pt": {
+    "hook": "Carrer de València, números 293 a 295. Miquel Madorell projetou esta casa em 1902 para Pablo Ubarri, um empresário de ferrovias que fez fortuna em Porto Rico. Ficou pronta em 1905.",
+    "more": "No século vinte moraram aqui os escritores Román de Saavedra e a filha, Anna Maria, e os descendentes ficaram até 2013. A princesa Alexia da Grécia e da Dinamarca também morou aqui, até 2003."
+   },
+   "es": {
+    "hook": "Carrer de València, números 293 a 295. Miquel Madorell proyectó esta casa en 1902 para Pablo Ubarri, un empresario del ferrocarril que hizo fortuna en Puerto Rico. Se terminó en 1905.",
+    "more": "En el siglo veinte vivieron aquí los escritores Román de Saavedra y su hija Anna Maria, y sus descendientes se quedaron hasta 2013. La princesa Alexia de Grecia y Dinamarca también vivió aquí, hasta 2003."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Santurce",
+    "https://es.wikipedia.org/wiki/Casa_Santurce"
+   ],
+   "confidence": "high (ca + es agree on Madorell 1905 and later residents)",
+   "validity": "private residence history: verify current use"
+  },
+  "Q112902033": {
+   "title": {
+    "en": "Casa-fàbrica Achon",
+    "pt": "Casa-fàbrica Achon",
+    "es": "Casa-fábrica Achon"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pere Més Alt, 15",
+   "en": {
+    "hook": "Carrer de Sant Pere Més Alt, number 15. In 1838 a chemist from Alsace, Joan Achon, set up a fabric printing works here with two partners, inside an old convent taken by the state.",
+    "more": "In 1843 they brought in a steam engine, and in 1844 the partnership broke up. This building is what remains of the works."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pere Més Alt, número 15. Em 1838 um químico da Alsácia, Joan Achon, montou aqui uma estamparia de tecidos com dois sócios, dentro de um antigo convento tomado pelo Estado.",
+    "more": "Em 1843 trouxeram uma máquina a vapor, e em 1844 a sociedade se desfez. Este prédio é o que resta da fábrica."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pere Més Alt, número 15. En 1838 un químico alsaciano, Joan Achon, montó aquí una fábrica de estampados con dos socios, dentro de un antiguo convento desamortizado.",
+    "more": "En 1843 trajeron una máquina de vapor, y en 1844 la sociedad se deshizo. Este edificio es lo que queda de la fábrica."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Achon"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100311": {
+   "title": {
+    "en": "Casa Ignasi de Puig",
+    "pt": "Casa Ignasi de Puig",
+    "es": "Casa Ignasi de Puig"
+   },
+   "style": 2,
+   "address": "Carrer de la Boqueria, 10",
+   "en": {
+    "hook": "Carrer de la Boqueria, number 10. In 1716 these houses belonged to a family of lawyers from Perpignan, and the son sat in the Catalan assembly of the estates during the siege of 1713 and 1714.",
+    "more": "The fronts were redone in 1774 and 1780, and in 1861 Ignasi de Puig asked to rebuild the house. Today it is a hotel, together with the building next door."
+   },
+   "pt": {
+    "hook": "Carrer de la Boqueria, número 10. Em 1716 estas casas eram de uma família de advogados de Perpignan, e o filho fez parte da assembleia dos estamentos catalães durante o cerco de 1713 e 1714.",
+    "more": "As fachadas foram refeitas em 1774 e 1780, e em 1861 Ignasi de Puig pediu para reconstruir a casa. Hoje é um hotel, junto com o prédio vizinho."
+   },
+   "es": {
+    "hook": "Carrer de la Boqueria, número 10. En 1716 estas casas eran de una familia de abogados de Perpiñán, y el hijo formó parte de la Junta de Brazos catalana durante el sitio de 1713 y 1714.",
+    "more": "Las fachadas se rehicieron en 1774 y 1780, y en 1861 Ignasi de Puig pidió reconstruir la casa. Hoy es un hotel, junto con el edificio vecino."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ignasi_de_Puig"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel brand may change: verify current lodging name before use"
+  },
+  "Q21903342": {
+   "title": {
+    "en": "Antic Hotel Europa",
+    "pt": "Antigo Hotel Europa",
+    "es": "Antiguo Hotel Europa"
+   },
+   "style": 2,
+   "address": "Carrer de la Boqueria, 12",
+   "en": {
+    "hook": "Carrer de la Boqueria, number 12. A wax candle maker, Francesc Elias, bought two houses here in 1734 and 1739, and in 1749 rebuilt them as one.",
+    "more": "His son, a merchant, put a stone guard against cart wheels back on the corner in 1778, and later opened a round window in the front. It was later known as the Hotel Europa and as the Pensió Dalí."
+   },
+   "pt": {
+    "hook": "Carrer de la Boqueria, número 12. Um fabricante de velas de cera, Francesc Elias, comprou duas casas aqui em 1734 e 1739, e em 1749 as reconstruiu como uma só.",
+    "more": "O filho, comerciante, recolocou em 1778 uma proteção de pedra contra as rodas das carroças na esquina, e depois abriu uma janela redonda na fachada. Mais tarde foi conhecida como Hotel Europa e como Pensió Dalí."
+   },
+   "es": {
+    "hook": "Carrer de la Boqueria, número 12. Un cerero, Francesc Elias, compró dos casas aquí en 1734 y 1739, y en 1749 las reconstruyó como una sola.",
+    "more": "Su hijo, comerciante, volvió a poner en 1778 un guardarruedas en la esquina, y después abrió un óculo en la fachada. Más tarde se conoció como Hotel Europa y como Pensió Dalí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Antic_Hotel_Europa"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "hotel/pensión branding may change: verify current name before use"
+  },
+  "Q130260810": {
+   "title": {
+    "en": "Casa del Cotó",
+    "pt": "Casa del Cotó",
+    "es": "Casa del Cotó"
+   },
+   "style": 2,
+   "address": "Gran Via de les Corts Catalanes, 670",
+   "en": {
+    "hook": "Gran Via de les Corts Catalanes, number 670. In 1879 a textile businessman, Miquel Boada, had the architect Elies Rogent build this house in a classical style.",
+    "more": "In 1958 the cotton manufacturers' guild bought it for its headquarters and added three floors. Inside, look for the big central stair, hung by rods from the top floor."
+   },
+   "pt": {
+    "hook": "Gran Via de les Corts Catalanes, número 670. Em 1879 um empresário têxtil, Miquel Boada, pediu ao arquiteto Elies Rogent esta casa em estilo clássico.",
+    "more": "Em 1958 o grêmio dos fabricantes de algodão a comprou para ser sua sede e acrescentou três andares. Dentro, repare na grande escada central, pendurada por tirantes no último andar."
+   },
+   "es": {
+    "hook": "Gran Via de les Corts Catalanes, número 670. En 1879 un empresario textil, Miquel Boada, encargó al arquitecto Elies Rogent esta casa de estilo clásico.",
+    "more": "En 1958 el gremio de fabricantes de algodón la compró para su sede y añadió tres pisos. Dentro, fíjate en la gran escalera central, colgada con tirantes del último piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Cot%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "confirm Cotton House hotel still operates here before use"
+  },
+  "Q123819136": {
+   "title": {
+    "en": "Cases Fills de Pau Ribas",
+    "pt": "Cases Fills de Pau Ribas",
+    "es": "Casas Hijos de Pau Ribas"
+   },
+   "style": 2,
+   "address": "Ronda de Sant Pere, 25",
+   "en": {
+    "hook": "Ronda de Sant Pere, number 25. Pau Ribas sold cloth in shops in the Raval and later set up a small factory there.",
+    "more": "When the Raval premises got too small, his sons bought land here in the new city, and in 1895 and 1896 they built this building and four more on Carrer d'Ausiàs Marc, with warehouses behind."
+   },
+   "pt": {
+    "hook": "Ronda de Sant Pere, número 25. Pau Ribas vendia tecidos em lojas do Raval e depois montou ali uma pequena fábrica.",
+    "more": "Quando o espaço do Raval ficou pequeno, os filhos compraram terrenos aqui na cidade nova, e em 1895 e 1896 construíram este prédio e mais quatro no Carrer d'Ausiàs Marc, com armazéns atrás."
+   },
+   "es": {
+    "hook": "Ronda de Sant Pere, número 25. Pau Ribas vendía telas en tiendas del Raval y después montó allí una pequeña fábrica.",
+    "more": "Cuando el espacio del Raval se quedó pequeño, sus hijos compraron terrenos aquí en la ciudad nueva, y en 1895 y 1896 construyeron este edificio y otros cuatro en la calle de Ausiàs Marc, con almacenes detrás."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Fills_de_Pau_Ribas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q85693333": {
+   "title": {
+    "en": "Biblioteca Francesca Bonnemaison",
+    "pt": "Biblioteca Francesca Bonnemaison",
+    "es": "Biblioteca Francesca Bonnemaison"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In this old house, Casa Cordelles, is a public library that began in 1909 as the People's Library for Women. It was the first public women's library in Europe.",
+    "more": "It was part of an institute run by women, with classes in typing, shorthand, accounting, languages and more, and it helped educate tens of thousands of women. Maria Montessori was among its speakers. Today it focuses on writing by women and on feminism."
+   },
+   "pt": {
+    "hook": "Nesta casa antiga, a Casa Cordelles, fica uma biblioteca pública que começou em 1909 como Biblioteca Popular da Mulher. Foi a primeira biblioteca pública de mulheres da Europa.",
+    "more": "Fazia parte de um instituto dirigido por mulheres, com aulas de datilografia, taquigrafia, contabilidade, línguas e mais, e ajudou a formar dezenas de milhares de mulheres. Maria Montessori esteve entre as palestrantes. Hoje se dedica à escrita de mulheres e ao feminismo."
+   },
+   "es": {
+    "hook": "En esta casa antigua, la Casa Cordelles, hay una biblioteca pública que empezó en 1909 como Biblioteca Popular de la Mujer. Fue la primera biblioteca pública de mujeres de Europa.",
+    "more": "Formaba parte de un instituto dirigido por mujeres, con clases de mecanografía, taquigrafía, cálculo mercantil, idiomas y más, y ayudó a formar a decenas de miles de mujeres. Maria Montessori fue una de sus conferenciantes. Hoy se centra en la literatura de mujeres y los feminismos."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Biblioteca_Francesca_Bonnemaison"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q21587735": {
+   "title": {
+    "en": "Carrer de Sant Sever",
+    "pt": "Carrer de Sant Sever",
+    "es": "Calle de Sant Sever"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This street takes its name from Sever, a weaver who lived here and, in Roman times when Christians were persecuted, was made bishop by the people.",
+    "more": "Tradition says he was killed with a big nail driven into his head, so people pray to him for headaches. The nail is kept as a relic in the cathedral, in a silver urn."
+   },
+   "pt": {
+    "hook": "Esta rua tem o nome de Sever, um tecelão que morou aqui e, no tempo romano em que os cristãos eram perseguidos, foi escolhido bispo pelo povo.",
+    "more": "A tradição diz que ele foi morto com um prego grande cravado na cabeça, e por isso o povo reza para ele contra dor de cabeça. O prego é guardado como relíquia na catedral, numa urna de prata."
+   },
+   "es": {
+    "hook": "Esta calle lleva el nombre de Sever, un tejedor que vivió aquí y, en tiempos romanos en que se perseguía a los cristianos, fue elegido obispo por el pueblo.",
+    "more": "La tradición dice que lo mataron con un gran clavo en la cabeza, y por eso la gente le reza para el dolor de cabeza. El clavo se guarda como reliquia en la catedral, en una urna de plata."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_Sant_Sever"
+   ],
+   "confidence": "medium (single Catalan source; Sever story told as tradition)"
+  },
+  "Q17389826": {
+   "title": {
+    "en": "Church of Sant Sever",
+    "pt": "Igreja de Sant Sever",
+    "es": "Iglesia de San Severo"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Sever, 9-11",
+   "en": {
+    "hook": "Carrer de Sant Sever, numbers 9 to 11. Facing the cathedral, this small church still keeps its original Baroque decoration.",
+    "more": "A community of priests of Saint Sever existed from 1492, but only got its own church at the end of the seventeenth century. Building began in 1699, and it was consecrated in 1703, two years before the work was done."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Sever, números 9 a 11. De frente para a catedral, esta igreja pequena ainda guarda a decoração barroca original.",
+    "more": "Uma comunidade de padres de São Severo existia desde 1492, mas só ganhou igreja própria no fim do século dezessete. A obra começou em 1699, e ela foi consagrada em 1703, dois anos antes de terminar."
+   },
+   "es": {
+    "hook": "Carrer de Sant Sever, números 9 a 11. Frente a la catedral, esta pequeña iglesia conserva su decoración barroca original.",
+    "more": "Una comunidad de presbíteros de San Severo existía desde 1492, pero no tuvo iglesia propia hasta finales del siglo diecisiete. La obra empezó en 1699, y se consagró en 1703, dos años antes de terminarla."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Sever",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Severo"
+   ],
+   "confidence": "high"
+  }
+ }
+}

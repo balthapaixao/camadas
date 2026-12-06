@@ -1,0 +1,480 @@
+{
+ "batch": "bcn-r044",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q11912838",
+   "walk_m": 695,
+   "layer": 2,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa del Gremi de Velers",
+     "pt": "Casa del Gremi de Velers",
+     "es": "Casa de la Seda"
+    },
+    "en": {
+     "hook": "At Sant Pere Més Alt and Via Laietana this silk-weavers' guild house rose between 1758 and 1763. Who won the design contest?",
+     "more": "Architect Joan Garrido i Bertran, against Marià Vallescà. Velers means silk-veil weavers, not sailmakers; since 1834 it houses the Col·legi de l'Art Major de la Seda."
+    },
+    "pt": {
+     "hook": "Na Sant Pere Més Alt com Via Laietana esta casa do grêmio dos tecelões de seda subiu entre 1758 e 1763. Quem ganhou o concurso de projeto?",
+     "more": "O arquiteto Joan Garrido i Bertran, contra Marià Vallescà. Velers são tecelões de véus de seda, não de velas; desde 1834 sedía o Col·legi de l'Art Major de la Seda."
+    },
+    "es": {
+     "hook": "En Sant Pere Més Alt con Via Laietana esta casa del gremio de tejedores de seda se alzó entre 1758 y 1763. ¿Quién ganó el concurso de proyecto?",
+     "more": "El arquitecto Joan Garrido i Bertran, frente a Marià Vallescà. Velers son tejedores de velos de seda, no de velas; desde 1834 sede del Col·legi de l'Art Major de la Seda."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Gremi_de_Velers",
+     "https://es.wikipedia.org/wiki/Casa_de_la_Seda"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q5046075",
+   "walk_m": 697,
+   "layer": 2,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Carrer de Roger de Llúria",
+     "pt": "Carrer de Roger de Llúria",
+     "es": "Calle de Roger de Llúria"
+    },
+    "en": {
+     "hook": "This Dreta de l'Eixample street between Pau Claris and Bruc is named after admiral Roger of Lauria. Which early Modernista houses stand on it?",
+     "more": "The Cases Cerdà of 1864 by Antoni Valls, among Barcelona's oldest Modernista blocks, plus Passatge Permanyer and the Jardins de la Torre de les Aigües."
+    },
+    "pt": {
+     "hook": "Esta rua da Dreta de l'Eixample entre Pau Claris e Bruc leva o nome do almirante Roger de Llúria. Quais casas modernistas antigas ficam nela?",
+     "more": "As Cases Cerdà de 1864 de Antoni Valls, entre os blocos modernistas mais antigos da cidade, além do Passatge Permanyer e dos Jardins de la Torre de les Aigües."
+    },
+    "es": {
+     "hook": "Esta calle de la Dreta de l'Eixample entre Pau Claris y Bruc lleva el nombre del almirante Roger de Llúria. ¿Qué casas modernistas tempranas hay?",
+     "more": "Las Cases Cerdà de 1864 de Antoni Valls, entre los bloques modernistas más antiguos de Barcelona, más el Passatge Permanyer y los Jardins de la Torre de les Aigües."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Carrer_de_Roger_de_Ll%C3%BAria%2C_Barcelona"
+    ],
+    "confidence": "medium (single English source; street-scale)"
+   }
+  },
+  {
+   "id": "Q112841714",
+   "walk_m": 697,
+   "layer": 3,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Cases Bach i Morlà",
+     "pt": "Cases Bach i Morlà",
+     "es": "Casas Bach i Morlà"
+    },
+    "en": {
+     "hook": "On Sant Pau and Junta de Comerç this Raval block grew from Morlà's market-garden. What public uses filled the old hort d'en Morlà?",
+     "more": "Public wash-houses and festival tents, notably for El Carme on 16 July. In 1857 Jaume Bach i Morlà bought further plots to build."
+    },
+    "pt": {
+     "hook": "Na Sant Pau e Junta de Comerç este quarteirão do Raval cresceu da horta dos Morlà. Que usos públicos tinha o antigo hort d'en Morlà?",
+     "more": "Lavanderias públicas e tendas de festa, sobretudo no Carme em 16 de julho. Em 1857 Jaume Bach i Morlà comprou mais parcelas para construir."
+    },
+    "es": {
+     "hook": "En Sant Pau y Junta de Comerç esta manzana del Raval creció del huerto de los Morlà. ¿Qué usos públicos tenía el antiguo hort d'en Morlà?",
+     "more": "Lavaderos públicos y carpas de fiesta, sobre todo en el Carme el 16 de julio. En 1857 Jaume Bach i Morlà compró más parcelas para construir."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Bach_i_Morl%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q15211781",
+   "walk_m": 701,
+   "layer": 1,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Les Tres Xemeneies",
+     "pt": "Les Tres Xemeneies",
+     "es": "Las Tres Chimeneas"
+    },
+    "en": {
+     "hook": "Only three stacks remain from the Mata thermal plant between Paral·lel and Cabanes. Which company do Spanish sources call La Canadiense?",
+     "more": "Barcelona Traction, Light and Power. The chimneys date 1897, 1908 and 1917; Pere Riera and Josep Maria Gutiérrez laid out the gardens in 1995."
+    },
+    "pt": {
+     "hook": "Só restam três chaminés da central térmica Mata entre Paral·lel e Cabanes. Que empresa as fontes espanholas chamam La Canadiense?",
+     "more": "Barcelona Traction, Light and Power. As chaminés datam de 1897, 1908 e 1917; Pere Riera e Josep Maria Gutiérrez desenharam os jardins em 1995."
+    },
+    "es": {
+     "hook": "Solo quedan tres chimeneas de la central térmica Mata entre Paral·lel y Cabanes. ¿Qué empresa llaman La Canadiense las fuentes españolas?",
+     "more": "Barcelona Traction, Light and Power. Las chimeneas datan de 1897, 1908 y 1917; Pere Riera y Josep Maria Gutiérrez diseñaron los jardines en 1995."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Les_Tres_Xemeneies",
+     "https://es.wikipedia.org/wiki/Jardines_de_las_Tres_Chimeneas"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q123138586",
+   "walk_m": 702,
+   "layer": 3,
+   "sources_file": "bcn-065.json",
+   "current": {
+    "title": {
+     "en": "Parallamps Torrente",
+     "pt": "Parallamps Torrente",
+     "es": "Pararrayos Torrente"
+    },
+    "en": {
+     "hook": "At Marquès de Barberà 21 this shop has made lightning rods since Josep Torrente bought Miquel Sebastià's business in 1889. When did it move to number 21?",
+     "more": "1894. By 2011 Torrente Tecno Industrial fitted about 300 rods a year and maintained some 400 installations."
+    },
+    "pt": {
+     "hook": "No Marquès de Barberà 21 esta loja faz para-raios desde que Josep Torrente comprou o negócio de Miquel Sebastià em 1889. Quando foi para o 21?",
+     "more": "1894. Em 2011 a Torrente Tecno Industrial instalava cerca de 300 para-raios por ano e mantinha umas 400 instalações."
+    },
+    "es": {
+     "hook": "En Marquès de Barberà 21 esta tienda hace pararrayos desde que Josep Torrente compró el negocio de Miquel Sebastià en 1889. ¿Cuándo pasó al 21?",
+     "more": "1894. En 2011 Torrente Tecno Industrial instalaba unos 300 pararrayos al año y mantenía unas 400 instalaciones."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Parallamps_Torrente"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living business: verify still operating as Torrente"
+   }
+  },
+  {
+   "id": "Q117475926",
+   "walk_m": 703,
+   "layer": 3,
+   "sources_file": "bcn-008.json",
+   "current": {
+    "title": {
+     "en": "Palace of the Marquis of Ayerbe",
+     "pt": "Palácio do Marquês d'Ayerbe",
+     "es": "Palacio del Marqués de Ayerbe"
+    },
+    "en": {
+     "hook": "Only a corner apartment house survives of this Ripoll–Sagristans palace. Which Manresa noble line held it in the 1600s?",
+     "more": "The Aimeric (Aymerich) family. Bernat d'Aimeric i de Codina owned it by the 17th century; inventories describe a large house around a courtyard."
+    },
+    "pt": {
+     "hook": "Só resta um prédio de esquina deste palácio em Ripoll–Sagristans. Que linhagem nobre de Manresa o teve no século XVII?",
+     "more": "A família Aimeric (Aymerich). Bernat d'Aimeric i de Codina já o possuía no século XVII; inventários descrevem uma casa grande em torno de um pátio."
+    },
+    "es": {
+     "hook": "Solo sobrevive una casa de vecinos en esquina de este palacio en Ripoll–Sagristans. ¿Qué linaje noble de Manresa lo tuvo en el XVII?",
+     "more": "La familia Aimeric (Aymerich). Bernat d'Aimeric i de Codina ya lo poseía en el XVII; los inventarios describen una casa grande en torno a un patio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_d%27Ayerbe_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source; mostly disappeared)"
+   }
+  },
+  {
+   "id": "Q114689075",
+   "walk_m": 704,
+   "layer": 3,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa-magatzem Roig i Martorell",
+     "pt": "Casa-armazém Roig i Martorell",
+     "es": "Casa-almacén Roig i Martorell"
+    },
+    "en": {
+     "hook": "At Junta de Comerç 18–20, Bonaventura Roig and Esperança Martorell raised the street's first house after a 1860 land swap. By how much did it overshoot the alignment?",
+     "more": "About 40 centimetres past municipal lines; the City ordered demolition that never happened. Warehouses later held Mataró knitwear firm Sala, Baladia i Cia."
+    },
+    "pt": {
+     "hook": "Na Junta de Comerç 18–20, Bonaventura Roig e Esperança Martorell ergueram a primeira casa da rua após permuta em 1860. Quanto ultrapassou o alinhamento?",
+     "more": "Cerca de 40 centímetros além das linhas municipais; a Câmara ordenou demolição que não ocorreu. Depois os depósitos abrigaram a malharia Sala, Baladia i Cia de Mataró."
+    },
+    "es": {
+     "hook": "En Junta de Comerç 18–20, Bonaventura Roig y Esperança Martorell levantaron la primera casa de la calle tras un trueque en 1860. ¿Cuánto rebasó la alineación?",
+     "more": "Unos 40 centímetros más allá de las líneas municipales; el Ayuntamiento ordenó un derribo que no se hizo. Luego los almacenes acogieron la punto Sala, Baladia i Cia de Mataró."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-magatzem_Roig_i_Martorell"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q116790519",
+   "walk_m": 712,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Casa Agustí Anglora",
+     "pt": "Casa Agustí Anglora",
+     "es": "Casa Agustí Anglora"
+    },
+    "en": {
+     "hook": "Isidre Reventós designed this Roger de Llúria house for Agustí Anglora in 1904. What opened on the ground floor in 1906?",
+     "more": "A pharmacy. The continuous tribune that runs the façade is its signature, with floral reliefs framing the shop arches below."
+    },
+    "pt": {
+     "hook": "Isidre Reventós projetou esta casa no Roger de Llúria para Agustí Anglora em 1904. O que abriu no térreo em 1906?",
+     "more": "Uma farmácia. A tribuna contínua que percorre a fachada é sua marca, com relevos florais emoldurando os arcos das lojas."
+    },
+    "es": {
+     "hook": "Isidre Reventós proyectó esta casa en Roger de Llúria para Agustí Anglora en 1904. ¿Qué abrió en la planta baja en 1906?",
+     "more": "Una farmacia. La tribuna continua que recorre la fachada es su sello, con relieves florales enmarcando los arcos de los locales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Agust%C3%AD_Anglora"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q23859228",
+   "walk_m": 712,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Farmàcia Ferrer Argelaguet",
+     "pt": "Farmácia Ferrer Argelaguet",
+     "es": "Farmacia Ferrer Argelaguet"
+    },
+    "en": {
+     "hook": "Josep Robert, from a Sitges indiana family, opened this Roger de Llúria pharmacy in 1906. Who took it over in 1947?",
+     "more": "Maria Ferrer Argelaguet. Oak doors still spell Robert in acid-etched glass, and a Pompeian trompe-l'oeil ceiling is attributed to Josep Vidal."
+    },
+    "pt": {
+     "hook": "Josep Robert, de uma família indiana de Sitges, abriu esta farmácia no Roger de Llúria em 1906. Quem a assumiu em 1947?",
+     "more": "Maria Ferrer Argelaguet. Portas de carvalho ainda trazem Robert no vidro gravado a ácido, e um teto trompe-l'oeil pompeiano é atribuído a Josep Vidal."
+    },
+    "es": {
+     "hook": "Josep Robert, de una familia indiana de Sitges, abrió esta farmacia en Roger de Llúria en 1906. ¿Quién la tomó en 1947?",
+     "more": "Maria Ferrer Argelaguet. Las puertas de roble aún muestran Robert en cristal al ácido, y un techo trompe-l'oeil pompeyano se atribuye a Josep Vidal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Ferrer_Argelaguet"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "pharmacy still operating: verify before sessions"
+   }
+  },
+  {
+   "id": "Q112287545",
+   "walk_m": 712,
+   "layer": 3,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Cine Colón",
+     "pt": "Cine Colón",
+     "es": "Cine Colón"
+    },
+    "en": {
+     "hook": "Only a noucentista façade survives of Plantada's Cine Colón on Arc del Teatre, opened Christmas Eve 1923. How many seats did the press praise?",
+     "more": "1,150; papers called it one of Spain's best halls. Its first synchronised talkie there was El precio de un beso on 18 December 1930."
+    },
+    "pt": {
+     "hook": "Só resta a fachada noucentista do Cine Colón de Plantada no Arc del Teatre, aberto na véspera de Natal de 1923. Quantos lugares a imprensa elogiou?",
+     "more": "1.150; os jornais o chamaram um dos melhores da Espanha. O primeiro filme sincronizado ali foi El precio de un beso em 18 de dezembro de 1930."
+    },
+    "es": {
+     "hook": "Solo sobrevive la fachada noucentista del Cine Colón de Plantada en Arc del Teatre, abierto en Nochebuena de 1923. ¿Cuántas localidades elogió la prensa?",
+     "more": "1.150; los periódicos lo llamaron uno de los mejores de España. Su primer film sincronizado allí fue El precio de un beso el 18 de diciembre de 1930."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Col%C3%B3n"
+    ],
+    "confidence": "medium (single Catalan source; hall gone)"
+   }
+  },
+  {
+   "id": "Q18176944",
+   "walk_m": 716,
+   "layer": 2,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Cases Josefa Villanueva",
+     "pt": "Casas Josefa Villanueva",
+     "es": "Casas Josefa Villanueva"
+    },
+    "en": {
+     "hook": "Cuban textile heiress Josefa Villanueva commissioned Juli Fossas for twin houses on Roger de Llúria and València in 1904. What hallmark is missing one corner?",
+     "more": "An open stone tribune; the València-side twin was removed around the 1930s. Building finished in 1909."
+    },
+    "pt": {
+     "hook": "A herdeira de tecidos de Cuba Josefa Villanueva encarregou a Juli Fossas casas gêmeas em Roger de Llúria e València em 1904. Que marco falta numa esquina?",
+     "more": "Uma tribuna aberta de pedra; a gêmea do lado València foi retirada por volta dos anos 1930. A obra terminou em 1909."
+    },
+    "es": {
+     "hook": "La heredera textil cubana Josefa Villanueva encargó a Juli Fossas casas gemelas en Roger de Llúria y València en 1904. ¿Qué sello falta en una esquina?",
+     "more": "Una tribuna abierta de piedra; la gemela del lado València se retiró hacia los años 1930. La obra acabó en 1909."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Josefa_Villanueva",
+     "https://es.wikipedia.org/wiki/Casas_Josefa_Villanueva"
+    ],
+    "confidence": "high (ca + es agree on Fossas, 1904–1909, lost tribune)"
+   }
+  },
+  {
+   "id": "Q18120931",
+   "walk_m": 717,
+   "layer": 2,
+   "sources_file": "bcn-053.json",
+   "current": {
+    "title": {
+     "en": "Fountain of Diana",
+     "pt": "Fonte de Diana",
+     "es": "Fuente de Diana"
+    },
+    "en": {
+     "hook": "Venanci Vallmitjana's Diana fountain reached Gran Via and Roger de Llúria in 1919. Why did the sculptor add a tunic?",
+     "more": "The conservative city council disliked the original nude shown in 1898. The fountain was inaugurated on 12 December 1919."
+    },
+    "pt": {
+     "hook": "A fonte de Diana de Venanci Vallmitjana chegou à Gran Via com Roger de Llúria em 1919. Por que o escultor acrescentou uma túnica?",
+     "more": "O consistório conservador não gostava da nudez original mostrada em 1898. A fonte foi inaugurada em 12 de dezembro de 1919."
+    },
+    "es": {
+     "hook": "La fuente de Diana de Venanci Vallmitjana llegó a Gran Via con Roger de Llúria en 1919. ¿Por qué el escultor añadió una túnica?",
+     "more": "Al consistorio conservador no le gustaba el desnudo original mostrado en 1898. La fuente se inauguró el 12 de diciembre de 1919."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Font_de_Diana",
+     "https://es.wikipedia.org/wiki/Fuente_de_Diana"
+    ],
+    "confidence": "high (ca/es/pt)"
+   }
+  },
+  {
+   "id": "Q124606660",
+   "walk_m": 723,
+   "layer": 2,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Hotel Palace",
+     "pt": "Hotel Palace",
+     "es": "Hotel El Palace"
+    },
+    "en": {
+     "hook": "Founded in 1919 on César Ritz's initiative, this Gran Via hotel later lost the Ritz name after lawsuits. When did that happen?",
+     "more": "In 2005 it became the Palace. Architects Eduard Ferrès and Francesc Folguera designed the building."
+    },
+    "pt": {
+     "hook": "Fundado em 1919 por iniciativa de César Ritz, este hotel da Gran Via depois perdeu o nome Ritz após litígios. Quando isso aconteceu?",
+     "more": "Em 2005 passou a chamar-se Palace. Os arquitetos Eduard Ferrès e Francesc Folguera projetaram o edifício."
+    },
+    "es": {
+     "hook": "Fundado en 1919 por iniciativa de César Ritz, este hotel de la Gran Via luego perdió el nombre Ritz tras litigios. ¿Cuándo ocurrió?",
+     "more": "En 2005 pasó a llamarse Palace. Los arquitectos Eduard Ferrès y Francesc Folguera diseñaron el edificio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hotel_Palace_%28Barcelona%29",
+     "https://es.wikipedia.org/wiki/Hotel_El_Palace_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "hotel brand and management change: verify current name and operator before use"
+   }
+  },
+  {
+   "id": "Q23902576",
+   "walk_m": 725,
+   "layer": 2,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Carmela",
+     "pt": "Carmela",
+     "es": "Carmela"
+    },
+    "en": {
+     "hook": "Jaume Plensa's cast-iron head Carmela stands 4.5 m tall before the Palau de la Música. Whose face is it?",
+     "more": "A Barcelona girl Plensa photographed in 2013 at age 14 and scanned for the work. First meant for months in 2016, he then lent it to the city for eight years."
+    },
+    "pt": {
+     "hook": "A cabeça de ferro fundido Carmela de Jaume Plensa tem 4,5 m diante do Palau de la Música. De quem é o rosto?",
+     "more": "De uma menina de Barcelona que Plensa fotografou em 2013 aos 14 anos e escaneou para a obra. Prevista para meses em 2016, ele a emprestou depois à cidade por oito anos."
+    },
+    "es": {
+     "hook": "La cabeza de hierro fundido Carmela de Jaume Plensa mide 4,5 m ante el Palau de la Música. ¿De quién es el rostro?",
+     "more": "De una niña de Barcelona a la que Plensa fotografió en 2013 a los 14 años y escaneó para la obra. Prevista para meses en 2016, luego la cedió a la ciudad por ocho años."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carmela"
+    ],
+    "confidence": "medium (single Catalan source; temporary loan)",
+    "validity": "temporary public sculpture (eight-year loan from 2016): verify it is still on Sant Pere Més Alt before use"
+   }
+  },
+  {
+   "id": "Q8183266",
+   "walk_m": 728,
+   "layer": 3,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "A Lluís Millet",
+     "pt": "A Lluís Millet",
+     "es": "A Lluís Millet"
+    },
+    "en": {
+     "hook": "A life-size bronze of composer Lluís Millet by Josep Salvadó Jassans stands by the Palau de la Música. When was it unveiled?",
+     "more": "On 3 December 1991, for the 50th anniversary of Millet's death and the Orfeó Català's centenary. Millet co-founded that choir."
+    },
+    "pt": {
+     "hook": "Um bronze em tamanho natural do compositor Lluís Millet por Josep Salvadó Jassans fica junto ao Palau de la Música. Quando foi inaugurado?",
+     "more": "Em 3 de dezembro de 1991, pelos 50 anos da morte de Millet e o centenário do Orfeó Català. Millet foi cofundador desse coral."
+    },
+    "es": {
+     "hook": "Un bronce a tamaño natural del compositor Lluís Millet por Josep Salvadó Jassans está junto al Palau de la Música. ¿Cuándo se inauguró?",
+     "more": "El 3 de diciembre de 1991, por el 50 aniversario de la muerte de Millet y el centenario del Orfeó Català. Millet cofundó ese coro."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/A_Llu%C3%ADs_Millet"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81331954",
+   "walk_m": 731,
+   "layer": 3,
+   "sources_file": "bcn-027.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Ravella",
+     "pt": "Casa Josep Ravella",
+     "es": "Casa Josep Ravella"
+    },
+    "en": {
+     "hook": "Merchant Josep Ravella bought this rebuilt Sant Pere Més Alt house in 1788. What industrial power arrived here in 1861?",
+     "more": "A 3 CV steam engine for print cylinders under Joan Carbonell. Earlier Ravella's firm Timmermans, Ravella i Cia had its seat in the same building."
+    },
+    "pt": {
+     "hook": "O mercador Josep Ravella comprou esta casa reconstruída de Sant Pere Més Alt em 1788. Que força industrial chegou aqui em 1861?",
+     "more": "Uma máquina a vapor de 3 CV para cilindros de estamparia sob Joan Carbonell. Antes a firma Timmermans, Ravella i Cia tinha sede no mesmo prédio."
+    },
+    "es": {
+     "hook": "El mercader Josep Ravella compró esta casa reconstruida de Sant Pere Més Alt en 1788. ¿Qué fuerza industrial llegó aquí en 1861?",
+     "more": "Una máquina de vapor de 3 CV para cilindros de estampados bajo Joan Carbonell. Antes la firma Timmermans, Ravella i Cia tenía sede en el mismo edificio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Ravella"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}
