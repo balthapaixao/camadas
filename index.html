@@ -209,6 +209,7 @@ dialog.welcome h3{font-size:28px;text-align:center;margin:0}
     <button id="btnLog" type="button" data-i18n="log">Registro do teste</button>
     <button id="btnCloseSettings" class="act" type="button" data-i18n="save">Salvar ajustes</button>
   </div>
+  <p class="hint" id="appVer"></p>
 </dialog>
 
 <dialog id="dlgMissed">
@@ -272,7 +273,7 @@ const LAYERS = [
   {id:2, name:"Da cidade",  short:"Cidade",     color:"--l2"},
   {id:3, name:"Do bairro",  short:"Bairro",     color:"--l3"},
 ];
-const APP_VERSION = "v3.9-2026-12-03";
+const APP_VERSION = "v3.9.1-2026-12-06";
 // v3.9 (D34, UX study P2): 20 s de silêncio depois de cada história (escolha do Balthazar, 2026-12-03).
 // Na simulação o tempo anda S.simSpeed vezes mais rápido, então a pausa encolhe na mesma proporção.
 const GAP_MS = 20000;
@@ -1254,6 +1255,7 @@ $("btnWelcomeLater").onclick=()=>{ store.set("welcomed",true); $("dlgWelcome").c
 $("btnHow").onclick=()=>{ $("dlgSettings").close(); showWelcome() };
 
 applyI18n(); updateChips();
+$("appVer").textContent=APP_VERSION; // v3.9.1: versão visível no rodapé de Ajustes
 if(!store.get("welcomed",false)) showWelcome();
 </script>
 </body>
