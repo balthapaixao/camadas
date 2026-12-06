@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-06 15:10 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-06-1459_balthazar_claude_raval-gotic-addresses.md`
+Last updated: 2026-12-06 15:35 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-06-1529_balthazar_claude_address-bcn-old.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -15,15 +15,14 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/rewrite-bcn-raval` | balthazar | bcn-r016..r026 (Raval, lower Gòtic) + address tags bcn/lis (D37) + 860 MP3 | PR, merge |
+| `balthazar/address-bcn-old` | balthazar | Address tags for 125 older bcn style-2 places (D37) + 549 MP3 | PR, merge |
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Merge the Raval PR; walk Poble Sec → Raval → Gòtic again and listen | balthazar | now |
+| 1 | Merge the address PR; walk Poble Sec → Raval → Gòtic again and listen (addresses at the start) | balthazar | now |
 | 1b | Send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
 | 2 | Walk the session route (Pl. Catalunya → Born); review batches r010..r026 | balthazar | before the sessions |
 | 3 | Lisbon tester walks Baixa → Chiado (code `L0`) and sends the CSV | Lisbon tester | no date |
-| 4 | Address tags for the older style-2 bcn places (walk, session route), then `tts.py bcn --style 2` | any agent | any time |
 | 5 | More bcn batches: `rewrite-plan bcn --size 16 --max 4 --start 27` (~1,040 places left) | Claude / tools in parallel | any time |
 | 6 | **Backlog 17**: memory along Aragó → Pl. Kennedy | any agent + balthazar | any time |
 | 7 | Backlog 26: share image of the walk over the city map | any agent | after the test (13/12) |
