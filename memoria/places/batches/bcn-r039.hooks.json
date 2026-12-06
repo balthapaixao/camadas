@@ -1,0 +1,417 @@
+{
+ "batch": "bcn-r039",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q81100691": {
+   "title": {
+    "en": "Casa Francesc Alabau",
+    "pt": "Casa Francesc Alabau",
+    "es": "Casa Francesc Alabau"
+   },
+   "style": 2,
+   "address": "La Rambla, 114",
+   "en": {
+    "hook": "La Rambla, number 114. A maker of printed cotton cloth, Francesc Alabau, built this wide house in 1783, with fronts on the Rambla and on Carrer d'en Roca.",
+    "more": "On the first floor, look for a niche in a richly carved frame, with a round sculpture of Our Lady of the Rosary inside."
+   },
+   "pt": {
+    "hook": "La Rambla, número 114. Um fabricante de tecido de algodão estampado, Francesc Alabau, construiu esta casa larga em 1783, com fachadas para a Rambla e para o Carrer d'en Roca.",
+    "more": "No primeiro andar, procure um nicho com moldura ricamente esculpida, e dentro uma escultura redonda de Nossa Senhora do Rosário."
+   },
+   "es": {
+    "hook": "La Rambla, número 114. Un fabricante de indianas, Francesc Alabau, construyó esta casa ancha en 1783, con fachadas a la Rambla y a la calle d'en Roca.",
+    "more": "En el primer piso, busca una hornacina con un marco ricamente tallado, y dentro una escultura redonda de la Virgen del Rosario."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Alabau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q17152412": {
+   "title": {
+    "en": "Teatre dels Camps Elisis",
+    "pt": "Teatre dels Camps Elisis",
+    "es": "Teatro de los Campos Elíseos"
+   },
+   "style": 2,
+   "address": "Passeig de Gràcia",
+   "en": {
+    "hook": "Passeig de Gràcia. In the block between Aragó and Rosselló were the Camps Elisis, summer gardens opened in April 1853, and from 1860 to 1876 they had a theatre.",
+    "more": "The gardens had a ballroom, a café, an inn, a dairy, ponds and even a roller coaster, and carriages brought people up from the Rambla. In 1881 a new concert hall, the Teatre Líric, took the theatre's place."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia. No quarteirão entre Aragó e Rosselló ficavam os Camps Elisis, jardins de verão abertos em abril de 1853, e de 1860 a 1876 eles tiveram um teatro.",
+    "more": "Os jardins tinham salão de baile, café, uma pousada, uma leiteria, lagos e até uma montanha-russa, e carruagens traziam o público desde a Rambla. Em 1881 uma nova sala de concertos, o Teatre Líric, ocupou o lugar do teatro."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia. En la manzana entre Aragó y Rosselló estaban los Camps Elisis, jardines de verano abiertos en abril de 1853, y de 1860 a 1876 tuvieron un teatro.",
+    "more": "Los jardines tenían salón de baile, café, una fonda, una vaquería, estanques y hasta una montaña rusa, y unas tartanas traían a la gente desde la Rambla. En 1881 una nueva sala de conciertos, el Teatre Líric, ocupó el lugar del teatro."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_dels_Camps_Elisis_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source; vanished)"
+  },
+  "Q141175918": {
+   "title": {
+    "en": "Josep Buch indianes factory",
+    "pt": "Fábrica de indianas Josep Buch",
+    "es": "Fábrica de indianas Josep Buch"
+   },
+   "style": 2,
+   "address": "Carrer de les Moles, 36",
+   "en": {
+    "hook": "Carrer de les Moles, number 36. In 1763 four craftsmen, a braid maker and three silk workers, set up a company to make printed cotton cloth, with seven thousand pounds.",
+    "more": "They called it the Sant Gaietà factory. Its other building, on what is now Via Laietana, is gone. This one on Carrer de les Moles is what survives."
+   },
+   "pt": {
+    "hook": "Carrer de les Moles, número 36. Em 1763 quatro artesãos, um fabricante de galões e três trabalhadores da seda, montaram uma companhia de tecido de algodão estampado, com sete mil libras.",
+    "more": "Chamaram-na de fábrica de Sant Gaietà. O outro prédio dela, onde hoje é a Via Laietana, não existe mais. Este do Carrer de les Moles é o que sobrou."
+   },
+   "es": {
+    "hook": "Carrer de les Moles, número 36. En 1763 cuatro artesanos, un galonero y tres trabajadores de la seda, montaron una compañía de indianas, tela de algodón estampada, con siete mil libras.",
+    "more": "La llamaron la fábrica de Sant Gaietà. Su otro edificio, donde hoy está la Via Laietana, ya no existe. Este de la calle de les Moles es lo que queda."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_d%27indianes_de_Josep_Buch%2C_Armengol_i_Cia"
+   ],
+   "confidence": "medium (single Catalan source; only Moles fragment survives)"
+  },
+  "Q1798216": {
+   "title": {
+    "en": "Palau de la Virreina",
+    "pt": "Palau de la Virreina",
+    "es": "Palacio de la Virreina"
+   },
+   "style": 2,
+   "address": "La Rambla, 99",
+   "en": {
+    "hook": "La Rambla, number 99. This palace was built between 1772 and 1778 for Manuel d'Amat, who came home rich after years as viceroy of Peru.",
+    "more": "It is named after his widow, the vicereine, who lived here after he died. Inside you can see the city's giant figures and its eagle, the ones that parade at the festivals."
+   },
+   "pt": {
+    "hook": "La Rambla, número 99. Este palácio foi construído entre 1772 e 1778 para Manuel d'Amat, que voltou rico depois de anos como vice-rei do Peru.",
+    "more": "O nome é por causa da viúva dele, a vice-rainha, que morou aqui depois que ele morreu. Lá dentro dá para ver os gigantes da cidade e a águia, as figuras que desfilam nas festas."
+   },
+   "es": {
+    "hook": "La Rambla, número 99. Este palacio se construyó entre 1772 y 1778 para Manuel d'Amat, que volvió rico tras años como virrey del Perú.",
+    "more": "El nombre viene de su viuda, la virreina, que vivió aquí después de que él muriera. Dentro puedes ver los gigantes de la ciudad y el águila, las figuras que desfilan en las fiestas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_de_la_Virreina",
+    "https://es.wikipedia.org/wiki/Palacio_de_la_Virreina",
+    "https://en.wikipedia.org/wiki/Virreina_Palace"
+   ],
+   "confidence": "high (ca/es/en)",
+   "validity": "ICUB exhibitions and giant display rotate: verify current programme before use"
+  },
+  "Q47166651": {
+   "title": {
+    "en": "Casa Josep Vilanova",
+    "pt": "Casa Josep Vilanova",
+    "es": "Casa Josep Vilanova"
+   },
+   "style": 2,
+   "address": "Carrer de la Portaferrissa, 10",
+   "en": {
+    "hook": "Carrer de la Portaferrissa, number 10. For decades a family of lawyers, the Estalellas, lived in and kept reshaping this corner house.",
+    "more": "In 1806 they added balconies and a stone guard on the corner to protect it from cart wheels. Francesc Estalella died in 1846 at ninety-four, and the house passed to his granddaughter Beneta, married to a merchant from Sitges, Josep Vilanova."
+   },
+   "pt": {
+    "hook": "Carrer de la Portaferrissa, número 10. Por décadas uma família de advogados, os Estalella, morou nesta casa de esquina e foi reformando-a.",
+    "more": "Em 1806 acrescentaram varandas e uma proteção de pedra na esquina contra as rodas das carroças. Francesc Estalella morreu em 1846, aos noventa e quatro anos, e a casa passou à neta Beneta, casada com um comerciante de Sitges, Josep Vilanova."
+   },
+   "es": {
+    "hook": "Carrer de la Portaferrissa, número 10. Durante décadas una familia de abogados, los Estalella, vivió en esta casa de esquina y la fue reformando.",
+    "more": "En 1806 añadieron balcones y un guardarruedas en la esquina contra los carros. Francesc Estalella murió en 1846, a los noventa y cuatro años, y la casa pasó a su nieta Beneta, casada con un comerciante de Sitges, Josep Vilanova."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Josep_Vilanova"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170762": {
+   "title": {
+    "en": "Barreteria Mil",
+    "pt": "Barreteria Mil",
+    "es": "Sombrerería Mil"
+   },
+   "style": 2,
+   "address": "Carrer de Fontanella, 20",
+   "en": {
+    "hook": "Carrer de Fontanella, number 20. A hat shop with a wooden front, run by the Antonès family, of Italian origin, who opened a workshop in the city in 1812.",
+    "more": "They moved to this address in 1917, selling their own hats and others brought from abroad. Customers have included Tony Curtis, Robert De Niro, Scarlett Johansson and Francis Ford Coppola."
+   },
+   "pt": {
+    "hook": "Carrer de Fontanella, número 20. Uma chapelaria com fachada de madeira, da família Antonès, de origem italiana, que abriu uma oficina na cidade em 1812.",
+    "more": "Vieram para este endereço em 1917, vendendo chapéus próprios e outros trazidos do exterior. Entre os clientes já passaram Tony Curtis, Robert De Niro, Scarlett Johansson e Francis Ford Coppola."
+   },
+   "es": {
+    "hook": "Carrer de Fontanella, número 20. Una sombrerería con fachada de madera, de la familia Antonès, de origen italiano, que abrió un taller en la ciudad en 1812.",
+    "more": "Llegaron a esta dirección en 1917, vendiendo sombreros propios y otros traídos de fuera. Han pasado por aquí Tony Curtis, Robert De Niro, Scarlett Johansson y Francis Ford Coppola."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Barreteria_Mil"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living hat shop: verify it still trades here before narrating as open"
+  },
+  "Q3661125": {
+   "title": {
+    "en": "Casa Martí",
+    "pt": "Casa Martí",
+    "es": "Casa Martí"
+   },
+   "style": 2,
+   "address": "Carrer de Montsió, 3",
+   "en": {
+    "hook": "Carrer de Montsió, number 3. The architect Puig i Cadafalch built this house in 1896, with big pointed arches and stained glass that look more northern European than Catalan.",
+    "more": "From 1897 to 1903 the ground floor held the tavern Els Quatre Gats. On the corner pedestal stands Saint Joseph by Josep Llimona. The original was destroyed in the Civil War, and the city put up a copy in 2000."
+   },
+   "pt": {
+    "hook": "Carrer de Montsió, número 3. O arquiteto Puig i Cadafalch construiu esta casa em 1896, com grandes arcos pontudos e vitrais que parecem mais do norte da Europa do que catalães.",
+    "more": "De 1897 a 1903 o térreo abrigou a taberna Els Quatre Gats. No pedestal da esquina fica o São José de Josep Llimona. O original foi destruído na Guerra Civil, e a cidade pôs uma cópia em 2000."
+   },
+   "es": {
+    "hook": "Carrer de Montsió, número 3. El arquitecto Puig i Cadafalch construyó esta casa en 1896, con grandes arcos apuntados y vidrieras que parecen más del norte de Europa que catalanas.",
+    "more": "De 1897 a 1903 la planta baja acogió la taberna Els Quatre Gats. En el pedestal de la esquina está el San José de Josep Llimona. El original se destruyó en la Guerra Civil, y la ciudad puso una copia en 2000."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Casa_Mart%C3%AD",
+    "https://en.wikipedia.org/wiki/Casa_Mart%C3%AD"
+   ],
+   "confidence": "high"
+  },
+  "Q112686914": {
+   "title": {
+    "en": "Can Ricart (Raval)",
+    "pt": "Can Ricart (Raval)",
+    "es": "Can Ricart (Raval)"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Oleguer, 10",
+   "en": {
+    "hook": "Carrer de Sant Oleguer, number 10. Jaume Ricart's cotton mill, from 1834 and 1835, was the first in Barcelona with wooden beams resting on cast iron columns.",
+    "more": "By 1850 it had over seven thousand spindles, sixty power looms and 222 workers. Of the whole complex, only the building called the Sales Hall survives."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Oleguer, número 10. A fiação de algodão de Jaume Ricart, de 1834 e 1835, foi a primeira de Barcelona com vigas de madeira apoiadas em colunas de ferro fundido.",
+    "more": "Em 1850 tinha mais de sete mil fusos, sessenta teares mecânicos e 222 operários. De todo o conjunto, só sobrou o prédio chamado Sala de Vendas."
+   },
+   "es": {
+    "hook": "Carrer de Sant Oleguer, número 10. La hilatura de algodón de Jaume Ricart, de 1834 y 1835, fue la primera de Barcelona con vigas de madera sobre columnas de hierro fundido.",
+    "more": "En 1850 tenía más de siete mil husos, sesenta telares mecánicos y 222 obreros. De todo el conjunto, solo queda el edificio llamado Sala de Ventas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Can_Ricart_%28el_Raval%29"
+   ],
+   "confidence": "medium (single Catalan source; partially conserved)"
+  },
+  "Q683875": {
+   "title": {
+    "en": "Hospital de la Santa Creu",
+    "pt": "Hospital de la Santa Creu",
+    "es": "Hospital de la Santa Cruz"
+   },
+   "style": 2,
+   "address": "Carrer de l'Hospital",
+   "en": {
+    "hook": "Carrer de l'Hospital. In February 1401 the city council and the cathedral agreed to merge the six hospitals of Barcelona into one, and this was it.",
+    "more": "King Martin the Humane was there for the first stone. The four wings around a central courtyard went up over the following century. Today it holds the National Library of Catalonia and other cultural bodies."
+   },
+   "pt": {
+    "hook": "Carrer de l'Hospital. Em fevereiro de 1401 o conselho da cidade e a catedral combinaram juntar os seis hospitais de Barcelona num só, e foi este.",
+    "more": "O rei Martinho, o Humano, esteve presente na primeira pedra. As quatro alas em volta de um pátio central foram erguidas ao longo do século seguinte. Hoje abriga a Biblioteca da Catalunha e outras instituições culturais."
+   },
+   "es": {
+    "hook": "Carrer de l'Hospital. En febrero de 1401 el consejo de la ciudad y la catedral acordaron unir los seis hospitales de Barcelona en uno, y fue este.",
+    "more": "El rey Martín el Humano estuvo en la colocación de la primera piedra. Las cuatro alas alrededor de un patio central se levantaron a lo largo del siglo siguiente. Hoy acoge la Biblioteca de Cataluña y otras instituciones culturales."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hospital_de_la_Santa_Creu_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Hospital_de_la_Santa_Cruz",
+    "https://en.wikipedia.org/wiki/Old_Hospital_de_la_Santa_Creu%2C_Barcelona"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q47170749": {
+   "title": {
+    "en": "Palau del Baró de Vilagaià",
+    "pt": "Palácio do Barão de Vilagaià",
+    "es": "Palacio del Barón de Vilagaià"
+   },
+   "style": 2,
+   "address": "Carrer Comtal, 18-20",
+   "en": {
+    "hook": "Carrer Comtal, numbers 18 to 20. This baron's palace is really two buildings from different times and styles, side by side.",
+    "more": "In 1776 a cloth dealer bought a house with a garden here and soon passed it to Francesc de Clota, a merchant made noble. In 1778 he asked to add balconies, stone guards against cart wheels and drains."
+   },
+   "pt": {
+    "hook": "Carrer Comtal, números 18 a 20. Este palácio de barão na verdade são dois prédios de épocas e estilos diferentes, lado a lado.",
+    "more": "Em 1776 um comerciante de tecidos comprou aqui uma casa com quintal e logo a passou a Francesc de Clota, um comerciante enobrecido. Em 1778 ele pediu para pôr varandas, proteções de pedra contra as rodas das carroças e esgotos."
+   },
+   "es": {
+    "hook": "Carrer Comtal, números 18 a 20. Este palacio de barón son en realidad dos edificios de épocas y estilos distintos, uno al lado del otro.",
+    "more": "En 1776 un comerciante de paños compró aquí una casa con huerto y enseguida la pasó a Francesc de Clota, un comerciante ennoblecido. En 1778 pidió poner balcones, guardarruedas y desagües."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Bar%C3%B3_de_Vilagai%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q130344948": {
+   "title": {
+    "en": "Cases Pujol de Senillosa i López",
+    "pt": "Cases Pujol de Senillosa i López",
+    "es": "Casas Pujol de Senillosa y López"
+   },
+   "style": 2,
+   "address": "Carrer de la Portaferrissa, 6-8",
+   "en": {
+    "hook": "Carrer de la Portaferrissa, numbers 6 to 8. In 1788 the treasurer of the royal salt revenues, Josep Fidel Pujol, bought a house with a garden here for twenty-four thousand pounds.",
+    "more": "He started reforms at once, added a sewer the next year and rebuilt the front on Carrer d'en Roca in 1792. In 1841 his grandson Manuel leased out two thirds of it to pay for a rebuild."
+   },
+   "pt": {
+    "hook": "Carrer de la Portaferrissa, números 6 a 8. Em 1788 o tesoureiro das rendas reais do sal, Josep Fidel Pujol, comprou aqui uma casa com jardim por vinte e quatro mil libras.",
+    "more": "Começou reformas na hora, fez um esgoto no ano seguinte e reconstruiu a fachada do Carrer d'en Roca em 1792. Em 1841 o neto, Manuel, arrendou dois terços dela para pagar uma reconstrução."
+   },
+   "es": {
+    "hook": "Carrer de la Portaferrissa, números 6 a 8. En 1788 el tesorero de las rentas reales de la sal, Josep Fidel Pujol, compró aquí una casa con jardín por veinticuatro mil libras.",
+    "more": "Empezó reformas enseguida, hizo una cloaca al año siguiente y reconstruyó la fachada de la calle d'en Roca en 1792. En 1841 su nieto Manuel arrendó dos tercios para pagar una reconstrucción."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Manuel_Pujol_de_Senillosa_i_Ignasi_L%C3%B3pez"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q118765457": {
+   "title": {
+    "en": "Casa-fàbrica Castelló-Güell",
+    "pt": "Casa-fábrica Castelló-Güell",
+    "es": "Casa-fábrica Castelló-Güell"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 75",
+   "en": {
+    "hook": "Carrer de Sant Pau, number 75. From 1765 a candle maker, Pau Molins, had a workshop here for bleaching wax, on land from a marquis's orchard.",
+    "more": "He died in 1775 with many debts. In 1778 three merchants bought the house and orchard from his widow for 2,420 pounds and set up a works for printed cotton cloth. The building is gone."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau, número 75. A partir de 1765 um fabricante de velas, Pau Molins, teve aqui uma oficina para branquear cera, num terreno da horta de um marquês.",
+    "more": "Ele morreu em 1775 cheio de dívidas. Em 1778 três comerciantes compraram a casa e a horta da viúva por 2.420 libras e montaram uma fábrica de tecido de algodão estampado. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau, número 75. Desde 1765 un cerero, Pau Molins, tuvo aquí un obrador para blanquear cera, en un terreno del huerto de un marqués.",
+    "more": "Murió en 1775 lleno de deudas. En 1778 tres comerciantes compraron la casa y el huerto a su viuda por 2.420 libras y montaron una fábrica de indianas. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Castell%C3%B3-G%C3%BCell"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q119294666": {
+   "title": {
+    "en": "Passatge de Magarola",
+    "pt": "Passatge de Magarola",
+    "es": "Pasaje de Magarola"
+   },
+   "style": 2,
+   "address": "Carrer de la Portaferrissa, 13",
+   "en": {
+    "hook": "Carrer de la Portaferrissa, number 13. In 1865 the garden of the Magarola palace was turned into a covered passage lined with houses.",
+    "more": "The heir, Víctor de Magarola, paid fifty-four thousand duros for the works. Long before, this site held the Barcelona house of the monastery of Montserrat, and later the Carmelite fathers."
+   },
+   "pt": {
+    "hook": "Carrer de la Portaferrissa, número 13. Em 1865 o jardim do palácio Magarola virou uma passagem coberta com casas dos dois lados.",
+    "more": "O herdeiro, Víctor de Magarola, pagou cinquenta e quatro mil duros pela obra. Muito antes, este terreno abrigou a casa do mosteiro de Montserrat em Barcelona, e depois os padres carmelitas."
+   },
+   "es": {
+    "hook": "Carrer de la Portaferrissa, número 13. En 1865 el jardín del palacio Magarola se convirtió en un pasaje cubierto con casas a los lados.",
+    "more": "El heredero, Víctor de Magarola, pagó cincuenta y cuatro mil duros por la obra. Mucho antes, este solar acogió la casa del monasterio de Montserrat en Barcelona, y después a los padres carmelitas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Passatge_de_Magarola"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q99484670": {
+   "title": {
+    "en": "Cross of the Hospital de la Santa Creu",
+    "pt": "Cruz do Hospital de la Santa Creu",
+    "es": "Cruz del Hospital de la Santa Creu"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In the middle of the old hospital's courtyard stands a stone cross with a twisted column, six metres tall, in white and pink marble.",
+    "more": "In 1691 money left by a doctor, Onofre Estadella, paid for the sculptor Bernat Vilar to remake it. It was damaged in 1936, during the Civil War, and an exact copy was unveiled in July 1939."
+   },
+   "pt": {
+    "hook": "No meio do pátio do antigo hospital fica uma cruz de pedra com coluna torcida, de seis metros de altura, em mármore branco e rosa.",
+    "more": "Em 1691 o dinheiro deixado por um médico, Onofre Estadella, pagou o escultor Bernat Vilar para refazê-la. Ela foi danificada em 1936, durante a Guerra Civil, e uma cópia exata foi inaugurada em julho de 1939."
+   },
+   "es": {
+    "hook": "En medio del patio del antiguo hospital hay una cruz de piedra con una columna retorcida, de seis metros de altura, en mármol blanco y rosa.",
+    "more": "En 1691 el dinero que dejó un médico, Onofre Estadella, pagó al escultor Bernat Vilar para rehacerla. Sufrió daños en 1936, durante la Guerra Civil, y en julio de 1939 se inauguró una copia exacta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Creu_de_l%27Hospital_de_la_Santa_Creu"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Civil War damage in 1936: serious tone, no guessing question, no political side"
+  },
+  "Q111595170": {
+   "title": {
+    "en": "Col·legi Casp",
+    "pt": "Col·legi Casp",
+    "es": "Colegio Casp"
+   },
+   "style": 2,
+   "address": "Carrer de Casp",
+   "en": {
+    "hook": "Carrer de Casp. This Jesuit school opened on the first of October 1881 with 108 pupils.",
+    "more": "It carries on two older Jesuit schools of the city, Betlem and Cordelles, both on the Rambla until the Jesuits were expelled from Spain in 1767."
+   },
+   "pt": {
+    "hook": "Carrer de Casp. Esta escola jesuíta abriu em primeiro de outubro de 1881 com 108 alunos.",
+    "more": "Ela continua duas escolas jesuítas mais antigas da cidade, Betlem e Cordelles, as duas na Rambla até os jesuítas serem expulsos da Espanha em 1767."
+   },
+   "es": {
+    "hook": "Carrer de Casp. Este colegio jesuita abrió el uno de octubre de 1881 con 108 alumnos.",
+    "more": "Continúa dos colegios jesuitas más antiguos de la ciudad, Betlem y Cordelles, los dos en la Rambla hasta que expulsaron a los jesuitas de España en 1767."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Col%C2%B7legi_Casp"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living school: private Jesuit campus; verify public access before treating as visit stop"
+  },
+  "Q24343802": {
+   "title": {
+    "en": "Casa Beethoven",
+    "pt": "Casa Beethoven",
+    "es": "Casa Beethoven"
+   },
+   "style": 2,
+   "address": "La Rambla, 97",
+   "en": {
+    "hook": "La Rambla, number 97. This shop beside the Virreina palace sells sheet music, and it was founded in 1880 by a music publisher, Rafael Guàrdia.",
+    "more": "He printed music right here and held musical gatherings. In 1916 the new owner, Lluís Gonzaga Jordà, renamed it Casa Beethoven."
+   },
+   "pt": {
+    "hook": "La Rambla, número 97. Esta loja ao lado do palácio da Virreina vende partituras, e foi fundada em 1880 por um editor de música, Rafael Guàrdia.",
+    "more": "Ele imprimia música aqui mesmo e fazia encontros musicais. Em 1916 o novo dono, Lluís Gonzaga Jordà, a rebatizou de Casa Beethoven."
+   },
+   "es": {
+    "hook": "La Rambla, número 97. Esta tienda junto al palacio de la Virreina vende partituras, y la fundó en 1880 un editor de música, Rafael Guàrdia.",
+    "more": "Imprimía música aquí mismo y organizaba tertulias musicales. En 1916 el nuevo dueño, Lluís Gonzaga Jordà, la rebautizó como Casa Beethoven."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Beethoven"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living shop: confirm still open at Rambla 97 before use"
+  }
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "batch": "bcn-r040",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q47170341",
+   "walk_m": 568,
+   "layer": 3,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Martí i Fàbregas",
+     "pt": "Casa Josep Martí i Fàbregas",
+     "es": "Casa Josep Martí i Fàbregas"
+    },
+    "en": {
+     "hook": "On Portaferrissa, the director of Barcelona's Royal College of Surgery rebuilt this house in the 1760s. Who was he?",
+     "more": "Pere Virgili i Ballvé, who bought it in 1764 for 11,600 pounds and rebuilt through 1768. Glazier Francesc Saladriga worked here; Virgili died in the house in 1776."
+    },
+    "pt": {
+     "hook": "Na Portaferrissa, o diretor do Real Colégio de Cirurgia de Barcelona reconstruiu esta casa nos anos 1760. Quem era ele?",
+     "more": "Pere Virgili i Ballvé, que a comprou em 1764 por 11.600 libras e reconstruiu até 1768. O vidraceiro Francesc Saladriga trabalhou aqui; Virgili morreu na casa em 1776."
+    },
+    "es": {
+     "hook": "En Portaferrissa, el director del Real Colegio de Cirugía de Barcelona reconstruyó esta casa en los años 1760. ¿Quién era?",
+     "more": "Pere Virgili i Ballvé, que la compró en 1764 por 11.600 libras y reconstruyó hasta 1768. El vidriero Francesc Saladriga trabajó aquí; Virgili murió en la casa en 1776."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Mart%C3%AD_i_F%C3%A0bregas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q111678945",
+   "walk_m": 571,
+   "layer": 3,
+   "sources_file": "bcn-071.json",
+   "current": {
+    "title": {
+     "en": "Casa Antoni Brugarolas",
+     "pt": "Casa Antoni Brugarolas",
+     "es": "Casa Antoni Brugarolas"
+    },
+    "en": {
+     "hook": "Shopkeeper Antoni Brugarolas bought this Raval plot in 1830 after Calvet's 1790s builds. Who designed the 1838 house?",
+     "more": "Architect Joan Vilà i Geliu, after Brugarolas also won the neighbouring glass-works lot at auction in 1836. His heirs sold to cotton maker Marià Güell in 1858."
+    },
+    "pt": {
+     "hook": "O lojista Antoni Brugarolas comprou este lote do Raval em 1830 após as obras de Calvet. Quem projetou a casa de 1838?",
+     "more": "O arquiteto Joan Vilà i Geliu, depois de Brugarolas também levar o lote da fábrica de vidro em leilão em 1836. Os herdeiros venderam ao tecelão Marià Güell em 1858."
+    },
+    "es": {
+     "hook": "El tendero Antoni Brugarolas compró este solar del Raval en 1830 tras las obras de Calvet. ¿Quién proyectó la casa de 1838?",
+     "more": "El arquitecto Joan Vilà i Geliu, tras ganar Brugarolas también el solar de la fábrica de vidrio en subasta en 1836. Sus herederos lo vendieron al fabricante Marià Güell en 1858."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Antoni_Brugarolas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q127510118",
+   "walk_m": 574,
+   "layer": 2,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Passatge del Patriarca",
+     "pt": "Passatge del Patriarca",
+     "es": "Pasaje del Patriarca"
+    },
+    "en": {
+     "hook": "This passage links Montsió to Portal de l'Àngel over the old Montsió monastery land. Which famous café opened on the ground floor in 1897?",
+     "more": "Els Quatre Gats, promoted by Ramon Casas, Santiago Rusiñol and Miquel Utrillo and run by Pere Romeu until 1903, in Puig i Cadafalch's Casa Martí."
+    },
+    "pt": {
+     "hook": "Este passadiço liga Montsió ao Portal de l'Àngel sobre o antigo mosteiro de Montsió. Qual café famoso abriu no térreo em 1897?",
+     "more": "Els Quatre Gats, promovido por Ramon Casas, Santiago Rusiñol e Miquel Utrillo e dirigido por Pere Romeu até 1903, na Casa Martí de Puig i Cadafalch."
+    },
+    "es": {
+     "hook": "Este pasaje une Montsió con Portal de l'Àngel sobre el antiguo monasterio de Montsió. ¿Qué café famoso abrió en la planta baja en 1897?",
+     "more": "Els Quatre Gats, impulsado por Ramon Casas, Santiago Rusiñol y Miquel Utrillo y regentado por Pere Romeu hasta 1903, en la Casa Martí de Puig i Cadafalch."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Passatge_del_Patriarca"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q6139621",
+   "walk_m": 579,
+   "layer": 2,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Teatre CAPSA",
+     "pt": "Teatre CAPSA",
+     "es": "Teatro CAPSA"
+    },
+    "en": {
+     "hook": "At Pau Claris 134, Pau Garsaball ran an independent theatre from 1969 in the bakers' CAPSA building. Which hit stayed a year?",
+     "more": "El retaule del flautista by Jordi Teixidor. Commercial opening was 20 November 1969 with Alberti's El adefesio directed by Mario Gas; from 1977 it was Cinema CAPSA until 1998."
+    },
+    "pt": {
+     "hook": "Na Pau Claris 134, Pau Garsaball dirigiu teatro independente desde 1969 no prédio CAPSA dos padeiros. Qual sucesso ficou um ano?",
+     "more": "El retaule del flautista de Jordi Teixidor. A abertura comercial foi em 20 de novembro de 1969 com El adefesio de Alberti, direção Mario Gas; de 1977 a 1998 foi Cinema CAPSA."
+    },
+    "es": {
+     "hook": "En Pau Claris 134, Pau Garsaball dirigió teatro independiente desde 1969 en el edificio CAPSA de los panaderos. ¿Qué éxito duró un año?",
+     "more": "El retaule del flautista de Jordi Teixidor. La apertura comercial fue el 20 de noviembre de 1969 con El adefesio de Alberti, dirección Mario Gas; de 1977 a 1998 fue Cinema CAPSA."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_CAPSA",
+     "https://es.wikipedia.org/wiki/Teatro_CAPSA"
+    ],
+    "confidence": "high (ca/es agree on Garsaball and hit play)"
+   }
+  },
+  {
+   "id": "Q28503583",
+   "walk_m": 579,
+   "layer": 2,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Carrer Comtal",
+     "pt": "Carrer Comtal",
+     "es": "Calle Condal"
+    },
+    "en": {
+     "hook": "This commercial cut between Portal de l'Àngel and Via Laietana takes its name from a vanished palace. Which palace?",
+     "more": "The Palau Comtal Menor, or Valldaura, whose walls once lined the street. In Roman times the Montcada aqueduct roughly followed today's Sant Pere Més Alt–Comtal–Magdalenes path to the Porta Praetoria."
+    },
+    "pt": {
+     "hook": "Este corte comercial entre Portal de l'Àngel e Via Laietana toma o nome de um palácio desaparecido. Qual palácio?",
+     "more": "O Palau Comtal Menor, ou Valldaura, cujos muros outrora ladeavam a rua. Em época romana o aqueduto de Montcada seguia grosso modo o traçado Sant Pere Més Alt–Comtal–Magdalenes até a Porta Praetoria."
+    },
+    "es": {
+     "hook": "Este corte comercial entre Portal de l'Àngel y Via Laietana toma el nombre de un palacio desaparecido. ¿Cuál?",
+     "more": "El Palau Comtal Menor, o Valldaura, cuyos muros antaño bordeaban la calle. En época romana el acueducto de Montcada seguía a grandes rasgos el trazado Sant Pere Més Alt–Comtal–Magdalenes hasta la Porta Praetoria."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Calle_Condal"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q47171101",
+   "walk_m": 580,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Palau Vedruna",
+     "pt": "Palácio Vedruna",
+     "es": "Palacio Vedruna"
+    },
+    "en": {
+     "hook": "On Pau Claris and València, the Vedruna palace was built for a Cuban indiana. When did Clos reopen it as a hotel?",
+     "more": "In 1992, for the Olympics, after MBM rebuilt the gutted interior. A first-floor room shows Egyptian art from the Clos Archaeological Foundation."
+    },
+    "pt": {
+     "hook": "No Pau Claris com València, o palácio Vedruna foi construído para uma indiana de Cuba. Quando Clos o reabriu como hotel?",
+     "more": "Em 1992, para as Olimpíadas, depois que a MBM reconstruiu o interior demolido. Uma sala no primeiro andar mostra arte egípcia da Fundação Arqueológica Clos."
+    },
+    "es": {
+     "hook": "En Pau Claris con València, el palacio Vedruna se construyó para una indiana de Cuba. ¿Cuándo Clos lo reabrió como hotel?",
+     "more": "En 1992, para los Juegos, tras reconstruir MBM el interior vaciado. Una sala del primer piso muestra arte egipcio de la Fundación Arqueológica Clos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Vedruna"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel use and Clos collection: verify still present"
+   }
+  },
+  {
+   "id": "Q24345199",
+   "walk_m": 584,
+   "layer": 3,
+   "sources_file": "bcn-038.json",
+   "current": {
+    "title": {
+     "en": "Farmàcia Vilardell",
+     "pt": "Farmàcia Vilardell",
+     "es": "Farmacia Vilardell"
+    },
+    "en": {
+     "hook": "This Pau Claris–Gran Via corner was a pharmacy from 1896. Where did its Modernista furniture go in 2004?",
+     "more": "Donated to Concordia Farmacèutica and moved to the University of Barcelona Science Park for a future Catalan Pharmacy Museum. The shop became a bank branch after Clara Vilardell retired."
+    },
+    "pt": {
+     "hook": "Esta esquina Pau Claris–Gran Via foi farmácia desde 1896. Para onde foi o mobiliário modernista em 2004?",
+     "more": "Doado à Concordia Farmacèutica e levado ao Parque Científico da Universidade de Barcelona para um futuro Museu da Farmácia Catalã. Após a aposentadoria de Clara Vilardell, virou agência bancária."
+    },
+    "es": {
+     "hook": "Esta esquina Pau Claris–Gran Via fue farmacia desde 1896. ¿Adónde fue el mobiliario modernista en 2004?",
+     "more": "Donado a Concordia Farmacèutica y trasladado al Parque Científico de la Universidad de Barcelona para un futuro Museo de la Farmacia Catalana. Tras jubilarse Clara Vilardell, pasó a ser banco."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Vilardell"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "former pharmacy: confirm current ground-floor use before naming a bank"
+   }
+  },
+  {
+   "id": "Q99484807",
+   "walk_m": 585,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Rellotge dels Llums (Via Laietana)",
+     "pt": "Relógio dos Luzes (Via Laietana)",
+     "es": "Reloj de las Luces (Via Laietana)"
+    },
+    "en": {
+     "hook": "Set in the Via Laietana pavement before no. 69, this twin light-clock marks hours with synchronised bulbs. Who commissioned it for New Year 1935?",
+     "more": "Banca Rosés, built by clockmaker Juan Cabrerizo to Joan Baptista Sales's patented design. Green artificial stone holds Hermes, the bank's mark, and Barcelona's arms; a 2018 pact funded rehabilitation."
+    },
+    "pt": {
+     "hook": "Embutido na calçada da Via Laietana diante do nº 69, este relógio luminoso gêmeo marca as horas com lâmpadas sincronizadas. Quem o encomendou para o Ano-Novo de 1935?",
+     "more": "A Banca Rosés, feito pelo relojoeiro Juan Cabrerizo no projeto patenteado de Joan Baptista Sales. Pedra artificial verde traz Hermes, marca do banco, e as armas de Barcelona; um acordo de 2018 financiou a restauração."
+    },
+    "es": {
+     "hook": "Empotrado en la acera de Via Laietana ante el nº 69, este reloj luminoso gemelo marca las horas con bombillas sincronizadas. ¿Quién lo encargó para el Año Nuevo de 1935?",
+     "more": "Banca Rosés, obra del relojero Juan Cabrerizo según el diseño patentado de Joan Baptista Sales. Piedra artificial verdosa lleva a Hermes, marca del banco, y el escudo de Barcelona; un acuerdo de 2018 financió la rehabilitación."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Rellotge_dels_Llums_%28Via_Laietana%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "clock working state after 2018 rehab: verify lights still run before promising them"
+   }
+  },
+  {
+   "id": "Q42911165",
+   "walk_m": 586,
+   "layer": 3,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Casa Carreras",
+     "pt": "Casa Carreras",
+     "es": "Casa Carreras"
+    },
+    "en": {
+     "hook": "This neo-Gothic house on Montsió is attributed to Puig i Cadafalch around 1920. What older site lies under it?",
+     "more": "The former Santa Maria de Montsió monastery grounds, abandoned by Dominican nuns in 1888 and bought by the Martí textile family."
+    },
+    "pt": {
+     "hook": "Esta casa neogótica no Montsió é atribuída a Puig i Cadafalch por volta de 1920. Que sítio antigo fica por baixo?",
+     "more": "Os terrenos do antigo mosteiro de Santa Maria de Montsió, abandonado pelas dominicanas em 1888 e comprado pela família têxtil Martí."
+    },
+    "es": {
+     "hook": "Esta casa neogótica en Montsió se atribuye a Puig i Cadafalch hacia 1920. ¿Qué solar antiguo hay debajo?",
+     "more": "Los terrenos del antiguo monasterio de Santa María de Montesión, abandonado por las dominicas en 1888 y comprado por la familia textil Martí."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Casa_Carreras"
+    ],
+    "confidence": "medium (single Spanish source; attribution stated as such)"
+   }
+  },
+  {
+   "id": "Q136482124",
+   "walk_m": 587,
+   "layer": 3,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Ballès House-Factory",
+     "pt": "Casa-fábrica Ballès",
+     "es": "Casa-fábrica Ballès"
+    },
+    "en": {
+     "hook": "This vanished Raval house-factory sat on Sadurní 13 and Robador 32. Who bought it from the Ballès sisters in 1897?",
+     "more": "Barcelona City Council, which put the 5th district mayor's office there. Weaver Joan Ballès had bought the plot in 1828; Elies Rogent rebuilt the Robador house in 1865."
+    },
+    "pt": {
+     "hook": "Esta casa-fábrica desaparecida do Raval ficava em Sadurní 13 e Robador 32. Quem a comprou das irmãs Ballès em 1897?",
+     "more": "A Câmara de Barcelona, que ali pôs a tenência de alcaidia do 5.º distrito. O tecelão Joan Ballès comprara o solar em 1828; Elies Rogent reconstruiu a casa de Robador em 1865."
+    },
+    "es": {
+     "hook": "Esta casa-fábrica desaparecida del Raval estaba en Sadurní 13 y Robador 32. ¿Quién la compró a las hermanas Ballès en 1897?",
+     "more": "El Ayuntamiento de Barcelona, que puso allí la tenencia de alcaldía del distrito V. El tejedor Joan Ballès compró el solar en 1828; Elies Rogent reconstruyó la casa de Robador en 1865."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Ball%C3%A8s"
+    ],
+    "confidence": "medium (single Catalan source; building demolished)"
+   }
+  },
+  {
+   "id": "Q81100517",
+   "walk_m": 590,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Casa Siscar",
+     "pt": "Casa Siscar",
+     "es": "Casa Siscar"
+    },
+    "en": {
+     "hook": "On Portaferrissa, 22 a Madrid widow of the Mint superintendent bought this house at judicial sale in 1734. Who remade the first-floor balconies from 1754?",
+     "more": "Carpenter Domènec Miró, in a second works campaign after an earlier one in 1736. María Nicasia de Toledo y Lacambra purchased with co-guardian Pedro Rebollar de la Concha."
+    },
+    "pt": {
+     "hook": "Na Portaferrissa, 22 uma viúva madrilenha do superintendente da Casa da Moeda comprou esta casa em hasta em 1734. Quem refez as varandas do primeiro andar a partir de 1754?",
+     "more": "O carpinteiro Domènec Miró, numa segunda campanha após outra em 1736. María Nicasia de Toledo y Lacambra comprou com o cotutor Pedro Rebollar de la Concha."
+    },
+    "es": {
+     "hook": "En Portaferrissa, 22 una viuda madrileña del superintendente de la Casa de la Moneda compró esta casa en subasta en 1734. ¿Quién rehizo los balcones del primer piso desde 1754?",
+     "more": "El carpintero Domènec Miró, en una segunda campaña tras otra de 1736. María Nicasia de Toledo y Lacambra compró con el cotutor Pedro Rebollar de la Concha."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Siscar"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100491",
+   "walk_m": 595,
+   "layer": 3,
+   "sources_file": "bcn-011.json",
+   "current": {
+    "title": {
+     "en": "Casa Picó",
+     "pt": "Casa Picó",
+     "es": "Casa Picó"
+    },
+    "en": {
+     "hook": "On Portaferrissa this house took the Picó name after a 1733 good-faith transfer. Which merchant then became an honoured citizen?",
+     "more": "Ramon Picó i Mir, half-brother of Francesca Picó i Comes. He married into the Guàrdia cloth-shop line; his son Marià later ran several building campaigns here."
+    },
+    "pt": {
+     "hook": "Na Portaferrissa esta casa tomou o nome Picó após uma agnição de boa-fé em 1733. Que mercador virou cidadão honrado?",
+     "more": "Ramon Picó i Mir, meio-irmão de Francesca Picó i Comes. Casou na linha Guàrdia de tecidos; o filho Marià depois promoveu várias obras aqui."
+    },
+    "es": {
+     "hook": "En Portaferrissa esta casa tomó el nombre Picó tras una agnición de buena fe en 1733. ¿Qué mercader llegó a ciudadano honrado?",
+     "more": "Ramon Picó i Mir, hermanastro de Francesca Picó i Comes. Se casó en la línea Guàrdia de paños; su hijo Marià impulsó después varias obras aquí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pic%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q119044848",
+   "walk_m": 601,
+   "layer": 3,
+   "sources_file": "bcn-071.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Miquel Comas",
+     "pt": "Casa-fábrica Miquel Comas",
+     "es": "Casa-fábrica Miquel Comas"
+    },
+    "en": {
+     "hook": "Carpenter Miquel Comas helped open Carrer de Sant Oleguer when the Marquès de Barberà cut new streets. What happened to his corner house-factory?",
+     "more": "Built in the early 1800s at Sant Oleguer and Marquès de Barberà, it went to creditors' auction in 1807 after Comas's bankruptcy. The building later disappeared."
+    },
+    "pt": {
+     "hook": "O carpinteiro Miquel Comas ajudou a abrir o Carrer de Sant Oleguer quando o marquês cortou ruas novas. O que foi da casa-fábrica da esquina?",
+     "more": "Erguida no início do século XIX em Sant Oleguer e Marquès de Barberà, foi a leilão dos credores em 1807 após a falência. O edifício desapareceu depois."
+    },
+    "es": {
+     "hook": "El carpintero Miquel Comas ayudó a abrir el Carrer de Sant Oleguer cuando el marqués abrió calles. ¿Qué fue de su casa-fábrica de esquina?",
+     "more": "Alzada a principios del XIX en Sant Oleguer y Marquès de Barberà, salió a subasta de acreedores en 1807 tras la quiebra. El edificio desapareció después."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Miquel_Comas"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q19367831",
+   "walk_m": 603,
+   "layer": 3,
+   "sources_file": "bcn-066.json",
+   "current": {
+    "title": {
+     "en": "Soler House-Factory",
+     "pt": "Casa-fábrica Soler",
+     "es": "Casa-fábrica Soler"
+    },
+    "en": {
+     "hook": "Carpenter Eulogi Soler built this vanished Raval house-factory on Sant Josep Oriol and Sadurní. What powered the sawmill in 1846?",
+     "more": "A 3 CV steam engine for Antoni Soler i Cia, planned by architect Josep Fontserè i Domènech. By 1863 an elastic-ribbon factory of Ramon Ferreras occupied Sadurní 17."
+    },
+    "pt": {
+     "hook": "O carpinteiro Eulogi Soler ergueu esta casa-fábrica desaparecida do Raval em Sant Josep Oriol e Sadurní. O que movia a serraria em 1846?",
+     "more": "Uma máquina a vapor de 3 CV para Antoni Soler i Cia, projetada pelo arquiteto Josep Fontserè i Domènech. Em 1863 a fábrica de fitas elásticas de Ramon Ferreras ocupava Sadurní 17."
+    },
+    "es": {
+     "hook": "El carpintero Eulogi Soler levantó esta casa-fábrica desaparecida del Raval en Sant Josep Oriol y Sadurní. ¿Qué movía el aserradero en 1846?",
+     "more": "Una máquina de vapor de 3 CV para Antoni Soler i Cia, proyectada por el arquitecto Josep Fontserè i Domènech. En 1863 la fábrica de cintas elásticas de Ramon Ferreras ocupaba Sadurní 17."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Soler"
+    ],
+    "confidence": "medium (single Catalan source; building demolished)"
+   }
+  },
+  {
+   "id": "Q1334899",
+   "walk_m": 607,
+   "layer": 0,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Mercat de la Boqueria",
+     "pt": "Mercado da Boqueria",
+     "es": "Mercado de la Boquería"
+    },
+    "en": {
+     "hook": "Off the Rambla, Sant Josep market covers about 2,583 m² with over 300 stalls. Where did the open-air trade begin?",
+     "more": "At least from the 13th century outside the Boqueria gate, to avoid the goods-entry tax. The covered square rose after the Carmelite convent was disentailed."
+    },
+    "pt": {
+     "hook": "Junto à Rambla, o mercado de Sant Josep cobre cerca de 2.583 m² com mais de 300 barracas. Onde começou o comércio a céu aberto?",
+     "more": "Ao menos desde o século XIII fora do portal da Boqueria, para evitar o imposto de entrada. A praça coberta surgiu após a desamortização do convento carmelita."
+    },
+    "es": {
+     "hook": "Junto a la Rambla, el mercado de Sant Josep cubre unos 2.583 m² con más de 300 puestos. ¿Dónde empezó el comercio al aire libre?",
+     "more": "Al menos desde el siglo XIII fuera de la puerta de la Boquería, para evitar el impuesto de entrada. La plaza cubierta surgió tras la desamortización del convento carmelita."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Mercat_de_la_Boqueria",
+     "https://es.wikipedia.org/wiki/La_Boquer%C3%ADa",
+     "https://en.wikipedia.org/wiki/La_Boqueria"
+    ],
+    "confidence": "high (ca/es/en; ES calls it Catalonia's largest market, CA second after Sant Antoni)"
+   }
+  },
+  {
+   "id": "Q2386124",
+   "walk_m": 609,
+   "layer": 1,
+   "sources_file": "bcn-029.json",
+   "current": {
+    "title": {
+     "en": "Conservatori del Liceu",
+     "pt": "Conservatori del Liceu",
+     "es": "Conservatorio del Liceo"
+    },
+    "en": {
+     "hook": "This private conservatory began in 1837 as the Liceo Filodramático de Montesión. What did the institution open in 1847?",
+     "more": "The Gran Teatre del Liceu. Conservatory and theatre split administratively in 1854 but stayed linked; alumni include Victoria de los Ángeles, Montserrat Caballé and Josep Carreras."
+    },
+    "pt": {
+     "hook": "Este conservatório privado começou em 1837 como Liceo Filodramático de Montesión. O que a instituição inaugurou em 1847?",
+     "more": "O Gran Teatre del Liceu. Conservatório e teatro se separaram administrativamente em 1854 mas seguiram ligados; entre os alunos estão Victoria de los Ángeles, Montserrat Caballé e Josep Carreras."
+    },
+    "es": {
+     "hook": "Este conservatorio privado empezó en 1837 como Liceo Filodramático de Montesión. ¿Qué inauguró la institución en 1847?",
+     "more": "El Gran Teatre del Liceu. Conservatorio y teatro se separaron administrativamente en 1854 pero siguieron ligados; entre los alumnos están Victoria de los Ángeles, Montserrat Caballé y Josep Carreras."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Conservatorio_Superior_de_M%C3%BAsica_del_Liceo"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living school: current seat is Nou de la Rambla 86 (opened 2009); verify address before use"
+   }
+  }
+ ]
+}

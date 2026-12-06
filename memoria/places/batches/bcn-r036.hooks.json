@@ -1,0 +1,409 @@
+{
+ "batch": "bcn-r036",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q5046078": {
+   "title": {
+    "en": "Carrer del Carme",
+    "pt": "Carrer del Carme",
+    "es": "Calle del Carmen"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This Raval street runs from the Rambla to Plaça del Pedró. Long ago it was a country road leading out of the city gate toward the Creu Coberta, near today's Plaça d'Espanya.",
+    "more": "Its name comes from a Carmelite convent, recorded before 1294. The convent was burned in 1835, held the University for a time, and was pulled down in 1876. New streets were opened on its land."
+   },
+   "pt": {
+    "hook": "Esta rua do Raval vai da Rambla até a Plaça del Pedró. Antigamente era um caminho que saía pela porta da muralha em direção à Creu Coberta, perto da atual Plaça d'Espanya.",
+    "more": "O nome vem de um convento carmelita, registrado antes de 1294. O convento foi queimado em 1835, abrigou a Universidade por um tempo e foi demolido em 1876. No terreno abriram ruas novas."
+   },
+   "es": {
+    "hook": "Esta calle del Raval va de la Rambla a la plaza del Pedró. Antiguamente era un camino que salía por la puerta de la muralla hacia la Creu Coberta, cerca de la actual plaza de España.",
+    "more": "Su nombre viene de un convento carmelita, documentado antes de 1294. El convento se quemó en 1835, acogió la Universidad un tiempo y lo derribaron en 1876. En su solar se abrieron calles nuevas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Carme_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Calle_del_Carmen_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q15242247": {
+   "title": {
+    "en": "Plaça de la Vila de Madrid",
+    "pt": "Plaça de la Vila de Madrid",
+    "es": "Plaza de la Vila de Madrid"
+   },
+   "style": 2,
+   "en": {
+    "hook": "From 1588 a convent of Carmelite nuns, Santa Teresa, stood on this square. Its church faced Carrer de la Canuda.",
+    "more": "Next to the church was the crypt where the nuns were buried, from 1852. It held a bone room and sixteen numbered niches in four rows of four. All but two were empty."
+   },
+   "pt": {
+    "hook": "A partir de 1588 um convento de freiras carmelitas, o de Santa Teresa, ficava nesta praça. A igreja dava para o Carrer de la Canuda.",
+    "more": "Ao lado da igreja ficava a cripta onde as freiras eram enterradas, de 1852. Tinha um ossário e dezesseis nichos numerados, em quatro fileiras de quatro. Só dois não estavam vazios."
+   },
+   "es": {
+    "hook": "Desde 1588 un convento de monjas carmelitas, el de Santa Teresa, ocupaba esta plaza. Su iglesia daba a la calle de la Canuda.",
+    "more": "Junto a la iglesia estaba la cripta donde se enterraba a las monjas, de 1852. Tenía un osario y dieciséis nichos numerados, en cuatro filas de cuatro. Solo dos no estaban vacíos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_la_Vila_de_Madrid"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q4504596": {
+   "title": {
+    "en": "Església de Betlem",
+    "pt": "Igreja de Betlem",
+    "es": "Iglesia de Belén"
+   },
+   "style": 2,
+   "address": "La Rambla / Carrer del Carme",
+   "en": {
+    "hook": "Corner of La Rambla and Carrer del Carme. The first church here belonged to a Jesuit college, and a fire destroyed it in 1671.",
+    "more": "The first stone of this new church was laid in April 1681, and Jesuit fathers led the works. When the Jesuits were expelled from Spain in 1767, it became a parish church."
+   },
+   "pt": {
+    "hook": "Esquina de La Rambla com Carrer del Carme. A primeira igreja aqui era de um colégio jesuíta, e um incêndio a destruiu em 1671.",
+    "more": "A primeira pedra desta igreja nova foi posta em abril de 1681, e padres jesuítas dirigiram as obras. Quando os jesuítas foram expulsos da Espanha, em 1767, ela virou igreja paroquial."
+   },
+   "es": {
+    "hook": "Esquina de La Rambla con Carrer del Carme. La primera iglesia de aquí era de un colegio jesuita, y un incendio la destruyó en 1671.",
+    "more": "La primera piedra de esta iglesia nueva se puso en abril de 1681, y padres jesuitas dirigieron las obras. Cuando expulsaron a los jesuitas de España, en 1767, pasó a ser iglesia parroquial."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Iglesia_de_Bel%C3%A9n_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q120123030": {
+   "title": {
+    "en": "Casa Joaquim Mateu Eudal",
+    "pt": "Casa Joaquim Mateu Eudal",
+    "es": "Casa Joaquim Mateu Eudal"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 34",
+   "en": {
+    "hook": "Carrer del Carme, number 34. In 1911 the architect Josep Pujol i Brull gave this older house a new front in the style of the day.",
+    "more": "Look up at the curved top of the front: a round medallion in the middle carries the year 1912. The first and second floors share a glassed bay window in the centre."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 34. Em 1911 o arquiteto Josep Pujol i Brull deu a esta casa mais antiga uma fachada nova, no estilo da época.",
+    "more": "Olhe para o alto da fachada, de linha curva: um medalhão redondo no meio traz o ano de 1912. O primeiro e o segundo andar dividem uma tribuna envidraçada no centro."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 34. En 1911 el arquitecto Josep Pujol i Brull dio a esta casa más antigua una fachada nueva, al estilo de la época.",
+    "more": "Mira el remate curvo de arriba: un medallón redondo en el centro lleva el año 1912. El primer y el segundo piso comparten una tribuna acristalada en el centro."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joaquim_Mateu_Eudal"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15136682": {
+   "title": {
+    "en": "Via Sepulcral Romana",
+    "pt": "Via sepulcral romana",
+    "es": "Vía sepulcral romana"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Below the level of this square, in plain view from the street, is a Roman road lined with tombs from the first to the third century.",
+    "more": "Roman law did not allow burials inside the city, so tombs lined the roads leading out. This was a side road, with graves of ordinary people, slaves and freed slaves, and the tombs are still where they were placed."
+   },
+   "pt": {
+    "hook": "Abaixo do nível desta praça, à vista de quem passa na rua, há uma estrada romana cercada de túmulos, do século um ao três.",
+    "more": "A lei romana não permitia enterros dentro da cidade, então os túmulos ficavam ao longo das estradas de saída. Esta era uma via secundária, com túmulos de gente comum, escravos e libertos, e eles continuam onde foram postos."
+   },
+   "es": {
+    "hook": "Por debajo del nivel de esta plaza, a la vista desde la calle, hay una vía romana flanqueada de tumbas de los siglos uno a tres.",
+    "more": "La ley romana no permitía enterrar dentro de la ciudad, así que las tumbas bordeaban los caminos de salida. Esta era una vía secundaria, con tumbas de gente corriente, esclavos y libertos, y siguen donde las pusieron."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Via_sepulcral_de_la_pla%C3%A7a_de_la_Vila_de_Madrid",
+    "https://es.wikipedia.org/wiki/V%C3%ADa_sepulcral_de_la_plaza_de_la_Villa_de_Madrid",
+    "https://en.wikipedia.org/wiki/Via_Sepulcral_Romana"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q81084267": {
+   "title": {
+    "en": "Casa Pau Vilaregut",
+    "pt": "Casa Pau Vilaregut",
+    "es": "Casa Pau Vilaregut"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 30-32",
+   "en": {
+    "hook": "Carrer del Carme, numbers 30 to 32. A plaque by the door recalls the Ateneu Enciclopèdic Popular, a people's cultural society founded in 1903 that had its home here.",
+    "more": "The plaque was put up for its eightieth anniversary, in 1983. This house is all that survives of a larger group of homes and workshops that reached back to Carrer del Pintor Fortuny."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, números 30 a 32. Uma placa ao lado da porta lembra o Ateneu Enciclopèdic Popular, uma sociedade cultural popular fundada em 1903, que tinha sede aqui.",
+    "more": "A placa foi posta no aniversário de oitenta anos, em 1983. Esta casa é o que resta de um conjunto maior de moradias e oficinas que ia até o Carrer del Pintor Fortuny."
+   },
+   "es": {
+    "hook": "Carrer del Carme, números 30 a 32. Una placa junto a la puerta recuerda el Ateneu Enciclopèdic Popular, una sociedad cultural popular fundada en 1903 que tuvo aquí su sede.",
+    "more": "La placa se puso en su ochenta aniversario, en 1983. Esta casa es lo que queda de un conjunto mayor de viviendas y talleres que llegaba hasta la calle del Pintor Fortuny."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Verthamon-Vilaregut"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113548034": {
+   "title": {
+    "en": "Casa-fàbrica Gassó",
+    "pt": "Casa-fábrica Gassó",
+    "es": "Casa-fábrica Gassó"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau / Carrer de la Riereta",
+   "en": {
+    "hook": "Corner of Carrer de Sant Pau and Carrer de la Riereta. These were orchards until 1802, when a merchant, Antoni Bonaventura Gassó, leased part of them.",
+    "more": "He built a corner house that was also a factory, with a ground floor, a mezzanine and three floors. In 1804 he added another building on Sant Pau. The Riereta building is the one listed today."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer de Sant Pau com Carrer de la Riereta. Isto eram hortas até 1802, quando um comerciante, Antoni Bonaventura Gassó, arrendou uma parte delas.",
+    "more": "Ele construiu na esquina uma casa que também era fábrica, com térreo, sobreloja e três andares. Em 1804 acrescentou outro prédio na Sant Pau. O da Riereta é o que está protegido hoje."
+   },
+   "es": {
+    "hook": "Esquina de Carrer de Sant Pau con Carrer de la Riereta. Esto eran huertos hasta 1802, cuando un comerciante, Antoni Bonaventura Gassó, arrendó una parte.",
+    "more": "Construyó en la esquina una casa que también era fábrica, con planta baja, entresuelo y tres pisos. En 1804 añadió otro edificio en Sant Pau. El de la Riereta es el que está catalogado hoy."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21568886": {
+   "title": {
+    "en": "Casa Epifani de Fortuny",
+    "pt": "Casa Epifani de Fortuny",
+    "es": "Casa Epifani de Fortuny"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 23",
+   "en": {
+    "hook": "Carrer del Carme, number 23. In 1822 a colonial trader from Berga, Josep Jordà, bought a house with an orchard here from the Order of Saint John.",
+    "more": "In 1850 his widow and son sold part of the land to an artillery captain, Epifani de Fortuny. The next year his family had the architect Francesc Daniel Molina design this house."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 23. Em 1822 um comerciante colonial de Berga, Josep Jordà, comprou aqui uma casa com horta da Ordem de São João.",
+    "more": "Em 1850 a viúva e o filho venderam parte do terreno a um capitão de artilharia, Epifani de Fortuny. No ano seguinte a família dele encomendou esta casa ao arquiteto Francesc Daniel Molina."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 23. En 1822 un comerciante colonial de Berga, Josep Jordà, compró aquí una casa con huerto a la Orden de San Juan.",
+    "more": "En 1850 su viuda y su hijo vendieron parte del terreno a un capitán de artillería, Epifani de Fortuny. Al año siguiente su familia encargó esta casa al arquitecto Francesc Daniel Molina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Epifani_de_Fortuny"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q24344978": {
+   "title": {
+    "en": "Former Farmàcia Comabella",
+    "pt": "Antiga Farmàcia Comabella",
+    "es": "Antigua Farmacia Comabella"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 23",
+   "en": {
+    "hook": "Carrer del Carme, number 23. Look up at this old pharmacy: metal branches shaped like bushes wrap the balcony of the mezzanine.",
+    "more": "It opened as the Bethlehem apothecary, with a shop window from 1864. In 1901 Joan Comabella inherited it and had the architect Guillem Busquets redo the inside, with pink and green marble that still survives."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 23. Olhe para cima nesta farmácia antiga: ramos de metal em forma de arbusto envolvem a varanda da sobreloja.",
+    "more": "Ela abriu como a Botica de Belén, com uma vitrine de 1864. Em 1901 Joan Comabella a herdou e pediu ao arquiteto Guillem Busquets que refizesse o interior, com mármore rosa e verde que ainda está lá."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 23. Mira hacia arriba en esta antigua farmacia: unas ramas de metal en forma de arbusto rodean el balcón del entresuelo.",
+    "more": "Abrió como la Botica de Belén, con un escaparate de 1864. En 1901 Joan Comabella la heredó e hizo rehacer el interior al arquitecto Guillem Busquets, con mármol rosa y verde que aún se conserva."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Antiga_Farm%C3%A0cia_Comabella"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living pharmacy: confirm it still trades as Mas i Docampo before use"
+  },
+  "Q11694517": {
+   "title": {
+    "en": "Egyptian Museum of Barcelona",
+    "pt": "Museu Egípcio de Barcelona",
+    "es": "Museo Egipcio de Barcelona"
+   },
+   "style": 2,
+   "address": "Carrer de València",
+   "en": {
+    "hook": "Carrer de València. This was the first museum in Spain devoted to the world of the pharaohs.",
+    "more": "It belongs to the Clos Archaeological Foundation, a private non-profit body, and holds more than eleven hundred pieces from ancient Egypt, with temporary shows and a specialist library."
+   },
+   "pt": {
+    "hook": "Carrer de València. Este foi o primeiro museu da Espanha dedicado ao mundo dos faraós.",
+    "more": "Pertence à Fundação Arqueológica Clos, uma entidade privada sem fins lucrativos, e guarda mais de mil e cem peças do antigo Egito, com exposições temporárias e uma biblioteca especializada."
+   },
+   "es": {
+    "hook": "Carrer de València. Este fue el primer museo de España dedicado al mundo de los faraones.",
+    "more": "Pertenece a la Fundación Arqueológica Clos, una entidad privada sin ánimo de lucro, y guarda más de mil cien piezas del antiguo Egipto, con exposiciones temporales y una biblioteca especializada."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Egipcio_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Egyptian_Museum_of_Barcelona"
+   ],
+   "confidence": "high (es/en; count 1100 vs 1200 noted)",
+   "validity": "private museum hours and ticket: verify before promising access"
+  },
+  "Q24091736": {
+   "title": {
+    "en": "Casa de Convalescència",
+    "pt": "Casa de Convalescència",
+    "es": "Casa de Convalescencia"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 47-49",
+   "en": {
+    "hook": "Carrer del Carme, numbers 47 to 49. This was a house where the sick recovered after the hospital, and its first stone was laid on the twenty-fifth of March 1629.",
+    "more": "War and lack of money held it up, and real work only began in 1655, thanks to wills, above all that of the merchant Pau Ferran. Today it is the home of the Institut d'Estudis Catalans, the Catalan academy."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, números 47 a 49. Esta era uma casa onde os doentes se recuperavam depois do hospital, e a primeira pedra foi posta em vinte e cinco de março de 1629.",
+    "more": "A guerra e a falta de dinheiro atrasaram tudo, e a obra só começou de verdade em 1655, graças a heranças, sobretudo a do comerciante Pau Ferran. Hoje é a sede do Institut d'Estudis Catalans, a academia catalã."
+   },
+   "es": {
+    "hook": "Carrer del Carme, números 47 a 49. Esta era una casa donde los enfermos se recuperaban después del hospital, y su primera piedra se puso el veinticinco de marzo de 1629.",
+    "more": "La guerra y la falta de dinero lo retrasaron, y la obra solo empezó de verdad en 1655, gracias a herencias, sobre todo la del comerciante Pau Ferran. Hoy es la sede del Institut d'Estudis Catalans, la academia catalana."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_de_Convalesc%C3%A8ncia_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q131523003": {
+   "title": {
+    "en": "Casa del Marquès de Julià",
+    "pt": "Casa do Marquès de Julià",
+    "es": "Casa del Marqués de Julià"
+   },
+   "style": 2,
+   "address": "Carrer de Mallorca, 264",
+   "en": {
+    "hook": "Carrer de Mallorca, number 264. The architect Enric Sagnier designed this house in 1909 for Camil Julià, the second Marquis of Julià.",
+    "more": "In 1911 it won the first mention in the city's yearly building contest. That same year a builder added two small towers at the ends of the front, later lost when a modern floor was put on top."
+   },
+   "pt": {
+    "hook": "Carrer de Mallorca, número 264. O arquiteto Enric Sagnier projetou esta casa em 1909 para Camil Julià, o segundo marquês de Julià.",
+    "more": "Em 1911 ela ganhou a primeira menção no concurso anual de edifícios da cidade. No mesmo ano um mestre de obras acrescentou duas torrinhas nas pontas da fachada, perdidas depois quando puseram um andar moderno em cima."
+   },
+   "es": {
+    "hook": "Carrer de Mallorca, número 264. El arquitecto Enric Sagnier proyectó esta casa en 1909 para Camil Julià, el segundo marqués de Julià.",
+    "more": "En 1911 ganó la primera mención en el concurso anual de edificios de la ciudad. Ese mismo año un maestro de obras añadió dos torrecillas en los extremos de la fachada, que se perdieron cuando le pusieron encima un piso moderno."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Marqu%C3%A8s_de_Juli%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124293721": {
+   "title": {
+    "en": "Casa-fàbrica Costa",
+    "pt": "Casa-fábrica Costa",
+    "es": "Casa-fábrica Costa"
+   },
+   "style": 2,
+   "address": "Carrer d'Estruc, 32",
+   "en": {
+    "hook": "Carrer d'Estruc, number 32. Joan Costa made printed cotton cloth, and in 1782 he had his houses on this street and on Carrer de les Moles rebuilt.",
+    "more": "A few months later the neighbours asked for the front to be set back, so carts could turn at the end of the street. By 1783 his factory had twelve looms."
+   },
+   "pt": {
+    "hook": "Carrer d'Estruc, número 32. Joan Costa fabricava tecido de algodão estampado e em 1782 mandou reconstruir suas casas nesta rua e no Carrer de les Moles.",
+    "more": "Poucos meses depois os vizinhos pediram que a fachada recuasse, para as carroças poderem dar a volta no fim da rua. Em 1783 a fábrica dele tinha doze teares."
+   },
+   "es": {
+    "hook": "Carrer d'Estruc, número 32. Joan Costa fabricaba indianas, tela de algodón estampada, y en 1782 hizo reconstruir sus casas en esta calle y en la de les Moles.",
+    "more": "Pocos meses después los vecinos pidieron que la fachada se retirara, para que los carros pudieran dar la vuelta al final de la calle. En 1783 su fábrica tenía doce telares."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Costa"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q263293": {
+   "title": {
+    "en": "Gran Via de les Corts Catalanes",
+    "pt": "Gran Via de les Corts Catalanes",
+    "es": "Gran Via de les Corts Catalanes"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the longest street in Catalonia: thirteen point one kilometres, from Sant Adrià de Besòs to L'Hospitalet.",
+    "more": "In Spain only one street is longer, the Gran Vía de La Manga, and none has more street numbers. On its way it crosses Plaça d'Espanya, Universitat, Catalunya, Tetuan and Glòries."
+   },
+   "pt": {
+    "hook": "Esta é a rua mais longa da Catalunha: treze vírgula um quilômetros, de Sant Adrià de Besòs até L'Hospitalet.",
+    "more": "Na Espanha só uma rua é mais longa, a Gran Vía de La Manga, e nenhuma tem mais números. No caminho ela cruza a Plaça d'Espanya, Universitat, Catalunya, Tetuan e Glòries."
+   },
+   "es": {
+    "hook": "Es la calle más larga de Cataluña: trece coma un kilómetros, de Sant Adrià de Besòs a L'Hospitalet.",
+    "more": "En España solo hay una calle más larga, la Gran Vía de La Manga, y ninguna tiene más números. Por el camino cruza la plaza de España, Universitat, Catalunya, Tetuan y Glòries."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gran_Via_de_les_Corts_Catalanes"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q11944537": {
+   "title": {
+    "en": "Rambla del Raval",
+    "pt": "Rambla del Raval",
+    "es": "Rambla del Raval"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This wide boulevard through the Raval opened on the twenty-first of September 2000. It runs 317 metres, from Carrer de l'Hospital to Carrer de Sant Pau.",
+    "more": "From the eighteenth century the Raval filled with factories and crowded homes. City planners had long imagined cutting wide streets through it, and this boulevard finally opened one."
+   },
+   "pt": {
+    "hook": "Este bulevar largo no Raval foi inaugurado em vinte e um de setembro de 2000. Tem 317 metros, do Carrer de l'Hospital até o Carrer de Sant Pau.",
+    "more": "A partir do século dezoito o Raval se encheu de fábricas e casas apertadas. Os urbanistas sonhavam havia muito tempo em abrir ruas largas no bairro, e este bulevar finalmente abriu uma."
+   },
+   "es": {
+    "hook": "Este bulevar ancho del Raval se inauguró el veintiuno de septiembre de 2000. Mide 317 metros, de la calle del Hospital a la de Sant Pau.",
+    "more": "Desde el siglo dieciocho el Raval se llenó de fábricas y casas apretadas. Los urbanistas llevaban mucho tiempo imaginando calles anchas a través del barrio, y este bulevar por fin abrió una."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Rambla_del_Raval"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q18006799": {
+   "title": {
+    "en": "Sant Francesc de Borja (Betlem)",
+    "pt": "Sant Francesc de Borja (Betlem)",
+    "es": "San Francisco de Borja (Belén)"
+   },
+   "style": 2,
+   "address": "La Rambla / Carrer del Carme",
+   "en": {
+    "hook": "Corner of La Rambla and Carrer del Carme. To the right of the church's main door stands a stone saint from 1690, Francis Borgia, a Jesuit leader.",
+    "more": "In his left hand he holds a holy book with a skull on it, and he raises his right arm toward the sky. Across the door is his partner, Ignatius of Loyola. Both are credited to the sculptor Andreu Sala."
+   },
+   "pt": {
+    "hook": "Esquina de La Rambla com Carrer del Carme. À direita da porta principal da igreja fica um santo de pedra de 1690, Francisco de Borja, um líder jesuíta.",
+    "more": "Na mão esquerda ele segura um livro sagrado com uma caveira em cima, e ergue o braço direito para o céu. Do outro lado da porta está o par dele, Inácio de Loyola. Os dois são atribuídos ao escultor Andreu Sala."
+   },
+   "es": {
+    "hook": "Esquina de La Rambla con Carrer del Carme. A la derecha de la puerta principal de la iglesia hay un santo de piedra de 1690, Francisco de Borja, un líder jesuita.",
+    "more": "En la mano izquierda sostiene un libro sagrado con una calavera encima, y levanta el brazo derecho hacia el cielo. Al otro lado de la puerta está su pareja, Ignacio de Loyola. Las dos se atribuyen al escultor Andreu Sala."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sant_Francesc_de_Borja_%28esgl%C3%A9sia_de_Betlem%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

@@ -1,0 +1,474 @@
+{
+ "batch": "bcn-r037",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q18006840",
+   "walk_m": 502,
+   "layer": 3,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Sant Ignasi de Loiola (Betlem)",
+     "pt": "Sant Ignasi de Loiola (Betlem)",
+     "es": "San Ignacio de Loyola (Belén)"
+    },
+    "en": {
+     "hook": "Left of Betlem's main door stands Ignatius of Loyola, attributed with Francesc de Borja to sculptor Andreu Sala. When did Sala live?",
+     "more": "About 1627–1700. The pair flanks the Jesuit church façade dedicated to the order's founder and its third superior general."
+    },
+    "pt": {
+     "hook": "À esquerda da porta principal de Betlem está Inácio de Loyola, atribuído com Francesc de Borja ao escultor Andreu Sala. Quando viveu Sala?",
+     "more": "Por volta de 1627–1700. O par flanqueia a fachada da igreja jesuíta dedicada ao fundador da ordem e ao seu terceiro superior geral."
+    },
+    "es": {
+     "hook": "A la izquierda de la puerta principal de Belén está Ignacio de Loyola, atribuido con Francesc de Borja al escultor Andreu Sala. ¿Cuándo vivió Sala?",
+     "more": "Hacia 1627–1700. La pareja flanquea la fachada de la iglesia jesuita dedicada al fundador de la orden y a su tercer superior general."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Sant_Ignasi_de_Loiola_%28esgl%C3%A9sia_de_Betlem%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q118976714",
+   "walk_m": 503,
+   "layer": 3,
+   "sources_file": "bcn-074.json",
+   "current": {
+    "title": {
+     "en": "Casa Pere Prats",
+     "pt": "Casa Pere Prats",
+     "es": "Casa Pere Prats"
+    },
+    "en": {
+     "hook": "Merchant Pere Prats rebuilt Sant Pau 85 in 1851 around a yard: street flats and an inner factory wing. What collection did his heir keep here?",
+     "more": "Joan Prats i Rodés's ceramics and glass—Mudéjar tiles, Italian, French, German and Alcora pieces—called one of Spain's notable private holdings in 1895. The house later vanished."
+    },
+    "pt": {
+     "hook": "O comerciante Pere Prats reconstruiu o Sant Pau 85 em 1851 em torno de um pátio: moradias na rua e fábrica no interior. Que coleção o herdeiro guardava aqui?",
+     "more": "A de cerâmica e vidro de Joan Prats i Rodés—azulejos mudéjares, peças italianas, francesas, alemãs e de Alcora—citada em 1895 como das notáveis da Espanha. A casa depois sumiu."
+    },
+    "es": {
+     "hook": "El comerciante Pere Prats reconstruyó Sant Pau 85 en 1851 en torno a un patio: viviendas a la calle y fábrica al fondo. ¿Qué colección guardaba aquí su heredero?",
+     "more": "La de cerámica y vidrio de Joan Prats i Rodés—azulejos mudéjares, piezas italianas, francesas, alemanas y de Alcora—citada en 1895 como de las notables de España. La casa luego desapareció."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pere_Prats"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q114996636",
+   "walk_m": 503,
+   "layer": 3,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Coy i López",
+     "pt": "Casa-fábrica Coy i López",
+     "es": "Casa-fábrica Coy i López"
+    },
+    "en": {
+     "hook": "On vanished Sant Jeroni 13, carpenter Andreu Coy built a four-storey house after 1828. Who first held the Cadena-front plot before him?",
+     "more": "Nail-maker Simó Puxant, who soon passed it by agnició to Coy. Coy then leased a Sant Jeroni parcel in 1830 and sought leave to build there too."
+    },
+    "pt": {
+     "hook": "Na desaparecida Sant Jeroni 13, o carpinteiro Andreu Coy ergueu casa de quatro pisos após 1828. Quem teve antes o lote com frente à Cadena?",
+     "more": "O craveiro Simó Puxant, que logo o passou por agnição a Coy. Coy depois arrendou um lote em Sant Jeroni em 1830 e pediu licença para construir ali também."
+    },
+    "es": {
+     "hook": "En la desaparecida Sant Jeroni 13, el carpintero Andreu Coy levantó una casa de cuatro pisos tras 1828. ¿Quién tuvo antes el solar con frente a Cadena?",
+     "more": "El clavetero Simó Puxant, que pronto lo pasó por agnición a Coy. Coy luego arrendó una parcela en Sant Jeroni en 1830 y pidió permiso para construir allí también."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Coy_i_L%C3%B3pez"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q44842633",
+   "walk_m": 505,
+   "layer": 3,
+   "sources_file": "bcn-051.json",
+   "current": {
+    "title": {
+     "en": "College of Surgery building",
+     "pt": "Edifício do Colégio de Cirurgia",
+     "es": "Edificio del Colegio de Cirugía"
+    },
+    "en": {
+     "hook": "Barcelona's Royal College of Surgery was founded by royal order in 1760 under surgeon Pere Virgili. Who designed the seat?",
+     "more": "Madrid architect Ventura Rodríguez in 1761. Built 1762–1764, it has housed the Royal Academy of Medicine of Catalonia since 1929."
+    },
+    "pt": {
+     "hook": "O Real Colégio de Cirurgia de Barcelona foi fundado por ordem real em 1760 sob o cirurgião Pere Virgili. Quem projetou a sede?",
+     "more": "O arquiteto madrileño Ventura Rodríguez em 1761. Construído em 1762–1764, abriga a Real Academia de Medicina da Catalunha desde 1929."
+    },
+    "es": {
+     "hook": "El Real Colegio de Cirugía de Barcelona se fundó por real orden en 1760 bajo el cirujano Pere Virgili. ¿Quién diseñó la sede?",
+     "more": "El arquitecto madrileño Ventura Rodríguez en 1761. Construido en 1762–1764, alberga la Real Academia de Medicina de Cataluña desde 1929."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_del_Col%C2%B7legi_de_Cirurgia"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q65212436",
+   "walk_m": 506,
+   "layer": 3,
+   "sources_file": "bcn-007.json",
+   "current": {
+    "title": {
+     "en": "Casa del Bacalao",
+     "pt": "Casa del Bacalao",
+     "es": "Casa del Bacalao"
+    },
+    "en": {
+     "hook": "Comtal 8 first opened as a photo shop in 1935. What arrived in 1983?",
+     "more": "A salt-cod shop. The white-and-blue wood front and small tiled interior still mark the left-hand ground-floor unit."
+    },
+    "pt": {
+     "hook": "Comtal 8 abriu primeiro como loja de fotografia em 1935. O que chegou em 1983?",
+     "more": "Uma bacalhauaria. A frente de madeira branca e azul e o interior azulejado ainda marcam o local à esquerda da porta."
+    },
+    "es": {
+     "hook": "Comtal 8 abrió primero como tienda de fotografía en 1935. ¿Qué llegó en 1983?",
+     "more": "Una bacalanería. El frente de madera blanco y azul y el interior alicatado aún marcan el local a la izquierda de la puerta."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Bacalao"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living salt-cod shop: confirm it is still open at Comtal 8 before use"
+   }
+  },
+  {
+   "id": "Q541163",
+   "walk_m": 509,
+   "layer": 1,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Palau Moja",
+     "pt": "Palau Moja",
+     "es": "Palacio Moja"
+    },
+    "en": {
+     "hook": "This neoclassical palace on Portaferrissa and the Rambla sits where a medieval Porta Ferrissa tower stood. Who built it in 1774?",
+     "more": "The Marquis of Moja and María Luisa de Copons, with architect Josep Mas i Dordal. It now houses the Generalitat's Directorate-General for Cultural Heritage."
+    },
+    "pt": {
+     "hook": "Este palácio neoclássico na Portaferrissa com a Rambla ocupa o lugar de uma torre da Porta Ferrissa medieval. Quem o ergueu em 1774?",
+     "more": "O marquês de Moja e María Luisa de Copons, com o arquiteto Josep Mas i Dordal. Hoje abriga a Direção-Geral do Patrimônio Cultural da Generalitat."
+    },
+    "es": {
+     "hook": "Este palacio neoclásico en Portaferrissa y la Rambla ocupa el lugar de una torre de la Porta Ferrissa medieval. ¿Quién lo levantó en 1774?",
+     "more": "El marqués de Moja y María Luisa de Copons, con el arquitecto Josep Mas i Dordal. Hoy alberga la Dirección General del Patrimonio Cultural de la Generalitat."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Moja",
+     "https://es.wikipedia.org/wiki/Palacio_Moja"
+    ],
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "Q115009989",
+   "walk_m": 509,
+   "layer": 3,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Miquel Capdevila",
+     "pt": "Casa-fábrica Miquel Capdevila",
+     "es": "Casa-fábrica Miquel Capdevila"
+    },
+    "en": {
+     "hook": "On vanished Cadena 16, spinner Miquel Capdevila built a house-factory in 1828. How many berguedana machines did the 1829 roll list?",
+     "more": "Ten, at old Cadena 60. By 1842 the Guía de forasteros still listed his cotton spinning and weaving at modern number 16; he later sold to Miquel Mata i Marquès."
+    },
+    "pt": {
+     "hook": "Na desaparecida Cadena 16, o fiandeiro Miquel Capdevila ergueu uma casa-fábrica em 1828. Quantas máquinas berguedanas constavam no rol de 1829?",
+     "more": "Dez, no antigo Cadena 60. Em 1842 a Guía de forasteros ainda listava sua fiação e tecelagem de algodão no nº 16 moderno; depois vendeu a Miquel Mata i Marquès."
+    },
+    "es": {
+     "hook": "En la desaparecida Cadena 16, el hilador Miquel Capdevila levantó una casa-fábrica en 1828. ¿Cuántas máquinas berguedanas figuraban en el padrón de 1829?",
+     "more": "Diez, en el antiguo Cadena 60. En 1842 la Guía de forasteros aún listaba su hilatura y tejidos de algodón en el nº 16 moderno; luego vendió a Miquel Mata i Marquès."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Miquel_Capdevila"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q19367820",
+   "walk_m": 512,
+   "layer": 3,
+   "sources_file": "bcn-075.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Dardé, Cabañes i Oliveras",
+     "pt": "Casa-fábrica Dardé, Cabañes i Oliveras",
+     "es": "Casa-fábrica Dardé, Cabañes i Oliveras"
+    },
+    "en": {
+     "hook": "By 1843 this Sant Pau house-factory already ran a 24 CV Hall of Dartford steam engine. What attack hit the stair in 1885?",
+     "more": "A dynamite bomb that tore down stairs, opened a wall breach and shattered every pane. Owners Dardé, Cabañes and Oliveras had built from a ruined orchard in 1841; the complex is gone."
+    },
+    "pt": {
+     "hook": "Em 1843 esta casa-fábrica de Sant Pau já tinha um vapor Hall de Dartford de 24 CV. Que atentado atingiu a escada em 1885?",
+     "more": "Uma bomba de dinamite que derrubou a escada, abriu brecha na parede e estilhaçou todos os vidros. Dardé, Cabañes e Oliveras tinham construído desde 1841; o conjunto sumiu."
+    },
+    "es": {
+     "hook": "En 1843 esta casa-fábrica de Sant Pau ya tenía un vapor Hall de Dartford de 24 CV. ¿Qué atentado golpeó la escalera en 1885?",
+     "more": "Una bomba de dinamita que derribó la escalera, abrió brecha en el muro y hizo añicos todos los cristales. Dardé, Cabañes y Oliveras habían construido desde 1841; el conjunto desapareció."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dard%C3%A9%2C_Caba%C3%B1es_i_Oliveras"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q21568888",
+   "walk_m": 514,
+   "layer": 3,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Piña",
+     "pt": "Casa Francesc Piña",
+     "es": "Casa Francesc Piña"
+    },
+    "en": {
+     "hook": "Josep Fontserè designed this Rambla–Carme corner for Francesc Piña in 1850. What jeweller later made the ground floor famous?",
+     "more": "El Regulador, opened by Joan Boix in 1895 and remade in Modernista style by Josep Bori and Salvador Alarma in 1911; that sumptuous shop fit was lost before the Civil War."
+    },
+    "pt": {
+     "hook": "Josep Fontserè projetou este canto Rambla–Carme para Francesc Piña em 1850. Que joalheria depois tornou o térreo famoso?",
+     "more": "El Regulador, aberta por Joan Boix em 1895 e refeita em estilo modernista por Josep Bori e Salvador Alarma em 1911; essa loja suntuosa se perdeu antes da Guerra Civil."
+    },
+    "es": {
+     "hook": "Josep Fontserè diseñó esta esquina Rambla–Carme para Francesc Piña en 1850. ¿Qué joyería hizo famoso después el bajo?",
+     "more": "El Regulador, abierta por Joan Boix en 1895 y rehecha en estilo modernista por Josep Bori y Salvador Alarma en 1911; esa tienda suntuosa se perdió antes de la Guerra Civil."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Pi%C3%B1a"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q114988586",
+   "walk_m": 515,
+   "layer": 3,
+   "sources_file": "bcn-069.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Olivé",
+     "pt": "Casa-fábrica Olivé",
+     "es": "Casa-fábrica Olivé"
+    },
+    "en": {
+     "hook": "Cotton spinner Antoni Olivé built a house-factory on Cadena and Sant Martí in 1828. Who drew the first two-storey plans?",
+     "more": "Master builder Josep Pedrerol. Two months later Olivé sought a third floor by the same author; the Napoleonic war had delayed this Martí-family street grid."
+    },
+    "pt": {
+     "hook": "O fiandeiro Antoni Olivé ergueu uma casa-fábrica em Cadena e Sant Martí em 1828. Quem desenhou os primeiros planos de dois andares?",
+     "more": "O mestre de obras Josep Pedrerol. Dois meses depois Olivé pediu um terceiro piso pelo mesmo autor; a guerra napoleônica atrasara essa malha da família Martí."
+    },
+    "es": {
+     "hook": "El hilador Antoni Olivé levantó una casa-fábrica en Cadena y Sant Martí en 1828. ¿Quién dibujó los primeros planos de dos pisos?",
+     "more": "El maestro de obras Josep Pedrerol. Dos meses después Olivé pidió un tercer piso del mismo autor; la guerra napoleónica había retrasado esa trama de la familia Martí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Oliv%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q47171079",
+   "walk_m": 519,
+   "layer": 2,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Cases Pascual i Pons",
+     "pt": "Cases Pascual i Pons",
+     "es": "Casas Pascual i Pons"
+    },
+    "en": {
+     "hook": "Passeig de Gràcia 2–4 is a twin pair by Enric Sagnier for siblings Alexandre and Isidra Pons. When were they built?",
+     "more": "Between 1890 and 1891. Long seat of Catalana Occident, still the owner; major façade work in 1984 and again finished in 2023."
+    },
+    "pt": {
+     "hook": "Passeig de Gràcia 2–4 é um par gêmeo de Enric Sagnier para os irmãos Alexandre e Isidra Pons. Quando foram construídas?",
+     "more": "Entre 1890 e 1891. Longa sede da Catalana Occident, ainda proprietária; grande obra de fachada em 1984 e outra concluída em 2023."
+    },
+    "es": {
+     "hook": "Passeig de Gràcia 2–4 es un par gemelo de Enric Sagnier para los hermanos Alexandre e Isidra Pons. ¿Cuándo se construyeron?",
+     "more": "Entre 1890 y 1891. Larga sede de Catalana Occident, aún propietaria; gran obra de fachada en 1984 y otra terminada en 2023."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Pascual_i_Pons"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "insurance HQ and ground-floor uses change: verify current tenants before use"
+   }
+  },
+  {
+   "id": "Q19256289",
+   "walk_m": 519,
+   "layer": 2,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Casa Vilà",
+     "pt": "Casa Vilà",
+     "es": "Casa Vilà"
+    },
+    "en": {
+     "hook": "Girona 46 is a stone Eixample house with a sinuous central pediment. Who designed it for Ramon Vilà i Costa?",
+     "more": "Architect Joan Maymó i Cabanellas: project 1913, finished 1916. Ground floor opens in three segmental portals; a continuous balcony with central tribune marks the main floor."
+    },
+    "pt": {
+     "hook": "Girona 46 é uma casa de pedra do Eixample com frontão central sinuoso. Quem a projetou para Ramon Vilà i Costa?",
+     "more": "O arquiteto Joan Maymó i Cabanellas: projeto em 1913, acabada em 1916. O rés-do-chão abre em três portais rebaixados; um balcão contínuo com tribuna central marca o principal."
+    },
+    "es": {
+     "hook": "Girona 46 es una casa de piedra del Eixample con frontón central sinuoso. ¿Quién la diseñó para Ramon Vilà i Costa?",
+     "more": "El arquitecto Joan Maymó i Cabanellas: proyecto en 1913, acabada en 1916. La planta baja abre en tres portales rebajados; un balcón corrido con tribuna central marca el principal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Vil%C3%A0_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47171099",
+   "walk_m": 519,
+   "layer": 2,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Església del Sagrat Cor de Jesús",
+     "pt": "Igreja do Sagrat Cor de Jesús",
+     "es": "Iglesia del Sagrado Corazón de Jesús"
+    },
+    "en": {
+     "hook": "This Casp church sits in the Col·legi Casp-Sagrat Cor complex. Who finished the dome in 1889?",
+     "more": "Joan Martorell and Camil Oliveras began works in late 1883; after both died, Enric Sagnier took over the finishing in 1906. Style mixes neo-Byzantine and neo-Romanesque."
+    },
+    "pt": {
+     "hook": "Esta igreja de Casp fica no complexo do Col·legi Casp-Sagrat Cor. Quem terminou a cúpula em 1889?",
+     "more": "Joan Martorell e Camil Oliveras iniciaram as obras no fim de 1883; após a morte de ambos, Enric Sagnier assumiu os acabamentos em 1906. Estilo entre neobizantino e neorromânico."
+    },
+    "es": {
+     "hook": "Esta iglesia de Casp está en el conjunto del Col·legi Casp-Sagrat Cor. ¿Quién terminó la cúpula en 1889?",
+     "more": "Joan Martorell y Camil Oliveras iniciaron las obras a fines de 1883; tras morir ambos, Enric Sagnier asumió los acabados en 1906. Estilo entre neobizantino y neorrománico."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_del_Sagrat_Cor_de_Jes%C3%BAs_%28Eixample%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19256315",
+   "walk_m": 519,
+   "layer": 2,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Cases Cabot",
+     "pt": "Cases Cabot",
+     "es": "Casas Cabot"
+    },
+    "en": {
+     "hook": "Roger de Llúria 8–14 is a pair of «siamese» houses by Vilaseca on different plots. What covers the wider façade at 12–14?",
+     "more": "A sgraffito of white flowers on a reddish ground, cut by flower-decorated balconies and broad tribunes near the party walls."
+    },
+    "pt": {
+     "hook": "Roger de Llúria 8–14 é um par de casas «siamesas» de Vilaseca em solares diferentes. O que cobre a fachada mais larga no 12–14?",
+     "more": "Um esgrafito de flores brancas sobre fundo avermelhado, cortado por balcões florais e tribunas largas junto às empenas."
+    },
+    "es": {
+     "hook": "Roger de Llúria 8–14 es un par de casas «siamesas» de Vilaseca en solares distintos. ¿Qué cubre la fachada más ancha en el 12–14?",
+     "more": "Un esgrafiado de flores blancas sobre fondo rojizo, recortado por balcones florales y amplias tribunas junto a las medianeras."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Cabot"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47169739",
+   "walk_m": 519,
+   "layer": 3,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Casa Maria Robert",
+     "pt": "Casa Maria Robert",
+     "es": "Casa Maria Robert"
+    },
+    "en": {
+     "hook": "Gran Via 684 wears an eclectic façade with diamond-point rusticated pilasters. Which year sits on the central sculpted shield?",
+     "more": "1890. Salvador Vinyals designed it in 1888 for Emília Artés; a lantern crowns the large central semicircular pediment."
+    },
+    "pt": {
+     "hook": "Gran Via 684 tem fachada eclética com pilastras de almofadado em ponta de diamante. Que ano aparece no escudo central esculpido?",
+     "more": "1890. Salvador Vinyals a projetou em 1888 para Emília Artés; um lanternim coroa o grande frontão semicircular central."
+    },
+    "es": {
+     "hook": "Gran Via 684 luce fachada ecléctica con pilastras de almohadillado en punta de diamante. ¿Qué año figura en el escudo central esculpido?",
+     "more": "1890. Salvador Vinyals la proyectó en 1888 para Emília Artés; un linternón corona el gran frontón semicircular central."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Maria_Robert"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q135919407",
+   "walk_m": 522,
+   "layer": 3,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Pujadas House-Factory",
+     "pt": "Casa-fábrica Pujadas",
+     "es": "Casa-fábrica Pujadas"
+    },
+    "en": {
+     "hook": "Machine carpenter Antoni Pujadas built this vanished Cadena–Sadurní house-factory from 1827. Who bought it for 11,000 pounds in 1839?",
+     "more": "Cotton spinner Josep Urell, while Maria Pujadas kept her dwelling part. Pujadas had earlier helped build a steam engine for Jacint Ramon under Francesc Santponç."
+    },
+    "pt": {
+     "hook": "O carpinteiro-maquinista Antoni Pujadas ergueu esta casa-fábrica desaparecida em Cadena–Sadurní a partir de 1827. Quem a comprou por 11.000 libras em 1839?",
+     "more": "O fiandeiro de algodão Josep Urell, enquanto Maria Pujadas ficou com a parte de moradia. Pujadas antes ajudara a construir um vapor para Jacint Ramon sob Francesc Santponç."
+    },
+    "es": {
+     "hook": "El carpintero maquinista Antoni Pujadas alzó esta casa-fábrica desaparecida en Cadena–Sadurní desde 1827. ¿Quién la compró por 11.000 libras en 1839?",
+     "more": "El hilador de algodón Josep Urell, mientras Maria Pujadas se quedó con la parte de vivienda. Pujadas había ayudado antes a construir un vapor para Jacint Ramon bajo Francesc Santponç."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pujadas"
+    ],
+    "confidence": "medium (single Catalan source; building demolished)"
+   }
+  }
+ ]
+}

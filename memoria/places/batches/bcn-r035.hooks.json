@@ -1,0 +1,422 @@
+{
+ "batch": "bcn-r035",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q47170477": {
+   "title": {
+    "en": "Casa Olano",
+    "pt": "Casa Olano",
+    "es": "Casa Olano"
+   },
+   "style": 2,
+   "address": "Passeig de Gràcia, 60",
+   "en": {
+    "hook": "Passeig de Gràcia, number 60. A master builder, Tiberi Sabater, drew this house in 1882 for a shipowner from Bilbao.",
+    "more": "The shipowner was José Antonio de Olano, father of the first Count of Fígols. Look at the front: six vertical lines of windows crossed by strong horizontal bands, with a rich crown on top."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia, número 60. Um mestre de obras, Tiberi Sabater, desenhou esta casa em 1882 para um armador de Bilbao.",
+    "more": "O armador era José Antonio de Olano, pai do primeiro conde de Fígols. Olhe a fachada: seis linhas verticais de janelas cortadas por faixas horizontais fortes, com um coroamento rico no alto."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia, número 60. Un maestro de obras, Tiberi Sabater, dibujó esta casa en 1882 para un naviero de Bilbao.",
+    "more": "El naviero era José Antonio de Olano, padre del primer conde de Fígols. Mira la fachada: seis líneas verticales de ventanas cruzadas por fuertes franjas horizontales, con un rico remate arriba."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Olano"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47170387": {
+   "title": {
+    "en": "Casa Marcel·lí Lluís Oriol",
+    "pt": "Casa Marcel·lí Lluís Oriol",
+    "es": "Casa Marcel·lí Lluís Oriol"
+   },
+   "style": 2,
+   "address": "Carrer del Doctor Dou / Carrer del Pintor Fortuny",
+   "en": {
+    "hook": "Corner of Carrer del Doctor Dou and Carrer del Pintor Fortuny. This house went up in 1875 on what had been the garden of an older house on Carrer del Carme.",
+    "more": "Marcel·lí Lluís Oriol ordered it from the master builder Ramon Soriano. Look at the big street door: it was the carriage entrance, and it reaches halfway up the mezzanine."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer del Doctor Dou com Carrer del Pintor Fortuny. Esta casa foi erguida em 1875 onde antes ficava o jardim de uma casa mais antiga do Carrer del Carme.",
+    "more": "Marcel·lí Lluís Oriol encomendou a obra ao mestre de obras Ramon Soriano. Repare no portão grande: era a entrada das carruagens e chega até a metade da sobreloja."
+   },
+   "es": {
+    "hook": "Esquina de Carrer del Doctor Dou con Carrer del Pintor Fortuny. Esta casa se levantó en 1875 donde antes estaba el jardín de una casa más antigua de la calle del Carme.",
+    "more": "Marcel·lí Lluís Oriol se la encargó al maestro de obras Ramon Soriano. Fíjate en el gran portal: era la entrada de carruajes y llega hasta la mitad del entresuelo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Marcel%C2%B7l%C3%AD_Llu%C3%ADs_Oriol"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q127164606": {
+   "title": {
+    "en": "Hotel Majestic",
+    "pt": "Hotel Majestic",
+    "es": "Hotel Majestic"
+   },
+   "style": 2,
+   "address": "Passeig de Gràcia / Carrer de València",
+   "en": {
+    "hook": "Corner of Passeig de Gràcia and Carrer de València. This hotel opened in April 1918 as the Majestic Hotel Inglaterra.",
+    "more": "In 1940 the name was cut to just Majestic. The poet Antonio Machado spent his last days in Spain here before leaving for Collioure, in France. Picasso, Miró and Hemingway also stayed here."
+   },
+   "pt": {
+    "hook": "Esquina de Passeig de Gràcia com Carrer de València. Este hotel abriu em abril de 1918 com o nome de Majestic Hotel Inglaterra.",
+    "more": "Em 1940 o nome ficou só Majestic. O poeta Antonio Machado passou aqui os últimos dias na Espanha antes de partir para Collioure, na França. Picasso, Miró e Hemingway também se hospedaram aqui."
+   },
+   "es": {
+    "hook": "Esquina de Passeig de Gràcia con Carrer de València. Este hotel abrió en abril de 1918 con el nombre de Majestic Hotel Inglaterra.",
+    "more": "En 1940 el nombre se quedó en Majestic a secas. El poeta Antonio Machado pasó aquí sus últimos días en España antes de irse a Collioure, en Francia. Picasso, Miró y Hemingway también se alojaron aquí."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hotel_Majestic_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Hotel_Majestic_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Hotel_Majestic_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en; celebrity list partly unsourced in es—use shared names)",
+   "validity": "operating luxury hotel: confirm access rules before promising entry"
+  },
+  "Q6747848": {
+   "title": {
+    "en": "Mandarin Oriental, Barcelona",
+    "pt": "Mandarin Oriental, Barcelona",
+    "es": "Mandarin Oriental, Barcelona"
+   },
+   "style": 2,
+   "address": "Passeig de Gràcia",
+   "en": {
+    "hook": "Passeig de Gràcia. This hotel opened in November 2009 inside a building from the middle of the twentieth century.",
+    "more": "The designer Patricia Urquiola shaped the interiors, together with the architects Carlos Ferrater and Joan Trias de Bes. One of its restaurants, Moments, is run by the chef Carme Ruscalleda."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia. Este hotel abriu em novembro de 2009 dentro de um prédio de meados do século vinte.",
+    "more": "A designer Patricia Urquiola criou os interiores, junto com os arquitetos Carlos Ferrater e Joan Trias de Bes. Um dos restaurantes, o Moments, é comandado pela chef Carme Ruscalleda."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia. Este hotel abrió en noviembre de 2009 dentro de un edificio de mediados del siglo veinte.",
+    "more": "La diseñadora Patricia Urquiola creó los interiores, junto a los arquitectos Carlos Ferrater y Joan Trias de Bes. Uno de sus restaurantes, Moments, lo dirige la chef Carme Ruscalleda."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mandarin_Oriental%2C_Barcelona"
+   ],
+   "confidence": "medium (single English source)",
+   "validity": "living hotel and restaurants: confirm still operating and Moments still on site before use"
+  },
+  "Q11951614": {
+   "title": {
+    "en": "Cottet thermometer",
+    "pt": "Termômetro Cottet",
+    "es": "Termómetro Cottet"
+   },
+   "style": 2,
+   "address": "Avinguda del Portal de l'Àngel, 40",
+   "en": {
+    "hook": "Avinguda del Portal de l'Àngel, number 40. Look up: a giant electronic thermometer climbs the front of the old Cottet optician's shop.",
+    "more": "It starts four metres above the street and rises to twenty-four. It weighs two tonnes and shows from minus five to forty-two degrees with red bulbs. Constantí Cottet founded the shop in 1902."
+   },
+   "pt": {
+    "hook": "Avinguda del Portal de l'Àngel, número 40. Olhe para cima: um termômetro eletrônico gigante sobe pela fachada da antiga ótica Cottet.",
+    "more": "Ele começa a quatro metros do chão e vai até vinte e quatro. Pesa duas toneladas e marca de menos cinco a quarenta e dois graus com lâmpadas vermelhas. Constantí Cottet fundou a loja em 1902."
+   },
+   "es": {
+    "hook": "Avinguda del Portal de l'Àngel, número 40. Mira hacia arriba: un termómetro electrónico gigante sube por la fachada de la antigua óptica Cottet.",
+    "more": "Empieza a cuatro metros del suelo y llega hasta los veinticuatro. Pesa dos toneladas y marca de menos cinco a cuarenta y dos grados con bombillas rojas. Constantí Cottet fundó la tienda en 1902."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Term%C3%B2metre_Cottet"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "street fitting on a former optics shop façade: confirm the thermometer still works before use"
+  },
+  "Q2101038": {
+   "title": {
+    "en": "Sant Pau del Camp",
+    "pt": "Sant Pau del Camp",
+    "es": "Sant Pau del Camp"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau",
+   "en": {
+    "hook": "Carrer de Sant Pau. This old Benedictine monastery is one of the best-kept Romanesque buildings in the city, and its name means Saint Paul of the fields.",
+    "more": "It stood outside the city walls, in open fields. Tradition links it to Count Guifré the Second, who died in 911. Outside the walls it was an easy target: in 985 the troops of al-Mansur almost destroyed it."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau. Este antigo mosteiro beneditino é um dos prédios românicos mais bem conservados da cidade, e o nome quer dizer São Paulo do Campo.",
+    "more": "Ele ficava fora das muralhas, no meio do campo. A tradição o liga ao conde Guifré Segundo, que morreu em 911. Fora das muralhas era um alvo fácil: em 985 as tropas de Almançor quase o destruíram."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau. Este antiguo monasterio benedictino es uno de los edificios románicos mejor conservados de la ciudad, y su nombre significa San Pablo del Campo.",
+    "more": "Estaba fuera de las murallas, en pleno campo. La tradición lo une al conde Wifredo Segundo, que murió en 911. Fuera de las murallas era un blanco fácil: en 985 las tropas de Almanzor casi lo destruyeron."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sant_Pau_del_Camp",
+    "https://es.wikipedia.org/wiki/Monasterio_de_San_Pablo_del_Campo",
+    "https://en.wikipedia.org/wiki/Sant_Pau_del_Camp"
+   ],
+   "confidence": "high (ca/es/en agree on extramural name and 985 sack)"
+  },
+  "Q19367825": {
+   "title": {
+    "en": "Casa-fàbrica Gassó-Tous",
+    "pt": "Casa-fábrica Gassó-Tous",
+    "es": "Casa-fábrica Gassó-Tous"
+   },
+   "style": 2,
+   "address": "Carrer de la Riereta, 33",
+   "en": {
+    "hook": "Carrer de la Riereta, number 33. In 1833 a cotton maker, Nicolau Tous, built a house here that was also a factory.",
+    "more": "It was rented straight away to the Muntadas family firm. From 1839 it was Pau Muntadas and his brothers, and their firm was the seed of L'Espanya Industrial."
+   },
+   "pt": {
+    "hook": "Carrer de la Riereta, número 33. Em 1833 um fabricante de algodão, Nicolau Tous, construiu aqui uma casa que também era fábrica.",
+    "more": "Foi alugada na hora para a firma da família Muntadas. A partir de 1839 eram Pau Muntadas e os irmãos, e essa firma foi a semente da L'Espanya Industrial."
+   },
+   "es": {
+    "hook": "Carrer de la Riereta, número 33. En 1833 un fabricante de algodón, Nicolau Tous, construyó aquí una casa que también era fábrica.",
+    "more": "Se alquiló enseguida a la empresa de la familia Muntadas. Desde 1839 eran Pau Muntadas y sus hermanos, y esa empresa fue el germen de L'Espanya Industrial."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Gass%C3%B3-Tous"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q15136557": {
+   "title": {
+    "en": "Convent del Carme",
+    "pt": "Convento do Carmo",
+    "es": "Convento del Carmen"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 40",
+   "en": {
+    "hook": "Carrer del Carme, number 40. A Carmelite convent stood here from the thirteenth century until it was pulled down in 1874.",
+    "more": "King James the Second stayed here in 1323, and for a while the University used it. Its Gothic doorway survived, and today it stands in the middle of a roundabout in Sant Adrià de Besòs."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 40. Aqui ficava um convento carmelita, do século treze até ser demolido em 1874.",
+    "more": "O rei Jaime Segundo se hospedou aqui em 1323, e por um tempo a Universidade funcionou nele. A portada gótica sobreviveu e hoje fica no meio de uma rotatória em Sant Adrià de Besòs."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 40. Aquí se alzaba un convento carmelita, desde el siglo trece hasta que lo derribaron en 1874.",
+    "more": "El rey Jaime Segundo se alojó aquí en 1323, y durante un tiempo lo usó la Universidad. Su portada gótica sobrevivió y hoy está en medio de una rotonda de Sant Adrià de Besòs."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Convent_del_Carme_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Convento_del_Carmen_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "convent demolished 1874; portal is in Sant Adrià de Besòs"
+  },
+  "Q5101816": {
+   "title": {
+    "en": "Teatre Tívoli",
+    "pt": "Teatre Tívoli",
+    "es": "Teatro Tívoli"
+   },
+   "style": 2,
+   "address": "Carrer de Casp, 6-20",
+   "en": {
+    "hook": "Carrer de Casp, numbers 6 to 20. This is one of the largest theatres in the city, and it has hosted opera, Spanish light opera and Catalan plays.",
+    "more": "The name comes from the Tívoli Gardens, opened in 1849 on Passeig de Gràcia, when that was still open land outside the walls. They had concerts and dances, and from 1869 a wooden summer theatre in the open air."
+   },
+   "pt": {
+    "hook": "Carrer de Casp, números 6 a 20. Este é um dos maiores teatros da cidade, e já recebeu ópera, zarzuela e peças em catalão.",
+    "more": "O nome vem dos Jardins do Tívoli, abertos em 1849 no Passeig de Gràcia, quando ali ainda era campo fora das muralhas. Tinham concertos e bailes, e a partir de 1869 um teatro de verão de madeira, ao ar livre."
+   },
+   "es": {
+    "hook": "Carrer de Casp, números 6 a 20. Este es uno de los teatros más grandes de la ciudad, y ha acogido ópera, zarzuela y teatro catalán.",
+    "more": "El nombre viene de los Jardines del Tívoli, abiertos en 1849 en el Passeig de Gràcia, cuando aquello aún era campo fuera de las murallas. Había conciertos y bailes, y desde 1869 un teatro de verano de madera al aire libre."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_T%C3%ADvoli_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_T%C3%ADvoli_%28Barcelona%29"
+   ],
+   "confidence": "high",
+   "validity": "working theatre: verify current programme before claiming shows tonight"
+  },
+  "Q112449664": {
+   "title": {
+    "en": "Casa-fàbrica Borrell-Gispert",
+    "pt": "Casa-fábrica Borrell-Gispert",
+    "es": "Casa-fábrica Borrell-Gispert"
+   },
+   "style": 2,
+   "address": "Carrer de la Riereta, 31",
+   "en": {
+    "hook": "Carrer de la Riereta, number 31. In 1835 Marià Borrell ordered a house that was also a factory, with homes on the floors facing the street.",
+    "more": "Behind it, inside the block, ran a long workshop about six metres wide, with windows on both sides. Of the whole set, only this Riereta building survives."
+   },
+   "pt": {
+    "hook": "Carrer de la Riereta, número 31. Em 1835 Marià Borrell encomendou uma casa que também era fábrica, com moradias nos andares virados para a rua.",
+    "more": "Atrás, dentro do quarteirão, corria uma oficina comprida de uns seis metros de largura, com janelas dos dois lados. De todo o conjunto, só este prédio da Riereta sobreviveu."
+   },
+   "es": {
+    "hook": "Carrer de la Riereta, número 31. En 1835 Marià Borrell encargó una casa que también era fábrica, con viviendas en los pisos que dan a la calle.",
+    "more": "Detrás, dentro de la manzana, había un taller alargado de unos seis metros de ancho, con ventanas a los dos lados. De todo el conjunto, solo queda este edificio de la Riereta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Borrell-Gispert"
+   ],
+   "confidence": "medium (single Catalan source; partially conserved)"
+  },
+  "Q47170829": {
+   "title": {
+    "en": "Granja M. Viader",
+    "pt": "Granja M. Viader",
+    "es": "Granja M. Viader"
+   },
+   "style": 2,
+   "address": "Carrer d'en Xuclà, 4-6",
+   "en": {
+    "hook": "Carrer d'en Xuclà, numbers 4 to 6. This began in 1870 as a dairy with the cows kept in the back room and milked right there.",
+    "more": "Around 1895 the owner, Rafaela Coma, hired a young man from Cardedeu, Marc Viader. By 1910 he owned the place. He took out the cows and made his own whipped cream, butter, fresh mató cheese and custards."
+   },
+   "pt": {
+    "hook": "Carrer d'en Xuclà, números 4 a 6. Isto começou em 1870 como leiteria, com as vacas nos fundos, ordenhadas ali mesmo.",
+    "more": "Por volta de 1895 a dona, Rafaela Coma, contratou um rapaz de Cardedeu, Marc Viader. Em 1910 ele já era o dono. Tirou as vacas e passou a fazer o próprio chantili, manteiga, queijo fresco mató e pudins."
+   },
+   "es": {
+    "hook": "Carrer d'en Xuclà, números 4 a 6. Esto empezó en 1870 como lechería, con las vacas en la trastienda, ordeñadas allí mismo.",
+    "more": "Hacia 1895 la dueña, Rafaela Coma, contrató a un joven de Cardedeu, Marc Viader. En 1910 ya era el dueño. Quitó las vacas y empezó a hacer su propia nata montada, mantequilla, mató y flanes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Granja_M._Viader"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living dairy-café: confirm it still operates under this name before use"
+  },
+  "Q23856636": {
+   "title": {
+    "en": "Casa Rabaseda",
+    "pt": "Casa Rabaseda",
+    "es": "Casa Rabaseda"
+   },
+   "style": 2,
+   "address": "Carrer de la Diputació, 158",
+   "en": {
+    "hook": "Carrer de la Diputació, number 158. The architect Ferran Romeu designed this house in 1912 for Joan Rabaseda.",
+    "more": "The ground floor is all Montjuïc stone, worked in different textures. The door is a low arch between two classical columns, which hold up two small spires carved with scrolls and leaves."
+   },
+   "pt": {
+    "hook": "Carrer de la Diputació, número 158. O arquiteto Ferran Romeu projetou esta casa em 1912 para Joan Rabaseda.",
+    "more": "O térreo é todo de pedra de Montjuïc, trabalhada em texturas diferentes. A porta é um arco baixo entre duas colunas clássicas, que sustentam dois pináculos pequenos esculpidos com volutas e folhas."
+   },
+   "es": {
+    "hook": "Carrer de la Diputació, número 158. El arquitecto Ferran Romeu proyectó esta casa en 1912 para Joan Rabaseda.",
+    "more": "La planta baja es toda de piedra de Montjuïc, trabajada con texturas distintas. La puerta es un arco rebajado entre dos columnas clásicas, que sostienen dos pequeños pináculos tallados con volutas y hojas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rabaseda"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q124155044": {
+   "title": {
+    "en": "Casa Pere Torras i Lleó",
+    "pt": "Casa Pere Torras i Lleó",
+    "es": "Casa Pere Torras i Lleó"
+   },
+   "style": 2,
+   "address": "Carrer de la Riereta, 32",
+   "en": {
+    "hook": "Carrer de la Riereta, number 32. A landowner, Pere Torras, bought land here in 1841 and had a new building raised. He died in 1843.",
+    "more": "It seems the architect Ramon Molet drew it. Later an industrialist from Igualada, Narcís Castells, set up here, and the building is also known as the Huguet, Petit, Guillamot factory."
+   },
+   "pt": {
+    "hook": "Carrer de la Riereta, número 32. Um proprietário de terras, Pere Torras, comprou um terreno aqui em 1841 e mandou erguer um prédio novo. Morreu em 1843.",
+    "more": "Ao que parece, o arquiteto Ramon Molet fez o projeto. Depois um industrial de Igualada, Narcís Castells, se instalou aqui, e o prédio também é conhecido como fábrica Huguet, Petit, Guillamot."
+   },
+   "es": {
+    "hook": "Carrer de la Riereta, número 32. Un hacendado, Pere Torras, compró un terreno aquí en 1841 y mandó levantar un edificio nuevo. Murió en 1843.",
+    "more": "Al parecer lo proyectó el arquitecto Ramon Molet. Más tarde se instaló aquí un industrial de Igualada, Narcís Castells, y el edificio también se conoce como fábrica Huguet, Petit, Guillamot."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Torras_i_Lle%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; architect attributed)"
+  },
+  "Q47171120": {
+   "title": {
+    "en": "Madrid-Barcelona Restaurant",
+    "pt": "Restaurante Madrid-Barcelona",
+    "es": "Restaurante Madrid-Barcelona"
+   },
+   "style": 2,
+   "address": "Carrer d'Aragó, 282",
+   "en": {
+    "hook": "Carrer d'Aragó, number 282. This restaurant's front joins two old doorways into one opening, framed in marble.",
+    "more": "Above it, the name is drawn in incandescent light bulbs. The base is black marble with white veins, and a white marble border ties it all together. Inside, look for the mezzanine with a round balcony."
+   },
+   "pt": {
+    "hook": "Carrer d'Aragó, número 282. A fachada deste restaurante junta duas portas antigas numa só abertura, emoldurada em mármore.",
+    "more": "Em cima, o nome é desenhado com lâmpadas incandescentes. A base é de mármore preto com veios brancos, e uma borda de mármore branco une tudo. Lá dentro, repare na sobreloja com uma varanda redonda."
+   },
+   "es": {
+    "hook": "Carrer d'Aragó, número 282. La fachada de este restaurante une dos portales antiguos en una sola abertura, enmarcada en mármol.",
+    "more": "Encima, el nombre está dibujado con bombillas incandescentes. El zócalo es de mármol negro veteado de blanco, y un borde de mármol blanco lo une todo. Dentro, fíjate en el altillo con un balcón redondo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Restaurant_Madrid-Barcelona"
+   ],
+   "confidence": "medium (single Catalan source; inventory description)",
+   "validity": "living restaurant: confirm it still operates and name on the façade before speaking"
+  },
+  "Q21568892": {
+   "title": {
+    "en": "Casa Ramon de Martí",
+    "pt": "Casa Ramon de Martí",
+    "es": "Casa Ramon de Martí"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 24",
+   "en": {
+    "hook": "Carrer del Carme, number 24. The ground floor held the old El Indio stores, a fabric shop founded in 1870.",
+    "more": "The house itself is older. Ramon de Martí had it built in 1861 and 1862, with four floors above the shops, and the builder was paid thirty thousand duros."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 24. No térreo ficavam os antigos armazéns El Indio, uma loja de tecidos fundada em 1870.",
+    "more": "A casa é mais antiga. Ramon de Martí mandou construí-la em 1861 e 1862, com quatro andares acima das lojas, e o construtor recebeu trinta mil duros."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 24. En la planta baja estaban los antiguos almacenes El Indio, una tienda de tejidos fundada en 1870.",
+    "more": "La casa es más antigua. Ramon de Martí la hizo construir en 1861 y 1862, con cuatro pisos sobre los bajos, y el constructor cobró treinta mil duros."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ramon_de_Mart%C3%AD"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "former store El Indio: confirm what occupies the ground floor before naming a current business"
+  },
+  "Q20108511": {
+   "title": {
+    "en": "Cine Monumental",
+    "pt": "Cine Monumental",
+    "es": "Cine Monumental"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 89-91",
+   "en": {
+    "hook": "Carrer de Sant Pau, numbers 89 to 91. A huge cinema opened here in July 1918, and the press called it the jewel of District Five.",
+    "more": "It had 2,545 seats and, as a novelty, a fan that pulled out 625 cubic metres of air a minute. The architect was Joaquim Raspall. After the Civil War it declined, and it closed in 1947."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau, números 89 a 91. Um cinema enorme abriu aqui em julho de 1918, e a imprensa o chamou de joia do Distrito Cinco.",
+    "more": "Tinha 2.545 lugares e, como novidade, um exaustor que tirava 625 metros cúbicos de ar por minuto. O arquiteto foi Joaquim Raspall. Depois da Guerra Civil entrou em declínio e fechou em 1947."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau, números 89 a 91. Aquí abrió un cine enorme en julio de 1918, y la prensa lo llamó la joya del Distrito Quinto.",
+    "more": "Tenía 2.545 butacas y, como novedad, un extractor que sacaba 625 metros cúbicos de aire por minuto. El arquitecto fue Joaquim Raspall. Tras la Guerra Civil entró en declive y cerró en 1947."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Monumental_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  }
+ }
+}

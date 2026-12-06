@@ -1,0 +1,412 @@
+{
+ "batch": "bcn-r037",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q18006840": {
+   "title": {
+    "en": "Sant Ignasi de Loiola (Betlem)",
+    "pt": "Sant Ignasi de Loiola (Betlem)",
+    "es": "San Ignacio de Loyola (Belén)"
+   },
+   "style": 2,
+   "address": "La Rambla / Carrer del Carme",
+   "en": {
+    "hook": "Corner of La Rambla and Carrer del Carme. To the left of the church's main door stands Ignatius of Loyola, the founder of the Jesuits, credited to the sculptor Andreu Sala.",
+    "more": "Ignatius lived and studied in Barcelona. On his second stay he was beaten up, and a good friend, Agnès Pasqual, found him a doctor and a mattress to heal on. This church kept that mattress, and it lies today under an altar."
+   },
+   "pt": {
+    "hook": "Esquina de La Rambla com Carrer del Carme. À esquerda da porta principal da igreja está Inácio de Loyola, o fundador dos jesuítas, atribuído ao escultor Andreu Sala.",
+    "more": "Inácio viveu e estudou em Barcelona. Na segunda estadia foi agredido, e uma grande amiga, Agnès Pasqual, arranjou um médico e um colchão para ele se recuperar. Esta igreja guardou o colchão, que hoje fica debaixo de um altar."
+   },
+   "es": {
+    "hook": "Esquina de La Rambla con Carrer del Carme. A la izquierda de la puerta principal de la iglesia está Ignacio de Loyola, el fundador de los jesuitas, atribuido al escultor Andreu Sala.",
+    "more": "Ignacio vivió y estudió en Barcelona. En su segunda estancia le dieron una paliza, y una buena amiga, Agnès Pasqual, le consiguió un médico y un colchón para curarse. Esta iglesia guardó ese colchón, que hoy está bajo un altar."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sant_Ignasi_de_Loiola_%28esgl%C3%A9sia_de_Betlem%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q118976714": {
+   "title": {
+    "en": "Casa Pere Prats",
+    "pt": "Casa Pere Prats",
+    "es": "Casa Pere Prats"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 85",
+   "en": {
+    "hook": "Carrer de Sant Pau, number 85. A merchant, Pere Prats, rebuilt a house here in 1851: homes on the street side and a factory and store in the back, around a yard.",
+    "more": "His heir, Joan Prats, kept a famous collection of tiles, plates and glass here, from Spain, Italy, France and Delft. From 1911 the big garden inside the block held a music hall, the Jardines Parisiana. The house is gone."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau, número 85. Um comerciante, Pere Prats, reconstruiu uma casa aqui em 1851: moradias do lado da rua e uma fábrica e depósito nos fundos, em volta de um pátio.",
+    "more": "O herdeiro, Joan Prats, guardava aqui uma coleção famosa de azulejos, pratos e vidro, da Espanha, Itália, França e Delft. A partir de 1911 o grande jardim no miolo do quarteirão abrigou um music-hall, o Jardines Parisiana. A casa não existe mais."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau, número 85. Un comerciante, Pere Prats, reconstruyó aquí una casa en 1851: viviendas hacia la calle y una fábrica y almacén detrás, alrededor de un patio.",
+    "more": "Su heredero, Joan Prats, guardaba aquí una famosa colección de azulejos, platos y vidrio, de España, Italia, Francia y Delft. Desde 1911 el gran jardín del interior de la manzana acogió un music-hall, los Jardines Parisiana. La casa ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Prats"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q114996636": {
+   "title": {
+    "en": "Casa-fàbrica Coy i López",
+    "pt": "Casa-fábrica Coy i López",
+    "es": "Casa-fábrica Coy i López"
+   },
+   "style": 2,
+   "address": "Rambla del Raval",
+   "en": {
+    "hook": "Rambla del Raval. Here ran Carrer de Sant Jeroni, and at number 13 a carpenter, Andreu Coy, built a house with four floors after 1828.",
+    "more": "In 1832 he set up a cotton spinning company with a doctor, Joan López, and put in machines worth twelve thousand pounds. The next year he asked to add three more floors. The building is gone."
+   },
+   "pt": {
+    "hook": "Rambla del Raval. Aqui passava o Carrer de Sant Jeroni, e no número 13 um carpinteiro, Andreu Coy, construiu uma casa de quatro andares depois de 1828.",
+    "more": "Em 1832 ele fundou uma empresa de fiação de algodão com um médico, Joan López, e entrou com máquinas que valiam doze mil libras. No ano seguinte pediu para subir mais três andares. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Rambla del Raval. Por aquí pasaba la calle de Sant Jeroni, y en el número 13 un carpintero, Andreu Coy, construyó una casa de cuatro pisos después de 1828.",
+    "more": "En 1832 fundó una empresa de hilados de algodón con un médico, Joan López, y aportó máquinas que valían doce mil libras. Al año siguiente pidió añadir tres pisos más. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Coy_i_L%C3%B3pez"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q44842633": {
+   "title": {
+    "en": "College of Surgery building",
+    "pt": "Edifício do Colégio de Cirurgia",
+    "es": "Edificio del Colegio de Cirugía"
+   },
+   "style": 2,
+   "address": "Carrer del Carme, 47",
+   "en": {
+    "hook": "Carrer del Carme, number 47. This was the Royal College of Surgery, founded by order of the king in 1760 and led by the surgeon Pere Virgili.",
+    "more": "The Madrid architect Ventura Rodríguez drew it in 1761, and it was built from 1762 to 1764. Since 1929 it has been the home of the Royal Academy of Medicine of Catalonia."
+   },
+   "pt": {
+    "hook": "Carrer del Carme, número 47. Este era o Real Colégio de Cirurgia, fundado por ordem do rei em 1760 e dirigido pelo cirurgião Pere Virgili.",
+    "more": "O arquiteto madrilenho Ventura Rodríguez o projetou em 1761, e ele foi construído de 1762 a 1764. Desde 1929 é a sede da Real Academia de Medicina da Catalunha."
+   },
+   "es": {
+    "hook": "Carrer del Carme, número 47. Este era el Real Colegio de Cirugía, fundado por orden del rey en 1760 y dirigido por el cirujano Pere Virgili.",
+    "more": "El arquitecto madrileño Ventura Rodríguez lo proyectó en 1761, y se construyó de 1762 a 1764. Desde 1929 es la sede de la Real Academia de Medicina de Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_del_Col%C2%B7legi_de_Cirurgia"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q65212436": {
+   "title": {
+    "en": "Casa del Bacalao",
+    "pt": "Casa del Bacalao",
+    "es": "Casa del Bacalao"
+   },
+   "style": 2,
+   "address": "Carrer Comtal, 8",
+   "en": {
+    "hook": "Carrer Comtal, number 8. This little shop opened in 1935 selling photography, and since 1983 it has sold salt cod.",
+    "more": "The front is a simple wooden frame painted white and blue, with two windows either side of the door. Inside it is small, with white tiles on the floor and dark blue tiles on the walls."
+   },
+   "pt": {
+    "hook": "Carrer Comtal, número 8. Esta lojinha abriu em 1935 vendendo fotografia, e desde 1983 vende bacalhau.",
+    "more": "A fachada é uma moldura simples de madeira pintada de branco e azul, com duas vitrines dos lados da porta. Dentro é pequena, com azulejos brancos no chão e azul-escuros nas paredes."
+   },
+   "es": {
+    "hook": "Carrer Comtal, número 8. Esta tiendecita abrió en 1935 vendiendo fotografía, y desde 1983 vende bacalao.",
+    "more": "La fachada es un sencillo marco de madera pintado de blanco y azul, con dos escaparates a los lados de la puerta. Dentro es pequeña, con baldosas blancas en el suelo y azul oscuro en las paredes."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Bacalao"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living salt-cod shop: confirm it is still open at Comtal 8 before use"
+  },
+  "Q541163": {
+   "title": {
+    "en": "Palau Moja",
+    "pt": "Palau Moja",
+    "es": "Palacio Moja"
+   },
+   "style": 2,
+   "address": "Carrer de la Portaferrissa / La Rambla",
+   "en": {
+    "hook": "Corner of Carrer de la Portaferrissa and La Rambla. This palace went up from 1774 where a tower of the medieval city gate once stood.",
+    "more": "The Marquis of Moja and his wife built it. In 1875 the banker Antonio López, first Marquis of Comillas, moved in, and the poet Jacint Verdaguer lived here as the family's chaplain. Today it holds offices of the Catalan heritage service."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer de la Portaferrissa com La Rambla. Este palácio foi erguido a partir de 1774 onde antes ficava uma torre da porta medieval da cidade.",
+    "more": "O marquês de Moja e a esposa o construíram. Em 1875 o banqueiro Antonio López, primeiro marquês de Comillas, se mudou para cá, e o poeta Jacint Verdaguer morou aqui como capelão da família. Hoje abriga escritórios do patrimônio cultural catalão."
+   },
+   "es": {
+    "hook": "Esquina de Carrer de la Portaferrissa con La Rambla. Este palacio se levantó desde 1774 donde antes había una torre de la puerta medieval de la ciudad.",
+    "more": "Lo construyeron el marqués de Moja y su esposa. En 1875 se instaló aquí el banquero Antonio López, primer marqués de Comillas, y el poeta Jacint Verdaguer vivió aquí como capellán de la familia. Hoy acoge oficinas del patrimonio cultural catalán."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Moja",
+    "https://es.wikipedia.org/wiki/Palacio_Moja"
+   ],
+   "confidence": "high"
+  },
+  "Q115009989": {
+   "title": {
+    "en": "Casa-fàbrica Miquel Capdevila",
+    "pt": "Casa-fábrica Miquel Capdevila",
+    "es": "Casa-fábrica Miquel Capdevila"
+   },
+   "style": 2,
+   "address": "Rambla del Raval",
+   "en": {
+    "hook": "Rambla del Raval. On the old Carrer de la Cadena, at number 16, a cotton spinner, Miquel Capdevila, built a house that was also a factory in 1828.",
+    "more": "The next year he was listed with ten spinning machines. He later sold it, and the new owner turned it into flats. By 1863 a lamp maker and bronze foundry worked here. The building is gone."
+   },
+   "pt": {
+    "hook": "Rambla del Raval. Na antiga Carrer de la Cadena, no número 16, um fiandeiro de algodão, Miquel Capdevila, construiu em 1828 uma casa que também era fábrica.",
+    "more": "No ano seguinte ele aparecia registrado com dez máquinas de fiar. Depois a vendeu, e o novo dono a transformou em apartamentos. Em 1863 funcionava aqui uma fábrica de lampiões e fundição de bronze. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Rambla del Raval. En la antigua calle de la Cadena, en el número 16, un hilador de algodón, Miquel Capdevila, construyó en 1828 una casa que también era fábrica.",
+    "more": "Al año siguiente constaba con diez máquinas de hilar. Más tarde la vendió, y el nuevo dueño la convirtió en pisos. En 1863 trabajaba aquí una lampistería y fundición de bronce. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Miquel_Capdevila"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q19367820": {
+   "title": {
+    "en": "Casa-fàbrica Dardé, Cabañes i Oliveras",
+    "pt": "Casa-fábrica Dardé, Cabañes i Oliveras",
+    "es": "Casa-fábrica Dardé, Cabañes i Oliveras"
+   },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 97",
+   "en": {
+    "hook": "Carrer de Sant Pau, number 97. A house-factory stood here from about 1843, built on an old orchard with some ruined cottages.",
+    "more": "That year it got a steam engine from Hall of Dartford, in England. In 1885 a dynamite bomb went off on its stairs at five in the morning, tore down part of the staircase and broke every window. The building is gone."
+   },
+   "pt": {
+    "hook": "Carrer de Sant Pau, número 97. Uma casa-fábrica ficava aqui desde cerca de 1843, construída sobre uma horta antiga com umas casinhas em ruína.",
+    "more": "Naquele ano recebeu uma máquina a vapor da Hall de Dartford, na Inglaterra. Em 1885 uma bomba de dinamite explodiu na escada às cinco da manhã, derrubou parte dela e quebrou todos os vidros. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Carrer de Sant Pau, número 97. Aquí hubo una casa-fábrica desde hacia 1843, levantada sobre un huerto antiguo con unas casitas en ruinas.",
+    "more": "Ese año recibió una máquina de vapor de Hall de Dartford, en Inglaterra. En 1885 estalló una bomba de dinamita en su escalera a las cinco de la mañana, derribó parte de ella y no dejó un cristal sano. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dard%C3%A9%2C_Caba%C3%B1es_i_Oliveras"
+   ],
+   "confidence": "medium (single Catalan source; demolished)",
+   "care": "1885 bomb attack on the building: tell it plainly as recorded, no guess about who did it"
+  },
+  "Q21568888": {
+   "title": {
+    "en": "Casa Francesc Piña",
+    "pt": "Casa Francesc Piña",
+    "es": "Casa Francesc Piña"
+   },
+   "style": 2,
+   "address": "La Rambla, 105",
+   "en": {
+    "hook": "La Rambla, number 105. The architect Josep Fontserè designed this corner house in 1850 for Francesc Piña.",
+    "more": "In 1895 Joan Boix opened a jeweller's and clock shop on the ground floor, El Regulador. In 1911 it was redecorated in the lavish style of the day and won a city prize, but that decoration was destroyed before the Civil War."
+   },
+   "pt": {
+    "hook": "La Rambla, número 105. O arquiteto Josep Fontserè projetou esta casa de esquina em 1850 para Francesc Piña.",
+    "more": "Em 1895 Joan Boix abriu no térreo uma joalheria e relojoaria, El Regulador. Em 1911 ela foi redecorada no estilo luxuoso da época e ganhou um prêmio da cidade, mas essa decoração foi destruída antes da Guerra Civil."
+   },
+   "es": {
+    "hook": "La Rambla, número 105. El arquitecto Josep Fontserè proyectó esta casa de esquina en 1850 para Francesc Piña.",
+    "more": "En 1895 Joan Boix abrió en la planta baja una joyería y relojería, El Regulador. En 1911 se redecoró con el lujo de la época y ganó un premio de la ciudad, pero esa decoración se destruyó antes de la Guerra Civil."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Pi%C3%B1a"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q114988586": {
+   "title": {
+    "en": "Casa-fàbrica Olivé",
+    "pt": "Casa-fábrica Olivé",
+    "es": "Casa-fábrica Olivé"
+   },
+   "style": 2,
+   "address": "Rambla del Raval",
+   "en": {
+    "hook": "Rambla del Raval. On the old Carrer de la Cadena, at the corner of Carrer de Sant Martí, a cotton spinner, Antoni Olivé, built a house that was also a factory in 1828.",
+    "more": "The plans by master builder Josep Pedrerol had two floors, and two months later Olivé asked for a third. The streets here had been planned years before, but the war against Napoleon held them up. The building is gone."
+   },
+   "pt": {
+    "hook": "Rambla del Raval. Na antiga Carrer de la Cadena, na esquina do Carrer de Sant Martí, um fiandeiro de algodão, Antoni Olivé, construiu em 1828 uma casa que também era fábrica.",
+    "more": "O projeto do mestre de obras Josep Pedrerol tinha dois andares, e dois meses depois Olivé pediu um terceiro. As ruas daqui tinham sido planejadas anos antes, mas a guerra contra Napoleão as atrasou. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Rambla del Raval. En la antigua calle de la Cadena, en la esquina con la calle de Sant Martí, un hilador de algodón, Antoni Olivé, construyó en 1828 una casa que también era fábrica.",
+    "more": "Los planos del maestro de obras Josep Pedrerol tenían dos pisos, y dos meses después Olivé pidió un tercero. Las calles de aquí se habían planeado años antes, pero la guerra contra Napoleón las retrasó. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Oliv%C3%A9"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q47171079": {
+   "title": {
+    "en": "Cases Pascual i Pons",
+    "pt": "Cases Pascual i Pons",
+    "es": "Casas Pascual i Pons"
+   },
+   "style": 2,
+   "address": "Passeig de Gràcia, 2-4",
+   "en": {
+    "hook": "Passeig de Gràcia, numbers 2 to 4. The architect Enric Sagnier designed this pair of houses in 1890 for a brother and sister, Alexandre and Isidra Pons.",
+    "more": "Both were built that year and the next. For many years they were the headquarters of the insurance company Catalana Occident, which still owns them."
+   },
+   "pt": {
+    "hook": "Passeig de Gràcia, números 2 a 4. O arquiteto Enric Sagnier projetou este par de casas em 1890 para dois irmãos, Alexandre e Isidra Pons.",
+    "more": "As duas foram construídas naquele ano e no seguinte. Por muitos anos foram a sede da seguradora Catalana Occident, que ainda é a dona."
+   },
+   "es": {
+    "hook": "Passeig de Gràcia, números 2 a 4. El arquitecto Enric Sagnier proyectó esta pareja de casas en 1890 para dos hermanos, Alexandre e Isidra Pons.",
+    "more": "Las dos se construyeron ese año y el siguiente. Durante muchos años fueron la sede de la aseguradora Catalana Occident, que sigue siendo la propietaria."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Pascual_i_Pons"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "insurance HQ and ground-floor uses change: verify current tenants before use"
+  },
+  "Q19256289": {
+   "title": {
+    "en": "Casa Vilà",
+    "pt": "Casa Vilà",
+    "es": "Casa Vilà"
+   },
+   "style": 2,
+   "address": "Carrer de Girona, 46",
+   "en": {
+    "hook": "Carrer de Girona, number 46. The architect Joan Maymó designed this stone house in 1913 for Ramon Vilà, and it was finished in 1916.",
+    "more": "At street level, three wide low arches: the middle one leads to the stairs, the side ones to shops. Look up to the top, where the railing curves up in the centre."
+   },
+   "pt": {
+    "hook": "Carrer de Girona, número 46. O arquiteto Joan Maymó projetou esta casa de pedra em 1913 para Ramon Vilà, e ela ficou pronta em 1916.",
+    "more": "No nível da rua, três arcos largos e baixos: o do meio leva à escada, os dos lados às lojas. Olhe para o alto, onde o parapeito faz uma curva no centro."
+   },
+   "es": {
+    "hook": "Carrer de Girona, número 46. El arquitecto Joan Maymó proyectó esta casa de piedra en 1913 para Ramon Vilà, y se terminó en 1916.",
+    "more": "A pie de calle, tres arcos anchos y rebajados: el del centro lleva a la escalera, los de los lados a las tiendas. Mira arriba, donde la barandilla se curva en el centro."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Vil%C3%A0_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47171099": {
+   "title": {
+    "en": "Església del Sagrat Cor de Jesús",
+    "pt": "Igreja do Sagrat Cor de Jesús",
+    "es": "Iglesia del Sagrado Corazón de Jesús"
+   },
+   "style": 2,
+   "address": "Carrer de Casp",
+   "en": {
+    "hook": "Carrer de Casp. This church sits in the middle of a school. The school was finished in 1881, leaving the central space free for it.",
+    "more": "Work began in late 1883 by Joan Martorell and Camil Oliveras, and the dome was finished in 1889. After both died, Enric Sagnier took over the finishing touches in 1906."
+   },
+   "pt": {
+    "hook": "Carrer de Casp. Esta igreja fica no meio de um colégio. O colégio ficou pronto em 1881, deixando livre o espaço central para ela.",
+    "more": "As obras começaram no fim de 1883, com Joan Martorell e Camil Oliveras, e a cúpula ficou pronta em 1889. Depois da morte dos dois, Enric Sagnier assumiu os acabamentos em 1906."
+   },
+   "es": {
+    "hook": "Carrer de Casp. Esta iglesia está en medio de un colegio. El colegio se terminó en 1881, dejando libre el espacio central para ella.",
+    "more": "Las obras empezaron a finales de 1883, con Joan Martorell y Camil Oliveras, y la cúpula se terminó en 1889. Tras morir los dos, Enric Sagnier se hizo cargo de los acabados en 1906."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_del_Sagrat_Cor_de_Jes%C3%BAs_%28Eixample%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19256315": {
+   "title": {
+    "en": "Cases Cabot",
+    "pt": "Cases Cabot",
+    "es": "Casas Cabot"
+   },
+   "style": 2,
+   "address": "Carrer de Roger de Llúria, 8-14",
+   "en": {
+    "hook": "Carrer de Roger de Llúria, numbers 8 to 14. These two houses are joined like twins, but each fits its own plot, so they differ.",
+    "more": "The one at 12 to 14 stands on a triangular plot, so its front is wider. It is covered with white flowers scratched into a reddish plaster, like a big tapestry cut by balconies with flower decoration."
+   },
+   "pt": {
+    "hook": "Carrer de Roger de Llúria, números 8 a 14. Estas duas casas são unidas como gêmeas, mas cada uma se ajusta ao próprio terreno, por isso são diferentes.",
+    "more": "A dos números 12 a 14 fica num terreno triangular, então a fachada é mais larga. Ela é coberta de flores brancas riscadas num reboco avermelhado, como uma grande tapeçaria cortada por varandas decoradas com flores."
+   },
+   "es": {
+    "hook": "Carrer de Roger de Llúria, números 8 a 14. Estas dos casas están unidas como gemelas, pero cada una se adapta a su solar, así que son distintas.",
+    "more": "La de los números 12 a 14 está en un solar triangular, así que su fachada es más ancha. La cubren flores blancas esgrafiadas sobre un revoque rojizo, como un gran tapiz recortado por balcones con decoración floral."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_Cabot"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47169739": {
+   "title": {
+    "en": "Casa Maria Robert",
+    "pt": "Casa Maria Robert",
+    "es": "Casa Maria Robert"
+   },
+   "style": 2,
+   "address": "Gran Via de les Corts Catalanes, 684",
+   "en": {
+    "hook": "Gran Via de les Corts Catalanes, number 684. The architect Salvador Vinyals designed this house in 1888 for Emília Artés.",
+    "more": "Look at the pilasters on the front, carved in little diamond points. In the middle a sculpted shield carries the year 1890, under a big half-round pediment crowned by a lantern."
+   },
+   "pt": {
+    "hook": "Gran Via de les Corts Catalanes, número 684. O arquiteto Salvador Vinyals projetou esta casa em 1888 para Emília Artés.",
+    "more": "Repare nas pilastras da fachada, lavradas em pontas de diamante. No meio, um escudo esculpido traz o ano de 1890, debaixo de um grande frontão em meio círculo coroado por uma lanterna."
+   },
+   "es": {
+    "hook": "Gran Via de les Corts Catalanes, número 684. El arquitecto Salvador Vinyals proyectó esta casa en 1888 para Emília Artés.",
+    "more": "Fíjate en las pilastras de la fachada, labradas en punta de diamante. En el centro, un escudo esculpido lleva el año 1890, bajo un gran frontón de medio círculo coronado por una linterna."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Maria_Robert"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q135919407": {
+   "title": {
+    "en": "Pujadas House-Factory",
+    "pt": "Casa-fábrica Pujadas",
+    "es": "Casa-fábrica Pujadas"
+   },
+   "style": 2,
+   "address": "Carrer de Sadurní, 6",
+   "en": {
+    "hook": "Carrer de Sadurní, number 6. A machine carpenter, Antoni Pujadas, built a house that was also a factory here from 1827. Years before, he had helped build a steam engine.",
+    "more": "After he died, his daughter Maria sold it in 1839 for eleven thousand pounds to a cotton spinner, Josep Urell, but kept her own home in it. The building is gone."
+   },
+   "pt": {
+    "hook": "Carrer de Sadurní, número 6. Um carpinteiro de máquinas, Antoni Pujadas, construiu aqui a partir de 1827 uma casa que também era fábrica. Anos antes ele tinha ajudado a montar uma máquina a vapor.",
+    "more": "Depois que ele morreu, a filha Maria a vendeu em 1839 por onze mil libras a um fiandeiro de algodão, Josep Urell, mas ficou com a própria moradia ali. O prédio não existe mais."
+   },
+   "es": {
+    "hook": "Carrer de Sadurní, número 6. Un carpintero de máquinas, Antoni Pujadas, construyó aquí desde 1827 una casa que también era fábrica. Años antes había ayudado a montar una máquina de vapor.",
+    "more": "Tras su muerte, su hija Maria la vendió en 1839 por once mil libras a un hilador de algodón, Josep Urell, pero se quedó con su propia vivienda. El edificio ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Pujadas"
+   ],
+   "confidence": "medium (single Catalan source; building demolished)"
+  }
+ }
+}
