@@ -1,6 +1,6 @@
 # STATUS
 
-Last updated: 2026-12-06 16:05 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-06-1600_balthazar_claude_rewrite-bcn-r027-r034.md`
+Last updated: 2026-12-06 21:58 UTC · by balthazar via Claude Code + Claude Opus 5.5 · checkpoint `handoff/checkpoints/2026-12-06-2158_balthazar_claude_rewrite-bcn-r035-r042.md`
 
 One page. Rewrite (do not append) at the end of every session.
 
@@ -10,20 +10,20 @@ Field prototype + field test. The app speaks only from the city memory (D26), so
 ## Live
 - App: https://balthapaixao.github.io/camadas/ — **v3.9.1** on `main` (version in the Ajustes footer). Memory: Lisbon 203 places, Barcelona 1,732; `reviewed: false`. Hooks start with street and number when the sources give it (D37).
 - **Lisbon complete in style 2**: all 144 places with text, Kokoro audio in pt, en and es (PRs #31, #32).
-- Barcelona style 2: 465 places with Kokoro audio (293 with address), 678 still in the old style. Of the 61 stories of the 2026-12-06 walk, 56 have natural voice.
+- Barcelona style 2: 593 places with Kokoro audio (409 with address), 550 still in the old style. Of the 61 stories of the 2026-12-06 walk, 56 have natural voice.
 
 ## In progress (branches / PRs)
 | Branch | Owner | What | State |
 |---|---|---|---|
-| `balthazar/rewrite-bcn-3` | balthazar | bcn-r027..r034: 111 places in style 2 with addresses + 648 MP3 | PR, merge |
+| `balthazar/rewrite-bcn-4` | balthazar | bcn-r035..r042: 128 places in style 2 with addresses + Kokoro MP3 | PR, merge |
 ## Next actions
 | # | What | Owner | When |
 |---|---|---|---|
-| 1 | Merge the r027..r034 PR; walk Poble Sec → Raval → Gòtic again and listen (addresses at the start) | balthazar | now |
+| 1 | Merge the r035..r042 PR; walk Poble Sec → Raval → Gòtic again and listen (addresses at the start) | balthazar | now |
 | 1b | Send the Lisbon guide (github.com/balthapaixao/camadas/blob/main/docs/guia-lisboa.pt.md) to the tester | balthazar | now |
-| 2 | Walk the session route (Pl. Catalunya → Born); review batches r010..r034 | balthazar | before the sessions |
+| 2 | Walk the session route (Pl. Catalunya → Born); review batches r010..r042 | balthazar | before the sessions |
 | 3 | Lisbon tester walks Baixa → Chiado (code `L0`) and sends the CSV | Lisbon tester | no date |
-| 5 | More bcn batches: `rewrite-plan bcn --size 16 --max 4 --start 35` (678 places left) | Claude / tools in parallel | any time |
+| 5 | More bcn batches: `rewrite-plan bcn --size 16 --max 8 --start 43` (550 places left) | Claude / tools in parallel | any time |
 | 6 | **Backlog 17**: memory along Aragó → Pl. Kennedy | any agent + balthazar | any time |
 | 7 | Backlog 26: share image of the walk over the city map | any agent | after the test (13/12) |
 | 8 | Participant sessions (D29), Barcelona and Lisbon: re-plan, recruit | balthazar | after the walk works |
