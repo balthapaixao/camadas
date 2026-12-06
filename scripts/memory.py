@@ -52,7 +52,12 @@ CITY = {
             # Sant Pau, Ronda de Sant Antoni, Pelai, Balmes to Pl. Kennedy. Approximate waypoints.
             "walk": [[41.37341, 2.16081], [41.37491, 2.16122], [41.37622, 2.16428], [41.3787, 2.1628],
                      [41.3837, 2.16364], [41.38488, 2.16376], [41.3866, 2.1645], [41.3858, 2.1668],
-                     [41.39117, 2.15968], [41.4102, 2.1371]]},
+                     [41.39117, 2.15968], [41.4102, 2.1371]],
+            # Balthazar's second walk (dados/2026-12-06_…): Paral·lel, Raval, lower Gòtic, back by Sant Antoni Abat.
+            "raval": [[41.3724, 2.1605], [41.3748, 2.1626], [41.3748, 2.1700], [41.3757, 2.1708], [41.3786, 2.1738],
+                      [41.3812, 2.1754], [41.3822, 2.1766], [41.3828, 2.1750], [41.3831, 2.1744], [41.3827, 2.1741],
+                      [41.3818, 2.1733], [41.3808, 2.1715], [41.3803, 2.1701], [41.3797, 2.1682], [41.3786, 2.1658],
+                      [41.3766, 2.1627], [41.3744, 2.1625]]},
 }
 STYLE = 2  # D33: conversational, no closing question (skill memory-batch, "Rewrite")
 UI_LANGS = ["en", "pt", "es"]
@@ -220,7 +225,7 @@ def cmd_rewrite_plan(a):
         for pid in load(f).get("places", {}): src[pid] = f.name
     byid = {p["id"]: p for p in facts["places"]}
     # --along route: the participant-session route (D29, D34) instead of Balthazar's walk.
-    walk = CITY[a.city]["route"] if a.along == "route" else (CITY[a.city].get("walk") or CITY[a.city]["route"])
+    walk = CITY[a.city]["route"] if a.along == "route" else CITY[a.city].get(a.along) or CITY[a.city]["route"]
     todo = [pid for pid, h in hooks.items() if not h.get("skip") and h.get("style") != STYLE
             and pid not in planned and pid in byid]
     if a.within:
@@ -348,7 +353,7 @@ def main():
     p = sp.add_parser("rewrite-plan"); p.add_argument("city", choices=CITY); p.add_argument("--size", type=int, default=20)
     p.add_argument("--max", type=int, default=0)
     p.add_argument("--start", type=int, default=0, help="first batch number (needed after a merge removed earlier batches)")
-    p.add_argument("--along", choices=["walk", "route"], default="walk", help="order by Balthazar's walk (default) or by the session route")
+    p.add_argument("--along", choices=["walk", "route", "raval"], default="walk", help="order by Balthazar's walk (default), the session route, or the 2026-12-06 Raval walk")
     p.add_argument("--within", type=int, default=0, help="only places within N metres of that line"); p.set_defaults(f=cmd_rewrite_plan)
     p = sp.add_parser("merge"); p.add_argument("city", choices=CITY); p.set_defaults(f=cmd_merge)
     p = sp.add_parser("status"); p.add_argument("city", nargs="?", choices=CITY); p.set_defaults(f=cmd_status)

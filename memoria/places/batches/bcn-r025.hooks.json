@@ -1,0 +1,338 @@
+{
+ "batch": "bcn-r025",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q122874583": {
+   "title": {
+    "en": "Casa Taberner",
+    "pt": "Casa Taberner",
+    "es": "Casa Taberner"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This corner was rebuilt in 1898, right where one of the old gates in the Rambla wall used to be.",
+    "more": "From 1901 to 1944 it held a department store, Magatzems Santa Eulàlia. A chapel to the saint once stood beside the medieval gate."
+   },
+   "pt": {
+    "hook": "Esta esquina foi reconstruída em 1898, bem onde ficava uma das portas da antiga muralha da Rambla.",
+    "more": "De 1901 a 1944, ela abrigou uma loja de departamentos, os Magatzems Santa Eulàlia. Uma capela da santa ficava ao lado da porta medieval."
+   },
+   "es": {
+    "hook": "Esta esquina se reconstruyó en 1898, justo donde estaba una de las puertas de la antigua muralla de la Rambla.",
+    "more": "De 1901 a 1944 acogió unos grandes almacenes, los Magatzems Santa Eulàlia. Junto a la puerta medieval había una capilla de la santa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Taberner"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "bank branch and luxury flats project may change: verify ground-floor use before speaking"
+  },
+  "Q120168710": {
+   "title": {
+    "en": "Casa Pau Capella",
+    "pt": "Casa Pau Capella",
+    "es": "Casa Pau Capella"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Chocolate makers once stood side by side on this corner. The Capella family rebuilt their house here in 1838.",
+    "more": "The family's own story says they had been making chocolate since about 1700."
+   },
+   "pt": {
+    "hook": "Fabricantes de chocolate ficavam lado a lado nesta esquina. A família Capella reconstruiu a sua casa aqui em 1838.",
+    "more": "Segundo a própria família, eles faziam chocolate desde por volta de 1700."
+   },
+   "es": {
+    "hook": "En esta esquina hubo chocolateros pared con pared. La familia Capella reconstruyó aquí su casa en 1838.",
+    "more": "Según cuenta la propia familia, hacían chocolate desde hacia 1700."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pau_Capella"
+   ],
+   "confidence": "medium (single Catalan source; 1700 origin is family tradition)"
+  },
+  "Q11939845": {
+   "title": {
+    "en": "Palau Maldà",
+    "pt": "Palau Maldà",
+    "es": "Palacio Maldá"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Around 1743 a run-down house with a garden here was rebuilt into a palace. The owner's grandson kept a famous diary in it.",
+    "more": "He was Rafael d'Amat, the first Baron of Maldà, and his diary, the Calaix de sastre, is a portrait of daily life in the city. He also set up rooms here for private concerts."
+   },
+   "pt": {
+    "hook": "Por volta de 1743, uma casa caindo aos pedaços, com jardim, foi transformada aqui num palácio. O neto do dono escreveu nela um diário famoso.",
+    "more": "Era Rafael d'Amat, o primeiro barão de Maldà, e o diário dele, o Calaix de sastre, é um retrato da vida diária da cidade. Ele também preparou salas aqui para concertos particulares."
+   },
+   "es": {
+    "hook": "Hacia 1743, una casa en mal estado, con jardín, se reconstruyó aquí como palacio. El nieto del dueño escribió en ella un diario famoso.",
+    "more": "Era Rafael d'Amat, primer barón de Maldà, y su diario, el Calaix de sastre, es un retrato de la vida diaria de la ciudad. También preparó salas aquí para conciertos privados."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Mald%C3%A0",
+    "https://es.wikipedia.org/wiki/Palacio_Mald%C3%A1"
+   ],
+   "confidence": "medium (Catalan and Spanish intros agree on Cortada rebuild and Baron Maldà)"
+  },
+  "Q47166637": {
+   "skip": "owners and builders only, no fact worth telling aloud"
+  },
+  "Q20103353": {
+   "title": {
+    "en": "Sala Apolo",
+    "pt": "Sala Apolo",
+    "es": "Sala Apolo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This place was born in 1943 as a dance hall. Today it mixes concerts and club nights in three rooms, for about two thousand nine hundred people.",
+    "more": "Before the disco years, it was also an amusement park, a bingo hall and a skating rink."
+   },
+   "pt": {
+    "hook": "Este lugar nasceu em 1943 como salão de baile. Hoje mistura shows e noites de clube em três salas, para umas duas mil e novecentas pessoas.",
+    "more": "Antes da época das discotecas, também foi parque de diversões, bingo e pista de patinação."
+   },
+   "es": {
+    "hook": "Este sitio nació en 1943 como sala de baile. Hoy mezcla conciertos y sesiones de club en tres salas, para unas dos mil novecientas personas.",
+    "more": "Antes de la época de las discotecas, también fue parque de atracciones, bingo y pista de patinaje."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sala_Apolo",
+    "https://es.wikipedia.org/wiki/Sala_Apolo"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living club/venue: confirm still operating before use"
+  },
+  "Q21903344": {
+   "title": {
+    "en": "Hospital de Sant Sever",
+    "pt": "Hospital de Sant Sever",
+    "es": "Hospital de San Severo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the 8th of August 1412, a priest of the cathedral, Jaume Aldomar, founded a hospital here for poor clergy of the diocese.",
+    "more": "Unlike the city's great hospital, it stayed independent, run by four administrators who took turns, and it cared for patients until 1925."
+   },
+   "pt": {
+    "hook": "Em 8 de agosto de 1412, um padre da catedral, Jaume Aldomar, fundou aqui um hospital para os clérigos pobres da diocese.",
+    "more": "Diferente do grande hospital da cidade, ele continuou independente, administrado por quatro pessoas que se revezavam, e atendeu doentes até 1925."
+   },
+   "es": {
+    "hook": "El 8 de agosto de 1412, un sacerdote de la catedral, Jaume Aldomar, fundó aquí un hospital para los clérigos pobres de la diócesis.",
+    "more": "A diferencia del gran hospital de la ciudad, siguió siendo independiente, con cuatro administradores que se turnaban, y atendió enfermos hasta 1925."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Hospital_de_Sant_Sever",
+    "https://es.wikipedia.org/wiki/Hospital_de_San_Severo"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q18005025": {
+   "title": {
+    "en": "Miró pavement (Pla de l'Os)",
+    "pt": "Pavimento Miró (Pla de l'Os)",
+    "es": "Pavimento Miró (Pla de l'Os)"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Look down. The big round mosaic under your feet is by Joan Miró, and it marks the walk between the sea and the city.",
+    "more": "It was unveiled on the 30th of December 1976. Most people walk over it without noticing."
+   },
+   "pt": {
+    "hook": "Olhe para o chão. O grande mosaico redondo debaixo dos seus pés é de Joan Miró e marca o caminho entre o mar e a cidade.",
+    "more": "Foi inaugurado em 30 de dezembro de 1976. A maioria das pessoas passa por cima sem perceber."
+   },
+   "es": {
+    "hook": "Mira al suelo. El gran mosaico redondo bajo tus pies es de Joan Miró, y marca el paseo entre el mar y la ciudad.",
+    "more": "Se inauguró el 30 de diciembre de 1976. La mayoría de la gente pasa por encima sin darse cuenta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Mosaic_del_Pla_de_l%27Os",
+    "https://es.wikipedia.org/wiki/Pavimento_Mir%C3%B3"
+   ],
+   "confidence": "high (ca/es agree on Miró 1976); later memorial reading of the mosaic is omitted here"
+  },
+  "Q11682842": {
+   "title": {
+    "en": "Church of Saint Philip Neri",
+    "pt": "Igreja de Sant Felip Neri",
+    "es": "Iglesia de San Felipe Neri"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This baroque church was built between 1721 and 1752. During the bombing of January 1938, children had taken shelter in its basement.",
+    "more": "The ceiling fell on them. The marks on the lower part of the front are from that shrapnel, not from later shootings, as a common story wrongly says."
+   },
+   "pt": {
+    "hook": "Esta igreja barroca foi construída entre 1721 e 1752. Durante o bombardeio de janeiro de 1938, crianças tinham se abrigado no porão dela.",
+    "more": "O teto caiu sobre elas. As marcas na parte de baixo da fachada são desses estilhaços, e não de fuzilamentos posteriores, como diz uma história errada."
+   },
+   "es": {
+    "hook": "Esta iglesia barroca se construyó entre 1721 y 1752. Durante el bombardeo de enero de 1938, unos niños se habían refugiado en su sótano.",
+    "more": "El techo se les cayó encima. Las marcas de la parte baja de la fachada son de esa metralla, no de fusilamientos posteriores, como dice una historia equivocada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Felip_Neri_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Church_of_Saint_Philip_Neri"
+   ],
+   "confidence": "high (ca/es/en; ca says Italian air force, es/en say Franco side — raid fact agreed)",
+   "care": "Civil War bombing and child deaths: serious tone, no guessing question, no political side"
+  },
+  "Q47166639": {
+   "title": {
+    "en": "Casa dels Banys Nous",
+    "pt": "Casa dels Banys Nous",
+    "es": "Casa dels Banys Nous"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Medieval public baths stood on this corner, and Christians, Jews and Muslims all used them.",
+    "more": "They were pulled down for good in 1834. Only four of their columns survive, today in the City History Museum."
+   },
+   "pt": {
+    "hook": "Neste canto ficavam banhos públicos medievais, usados por cristãos, judeus e muçulmanos.",
+    "more": "Eles foram demolidos de vez em 1834. Só sobraram quatro colunas, que hoje estão no Museu de História da Cidade."
+   },
+   "es": {
+    "hook": "En esta esquina había unos baños públicos medievales, que usaban cristianos, judíos y musulmanes.",
+    "more": "Se derribaron del todo en 1834. Solo quedan cuatro columnas, hoy en el Museo de Historia de la Ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_dels_Banys_Nous"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81100829": {
+   "skip": "owner and remodel only, no fact worth telling aloud"
+  },
+  "Q131850285": {
+   "title": {
+    "en": "Casa Vicenta Vilaró de Torres",
+    "pt": "Casa Vicenta Vilaró de Torres",
+    "es": "Casa Vicenta Vilaró de Torres"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Café de España opened here on the 18th of January 1864.",
+    "more": "In 1882 the house was remade by the architect Camil Oliveras. Look for the glazed tile panels and the terracotta busts of theatre figures on the front."
+   },
+   "pt": {
+    "hook": "O Café de España abriu aqui em 18 de janeiro de 1864.",
+    "more": "Em 1882, a casa foi refeita pelo arquiteto Camil Oliveras. Procure os painéis de azulejo vidrado e os bustos de terracota com figuras de teatro na fachada."
+   },
+   "es": {
+    "hook": "El Café de España abrió aquí el 18 de enero de 1864.",
+    "more": "En 1882 el arquitecto Camil Oliveras rehízo la casa. Busca los paneles de cerámica vidriada y los bustos de terracota con figuras de teatro en la fachada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Vicenta_Vilar%C3%B3_de_Torres"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21684201": {
+   "title": {
+    "en": "Carrer de la Lleona",
+    "pt": "Carrer de la Lleona",
+    "es": "Calle de la Lleona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Lleona means lioness, and one story says this lane is named after the keeper of the lions in an old royal garden zoo.",
+    "more": "Others say a lioness from the palace was moved here when tigers arrived, or that an inn called La Lleona gave it the name."
+   },
+   "pt": {
+    "hook": "Lleona quer dizer leoa, e uma história diz que este beco leva o nome do tratador dos leões de um antigo zoológico num jardim real.",
+    "more": "Outros dizem que uma leoa do palácio foi trazida para cá quando chegaram os tigres, ou que uma estalagem chamada La Lleona deu o nome."
+   },
+   "es": {
+    "hook": "Lleona quiere decir leona, y una historia dice que este callejón lleva el nombre del cuidador de los leones de un antiguo zoo en un jardín real.",
+    "more": "Otros dicen que una leona del palacio se trajo aquí cuando llegaron los tigres, o que una posada llamada La Lleona le dio el nombre."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_la_Lleona"
+   ],
+   "confidence": "medium (single Catalan source; etymologies as competing traditions)"
+  },
+  "Q47170338": {
+   "skip": "owners and a purchase only, no fact worth telling aloud"
+  },
+  "Q113535597": {
+   "title": {
+    "en": "Casa-fàbrica Torruella-Tous",
+    "pt": "Casa-fábrica Torruella-Tous",
+    "es": "Casa-fábrica Torruella-Tous"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A cotton printing works stood here from 1802, and it is gone now.",
+    "more": "In 1833 a machinist, Nicolau Tous, installed the second steam engine in the city here, right after the first one, at Bonaplata."
+   },
+   "pt": {
+    "hook": "Aqui funcionou uma estamparia de algodão a partir de 1802, que hoje não existe mais.",
+    "more": "Em 1833, um mecânico, Nicolau Tous, instalou aqui a segunda máquina a vapor da cidade, logo depois da primeira, na Bonaplata."
+   },
+   "es": {
+    "hook": "Aquí hubo una fábrica de indianas desde 1802, que hoy ya no existe.",
+    "more": "En 1833 un maquinista, Nicolau Tous, instaló aquí la segunda máquina de vapor de la ciudad, justo después de la primera, la de Bonaplata."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Torruella-Tous"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q131850286": {
+   "title": {
+    "en": "Casa Francesc de Llança",
+    "pt": "Casa Francesc de Llança",
+    "es": "Casa Francesc de Llança"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This house beside the old Teatre Principal was built in 1859, and soon a café called Las Siete Puertas moved in, with a sweet shop.",
+    "more": "In 1904 a cinema arrived, the Belio-Graff, in the early days of film in the city."
+   },
+   "pt": {
+    "hook": "Esta casa ao lado do antigo Teatre Principal foi construída em 1859, e logo um café chamado Las Siete Puertas se mudou para cá, com uma confeitaria.",
+    "more": "Em 1904 chegou um cinema, o Belio-Graff, nos primeiros tempos do cinema na cidade."
+   },
+   "es": {
+    "hook": "Esta casa junto al antiguo Teatre Principal se construyó en 1859, y pronto se trasladó aquí un café llamado Las Siete Puertas, con una confitería.",
+    "more": "En 1904 llegó un cine, el Belio-Graff, en los primeros tiempos del cine en la ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_de_Llan%C3%A7a"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q117776223": {
+   "title": {
+    "en": "Casa-fàbrica Rotxotxo",
+    "pt": "Casa-fàbrica Rotxotxo",
+    "es": "Casa-fábrica Rotxotxo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A family of playing card makers lived and worked here, the Rotxotxo. They came from near Bordeaux, in France.",
+    "more": "They settled in Barcelona in the 1630s, and by the late eighteenth century they made cards for the royal household."
+   },
+   "pt": {
+    "hook": "Uma família de fabricantes de baralho morava e trabalhava aqui, os Rotxotxo. Eles vieram de perto de Bordeaux, na França.",
+    "more": "Eles se estabeleceram em Barcelona nos anos 1630 e, no fim do século XVIII, faziam cartas para a casa real."
+   },
+   "es": {
+    "hook": "Aquí vivía y trabajaba una familia de naiperos, los Rotxotxo. Venían de cerca de Burdeos, en Francia.",
+    "more": "Se instalaron en Barcelona hacia 1630 y, a finales del siglo XVIII, hacían naipes para la casa real."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rotxotxo"
+   ],
+   "confidence": "medium (single Catalan source)"
+  }
+ }
+}

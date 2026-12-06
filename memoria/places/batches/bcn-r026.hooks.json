@@ -1,0 +1,56 @@
+{
+ "batch": "bcn-r026",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q113563955": {
+   "title": {
+    "en": "Fàbrica Llimona",
+    "pt": "Fábrica Llimona",
+    "es": "Fábrica Llimona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A velvet mill stood here, built in 1903 by Josep Llimona, who had bought the velvet patent of a local inventor, Jacint Barrau.",
+    "more": "The architect was Joan Rubió i Bellver. The mill made velvet and plush on three floors, and it is gone now."
+   },
+   "pt": {
+    "hook": "Aqui ficava uma fábrica de veludo, construída em 1903 por Josep Llimona, que tinha comprado a patente de veludo de um inventor local, Jacint Barrau.",
+    "more": "O arquiteto foi Joan Rubió i Bellver. A fábrica fazia veludo e pelúcia em três andares, e hoje não existe mais."
+   },
+   "es": {
+    "hook": "Aquí hubo una fábrica de terciopelo, levantada en 1903 por Josep Llimona, que había comprado la patente de terciopelo de un inventor local, Jacint Barrau.",
+    "more": "El arquitecto fue Joan Rubió i Bellver. La fábrica hacía terciopelo y felpa en tres plantas, y hoy ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/F%C3%A0brica_Llimona"
+   ],
+   "confidence": "medium (single Catalan source; demolished)"
+  },
+  "Q19367827": {
+   "title": {
+    "en": "Casa-fàbrica Juncadella",
+    "pt": "Casa-fábrica Juncadella",
+    "es": "Casa-fábrica Juncadella"
+   },
+   "style": 2,
+   "en": {
+    "hook": "From 1841 a steam-powered cotton mill grew here around a yard, and only one much-changed house of it survives.",
+    "more": "In 1843 its spinners won a pay rise, but when they then tried to make lighter yarn, the owners refused. It happened in a year of unrest across the city."
+   },
+   "pt": {
+    "hook": "A partir de 1841, uma fiação de algodão movida a vapor cresceu aqui em volta de um pátio, e só sobrou uma casa muito modificada.",
+    "more": "Em 1843, os fiandeiros conseguiram um aumento, mas quando tentaram fazer um fio mais leve, os donos recusaram. Foi num ano de revoltas pela cidade."
+   },
+   "es": {
+    "hook": "Desde 1841 creció aquí una fábrica de algodón a vapor alrededor de un patio, y solo queda una casa muy cambiada.",
+    "more": "En 1843 sus hiladores consiguieron una subida de sueldo, pero cuando intentaron hacer un hilo más ligero, los dueños se negaron. Fue en un año de revueltas en toda la ciudad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Juncadella"
+   ],
+   "confidence": "medium (single Catalan source; partially conserved)"
+  }
+ }
+}

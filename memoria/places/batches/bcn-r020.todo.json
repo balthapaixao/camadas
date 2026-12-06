@@ -1,0 +1,482 @@
+{
+ "batch": "bcn-r020",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q140792758",
+   "walk_m": 17,
+   "layer": 3,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Serra i Marrugat",
+     "pt": "Casa Josep Serra i Marrugat",
+     "es": "Casa Josep Serra i Marrugat"
+    },
+    "en": {
+     "hook": "Cera 1 now houses El Lokal. Who rebuilt the old indianes site in 1847 after buying it at auction in 1832?",
+     "more": "Textile maker Josep Serra i Marrugat, to plans by master Josep Valls i Galí. By 1850 Graell's statistics listed Eloi Blanch's weaving shop here with 48 looms and 90 workers."
+    },
+    "pt": {
+     "hook": "Cera 1 hoje abriga El Lokal. Quem reconstruiu o antigo sítio de indianas em 1847 após comprá-lo em leilão em 1832?",
+     "more": "O fabricante têxtil Josep Serra i Marrugat, com planos do mestre Josep Valls i Galí. Em 1850 as estatísticas de Graell listavam aqui a tecelagem de Eloi Blanch com 48 teares e 90 operários."
+    },
+    "es": {
+     "hook": "Cera 1 alberga hoy El Lokal. ¿Quién reedificó el antiguo sitio de indianas en 1847 tras comprarlo en subasta en 1832?",
+     "more": "El fabricante textil Josep Serra i Marrugat, con planos del maestro Josep Valls i Galí. En 1850 las estadísticas de Graell listaban aquí el telar de Eloi Blanch con 48 telares y 90 operarios."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Serra_i_Marrugat"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "El Lokal occupancy may change; verify before naming current tenant"
+   }
+  },
+  {
+   "id": "Q112254307",
+   "walk_m": 17,
+   "layer": 3,
+   "sources_file": "bcn-033.json",
+   "current": {
+    "title": {
+     "en": "Cereria Gallissà",
+     "pt": "Cereria Gallissà",
+     "es": "Cerería Gallissà"
+    },
+    "en": {
+     "hook": "Cardenal Casañas 5 still sells wax goods begun in 1826. Who founded the cereria?",
+     "more": "Wax-worker Marià Gallissà i Amat, who bleached wax on Carrer de la Cera. Joan Baptista Gallissà won silver for wax bleaching at the 1888 Universal Exhibition."
+    },
+    "pt": {
+     "hook": "Cardenal Casañas 5 ainda vende artigos de cera desde 1826. Quem fundou a cereria?",
+     "more": "O cerieiro Marià Gallissà i Amat, que branqueava cera no Carrer de la Cera. Joan Baptista Gallissà ganhou prata pelo branqueio na Exposição Universal de 1888."
+    },
+    "es": {
+     "hook": "Cardenal Casañas 5 aún vende artículos de cera desde 1826. ¿Quién fundó la cerería?",
+     "more": "El cerero Marià Gallissà i Amat, que blanqueaba cera en el Carrer de la Cera. Joan Baptista Gallissà ganó plata por el blanqueo en la Exposición Universal de 1888."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cereria_Galliss%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living shop run by Altimiras descendants: confirm still open before use"
+   }
+  },
+  {
+   "id": "Q17600468",
+   "walk_m": 18,
+   "layer": 2,
+   "sources_file": "bcn-078.json",
+   "current": {
+    "title": {
+     "en": "El Cagalell",
+     "pt": "El Cagalell",
+     "es": "El Cagalell"
+    },
+    "en": {
+     "hook": "Between Montjuïc and the Taber hills once lay the Cagalell lagoon, fullest from about 6500 to 2000 BCE. Which monastery sat on its west shore?",
+     "more": "Sant Pau del Camp. Medieval texts still mention the wetland into the 13th century between Paral·lel, La Rambla and Sant Pau."
+    },
+    "pt": {
+     "hook": "Entre Montjuïc e os morros do Taber ficava a lagoa do Cagalell, mais cheia de cerca de 6500 a 2000 a.C. Que mosteiro ficava na margem oeste?",
+     "more": "Sant Pau del Camp. Textos medievais ainda citam o pântano até o século XIII entre Paral·lel, La Rambla e Sant Pau."
+    },
+    "es": {
+     "hook": "Entre Montjuïc y los cerros del Taber estuvo la laguna del Cagalell, más llena hacia 6500–2000 a.C. ¿Qué monasterio se asentó en su orilla oeste?",
+     "more": "Sant Pau del Camp. Textos medievales aún citan el humedal hasta el siglo XIII entre Paral·lel, La Rambla y Sant Pau."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/El_Cagalell"
+    ],
+    "confidence": "medium (single Catalan source; vanished landscape)"
+   }
+  },
+  {
+   "id": "Q130356866",
+   "walk_m": 18,
+   "layer": 3,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa Massana",
+     "pt": "Casa Massana",
+     "es": "Casa Massana"
+    },
+    "en": {
+     "hook": "Ferran 14 began as grocer Agustí Massana's shop, tied to today's Easter mona form. Who put up the mezzanine panels later?",
+     "more": "Ricard Rocafort i Palou (†1928), advertising fine foods, confectionery labs and diet concentrates. The corner now holds La Cure Gourmande."
+    },
+    "pt": {
+     "hook": "Ferran 14 começou como a loja do merceeiro Agustí Massana, ligada à mona de Páscoa atual. Quem colocou depois os painéis do mezanino?",
+     "more": "Ricard Rocafort i Palou (†1928), anunciando comestíveis finos, laboratórios de confeitaria e alimentos de regime. A esquina agora tem La Cure Gourmande."
+    },
+    "es": {
+     "hook": "Ferran 14 empezó como la tienda del tendero Agustí Massana, ligada a la mona de Pascua actual. ¿Quién puso luego los paneles del entresuelo?",
+     "more": "Ricard Rocafort i Palou (†1928), anunciando comestibles finos, laboratorios de confitería y alimentos de régimen. La esquina hoy tiene La Cure Gourmande."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Massana_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source; mona invention attributed)",
+    "validity": "current shop is La Cure Gourmande: confirm still there before use"
+   }
+  },
+  {
+   "id": "Q17152404",
+   "walk_m": 19,
+   "layer": 2,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Teatre Arnau",
+     "pt": "Teatre Arnau",
+     "es": "Teatro Arnau"
+    },
+    "en": {
+     "hook": "This Paral·lel house opened as a wooden pavilion in 1894 and in masonry on 28 October 1903. Which singer became its star after 1904 film nights began?",
+     "more": "Raquel Meller. Mary Focela premiered José Padilla's El relicario here in 1914; the theatre closed to the public in 2004."
+    },
+    "pt": {
+     "hook": "Esta casa do Paral·lel abriu como pavilhão de madeira em 1894 e em alvenaria em 28 de outubro de 1903. Que cantora virou estrela depois das sessões de cinema de 1904?",
+     "more": "Raquel Meller. Mary Focela estreou aqui El relicario de José Padilla em 1914; o teatro fechou ao público em 2004."
+    },
+    "es": {
+     "hook": "Esta casa del Paral·lel abrió como pabellón de madera en 1894 y en obra el 28 de octubre de 1903. ¿Qué cantante se hizo estrella tras las sesiones de cine de 1904?",
+     "more": "Raquel Meller. Mary Focela estrenó aquí El relicario de José Padilla en 1914; el teatro cerró al público en 2004."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_Arnau",
+     "https://es.wikipedia.org/wiki/Teatro_Arnau"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q47170327",
+   "walk_m": 20,
+   "layer": 3,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Palau Llar",
+     "pt": "Palau Llar",
+     "es": "Palacio Llar"
+    },
+    "en": {
+     "hook": "Also called Casa Barnola on Carrer del Pi. In 1773 who rebuilt it for the widowed countess of Llar?",
+     "more": "Architect-master builder Josep Ausich i Mir with joiner Francesc Anglada, for Maria Teresa de Llar i de Verthamon. The plot had been leased in emphyteusis in 1661 to Joan Baptista de Planella-Cruïlles."
+    },
+    "pt": {
+     "hook": "Também chamada Casa Barnola na Carrer del Pi. Em 1773 quem a reconstruiu para a viúva condessa de Llar?",
+     "more": "O arquiteto-mestre Josep Ausich i Mir com o carpinteiro Francesc Anglada, para Maria Teresa de Llar i de Verthamon. O lote fora dado em enfiteuse em 1661 a Joan Baptista de Planella-Cruïlles."
+    },
+    "es": {
+     "hook": "También llamada Casa Barnola en el carrer del Pi. En 1773, ¿quién la reconstruyó para la viuda condesa de Llar?",
+     "more": "El arquitecto-maestro Josep Ausich i Mir con el carpintero Francesc Anglada, para Maria Teresa de Llar i de Verthamon. El solar se había establecido en enfiteusis en 1661 a Joan Baptista de Planella-Cruïlles."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Llar"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100843",
+   "walk_m": 20,
+   "layer": 3,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "House at Carrer de Sant Sever, 1",
+     "pt": "Casa da Carrer de Sant Sever, 1",
+     "es": "Casa del carrer de Sant Sever, 1"
+    },
+    "en": {
+     "hook": "In 1672 Carles de Calders leased this Gothic Quarter house to physician Jaume Fontana. Who later rebuilt over the dead-end alley beside it?",
+     "more": "Notary Josep Bonaventura Fontana i Cotxet, after buying it back in good faith from Josep Pujals around 1779–1780 and hiring master builder Francesc Mas for reforms."
+    },
+    "pt": {
+     "hook": "Em 1672 Carles de Calders deu esta casa do Gòtic em enfiteuse ao médico Jaume Fontana. Quem depois edificou sobre o beco sem saída ao lado?",
+     "more": "O notário Josep Bonaventura Fontana i Cotxet, após recomprá-la de boa-fé a Josep Pujals por volta de 1779–1780 e contratar o mestre Francesc Mas para as reformas."
+    },
+    "es": {
+     "hook": "En 1672 Carles de Calders dio esta casa del Gòtic en enfiteusis al médico Jaume Fontana. ¿Quién edificó después sobre el callejón sin salida de al lado?",
+     "more": "El notario Josep Bonaventura Fontana i Cotxet, tras recomprarla de buena fe a Josep Pujals hacia 1779–1780 y encargar reformas al maestro Francesc Mas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_carrer_de_Sant_Sever%2C_1"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q388195",
+   "walk_m": 22,
+   "layer": 1,
+   "sources_file": "bcn-084.json",
+   "current": {
+    "title": {
+     "en": "Montjuïc Funicular",
+     "pt": "Funicular de Montjuïc",
+     "es": "Funicular de Montjuïc"
+    },
+    "en": {
+     "hook": "Emilio Echevarría's cable line climbs 76 m over 758 m from Paral·lel to Parc de Montjuïc. When did it open for the 1929 Expo?",
+     "more": "24 October 1928, built in 14 months; stations by Ramon Reventós. A second stretch to the castle opened 23 July 1929 and was later dropped."
+    },
+    "pt": {
+     "hook": "A linha de cabo de Emilio Echevarría sobe 76 m em 758 m do Paral·lel ao Parc de Montjuïc. Quando abriu para a Expo de 1929?",
+     "more": "Em 24 de outubro de 1928, construída em 14 meses; estações de Ramon Reventós. Um segundo trecho ao castelo abriu em 23 de julho de 1929 e depois foi suprimido."
+    },
+    "es": {
+     "hook": "La línea de cable de Emilio Echevarría sube 76 m en 758 m desde Paral·lel al Parc de Montjuïc. ¿Cuándo abrió para la Expo de 1929?",
+     "more": "El 24 de octubre de 1928, construida en 14 meses; estaciones de Ramon Reventós. Un segundo tramo al castillo abrió el 23 de julio de 1929 y luego se suprimió."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Funicular_de_Montju%C3%AFc",
+     "https://es.wikipedia.org/wiki/Funicular_de_Montjuic",
+     "https://en.wikipedia.org/wiki/Montju%C3%AFc_Funicular"
+    ],
+    "confidence": "high (ca/es/en)"
+   }
+  },
+  {
+   "id": "Q11916426",
+   "walk_m": 22,
+   "layer": 3,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Círcol Maldà",
+     "pt": "Círcol Maldà",
+     "es": "Círculo Maldá"
+    },
+    "en": {
+     "hook": "Inside Palau Maldà on Carrer del Pi, a tiny hall hosts concerts and intimate theatre. Who turned a palace room into this stage?",
+     "more": "Musician Alfonso Vilallonga, heir of the barons of Maldà, in the mid-1980s. The room holds about 70 people and keeps aristocratic salon décor."
+    },
+    "pt": {
+     "hook": "Dentro do Palau Maldà na Carrer del Pi, uma sala miúda acolhe concertos e teatro íntimo. Quem transformou um cômodo do palácio neste palco?",
+     "more": "O músico Alfonso Vilallonga, herdeiro dos barões de Maldà, em meados dos anos 1980. Cabe cerca de 70 pessoas e mantém a decoração de salão aristocrático."
+    },
+    "es": {
+     "hook": "Dentro del Palau Maldà en el carrer del Pi, una sala diminuta acoge conciertos y teatro íntimo. ¿Quién convirtió una estancia del palacio en este escenario?",
+     "more": "El músico Alfonso Vilallonga, heredero de los barones de Maldà, a mediados de los años 1980. Cabe unas 70 personas y conserva la decoración de salón aristocrático."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/C%C3%ADrculo_Mald%C3%A1"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living theatre programme: verify it still stages shows here before narrating as open"
+   }
+  },
+  {
+   "id": "Q21903351",
+   "walk_m": 22,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa del Gremi de Revenedors",
+     "pt": "Casa do Gremi de Revenedors",
+     "es": "Casa del Gremio de Revenedores"
+    },
+    "en": {
+     "hook": "On Plaça del Pi the retailers' guild raised its house beside the Oliveras plot. How high did they take it in 1781?",
+     "more": "To 94.5 palms. In 1916 the ground floor became one shop with the present display façade; late-20th-century sgraffito restoration simplified some top-floor urns."
+    },
+    "pt": {
+     "hook": "Na Plaça del Pi o grêmio dos revendedores ergueu a casa ao lado do lote Oliveras. Até que altura a levaram em 1781?",
+     "more": "Até 94,5 palmos. Em 1916 o rés do chão virou um só comércio com a fachada-vitrine atual; a restauração de esgrafitos no fim do século XX simplificou alguns vasos do último piso."
+    },
+    "es": {
+     "hook": "En la Plaça del Pi el gremio de revendedores alzó su casa junto al solar Oliveras. ¿Hasta qué altura la llevaron en 1781?",
+     "more": "Hasta 94,5 palmos. En 1916 la planta baja pasó a un solo local con la fachada-escaparate actual; la restauración de esgrafiados a finales del XX simplificó algunas urnas del último piso."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Gremi_de_Revenedors"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q24343595",
+   "walk_m": 22,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Ganiveteria Roca",
+     "pt": "Ganiveteria Roca",
+     "es": "Cuchillería Roca"
+    },
+    "en": {
+     "hook": "On Plaça del Pi this cutlery shop opened here in 1916 after Ramon Roca trained in Solingen and Nogent. What tool did he import that still survives?",
+     "more": "An anvil for working metal. Founded in 1911 and passed through generations, the firm became a sharers' company of cutlers in 2000 and still keeps a sharpening space."
+    },
+    "pt": {
+     "hook": "Na Plaça del Pi esta cutelaria abriu aqui em 1916 depois que Ramon Roca se formou em Solingen e Nogent. Que ferramenta ele trouxe e ainda se conserva?",
+     "more": "Uma bigorna para trabalhar o metal. Fundada em 1911 e passada por gerações, a firma virou sociedade de cutileiros em 2000 e ainda mantém espaço de afiação."
+    },
+    "es": {
+     "hook": "En la Plaça del Pi esta cuchillería abrió aquí en 1916 tras formarse Ramon Roca en Solingen y Nogent. ¿Qué herramienta trajo y aún se conserva?",
+     "more": "Un yunque para trabajar el metal. Fundada en 1911 y transmitida por generaciones, la firma pasó a una sociedad de cuchilleros en 2000 y aún guarda un espacio de afilado."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Ganiveteria_Roca"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living cutlery shop: verify it still trades here before narrating as open"
+   }
+  },
+  {
+   "id": "Q112252970",
+   "walk_m": 22,
+   "layer": 3,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Font-Serra",
+     "pt": "Casa-fábrica Font-Serra",
+     "es": "Casa-fábrica Font-Serra"
+    },
+    "en": {
+     "hook": "Merchant Marià Font bought a Riereta–Cera orchard in 1784 for an indianes plant. Which Hospital-street house in the complex is now gone?",
+     "more": "Hospital 141, the standout of the set that also reached Cera 3 and Riereta 1–5. Font partnered with Mateu Civil, Duran i Llança and Ermengol Gener before leaving the firm in 1786."
+    },
+    "pt": {
+     "hook": "O comerciante Marià Font comprou uma horta em Riereta–Cera em 1784 para uma fábrica de indianas. Qual casa da Hospital no conjunto já sumiu?",
+     "more": "Hospital 141, o destaque do conjunto que também ia a Cera 3 e Riereta 1–5. Font associou-se a Mateu Civil, Duran i Llança e Ermengol Gener antes de sair da firma em 1786."
+    },
+    "es": {
+     "hook": "El comerciante Marià Font compró un huerto en Riereta–Cera en 1784 para una fábrica de indianas. ¿Qué casa de Hospital del conjunto ya no está?",
+     "more": "Hospital 141, el destacado del conjunto que también llegaba a Cera 3 y Riereta 1–5. Font se asoció con Mateu Civil, Duran i Llança y Ermengol Gener antes de dejar la firma en 1786."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Font-Serra"
+    ],
+    "confidence": "medium (single Catalan source; main house demolished)"
+   }
+  },
+  {
+   "id": "Q21568966",
+   "walk_m": 22,
+   "layer": 3,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Pau Ginestà",
+     "pt": "Casa Pau Ginestà",
+     "es": "Casa Pau Ginestà"
+    },
+    "en": {
+     "hook": "At Hospital 10, terracotta candelabra and winged dancers climb the façade. Who rebuilt the butcher's house in 1850?",
+     "more": "Master builder Narcís Nuet, for butcher Pau Ginestà. Butterfly-winged female figures interrupt the vegetal reliefs at second-floor balcony height."
+    },
+    "pt": {
+     "hook": "No Hospital 10, candelabros de terracota e dançarinas aladas sobem a fachada. Quem reedificou a casa do açougueiro em 1850?",
+     "more": "O mestre de obras Narcís Nuet, para o açougueiro Pau Ginestà. Figuras femininas com asas de borboleta interrompem os relevos vegetais na altura do segundo andar."
+    },
+    "es": {
+     "hook": "En Hospital 10, candelabros de terracota y danzarinas aladas suben por la fachada. ¿Quién reedificó la casa del carnicero en 1850?",
+     "more": "El maestro de obras Narcís Nuet, para el carnicero Pau Ginestà. Figuras femeninas con alas de mariposa interrumpen los relieves vegetales a la altura del segundo piso."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pau_Ginest%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q120801400",
+   "walk_m": 23,
+   "layer": 3,
+   "sources_file": "bcn-032.json",
+   "current": {
+    "title": {
+     "en": "Magatzems La Saldadora",
+     "pt": "Armazéns La Saldadora",
+     "es": "Almacenes La Saldadora"
+    },
+    "en": {
+     "hook": "Cardenal Casañas 6–8 was a fabric warehouse before becoming a hotel. Who renamed La Liquidadora as La Saldadora in 1922?",
+     "more": "Joan Fàbregas i Moragas, after taking full ownership. Carles Martínez Sánchez rebuilt nos. 6 and 8 in 1929 and 1934; name became Almacenes Ramblas in 1967."
+    },
+    "pt": {
+     "hook": "Cardenal Casañas 6–8 foi um armazém de tecidos antes de virar hotel. Quem rebatizou La Liquidadora como La Saldadora em 1922?",
+     "more": "Joan Fàbregas i Moragas, ao ficar com a propriedade plena. Carles Martínez Sánchez reconstruiu os nºs 6 e 8 em 1929 e 1934; em 1967 passou a Almacenes Ramblas."
+    },
+    "es": {
+     "hook": "Cardenal Casañas 6–8 fue un almacén de tejidos antes de ser hotel. ¿Quién rebautizó La Liquidadora como La Saldadora en 1922?",
+     "more": "Joan Fàbregas i Moragas, al tomar la propiedad plena. Carles Martínez Sánchez reedificó los nºs 6 y 8 en 1929 y 1934; en 1967 pasó a Almacenes Ramblas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Magatzems_La_Saldadora"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel occupancy may change: verify current use before speaking"
+   }
+  },
+  {
+   "id": "Q850593",
+   "walk_m": 25,
+   "layer": 0,
+   "sources_file": "bcn-036.json",
+   "current": {
+    "title": {
+     "en": "La Rambla",
+     "pt": "La Rambla",
+     "es": "La Rambla"
+    },
+    "en": {
+     "hook": "Barcelona's famous walk links Plaça de Catalunya to the old port. What does the word rambla mean?",
+     "more": "From Arabic ramla, a dry riverbed or sandy stretch. Officially it is several short rambles joined for about 1.2 km, often called simply La Rambla."
+    },
+    "pt": {
+     "hook": "O famoso passeio de Barcelona liga a Praça da Catalunha ao porto antigo. O que significa a palavra rambla?",
+     "more": "Do árabe ramla, leito seco de rio ou areal. Oficialmente são várias rambles curtas somando cerca de 1,2 km, muitas vezes chamadas só de La Rambla."
+    },
+    "es": {
+     "hook": "El famoso paseo de Barcelona une la plaza de Catalunya al puerto viejo. ¿Qué significa la palabra rambla?",
+     "more": "Del árabe ramla, cauce seco o arenal. Oficialmente son varias rambles cortas que suman unos 1,2 km, a menudo llamadas simplemente La Rambla."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/La_Rambla",
+     "https://pt.wikipedia.org/wiki/La_Rambla_%28Barcelona%29"
+    ],
+    "confidence": "high (es/pt agree on route and Arabic etymology)"
+   }
+  },
+  {
+   "id": "Q115956401",
+   "walk_m": 25,
+   "layer": 3,
+   "sources_file": "bcn-053.json",
+   "current": {
+    "title": {
+     "en": "Fonda de Sant Agustí",
+     "pt": "Fonda de Sant Agustí",
+     "es": "Fonda de Sant Agustí"
+    },
+    "en": {
+     "hook": "This Raval inn fills the former library of Sant Agustí Nou convent, sold after the 1836 disentailment. What theatre sat here first?",
+     "more": "Teatre Odeon from 1850 until it closed in 1887; Maurici Augé then remodelled the building as a fonda."
+    },
+    "pt": {
+     "hook": "Esta hospedaria do Raval ocupa a antiga biblioteca do convento de Sant Agustí Nou, vendida após a desamortização de 1836. Que teatro houve antes?",
+     "more": "O Teatre Odeon de 1850 até fechar em 1887; Maurici Augé então remodelou o edifício como fonda."
+    },
+    "es": {
+     "hook": "Esta fonda del Raval ocupa la antigua biblioteca del convento de Sant Agustí Nou, vendida tras la desamortización de 1836. ¿Qué teatro hubo antes?",
+     "more": "El Teatre Odeon desde 1850 hasta cerrar en 1887; Maurici Augé remodeló entonces el edificio como fonda."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Fonda_de_Sant_Agust%C3%AD"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living lodging business: verify still operating as fonda/hotel before use"
+   }
+  }
+ ]
+}

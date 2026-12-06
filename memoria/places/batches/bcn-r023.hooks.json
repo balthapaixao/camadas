@@ -1,0 +1,335 @@
+{
+ "batch": "bcn-r023",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q11926010": {
+   "title": {
+    "en": "Homenatge als castellers",
+    "pt": "Homenagem aos castellers",
+    "es": "Homenaje a los castellers"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This tall steel mesh tower by Antoni Llena is a tribute to the human towers, the castells. It was unveiled on the 12th of February 2012, during the Santa Eulàlia festival.",
+    "more": "Llena made it twice as tall as a real human tower, and he shaped it after the little wire cage that holds the cork on a bottle."
+   },
+   "pt": {
+    "hook": "Esta torre alta de malha de aço, de Antoni Llena, é uma homenagem às torres humanas, os castells. Foi inaugurada em 12 de fevereiro de 2012, na festa de Santa Eulàlia.",
+    "more": "Llena a fez com o dobro da altura de uma torre humana de verdade, e se inspirou na gaiolinha de arame que prende a rolha de uma garrafa."
+   },
+   "es": {
+    "hook": "Esta torre alta de malla de acero, de Antoni Llena, es un homenaje a los castells, las torres humanas. Se inauguró el 12 de febrero de 2012, en la fiesta de Santa Eulàlia.",
+    "more": "Llena la hizo el doble de alta que un castell de verdad, y se inspiró en la pequeña jaula de alambre que sujeta el tapón de una botella."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Homenatge_als_castellers"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19367826": {
+   "skip": "vanished factories, owners and purchases only, too thin to tell"
+  },
+  "Q81100464": {
+   "skip": "owners and heirs only, no fact worth telling aloud"
+  },
+  "Q81100349": {
+   "title": {
+    "en": "Casa Timoteu Capella",
+    "pt": "Casa Timoteu Capella",
+    "es": "Casa Timoteu Capella"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A merchant, Pau Capella, had the old house here pulled down and rebuilt in 1848, as a wedding gift for his son Timoteu.",
+    "more": "The builder was Domènec Jovell. The drawings for the project have not survived."
+   },
+   "pt": {
+    "hook": "Um comerciante, Pau Capella, mandou derrubar e reconstruir a casa velha daqui em 1848, como presente de casamento para o filho, Timoteu.",
+    "more": "O construtor foi Domènec Jovell. Os desenhos do projeto não sobreviveram."
+   },
+   "es": {
+    "hook": "Un comerciante, Pau Capella, hizo derribar y reconstruir la casa vieja de aquí en 1848, como regalo de boda para su hijo Timoteu.",
+    "more": "El constructor fue Domènec Jovell. Los planos del proyecto no se han conservado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Timoteu_Capella"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q20103547": {
+   "title": {
+    "en": "Madame Petit",
+    "pt": "Madame Petit",
+    "es": "Madame Petit"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The city's most famous brothel, Madame Petit, worked at number 6 of this street from around the time of the 1888 Exposition.",
+    "more": "It had its best years around the First World War, and closed in 1956, when prostitution was banned. The building was pulled down in the 1990s."
+   },
+   "pt": {
+    "hook": "O bordel mais famoso da cidade, o Madame Petit, funcionou no número 6 desta rua desde mais ou menos a Exposição de 1888.",
+    "more": "Viveu seus melhores anos por volta da Primeira Guerra Mundial e fechou em 1956, quando a prostituição foi proibida. O prédio foi derrubado nos anos 1990."
+   },
+   "es": {
+    "hook": "El burdel más famoso de la ciudad, Madame Petit, funcionó en el número 6 de esta calle desde la época de la Exposición de 1888.",
+    "more": "Vivió sus mejores años hacia la Primera Guerra Mundial y cerró en 1956, cuando se prohibió la prostitución. El edificio se derribó en los noventa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Madame_Petit",
+    "https://en.wikipedia.org/wiki/Madame_Petit"
+   ],
+   "confidence": "high (es/en agree on location, peak, 1956 closure)"
+  },
+  "Q19367830": {
+   "skip": "builders and plots only, source truncated"
+  },
+  "Q21603818": {
+   "title": {
+    "en": "Carrer d'en Rauric",
+    "pt": "Carrer d'en Rauric",
+    "es": "Calle d'en Rauric"
+   },
+   "style": 2,
+   "en": {
+    "hook": "There is an old legend in this street about a tavern, Can Xarrupa, and a vinegar against the plague.",
+    "more": "Four thieves robbed the houses of plague victims without ever falling ill. Facing the gallows, they told their secret, and the court let them go, as the story is told."
+   },
+   "pt": {
+    "hook": "Há uma lenda antiga nesta rua sobre uma taverna, Can Xarrupa, e um vinagre contra a peste.",
+    "more": "Quatro ladrões roubavam as casas das vítimas da peste sem nunca ficar doentes. Diante da forca, contaram o segredo, e o tribunal os soltou, segundo se conta."
+   },
+   "es": {
+    "hook": "Hay una vieja leyenda en esta calle sobre una taberna, Can Xarrupa, y un vinagre contra la peste.",
+    "more": "Cuatro ladrones robaban las casas de los apestados sin enfermar nunca. Ante la horca, contaron su secreto, y el tribunal los dejó libres, según se cuenta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_d%27en_Rauric"
+   ],
+   "confidence": "medium (single Catalan source; legend narrated as tradition)"
+  },
+  "Q60166162": {
+   "title": {
+    "en": "Bar Borrell",
+    "pt": "Bar Borrell",
+    "es": "Bar Borrell"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This bar has kept its steel and glass front since 1909, when Josep Borrell took it over.",
+    "more": "Some of its tables came from the terrace of an old theatre nearby, the Teatre Còmic. The mirrors still advertise old wines, anise and vermouth."
+   },
+   "pt": {
+    "hook": "Este bar mantém a fachada de aço e vidro desde 1909, quando Josep Borrell assumiu.",
+    "more": "Algumas das mesas vieram do terraço de um antigo teatro aqui perto, o Teatre Còmic. Os espelhos ainda anunciam vinhos, anis e vermute de antigamente."
+   },
+   "es": {
+    "hook": "Este bar conserva su fachada de acero y cristal desde 1909, cuando Josep Borrell se hizo cargo.",
+    "more": "Algunas de sus mesas vinieron de la terraza de un antiguo teatro cercano, el Teatre Còmic. Los espejos todavía anuncian vinos, anís y vermut de otros tiempos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bar_Borrell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: confirm still operating and décor before use"
+  },
+  "Q21684219": {
+   "title": {
+    "en": "Carrer dels Tres Llits",
+    "pt": "Carrer dels Tres Llits",
+    "es": "Calle de los Tres Llits"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Tres Llits means three beds, and nobody agrees on where the name comes from.",
+    "more": "One historian says it is a corruption of three laws, because three parishes met here. Another links it to a well-known brothel."
+   },
+   "pt": {
+    "hook": "Tres Llits quer dizer três camas, e ninguém concorda sobre a origem do nome.",
+    "more": "Um historiador diz que é uma deformação de três leis, porque aqui se encontravam três paróquias. Outro liga o nome a um bordel famoso."
+   },
+   "es": {
+    "hook": "Tres Llits quiere decir tres camas, y nadie se pone de acuerdo sobre el origen del nombre.",
+    "more": "Un historiador dice que es una deformación de tres leyes, porque aquí se juntaban tres parroquias. Otro lo relaciona con un burdel conocido."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_dels_Tres_Llits"
+   ],
+   "confidence": "medium (single Catalan source; name origin disputed among authors)"
+  },
+  "Q81100431": {
+   "title": {
+    "en": "Casa Òdena",
+    "pt": "Casa Òdena",
+    "es": "Casa Òdena"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Look at this front from 1853. Arches in artificial stone mix with garlands of terracotta.",
+    "more": "A long balcony runs across the main floor, and the upper floors step back with smaller iron balconies."
+   },
+   "pt": {
+    "hook": "Repare nesta fachada de 1853. Arcos de pedra artificial se misturam com guirlandas de terracota.",
+    "more": "Uma varanda comprida atravessa o andar nobre, e os andares de cima recuam com varandas menores de ferro."
+   },
+   "es": {
+    "hook": "Fíjate en esta fachada de 1853. Arcos de piedra artificial se mezclan con guirnaldas de terracota.",
+    "more": "Un balcón corrido recorre la planta noble, y los pisos de arriba se retiran con balcones de hierro más pequeños."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_%C3%92dena"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21857821": {
+   "title": {
+    "en": "Llibreria Quera",
+    "pt": "Livraria Quera",
+    "es": "Librería Quera"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This bookshop is all about hiking and mountains, but it opened in 1916 as a theatre bookshop.",
+    "more": "The founder's son, Joan Quera, left his bank job in 1939 to turn it toward maps and mountain guides. In 2011 it won Catalonia's National Culture Prize."
+   },
+   "pt": {
+    "hook": "Esta livraria é toda sobre trilhas e montanhas, mas abriu em 1916 como livraria de teatro.",
+    "more": "O filho do fundador, Joan Quera, largou o emprego no banco em 1939 para dedicá-la a mapas e guias de montanha. Em 2011, ganhou o Prêmio Nacional de Cultura da Catalunha."
+   },
+   "es": {
+    "hook": "Esta librería está dedicada a la montaña y el excursionismo, pero abrió en 1916 como librería de teatro.",
+    "more": "El hijo del fundador, Joan Quera, dejó su trabajo en el banco en 1939 para orientarla a mapas y guías de montaña. En 2011 ganó el Premio Nacional de Cultura de Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Llibreria_Quera"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bookshop: verify it still trades here before narrating as open"
+  },
+  "Q117405905": {
+   "title": {
+    "en": "Casa Miquel Gusi",
+    "pt": "Casa Miquel Gusi",
+    "es": "Casa Miquel Gusi"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A maker of silk trimmings, Miquel Gusi, rebuilt this house in 1851 and sold his goods from here.",
+    "more": "His shop advertised gold and silver cloth, brocades, silks for churches and mosquito nets. In 1860 he showed his silks at the Barcelona exhibition."
+   },
+   "pt": {
+    "hook": "Um fabricante de passamanaria, Miquel Gusi, reconstruiu esta casa em 1851 e vendia seus produtos daqui.",
+    "more": "A loja anunciava tecidos de ouro e prata, brocados, sedas para igrejas e mosquiteiros. Em 1860, ele mostrou as suas sedas na exposição de Barcelona."
+   },
+   "es": {
+    "hook": "Un pasamanero, Miquel Gusi, reconstruyó esta casa en 1851 y vendía su género desde aquí.",
+    "more": "La tienda anunciaba tejidos de oro y plata, brocados, sedas para iglesias y mosquiteras. En 1860 mostró sus sedas en la exposición de Barcelona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Gusi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q121921114": {
+   "title": {
+    "en": "Caixa d'Estalvis branch on Carrer de l'Hospital",
+    "pt": "Filial da Caixa no Carrer de l'Hospital",
+    "es": "Sucursal de la Caixa en Carrer de l'Hospital"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This Gothic-looking building from 1892 was the first branch of the city's savings bank in the Raval.",
+    "more": "Look up at the second floor. Three open arches, the middle one wider, sit under the painted sign that still names the bank and its first branch."
+   },
+   "pt": {
+    "hook": "Este prédio com ar gótico, de 1892, foi a primeira agência da caixa econômica da cidade no Raval.",
+    "more": "Olhe para o segundo andar. Três arcos abertos, o do meio mais largo, ficam debaixo da placa pintada que ainda traz o nome do banco e da primeira agência."
+   },
+   "es": {
+    "hook": "Este edificio de aire gótico, de 1892, fue la primera sucursal de la caja de ahorros de la ciudad en el Raval.",
+    "more": "Mira el segundo piso. Tres arcos abiertos, el del centro más ancho, bajo el rótulo pintado que aún nombra la caja y su sucursal número uno."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sucursal_de_la_Caixa_d%27Estalvis_i_Mont_de_Pietat_de_Barcelona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18146384": {
+   "title": {
+    "en": "Fountain of the Three Graces",
+    "pt": "Fonte das Três Graças",
+    "es": "Fuente de las Tres Gracias"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Before this fountain there was a plaster statue of King Ferdinand here, and people smashed it with stones. The iron fountain came in 1876.",
+    "more": "It is a French model, cast in 1867. The three Graces stand back to back, holding hands."
+   },
+   "pt": {
+    "hook": "Antes desta fonte havia aqui uma estátua de gesso do rei Fernando, e o povo a quebrou a pedradas. A fonte de ferro chegou em 1876.",
+    "more": "É um modelo francês, fundido em 1867. As três Graças estão de costas umas para as outras, de mãos dadas."
+   },
+   "es": {
+    "hook": "Antes de esta fuente hubo aquí una estatua de yeso del rey Fernando, y la gente la rompió a pedradas. La fuente de hierro llegó en 1876.",
+    "more": "Es un modelo francés, fundido en 1867. Las tres Gracias están de espaldas, cogidas de la mano."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_les_Tres_Gr%C3%A0cies",
+    "https://es.wikipedia.org/wiki/Fuente_de_las_Tres_Gracias_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)"
+  },
+  "Q11913829": {
+   "title": {
+    "en": "Cinema Maldà",
+    "pt": "Cinema Maldà",
+    "es": "Cinema Maldà"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This little cinema opened in 1945 inside an old palace, with about two hundred seats.",
+    "more": "When it was remodelled in 2006, workers found behind the screen the remains of the only chapel built in the city during the Civil War."
+   },
+   "pt": {
+    "hook": "Este pequeno cinema abriu em 1945 dentro de um palácio antigo, com uns duzentos lugares.",
+    "more": "Quando foi reformado, em 2006, os operários acharam atrás da tela os restos da única capela construída na cidade durante a Guerra Civil."
+   },
+   "es": {
+    "hook": "Este pequeño cine abrió en 1945 dentro de un antiguo palacio, con unas doscientas butacas.",
+    "more": "Cuando se reformó, en 2006, los obreros encontraron detrás de la pantalla los restos de la única capilla construida en la ciudad durante la Guerra Civil."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cinema_Mald%C3%A0"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living cinema: verify Cinema Maldà still operates before narrating as open"
+  },
+  "Q2082605": {
+   "title": {
+    "en": "Plaça de Sant Jaume",
+    "pt": "Praça de Sant Jaume",
+    "es": "Plaza de San Jaime"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Catalan government and the City Hall face each other across this square, which sits on top of the old Roman forum.",
+    "more": "The two main Roman streets crossed right here. The square takes its name from a medieval church of Sant Jaume, cleared away in the nineteenth century to open it up."
+   },
+   "pt": {
+    "hook": "O governo catalão e a prefeitura ficam um de frente para o outro nesta praça, que está em cima do antigo fórum romano.",
+    "more": "As duas ruas principais da cidade romana se cruzavam bem aqui. A praça leva o nome de uma igreja medieval de Sant Jaume, demolida no século XIX para abrir o espaço."
+   },
+   "es": {
+    "hook": "El gobierno catalán y el Ayuntamiento se miran de frente en esta plaza, que está encima del antiguo foro romano.",
+    "more": "Las dos calles principales de la ciudad romana se cruzaban justo aquí. La plaza toma el nombre de una iglesia medieval de Sant Jaume, derribada en el siglo XIX para abrir el espacio."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_Sant_Jaume_%28Barcelona%29",
+    "https://en.wikipedia.org/wiki/Pla%C3%A7a_Sant_Jaume"
+   ],
+   "confidence": "high (ca/en)"
+  }
+ }
+}

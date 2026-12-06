@@ -1,0 +1,481 @@
+{
+ "batch": "bcn-r018",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q111593921",
+   "walk_m": 7,
+   "layer": 3,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Casa Joan Buxeres i Bultó",
+     "pt": "Casa Joan Buxeres i Bultó",
+     "es": "Casa Joan Buxeres i Bultó"
+    },
+    "en": {
+     "hook": "This Modernista corner block on Hospital and Sant Jeroni is gone. Who rebuilt it for colonial trader Joan Buxeres in 1905?",
+     "more": "Architect Antoni Serrallach. Earlier 1903–04 rebuild plans for Hospital 119–125 never rose; Buxeres bought no. 127 and opened Sant Jeroni through to Hospital."
+    },
+    "pt": {
+     "hook": "Este quarteirão modernista em Hospital e Sant Jeroni já não existe. Quem o reconstruiu para o comerciante colonial Joan Buxeres em 1905?",
+     "more": "O arquiteto Antoni Serrallach. Planos de 1903–04 para Hospital 119–125 não saíram; Buxeres comprou o nº 127 e abriu Sant Jeroni até Hospital."
+    },
+    "es": {
+     "hook": "Este bloque modernista en Hospital y Sant Jeroni ya no existe. ¿Quién lo reconstruyó para el comerciante colonial Joan Buxeres en 1905?",
+     "more": "El arquitecto Antoni Serrallach. Planes de 1903–04 para Hospital 119–125 no se hicieron; Buxeres compró el nº 127 y abrió Sant Jeroni hasta Hospital."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Joan_Buxeres_i_Bult%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source; building demolished)"
+   }
+  },
+  {
+   "id": "Q134699302",
+   "walk_m": 7,
+   "layer": 3,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Capella de la Puríssima Sang",
+     "pt": "Capela da Puríssima Sang",
+     "es": "Capilla de la Purísima Sangre"
+    },
+    "en": {
+     "hook": "Beside Santa Maria del Pi, this former chapter house was built by Bartomeu Mas between 1468 and 1486 and later held by the Brotherhood of the Holy Blood.",
+     "more": "In 1936, during the Civil War, the temple burned and the chapel roof collapsed. It was rebuilt afterward; a new altarpiece imitating the original was made in 1952. Tradition links the space to Saint Josep Oriol's confessions."
+    },
+    "pt": {
+     "hook": "Ao lado de Santa Maria del Pi, esta antiga sala capitular foi feita por Bartomeu Mas entre 1468 e 1486 e depois passou à Confraria da Puríssima Sangue.",
+     "more": "Em 1936, durante a Guerra Civil, o templo queimou e o teto da capela desabou. Foi reconstruída depois; um novo retábulo à imitação do original data de 1952. A tradição liga o espaço às confissões de São Josep Oriol."
+    },
+    "es": {
+     "hook": "Junto a Santa Maria del Pi, esta antigua sala capitular la hizo Bartomeu Mas entre 1468 y 1486 y luego pasó a la Cofradía de la Purísima Sangre.",
+     "more": "En 1936, durante la Guerra Civil, el templo ardió y el techo de la capilla se hundió. Se reconstruyó después; un nuevo retablo a imitación del original se hizo en 1952. La tradición liga el espacio a las confesiones de San Josep Oriol."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Capella_de_la_Pur%C3%ADssima_Sang"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "Civil War arson and collapse: serious tone; no question; state facts without taking sides"
+   }
+  },
+  {
+   "id": "Q44416337",
+   "walk_m": 7,
+   "layer": 3,
+   "sources_file": "bcn-026.json",
+   "current": {
+    "title": {
+     "en": "Casa de la Congregació de la Puríssima Sang",
+     "pt": "Casa da Congregació de la Puríssima Sang",
+     "es": "Casa de la Congregación de la Purísima Sangre"
+    },
+    "en": {
+     "hook": "Beside Santa Maria del Pi, this house sits on the old rectory. Which three years are carved on its portals and corner shield?",
+     "more": "1542 on a stone portal with shield and angel, 1613 on the corner shield held by angels, and 1789 on a wooden lintel beside the congregation's arms."
+    },
+    "pt": {
+     "hook": "Ao lado de Santa Maria del Pi, esta casa assenta sobre a antiga reitoria. Quais três anos estão gravados nos portais e no escudo do canto?",
+     "more": "1542 num portal de pedra com escudo e anjo, 1613 no escudo do canto sustentado por anjos, e 1789 numa verga de madeira ao lado das armas da congregação."
+    },
+    "es": {
+     "hook": "Junto a Santa Maria del Pi, esta casa se asienta sobre la antigua rectoría. ¿Qué tres años están grabados en los portales y el escudo de la esquina?",
+     "more": "1542 en un portal de piedra con escudo y ángel, 1613 en el escudo de la esquina sostenido por ángeles, y 1789 en un dintel de madera junto a las armas de la congregación."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_de_la_Congregaci%C3%B3_de_la_Pur%C3%ADssima_Sang"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q65212475",
+   "walk_m": 8,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "House at Baixada de Santa Eulàlia, 3",
+     "pt": "Casa na Baixada de Santa Eulàlia, 3",
+     "es": "Vivienda en la Baixada de Santa Eulàlia, 3"
+    },
+    "en": {
+     "hook": "Beside the Roman wall, a military surgeon bought this Gothic Quarter house in 1780 for 6,300 pounds. Who was he?",
+     "more": "Josep Antoni Capdevila i Alvià, professor at Barcelona's Royal College of Surgery. He reformed it at once; later physician Joan Sanllehy i Metges improved it again in 1850."
+    },
+    "pt": {
+     "hook": "Junto à muralha romana, um cirurgião militar comprou esta casa do Gòtic em 1780 por 6.300 libras. Quem era ele?",
+     "more": "Josep Antoni Capdevila i Alvià, catedrático do Real Colégio de Cirurgia de Barcelona. Reformou-a de imediato; depois o médico Joan Sanllehy i Metges melhorou-a de novo em 1850."
+    },
+    "es": {
+     "hook": "Junto a la muralla romana, un cirujano militar compró esta casa del Gòtic en 1780 por 6.300 libras. ¿Quién era?",
+     "more": "Josep Antoni Capdevila i Alvià, catedrático del Real Colegio de Cirugía de Barcelona. La reformó de inmediato; luego el médico Joan Sanllehy i Metges la mejoró de nuevo en 1850."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Habitatge_a_la_Baixada_de_Santa_Eul%C3%A0lia%2C_3"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170819",
+   "walk_m": 8,
+   "layer": 3,
+   "sources_file": "bcn-064.json",
+   "current": {
+    "title": {
+     "en": "Pastisseria Pujol",
+     "pt": "Pastelaria Pujol",
+     "es": "Pastelería Pujol"
+    },
+    "en": {
+     "hook": "At Nou de la Rambla 32 sources call La Estrella / Pastisseria Pujol Barcelona's oldest pastry shop, founded in 1835. Who remodelled the façade in 1900?",
+     "more": "Antoni Gaudí. Worker Simeó Pujol bought it in 1927 when the Roig brothers nearly closed it to buy La Colmena."
+    },
+    "pt": {
+     "hook": "Na Nou de la Rambla 32 as fontes chamam La Estrella / Pastisseria Pujol a pastelaria mais antiga de Barcelona, de 1835. Quem reformou a fachada em 1900?",
+     "more": "Antoni Gaudí. O trabalhador Simeó Pujol a comprou em 1927 quando os irmãos Roig quase a fecharam para comprar La Colmena."
+    },
+    "es": {
+     "hook": "En Nou de la Rambla 32 las fuentes llaman a La Estrella / Pastisseria Pujol la pastelería más antigua de Barcelona, de 1835. ¿Quién reformó la fachada en 1900?",
+     "more": "Antoni Gaudí. El trabajador Simeó Pujol la compró en 1927 cuando los hermanos Roig casi la cerraron para comprar La Colmena."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pastisseria_Pujol"
+    ],
+    "confidence": "medium (single Catalan source; 'oldest' claim as source states)",
+    "validity": "living pastry shop: verify still open as Pujol / La Estrella"
+   }
+  },
+  {
+   "id": "Q96099939",
+   "walk_m": 8,
+   "layer": 3,
+   "sources_file": "bcn-036.json",
+   "current": {
+    "title": {
+     "en": "Casa Sadó",
+     "pt": "Casa Sadó",
+     "es": "Casa Sadó"
+    },
+    "en": {
+     "hook": "At Rambla and Petxina, the ground floor is the old Casa Figueras pastry. Who once lived upstairs in the 1940s?",
+     "more": "Writer Maria Aurèlia Capmany, then working as a glass engraver. The house was rebuilt in the 1840s by cart-maker Joaquim Sadó; the shop is now a Pastisseria Escribà branch."
+    },
+    "pt": {
+     "hook": "Na Rambla com Petxina, o térreo é a antiga confeitaria Casa Figueras. Quem morou em cima nos anos 1940?",
+     "more": "A escritora Maria Aurèlia Capmany, então gravadora de vidro. A casa foi reedificada nos anos 1840 pelo carroceiro Joaquim Sadó; a loja é hoje uma filial da Pastisseria Escribà."
+    },
+    "es": {
+     "hook": "En la Rambla con Petxina, la planta baja es la antigua pastelería Casa Figueras. ¿Quién vivió arriba en los años 1940?",
+     "more": "La escritora Maria Aurèlia Capmany, entonces grabadora de vidrio. La casa la reedificó en los 1840 el carrocero Joaquim Sadó; la tienda es hoy una sucursal de Pastisseria Escribà."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Sad%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living pastry shop: confirm Escribà still occupies the ground floor before use"
+   }
+  },
+  {
+   "id": "Q47170809",
+   "walk_m": 8,
+   "layer": 3,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Cloister of the College of Sant Àngel",
+     "pt": "Claustro do Colégio de Sant Àngel",
+     "es": "Claustro del Colegio de Sant Àngel"
+    },
+    "en": {
+     "hook": "Carmelites opened a college chapel on the Rambla in 1593 after buying a house three years earlier. What occupies the cloister now?",
+     "more": "The Ciutat Vella Guardia Urbana barracks. Carrer Nou de la Rambla cut through the college grounds from 1785."
+    },
+    "pt": {
+     "hook": "Os carmelitas abriram uma capela de colégio na Rambla em 1593 após comprar uma casa três anos antes. O que ocupa o claustro agora?",
+     "more": "A caserna da Guàrdia Urbana de Ciutat Vella. O Carrer Nou de la Rambla cortou os terrenos do colégio a partir de 1785."
+    },
+    "es": {
+     "hook": "Los carmelitas abrieron una capilla de colegio en la Rambla en 1593 tras comprar una casa tres años antes. ¿Qué ocupa el claustro ahora?",
+     "more": "El cuartel de la Guàrdia Urbana de Ciutat Vella. El carrer Nou de la Rambla cortó los terrenos del colegio desde 1785."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Claustre_del_Col%C2%B7legi_de_Sant_%C3%80ngel"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "police barracks use may change: verify access and naming before use"
+   }
+  },
+  {
+   "id": "Q2313145",
+   "walk_m": 9,
+   "layer": 1,
+   "sources_file": "bcn-084.json",
+   "current": {
+    "title": {
+     "en": "Paral·lel metro station",
+     "pt": "Estação Paral·lel",
+     "es": "Estación Paral·lel"
+    },
+    "en": {
+     "hook": "Under Avinguda del Paral·lel, L3 opened here in 1970 as Pueblo Seco. Which funicular starts inside the same ticket barriers?",
+     "more": "Montjuïc Funicular. L2 platforms reused the old IIIB tracks in 1997; the station took today's name when lines unified as L3 in 1982."
+    },
+    "pt": {
+     "hook": "Sob a Avinguda del Paral·lel, a L3 abriu aqui em 1970 como Pueblo Seco. Que funicular começa dentro das mesmas cancelas?",
+     "more": "O Funicular de Montjuïc. As plataformas da L2 reaproveitaram as vias da antiga IIIB em 1997; o nome atual veio com a unificação em L3 em 1982."
+    },
+    "es": {
+     "hook": "Bajo la Avinguda del Paral·lel, la L3 abrió aquí en 1970 como Pueblo Seco. ¿Qué funicular empieza dentro de las mismas cancelas?",
+     "more": "El Funicular de Montjuïc. Los andenes de la L2 reutilizaron las vías de la antigua IIIB en 1997; el nombre actual llegó al unificar la L3 en 1982."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Paral%C2%B7lel",
+     "https://en.wikipedia.org/wiki/Paral%C2%B7lel_station"
+    ],
+    "confidence": "high (ca/en)"
+   }
+  },
+  {
+   "id": "Q47166655",
+   "walk_m": 9,
+   "layer": 3,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "House at Carrer de Salomó ben Adret, 7",
+     "pt": "Casa da Carrer de Salomó ben Adret, 7",
+     "es": "Casa del carrer de Salomó ben Adret, 7"
+    },
+    "en": {
+     "hook": "This Marlet corner once faced the Major Synagogue's forecourt and likely served it. Two years after the 1391 massacre, Reginó Saladí sold the plot to broker Ramon Llagostera.",
+     "more": "The Call de Barcelona association now owns it and keeps a synagogue here. In 1602 jurist Miquel Salvà took it in emphyteusis and later added the former women's section of the synagogue."
+    },
+    "pt": {
+     "hook": "Este canto com Marlet outrora dava para o adro da Sinagoga Major e provavelmente a servia. Dois anos após o massacre de 1391, Reginó Saladí vendeu o lote ao corretor Ramon Llagostera.",
+     "more": "A associação Call de Barcelona é dona hoje e mantém uma sinagoga aqui. Em 1602 o jurista Miquel Salvà a tomou em enfiteuse e depois acrescentou a antiga seção das mulheres da sinagoga."
+    },
+    "es": {
+     "hook": "Esta esquina con Marlet antaño daba al atrio de la Sinagoga Mayor y probablemente la servía. Dos años después de la matanza de 1391, Reginó Saladí vendió la finca al corredor Ramon Llagostera.",
+     "more": "La asociación Call de Barcelona es dueña hoy y mantiene una sinagoga aquí. En 1602 el jurista Miquel Salvà la tomó en enfiteusis y luego añadió la antigua sección de mujeres de la sinagoga."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_carrer_de_Salom%C3%B3_ben_Adret%2C_7"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "1391 massacre and synagogue aftermath: serious tone, no guessing question",
+    "validity": "living synagogue/association site: verify Call de Barcelona still operates here before narrating"
+   }
+  },
+  {
+   "id": "Q131596959",
+   "walk_m": 9,
+   "layer": 3,
+   "sources_file": "bcn-057.json",
+   "current": {
+    "title": {
+     "en": "Convent de Franciscanes Missioneres",
+     "pt": "Convento de Franciscanes Missioneres",
+     "es": "Convento de Franciscanas Misioneras"
+    },
+    "en": {
+     "hook": "On Hospital 69 the Franciscan Missionaries' convent grew from women who nursed Santa Creu patients. What were they nicknamed?",
+     "more": "Darderes, after surgeon Francesc Darder i Barrich, who founded the pious cause in 1731. Enric Fatjó designed the historicist building around 1896."
+    },
+    "pt": {
+     "hook": "No Hospital 69 o convento das Franciscanas Missionárias veio das mulheres que cuidavam das doentes de Santa Creu. Como as apelidavam?",
+     "more": "Darderes, pelo cirurgião Francesc Darder i Barrich, que fundou a causa pia em 1731. Enric Fatjó projetou o edifício historicista por volta de 1896."
+    },
+    "es": {
+     "hook": "En Hospital 69 el convento de las Franciscanas Misioneras nació de las mujeres que atendían a las enfermas de Santa Creu. ¿Cómo las llamaban?",
+     "more": "Darderes, por el cirujano Francesc Darder i Barrich, que fundó la causa pia en 1731. Enric Fatjó proyectó el edificio historicista hacia 1896."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_de_Franciscanes_Missioneres"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21684196",
+   "walk_m": 9,
+   "layer": 3,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Carrer de les Heures",
+     "pt": "Carrer de les Heures",
+     "es": "Calle de les Heures"
+    },
+    "en": {
+     "hook": "Ivy once climbed garden walls here, yet the street name is older. What medieval mark named it?",
+     "more": "From the 17th century brothels had to show a visible plant instead of a façade mask; heures (ivy) labelled the house and then the lane. A plaque notes La Vanguardia's birth nearby."
+    },
+    "pt": {
+     "hook": "Hera já subiu pelos muros dos jardins aqui, mas o nome da rua é mais antigo. Que marca medieval a nomeou?",
+     "more": "Desde o século XVII os bordéis tinham de mostrar uma planta visível em vez de máscara na fachada; heures (hera) rotulou a casa e depois a rua. Uma placa nota o nascimento de La Vanguardia perto."
+    },
+    "es": {
+     "hook": "La hiedra ya trepó por muros de jardín aquí, pero el nombre de la calle es más antiguo. ¿Qué marca medieval la nombró?",
+     "more": "Desde el siglo XVII los burdeles debían mostrar una planta visible en vez de careta en la fachada; heures (hiedra) etiquetó la casa y luego la calle. Una placa anota el nacimiento de La Vanguardia cerca."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carrer_de_les_Heures"
+    ],
+    "confidence": "medium (single Catalan source; etymology as reported tradition)"
+   }
+  },
+  {
+   "id": "Q24341148",
+   "walk_m": 9,
+   "layer": 3,
+   "sources_file": "bcn-065.json",
+   "current": {
+    "title": {
+     "en": "London Bar",
+     "pt": "London Bar",
+     "es": "London Bar"
+    },
+    "en": {
+     "hook": "At Nou de la Rambla 34 this listed pub keeps a Modernista interior. What material and décor mark the older bar counter?",
+     "more": "Multicoloured marble with floral low-reliefs matching the dado; a later wood counter and hydraulic mosaic floor complete the room."
+    },
+    "pt": {
+     "hook": "Na Nou de la Rambla 34 este pub catalogado guarda um interior modernista. Que material e decoração marcam a barra mais antiga?",
+     "more": "Mármore multicolor com flores em baixo-relevo alinhadas ao rodapé; uma barra de madeira posterior e mosaico hidráulico completam o salão."
+    },
+    "es": {
+     "hook": "En Nou de la Rambla 34 este pub catalogado guarda un interior modernista. ¿Qué material y decoración marcan la barra más antigua?",
+     "more": "Mármol multicolor con flores en bajorrelieve acordes al zócalo; una barra de madera posterior y mosaico hidráulico completan el local."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/London_Bar"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living bar: verify still open"
+   }
+  },
+  {
+   "id": "Q4569267",
+   "walk_m": 10,
+   "layer": 1,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Teatre Romea",
+     "pt": "Teatre Romea",
+     "es": "Teatro Romea"
+    },
+    "en": {
+     "hook": "Opened in 1863 on Carrer de l'Hospital as Teatre Català, this house later took the name of actor Julián Romea. What language did it favour?",
+     "more": "Catalan plays for popular and petit-bourgeois audiences. Frederic Soler co-ran it from 1870 to 1895; it won the Creu de Sant Jordi in 2015."
+    },
+    "pt": {
+     "hook": "Aberto em 1863 no Carrer de l'Hospital como Teatre Català, este teatro depois tomou o nome do ator Julián Romea. Que língua privilegiava?",
+     "more": "Peças em catalão para público popular e pequena burguesia. Frederic Soler o co-dirigiu de 1870 a 1895; ganhou a Creu de Sant Jordi em 2015."
+    },
+    "es": {
+     "hook": "Abierto en 1863 en el carrer de l'Hospital como Teatre Català, este local luego tomó el nombre del actor Julián Romea. ¿Qué lengua favorecía?",
+     "more": "Obras en catalán para público popular y pequeña burguesía. Frederic Soler lo co-dirigió de 1870 a 1895; recibió la Creu de Sant Jordi en 2015."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_Romea_%28Barcelona%29",
+     "https://es.wikipedia.org/wiki/Teatro_Romea_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "working theatre: verify programme and opening before use"
+   }
+  },
+  {
+   "id": "Q134064594",
+   "walk_m": 10,
+   "layer": 3,
+   "sources_file": "bcn-018.json",
+   "current": {
+    "title": {
+     "en": "Casa Pere Oms",
+     "pt": "Casa Pere Oms",
+     "es": "Casa Pere Oms"
+    },
+    "en": {
+     "hook": "A 1798 rebuild on Call and Salomó ben Adret stalled until a shopkeeper bought the seized plot. Who finished no. 19 in 1824?",
+     "more": "Pere Oms i Farràs, with master builder Jeroni Vidal. Earlier architect Josep Alier i Faneca had only completed the corner for tavern-keeper Antoni Batlle."
+    },
+    "pt": {
+     "hook": "Uma reconstrução de 1798 no Call e Salomó ben Adret parou até um comerciante comprar o lote penhorado. Quem concluiu o nº 19 em 1824?",
+     "more": "Pere Oms i Farràs, com o mestre de obras Jeroni Vidal. Antes o arquiteto Josep Alier i Faneca só terminara a esquina para o tavernário Antoni Batlle."
+    },
+    "es": {
+     "hook": "Una reedificación de 1798 en Call y Salomó ben Adret se quedó a medias hasta que un tendero compró el solar embargado. ¿Quién terminó el nº 19 en 1824?",
+     "more": "Pere Oms i Farràs, con el maestro de obras Jeroni Vidal. Antes el arquitecto Josep Alier i Faneca solo había completado la esquina para el tabernero Antoni Batlle."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pere_Oms"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21903367",
+   "walk_m": 10,
+   "layer": 3,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Casa Josep Molleras",
+     "pt": "Casa Josep Molleras",
+     "es": "Casa Josep Molleras"
+    },
+    "en": {
+     "hook": "When Carrer de Ferran was cut through, the city expropriated part of this house in 1847. Who designed the new Ferran front?",
+     "more": "Architect Miquel Garriga i Roca; the new body finished in 1852, a date still on an interior lobby door. In 1881 Josep Marimon i Cot remade the ground floor with cast-iron structure to join the Call building."
+    },
+    "pt": {
+     "hook": "Quando abriram a Carrer de Ferran, a cidade expropriou parte desta casa em 1847. Quem projetou a nova fachada para Ferran?",
+     "more": "O arquiteto Miquel Garriga i Roca; o corpo novo terminou em 1852, data ainda numa porta do vestíbulo. Em 1881 Josep Marimon i Cot reformou o rés do chão com estrutura de ferro fundido para unir o prédio do Call."
+    },
+    "es": {
+     "hook": "Al abrir el carrer de Ferran, la ciudad expropió parte de esta casa en 1847. ¿Quién diseñó el nuevo frente a Ferran?",
+     "more": "El arquitecto Miquel Garriga i Roca; el cuerpo nuevo acabó en 1852, fecha aún en una puerta del vestíbulo. En 1881 Josep Marimon i Cot reformó la planta baja con estructura de fundición para unir el edificio del Call."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Josep_Molleras"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100291",
+   "walk_m": 11,
+   "layer": 3,
+   "sources_file": "bcn-015.json",
+   "current": {
+    "title": {
+     "en": "Casa Anna Prats",
+     "pt": "Casa Anna Prats",
+     "es": "Casa Anna Prats"
+    },
+    "en": {
+     "hook": "On Banys Nous and Baixada de Santa Eulàlia, priest Pau Capdevila joined two parcels in 1745 and 1767. Who remade the façade for widow Raimunda de Prats in 1822?",
+     "more": "Master builder Josep Domínguez; Francesc Renart i Arús signed another façade reform in 1831. In 1905 Anna Prats i Tusquets commissioned a further remodel that gives the house its name."
+    },
+    "pt": {
+     "hook": "Em Banys Nous e Baixada de Santa Eulàlia, o padre Pau Capdevila uniu duas parcelas em 1745 e 1767. Quem refez a fachada para a viúva Raimunda de Prats em 1822?",
+     "more": "O mestre de obras Josep Domínguez; Francesc Renart i Arús assinou outra reforma de fachada em 1831. Em 1905 Anna Prats i Tusquets encomendeu a reforma que dá nome à casa."
+    },
+    "es": {
+     "hook": "En Banys Nous y Baixada de Santa Eulàlia, el sacerdote Pau Capdevila unió dos parcelas en 1745 y 1767. ¿Quién rehizo la fachada para la viuda Raimunda de Prats en 1822?",
+     "more": "El maestro de obras Josep Domínguez; Francesc Renart i Arús firmó otra reforma de fachada en 1831. En 1905 Anna Prats i Tusquets encargó la reforma que da nombre a la casa."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Anna_Prats"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

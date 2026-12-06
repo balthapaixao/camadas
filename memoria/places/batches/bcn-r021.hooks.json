@@ -1,0 +1,298 @@
+{
+ "batch": "bcn-r021",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q1519964": {
+   "title": {
+    "en": "Plaça Reial",
+    "pt": "Plaça Reial",
+    "es": "Plaza Real"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This square with its arcades was built from 1850, on the land of an old Capuchin convent. The design won a contest in 1848.",
+    "more": "The winner was the architect Francesc Daniel Molina. Notice that only one entrance for vehicles opens from the Rambla, and two narrow passages lead in on foot."
+   },
+   "pt": {
+    "hook": "Esta praça com arcadas foi construída a partir de 1850, no terreno de um antigo convento de capuchinhos. O projeto ganhou um concurso em 1848.",
+    "more": "O vencedor foi o arquiteto Francesc Daniel Molina. Repare que só uma entrada para carros se abre da Rambla, e duas passagens estreitas levam para dentro a pé."
+   },
+   "es": {
+    "hook": "Esta plaza porticada se construyó a partir de 1850, en el terreno de un antiguo convento de capuchinos. El diseño ganó un concurso en 1848.",
+    "more": "El ganador fue el arquitecto Francesc Daniel Molina. Fíjate en que solo una entrada para coches se abre desde la Rambla, y dos pasajes estrechos llevan dentro a pie."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_Reial",
+    "https://es.wikipedia.org/wiki/Plaza_Real",
+    "https://en.wikipedia.org/wiki/Royal_Square_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es/en)"
+  },
+  "Q81100450": {
+   "skip": "owners and rebuilds only, no fact worth telling aloud"
+  },
+  "Q3756831": {
+   "title": {
+    "en": "Call of Barcelona",
+    "pt": "Call de Barcelona",
+    "es": "Call de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "You are in the Call, the old Jewish quarter. From the seventh to the fourteenth century it was the heart of one of the most important Jewish communities in the peninsula.",
+    "more": "In Catalan, call means a narrow street or alley. An old synagogue was found here and can be visited. In 1391 an attack on the quarter killed many people and forced others to convert."
+   },
+   "pt": {
+    "hook": "Você está no Call, o antigo bairro judeu. Do século VII ao XIV, ele foi o coração de uma das comunidades judaicas mais importantes da península.",
+    "more": "Em catalão, call quer dizer rua estreita ou beco. Aqui foi encontrada uma sinagoga antiga, que pode ser visitada. Em 1391, um ataque ao bairro matou muita gente e obrigou outros a se converter."
+   },
+   "es": {
+    "hook": "Estás en el Call, el antiguo barrio judío. Del siglo VII al XIV fue el corazón de una de las comunidades judías más importantes de la península.",
+    "more": "En catalán, call quiere decir calle estrecha o callejón. Aquí se encontró una sinagoga antigua que se puede visitar. En 1391 un asalto al barrio mató a mucha gente y obligó a otros a convertirse."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Call_de_Barcelona",
+    "https://es.wikipedia.org/wiki/Barrio_jud%C3%ADo_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Jewish_quarter_%28Barcelona%29"
+   ],
+   "confidence": "high",
+   "care": "Serious tone on the 1391 assault and forced conversions; no guessing game, no political framing."
+  },
+  "Q65205607": {
+   "title": {
+    "en": "Convent de Santa Madrona",
+    "pt": "Convento de Santa Madrona",
+    "es": "Convento de Santa Madrona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A Capuchin convent once covered much of the square next door, Plaça Reial. It was finished in 1723 and pulled down in 1823.",
+    "more": "It was rebuilt in 1829, but the friars were soon forced out. The Capuchins had first come to Barcelona in 1570."
+   },
+   "pt": {
+    "hook": "Um convento de capuchinhos ocupava boa parte da praça aqui do lado, a Plaça Reial. Ele ficou pronto em 1723 e foi derrubado em 1823.",
+    "more": "Foi reconstruído em 1829, mas logo os frades foram expulsos. Os capuchinhos tinham chegado a Barcelona em 1570."
+   },
+   "es": {
+    "hook": "Un convento de capuchinos ocupaba buena parte de la plaza de al lado, la Plaça Reial. Se terminó en 1723 y se derribó en 1823.",
+    "more": "Se reconstruyó en 1829, pero pronto expulsaron a los frailes. Los capuchinos habían llegado a Barcelona en 1570."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Convent_de_Santa_Madrona"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q81084294": {
+   "skip": "owners and façade remodel only, no fact worth telling aloud"
+  },
+  "Q81084261": {
+   "title": {
+    "en": "Casa-fàbrica Alabau",
+    "pt": "Casa-fábrica Alabau",
+    "es": "Casa-fábrica Alabau"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A silk weaver, Francesc Alabau, was already running a cotton printing works here by 1763.",
+    "more": "In 1793 an advert to rent it promised twelve printing tables and two rooms with sixteen looms each, plus a workshop for women. In 2021 the city started its full restoration."
+   },
+   "pt": {
+    "hook": "Um tecelão de seda, Francesc Alabau, já tocava aqui uma estamparia de algodão em 1763.",
+    "more": "Em 1793, um anúncio de aluguel prometia doze mesas de estampar e duas salas com dezesseis teares cada, mais uma oficina para mulheres. Em 2021, a prefeitura começou a reforma completa."
+   },
+   "es": {
+    "hook": "Un tejedor de seda, Francesc Alabau, ya tenía aquí una fábrica de indianas en 1763.",
+    "more": "En 1793 un anuncio de alquiler prometía doce mesas de estampar y dos salas con dieciséis telares cada una, además de un taller de mujeres. En 2021 el Ayuntamiento empezó su rehabilitación completa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Alabau"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q18696317": {
+   "title": {
+    "en": "Lletres Gimnastes",
+    "pt": "Lletres Gimnastes",
+    "es": "Letras Gimnastas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On this shop there was a visual poem by Joan Brossa, from 1997, made of red letter A's that look like gymnasts.",
+    "more": "The shop, El Ingenio, closed in 2019, and in July 2023 the outdoor part of the poem disappeared. The police could not say whether it was stolen."
+   },
+   "pt": {
+    "hook": "Nesta loja havia um poema visual de Joan Brossa, de 1997, feito de letras A vermelhas que parecem ginastas.",
+    "more": "A loja, El Ingenio, fechou em 2019, e em julho de 2023 a parte de fora do poema sumiu. A polícia não soube dizer se foi roubo."
+   },
+   "es": {
+    "hook": "En esta tienda había un poema visual de Joan Brossa, de 1997, hecho de letras A rojas que parecen gimnastas.",
+    "more": "La tienda, El Ingenio, cerró en 2019, y en julio de 2023 la parte exterior del poema desapareció. La Guardia Urbana no supo decir si fue un robo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Lletres_gimnastes"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "artwork/shop: El Ingenio closed since 2019; check if outdoor fragment was restored"
+  },
+  "Q18005214": {
+   "title": {
+    "en": "Saló Olímpia",
+    "pt": "Saló Olímpia",
+    "es": "Salón Olímpia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "From 1900 to 1909 a wooden theatre stood here, the Saló Olímpia, with mime, variety shows and films for working families.",
+    "more": "On the 29th of April 1906, a fire broke out in the projection booth. People were injured and one person died."
+   },
+   "pt": {
+    "hook": "De 1900 a 1909 ficava aqui um teatro de madeira, o Saló Olímpia, com mímica, variedades e filmes para famílias operárias.",
+    "more": "Em 29 de abril de 1906, começou um incêndio na cabine de projeção. Houve feridos e uma pessoa morreu."
+   },
+   "es": {
+    "hook": "De 1900 a 1909 hubo aquí un teatro de madera, el Saló Olímpia, con mimo, variedades y cine para familias obreras.",
+    "more": "El 29 de abril de 1906 se declaró un incendio en la cabina de proyección. Hubo heridos y murió una persona."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Sal%C3%B3_Ol%C3%ADmpia"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "fatal 1906 cinema fire: serious tone, no guessing question"
+  },
+  "Q47170385": {
+   "skip": "owners and rebuild permit only, no fact worth telling aloud"
+  },
+  "Q47166684": {
+   "title": {
+    "en": "Casa Antoni Monjo",
+    "pt": "Casa Antoni Monjo",
+    "es": "Casa Antoni Monjo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Look over the right-hand door of this house. A year is carved there, 1786.",
+    "more": "From the first floor up, the front is decorated with patterns scratched into the plaster, each one on its own."
+   },
+   "pt": {
+    "hook": "Olhe em cima da porta da direita desta casa. Há um ano gravado ali, 1786.",
+    "more": "Do primeiro andar para cima, a fachada é decorada com desenhos raspados no reboco, cada um independente do outro."
+   },
+   "es": {
+    "hook": "Mira encima de la puerta derecha de esta casa. Hay un año grabado, 1786.",
+    "more": "Del primer piso hacia arriba, la fachada está decorada con esgrafiados, cada uno independiente del otro."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Antoni_Monjo"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166663": {
+   "title": {
+    "en": "Casa Francesc Gomis",
+    "pt": "Casa Francesc Gomis",
+    "es": "Casa Francesc Gomis"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Look at the front of this house, with a shop below and five homes above. Every floor is covered in delicate flowers and garlands scratched into the plaster.",
+    "more": "The windows and doors are framed in shaped stone, which makes the light patterns stand out even more."
+   },
+   "pt": {
+    "hook": "Repare na fachada desta casa, com uma loja embaixo e cinco moradias em cima. Cada andar é coberto de flores e guirlandas delicadas, raspadas no reboco.",
+    "more": "As janelas e portas têm molduras de pedra trabalhada, que destacam ainda mais os desenhos claros."
+   },
+   "es": {
+    "hook": "Fíjate en la fachada de esta casa, con una tienda abajo y cinco viviendas encima. Cada piso está cubierto de flores y guirnaldas delicadas, esgrafiadas en el revoque.",
+    "more": "Las ventanas y puertas tienen marcos de piedra moldurada, que hacen resaltar aún más los dibujos claros."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Francesc_Gomis"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166662": {
+   "skip": "building permit and an added floor only, no fact worth telling aloud"
+  },
+  "Q23817374": {
+   "skip": "owner and architect only, too thin to tell"
+  },
+  "Q65212459": {
+   "title": {
+    "en": "Housing at Carrer Boters 13",
+    "pt": "Edifício no Carrer Boters 13",
+    "es": "Edificio en Carrer Boters 13"
+   },
+   "style": 2,
+   "en": {
+    "hook": "When this building was restored in 2003, the works uncovered seven stages of building, from the third century to the twentieth.",
+    "more": "By the first floor balcony there is a winged lion of Saint Mark from the fifteenth or sixteenth century, the sign of the shoemakers' guild. Above the stair door, a carved angel."
+   },
+   "pt": {
+    "hook": "Quando este prédio foi restaurado, em 2003, as obras revelaram sete fases de construção, do século III ao XX.",
+    "more": "Junto à varanda do primeiro andar há um leão alado de São Marcos, do século XV ou XVI, símbolo da corporação dos sapateiros. Em cima da porta da escada, um anjo esculpido."
+   },
+   "es": {
+    "hook": "Cuando se restauró este edificio, en 2003, las obras sacaron a la luz siete fases de construcción, del siglo III al XX.",
+    "more": "Junto al balcón del primer piso hay un león alado de San Marcos, del siglo XV o XVI, símbolo del gremio de zapateros. Sobre la puerta de la escalera, un ángel tallado."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_d%27habitatges_al_carrer_Boters%2C_13_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q3753567": {
+   "title": {
+    "en": "El Molino",
+    "pt": "El Molino",
+    "es": "El Molino"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The red windmill sails belong to a music hall that has been here since 1898. In 1939 Franco's regime made it change its name.",
+    "more": "It was the Petit Moulin Rouge, and it had to drop the word for red and take a Spanish name. For years it was known for shows full of double meanings that slipped past the censors."
+   },
+   "pt": {
+    "hook": "As pás vermelhas de moinho são de uma casa de espetáculos que está aqui desde 1898. Em 1939, o regime de Franco a obrigou a mudar de nome.",
+    "more": "Era o Petit Moulin Rouge, e teve que tirar a palavra vermelho e adotar um nome em espanhol. Durante anos, foi conhecido por shows cheios de duplo sentido que escapavam da censura."
+   },
+   "es": {
+    "hook": "Las aspas rojas de molino son de un café concierto que está aquí desde 1898. En 1939 el régimen de Franco le obligó a cambiar de nombre.",
+    "more": "Era el Petit Moulin Rouge, y tuvo que quitar la palabra rojo y castellanizarse. Durante años fue conocido por espectáculos de doble sentido que esquivaban la censura."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/El_Molino",
+    "https://es.wikipedia.org/wiki/El_Molino_%28cabar%C3%A9%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living venue: confirm El Molino still operating before use"
+  },
+  "Q1780066": {
+   "title": {
+    "en": "Teatre Apolo",
+    "pt": "Teatre Apolo",
+    "es": "Teatro Apolo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This theatre began in 1901 as a fair booth with music, and opened as a proper theatre in October 1904.",
+    "more": "The old house was pulled down in 1991 and rebuilt. Today it has a single hall for nearly a thousand people, and it still puts on theatre and music."
+   },
+   "pt": {
+    "hook": "Este teatro começou em 1901 como uma barraca de feira com música e virou um teatro de verdade em outubro de 1904.",
+    "more": "O prédio antigo foi derrubado em 1991 e reconstruído. Hoje tem uma única sala para quase mil pessoas e ainda apresenta teatro e música."
+   },
+   "es": {
+    "hook": "Este teatro empezó en 1901 como una barraca de feria con música, y se inauguró como teatro de obra en octubre de 1904.",
+    "more": "El edificio antiguo se derribó en 1991 y se reconstruyó. Hoy tiene una sola sala para casi mil personas y sigue programando teatro y música."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Teatre_Apolo_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Teatro_Apolo_%28Barcelona%29"
+   ],
+   "confidence": "high (ca/es)",
+   "validity": "living theatre: confirm still programming before use"
+  }
+ }
+}

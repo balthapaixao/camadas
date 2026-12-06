@@ -1,0 +1,482 @@
+{
+ "batch": "bcn-r021",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q1519964",
+   "walk_m": 26,
+   "layer": 1,
+   "sources_file": "bcn-048.json",
+   "current": {
+    "title": {
+     "en": "Plaça Reial",
+     "pt": "Plaça Reial",
+     "es": "Plaza Real"
+    },
+    "en": {
+     "hook": "This arcaded neoclassical square rose from 1850 on the site of the Capuchin convent of Santa Madrona. Who won the 1848 contest to design it?",
+     "more": "Francesc Daniel Molina. An earlier 1841 idea for a theatre was dropped; only one vehicle entry opens from the Rambla, plus the Bacardí and Madoz passages."
+    },
+    "pt": {
+     "hook": "Esta praça neoclássica com arcadas surgiu a partir de 1850 no solar do convento dos capuchinhos de Santa Madrona. Quem ganhou o concurso de 1848?",
+     "more": "Francesc Daniel Molina. A ideia anterior de 1841 de um teatro foi abandonada; só uma entrada de veículos abre da Rambla, além dos passages Bacardí e Madoz."
+    },
+    "es": {
+     "hook": "Esta plaza neoclásica con arcadas surgió desde 1850 en el solar del convento de capuchinos de Santa Madrona. ¿Quién ganó el concurso de 1848?",
+     "more": "Francesc Daniel Molina. La idea anterior de 1841 de un teatro se descartó; solo una entrada de vehículos abre desde la Rambla, más los pasajes Bacardí y Madoz."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_Reial",
+     "https://es.wikipedia.org/wiki/Plaza_Real",
+     "https://en.wikipedia.org/wiki/Royal_Square_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es/en)"
+   }
+  },
+  {
+   "id": "Q81100450",
+   "walk_m": 27,
+   "layer": 3,
+   "sources_file": "bcn-018.json",
+   "current": {
+    "title": {
+     "en": "Cases Pere Molins and Francesc Malzac",
+     "pt": "Cases Pere Molins e Francesc Malzac",
+     "es": "Casas Pere Molins y Francesc Malzac"
+    },
+    "en": {
+     "hook": "Rebuilding no. 10 on Carrer del Pi in 1851 damaged the neighbour. Who then rebuilt no. 8 from scratch?",
+     "more": "Textile maker Francesc Malzac, to plans by Antoni Rovira i Trias in 1852. No. 10 had been rebuilt for promoter Pere Molins by architect Joan Nolla i Cortès."
+    },
+    "pt": {
+     "hook": "A reconstrução do nº 10 da Carrer del Pi em 1851 danificou o vizinho. Quem então reconstruiu o nº 8 do zero?",
+     "more": "O fabricante têxtil Francesc Malzac, no projeto de Antoni Rovira i Trias em 1852. O nº 10 fora reconstruído para o promotor Pere Molins pelo arquiteto Joan Nolla i Cortès."
+    },
+    "es": {
+     "hook": "La reconstrucción del nº 10 del carrer del Pi en 1851 dañó al vecino. ¿Quién reedificó entonces el nº 8 de nueva planta?",
+     "more": "El fabricante textil Francesc Malzac, según el proyecto de Antoni Rovira i Trias en 1852. El nº 10 lo había reconstruido para el promotor Pere Molins el arquitecto Joan Nolla i Cortès."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Pere_Molins_i_Francesc_Malzac"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3756831",
+   "walk_m": 28,
+   "layer": 1,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Call of Barcelona",
+     "pt": "Call de Barcelona",
+     "es": "Call de Barcelona"
+    },
+    "en": {
+     "hook": "This Gothic Quarter sector was the heart of Barcelona's Jewish community from the 7th to the 14th century, among the peninsula's most important aljamas.",
+     "more": "In Catalan, call points to a little street or alley, later the Jewish street grid. An old synagogue has been found here and is open to the public. The 1391 antisemitic assault forced conversions and killed many."
+    },
+    "pt": {
+     "hook": "Este setor do Bairro Gótico foi o coração da comunidade judaica de Barcelona do século VII ao XIV, uma das aljamas mais importantes da península.",
+     "more": "Em catalão, call aponta a um beco ou rua estreita, depois ao conjunto judaico. Aqui acharam uma sinagoga antiga, aberta ao público. O assalto antissemita de 1391 forçou conversões e matou muita gente."
+    },
+    "es": {
+     "hook": "Este sector del Barrio Gótico fue el corazón de la comunidad judía de Barcelona del siglo VII al XIV, una de las aljamas más importantes de la península.",
+     "more": "En catalán, call remite a un callejón, luego al conjunto de calles judías. Aquí se halló una antigua sinagoga, abierta al público. El asalto antisemita de 1391 forzó conversiones y mató a muchos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Call_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Barrio_jud%C3%ADo_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Jewish_quarter_%28Barcelona%29"
+    ],
+    "confidence": "high",
+    "care": "Serious tone on the 1391 assault and forced conversions; no guessing game, no political framing."
+   }
+  },
+  {
+   "id": "Q65205607",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Convent de Santa Madrona",
+     "pt": "Convento de Santa Madrona",
+     "es": "Convento de Santa Madrona"
+    },
+    "en": {
+     "hook": "This Capuchin convent once covered much of today's Plaça Reial on the Rambla. When was it finished, then torn down?",
+     "more": "Finished in 1723, demolished in 1823, rebuilt in 1829 and soon exclaustrated. Capuchins first settled in Barcelona in 1570."
+    },
+    "pt": {
+     "hook": "Este convento capuchinho cobria boa parte da atual Plaça Reial na Rambla. Quando ficou pronto e depois foi demolido?",
+     "more": "Acabado em 1723, demolido em 1823, reconstruído em 1829 e logo exclaustrado. Os capuchinhos chegaram a Barcelona em 1570."
+    },
+    "es": {
+     "hook": "Este convento capuchino cubría buena parte de la actual Plaça Reial en la Rambla. ¿Cuándo se terminó y luego se derribó?",
+     "more": "Acabado en 1723, derribado en 1823, reconstruido en 1829 y pronto exclaustrado. Los capuchinos se establecieron en Barcelona en 1570."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_de_Santa_Madrona"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81084294",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-055.json",
+   "current": {
+    "title": {
+     "en": "Casa Fradera",
+     "pt": "Casa Fradera",
+     "es": "Casa Fradera"
+    },
+    "en": {
+     "hook": "Hardware dealer Llorenç Fradera bought this Rambla and Nou de la Rambla corner in 1860. Who remodelled the façades?",
+     "more": "Master builder Pere Casany, who also worked on neighbour Joan Güell's house. Earlier owners included the Marquis of Aguilar."
+    },
+    "pt": {
+     "hook": "O quincalheiro Llorenç Fradera comprou esta esquina da Rambla com Nou de la Rambla em 1860. Quem remodelou as fachadas?",
+     "more": "O mestre de obras Pere Casany, que também trabalhou na casa vizinha de Joan Güell. Proprietários anteriores incluem o marquês d'Aguilar."
+    },
+    "es": {
+     "hook": "El quinquillero Llorenç Fradera compró esta esquina de la Rambla con Nou de la Rambla en 1860. ¿Quién remodeló las fachadas?",
+     "more": "El maestro de obras Pere Casany, que también trabajó en la casa vecina de Joan Güell. Propietarios anteriores incluyen al marqués d'Aguilar."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Fradera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81084261",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Alabau",
+     "pt": "Casa-fábrica Alabau",
+     "es": "Casa-fábrica Alabau"
+    },
+    "en": {
+     "hook": "Silk weaver Francesc Alabau ran an indianes mill on Carrer d'en Botella by 1763. How many looms did a 1793 rental ad promise?",
+     "more": "Twelve tables for printers and two rooms with sixteen looms each, plus a women's workshop. The city launched a full rehab tender in 2021."
+    },
+    "pt": {
+     "hook": "O tecelão de seda Francesc Alabau tinha uma fábrica de indianas no Carrer d'en Botella em 1763. Quantos teares anunciava o aluguel de 1793?",
+     "more": "Doze mesas de estampagem e duas salas com dezesseis teares cada, mais oficina de mulheres. A cidade licitou a reabilitação integral em 2021."
+    },
+    "es": {
+     "hook": "El tejedor de seda Francesc Alabau tenía una fábrica de indianas en el Carrer d'en Botella en 1763. ¿Cuántos telares ofrecía el anuncio de 1793?",
+     "more": "Doce mesas para pintadores y dos naves con dieciséis telares cada una, más un taller de mujeres. La ciudad licitó la rehabilitación integral en 2021."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Alabau"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q18696317",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Lletres Gimnastes",
+     "pt": "Lletres Gimnastes",
+     "es": "Letras Gimnastas"
+    },
+    "en": {
+     "hook": "Joan Brossa's 1997 visual poem at El Ingenio on Carrer de Rauric uses red letter A's. What happened to the outdoor piece in July 2023?",
+     "more": "The exterior fragment vanished; Urban Guard could not say if it was theft. The shop closed in 2019 and belongs to the City Council."
+    },
+    "pt": {
+     "hook": "O poema visual de Joan Brossa de 1997 no El Ingenio, na Carrer de Rauric, usa A's vermelhas. O que ocorreu com o trecho externo em julho de 2023?",
+     "more": "O fragmento exterior desapareceu; a Guàrdia Urbana não pôde atribuir se foi roubo. A loja fechou em 2019 e pertence à Câmara."
+    },
+    "es": {
+     "hook": "El poema visual de Joan Brossa de 1997 en El Ingenio, en Carrer de Rauric, usa Aes rojas. ¿Qué pasó con el tramo exterior en julio de 2023?",
+     "more": "El fragmento exterior desapareció; la Guardia Urbana no pudo atribuir si fue un robo. La tienda cerró en 2019 y pertenece al Ayuntamiento."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Lletres_gimnastes"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "artwork/shop: El Ingenio closed since 2019; check if outdoor fragment was restored"
+   }
+  },
+  {
+   "id": "Q18005214",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Saló Olímpia",
+     "pt": "Saló Olímpia",
+     "es": "Salón Olímpia"
+    },
+    "en": {
+     "hook": "On the Paral·lel this wooden theatre for mime, variety and film ran from 1900 to 1909 beside Gran Cafè Espanyol.",
+     "more": "Architect Vigo designed it for working-class families. On 29 April 1906 a projection-booth fire caused injuries and one death."
+    },
+    "pt": {
+     "hook": "No Paral·lel este teatro de madeira para mímica, variedades e cinema funcionou de 1900 a 1909 ao lado do Gran Cafè Espanyol.",
+     "more": "O arquiteto Vigo o projetou para famílias operárias. Em 29 de abril de 1906 um incêndio na cabine feriu pessoas e matou uma."
+    },
+    "es": {
+     "hook": "En el Paral·lel este teatro de madera para mímica, variedades y cine funcionó de 1900 a 1909 junto al Gran Cafè Espanyol.",
+     "more": "El arquitecto Vigo lo proyectó para familias obreras. El 29 de abril de 1906 un incendio en la cabina causó heridos y un muerto."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Sal%C3%B3_Ol%C3%ADmpia"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "fatal 1906 cinema fire: serious tone, no guessing question"
+   }
+  },
+  {
+   "id": "Q47170385",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Casa Lluís de Papiol",
+     "pt": "Casa Lluís de Papiol",
+     "es": "Casa Lluís de Papiol"
+    },
+    "en": {
+     "hook": "At Carrer del Carme 31 this local heritage house was rebuilt for knight Lluís de Papiol. In which year did he seek the rebuild permit?",
+     "more": "In 1779. Later Rafaela de Torrents had master builder Felip Ubach raise a fourth floor after 1861."
+    },
+    "pt": {
+     "hook": "No Carrer del Carme 31 esta casa de patrimônio local foi reconstruída para o cavaleiro Lluís de Papiol. Em que ano pediu a licença?",
+     "more": "Em 1779. Depois Rafaela de Torrents mandou o mestre de obras Felip Ubach erguer um quarto andar após 1861."
+    },
+    "es": {
+     "hook": "En Carrer del Carme 31 esta casa de patrimonio local se reconstruyó para el caballero Lluís de Papiol. ¿En qué año pidió la licencia?",
+     "more": "En 1779. Luego Rafaela de Torrents encargó al maestro de obras Felip Ubach un cuarto piso tras 1861."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Llu%C3%ADs_de_Papiol"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166684",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Casa Antoni Monjo",
+     "pt": "Casa Antoni Monjo",
+     "es": "Casa Antoni Monjo"
+    },
+    "en": {
+     "hook": "At Carrer de l'Hospital 97 this local heritage house shows a date over its right-hand ground-floor portal. Which year is carved there?",
+     "more": "1786. The façade's most notable feature is the independent sgraffito motifs from the first floor up."
+    },
+    "pt": {
+     "hook": "No Carrer de l'Hospital 97 esta casa de patrimônio local mostra uma data sobre o portal direito do térreo. Que ano está gravado?",
+     "more": "1786. O traço mais notável da fachada são os esgrafitos independentes a partir do primeiro andar."
+    },
+    "es": {
+     "hook": "En Carrer de l'Hospital 97 esta casa de patrimonio local muestra una fecha sobre el portal derecho de la planta baja. ¿Qué año hay?",
+     "more": "1786. Lo más notable de la fachada son los esgrafiados independientes desde el primer piso."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Antoni_Monjo"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166663",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Gomis",
+     "pt": "Casa Francesc Gomis",
+     "es": "Casa Francesc Gomis"
+    },
+    "en": {
+     "hook": "On the Rambla and Carrer d'en Roca this local heritage house stacks a shop floor and five dwellings. What marks its façade?",
+     "more": "Subtle floral sgraffiti, garlands and borders on every floor, with moulded stone frames around the openings."
+    },
+    "pt": {
+     "hook": "Na Rambla e Carrer d'en Roca esta casa de patrimônio local tem loja e cinco andares de moradia. O que marca a fachada?",
+     "more": "Esgrafitos florais sutis, guirlandas e frisos em cada piso, com molduras de pedra nas aberturas."
+    },
+    "es": {
+     "hook": "En la Rambla y Carrer d'en Roca esta casa de patrimonio local tiene tienda y cinco pisos de viviendas. ¿Qué marca la fachada?",
+     "more": "Esgrafiados florales sutiles, guirnaldas y cenefas en cada planta, con marcos de piedra en los huecos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Gomis"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166662",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Casa Bernat Vert",
+     "pt": "Casa Bernat Vert",
+     "es": "Casa Bernat Vert"
+    },
+    "en": {
+     "hook": "At Rambla 110 this local heritage house was begun when Josepa and Bernat Vert sought a building permit. In which year?",
+     "more": "1783, for ground floor and four storeys on the Rambla and Carrer d'en Roca. A fifth floor was added mid-19th century."
+    },
+    "pt": {
+     "hook": "Na Rambla 110 esta casa de patrimônio local começou quando Josepa e Bernat Vert pediram licença. Em que ano?",
+     "more": "1783, para térreo e quatro andares na Rambla e Carrer d'en Roca. Um quinto andar foi acrescentado em meados do século XIX."
+    },
+    "es": {
+     "hook": "En Rambla 110 esta casa de patrimonio local empezó cuando Josepa y Bernat Vert pidieron licencia. ¿En qué año?",
+     "more": "1783, para planta baja y cuatro pisos en la Rambla y Carrer d'en Roca. Un quinto piso se añadió a mediados del siglo XIX."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bernat_Vert"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q23817374",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Casa Manuel Serra",
+     "pt": "Casa Manuel Serra",
+     "es": "Casa Manuel Serra"
+    },
+    "en": {
+     "hook": "At Carrer de la Boqueria 11–15 Manuel Serra bought plots in 1904 and hired an architect in 1905. Who designed the house?",
+     "more": "Vicenç Artigas i Albertí. Two large basket-handle arches organise the ground floor and mezzanine of this local heritage building."
+    },
+    "pt": {
+     "hook": "No Carrer de la Boqueria 11–15 Manuel Serra comprou lotes em 1904 e contratou um arquiteto em 1905. Quem projetou a casa?",
+     "more": "Vicenç Artigas i Albertí. Dois grandes arcos carpanéis organizam o térreo e o entressolo deste bem de interesse local."
+    },
+    "es": {
+     "hook": "En Carrer de la Boqueria 11–15 Manuel Serra compró solares en 1904 y encargó el proyecto en 1905. ¿Quién diseñó la casa?",
+     "more": "Vicenç Artigas i Albertí. Dos grandes arcos carpaneles organizan la planta baja y el entresuelo de este bien de interés local."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Manuel_Serra"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q65212459",
+   "walk_m": 28,
+   "layer": 3,
+   "sources_file": "bcn-061.json",
+   "current": {
+    "title": {
+     "en": "Housing at Carrer Boters 13",
+     "pt": "Edifício no Carrer Boters 13",
+     "es": "Edificio en Carrer Boters 13"
+    },
+    "en": {
+     "hook": "At Carrer Boters 13 a 2003 rehab dug seven structural phases from the 3rd to the 20th century. What guild symbol sits by the first-floor balcony?",
+     "more": "A 15th- or 16th-century winged lion of Saint Mark, linked to the shoemakers' guild, plus a 15th-century angel corbel over the stair door."
+    },
+    "pt": {
+     "hook": "No Carrer Boters 13 uma reforma de 2003 achou sete fases do século III ao XX. Que símbolo de guilda há junto ao balcão do primeiro andar?",
+     "more": "Um leão alado de São Marcos dos séculos XV ou XVI, ligado aos sapateiros, e uma mísula de anjo do século XV sobre a porta da escada."
+    },
+    "es": {
+     "hook": "En Carrer Boters 13 una reforma de 2003 halló siete fases del siglo III al XX. ¿Qué símbolo gremial hay junto al balcón del primer piso?",
+     "more": "Un león alado de san Marcos de los siglos XV o XVI, ligado a los zapateros, y una ménsula de ángel del XV sobre la puerta de la escalera."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_d%27habitatges_al_carrer_Boters%2C_13_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3753567",
+   "walk_m": 30,
+   "layer": 1,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "El Molino",
+     "pt": "El Molino",
+     "es": "El Molino"
+    },
+    "en": {
+     "hook": "Paral·lel's famous red mill sails mark a café-concert open since 1898 as Pajarera Catalana. Why did Franco's regime force a name change in 1939?",
+     "more": "Petit Moulin Rouge had to drop «roig/rouge» and be Castilianised. The house was long known for double-entendre shows that dodged censors."
+    },
+    "pt": {
+     "hook": "As pás vermelhas do moinho no Paral·lel marcam um café-concerto aberto desde 1898 como Pajarera Catalana. Por que o regime de Franco forçou mudança de nome em 1939?",
+     "more": "Petit Moulin Rouge teve de perder «roig/rouge» e castelhanizar-se. A casa ficou famosa por números de duplo sentido que escapavam da censura."
+    },
+    "es": {
+     "hook": "Las aspas rojas del molino en el Paral·lel marcan un café-concierto abierto desde 1898 como Pajarera Catalana. ¿Por qué el régimen de Franco forzó un cambio de nombre en 1939?",
+     "more": "Petit Moulin Rouge tuvo que dejar «roig/rouge» y castellanizarse. La casa fue famosa por números de doble sentido que eludían la censura."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/El_Molino",
+     "https://es.wikipedia.org/wiki/El_Molino_%28cabar%C3%A9%29"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "living venue: confirm El Molino still operating before use"
+   }
+  },
+  {
+   "id": "Q1780066",
+   "walk_m": 30,
+   "layer": 2,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Teatre Apolo",
+     "pt": "Teatre Apolo",
+     "es": "Teatro Apolo"
+    },
+    "en": {
+     "hook": "Paral·lel 59 began as a fair booth for music in 1901 and opened as a masonry theatre on 19 October 1904. When was the old house fully rebuilt?",
+     "more": "After the original was demolished in 1991. Today's single hall seats 997 and still programmes theatre and music."
+    },
+    "pt": {
+     "hook": "O Paral·lel 59 começou como barraca de feira musical em 1901 e abriu em alvenaria em 19 de outubro de 1904. Quando a casa antiga foi totalmente reconstruída?",
+     "more": "Depois da demolição do original em 1991. A sala única de hoje tem 997 lugares e ainda programa teatro e música."
+    },
+    "es": {
+     "hook": "Paral·lel 59 empezó como barraca de feria musical en 1901 y abrió en obra el 19 de octubre de 1904. ¿Cuándo se reconstruyó por completo la casa vieja?",
+     "more": "Tras derribar el original en 1991. La sala única actual tiene 997 butacas y sigue programando teatro y música."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_Apolo_%28Barcelona%29",
+     "https://es.wikipedia.org/wiki/Teatro_Apolo_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "living theatre: confirm still programming before use"
+   }
+  }
+ ]
+}

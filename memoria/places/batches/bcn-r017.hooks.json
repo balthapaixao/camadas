@@ -1,0 +1,399 @@
+{
+ "batch": "bcn-r017",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q124996429": {
+   "title": {
+    "en": "Casa Carreras (Raval)",
+    "pt": "Casa Carreras (Raval)",
+    "es": "Casa Carreras (Raval)"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Carreras family house stood here at number 55. It was torn down later, in a plan to renew the neighbourhood.",
+    "more": "A widow, Teresa Grau, asked for permission to build it in 1798, and the master builder Baltasar Massanés signed the project."
+   },
+   "pt": {
+    "hook": "Aqui, no número 55, ficava a casa da família Carreras. Ela foi derrubada mais tarde, num plano de renovação do bairro.",
+    "more": "Uma viúva, Teresa Grau, pediu licença para construí-la em 1798, e o mestre de obras Baltasar Massanés assinou o projeto."
+   },
+   "es": {
+    "hook": "Aquí, en el número 55, estaba la casa de la familia Carreras. Se derribó más tarde, en un plan de renovación del barrio.",
+    "more": "Una viuda, Teresa Grau, pidió permiso para levantarla en 1798, y el maestro de obras Baltasar Massanés firmó el proyecto."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Carreras_%28el_Raval%29"
+   ],
+   "confidence": "medium (single Catalan source; demolished for PERI)"
+  },
+  "Q130324765": {
+   "title": {
+    "en": "Casa Llorenç Milà",
+    "pt": "Casa Llorenç Milà",
+    "es": "Casa Llorenç Milà"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Someone first planned a silk factory on this corner, where a convent had been. It failed, and a man who had made his fortune in the Americas bought the plot instead.",
+    "more": "He was Llorenç Milà, from Vilanova i la Geltrú, and he bought it in 1852. The architect Joan Nolla drew his house, with one long balcony that wraps around the corner."
+   },
+   "pt": {
+    "hook": "Primeiro alguém planejou uma fábrica de seda nesta esquina, onde antes havia um convento. Não deu certo, e quem comprou o terreno foi um homem que tinha feito fortuna nas Américas.",
+    "more": "Era Llorenç Milà, de Vilanova i la Geltrú, e ele comprou em 1852. O arquiteto Joan Nolla desenhou a casa, com uma varanda comprida que contorna a esquina."
+   },
+   "es": {
+    "hook": "Primero alguien planeó una fábrica de seda en esta esquina, donde antes había un convento. No salió adelante, y el solar lo compró un hombre que había hecho fortuna en América.",
+    "more": "Era Llorenç Milà, de Vilanova i la Geltrú, y lo compró en 1852. El arquitecto Joan Nolla dibujó la casa, con un balcón largo que rodea la esquina."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Lloren%C3%A7_Mil%C3%A0"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q50315543": {
+   "title": {
+    "en": "Carrer Nou de la Rambla",
+    "pt": "Carrer Nou de la Rambla",
+    "es": "Calle Nueva de la Rambla"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1782 the captain general, the Count of Asalto, had this straight street cut from the Rambla to the old western wall.",
+    "more": "It was finished in 1788, and it officially carried his name until 1979. Its opening led to more new streets across the Raval."
+   },
+   "pt": {
+    "hook": "Em 1782, o capitão-general, o conde de Asalto, mandou abrir esta rua reta, da Rambla até a antiga muralha do oeste.",
+    "more": "Ela ficou pronta em 1788 e levou oficialmente o nome dele até 1979. A abertura dela puxou outras ruas novas pelo Raval."
+   },
+   "es": {
+    "hook": "En 1782, el capitán general, el conde de Asalto, mandó abrir esta calle recta, de la Rambla hasta la antigua muralla del oeste.",
+    "more": "Se terminó en 1788 y llevó oficialmente su nombre hasta 1979. Su apertura trajo otras calles nuevas por todo el Raval."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_Nueva_de_la_Rambla"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q8772503": {
+   "title": {
+    "en": "Edèn Concert",
+    "pt": "Edèn Concert",
+    "es": "Edèn Concert"
+   },
+   "style": 2,
+   "en": {
+    "hook": "At number 12, the Edèn Concert opened in December 1886, in a hall that had been the Café de l'Alegria.",
+    "more": "Its best years were the 1910s and 1920s, when it was one of the big music halls of this neighbourhood, with theatre, variety acts and early cinema."
+   },
+   "pt": {
+    "hook": "No número 12, o Edèn Concert abriu em dezembro de 1886, num salão que antes tinha sido o Café de l'Alegria.",
+    "more": "Os melhores anos foram as décadas de 1910 e 1920, quando era uma das grandes casas de espetáculo do bairro, com teatro, variedades e o cinema dos primeiros tempos."
+   },
+   "es": {
+    "hook": "En el número 12, el Edèn Concert abrió en diciembre de 1886, en una sala que había sido el Café de l'Alegria.",
+    "more": "Sus mejores años fueron las décadas de 1910 y 1920, cuando era uno de los grandes music halls del barrio, con teatro, variedades y el cine de los primeros tiempos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Ed%C3%A8n_Concert"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "historical music hall: confirm building fate before use"
+  },
+  "Q47170760": {
+   "title": {
+    "en": "Bar del Pi",
+    "pt": "Bar del Pi",
+    "es": "Bar del Pi"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The wooden front of this bar has been here since 1927, where a posting house once stood.",
+    "more": "On the 23rd of July 1936, a political party, the Unified Socialist Party of Catalonia, was founded here."
+   },
+   "pt": {
+    "hook": "A fachada de madeira deste bar está aqui desde 1927, onde antes havia uma estalagem de diligências.",
+    "more": "Em 23 de julho de 1936, foi fundado aqui um partido político, o Partido Socialista Unificado da Catalunha."
+   },
+   "es": {
+    "hook": "La fachada de madera de este bar está aquí desde 1927, donde antes había una casa de postas.",
+    "more": "El 23 de julio de 1936 se fundó aquí un partido político, el Partido Socialista Unificado de Cataluña."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bar_del_Pi"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: verify it still trades here before narrating as open"
+  },
+  "Q6117073": {
+   "title": {
+    "en": "Sala Bagdad",
+    "pt": "Sala Bagdad",
+    "es": "Sala Bagdad"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the Sala Bagdad, an adult revue hall that has become one of the street's best-known names.",
+    "more": "It is run by Juani de Lucía, and the Spanish sources say it draws thousands of visitors a year."
+   },
+   "pt": {
+    "hook": "Esta é a Sala Bagdad, uma casa de espetáculos para adultos que virou um dos nomes mais conhecidos da rua.",
+    "more": "Quem comanda é Juani de Lucía, e as fontes espanholas dizem que ela recebe milhares de visitantes por ano."
+   },
+   "es": {
+    "hook": "Esta es la Sala Bagdad, una sala de espectáculos para adultos que se ha convertido en uno de los nombres más conocidos de la calle.",
+    "more": "La dirige Juani de Lucía, y las fuentes españolas dicen que recibe miles de visitantes al año."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Sala_Bagdad"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "living adult venue: confirm still operating and name before use"
+  },
+  "Q21604344": {
+   "title": {
+    "en": "Placeta de Manuel Ribé",
+    "pt": "Placeta de Manuel Ribé",
+    "es": "Plazuela de Manuel Ribé"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This small square exists because Italian planes bombed the block that stood here during the Spanish Civil War.",
+    "more": "Inside a sixteenth-century house with remains two hundred years older, the city history museum explains the old Jewish quarter, with displays and a projection."
+   },
+   "pt": {
+    "hook": "Esta pracinha existe porque aviões italianos bombardearam o quarteirão que ficava aqui, durante a Guerra Civil Espanhola.",
+    "more": "Dentro de uma casa do século XVI, com restos duzentos anos mais antigos, o museu de história da cidade explica o antigo bairro judeu, com exposição e projeção."
+   },
+   "es": {
+    "hook": "Esta placita existe porque aviones italianos bombardearon la manzana que había aquí durante la Guerra Civil.",
+    "more": "Dentro de una casa del siglo XVI, con restos doscientos años más antiguos, el museo de historia de la ciudad explica el antiguo barrio judío, con exposición y proyección."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Placeta_de_Manuel_Rib%C3%A9",
+    "https://es.wikipedia.org/wiki/Plazuela_de_Manuel_Rib%C3%A9"
+   ],
+   "confidence": "high (ca/es)",
+   "care": "Civil War bombing created the square: serious tone, no guessing question, no political side"
+  },
+  "Q123221509": {
+   "title": {
+    "en": "Casa-magatzem Fontanellas",
+    "pt": "Casa-armazém Fontanellas",
+    "es": "Casa-almacén Fontanellas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1794 the Dutch consul, Joan Baptista Cabanyes, took this land to build a house with warehouses.",
+    "more": "During the war between Spain and Britain, his firm was the first in the city to hire ships from neutral countries to trade with the American colonies."
+   },
+   "pt": {
+    "hook": "Em 1794, o cônsul holandês Joan Baptista Cabanyes arrendou este terreno para fazer uma casa com armazéns.",
+    "more": "Durante a guerra entre Espanha e Inglaterra, a firma dele foi a primeira da cidade a fretar navios de países neutros para negociar com as colônias da América."
+   },
+   "es": {
+    "hook": "En 1794, el cónsul holandés Joan Baptista Cabanyes arrendó este terreno para levantar una casa con almacenes.",
+    "more": "Durante la guerra entre España e Inglaterra, su firma fue la primera de la ciudad en fletar barcos de países neutrales para comerciar con las colonias americanas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-magatzem_Fontanellas"
+   ],
+   "confidence": "medium (single Catalan source; complex altered)"
+  },
+  "Q123156326": {
+   "title": {
+    "en": "Casa Joan Anglada",
+    "pt": "Casa Joan Anglada",
+    "es": "Casa Joan Anglada"
+   },
+   "style": 2,
+   "en": {
+    "hook": "In 1871 a man from Sant Feliu de Guíxols who had made his money in the Americas, Joan Anglada, rebuilt this house.",
+    "more": "The plans were by Josep Fontserè. In 1911 a textile warehouse, Vilardell, opened here."
+   },
+   "pt": {
+    "hook": "Em 1871, um homem de Sant Feliu de Guíxols que tinha feito dinheiro nas Américas, Joan Anglada, reconstruiu esta casa.",
+    "more": "O projeto foi de Josep Fontserè. Em 1911, um armazém de tecidos, o Vilardell, abriu aqui."
+   },
+   "es": {
+    "hook": "En 1871, un hombre de Sant Feliu de Guíxols que había hecho dinero en América, Joan Anglada, reconstruyó esta casa.",
+    "more": "Los planos fueron de Josep Fontserè. En 1911 abrió aquí un almacén de tejidos, Vilardell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Joan_Anglada_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q34181164": {
+   "title": {
+    "en": "Cinema Padró",
+    "pt": "Cinema Padró",
+    "es": "Cine Padró"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This building opened in 1897 as a theatre, the Ambigú Barcelonès, and later became the Palacio Parisién.",
+    "more": "On the 16th of September 1922 it opened again as Cinema Padró. The cinema is gone now."
+   },
+   "pt": {
+    "hook": "Este prédio abriu em 1897 como teatro, o Ambigú Barcelonès, e depois virou o Palacio Parisién.",
+    "more": "Em 16 de setembro de 1922, reabriu como Cinema Padró. Hoje o cinema não existe mais."
+   },
+   "es": {
+    "hook": "Este edificio abrió en 1897 como teatro, el Ambigú Barcelonès, y luego fue el Palacio Parisién.",
+    "more": "El 16 de septiembre de 1922 reabrió como Cinema Padró. Hoy el cine ya no existe."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cinema_Padr%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q125192645": {
+   "title": {
+    "en": "Casa-fàbrica Galofre-Dodero",
+    "pt": "Casa-fábrica Galofre-Dodero",
+    "es": "Casa-fábrica Galofre-Dodero"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Part of an old house and cotton workshop still stands on this corner. A merchant, Josep Galofre, built a house with five doors here in 1792.",
+    "more": "It was on an orchard next to the old city wall. In 1795 he added another building with a cotton-spinning room at the back."
+   },
+   "pt": {
+    "hook": "Parte de uma antiga casa com oficina de algodão ainda está de pé nesta esquina. Um comerciante, Josep Galofre, construiu aqui uma casa com cinco portas em 1792.",
+    "more": "Ficava numa horta junto à antiga muralha. Em 1795 ele acrescentou outro prédio, com uma sala de fiar algodão nos fundos."
+   },
+   "es": {
+    "hook": "Parte de una antigua casa con taller de algodón sigue en pie en esta esquina. Un comerciante, Josep Galofre, levantó aquí una casa con cinco puertas en 1792.",
+    "more": "Estaba en un huerto junto a la antigua muralla. En 1795 añadió otro edificio, con una sala para hilar algodón en la parte de atrás."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Galofre-Dodero"
+   ],
+   "confidence": "medium (single Catalan source; partly conserved)"
+  },
+  "Q117774789": {
+   "title": {
+    "en": "Rectoria del Pi",
+    "pt": "Reitoria del Pi",
+    "es": "Rectoría del Pi"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This is the old rectory of Santa Maria del Pi, from the fifteenth century, with three round arched doorways, each a different size.",
+    "more": "In the garden at the back stands the church's Gothic bell tower. In 1804 two windows on the first floor were turned into a balcony."
+   },
+   "pt": {
+    "hook": "Esta é a antiga casa paroquial de Santa Maria del Pi, do século XV, com três portas em arco redondo, cada uma de um tamanho.",
+    "more": "No jardim dos fundos fica a torre do sino gótica da igreja. Em 1804, duas janelas do primeiro andar viraram uma varanda."
+   },
+   "es": {
+    "hook": "Esta es la antigua rectoría de Santa Maria del Pi, del siglo XV, con tres puertas de arco redondo, cada una de un tamaño.",
+    "more": "En el jardín de atrás está el campanario gótico de la iglesia. En 1804, dos ventanas del primer piso se convirtieron en un balcón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Rectoria_del_Pi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q113142175": {
+   "title": {
+    "en": "Casa-fàbrica Lebret",
+    "pt": "Casa-fábrica Lebret",
+    "es": "Casa-fábrica Lebret"
+   },
+   "style": 2,
+   "en": {
+    "hook": "A cotton spinner, Simó Lebret, built here after 1803. A year after starting out in 1791, he already had thirty spinning machines running.",
+    "more": "He also developed a new carding machine of his own. Of the whole complex, only the building at Lancaster 6 is still standing."
+   },
+   "pt": {
+    "hook": "Um fiandeiro de algodão, Simó Lebret, construiu aqui depois de 1803. Um ano depois de começar, em 1791, ele já tinha trinta máquinas de fiar funcionando.",
+    "more": "Ele também criou uma máquina nova de cardar. De todo o conjunto, só o prédio do número 6 da Lancaster continua de pé."
+   },
+   "es": {
+    "hook": "Un hilador de algodón, Simó Lebret, construyó aquí después de 1803. Un año después de empezar, en 1791, ya tenía treinta máquinas de hilar en marcha.",
+    "more": "También creó una máquina de cardar nueva. De todo el conjunto, solo sigue en pie el edificio del número 6 de Lancaster."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Lebret"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q1200925": {
+   "title": {
+    "en": "Library of Catalonia",
+    "pt": "Biblioteca de Catalunha",
+    "es": "Biblioteca de Cataluña"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The national library of Catalonia lives here, inside the old Hospital de la Santa Creu, from the fifteenth century.",
+    "more": "It started in 1907 and opened to the public in 1914. The city handed it these buildings in 2000, and it holds millions of items."
+   },
+   "pt": {
+    "hook": "A biblioteca nacional da Catalunha fica aqui, dentro do antigo Hospital de la Santa Creu, do século XV.",
+    "more": "Ela começou em 1907 e abriu ao público em 1914. A cidade lhe entregou estes prédios em 2000, e ela guarda milhões de itens."
+   },
+   "es": {
+    "hook": "La biblioteca nacional de Cataluña está aquí, dentro del antiguo Hospital de la Santa Creu, del siglo XV.",
+    "more": "Empezó en 1907 y abrió al público en 1914. La ciudad le cedió estos edificios en 2000, y guarda millones de documentos."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Biblioteca_de_Catalu%C3%B1a",
+    "https://en.wikipedia.org/wiki/Library_of_Catalonia"
+   ],
+   "confidence": "high (es/en; holdings stated as ~3M in es and nearly 4M in en)"
+  },
+  "Q3447905": {
+   "title": {
+    "en": "Carrer de Ferran",
+    "pt": "Carrer de Ferran",
+    "es": "Calle de Ferran"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This street was cut through the old town in the 1820s, from the Rambla to Plaça de Sant Jaume, and it first carried the name of a king, Fernando the Seventh.",
+    "more": "Its name kept changing with the times. Under the Republic it was Fivaller, after 1939 Fernando again, and since 1980 it has been Ferran, in Catalan."
+   },
+   "pt": {
+    "hook": "Esta rua foi aberta na cidade velha nos anos 1820, da Rambla até a Plaça de Sant Jaume, e primeiro levou o nome de um rei, Fernando VII.",
+    "more": "O nome foi mudando com os tempos. Na República foi Fivaller, depois de 1939 voltou a ser Fernando, e desde 1980 é Ferran, em catalão."
+   },
+   "es": {
+    "hook": "Esta calle se abrió en la ciudad vieja en los años 1820, de la Rambla a la Plaça de Sant Jaume, y primero llevó el nombre de un rey, Fernando VII.",
+    "more": "El nombre fue cambiando con los tiempos. Con la República fue Fivaller, después de 1939 otra vez Fernando, y desde 1980 es Ferran, en catalán."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Ferran"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q85693426": {
+   "title": {
+    "en": "Biblioteca Sant Pau - Santa Creu",
+    "pt": "Biblioteca Sant Pau - Santa Creu",
+    "es": "Biblioteca Sant Pau - Santa Creu"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This public library sits inside the old hospital, and during Franco's dictatorship its staff hid Catalan books here so the language would not be lost.",
+    "more": "It began as a children's library in 1940, moved into the hospital grounds from 1970, and today it specialises in books on the Arab world and South Asia."
+   },
+   "pt": {
+    "hook": "Esta biblioteca pública fica dentro do antigo hospital e, durante a ditadura de Franco, os funcionários esconderam aqui livros em catalão para a língua não se perder.",
+    "more": "Começou como biblioteca infantil em 1940, mudou-se para o terreno do hospital a partir de 1970 e hoje é especializada em livros sobre o mundo árabe e o sul da Ásia."
+   },
+   "es": {
+    "hook": "Esta biblioteca pública está dentro del antiguo hospital y, durante la dictadura de Franco, el personal escondió aquí libros en catalán para que la lengua no se perdiera.",
+    "more": "Empezó como biblioteca infantil en 1940, se trasladó al recinto del hospital a partir de 1970 y hoy está especializada en libros sobre el mundo árabe y el sur de Asia."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Biblioteca_Sant_Pau_-_Santa_Creu"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "care": "Franco-era language repression: serious tone, no guessing question, no political side"
+  }
+ }
+}

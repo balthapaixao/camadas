@@ -1,0 +1,482 @@
+{
+ "batch": "bcn-r025",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q122874583",
+   "walk_m": 50,
+   "layer": 3,
+   "sources_file": "bcn-034.json",
+   "current": {
+    "title": {
+     "en": "Casa Taberner",
+     "pt": "Casa Taberner",
+     "es": "Casa Taberner"
+    },
+    "en": {
+     "hook": "Boqueria and Cardenal Casañas meet at a 1898 rebuild on the old Rambla wall gate. Who was the architect for Domènec Taberner?",
+     "more": "Antoni Coll i Fort. Magatzems Santa Eulàlia opened here in 1901 and closed in 1944; a Santa Eulàlia chapel once stood by the medieval portal."
+    },
+    "pt": {
+     "hook": "Boqueria e Cardenal Casañas se encontram num edifício de 1898 no antigo portal da Rambla. Quem foi o arquiteto de Domènec Taberner?",
+     "more": "Antoni Coll i Fort. Os Magatzems Santa Eulàlia abriram aqui em 1901 e fecharam em 1944; uma capela de Santa Eulàlia ficava junto ao portal medieval."
+    },
+    "es": {
+     "hook": "Boqueria y Cardenal Casañas se encuentran en un edificio de 1898 en la antigua puerta de la Rambla. ¿Quién fue el arquitecto de Domènec Taberner?",
+     "more": "Antoni Coll i Fort. Los Magatzems Santa Eulàlia abrieron aquí en 1901 y cerraron en 1944; una capilla de Santa Eulàlia estuvo junto al portal medieval."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Taberner"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "bank branch and luxury flats project may change: verify ground-floor use before speaking"
+   }
+  },
+  {
+   "id": "Q120168710",
+   "walk_m": 50,
+   "layer": 3,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Pau Capella",
+     "pt": "Casa Pau Capella",
+     "es": "Casa Pau Capella"
+    },
+    "en": {
+     "hook": "At Pla de la Boqueria and Hospital, chocolate makers once stood side by side. Who rebuilt the Capella house in 1838?",
+     "more": "Pau Capella i Cucurella, to Ramon Molet's design, on the new Rambla alignments. Family sources push the chocolate trade back to about 1700."
+    },
+    "pt": {
+     "hook": "No Pla de la Boqueria com Hospital, fabricantes de chocolate ficavam lado a lado. Quem reedificou a casa Capella em 1838?",
+     "more": "Pau Capella i Cucurella, com projeto de Ramon Molet, segundo os novos alinhamentos da Rambla. Fontes familiares levam o negócio de chocolate a cerca de 1700."
+    },
+    "es": {
+     "hook": "En el Pla de la Boqueria con Hospital, chocolateros estaban lado a lado. ¿Quién reedificó la casa Capella en 1838?",
+     "more": "Pau Capella i Cucurella, con proyecto de Ramon Molet, según las nuevas alineaciones de la Rambla. Fuentes familiares remontan el negocio a hacia 1700."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pau_Capella"
+    ],
+    "confidence": "medium (single Catalan source; 1700 origin is family tradition)"
+   }
+  },
+  {
+   "id": "Q11939845",
+   "walk_m": 51,
+   "layer": 2,
+   "sources_file": "bcn-019.json",
+   "current": {
+    "title": {
+     "en": "Palau Maldà",
+     "pt": "Palau Maldà",
+     "es": "Palacio Maldá"
+    },
+    "en": {
+     "hook": "Around 1743 Josep de Cortada rebuilt a run-down house with a garden on Carrer del Pi. Which grandson kept a famous diary here?",
+     "more": "Rafael d'Amat i de Cortada, first Baron of Maldà, author of the Calaix de sastre. He fitted rooms for private concerts; the palace now holds galleries, a cinema and a theatre."
+    },
+    "pt": {
+     "hook": "Por volta de 1743 Josep de Cortada reconstruiu uma casa decadente com jardim na Carrer del Pi. Que neto manteve aqui um diário famoso?",
+     "more": "Rafael d'Amat i de Cortada, primeiro barão de Maldà, autor do Calaix de sastre. Adaptou salas para concertos privados; o palácio hoje abriga galerias, cinema e teatro."
+    },
+    "es": {
+     "hook": "Hacia 1743 Josep de Cortada reedificó una casa ruinosa con huerto en el carrer del Pi. ¿Qué nieto llevó aquí un diario famoso?",
+     "more": "Rafael d'Amat i de Cortada, primer barón de Maldà, autor del Calaix de sastre. Acondicionó estancias para conciertos privados; el palacio hoy alberga galerías, cine y teatro."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Mald%C3%A0",
+     "https://es.wikipedia.org/wiki/Palacio_Mald%C3%A1"
+    ],
+    "confidence": "medium (Catalan and Spanish intros agree on Cortada rebuild and Baron Maldà)"
+   }
+  },
+  {
+   "id": "Q47166637",
+   "walk_m": 51,
+   "layer": 3,
+   "sources_file": "bcn-027.json",
+   "current": {
+    "title": {
+     "en": "Casa Bruguera",
+     "pt": "Casa Bruguera",
+     "es": "Casa Bruguera"
+    },
+    "en": {
+     "hook": "Esteve Bruguera returned from Cumaná and rebuilt the Santa Eulàlia houses on Boqueria in 1789. Who did the building works?",
+     "more": "Master of works Francesc Mestres i Guitart and carpenter Climent Tor for a fixed price of 16,400 pounds, using capital once tied up in a Company lawsuit."
+    },
+    "pt": {
+     "hook": "Esteve Bruguera voltou de Cumaná e reconstruiu as casas de Santa Eulàlia na Boqueria em 1789. Quem fez as obras?",
+     "more": "O mestre de obras Francesc Mestres i Guitart e o carpinteiro Climent Tor por preço fechado de 16.400 libras, com capital antes embargado num litígio da Companhia."
+    },
+    "es": {
+     "hook": "Esteve Bruguera volvió de Cumaná y reconstruyó las casas de Santa Eulàlia en Boqueria en 1789. ¿Quién hizo las obras?",
+     "more": "El maestro de obras Francesc Mestres i Guitart y el carpintero Climent Tor a precio cerrado de 16.400 libras, con capital antes embargado en un litigio de la Compañía."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bruguera"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q20103353",
+   "walk_m": 52,
+   "layer": 2,
+   "sources_file": "bcn-084.json",
+   "current": {
+    "title": {
+     "en": "Sala Apolo",
+     "pt": "Sala Apolo",
+     "es": "Sala Apolo"
+    },
+    "en": {
+     "hook": "Born as a 1943 dance hall in Poble-sec, Apolo now mixes concerts and club nights. How many people fit across its three rooms?",
+     "more": "About 2,900. Earlier lives include an amusement park, bingo and a skating rink before the disco era."
+    },
+    "pt": {
+     "hook": "Nascida como salão de baile em 1943 no Poble-sec, a Apolo hoje mistura shows e noites de clube. Quantas pessoas cabem nas três salas?",
+     "more": "Cerca de 2.900. Vidas anteriores incluem parque de diversões, bingo e pista de patinação antes da era da discoteca."
+    },
+    "es": {
+     "hook": "Nacida como salón de baile en 1943 en Poble-sec, Apolo hoy mezcla conciertos y noches de club. ¿Cuántas personas caben en sus tres salas?",
+     "more": "Unas 2.900. Vidas previas incluyen parque de atracciones, bingo y pista de patinaje antes de la era disco."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Sala_Apolo",
+     "https://es.wikipedia.org/wiki/Sala_Apolo"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "living club/venue: confirm still operating before use"
+   }
+  },
+  {
+   "id": "Q21903344",
+   "walk_m": 52,
+   "layer": 2,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Hospital de Sant Sever",
+     "pt": "Hospital de Sant Sever",
+     "es": "Hospital de San Severo"
+    },
+    "en": {
+     "hook": "On 8 August 1412 a cathedral priest founded a hospital for poor clergy of the diocese. Who was he?",
+     "more": "Jaume Aldomar. Unlike Santa Creu, it stayed autonomous under four rotating administrators until the 20th century; care ended in 1925."
+    },
+    "pt": {
+     "hook": "Em 8 de agosto de 1412 um padre da catedral fundou um hospital para clérigos pobres da diocese. Quem foi ele?",
+     "more": "Jaume Aldomar. Diferente de Santa Creu, ficou autônomo sob quatro administradores rotativos até o século XX; o atendimento terminou em 1925."
+    },
+    "es": {
+     "hook": "El 8 de agosto de 1412 un sacerdote de la catedral fundó un hospital para clérigos pobres de la diócesis. ¿Quién fue?",
+     "more": "Jaume Aldomar. A diferencia de Santa Creu, se mantuvo autónomo bajo cuatro administradores rotativos hasta el siglo XX; la atención acabó en 1925."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hospital_de_Sant_Sever",
+     "https://es.wikipedia.org/wiki/Hospital_de_San_Severo"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q18005025",
+   "walk_m": 53,
+   "layer": 1,
+   "sources_file": "bcn-037.json",
+   "current": {
+    "title": {
+     "en": "Miró pavement (Pla de l'Os)",
+     "pt": "Pavimento Miró (Pla de l'Os)",
+     "es": "Pavimento Miró (Pla de l'Os)"
+    },
+    "en": {
+     "hook": "Underfoot on Pla de la Boqueria, a large mosaic marks the walk between sea and city. Who designed it?",
+     "more": "Joan Miró, inaugurated 30 December 1976. Joan Gardy-Artigas executed it with Escofet terrazzo workshops; it is in Barcelona's public art catalogue."
+    },
+    "pt": {
+     "hook": "Sob os pés no Pla de la Boqueria, um grande mosaico marca o caminho entre o mar e a cidade. Quem o desenhou?",
+     "more": "Joan Miró, inaugurado em 30 de dezembro de 1976. Joan Gardy-Artigas o executou com as oficinas Escofet de terrazzo; está no catálogo de arte pública de Barcelona."
+    },
+    "es": {
+     "hook": "Bajo tus pies en el Pla de la Boqueria, un gran mosaico marca el camino entre mar y ciudad. ¿Quién lo diseñó?",
+     "more": "Joan Miró, inaugurado el 30 de diciembre de 1976. Joan Gardy-Artigas lo ejecutó con los talleres Escofet de terrazo; está en el catálogo de arte público de Barcelona."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Mosaic_del_Pla_de_l%27Os",
+     "https://es.wikipedia.org/wiki/Pavimento_Mir%C3%B3"
+    ],
+    "confidence": "high (ca/es agree on Miró 1976); later memorial reading of the mosaic is omitted here"
+   }
+  },
+  {
+   "id": "Q11682842",
+   "walk_m": 55,
+   "layer": 1,
+   "sources_file": "bcn-009.json",
+   "current": {
+    "title": {
+     "en": "Church of Saint Philip Neri",
+     "pt": "Igreja de Sant Felip Neri",
+     "es": "Iglesia de San Felipe Neri"
+    },
+    "en": {
+     "hook": "This baroque church was built between 1721 and 1752. On 30 January 1938 an air raid killed 42 people here, most of them schoolchildren.",
+     "more": "They had taken shelter in the basement when the ceiling collapsed. Shrapnel marks are still visible on the lower façade; an urban legend wrongly blames later shootings."
+    },
+    "pt": {
+     "hook": "Esta igreja barroca foi construída entre 1721 e 1752. Em 30 de janeiro de 1938 um bombardeio matou 42 pessoas aqui, a maioria crianças da escola.",
+     "more": "Tinham se abrigado no porão quando o teto desabou. Marcas de estilhaços ainda se veem na fachada baixa; uma lenda urbana culpa fuzilamentos posteriores, sem razão."
+    },
+    "es": {
+     "hook": "Esta iglesia barroca se construyó entre 1721 y 1752. El 30 de enero de 1938 un bombardeo mató aquí a 42 personas, la mayoría niños de la escuela.",
+     "more": "Se habían refugiado en el sótano cuando se hundió el techo. Las marcas de metralla aún se ven en la fachada baja; una leyenda urbana culpa fusilamientos posteriores, sin razón."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Felip_Neri_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Iglesia_de_San_Felipe_Neri_%28Barcelona%29",
+     "https://en.wikipedia.org/wiki/Church_of_Saint_Philip_Neri"
+    ],
+    "confidence": "high (ca/es/en; ca says Italian air force, es/en say Franco side — raid fact agreed)",
+    "care": "Civil War bombing and child deaths: serious tone, no guessing question, no political side"
+   }
+  },
+  {
+   "id": "Q47166639",
+   "walk_m": 55,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa dels Banys Nous",
+     "pt": "Casa dels Banys Nous",
+     "es": "Casa dels Banys Nous"
+    },
+    "en": {
+     "hook": "This Banys Nous corner stands where medieval public baths served Christians, Jews and Muslims. Who licensed Abraham Bonastruc to build them in 1169?",
+     "more": "Count Ramon Berenguer IV, on a count's garden; Abraham kept one third, the count two. Demolished for good in 1834, only four columns survive in the City History Museum."
+    },
+    "pt": {
+     "hook": "Esta esquina dos Banys Nous fica onde banhos públicos medievais serviam cristãos, judeus e muçulmanos. Quem licenciou Abraham Bonastruc a construí-los em 1169?",
+     "more": "O conde Ramon Berenguer IV, num horto condal; Abraham ficou com um terço, o conde com dois. Derrubados de vez em 1834, só quatro colunas restam no Museu de História da Cidade."
+    },
+    "es": {
+     "hook": "Esta esquina de Banys Nous está donde baños públicos medievales servían a cristianos, judíos y musulmanes. ¿Quién autorizó a Abraham Bonastruc a construirlos en 1169?",
+     "more": "El conde Ramon Berenguer IV, en un huerto condal; Abraham se quedó con un tercio, el conde con dos. Derribados del todo en 1834, solo cuatro columnas quedan en el Museo de Historia de la Ciudad."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_dels_Banys_Nous"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81100829",
+   "walk_m": 55,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Casa Ramon Constansó",
+     "pt": "Casa Ramon Constansó",
+     "es": "Casa Ramon Constansó"
+    },
+    "en": {
+     "hook": "A notary took this Sant Honorat house in emphyteusis in 1774 to fund a new Pi residence. Who was he?",
+     "more": "Ramon Constansó, from the counts of Llar. He had Jaume Bosch and carpenter Salvador Mayol remodel it, including office bookcases that acted as partitions."
+    },
+    "pt": {
+     "hook": "Um notário tomou esta casa de Sant Honorat em enfiteuse em 1774 para financiar uma residência nova no Pi. Quem foi ele?",
+     "more": "Ramon Constansó, dos condes de Llar. Mandou reformá-la a Jaume Bosch e ao carpinteiro Salvador Mayol, inclusive estantes do escritório que faziam de paredes."
+    },
+    "es": {
+     "hook": "Un notario tomó esta casa de Sant Honorat en enfiteusis en 1774 para financiar una residencia nueva en el Pi. ¿Quién fue?",
+     "more": "Ramon Constansó, de los condes de Llar. La reformaron Jaume Bosch y el carpintero Salvador Mayol, con librerías de despacho que hacían de tabiques."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Ramon_Constans%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "now a Diputació drug-prevention centre (SPOTT): confirm current use before stating"
+   }
+  },
+  {
+   "id": "Q131850285",
+   "walk_m": 56,
+   "layer": 3,
+   "sources_file": "bcn-056.json",
+   "current": {
+    "title": {
+     "en": "Casa Vicenta Vilaró de Torres",
+     "pt": "Casa Vicenta Vilaró de Torres",
+     "es": "Casa Vicenta Vilaró de Torres"
+    },
+    "en": {
+     "hook": "On Rambla 33 the Café de España opened on 18 January 1864. Who reformed the house in 1882–1883?",
+     "more": "Architect Camil Oliveras, for heiress Vicenta Vilaró i Coll. Glazed ceramic panels and terracotta theatre busts decorate the façade."
+    },
+    "pt": {
+     "hook": "Na Rambla 33 o Café de España abriu em 18 de janeiro de 1864. Quem reformou a casa em 1882–1883?",
+     "more": "O arquiteto Camil Oliveras, para a herdeira Vicenta Vilaró i Coll. Painéis de cerâmica vidrada e bustos de terracota de teatro decoram a fachada."
+    },
+    "es": {
+     "hook": "En la Rambla 33 el Café de España abrió el 18 de enero de 1864. ¿Quién reformó la casa en 1882–1883?",
+     "more": "El arquitecto Camil Oliveras, para la heredera Vicenta Vilaró i Coll. Paneles de cerámica vidriada y bustos de terracota de teatro decoran la fachada."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Vicenta_Vilar%C3%B3_de_Torres"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21684201",
+   "walk_m": 56,
+   "layer": 3,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Carrer de la Lleona",
+     "pt": "Carrer de la Lleona",
+     "es": "Calle de la Lleona"
+    },
+    "en": {
+     "hook": "One story says this lane is named for the keeper of the lions in the old Hort de la Reina zoo. What else might have named it?",
+     "more": "Other voices cite a palace lioness moved here when tigers arrived, or a brothel-turned-inn called La Lleona. A 2007 dig found Roman wall fabric nearby."
+    },
+    "pt": {
+     "hook": "Uma história diz que este beco leva o nome do guardião dos leões do antigo zoológico do Hort de la Reina. O que mais pode ter nomeado a rua?",
+     "more": "Outras vozes citam uma leoa do palácio trazida para cá quando chegaram tigres, ou um bordel virado pousada chamado La Lleona. Escavação de 2007 achou muro romano perto."
+    },
+    "es": {
+     "hook": "Una historia dice que este callejón toma el nombre del cuidador de los leones del antiguo zoo del Hort de la Reina. ¿Qué más pudo nombrarlo?",
+     "more": "Otras voces citan una leona del palacio traída aquí al llegar tigres, o un burdel hecho fonda llamado La Lleona. Una excavación de 2007 halló lienzo romano cerca."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carrer_de_la_Lleona"
+    ],
+    "confidence": "medium (single Catalan source; etymologies as competing traditions)"
+   }
+  },
+  {
+   "id": "Q47170338",
+   "walk_m": 58,
+   "layer": 3,
+   "sources_file": "bcn-009.json",
+   "current": {
+    "title": {
+     "en": "Casa Vives",
+     "pt": "Casa Vives",
+     "es": "Casa Vives"
+    },
+    "en": {
+     "hook": "Two houses on Sant Sever and Sant Felip Neri were unified in 1728. Who bought the property in 1782?",
+     "more": "Jurist Raimon Vives i Vidal, for 11,700 pounds, after recovering it from a Royal Heritage seizure. He soon added balconies and a corner shop."
+    },
+    "pt": {
+     "hook": "Duas casas em Sant Sever e Sant Felip Neri foram unificadas em 1728. Quem comprou a propriedade em 1782?",
+     "more": "O jurista Raimon Vives i Vidal, por 11.700 libras, depois de recuperá-la de um embargo do Real Patrimônio. Em seguida acrescentou varandas e uma loja na esquina."
+    },
+    "es": {
+     "hook": "Dos casas en Sant Sever y Sant Felip Neri se unificaron en 1728. ¿Quién compró la finca en 1782?",
+     "more": "El jurista Raimon Vives i Vidal, por 11.700 libras, tras recuperarla de un embargo del Real Patrimonio. Luego añadió balcones y una tienda en la esquina."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Vives_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "now a luxury hotel: confirm current use before stating"
+   }
+  },
+  {
+   "id": "Q113535597",
+   "walk_m": 58,
+   "layer": 3,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Torruella-Tous",
+     "pt": "Casa-fábrica Torruella-Tous",
+     "es": "Casa-fábrica Torruella-Tous"
+    },
+    "en": {
+     "hook": "Manuel Torruella's 1802 indianes house-factory on Tàpies mirrored the Santaló mill by the same mason Pedrerol. Who added the city's second steam engine?",
+     "more": "Machinist Nicolau Tous i Soler in 1833, a 16 CV plant after Bonaplata's. The building is gone."
+    },
+    "pt": {
+     "hook": "A casa-fábrica de indianas de 1802 de Manuel Torruella na Tàpies espelhava a fábrica Santaló do mesmo pedreiro Pedrerol. Quem pôs o segundo motor a vapor da cidade?",
+     "more": "O maquinista Nicolau Tous i Soler em 1833, uma planta de 16 CV depois da Bonaplata. O edifício desapareceu."
+    },
+    "es": {
+     "hook": "La casa-fábrica de indianas de 1802 de Manuel Torruella en Tàpies reflejaba la fábrica Santaló del mismo albañil Pedrerol. ¿Quién instaló el segundo motor de vapor de la ciudad?",
+     "more": "El maquinista Nicolau Tous i Soler en 1833, una planta de 16 CV tras la Bonaplata. El edificio ya no existe."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Torruella-Tous"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q131850286",
+   "walk_m": 58,
+   "layer": 3,
+   "sources_file": "bcn-059.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc de Llança",
+     "pt": "Casa Francesc de Llança",
+     "es": "Casa Francesc de Llança"
+    },
+    "en": {
+     "hook": "Beside Teatre Principal, this Rambla 31 house of 1859 later took in the Café de las Siete Portas. Who designed the new building?",
+     "more": "Josep Simó i Fontcuberta, for the Llança family. Josep Cuyàs moved the café and a confectionery here around 1861; a cinema, Belio-Graff, arrived in 1904."
+    },
+    "pt": {
+     "hook": "Ao lado do Teatre Principal, esta casa da Rambla 31 de 1859 depois acolheu o Café de las Siete Portas. Quem projetou o prédio novo?",
+     "more": "Josep Simó i Fontcuberta, para a família Llança. Josep Cuyàs trouxe o café e uma confeitaria por volta de 1861; o cinema Belio-Graff chegou em 1904."
+    },
+    "es": {
+     "hook": "Junto al Teatre Principal, esta casa de la Rambla 31 de 1859 acogió luego el Café de las Siete Portas. ¿Quién diseñó el edificio nuevo?",
+     "more": "Josep Simó i Fontcuberta, para la familia Llança. Josep Cuyàs trasladó el café y una confitería hacia 1861; el cinematógrafo Belio-Graff llegó en 1904."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_de_Llan%C3%A7a"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q117776223",
+   "walk_m": 58,
+   "layer": 3,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Rotxotxo",
+     "pt": "Casa-fàbrica Rotxotxo",
+     "es": "Casa-fábrica Rotxotxo"
+    },
+    "en": {
+     "hook": "Escudellers Blancs and Lleona meet at a playing-card makers' house. Where did the Rotxotxo line come from?",
+     "more": "Tailors of Saint Genès near Bordeaux. Pere Pau Rotxotxo took the Carmini workshop in 1637, then settled here; by the late 1700s they supplied the Royal Household."
+    },
+    "pt": {
+     "hook": "Escudellers Blancs e Lleona se encontram na casa de uma linhagem de naipes. De onde vinham os Rotxotxo?",
+     "more": "Alfaiates de Saint Genès, perto de Bordéus. Pere Pau Rotxotxo assumiu a oficina Carmini em 1637 e depois se fixou aqui; no fim do século XVIII abasteciam a Casa Real."
+    },
+    "es": {
+     "hook": "Escudellers Blancs y Lleona se encuentran en la casa de una saga de naipes. ¿De dónde venían los Rotxotxo?",
+     "more": "Sastres de Saint Genès, cerca de Burdeos. Pere Pau Rotxotxo tomó el obrador Carmini en 1637 y luego se fijó aquí; a finales del XVIII abastecían a la Casa Real."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Rotxotxo"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

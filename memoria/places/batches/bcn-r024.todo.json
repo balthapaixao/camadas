@@ -1,0 +1,484 @@
+{
+ "batch": "bcn-r024",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q17605278",
+   "walk_m": 44,
+   "layer": 2,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Hotel Orient",
+     "pt": "Hotel Orient",
+     "es": "Hotel Oriente"
+    },
+    "en": {
+     "hook": "This Rambla hotel occupies the former College of Sant Bonaventura of the Franciscans. When did the Gran Fonda open?",
+     "more": "21 April 1842, after Italian hosteller Franco Durio bought the disentailed building. Hans Christian Andersen stayed in September 1862."
+    },
+    "pt": {
+     "hook": "Este hotel da Rambla ocupa o antigo Colégio de Sant Bonaventura dos franciscanos. Quando abriu a Gran Fonda?",
+     "more": "Em 21 de abril de 1842, depois que o hoteleiro italiano Franco Durio comprou o edifício desamortizado. Hans Christian Andersen hospedou-se em setembro de 1862."
+    },
+    "es": {
+     "hook": "Este hotel de la Rambla ocupa el antiguo Colegio de Sant Bonaventura de los franciscanos. ¿Cuándo abrió la Gran Fonda?",
+     "more": "El 21 de abril de 1842, tras comprar el hostalero italiano Franco Durio el edificio desamortizado. Hans Christian Andersen se alojó en septiembre de 1862."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hotel_Orient",
+     "https://es.wikipedia.org/wiki/Hotel_Oriente"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "operating hotel: verify still open under this name before use"
+   }
+  },
+  {
+   "id": "Q87005470",
+   "walk_m": 44,
+   "layer": 3,
+   "sources_file": "bcn-037.json",
+   "current": {
+    "title": {
+     "en": "Former Marnet shop",
+     "pt": "Antiga botiga Marnet",
+     "es": "Antigua tienda Marnet"
+    },
+    "en": {
+     "hook": "On Carrer Ferran a Modernista wood front and wavy balcony ironwork survive. What was here around 1910?",
+     "more": "A charcuterie run by Miquel Regàs until 1922. Earlier a French trader named Marnet had a late-19th-century shop; later uses include gift shop Wolf and Irish-style pubs."
+    },
+    "pt": {
+     "hook": "No Carrer Ferran sobrevivem uma frente modernista de madeira e ferro ondulado na varanda. O que havia por volta de 1910?",
+     "more": "Uma charcutaria de Miquel Regàs até 1922. Antes um comerciante francês chamado Marnet tinha loja no fim do século XIX; depois vieram a Wolf e pubs de ar irlandês."
+    },
+    "es": {
+     "hook": "En la calle Ferran sobreviven un frente modernista de madera y forja ondulada en el balcón. ¿Qué había hacia 1910?",
+     "more": "Una charcutería de Miquel Regàs hasta 1922. Antes un comerciante francés llamado Marnet tuvo tienda a finales del XIX; luego llegaron la Wolf y pubs de aire irlandés."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Antiga_botiga_Marnet"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living premises: confirm current business name before stating what occupies the shop"
+   }
+  },
+  {
+   "id": "Q121030433",
+   "walk_m": 44,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Gregori French indianes factory",
+     "pt": "Fábrica de indianas de Gregori French",
+     "es": "Fábrica de indianas de Gregori French"
+    },
+    "en": {
+     "hook": "Irish merchant Gregori French co-founded a printed-cotton firm here in 1745 with 8,000 pounds. What cut the site apart in the 1780s?",
+     "more": "Opening Carrer Nou de la Rambla (1785–88) for the Count of Asalto parcelled French's land into emphyteutic lots; by 1791 the factory sat inside plots for Miquel Comas and Josep Serrallach."
+    },
+    "pt": {
+     "hook": "O irlandês Gregori French cofundou uma fábrica de indianas aqui em 1745 com 8.000 libras. O que fatiou o sítio nos anos 1780?",
+     "more": "A abertura do Carrer Nou de la Rambla (1785–88) pelo conde de l'Asalto parcelou as terras de French; em 1791 a fábrica ficava nos lotes de Miquel Comas e Josep Serrallach."
+    },
+    "es": {
+     "hook": "El irlandés Gregori French cofundó aquí una fábrica de indianas en 1745 con 8.000 libras. ¿Qué partió el solar en los años 1780?",
+     "more": "La apertura del Carrer Nou de la Rambla (1785–88) para el conde de l'Asalto parceló las tierras de French; en 1791 la fábrica quedó en lotes de Miquel Comas y Josep Serrallach."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/F%C3%A0brica_d%27indianes_de_Gregori_French"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q2383315",
+   "walk_m": 45,
+   "layer": 3,
+   "sources_file": "bcn-036.json",
+   "current": {
+    "title": {
+     "en": "Liceu metro station",
+     "pt": "Estação de metrô Liceu",
+     "es": "Estación de metro Liceu"
+    },
+    "en": {
+     "hook": "Under the Rambla between the Liceu and the Boqueria sits a shallow L3 stop. What makes its décor unusual?",
+     "more": "After the 2008 reform it became the first Barcelona metro station with thematic decoration. It opened in 1925 as Liceo on the first Gran Metro extension."
+    },
+    "pt": {
+     "hook": "Sob a Rambla, entre o Liceu e a Boqueria, há uma parada rasa da L3. O que torna a decoração incomum?",
+     "more": "Após a reforma de 2008, foi a primeira estação do metrô de Barcelona com decoração temática. Abriu em 1925 como Liceo, na primeira extensão do Gran Metro."
+    },
+    "es": {
+     "hook": "Bajo la Rambla, entre el Liceu y la Boquería, hay una parada poco profunda de la L3. ¿Qué hace rara su decoración?",
+     "more": "Tras la reforma de 2008 fue la primera estación del metro de Barcelona con decoración temática. Abrió en 1925 como Liceo, en la primera prolongación del Gran Metro."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Liceu"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q133503159",
+   "walk_m": 45,
+   "layer": 3,
+   "sources_file": "bcn-056.json",
+   "current": {
+    "title": {
+     "en": "Cases Joan Güell",
+     "pt": "Cases Joan Güell",
+     "es": "Casas Joan Güell"
+    },
+    "en": {
+     "hook": "Rambla 35–37 are listed category C; number 37 now houses the Centro Galego. Who rebuilt houses here after 1786?",
+     "more": "Merchants Josep Albareda and Joan Batlle, after buying plots and part of the Carmelite college garden opened by Nou de la Rambla."
+    },
+    "pt": {
+     "hook": "Rambla 35–37 são categoria C; o 37 abriga hoje o Centro Galego. Quem reedificou casas aqui depois de 1786?",
+     "more": "Os comerciantes Josep Albareda e Joan Batlle, após comprar solares e parte da horta do colégio carmelita aberta pela Nou de la Rambla."
+    },
+    "es": {
+     "hook": "Rambla 35–37 son categoría C; el 37 alberga hoy el Centro Galego. ¿Quién reedificó casas aquí después de 1786?",
+     "more": "Los comerciantes Josep Albareda y Joan Batlle, tras comprar solares y parte de la huerta del colegio carmelita abierta por Nou de la Rambla."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Joan_G%C3%BCell"
+    ],
+    "confidence": "medium (single Catalan source; article cuts mid-rebuild story)",
+    "validity": "confirm Centro Galego still at Rambla 37 before use"
+   }
+  },
+  {
+   "id": "Q81100434",
+   "walk_m": 45,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa Fontrodona",
+     "pt": "Casa Fontrodona",
+     "es": "Casa Fontrodona"
+    },
+    "en": {
+     "hook": "On Petritxol 4 a notary rebuilt the house in 1847 with terracotta child panels on the façade. Who was the architect?",
+     "more": "Miquel Garriga i Roca, for Joaquim Fontrodona i Vila. In 1832 his father Joan had only turned a window into a balcony; two more openings were added in 1859."
+    },
+    "pt": {
+     "hook": "No Petritxol 4 um notário reconstruiu a casa em 1847 com painéis de terracota de crianças na fachada. Quem foi o arquiteto?",
+     "more": "Miquel Garriga i Roca, para Joaquim Fontrodona i Vila. Em 1832 o pai Joan só virara uma janela em varanda; duas aberturas a mais vieram em 1859."
+    },
+    "es": {
+     "hook": "En Petritxol 4 un notario reedificó la casa en 1847 con paneles de terracota de niños en la fachada. ¿Quién fue el arquitecto?",
+     "more": "Miquel Garriga i Roca, para Joaquim Fontrodona i Vila. En 1832 su padre Joan solo convirtió una ventana en balcón; dos huecos más llegaron en 1859."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Fontrodona"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q24343318",
+   "walk_m": 45,
+   "layer": 3,
+   "sources_file": "bcn-024.json",
+   "current": {
+    "title": {
+     "en": "Barreteria Obach",
+     "pt": "Barreteria Obach",
+     "es": "Sombrerería Obach"
+    },
+    "en": {
+     "hook": "At Call and Banys Nous a wood-and-glass corner shopfront wraps the hatters' windows. Who founded Obach in 1924?",
+     "more": "Ramon Obach. Transformist Leopoldo Fregoli was among the notable clients; the oak counter on wrought-iron legs still stands inside."
+    },
+    "pt": {
+     "hook": "No Call com Banys Nous uma vitrine de madeira e vidro envolve a esquina da chapelaria. Quem fundou a Obach em 1924?",
+     "more": "Ramon Obach. O transformista Leopoldo Fregoli foi cliente notável; o balcão de carvalho sobre pernas de ferro forjado ainda está dentro."
+    },
+    "es": {
+     "hook": "En Call con Banys Nous un escaparate de madera y vidrio envuelve la esquina de la sombrerería. ¿Quién fundó Obach en 1924?",
+     "more": "Ramon Obach. El transformista Leopoldo Fregoli fue cliente notable; el mostrador de roble sobre patas de hierro forjado aún está dentro."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Barreteria_Obach"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living hat shop: verify it still trades here before narrating as open"
+   }
+  },
+  {
+   "id": "Q47166642",
+   "walk_m": 45,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Casa Bonaventura Roig",
+     "pt": "Casa Bonaventura Roig",
+     "es": "Casa Bonaventura Roig"
+    },
+    "en": {
+     "hook": "On Carrer del Call an Arenys merchant built this house in 1848–49 for 13,802 pounds. Who drew the project?",
+     "more": "Master builder Francesc Joan Batlle. Bonaventura Roig i Ranau had married Esperança Martorell in 1835 under a clause making her half partner in his shop."
+    },
+    "pt": {
+     "hook": "No Carrer del Call um comerciante de Arenys ergueu esta casa em 1848–49 por 13.802 libras. Quem desenhou o projeto?",
+     "more": "O mestre Francesc Joan Batlle. Bonaventura Roig i Ranau casara-se com Esperança Martorell em 1835 sob cláusula que a fazia sócia a meio da loja."
+    },
+    "es": {
+     "hook": "En el carrer del Call un comerciante de Arenys levantó esta casa en 1848–49 por 13.802 libras. ¿Quién trazó el proyecto?",
+     "more": "El maestro Francesc Joan Batlle. Bonaventura Roig i Ranau se había casado con Esperança Martorell en 1835 bajo una cláusula que la hacía socia a medias de la tienda."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Roig"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11918354",
+   "walk_m": 46,
+   "layer": 2,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "El Ingenio",
+     "pt": "El Ingenio",
+     "es": "El Ingenio"
+    },
+    "en": {
+     "hook": "Sculptor Benet Escaler founded this Rauric papier-mâché workshop in 1885. What festive figures left this tiny shop for Catalan towns?",
+     "more": "Giants, big-heads and bestiary pieces; many village gegants and capgrossos were made here, and modernist sculptor Lambert Escaler collaborated at times."
+    },
+    "pt": {
+     "hook": "O escultor Benet Escaler fundou esta oficina de cartão-pedra na Rauric em 1885. Que figuras de festa saíram desta loja pequena para vilas catalãs?",
+     "more": "Gigantes, cabeçudos e bestiário; muitos gegants e capgrossos de povoados foram feitos aqui, e o escultor modernista Lambert Escaler colaborou em várias etapas."
+    },
+    "es": {
+     "hook": "El escultor Benet Escaler fundó este taller de cartón piedra en Rauric en 1885. ¿Qué figuras festivas salieron de esta tienda pequeña hacia pueblos catalanes?",
+     "more": "Gigantes, cabezudos y bestiario; muchos gegants y capgrossos de pueblos se hicieron aquí, y el escultor modernista Lambert Escaler colaboró en varias etapas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/El_Ingenio"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living workshop-shop: confirm it still operates at Carrer de Rauric 6 before use"
+   }
+  },
+  {
+   "id": "Q115129271",
+   "walk_m": 46,
+   "layer": 3,
+   "sources_file": "bcn-078.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Mir",
+     "pt": "Casa-fábrica Mir",
+     "es": "Casa-fábrica Mir"
+    },
+    "en": {
+     "hook": "Indianes maker Segimon Mir built on Carrer de l'Om from 1789. What metal firm bought the site in 1850 for a fortune?",
+     "more": "Fundición Barcelonesa de bronces y otros metales, via Josep Molas, after Pau Llopart flipped it from Mir's heirs for 94,874 pounds."
+    },
+    "pt": {
+     "hook": "O fabricante de indianas Segimon Mir construiu no Carrer de l'Om a partir de 1789. Que firma metalúrgica comprou o sítio em 1850 por uma fortuna?",
+     "more": "A Fundición Barcelonesa de bronces y otros metales, via Josep Molas, depois que Pau Llopart revendeu dos herdeiros de Mir por 94.874 libras."
+    },
+    "es": {
+     "hook": "El fabricante de indianas Segimon Mir construyó en el Carrer de l'Om desde 1789. ¿Qué firma metalúrgica compró el solar en 1850 a precio alto?",
+     "more": "Fundición Barcelonesa de bronces y otros metales, vía Josep Molas, tras revender Pau Llopart a los herederos de Mir por 94.874 libras."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Mir"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q116036059",
+   "walk_m": 48,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Magatzems Nadal",
+     "pt": "Armazéns Nadal",
+     "es": "Almacenes Nadal"
+    },
+    "en": {
+     "hook": "Antoni Nadal bought a Sant Pau orchard in 1782 and raised warehouses on Tàpies and Nou de la Rambla. What municipal school is there now?",
+     "more": "The Can Xatarra workshop school, in the surviving Tàpies 6 block listed for Raval industrial heritage."
+    },
+    "pt": {
+     "hook": "Antoni Nadal comprou uma horta de Sant Pau em 1782 e ergueu armazéns na Tàpies e Nou de la Rambla. Que escola municipal há hoje?",
+     "more": "A escola-oficina Can Xatarra, no bloco sobrevivente da Tàpies 6 listado no patrimônio industrial do Raval."
+    },
+    "es": {
+     "hook": "Antoni Nadal compró un huerto de Sant Pau en 1782 y levantó almacenes en Tàpies y Nou de la Rambla. ¿Qué escuela municipal hay hoy?",
+     "more": "La escuela-taller Can Xatarra, en el bloque conservado de Tàpies 6 catalogado como patrimonio industrial del Raval."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Magatzems_Nadal"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "Can Xatarra occupancy: verify before sessions"
+   }
+  },
+  {
+   "id": "Q9060949",
+   "walk_m": 49,
+   "layer": 0,
+   "sources_file": "bcn-009.json",
+   "current": {
+    "title": {
+     "en": "Plaça de Sant Felip Neri",
+     "pt": "Plaça de Sant Felip Neri",
+     "es": "Plaza de San Felipe Neri"
+    },
+    "en": {
+     "hook": "This quiet square stands where the cathedral parish cemetery once was. On 30 January 1938 a bomb killed 42 people here, most of them children.",
+     "more": "Shrapnel still scars the church walls. Mid-century, Renaissance guild façades from elsewhere were moved here after wartime ruin; an octagonal fountain stands in the centre."
+    },
+    "pt": {
+     "hook": "Esta praça quieta fica onde foi o cemitério paroquial da catedral. Em 30 de janeiro de 1938 uma bomba matou 42 pessoas aqui, a maioria crianças.",
+     "more": "Estilhaços ainda marcam as paredes da igreja. Em meados do século, fachadas renascentistas de outros pontos foram trazidas após a ruína da guerra; no centro há uma fonte octogonal."
+    },
+    "es": {
+     "hook": "Esta plaza quieta se alza donde estuvo el cementerio parroquial de la catedral. El 30 de enero de 1938 una bomba mató aquí a 42 personas, la mayoría niños.",
+     "more": "La metralla aún marca los muros de la iglesia. A mediados de siglo se trajeron fachadas renacentistas de otros puntos tras la ruina de la guerra; en el centro hay una fuente octogonal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_Sant_Felip_Neri",
+     "https://es.wikipedia.org/wiki/Plaza_de_San_Felipe_Neri_%28Barcelona%29",
+     "https://en.wikipedia.org/wiki/Pla%C3%A7a_de_Sant_Felip_Neri"
+    ],
+    "confidence": "high (ca/es/en)",
+    "care": "cemetery history and Civil War bombing: serious tone, no guessing question, no political side"
+   }
+  },
+  {
+   "id": "Q17600633",
+   "walk_m": 49,
+   "layer": 2,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "El Llantiol",
+     "pt": "El Llantiol",
+     "es": "El Llantiol"
+    },
+    "en": {
+     "hook": "Ferran Rodríguez and Lluís Fortuny opened this Raval café-theatre on 25 July 1980 in a former print shop. What kind of show started here?",
+     "more": "Close-up magic first, later small-format monologues; Tricicle debuted in Barcelona on this stage the opening year. It won the FAD Sebastià Gasch prize in 1982."
+    },
+    "pt": {
+     "hook": "Ferran Rodríguez e Lluís Fortuny abriram este café-teatro do Raval em 25 de julho de 1980 numa antiga tipografia. Que tipo de show começou aqui?",
+     "more": "Magia de perto no início, depois monólogos de pequeno formato; o Tricicle estreou em Barcelona neste palco no ano de abertura. Ganhou o prêmio FAD Sebastià Gasch em 1982."
+    },
+    "es": {
+     "hook": "Ferran Rodríguez y Lluís Fortuny abrieron este café-teatro del Raval el 25 de julio de 1980 en una antigua imprenta. ¿Qué tipo de show empezó aquí?",
+     "more": "Magia de cerca al inicio, luego monólogos de pequeño formato; Tricicle debutó en Barcelona en este escenario el año de apertura. Ganó el premio FAD Sebastià Gasch en 1982."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/El_Llantiol"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living venue: confirm programme and opening before recommending"
+   }
+  },
+  {
+   "id": "Q47361823",
+   "walk_m": 49,
+   "layer": 3,
+   "sources_file": "bcn-034.json",
+   "current": {
+    "title": {
+     "en": "Santa Eulàlia (Alentorn)",
+     "pt": "Santa Eulàlia (Alentorn)",
+     "es": "Santa Eulalia (Alentorn)"
+    },
+    "en": {
+     "hook": "On the Boqueria plain a 1900 niche by Eduard Alentorn recalls Barcelona's patron saint Santa Eulàlia.",
+     "more": "Tradition places her final martyrdom here. A chapel with an older image stood on this spot from 1451 by the medieval Boqueria gate."
+    },
+    "pt": {
+     "hook": "No pla de la Boqueria um nicho de 1900 de Eduard Alentorn lembra a padroeira de Barcelona, Santa Eulàlia.",
+     "more": "A tradição situa aqui o martírio final. Uma capela com imagem mais antiga esteve neste ponto desde 1451 junto ao portal medieval da Boqueria."
+    },
+    "es": {
+     "hook": "En el llano de la Boquería un nicho de 1900 de Eduard Alentorn recuerda a la patrona de Barcelona, Santa Eulalia.",
+     "more": "La tradición sitúa aquí su martirio final. Una capilla con imagen más antigua estuvo en este punto desde 1451 junto a la puerta medieval de la Boquería."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Santa_Eulalia_%28Alentorn%29"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "care": "Keep martyrdom brief and factual; no graphic detail, no political framing."
+   }
+  },
+  {
+   "id": "Q81100319",
+   "walk_m": 49,
+   "layer": 3,
+   "sources_file": "bcn-026.json",
+   "current": {
+    "title": {
+     "en": "Casa de la Volta del Remei",
+     "pt": "Casa de la Volta del Remei",
+     "es": "Casa de la Volta del Remei"
+    },
+    "en": {
+     "hook": "This medieval house sits on the barrel vault that opens Volta del Remei street. What odd stone sticks out inside the vault?",
+     "more": "A pierced stone above a small round arch. Some theories say it held the pole of a velarium that once covered the Roman circus."
+    },
+    "pt": {
+     "hook": "Esta casa medieval assenta sobre a abóbada de berço que abre a rua Volta del Remei. Que pedra estranha sobressai dentro da abóbada?",
+     "more": "Uma pedra furada acima de um pequeno arco pleno. Algumas teorias dizem que sustentava o mastro do velarium que cobria o circo romano."
+    },
+    "es": {
+     "hook": "Esta casa medieval se asienta sobre la bóveda de cañón que abre la calle Volta del Remei. ¿Qué piedra rara sobresale dentro de la bóveda?",
+     "more": "Una piedra agujereada sobre un pequeño arco de medio punto. Algunas teorías dicen que sostenía el mástil del velarium que cubría el circo romano."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_de_la_Volta_del_Remei"
+    ],
+    "confidence": "medium (single Catalan source; velarium claim as theory)"
+   }
+  },
+  {
+   "id": "Q81100822",
+   "walk_m": 49,
+   "layer": 3,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Casa Morell",
+     "pt": "Casa Morell",
+     "es": "Casa Morell"
+    },
+    "en": {
+     "hook": "Today this Sant Honorat house serves the Generalitat Presidency with Casa Moxó next door. After 1391, jurist Pere de Rajadell united former Call alfòndec plots here.",
+     "more": "He found many Jewish bodies buried in the well and asked the king for leave to move them. In 1772 the Rocafort de Queralt line leased the property to Josep Antoni Febrés, who opened new openings the next year."
+    },
+    "pt": {
+     "hook": "Hoje esta casa de Sant Honorat serve à Presidência da Generalitat com a Casa Moxó ao lado. Após 1391, o jurista Pere de Rajadell reuniu aqui parcelas de um alfòndec do Call.",
+     "more": "Achou muitos corpos judeus enterrados no poço e pediu ao rei licença para transladá-los. Em 1772 a linha de Rocafort de Queralt deu a propriedade em enfiteuse a Josep Antoni Febrés, que abriu novos vãos no ano seguinte."
+    },
+    "es": {
+     "hook": "Hoy esta casa de Sant Honorat sirve a la Presidencia de la Generalitat con Casa Moxó al lado. Tras 1391, el jurista Pere de Rajadell reunió aquí parcelas de un alfòndec del Call.",
+     "more": "Halló muchos cuerpos judíos enterrados en el pozo y pidió al rey permiso para trasladarlos. En 1772 la línea de Rocafort de Queralt dio la propiedad en enfiteusis a Josep Antoni Febrés, que abrió nuevos huecos al año siguiente."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Morell"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "care": "pogrom aftermath and mass burial in the well: serious tone, no guessing question, no political framing"
+   }
+  }
+ ]
+}
