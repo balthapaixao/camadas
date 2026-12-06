@@ -230,3 +230,17 @@ Balthazar's answers:
 - Ajustes no longer overflows a 375 px screen (**[Measured]** was 22 px wider than its box at v3.8, 32 px with the new button; 0 now).
 - Undo: remove `dlgWelcome` / `dlgSummary` and their handlers; the CSV keeps the event types for old rows.
 
+
+### D36. Keep the v3.9 pacing; style-2 text and natural voice are the bottleneck (Raval and lower Gòtic rewritten)
+- Balthazar's answers (2026-12-06, after his v3.9 walk, CSV `dados/2026-12-06_balthazar_bcn_gotico.csv`): (1) "o ritmo foi bom, a parte ruim foi realmente o formato antigo e voz robotica"; (2) the robotic voice spoiled it "um pouco"; (3) story length "na medida correta".
+- **[Measured]** that walk: 61 stories, 51 in the device voice, all of them places without `"style": 2` (expected under D33); 0 places with audio fell back to the device voice.
+- Decision: keep 20 s of quiet and least-played-layer-first (D34) as they are; the open question on layer order is closed. Story length stays (hook ≤ 200, more ≤ 300).
+- Done the same day: rewrite batches `bcn-r016`…`r026` along that walk (`memory.py rewrite-plan bcn --along raval --within 60`): 162 places, 136 rewritten, 26 skipped as thin (owners, permits, vanished buildings); Kokoro audio for them (D32).
+- Next: coverage, not pacing, decides the experience outside the curated routes. Rewrite more of Barcelona in style 2 before adding app features.
+
+### D37. Say the street and number when the sources give them
+- Balthazar (2026-12-06): "sempre que possível adicionar rua e número, pois às vezes a curiosidade é interessante mas o lugar fisicamente não existe mais; dessa forma a pessoa sabe pra onde olhar e imaginar o local com base na descrição".
+- Rule (skills `memory-batch`, `city-memory`): when the sources give the address, the hook opens with a short spoken tag, `Carrer de l'Hospital, number 97.` (pt/es `número 97.`; a range `numbers 119 to 125`; a corner `Corner of X and Y.`; a street alone when there is no number), and the entry stores it in `"address"` for a future visible line on the card. Street names as locals write them; never a number that is not in the sources. Not used for streets, squares and landmarks whose title already says where they are.
+- Applied to the Raval and lower Gòtic batches (`bcn-r016`…`r026`): 93 of 136 places tagged; hooks that went over 200 characters moved their last sentence into `more`.
+- Lisbon (Balthazar 2026-12-06, "adiciona endereço nos de lisboa também"): 20 of 144 places tagged. The Portuguese intros rarely give a number: 6 with number, 14 with street or a landmark only; places whose hook already names where they are were left as they were.
+- The Barcelona walk and session-route places (style 2 before D37) do not have it yet: add it in their next pass, then rerun `tts.py`.

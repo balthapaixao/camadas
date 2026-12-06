@@ -48,6 +48,7 @@ Rules (skill `city-memory`, places memory):
 - Shops, bars, events: `validity` filled; never claim "oldest" or "best" unless the source says so.
 - `skip` with a reason when the source is too thin, it is not a place (an event, an institution's HQ, a whole district already covered), or the coordinates are wrong.
 - No exclamation marks, no ALL CAPS, no brackets, no placeholders.
+- **Address (D37, Balthazar 2026-12-06):** when the sources give the street and number, open the hook with it as a short spoken tag (`Carrer de l'Hospital, number 97.` / `número 97.`; a corner: `Corner of X and Y.`) and store it in `"address"`. Most useful for places that are gone or hard to spot, so the listener knows where to look. Use the street names as locals write them; never invent a number.
 
 ## 3. Translate last
 From **your English text** (not from the source) to `pt` (Brazilian Portuguese, "você") and `es` (Spain Spanish, "tú"). Same facts, natural in each language, spoken rhythm (not word for word). Translate `title` too; keep proper names as locals write them.

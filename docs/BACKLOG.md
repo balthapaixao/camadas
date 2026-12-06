@@ -42,6 +42,7 @@ Details, evidence and sources in `docs/UX-STUDY-2026-12.md` (P = proposal number
 | 23 | **Player: progress ring, "A seguir", "Repetir 10 s"** (P6) | No sense of length, of what comes next, no replay in street noise. | After the test |
 | 24 | **Quieter basemap, focus on the playing story** (P7) | OSM POI icons compete with 529 story dots near Pl. Catalunya. | After the test |
 | 25 | **"O que é isso à frente?"** (P10): name the next 1–3 stories in the walking direction, pick one | Interactivity without free-form AI (Soundscape "Ahead of Me"). | After the test |
+| 26 | **Share image of the walk**: the route drawn over the city map (like running apps), with stories per layer and the story that interested you most | Balthazar 2026-12-06, after using "Ver seu passeio": liked the per-layer split and the "most interesting story"; Share today sends text only. Needs map tiles drawn to a canvas (check tile CORS and attribution). | After the test |
 
 ## When there is a reason
 
