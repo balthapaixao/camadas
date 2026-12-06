@@ -2314,17 +2314,18 @@
     "pt": "Barcelona (escultura)",
     "es": "Barcelona (escultura)"
    },
+   "style": 2,
    "en": {
-    "hook": "Frederic Marès cast this bronze for Plaça de Catalunya in 1928 as one of four statues for the Catalan provinces. What does the seated woman hold?",
-    "more": "A ship, with arms raised, while she sits on a horse; beside them stands a semi-nude man in a winged helmet with a toothed wheel. It faces Passeig de Gràcia at the square's north-west sector."
+    "hook": "This bronze by Frederic Marès, from 1928, stands for the city of Barcelona. A woman sits on a horse, holding up a ship in her raised arms.",
+    "more": "Beside them stands a half-naked man in a winged helmet, with a toothed wheel. Look for it on the side of the square that faces Passeig de Gràcia."
    },
    "pt": {
-    "hook": "Frederic Marès fundiu este bronze para a Plaça de Catalunya em 1928 como uma das quatro estátuas das províncias catalãs. O que a mulher sentada segura?",
-    "more": "Um navio, com os braços erguidos, enquanto ela senta num cavalo; ao lado fica um homem seminú com capacete alado e uma roda dentada. Olha para o Passeig de Gràcia no setor noroeste da praça."
+    "hook": "Este bronze de Frederic Marès, de 1928, representa a cidade de Barcelona. Uma mulher sentada num cavalo segura um barco nos braços erguidos.",
+    "more": "Ao lado deles há um homem seminu com um capacete alado e uma roda dentada. Procure no lado da praça que dá para o Passeig de Gràcia."
    },
    "es": {
-    "hook": "Frederic Marès fundió este bronce para la plaza de Cataluña en 1928 como una de las cuatro estatuas de las provincias catalanas. ¿Qué sostiene la mujer sentada?",
-    "more": "Un barco, con los brazos alzados, mientras se sienta sobre un caballo; a su lado hay un hombre semidesnudo con casco alado y una rueda dentada. Mira al Passeig de Gràcia en el sector noroeste de la plaza."
+    "hook": "Este bronce de Frederic Marès, de 1928, representa a la ciudad de Barcelona. Una mujer sentada sobre un caballo sostiene un barco con los brazos en alto.",
+    "more": "A su lado hay un hombre semidesnudo con un casco alado y una rueda dentada. Búscalo en el lado de la plaza que da al Passeig de Gràcia."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Barcelona_%28escultura%29"
@@ -2406,27 +2407,7 @@
    "confidence": "high"
   },
   "Q23817622": {
-   "title": {
-    "en": "Casa Elena Castellana",
-    "pt": "Casa Elena Castellana",
-    "es": "Casa Elena Castellana"
-   },
-   "en": {
-    "hook": "On Santa Anna, Elena Castellana i Franquesa ordered this house in 1907. Who was the architect?",
-    "more": "Jaume Torres i Grau. It has a ground floor, five storeys and a terrace; five segmental arches on the street, with attached columns and floral capitals that continue into the arch intrados."
-   },
-   "pt": {
-    "hook": "Na Santa Anna, Elena Castellana i Franquesa encomendou esta casa em 1907. Quem foi o arquiteto?",
-    "more": "Jaume Torres i Grau. Tem rés do chão, cinco andares e terraço; cinco arcos rebaixados na rua, com colunas adossadas e capitéis florais que seguem no intradorso dos arcos."
-   },
-   "es": {
-    "hook": "En Santa Anna, Elena Castellana i Franquesa encargó esta casa en 1907. ¿Quién fue el arquitecto?",
-    "more": "Jaume Torres i Grau. Tiene planta baja, cinco pisos y terraza; cinco arcos rebajados a la calle, con columnas adosadas y capiteles florales que siguen en el intradós de los arcos."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Elena_Castellana"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "architect and façade only, too thin to tell"
   },
   "Q18005344": {
    "title": {
@@ -3703,17 +3684,18 @@
     "pt": "Ateneu Barcelonès",
     "es": "Ateneo Barcelonés"
    },
+   "style": 2,
    "en": {
-    "hook": "This cultural association was founded in 1860 as the Ateneo Catalán. Where is its seat?",
-    "more": "In Palau Savassona, declared a cultural asset of national interest in 1981. Its library grew to about 400,000 titles by 1985."
+    "hook": "This cultural society was founded in 1860, and it has its seat in an old palace, Palau Savassona.",
+    "more": "By 1985 its library had grown to about four hundred thousand titles."
    },
    "pt": {
-    "hook": "Esta associação cultural foi fundada em 1860 como Ateneo Catalán. Onde fica a sede?",
-    "more": "No Palau Savassona, bem cultural de interesse nacional desde 1981. A biblioteca chegou a cerca de 400.000 títulos em 1985."
+    "hook": "Esta sociedade cultural foi fundada em 1860 e tem sede num palácio antigo, o Palau Savassona.",
+    "more": "Em 1985, a biblioteca dela já tinha cerca de quatrocentos mil títulos."
    },
    "es": {
-    "hook": "Esta asociación cultural se fundó en 1860 como Ateneo Catalán. ¿Dónde está su sede?",
-    "more": "En el Palacio Savassona, bien de interés cultural nacional desde 1981. Su biblioteca llegó a unos 400.000 títulos en 1985."
+    "hook": "Esta sociedad cultural se fundó en 1860 y tiene su sede en un antiguo palacio, el Palau Savassona.",
+    "more": "En 1985 su biblioteca ya tenía unos cuatrocientos mil títulos."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Ateneo_Barcelon%C3%A9s"
@@ -3790,17 +3772,18 @@
     "pt": "El Corte Inglés da plaça de Catalunya",
     "es": "El Corte Inglés de la plaza de Cataluña"
    },
+   "style": 2,
    "en": {
-    "hook": "This department store opened on 20 September 1962 as the group's second centre. Who designed the first building?",
-    "more": "Llorenç Garcia-Barbón. Later enlargements took neighbouring houses; the 1991 MBM façade copies Antoni Maria Gallissà's tribune from Casa Sicart in artificial stone."
+    "hook": "This department store opened on the 20th of September 1962, the group's second store.",
+    "more": "Look at the front. The bay window in artificial stone, added in 1991, copies one from a house that stood here before, by Antoni Maria Gallissà."
    },
    "pt": {
-    "hook": "Esta loja de departamentos abriu em 20 de setembro de 1962 como o segundo centro do grupo. Quem projetou o primeiro prédio?",
-    "more": "Llorenç Garcia-Barbón. Ampliações posteriores engoliram casas vizinhas; a fachada MBM de 1991 copia em pedra artificial a tribuna de Antoni Maria Gallissà da Casa Sicart."
+    "hook": "Esta loja de departamentos abriu em 20 de setembro de 1962, a segunda do grupo.",
+    "more": "Repare na fachada. A janela saliente de pedra artificial, colocada em 1991, copia a de uma casa que ficava aqui antes, de Antoni Maria Gallissà."
    },
    "es": {
-    "hook": "Este gran almacén abrió el 20 de septiembre de 1962 como el segundo centro del grupo. ¿Quién diseñó el primer edificio?",
-    "more": "Llorenç Garcia-Barbón. Ampliaciones posteriores se comieron casas vecinas; la fachada MBM de 1991 copia en piedra artificial la tribuna de Antoni Maria Gallissà de Casa Sicart."
+    "hook": "Estos grandes almacenes abrieron el 20 de septiembre de 1962, el segundo centro del grupo.",
+    "more": "Fíjate en la fachada. La tribuna de piedra artificial, añadida en 1991, copia la de una casa que estuvo aquí antes, de Antoni Maria Gallissà."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/El_Corte_Ingl%C3%A9s_de_la_pla%C3%A7a_de_Catalunya"
@@ -4082,27 +4065,7 @@
    "validity": "hotel use: confirm Hotel Barcino still here before use"
   },
   "Q126690259": {
-   "title": {
-    "en": "Casa Joan d'Ortega",
-    "pt": "Casa Joan d'Ortega",
-    "es": "Casa Joan d'Ortega"
-   },
-   "en": {
-    "hook": "Canuda 13 was sold in 1800 to an army and navy provisions accountant. Who bought it?",
-    "more": "Joan d'Ortega, for about 30,000 pounds, from Gaietà Antoni de Mata. The house had been unified from three purchases in the 1750s."
-   },
-   "pt": {
-    "hook": "Canuda 13 foi vendida em 1800 a um contabilista de provisões do exército e da armada. Quem a comprou?",
-    "more": "Joan d'Ortega, por cerca de 30.000 libras, a Gaietà Antoni de Mata. A casa tinha sido unificada a partir de três compras nos anos 1750."
-   },
-   "es": {
-    "hook": "Canuda 13 se vendió en 1800 a un contador de provisiones del ejército y la armada. ¿Quién la compró?",
-    "more": "Joan d'Ortega, por unas 30.000 libras, a Gaietà Antoni de Mata. La casa se había unificado a partir de tres compras en los años 1750."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Joan_d%27Ortega"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and a sale only, no fact worth telling aloud"
   },
   "Q15978530": {
    "skip": "disappeared Renaissance palace: demolished 1856; courtyard now in Hospitalet; site covered by Casa Traveria-Jover"
@@ -4295,17 +4258,19 @@
     "pt": "Palácio Savassona",
     "es": "Palacio Savassona"
    },
+   "style": 2,
+   "address": "Carrer de la Canuda, 6",
    "en": {
-    "hook": "The Ateneu Barcelonès sits in this Canuda palace begun by the Baron of Savassona. Who painted the noble-floor ceilings?",
-    "more": "Francesc Pla, called El Vigatà, decorated walls and ceilings around the 1796 façade. Works finished near Charles IV's 1802 visit to Barcelona."
+    "hook": "Carrer de la Canuda, number 6. This palace, begun by the Baron of Savassona, is the home of the Ateneu, the cultural society.",
+    "more": "Its walls and ceilings on the main floor were painted by Francesc Pla, known as El Vigatà. The works were finished around the King's visit to Barcelona in 1802."
    },
    "pt": {
-    "hook": "O Ateneu Barcelonès ocupa este palácio da Canuda iniciado pelo barão de Savassona. Quem pintou os tetos do piso nobre?",
-    "more": "Francesc Pla, chamado El Vigatà, decorou paredes e tetos por volta da fachada de 1796. As obras terminaram perto da visita de Carlos IV a Barcelona em 1802."
+    "hook": "Carrer de la Canuda, número 6. Este palácio, começado pelo barão de Savassona, é a sede do Ateneu, a sociedade cultural.",
+    "more": "As paredes e os tetos do andar nobre foram pintados por Francesc Pla, conhecido como El Vigatà. As obras terminaram perto da visita do rei a Barcelona, em 1802."
    },
    "es": {
-    "hook": "El Ateneu Barcelonès ocupa este palacio de Canuda iniciado por el barón de Savassona. ¿Quién pintó los techos del piso noble?",
-    "more": "Francesc Pla, llamado El Vigatà, decoró paredes y techos en torno a la fachada de 1796. Las obras acabaron cerca de la visita de Carlos IV a Barcelona en 1802."
+    "hook": "Carrer de la Canuda, número 6. Este palacio, empezado por el barón de Savassona, es la sede del Ateneu, la sociedad cultural.",
+    "more": "Las paredes y los techos de la planta noble los pintó Francesc Pla, llamado El Vigatà. Las obras terminaron cerca de la visita del rey a Barcelona, en 1802."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Palau_Savassona",
@@ -7263,17 +7228,19 @@
     "pt": "Edifício da Real Academia de Ciências e Artes",
     "es": "Edificio de la Real Academia de Ciencias y Artes"
    },
+   "style": 2,
+   "address": "La Rambla, 115",
    "en": {
-    "hook": "On La Rambla this academy building, catalogued as a national cultural asset, now shares the site with Teatre Poliorama. When did RACAB first settle here?",
-    "more": "In 1786 it took the northern part of the former Jesuit Col·legi de Cordelles in emphyteusis. After that college was demolished, president Julián Casaña asked in 1878 for a reform by Josep Oriol Mestres."
+    "hook": "La Rambla, number 115. The royal academy of sciences and arts has been here since 1786, in part of an old Jesuit college.",
+    "more": "After that college was pulled down, the building was reformed from 1878. Today it shares the site with the Poliorama theatre."
    },
    "pt": {
-    "hook": "Nesta Rambla o prédio da academia, bem de interesse nacional, hoje divide o sítio com o Teatre Poliorama. Quando a RACAB se instalou aqui?",
-    "more": "Em 1786 obteve em enfiteuse a parte norte do antigo Col·legi de Cordelles dos jesuítas. Depois do derrube, o presidente Julián Casaña pediu em 1878 a reforma a Josep Oriol Mestres."
+    "hook": "La Rambla, número 115. A real academia de ciências e artes está aqui desde 1786, em parte de um antigo colégio jesuíta.",
+    "more": "Depois que esse colégio foi derrubado, o prédio foi reformado a partir de 1878. Hoje divide o lugar com o teatro Poliorama."
    },
    "es": {
-    "hook": "En La Rambla este edificio de la academia, bien de interés nacional, comparte el solar con el Teatre Poliorama. ¿Cuándo se instaló aquí la RACAB?",
-    "more": "En 1786 obtuvo en enfiteusis la parte norte del antiguo Col·legi de Cordelles jesuita. Tras el derribo, el presidente Julián Casaña pidió en 1878 la reforma a Josep Oriol Mestres."
+    "hook": "La Rambla, número 115. La real academia de ciencias y artes está aquí desde 1786, en parte de un antiguo colegio jesuita.",
+    "more": "Después de derribarse ese colegio, el edificio se reformó a partir de 1878. Hoy comparte el lugar con el teatro Poliorama."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_de_la_Reial_Acad%C3%A8mia_de_Ci%C3%A8ncies_i_Arts_de_Barcelona"
@@ -7310,17 +7277,19 @@
     "pt": "Teatre Novedades",
     "es": "Teatro Novedades"
    },
+   "style": 2,
+   "address": "Carrer de Casp",
    "en": {
-    "hook": "On Carrer de Casp this hall seated about 1,600, just behind the Liceu and Tívoli. When did the Novedades finally close?",
-    "more": "On 1 May 2006, after a 1992 return to theatre following years as a cinema. Opened in 1869, it was among the city's busiest stages until the Civil War."
+    "hook": "Carrer de Casp. The Teatre Novedades stood here, a hall for about sixteen hundred people, opened in 1869.",
+    "more": "It was one of the busiest stages in the city until the Civil War. It spent years as a cinema, went back to theatre in 1992, and closed on the 1st of May 2006."
    },
    "pt": {
-    "hook": "Na Carrer de Casp esta sala cabia cerca de 1.600 pessoas, só atrás do Liceu e do Tívoli. Quando o Novedades fechou de vez?",
-    "more": "Em 1 de maio de 2006, depois de voltar ao teatro em 1992 tras anos de cinema. Aberto em 1869, foi um dos palcos mais ativos até a Guerra Civil."
+    "hook": "Carrer de Casp. Aqui ficava o Teatre Novedades, uma sala para cerca de mil e seiscentas pessoas, aberta em 1869.",
+    "more": "Foi um dos palcos mais movimentados da cidade até a Guerra Civil. Passou anos como cinema, voltou a ser teatro em 1992 e fechou em primeiro de maio de 2006."
    },
    "es": {
-    "hook": "En el carrer de Casp esta sala cabía unas 1.600 personas, solo detrás del Liceu y el Tívoli. ¿Cuándo cerró definitivamente el Novedades?",
-    "more": "El 1 de mayo de 2006, tras volver al teatro en 1992 después de años de cine. Abierto en 1869, fue uno de los escenarios más activos hasta la Guerra Civil."
+    "hook": "Carrer de Casp. Aquí estuvo el Teatre Novedades, una sala para unas mil seiscientas personas, abierta en 1869.",
+    "more": "Fue uno de los escenarios más concurridos de la ciudad hasta la Guerra Civil. Pasó años como cine, volvió al teatro en 1992 y cerró el 1 de mayo de 2006."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Teatre_Novedades_%28Barcelona%29",
@@ -7789,17 +7758,19 @@
     "pt": "Cases Rocamora",
     "es": "Casas Rocamora"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia / Carrer de Casp",
    "en": {
-    "hook": "On Passeig de Gràcia and Casp, candle-maker Antoni Rocamora bought three plots that included café and theatre entrances. When did he seek building leave?",
-    "more": "In 1914, for three houses by architect Joaquim Bassegoda. Between 1863 and 1883 the Prado Catalán stood here; Café and Teatre Novedades arrived in 1884."
+    "hook": "Corner of Passeig de Gràcia and Carrer de Casp. Before these houses, from 1863 to 1883, the Prado Catalán stood here, and then a café and theatre, the Novedades.",
+    "more": "In 1914 a candle maker, Antoni Rocamora, asked permission to build three houses here, designed by Joaquim Bassegoda."
    },
    "pt": {
-    "hook": "No Passeig de Gràcia com Casp, o cerieiro Antoni Rocamora comprou três lotes que incluíam entradas de café e teatro. Quando pediu licença para construir?",
-    "more": "Em 1914, para três casas do arquiteto Joaquim Bassegoda. Entre 1863 e 1883 esteve aqui o Prado Catalán; o Café e o Teatre Novedades chegaram em 1884."
+    "hook": "Esquina de Passeig de Gràcia com Carrer de Casp. Antes destas casas, de 1863 a 1883, ficava aqui o Prado Catalán, e depois um café e teatro, o Novedades.",
+    "more": "Em 1914, um fabricante de velas, Antoni Rocamora, pediu licença para construir aqui três casas, desenhadas por Joaquim Bassegoda."
    },
    "es": {
-    "hook": "En el Passeig de Gràcia con Casp, el cerero Antoni Rocamora compró tres parcelas que incluían entradas de café y teatro. ¿Cuándo pidió licencia para construir?",
-    "more": "En 1914, para tres casas del arquitecto Joaquim Bassegoda. Entre 1863 y 1883 estuvo aquí el Prado Catalán; el Café y el Teatre Novedades llegaron en 1884."
+    "hook": "Esquina de Passeig de Gràcia con Carrer de Casp. Antes de estas casas, de 1863 a 1883, estuvo aquí el Prado Catalán, y luego un café y teatro, el Novedades.",
+    "more": "En 1914 un fabricante de velas, Antoni Rocamora, pidió permiso para construir aquí tres casas, diseñadas por Joaquim Bassegoda."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cases_Rocamora"
@@ -8424,17 +8395,18 @@
     "pt": "Edifício Tabacs de Filipines",
     "es": "Edificio Tabacos de Filipinas"
    },
+   "style": 2,
    "en": {
-    "hook": "On the Rambla this palace for the López family later housed the Philippine Tobacco Company. Who designed the 1880 mansion?",
-    "more": "Josep Oriol Mestres, after Claudio López bought 1,316 m² of the former Jesuit seminary plot in 1879. The building is now Hotel 1898."
+    "hook": "This palace was built for the López family in 1880, on part of the plot of an old Jesuit seminary.",
+    "more": "Claudio López bought the land in 1879, and the architect was Josep Oriol Mestres. Later it was the seat of the Philippine Tobacco Company."
    },
    "pt": {
-    "hook": "Nesta Rambla o palácio da família López depois sediou a Companhia de Tabacos das Filipinas. Quem projetou a mansão de 1880?",
-    "more": "Josep Oriol Mestres, depois que Claudio López comprou 1.316 m² do antigo seminário jesuíta em 1879. O prédio hoje é o Hotel 1898."
+    "hook": "Este palácio foi construído para a família López em 1880, em parte do terreno de um antigo seminário jesuíta.",
+    "more": "Claudio López comprou o terreno em 1879, e o arquiteto foi Josep Oriol Mestres. Depois foi a sede da Companhia de Tabacos das Filipinas."
    },
    "es": {
-    "hook": "En La Rambla este palacio de la familia López alojó luego la Compañía de Tabacos de Filipinas. ¿Quién diseñó la mansión de 1880?",
-    "more": "Josep Oriol Mestres, tras comprar Claudio López 1.316 m² del antiguo seminario jesuita en 1879. El edificio es hoy el Hotel 1898."
+    "hook": "Este palacio se construyó para la familia López en 1880, en parte del solar de un antiguo seminario jesuita.",
+    "more": "Claudio López compró el terreno en 1879, y el arquitecto fue Josep Oriol Mestres. Después fue la sede de la Compañía de Tabacos de Filipinas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_Tabacs_de_Filipines",
@@ -8813,17 +8785,19 @@
     "pt": "Hotel 1898",
     "es": "Hotel 1898"
    },
+   "style": 2,
+   "address": "La Rambla, 109",
    "en": {
-    "hook": "On Rambla 109 this hotel keeps the López family initials on the door. When did Núñez y Navarro reopen the tobacco palace as H1898?",
-    "more": "In 2005, after a two-year rehab. Josep Oriol Mestres designed the 1880 house; in 1929 Josep Maria Sagnier and Josep Maria Rivas remade it as Tabacos de Filipinas headquarters."
+    "hook": "La Rambla, number 109. Look at the door of this hotel. It still carries the initials of the López family, who built the house in 1880.",
+    "more": "In 1929 it was remade as the headquarters of the Philippine Tobacco Company, and in 2005, after two years of works, it reopened as a hotel."
    },
    "pt": {
-    "hook": "Na Rambla 109 este hotel guarda as iniciais da família López na porta. Quando a Núñez y Navarro reabriu o palácio do tabaco como H1898?",
-    "more": "Em 2005, após dois anos de reforma. Josep Oriol Mestres projetou a casa de 1880; em 1929 Josep Maria Sagnier e Josep Maria Rivas a refizeram como sede de Tabacos de Filipinas."
+    "hook": "La Rambla, número 109. Repare na porta deste hotel. Ela ainda traz as iniciais da família López, que construiu a casa em 1880.",
+    "more": "Em 1929, ela foi refeita como sede da Companhia de Tabacos das Filipinas e, em 2005, depois de dois anos de obras, reabriu como hotel."
    },
    "es": {
-    "hook": "En la Rambla 109 este hotel guarda las iniciales de la familia López en la puerta. ¿Cuándo reabrió Núñez y Navarro el palacio del tabaco como H1898?",
-    "more": "En 2005, tras dos años de reforma. Josep Oriol Mestres diseñó la casa de 1880; en 1929 Josep Maria Sagnier y Josep Maria Rivas la rehícieron como sede de Tabacos de Filipinas."
+    "hook": "La Rambla, número 109. Fíjate en la puerta de este hotel. Todavía lleva las iniciales de la familia López, que levantó la casa en 1880.",
+    "more": "En 1929 se rehízo como sede de la Compañía de Tabacos de Filipinas y, en 2005, tras dos años de obras, reabrió como hotel."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Hotel_1898"
@@ -10335,17 +10309,19 @@
     "pt": "A Marià Fortuny",
     "es": "A Marià Fortuny"
    },
+   "style": 2,
+   "address": "Carrer del Pintor Fortuny / Carrer d'en Xuclà",
    "en": {
-    "hook": "On the back of the Tabacs de Filipines building, the Oslé brothers' 1922 monument to painter Marià Fortuny was only unveiled in 1942. What stalled the project?",
-    "more": "The failure of the Banc de Barcelona, where the collected funds were deposited, froze the work after campaigns begun in 1911 and revived in 1918."
+    "hook": "Corner of Carrer del Pintor Fortuny and Carrer d'en Xuclà. This monument to the painter Marià Fortuny was made in 1922, but it was only unveiled in 1942.",
+    "more": "The money raised for it was in the Banc de Barcelona, and when that bank failed, the work stopped for years."
    },
    "pt": {
-    "hook": "Nos fundos do edifício Tabacs de Filipines, o monumento dos irmãos Oslé de 1922 ao pintor Marià Fortuny só foi inaugurado em 1942. O que travou o projeto?",
-    "more": "A falência do Banc de Barcelona, onde estavam os fundos arrecadados, congelou a obra após campanhas iniciadas em 1911 e retomadas em 1918."
+    "hook": "Esquina de Carrer del Pintor Fortuny com Carrer d'en Xuclà. Este monumento ao pintor Marià Fortuny foi feito em 1922, mas só foi inaugurado em 1942.",
+    "more": "O dinheiro arrecadado estava no Banc de Barcelona, e quando esse banco quebrou, a obra parou por anos."
    },
    "es": {
-    "hook": "En la trasera del edificio Tabacs de Filipines, el monumento de los hermanos Oslé de 1922 al pintor Marià Fortuny solo se inauguró en 1942. ¿Qué frenó el proyecto?",
-    "more": "La quiebra del Banc de Barcelona, donde estaban los fondos recaudados, congeló la obra tras campañas iniciadas en 1911 y reanudadas en 1918."
+    "hook": "Esquina de Carrer del Pintor Fortuny con Carrer d'en Xuclà. Este monumento al pintor Marià Fortuny se hizo en 1922, pero no se inauguró hasta 1942.",
+    "more": "El dinero recaudado estaba en el Banc de Barcelona, y cuando ese banco quebró, la obra se paró durante años."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/A_Mari%C3%A0_Fortuny"
@@ -10538,17 +10514,18 @@
     "pt": "Homenagem ao livro",
     "es": "Homenaje al libro"
    },
+   "style": 2,
    "en": {
-    "hook": "Joan Brossa's 1994 urban poem on Gran Via by Passeig de Gràcia is a book on a metal half-sphere. What toy inspired it?",
-    "more": "The roly-poly saltamartí. It was meant to rock when people pushed it, but technical and budget limits left the piece static; Josep Pla-Narbona shaped the design."
+    "hook": "This book resting on a metal half sphere is an urban poem by Joan Brossa, from 1994. It was inspired by a toy that rocks back up when you push it over.",
+    "more": "The idea was that people could push it and make it rock, but technical and budget limits left it standing still."
    },
    "pt": {
-    "hook": "O poema urbano de Joan Brossa de 1994 na Gran Via junto ao Passeig de Gràcia é um livro sobre uma semiesfera metálica. Que brinquedo o inspirou?",
-    "more": "O joão-bobo saltamartí. Devia oscilar quando as pessoas o empurrassem, mas limites técnicos e de orçamento deixaram a peça estática; Josep Pla-Narbona deu forma ao desenho."
+    "hook": "Este livro apoiado numa meia esfera de metal é um poema urbano de Joan Brossa, de 1994. Ele foi inspirado num brinquedo que volta a ficar em pé quando você o empurra, o joão-bobo.",
+    "more": "A ideia era que as pessoas pudessem empurrá-lo e fazê-lo balançar, mas limites técnicos e de orçamento o deixaram parado."
    },
    "es": {
-    "hook": "El poema urbano de Joan Brossa de 1994 en Gran Via junto al Passeig de Gràcia es un libro sobre una semiesfera metálica. ¿Qué juguete lo inspiró?",
-    "more": "El saltamartí. Debía oscilar al empujarlo la gente, pero límites técnicos y de presupuesto dejaron la pieza estática; Josep Pla-Narbona dio forma al diseño."
+    "hook": "Este libro apoyado en una media esfera de metal es un poema urbano de Joan Brossa, de 1994. Se inspiró en un juguete que vuelve a ponerse de pie cuando lo empujas, el tentetieso.",
+    "more": "La idea era que la gente pudiera empujarlo y hacerlo balancear, pero los límites técnicos y de presupuesto lo dejaron quieto."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Homenatge_al_llibre"
@@ -11002,27 +10979,7 @@
    "validity": "living school: private Jesuit campus; verify public access before treating as visit stop"
   },
   "Q122615370": {
-   "title": {
-    "en": "Casa Sebastià Anton Pascual",
-    "pt": "Casa Sebastià Anton Pascual",
-    "es": "Casa Sebastià Anton Pascual"
-   },
-   "en": {
-    "hook": "Collector Sebastià Anton Pascual bought the former Elisabets convent house on Xuclà and added a hall for his picture gallery. When did the widow raise two rental floors?",
-    "more": "In 1877, with master of works Jaume Brossa i Mascaró stuccoing the façade and giving balconies stone slabs. Pascual had asked to remodel third-floor balconies in 1872 shortly before his death."
-   },
-   "pt": {
-    "hook": "O colecionador Sebastià Anton Pascual comprou a antiga casa do convento de Elisabets na Xuclà e acrescentou um salão para a pinacoteca. Quando a viúva ergueu dois andares de aluguel?",
-    "more": "Em 1877, com o mestre de obras Jaume Brossa i Mascaró estucando a fachada e dando lajes de pedra aos balcões. Pascual pedira reforma dos balcões do terceiro andar em 1872 pouco antes de morrer."
-   },
-   "es": {
-    "hook": "El coleccionista Sebastià Anton Pascual compró la antigua casa del convento de Elisabets en Xuclà y añadió un salón para su pinacoteca. ¿Cuándo alzó la viuda dos pisos de alquiler?",
-    "more": "En 1877, con el maestro de obras Jaume Brossa i Mascaró estucando la fachada y dando losas de piedra a los balcones. Pascual había pedido reformar balcones del tercer piso en 1872 poco antes de morir."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Sebasti%C3%A0_Anton_Pascual"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and later floors only, too thin to tell"
   },
   "Q21603818": {
    "title": {
@@ -12211,17 +12168,19 @@
     "pt": "Joalheria J. Roca",
     "es": "Joyería J. Roca"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 18",
    "en": {
-    "hook": "Passeig de Gràcia 18 holds a listed jeweller's shop now branded Tous. Who founded the business after returning from Cuba in 1888?",
-    "more": "Jacint Roca i Fuster, first with street watches for sailors as La Marina on Ample, then Rambla, then high jewellery from 1915 before this corner."
+    "hook": "Passeig de Gràcia, number 18. This jeweller's shop goes back to Jacint Roca, who came home from Cuba in 1888.",
+    "more": "He started by selling watches for sailors near the port, then moved to the Rambla, and from 1915 he made fine jewellery, before settling on this corner."
    },
    "pt": {
-    "hook": "Passeig de Gràcia 18 abriga uma joalheria catalogada hoje sob a marca Tous. Quem fundou o negócio ao voltar de Cuba em 1888?",
-    "more": "Jacint Roca i Fuster, primeiro com relógios de rua para marinheiros como La Marina no Ample, depois na Rambla, e alta joalheria desde 1915 antes desta esquina."
+    "hook": "Passeig de Gràcia, número 18. Esta joalheria vem de Jacint Roca, que voltou de Cuba em 1888.",
+    "more": "Ele começou vendendo relógios para marinheiros perto do porto, depois foi para a Rambla e, a partir de 1915, passou a fazer joias finas, antes de se instalar nesta esquina."
    },
    "es": {
-    "hook": "Passeig de Gràcia 18 alberga una joyería catalogada hoy bajo la marca Tous. ¿Quién fundó el negocio al volver de Cuba en 1888?",
-    "more": "Jacint Roca i Fuster, primero con relojes callejeros para marineros como La Marina en Ample, luego en la Rambla, y alta joyería desde 1915 antes de esta esquina."
+    "hook": "Passeig de Gràcia, número 18. Esta joyería viene de Jacint Roca, que volvió de Cuba en 1888.",
+    "more": "Empezó vendiendo relojes para marineros cerca del puerto, luego pasó a la Rambla y, desde 1915, hizo alta joyería, antes de instalarse en esta esquina."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Joieria_J._Roca"
@@ -15269,17 +15228,18 @@
     "pt": "Fanais-banco do Passeig de Gràcia",
     "es": "Farolas-banco del Passeig de Gràcia"
    },
+   "style": 2,
    "en": {
-    "hook": "Thirty-two curved trencadís benches along Passeig de Gràcia each sprout an inverted-L wrought-iron lamp. Who designed them in 1906?",
-    "more": "Municipal architect Pere Falqués, cast in Manuel Ballarín's foundry. Each structure actually holds two lamps, one lower on a spiral arm."
+    "hook": "The benches along this boulevard, covered in broken tile, each sprout an iron lamppost. There are thirty-two of them, designed in 1906.",
+    "more": "Their designer was the city architect Pere Falqués. Look closely, each one actually holds two lamps, the second lower down on a spiral arm."
    },
    "pt": {
-    "hook": "Trinta e dois bancos curvos de trencadís no Passeig de Gràcia cada um nasce um fanal de ferro em L invertido. Quem os desenhou em 1906?",
-    "more": "O arquiteto municipal Pere Falqués, fundidos no ateliê de Manuel Ballarín. Cada estrutura sustenta dois fanais, um mais baixo num braço em espiral."
+    "hook": "Os bancos ao longo deste bulevar, cobertos de cacos de cerâmica, têm cada um um poste de ferro. São trinta e dois, desenhados em 1906.",
+    "more": "Quem os desenhou foi o arquiteto municipal Pere Falqués. Olhe de perto, cada um tem na verdade duas lâmpadas, a segunda mais baixa, num braço em espiral."
    },
    "es": {
-    "hook": "Treinta y dos bancos curvos de trencadís en el Passeig de Gràcia brotan cada uno una farola de hierro en L invertida. ¿Quién las diseñó en 1906?",
-    "more": "El arquitecto municipal Pere Falqués, fundidas en el taller de Manuel Ballarín. Cada estructura sostiene dos faroles, uno más bajo en un brazo en espiral."
+    "hook": "Los bancos a lo largo de este paseo, cubiertos de trencadís, tienen cada uno una farola de hierro. Son treinta y dos, diseñados en 1906.",
+    "more": "Los diseñó el arquitecto municipal Pere Falqués. Mira de cerca, cada uno tiene en realidad dos faroles, el segundo más abajo, en un brazo en espiral."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Fanals-banc_del_passeig_de_Gr%C3%A0cia"
@@ -16633,17 +16593,19 @@
     "pt": "Casa Víctor Blajot",
     "es": "Casa Víctor Blajot"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 32",
    "en": {
-    "hook": "Banker Víctor Blajot had this Passeig de Gràcia 32 corner designed in 1871. Which master builder drew it?",
-    "more": "Rafael Guastavino, though Antoni Serra i Pujals signed the permit plans. Tailor Gales later hid a Rossend Nobas frieze on the ground floor."
+    "hook": "Passeig de Gràcia, number 32. A banker, Víctor Blajot, had this corner house designed in 1871, by Rafael Guastavino.",
+    "more": "On the ground floor there is a frieze by the sculptor Rossend Nobas, which a tailor's shop later covered up."
    },
    "pt": {
-    "hook": "O banqueiro Víctor Blajot mandou projetar esta esquina do Passeig de Gràcia 32 em 1871. Qual mestre de obras a desenhou?",
-    "more": "Rafael Guastavino, embora Antoni Serra i Pujals assinasse os planos. A sastreria Gales depois ocultou um friso de Rossend Nobas no rés do chão."
+    "hook": "Passeig de Gràcia, número 32. Um banqueiro, Víctor Blajot, encomendou esta casa de esquina em 1871 a Rafael Guastavino.",
+    "more": "No térreo há um friso do escultor Rossend Nobas, que uma alfaiataria depois cobriu."
    },
    "es": {
-    "hook": "El banquero Víctor Blajot mandó proyectar esta esquina del Passeig de Gràcia 32 en 1871. ¿Qué maestro de obras la dibujó?",
-    "more": "Rafael Guastavino, aunque Antoni Serra i Pujals firmó los planos. La sastrería Gales luego ocultó un friso de Rossend Nobas en la planta baja."
+    "hook": "Passeig de Gràcia, número 32. Un banquero, Víctor Blajot, encargó esta casa de esquina en 1871 a Rafael Guastavino.",
+    "more": "En la planta baja hay un friso del escultor Rossend Nobas, que una sastrería tapó después."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_V%C3%ADctor_Blajot"
@@ -17539,17 +17501,19 @@
     "pt": "Grup Escolar Milà i Fontanals",
     "es": "Grupo Escolar Milà i Fontanals"
    },
+   "style": 2,
+   "address": "Carrer dels Àngels",
    "en": {
-    "hook": "This Raval school by Josep Goday opened on Palm Sunday 1931 on the former Mínimes convent site. Who was its first head?",
-    "more": "Pedagogue Rosa Sensat. A 1916 legacy from Lluïsa Cura helped fund the building after a pause under Primo de Rivera."
+    "hook": "Carrer dels Àngels. This school by Josep Goday opened on Palm Sunday 1931, on the site of an old convent.",
+    "more": "Its first head teacher was the educator Rosa Sensat. A legacy left in 1916 helped pay for the building."
    },
    "pt": {
-    "hook": "Esta escola do Raval de Josep Goday abriu no Domingo de Ramos de 1931 no antigo solar das Mínimas. Quem foi a primeira diretora?",
-    "more": "A pedagoga Rosa Sensat. Um legado de 1916 de Lluïsa Cura ajudou a financiar o edifício após a pausa sob Primo de Rivera."
+    "hook": "Carrer dels Àngels. Esta escola de Josep Goday abriu no Domingo de Ramos de 1931, no lugar de um antigo convento.",
+    "more": "A primeira diretora foi a pedagoga Rosa Sensat. Uma herança deixada em 1916 ajudou a pagar o prédio."
    },
    "es": {
-    "hook": "Esta escuela del Raval de Josep Goday abrió el Domingo de Ramos de 1931 en el solar de las Mínimas. ¿Quién fue su primera directora?",
-    "more": "La pedagoga Rosa Sensat. Un legado de 1916 de Lluïsa Cura ayudó a financiar el edificio tras la pausa bajo Primo de Rivera."
+    "hook": "Carrer dels Àngels. Esta escuela de Josep Goday abrió el Domingo de Ramos de 1931, en el solar de un antiguo convento.",
+    "more": "Su primera directora fue la pedagoga Rosa Sensat. Una herencia de 1916 ayudó a pagar el edificio."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Grup_Escolar_Mil%C3%A0_i_Fontanals"
@@ -18100,17 +18064,19 @@
     "pt": "Antigo Banco Hispano Americano",
     "es": "Antiguo Banco Hispano Americano"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 38-40",
    "en": {
-    "hook": "The Círculo Ecuestre opened a monumental Passeig de Gràcia seat here in 1926 after an international contest. What hotel arrived in 2009?",
-    "more": "Hotel Mandarin Oriental, in a 1950s rebuild of the site. King Alfons XIII inaugurated the clubhouse on 26 October 1926."
+    "hook": "Passeig de Gràcia, numbers 38 to 40. A riders' club, the Círculo Ecuestre, opened a grand seat here in 1926, and King Alfonso the Thirteenth inaugurated it.",
+    "more": "The building you see is a rebuild from the 1950s, for a bank. In 2009 it became the Mandarin Oriental hotel."
    },
    "pt": {
-    "hook": "O Círculo Ecuestre abriu aqui uma sede monumental no Passeig de Gràcia em 1926 após um concurso internacional. Que hotel chegou em 2009?",
-    "more": "O Hotel Mandarin Oriental, num edifício reconstruído nos anos 1950. O rei Alfons XIII inaugurou o clube em 26 de outubro de 1926."
+    "hook": "Passeig de Gràcia, números 38 a 40. Um clube de cavaleiros, o Círculo Ecuestre, abriu aqui uma sede monumental em 1926, inaugurada pelo rei Afonso XIII.",
+    "more": "O prédio que você vê é uma reconstrução dos anos 1950, para um banco. Em 2009 virou o hotel Mandarin Oriental."
    },
    "es": {
-    "hook": "El Círculo Ecuestre abrió aquí una sede monumental en el Passeig de Gràcia en 1926 tras un concurso internacional. ¿Qué hotel llegó en 2009?",
-    "more": "El Hotel Mandarin Oriental, en un edificio reconstruido en los años 1950. El rey Alfons XIII inauguró el club el 26 de octubre de 1926."
+    "hook": "Passeig de Gràcia, números 38 a 40. Un club de jinetes, el Círculo Ecuestre, abrió aquí una sede monumental en 1926, inaugurada por el rey Alfonso XIII.",
+    "more": "El edificio que ves es una reconstrucción de los años cincuenta, para un banco. En 2009 se convirtió en el hotel Mandarin Oriental."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Antic_Banco_Hispano_Americano"
@@ -18644,17 +18610,19 @@
     "pt": "Fonte del Carme",
     "es": "Fuente del Carme"
    },
+   "style": 2,
+   "address": "Carrer del Carme",
    "en": {
-    "hook": "Josep Goday's Montjuïc-stone fountain on Carrer del Carme was smashed in the March 1938 bombing and later rebuilt facing the street.",
-    "more": "It first stood against the Milà i Fontanals school wall from 1931. After street works it was reinaugurated on 30 April 2003 in Plaça de Joan Amades with a plaque recalling the raid."
+    "hook": "Carrer del Carme. This stone fountain was designed by Josep Goday and first stood against a school wall from 1931. The bombing of March 1938 smashed it.",
+    "more": "It was rebuilt facing the street, and after street works it was opened again on the 30th of April 2003, with a plaque that remembers the raid."
    },
    "pt": {
-    "hook": "A fonte de pedra de Montjuïc de Josep Goday no Carrer del Carme foi destruída no bombardeio de março de 1938 e depois reconstruída voltada à rua.",
-    "more": "Primeiro ficava na parede da escola Milà i Fontanals desde 1931. Após obras viárias foi reinaugurada em 30 de abril de 2003 na Plaça de Joan Amades, com placa do ataque."
+    "hook": "Carrer del Carme. Esta fonte de pedra foi desenhada por Josep Goday e ficava encostada no muro de uma escola desde 1931. O bombardeio de março de 1938 a despedaçou.",
+    "more": "Ela foi refeita de frente para a rua e, depois de obras na rua, reinaugurada em 30 de abril de 2003, com uma placa que lembra o ataque."
    },
    "es": {
-    "hook": "La fuente de piedra de Montjuïc de Josep Goday en el Carrer del Carme quedó destrozada en el bombardeo de marzo de 1938 y luego se reconstruyó hacia la calle.",
-    "more": "Primero estuvo adosada al colegio Milà i Fontanals desde 1931. Tras obras viarias se reinauguró el 30 de abril de 2003 en la plaza de Joan Amades, con una placa del ataque."
+    "hook": "Carrer del Carme. Esta fuente de piedra la diseñó Josep Goday y estaba adosada al muro de una escuela desde 1931. El bombardeo de marzo de 1938 la destrozó.",
+    "more": "Se rehízo de cara a la calle y, tras unas obras, se reinauguró el 30 de abril de 2003, con una placa que recuerda el ataque."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Font_del_Carme_%28Barcelona%29"
@@ -19260,17 +19228,19 @@
     "pt": "Habitação no Carrer del Carme e Carrer d'en Roig",
     "es": "Vivienda en el Carrer del Carme y Carrer d'en Roig"
    },
+   "style": 2,
+   "address": "Carrer del Carme / Carrer d'en Roig",
    "en": {
-    "hook": "Josep Llinàs finished this Raval housing cluster in 1994 as a model for historic-centre flats. How are the blocks arranged?",
-    "more": "Three independent bodies against the party walls: one on the Carme–Roig corner, one deeper on Roig, one set further back. Living rooms sit on the angles for long street views."
+    "hook": "Corner of Carrer del Carme and Carrer d'en Roig. Josep Llinàs finished this housing in 1994, as a model for new flats in the old town.",
+    "more": "It is three separate blocks, set at different depths. The living rooms sit on the corners, so they look a long way down the streets."
    },
    "pt": {
-    "hook": "Josep Llinàs concluiu este conjunto de moradias do Raval em 1994 como modelo para o centro histórico. Como os blocos se organizam?",
-    "more": "Três corpos independentes nas paredes-meias: um na esquina Carme–Roig, um mais fundo no Roig, outro mais recuado. As salas ficam nos ângulos para vistas longas da rua."
+    "hook": "Esquina de Carrer del Carme com Carrer d'en Roig. Josep Llinàs terminou estas moradias em 1994, como modelo de apartamentos novos na cidade velha.",
+    "more": "São três blocos separados, em profundidades diferentes. As salas ficam nas quinas, para ver longe pelas ruas."
    },
    "es": {
-    "hook": "Josep Llinàs terminó este conjunto de viviendas del Raval en 1994 como modelo para el centro histórico. ¿Cómo se organizan los bloques?",
-    "more": "Tres cuerpos independientes contra las medianeras: uno en la esquina Carme–Roig, uno más al fondo en Roig, otro más retirado. Los estar se sitúan en los ángulos para vistas largas."
+    "hook": "Esquina de Carrer del Carme con Carrer d'en Roig. Josep Llinàs terminó estas viviendas en 1994, como modelo de pisos nuevos en el casco antiguo.",
+    "more": "Son tres bloques separados, a distintas profundidades. Las salas están en las esquinas, para ver lejos a lo largo de las calles."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Habitatge_al_carrer_del_Carme_i_carrer_d%27en_Roig"
@@ -19518,27 +19488,7 @@
    "validity": "confirm Espais Volart still here before use"
   },
   "Q81084271": {
-   "title": {
-    "en": "Casa Antoni de Monasterio",
-    "pt": "Casa Antoni de Monasterio",
-    "es": "Casa Antoni de Monasterio"
-   },
-   "en": {
-    "hook": "At Carme 59 and Roig 25, lawyer Antoni de Monasterio rebuilt this Raval corner in 1850. Who was the architect?",
-    "more": "Oleguer Vilageliu i Castells. To fund the works he and his mother sold a census on Avinyó, Carabassa and Serra for 18,750 pounds."
-   },
-   "pt": {
-    "hook": "No Carme 59 e Roig 25, o advogado Antoni de Monasterio reconstruiu esta esquina do Raval em 1850. Quem foi o arquiteto?",
-    "more": "Oleguer Vilageliu i Castells. Para financiar as obras, ele e a mãe venderam um censo em Avinyó, Carabassa e Serra por 18.750 libras."
-   },
-   "es": {
-    "hook": "En Carme 59 y Roig 25, el abogado Antoni de Monasterio reconstruyó esta esquina del Raval en 1850. ¿Quién fue el arquitecto?",
-    "more": "Oleguer Vilageliu i Castells. Para financiar las obras, él y su madre vendieron un censo en Avinyó, Carabassa y Serra por 18.750 libras."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa_Antoni_de_Monasterio"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and financing only, no fact worth telling aloud"
   },
   "Q124814329": {
    "title": {
@@ -19598,17 +19548,19 @@
     "pt": "Casa Lleó i Morera",
     "es": "Casa Lleó Morera"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 35",
    "en": {
-    "hook": "At Passeig de Gràcia 35, Domènech i Montaner remade this 1864 house for Francesca Morera; finished 10 March 1905. What prize did it alone win on the Block of Discord?",
-    "more": "The City's 1906 artistic buildings award. It shares Illa de la Discòrdia with Gaudí's Batlló and Puig i Cadafalch's Amatller."
+    "hook": "Passeig de Gràcia, number 35. Domènech i Montaner remade this house for Francesca Morera, and it was finished on the 10th of March 1905.",
+    "more": "Of the three famous houses on this block, it was the only one to win the city's prize for artistic buildings, in 1906."
    },
    "pt": {
-    "hook": "No Passeig de Gràcia 35, Domènech i Montaner reformou esta casa de 1864 para Francesca Morera; acabada em 10 de março de 1905. Que prêmio só ela ganhou na Illa de la Discòrdia?",
-    "more": "O prêmio de edifícios artísticos da Câmara em 1906. Divide a Illa de la Discòrdia com a Batlló de Gaudí e a Amatller de Puig i Cadafalch."
+    "hook": "Passeig de Gràcia, número 35. Domènech i Montaner refez esta casa para Francesca Morera, e ela ficou pronta em 10 de março de 1905.",
+    "more": "Das três casas famosas deste quarteirão, foi a única a ganhar o prêmio da cidade para prédios artísticos, em 1906."
    },
    "es": {
-    "hook": "En el Passeig de Gràcia 35, Domènech i Montaner reformó esta casa de 1864 para Francesca Morera; acabada el 10 de marzo de 1905. ¿Qué premio solo ella ganó en la Illa de la Discòrdia?",
-    "more": "El premio de edificios artísticos del Ayuntamiento de 1906. Comparte la Illa de la Discòrdia con la Batlló de Gaudí y la Amatller de Puig i Cadafalch."
+    "hook": "Passeig de Gràcia, número 35. Domènech i Montaner rehízo esta casa para Francesca Morera, y se terminó el 10 de marzo de 1905.",
+    "more": "De las tres casas famosas de esta manzana, fue la única que ganó el premio de la ciudad a los edificios artísticos, en 1906."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Lle%C3%B3_i_Morera",
@@ -19923,17 +19875,19 @@
     "pt": "Casa Ramon Mulleras",
     "es": "Casa Ramon Mulleras"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 37",
    "en": {
-    "hook": "At Passeig de Gràcia 37 on the Block of Discord, Enric Sagnier remade this 1868 house in a sober neoclassical vein by 1911. How does it stand out from its neighbours?",
-    "more": "Its restraint contrasts with Batlló, Amatller and Lleó Morera next door. Ramon Mulleras commissioned the remodel of Pau Martorell's original."
+    "hook": "Passeig de Gràcia, number 37. On the block of discord, this is the quiet one. Enric Sagnier remade it by 1911 in a sober classical style.",
+    "more": "Its restraint stands out next to Batlló, Amatller and Lleó Morera. The original house, from 1868, was by Pau Martorell, and Ramon Mulleras paid for the remodel."
    },
    "pt": {
-    "hook": "No Passeig de Gràcia 37 na Illa de la Discòrdia, Enric Sagnier reformou esta casa de 1868 em chave neoclássica sóbria até 1911. Como se destaca dos vizinhos?",
-    "more": "A sobriedade contrasta com Batlló, Amatller e Lleó Morera ao lado. Ramon Mulleras encomendou a reforma do original de Pau Martorell."
+    "hook": "Passeig de Gràcia, número 37. No quarteirão da discórdia, esta é a casa discreta. Enric Sagnier a refez até 1911, num estilo clássico e sóbrio.",
+    "more": "A sobriedade dela chama atenção ao lado da Batlló, da Amatller e da Lleó Morera. A casa original, de 1868, era de Pau Martorell, e quem pagou a reforma foi Ramon Mulleras."
    },
    "es": {
-    "hook": "En el Passeig de Gràcia 37 en la Illa de la Discòrdia, Enric Sagnier reformó esta casa de 1868 en clave neoclásica sobria hacia 1911. ¿Cómo se distingue de sus vecinos?",
-    "more": "Su sobriedad contrasta con Batlló, Amatller y Lleó Morera al lado. Ramon Mulleras encargó la reforma del original de Pau Martorell."
+    "hook": "Passeig de Gràcia, número 37. En la manzana de la discordia, esta es la casa discreta. Enric Sagnier la rehízo hasta 1911, en un estilo clásico y sobrio.",
+    "more": "Su sobriedad destaca junto a la Batlló, la Amatller y la Lleó Morera. La casa original, de 1868, era de Pau Martorell, y la reforma la pagó Ramon Mulleras."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Ramon_Mulleras",
@@ -20622,17 +20576,19 @@
     "pt": "Casa Francesc Bosch i Mas",
     "es": "Casa Francesc Bosch i Mas"
    },
+   "style": 2,
+   "address": "Carrer del Carme, 76-80",
    "en": {
-    "hook": "At Carme 76–80 on Joaquín Costa architect Francesc Bosch remodelled his façade in 1772. What did the 2021 restoration uncover?",
-    "more": "Sgraffiti with Masonic motifs from that period. Later Domènec Solà ran the Escudo de Hierro machine workshop here in 1853."
+    "hook": "Carrer del Carme, numbers 76 to 80. The architect Francesc Bosch remade the front of his own house here in 1772.",
+    "more": "When it was restored in 2021, workers found patterns scratched into the plaster from that time, with Masonic symbols."
    },
    "pt": {
-    "hook": "No Carme 76–80 na Joaquín Costa o arquiteto Francesc Bosch reformou a fachada em 1772. O que a restauração de 2021 revelou?",
-    "more": "Esgrafitos com motivos maçônicos dessa época. Depois Domènec Solà teve aqui a oficina de máquinas Escudo de Hierro em 1853."
+    "hook": "Carrer del Carme, números 76 a 80. O arquiteto Francesc Bosch refez a fachada da própria casa aqui em 1772.",
+    "more": "Na restauração de 2021, apareceram desenhos raspados no reboco daquela época, com símbolos maçônicos."
    },
    "es": {
-    "hook": "En Carme 76–80 en Joaquín Costa el arquitecto Francesc Bosch reformó la fachada en 1772. ¿Qué descubrió la restauración de 2021?",
-    "more": "Esgrafiados con motivos masónicos de esa época. Luego Domènec Solà tuvo aquí el taller de maquinaria Escudo de Hierro en 1853."
+    "hook": "Carrer del Carme, números 76 a 80. El arquitecto Francesc Bosch rehízo aquí la fachada de su propia casa en 1772.",
+    "more": "Al restaurarla en 2021 aparecieron esgrafiados de aquella época, con símbolos masónicos."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Francesc_Bosch_i_Mas"
@@ -21050,17 +21006,19 @@
     "pt": "Bar Resolis",
     "es": "Bar Resolis"
    },
+   "style": 2,
+   "address": "Carrer de la Riera Alta, 22",
    "en": {
-    "hook": "At Riera Alta 22 this Raval bar is listed for landscape interest. What frames the entrance beside the foldable wood-and-glass doors?",
-    "more": "Two moulded wooden panels with etched-glass ads for the business, plus an illuminated name box across much of the front."
+    "hook": "Carrer de la Riera Alta, number 22. Look at the front of this bar, with folding doors of wood and glass.",
+    "more": "Beside the entrance, two carved wooden panels hold etched glass advertising the bar, and a lit sign with its name runs across most of the front."
    },
    "pt": {
-    "hook": "No Riera Alta 22 este bar do Raval tem interesse paisagístico. O que emoldura a entrada junto às portas de madeira e vidro dobráveis?",
-    "more": "Dois painéis de madeira moldurada com anúncios em vidro esgrafitado, mais uma caixa luminosa com o nome na fachada."
+    "hook": "Carrer de la Riera Alta, número 22. Repare na fachada deste bar, com portas sanfonadas de madeira e vidro.",
+    "more": "Ao lado da entrada, dois painéis de madeira entalhada têm vidros gravados com propaganda do bar, e uma caixa de luz com o nome atravessa quase toda a fachada."
    },
    "es": {
-    "hook": "En Riera Alta 22 este bar del Raval tiene interés paisajístico. ¿Qué enmarca la entrada junto a las puertas plegables de madera y vidrio?",
-    "more": "Dos paneles de madera moldurada con anuncios en vidrio esgrafiado, más una caja luminosa con el nombre en la fachada."
+    "hook": "Carrer de la Riera Alta, número 22. Fíjate en la fachada de este bar, con puertas plegables de madera y cristal.",
+    "more": "Junto a la entrada, dos paneles de madera tallada llevan cristales grabados con publicidad del bar, y un rótulo luminoso con el nombre cruza casi toda la fachada."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Bar_Resolis"
@@ -22487,17 +22445,19 @@
     "pt": "Edifício Cros",
     "es": "Edificio Cros"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 56",
    "en": {
-    "hook": "At Passeig de Gràcia 56, this 1930 block was HQ for chemical firm SA Cros. Which architect signed the project?",
-    "more": "Joan Padrós i Fornaguera. Fashion Café with Naomi Campbell, Claudia Schiffer and Elle Macpherson opened here in December 1996 and closed in August 1998; Burberry took the space in 2002."
+    "hook": "Passeig de Gràcia, number 56. This block from 1930 was the headquarters of a chemical company, Cros.",
+    "more": "In December 1996 the Fashion Café opened here, backed by famous models like Naomi Campbell and Claudia Schiffer. It closed in August 1998."
    },
    "pt": {
-    "hook": "No Passeig de Gràcia 56, este bloco de 1930 foi sede da química SA Cros. Qual arquiteto assinou o projeto?",
-    "more": "Joan Padrós i Fornaguera. O Fashion Café com Naomi Campbell, Claudia Schiffer e Elle Macpherson abriu em dezembro de 1996 e fechou em agosto de 1998; a Burberry chegou em 2002."
+    "hook": "Passeig de Gràcia, número 56. Este prédio de 1930 foi a sede de uma empresa química, a Cros.",
+    "more": "Em dezembro de 1996, o Fashion Café abriu aqui, com modelos famosas como Naomi Campbell e Claudia Schiffer. Fechou em agosto de 1998."
    },
    "es": {
-    "hook": "En el Passeig de Gràcia 56, este bloque de 1930 fue sede de la química SA Cros. ¿Qué arquitecto firmó el proyecto?",
-    "more": "Joan Padrós i Fornaguera. Fashion Café con Naomi Campbell, Claudia Schiffer y Elle Macpherson abrió en diciembre de 1996 y cerró en agosto de 1998; Burberry llegó en 2002."
+    "hook": "Passeig de Gràcia, número 56. Este edificio de 1930 fue la sede de una empresa química, Cros.",
+    "more": "En diciembre de 1996 abrió aquí el Fashion Café, con modelos famosas como Naomi Campbell y Claudia Schiffer. Cerró en agosto de 1998."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_Cros"
@@ -23694,27 +23654,7 @@
    "address": "Carrer de la Cera, 1"
   },
   "Q19367824": {
-   "title": {
-    "en": "Casa-fàbrica Domènech",
-    "pt": "Casa-fábrica Domènech",
-    "es": "Casa-fábrica Domènech"
-   },
-   "en": {
-    "hook": "Aurora 12 is a listed Raval industrial house-factory. Which Badalona peasant leased Josep Domènech the plot in 1841?",
-    "more": "Josep Suñol i Cuadras with wife Teresa Capdevila. Domènech, a cotton weaver from Carme 81, later legalised motive power under the 1846 edict with plans by Josep Ràfuls."
-   },
-   "pt": {
-    "hook": "Aurora 12 é uma casa-fábrica industrial listada do Raval. Qual camponês de Badalona arrendou o lote a Josep Domènech em 1841?",
-    "more": "Josep Suñol i Cuadras com a esposa Teresa Capdevila. Domènech, tecelão de algodão da Carme 81, depois legalizou a força motriz sob o edito de 1846 com planos de Josep Ràfuls."
-   },
-   "es": {
-    "hook": "Aurora 12 es una casa-fábrica industrial catalogada del Raval. ¿Qué campesino de Badalona arrendó el solar a Josep Domènech en 1841?",
-    "more": "Josep Suñol i Cuadras con su esposa Teresa Capdevila. Domènech, tejedor de algodón de Carme 81, luego legalizó la fuerza motriz bajo el edicto de 1846 con planos de Josep Ràfuls."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Dom%C3%A8nech"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and permits only, no fact worth telling aloud"
   },
   "Q133797067": {
    "title": {
@@ -24123,17 +24063,19 @@
     "pt": "Casa Vídua de Marfà",
     "es": "Casa Viuda de Marfà"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 66",
    "en": {
-    "hook": "Textile industrialist Emili Marfà ordered this Passeig de Gràcia corner house in 1901. Who was the architect, and when was it finished?",
-    "more": "Manuel Comas i Thos finished it in 1905. The chamfer is framed by tower-like ends rising a storey higher under steep dual-pitch roofs; it now houses Formatic Barcelona."
+    "hook": "Passeig de Gràcia, number 66. A textile industrialist, Emili Marfà, ordered this corner house in 1901, and Manuel Comas i Thos finished it in 1905.",
+    "more": "Look at the corner. It is framed by two ends shaped like towers, a floor higher than the rest, under steep roofs."
    },
    "pt": {
-    "hook": "O industrial têxtil Emili Marfà encomendou esta casa de esquina no Passeig de Gràcia em 1901. Quem foi o arquiteto e quando terminou?",
-    "more": "Manuel Comas i Thos a concluiu em 1905. O chaflán é emoldurado por torres um piso mais altas sob telhados íngremes; hoje abriga a Formatic Barcelona."
+    "hook": "Passeig de Gràcia, número 66. Um industrial têxtil, Emili Marfà, encomendou esta casa de esquina em 1901, e Manuel Comas i Thos a terminou em 1905.",
+    "more": "Repare na esquina. Ela é emoldurada por duas pontas em forma de torre, um andar mais altas que o resto, com telhados íngremes."
    },
    "es": {
-    "hook": "El industrial textil Emili Marfà encargó esta casa de esquina en el Passeig de Gràcia en 1901. ¿Quién fue el arquitecto y cuándo se terminó?",
-    "more": "Manuel Comas i Thos la acabó en 1905. El chaflán lo enmarcan torres un piso más altas bajo cubiertas a dos aguas; hoy aloja Formatic Barcelona."
+    "hook": "Passeig de Gràcia, número 66. Un industrial textil, Emili Marfà, encargó esta casa de esquina en 1901, y Manuel Comas i Thos la terminó en 1905.",
+    "more": "Fíjate en la esquina. La enmarcan dos extremos en forma de torre, un piso más altos que el resto, con tejados empinados."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_V%C3%ADdua_de_Marf%C3%A0"
@@ -24170,17 +24112,18 @@
     "pt": "Passeig de Gràcia",
     "es": "Paseo de Gracia"
    },
+   "style": 2,
    "en": {
-    "hook": "Once the rural Camí de Jesús to independent Gràcia, this boulevard opened in 1827. How wide was it then, and what is it known for now?",
-    "more": "42 metres in 1827 as an aristocratic parade; today's 61-metre section hosts Gaudí and Domènech i Montaner works listed as World Heritage and ranks among Spain's dearest retail streets."
+    "hook": "This boulevard was once a country road to Gràcia, then a separate town. It opened as a promenade in 1827, forty-two metres wide.",
+    "more": "Today it is sixty-one metres wide, home to houses by Gaudí and Domènech i Montaner listed as world heritage, and one of the most expensive shopping streets in Spain."
    },
    "pt": {
-    "hook": "Antes o Camí de Jesús rural até a Gràcia independente, este bulevar abriu em 1827. Qual a largura então, e pelo que é conhecido hoje?",
-    "more": "42 metros em 1827 como passeio aristocrático; a seção atual de 61 m abriga obras de Gaudí e Domènech i Montaner Patrimônio Mundial e está entre as ruas comerciais mais caras da Espanha."
+    "hook": "Este bulevar já foi uma estrada de terra até Gràcia, que na época era outra cidade. Ele abriu como passeio em 1827, com quarenta e dois metros de largura.",
+    "more": "Hoje tem sessenta e um metros de largura, casas de Gaudí e de Domènech i Montaner declaradas patrimônio da humanidade, e é uma das ruas de comércio mais caras da Espanha."
    },
    "es": {
-    "hook": "Antes el rural Camí de Jesús hacia la Gràcia independiente, este bulevar abrió en 1827. ¿Cuánto medía entonces, y por qué destaca hoy?",
-    "more": "42 metros en 1827 como paseo aristocrático; la sección actual de 61 m aloja obras de Gaudí y Domènech i Montaner Patrimonio Mundial y figura entre las calles comerciales más caras de España."
+    "hook": "Este bulevar fue un camino rural hacia Gràcia, entonces una villa aparte. Se abrió como paseo en 1827, con cuarenta y dos metros de ancho.",
+    "more": "Hoy tiene sesenta y un metros de ancho, casas de Gaudí y de Domènech i Montaner declaradas patrimonio de la humanidad, y es una de las calles comerciales más caras de España."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Paseo_de_Gracia",
@@ -24248,17 +24191,19 @@
     "pt": "Casa Ferran Guardiola",
     "es": "Casa Ferran Guardiola"
    },
+   "style": 2,
+   "address": "Carrer del Consell de Cent / Carrer de Muntaner",
    "en": {
-    "hook": "Nicknamed the Chinese House, this Consell de Cent–Muntaner corner mixes Art Déco, Modernisme and Sezession orientalisms. Who built it for whom?",
-    "more": "Valencian architect Joan Francesc Guardiola, with Joan Gordillo, finished it in 1929 for his brother Ferran: one chamfer façade, twin lobbies and fifteen regular vertical axes."
+    "hook": "Corner of Carrer del Consell de Cent and Carrer de Muntaner. People call this building the Chinese House, for the eastern touches mixed into its decoration.",
+    "more": "The architect Joan Francesc Guardiola finished it in 1929 for his brother Ferran. Look at the single corner front and the fifteen rows of windows, all evenly spaced."
    },
    "pt": {
-    "hook": "Apelidada Casa Chinesa, esta esquina Consell de Cent–Muntaner mistura Art Déco, Modernismo e orientalismos Sezession. Quem construiu para quem?",
-    "more": "O arquiteto valenciano Joan Francesc Guardiola, com Joan Gordillo, concluiu-a em 1929 para o irmão Ferran: uma fachada no chaflán, dois vestíbulos e quinze eixos verticais."
+    "hook": "Esquina de Carrer del Consell de Cent com Carrer de Muntaner. O povo chama este prédio de Casa Chinesa, pelos toques orientais misturados na decoração.",
+    "more": "O arquiteto Joan Francesc Guardiola o terminou em 1929 para o irmão, Ferran. Repare na fachada única da esquina e nas quinze fileiras de janelas, todas alinhadas."
    },
    "es": {
-    "hook": "Apodada Casa China, esta esquina Consell de Cent–Muntaner mezcla Art Déco, Modernismo y orientalismos Sezession. ¿Quién la hizo y para quién?",
-    "more": "El arquitecto valenciano Joan Francesc Guardiola, con Joan Gordillo, la terminó en 1929 para su hermano Ferran: una fachada en el chaflán, dos vestíbulos y quince ejes verticales."
+    "hook": "Esquina de Carrer del Consell de Cent con Carrer de Muntaner. La gente llama a este edificio la Casa China, por los toques orientales mezclados en su decoración.",
+    "more": "El arquitecto Joan Francesc Guardiola lo terminó en 1929 para su hermano Ferran. Fíjate en la fachada única de la esquina y en las quince hileras de ventanas, todas regulares."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Ferran_Guardiola",
@@ -24366,27 +24311,7 @@
    "confidence": "medium (single Catalan source; Amades as tradition)"
   },
   "Q112164500": {
-   "title": {
-    "en": "Casa-fàbrica Lloberas",
-    "pt": "Casa-fábrica Lloberas",
-    "es": "Casa-fábrica Lloberas"
-   },
-   "en": {
-    "hook": "Francesc Lloberas built this Riereta–Aurora cotton spinning house-factory from 1841 with cast-iron columns by Valentí Esparó. How many columns per floor?",
-    "more": "Six per floor, twenty-four in all, under architect Joan Vilà i Geliu. Tenant Francesc Jordà later fitted a 10 CV steam engine; by 1850 two spinners shared the block."
-   },
-   "pt": {
-    "hook": "Francesc Lloberas ergueu esta casa-fábrica de fiação em Riereta–Aurora desde 1841 com colunas de ferro de Valentí Esparó. Quantas colunas por andar?",
-    "more": "Seis por andar, vinte e quatro no total, sob o arquiteto Joan Vilà i Geliu. O inquilino Francesc Jordà instalou depois um vapor de 10 CV; em 1850 dois fiadores dividiam o bloco."
-   },
-   "es": {
-    "hook": "Francesc Lloberas alzó esta casa-fábrica de hilatura en Riereta–Aurora desde 1841 con columnas de hierro de Valentí Esparó. ¿Cuántas columnas por planta?",
-    "more": "Seis por planta, veinticuatro en total, bajo el arquitecto Joan Vilà i Geliu. El inquilino Francesc Jordà instaló luego un vapor de 10 CV; en 1850 dos hiladores compartían el bloque."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Lloberas"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "factory columns and tenants only, too thin to tell"
   },
   "Q114568138": {
    "title": {
@@ -24394,17 +24319,19 @@
     "pt": "Casa-fábrica Balius",
     "es": "Casa-fábrica Balius"
    },
+   "style": 2,
+   "address": "Carrer de l'Aurora, 11",
    "en": {
-    "hook": "Andreu Balius, married into the Bonaplata indianes family, raised this neoclassical house-factory on Aurora and Riereta from 1839. What did he steam-power in 1841?",
-    "more": "A 16 CV engine for elastic-gum spinning; in 1846 he won a royal privilege for leather substitutes in rubber with cotton, linen, wool or silk cloth. It pairs with neighbouring Terrés."
+    "hook": "Carrer de l'Aurora, number 11. Andreu Balius built this house and factory from 1839, and in 1841 he put in a steam engine to spin elastic rubber thread.",
+    "more": "In 1846 he got a royal privilege for a leather substitute, made of rubber with cotton, linen, wool or silk."
    },
    "pt": {
-    "hook": "Andreu Balius, ligado à família Bonaplata, ergueu esta casa-fábrica neoclássica em Aurora e Riereta desde 1839. O que moveu a vapor em 1841?",
-    "more": "Um motor de 16 CV para fiação de goma elástica; em 1846 obteve privilégio real para substitutos de couro em borracha com tecidos. Forma conjunto com a vizinha Terrés."
+    "hook": "Carrer de l'Aurora, número 11. Andreu Balius construiu esta casa com fábrica a partir de 1839, e em 1841 instalou uma máquina a vapor para fiar fio de borracha elástica.",
+    "more": "Em 1846, ele ganhou um privilégio real por um substituto do couro, feito de borracha com algodão, linho, lã ou seda."
    },
    "es": {
-    "hook": "Andreu Balius, emparentado con los Bonaplata, alzó esta casa-fábrica neoclásica en Aurora y Riereta desde 1839. ¿Qué movió a vapor en 1841?",
-    "more": "Un motor de 16 CV para hilatura de goma elástica; en 1846 obtuvo privilegio real para sustitutos del cuero en caucho con tejidos. Forma conjunto con la vecina Terrés."
+    "hook": "Carrer de l'Aurora, número 11. Andreu Balius levantó esta casa fábrica a partir de 1839, y en 1841 instaló una máquina de vapor para hilar goma elástica.",
+    "more": "En 1846 obtuvo un privilegio real por un sustituto del cuero, hecho de caucho con algodón, lino, lana o seda."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Balius"
@@ -24435,53 +24362,13 @@
    "confidence": "medium (single Catalan source)"
   },
   "Q113290370": {
-   "title": {
-    "en": "Casa-fàbrica Batlló-Llenas",
-    "pt": "Casa-fábrica Batlló-Llenas",
-    "es": "Casa-fábrica Batlló-Llenas"
-   },
-   "en": {
-    "hook": "In 1839 the Batlló brothers and dyer Joan Llenas built adjoining steam house-factories on Riereta and Sant Rafael. Who ended up owning both?",
-    "more": "Llenas bought the Batlló side in 1849 after Josep left the firm; by 1850 the Riereta plant had an 8 CV engine, 1,440 mule-jenny spindles and about 41 workers. Both buildings are gone."
-   },
-   "pt": {
-    "hook": "Em 1839 os Batlló e o tintureiro Joan Llenas ergueram casas-fábrica a vapor em Riereta e Sant Rafael. Quem ficou com as duas?",
-    "more": "Llenas comprou o lado Batlló em 1849 após a saída de Josep; em 1850 a planta da Riereta tinha 8 CV, 1.440 fusos mule-jenny e cerca de 41 operários. Ambos os prédios sumiram."
-   },
-   "es": {
-    "hook": "En 1839 los Batlló y el tintorero Joan Llenas alzaron casas-fábrica a vapor en Riereta y Sant Rafael. ¿Quién acabó con ambas?",
-    "more": "Llenas compró el lado Batlló en 1849 tras la salida de Josep; en 1850 la planta de Riereta tenía 8 CV, 1.440 husos mule-jenny y unos 41 operarios. Ambos edificios desaparecieron."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Batll%C3%B3-Llenas"
-   ],
-   "confidence": "medium (single Catalan source; demolished)"
+   "skip": "vanished factories, owners and numbers only, too thin to tell"
   },
   "Q56070712": {
    "skip": "not a place: Barcinógrafo film company 1913–1918, no building story"
   },
   "Q114572688": {
-   "title": {
-    "en": "Casa-fàbrica Terrés",
-    "pt": "Casa-fábrica Terrés",
-    "es": "Casa-fábrica Terrés"
-   },
-   "en": {
-    "hook": "Pere Terrés raised this Riereta–Sant Rafael house-factory from 1839 beside Balius, in the same neoclassical triple plan. How powerful was its 1841 steam engine?",
-    "more": "20 CV. After his 1851 suspension of payments, Igualada industrialists Castells bought it in 1852 and formed Castells i Cia for cotton spinning. Part of the block survives."
-   },
-   "pt": {
-    "hook": "Pere Terrés ergueu esta casa-fábrica em Riereta–Sant Rafael desde 1839 junto à Balius, no mesmo plano neoclássico. Qual a potência do vapor de 1841?",
-    "more": "20 CV. Após a suspensão de pagamentos de 1851, industriais de Igualada Castells compraram-na em 1852 e formaram Castells i Cia de fiação. Parte do bloco resta."
-   },
-   "es": {
-    "hook": "Pere Terrés alzó esta casa-fábrica en Riereta–Sant Rafael desde 1839 junto a Balius, en el mismo plan neoclásico. ¿Qué potencia tenía el vapor de 1841?",
-    "more": "20 CV. Tras la suspensión de pagos de 1851, industriales de Igualada Castells la compraron en 1852 y formaron Castells i Cia de hilatura. Parte del bloque sobrevive."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Terr%C3%A9s"
-   ],
-   "confidence": "medium (single Catalan source; partially conserved)"
+   "skip": "twin of the Balius factory, owners and a sale only"
   },
   "Q3312518": {
    "skip": "not a place: VilaWeb digital newspaper / media outlet"
@@ -24618,17 +24505,19 @@
     "pt": "Vapor Capdevila i Mata",
     "es": "Vapor Capdevila i Mata"
    },
+   "style": 2,
+   "address": "Carrer de la Riereta, 8",
    "en": {
-    "hook": "Capdevila, Mata and partners raised a steam cotton spinning mill on Riereta and Aurora from 1840. What happened on 18 January 1851?",
-    "more": "A fire that destroyed the factory and spread to neighbouring Armengol. Architect Josep Fontserè had designed the first house-factory; cast-iron columns came from Valentí Esparó. Now housing."
+    "hook": "Carrer de la Riereta, number 8. A steam-powered cotton spinning mill rose here from 1840, and on the 18th of January 1851 it burned down.",
+    "more": "The fire spread to the mill next door. The first building was designed by Josep Fontserè. Today the site is housing."
    },
    "pt": {
-    "hook": "Capdevila, Mata e sócios ergueram uma fiação a vapor em Riereta e Aurora desde 1840. O que ocorreu em 18 de janeiro de 1851?",
-    "more": "Um incêndio que destruiu a fábrica e se espalhou à vizinha Armengol. Josep Fontserè projetara a primeira casa-fábrica; colunas de ferro de Valentí Esparó. Hoje são moradias."
+    "hook": "Carrer de la Riereta, número 8. Uma fiação de algodão movida a vapor foi erguida aqui a partir de 1840, e em 18 de janeiro de 1851 pegou fogo.",
+    "more": "O incêndio passou para a fábrica vizinha. O primeiro prédio foi projetado por Josep Fontserè. Hoje o terreno tem moradias."
    },
    "es": {
-    "hook": "Capdevila, Mata y socios alzaron una hilatura a vapor en Riereta y Aurora desde 1840. ¿Qué ocurrió el 18 de enero de 1851?",
-    "more": "Un incendio que destruyó la fábrica y se propagó a la vecina Armengol. Josep Fontserè proyectó la primera casa-fábrica; columnas de hierro de Valentí Esparó. Hoy son viviendas."
+    "hook": "Carrer de la Riereta, número 8. Aquí se levantó desde 1840 una fábrica de hilados de algodón a vapor, y el 18 de enero de 1851 ardió.",
+    "more": "El fuego pasó a la fábrica de al lado. El primer edificio lo diseñó Josep Fontserè. Hoy el solar tiene viviendas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Vapor_Capdevila_i_Mata"
@@ -24665,17 +24554,19 @@
     "pt": "Centro Internacional de Fotografia de Barcelona",
     "es": "Centro Internacional de Fotografía de Barcelona"
    },
+   "style": 2,
+   "address": "Carrer de l'Aurora",
    "en": {
-    "hook": "Albert Guspi opened the CIFB in October 1978 in the old Balius pasta factory on Carrer de l'Aurora. What still marks the façade?",
-    "more": "A mural by Arranz Bravo and Bartolozzi summarizing photography from Daguerre to Robert Frank and locals like Maspons and Miserachs—restored in 1997, now a Petit paisatge."
+    "hook": "Carrer de l'Aurora. In October 1978 a photography centre opened here, in an old pasta factory.",
+    "more": "Look at the mural on the front. It sums up the history of photography, from Daguerre to Robert Frank and local photographers, and it was restored in 1997."
    },
    "pt": {
-    "hook": "Albert Guspi abriu o CIFB em outubro de 1978 na antiga fábrica Balius no Carrer de l'Aurora. O que ainda marca a fachada?",
-    "more": "Um mural de Arranz Bravo e Bartolozzi que resume a fotografia de Daguerre a Robert Frank e locais como Maspons e Miserachs—restaurado em 1997, hoje Petit paisatge."
+    "hook": "Carrer de l'Aurora. Em outubro de 1978, um centro de fotografia abriu aqui, numa antiga fábrica de massas.",
+    "more": "Repare no mural da fachada. Ele resume a história da fotografia, de Daguerre a Robert Frank e fotógrafos daqui, e foi restaurado em 1997."
    },
    "es": {
-    "hook": "Albert Guspi abrió el CIFB en octubre de 1978 en la antigua fábrica Balius del Carrer de l'Aurora. ¿Qué marca aún la fachada?",
-    "more": "Un mural de Arranz Bravo y Bartolozzi que resume la fotografía de Daguerre a Robert Frank y locales como Maspons y Miserachs—restaurado en 1997, hoy Petit paisatge."
+    "hook": "Carrer de l'Aurora. En octubre de 1978 abrió aquí un centro de fotografía, en una antigua fábrica de pasta.",
+    "more": "Fíjate en el mural de la fachada. Resume la historia de la fotografía, de Daguerre a Robert Frank y fotógrafos de aquí, y se restauró en 1997."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Centre_Internacional_de_Fotografia_de_Barcelona",
@@ -24707,27 +24598,7 @@
    "confidence": "medium (single Catalan source; partially conserved)"
   },
   "Q125760639": {
-   "title": {
-    "en": "Casa-fàbrica Moragas",
-    "pt": "Casa-fábrica Moragas",
-    "es": "Casa-fábrica Moragas"
-   },
-   "en": {
-    "hook": "Market gardener Onofre Moragas built a dye house-factory on Riereta and Sant Martí in 1846. What powered the works?",
-    "more": "A 6 CV steam engine, plus two Montcada-mine water plumes taken from the shared factory distributor he had sold land for in 1839. The complex later disappeared."
-   },
-   "pt": {
-    "hook": "O hortelão Onofre Moragas ergueu uma casa-fábrica de tinturaria em Riereta e Sant Martí em 1846. O que movia a fábrica?",
-    "more": "Um vapor de 6 CV, mais duas plumas de água da mina de Montcada tomadas do repartidor compartilhado para o qual vendera terra em 1839. O conjunto desapareceu."
-   },
-   "es": {
-    "hook": "El hortelano Onofre Moragas alzó una casa-fábrica de tintorería en Riereta y Sant Martí en 1846. ¿Qué movía la fábrica?",
-    "more": "Un vapor de 6 CV, más dos plumas de agua de la mina de Montcada tomadas del repartidor compartido por el que vendió tierra en 1839. El conjunto desapareció."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Moragas"
-   ],
-   "confidence": "medium (single Catalan source; demolished)"
+   "skip": "vanished dye works, owner and water rights only, too thin to tell"
   },
   "Q112728026": {
    "title": {
@@ -24778,27 +24649,7 @@
    "address": "Carrer de la Riereta"
   },
   "Q119891359": {
-   "title": {
-    "en": "Casa-fàbrica Vilella",
-    "pt": "Casa-fábrica Vilella",
-    "es": "Casa-fábrica Vilella"
-   },
-   "en": {
-    "hook": "Cotton maker Esteve Bonardell built a four-storey house-factory at Sant Pacià and Carretes in 1804. Who designed it, and what did it cost?",
-    "more": "Master builder Gaietà Probens with carpenter Dídac Mascaró finished the same year for 9,403 pounds and 8 diners. Bonardell sold it to Pau Milà in 1807; the Riereta works are gone."
-   },
-   "pt": {
-    "hook": "O fabricante Esteve Bonardell ergueu uma casa-fábrica de quatro pisos em Sant Pacià e Carretes em 1804. Quem projetou e quanto custou?",
-    "more": "O mestre de obras Gaietà Probens com o carpinteiro Dídac Mascaró terminou no mesmo ano por 9.403 libras e 8 dinheiros. Bonardell vendeu a Pau Milà em 1807; as obras da Riereta sumiram."
-   },
-   "es": {
-    "hook": "El fabricante Esteve Bonardell alzó una casa-fábrica de cuatro pisos en Sant Pacià y Carretes en 1804. ¿Quién la proyectó y cuánto costó?",
-    "more": "El maestro de obras Gaietà Probens con el carpintero Dídac Mascaró la terminó el mismo año por 9.403 libras y 8 dineros. Bonardell la vendió a Pau Milà en 1807; las obras de Riereta desaparecieron."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilella"
-   ],
-   "confidence": "medium (single Catalan source; demolished)"
+   "skip": "vanished factory, builder and price only, too thin to tell"
   },
   "Q114932896": {
    "title": {
@@ -24806,17 +24657,19 @@
     "pt": "Casa Francesca Vilardell",
     "es": "Casa Francesca Vilardell"
    },
+   "style": 2,
+   "address": "Carrer de la Riereta, 16",
    "en": {
-    "hook": "In 1850 Francesca Vilardell bought the Vilella house-factory at auction and rebuilt it from scratch. Who was the architect?",
-    "more": "Josep Buxareu. From the start Rubió i Manresa ran a vulcanised rubber and gutta-percha works here—billiard cushions, pipes and sheet rubber—at Riereta 16."
+    "hook": "Carrer de la Riereta, number 16. Francesca Vilardell bought an old factory here at auction in 1850 and rebuilt it from scratch.",
+    "more": "From the start a rubber works ran here, making billiard cushions, pipes and rubber sheets."
    },
    "pt": {
-    "hook": "Em 1850 Francesca Vilardell comprou a casa-fábrica Vilella em leilão e a reconstruiu do zero. Quem foi o arquiteto?",
-    "more": "Josep Buxareu. Desde o início Rubió i Manresa tinha aqui uma fábrica de borracha vulcanizada e guta-percha—bandas de bilhar, tubos e chapas—na Riereta 16."
+    "hook": "Carrer de la Riereta, número 16. Francesca Vilardell comprou uma fábrica antiga aqui num leilão em 1850 e a reconstruiu do zero.",
+    "more": "Desde o começo funcionou aqui uma fábrica de borracha, que fazia tabelas de bilhar, canos e folhas de borracha."
    },
    "es": {
-    "hook": "En 1850 Francesca Vilardell compró la casa-fábrica Vilella en subasta y la reconstruyó de cero. ¿Quién fue el arquitecto?",
-    "more": "Josep Buxareu. Desde el inicio Rubió i Manresa tuvo aquí una fábrica de caucho vulcanizado y gutapercha—bandas de billar, tubos y plancha—en Riereta 16."
+    "hook": "Carrer de la Riereta, número 16. Francesca Vilardell compró aquí una fábrica antigua en una subasta en 1850 y la reconstruyó desde cero.",
+    "more": "Desde el principio funcionó aquí una fábrica de caucho, que hacía bandas de billar, tubos y láminas de goma."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Francesca_Vilardell"
@@ -24852,17 +24705,19 @@
     "pt": "Fábrica Armengol-Capdevila",
     "es": "Fábrica Armengol-Capdevila"
    },
+   "style": 2,
+   "address": "Carrer de la Riereta, 10",
    "en": {
-    "hook": "Miquel Capdevila's Riereta house-factory, finished under Joan Vilà with 29 cast-iron columns, was leased to Jaume Armengol in 1842. How did the works end?",
-    "more": "The 18 January 1851 fire that began next door at Capdevila i Mata destroyed all but the boiler room. Armengol's 16 CV Woolf-system engine from Rouen had already sparked a performance lawsuit."
+    "hook": "Carrer de la Riereta, number 10. A cotton mill stood here, with twenty-nine cast iron columns inside, and it is gone now.",
+    "more": "Its steam engine came from Rouen, in France. On the 18th of January 1851, a fire started next door and destroyed everything but the boiler room."
    },
    "pt": {
-    "hook": "A casa-fábrica de Miquel Capdevila na Riereta, acabada por Joan Vilà com 29 colunas de ferro, foi alugada a Jaume Armengol em 1842. Como acabou a fábrica?",
-    "more": "O incêndio de 18 de janeiro de 1851 iniciado na vizinha Capdevila i Mata destruiu tudo menos a sala de caldeiras. O vapor Woolf de 16 CV de Rouen já gerara um litígio de rendimento."
+    "hook": "Carrer de la Riereta, número 10. Aqui ficava uma fiação de algodão, com vinte e nove colunas de ferro fundido lá dentro, que hoje não existe mais.",
+    "more": "A máquina a vapor dela veio de Rouen, na França. Em 18 de janeiro de 1851, um incêndio começou ao lado e destruiu tudo, menos a sala da caldeira."
    },
    "es": {
-    "hook": "La casa-fábrica de Miquel Capdevila en Riereta, acabada por Joan Vilà con 29 columnas de hierro, se alquiló a Jaume Armengol en 1842. ¿Cómo acabó la fábrica?",
-    "more": "El incendio del 18 de enero de 1851 iniciado en la vecina Capdevila i Mata destruyó todo salvo la sala de calderas. El vapor Woolf de 16 CV de Rouen ya había motivado un litigio de rendimiento."
+    "hook": "Carrer de la Riereta, número 10. Aquí había una fábrica de algodón, con veintinueve columnas de hierro fundido, que hoy ya no existe.",
+    "more": "Su máquina de vapor vino de Ruan, en Francia. El 18 de enero de 1851 un incendio empezó en la fábrica de al lado y lo destruyó todo menos la sala de calderas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Armengol-Capdevila"
@@ -24972,17 +24827,19 @@
     "pt": "Can Seixanta",
     "es": "Can Seixanta"
    },
+   "style": 2,
+   "address": "Carrer de la Riereta, 18-22",
    "en": {
-    "hook": "Popularly Can Seixanta, Magí Tarruella's Riereta house-factory rose from 1832 on Narcís Nuet's plans. How strong a steam engine did he seek by 1846?",
-    "more": "Leave to raise from 14 CV to as much as 40 CV under the April ban that year. Neighbours on Sant Pacià had already protested in 1839 that the build stole their light."
+    "hook": "Carrer de la Riereta, numbers 18 to 22. People call this old factory Can Seixanta. Magí Tarruella built it from 1832.",
+    "more": "In 1839 the neighbours behind it complained that the new building stole their light. By 1846 he wanted a much bigger steam engine."
    },
    "pt": {
-    "hook": "Conhecida como Can Seixanta, a casa-fábrica de Magí Tarruella na Riereta subiu desde 1832 com planos de Narcís Nuet. Que potência de vapor pediu até 1846?",
-    "more": "Autorização para subir de 14 CV até 40 CV sob o edital de abril daquele ano. Vizinhos de Sant Pacià já tinham protestado em 1839 que a obra tirava-lhes luz."
+    "hook": "Carrer de la Riereta, números 18 a 22. O povo chama esta antiga fábrica de Can Seixanta. Magí Tarruella a construiu a partir de 1832.",
+    "more": "Em 1839, os vizinhos dos fundos reclamaram que o prédio novo roubava a luz deles. Em 1846, ele queria uma máquina a vapor bem maior."
    },
    "es": {
-    "hook": "Conocida como Can Seixanta, la casa-fábrica de Magí Tarruella en Riereta subió desde 1832 con planos de Narcís Nuet. ¿Qué potencia de vapor pidió hacia 1846?",
-    "more": "Facultad para subir de 14 CV hasta 40 CV bajo el bando de abril de ese año. Vecinos de Sant Pacià ya protestaron en 1839 que la obra les quitaba luz."
+    "hook": "Carrer de la Riereta, números 18 a 22. La gente llama a esta antigua fábrica Can Seixanta. Magí Tarruella la levantó a partir de 1832.",
+    "more": "En 1839 los vecinos de detrás se quejaron de que el edificio nuevo les quitaba la luz. En 1846 él quería una máquina de vapor mucho más grande."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Can_Seixanta"
@@ -25038,27 +24895,7 @@
    "address": "Ronda de Sant Antoni, 38"
   },
   "Q125789713": {
-   "title": {
-    "en": "Casa-fàbrica Valentí",
-    "pt": "Casa-fábrica Valentí",
-    "es": "Casa-fábrica Valentí"
-   },
-   "en": {
-    "hook": "Printed-cotton maker Josep Valentí began a two-body house-factory on Riereta in 1831. Who finished it after he died in 1833?",
-    "more": "His son Josep Valentí i Colom and widow Ignàsia Colom, raising two floors on the low block under Jaume Jambrú. In 1839 he sought a 10 CV steam engine for cotton spinning; number 24 still stands."
-   },
-   "pt": {
-    "hook": "O fabricante de indianas Josep Valentí começou uma casa-fábrica de dois corpos na Riereta em 1831. Quem a terminou após sua morte em 1833?",
-    "more": "O filho Josep Valentí i Colom e a viúva Ignàsia Colom, subindo dois pisos no corpo baixo com Jaume Jambrú. Em 1839 pediu vapor de 10 CV; o número 24 ainda existe."
-   },
-   "es": {
-    "hook": "El fabricante de indianas Josep Valentí comenzó una casa-fábrica de dos cuerpos en Riereta en 1831. ¿Quién la terminó tras su muerte en 1833?",
-    "more": "Su hijo Josep Valentí i Colom y la viuda Ignàsia Colom, alzando dos pisos sobre el cuerpo bajo con Jaume Jambrú. En 1839 pidió vapor de 10 CV; el número 24 aún se conserva."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Valent%C3%AD"
-   ],
-   "confidence": "medium (single Catalan source; partially conserved)"
+   "skip": "owners and permits only, no fact worth telling aloud"
   },
   "Q20102772": {
    "title": {
@@ -25751,17 +25588,19 @@
     "pt": "L'Espanya Industrial (el Raval)",
     "es": "La España Industrial (el Raval)"
    },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 92",
    "en": {
-    "hook": "Only the monumental gate at Sant Pau 92 survives of the Muntadas textile mill that later became a Civil Guard barracks. Who founded the line?",
-    "more": "Maties Muntadas of Igualada; his sons formed Pau Muntadas i Germans in 1839 with capital of 145,939 Barcelona pounds."
+    "hook": "Carrer de Sant Pau, number 92. This grand gate is all that is left of a big textile mill, which later became a Civil Guard barracks.",
+    "more": "The mill belonged to the Muntadas family from Igualada. In 1839 the sons of Maties Muntadas set up the firm together."
    },
    "pt": {
-    "hook": "Só a porta monumental no Sant Pau 92 resta da fábrica têxtil Muntadas que depois foi quartel da Guàrdia Civil. Quem fundou a linhagem?",
-    "more": "Maties Muntadas de Igualada; os filhos formaram Pau Muntadas i Germans em 1839 com capital de 145.939 libras barcelonesas."
+    "hook": "Carrer de Sant Pau, número 92. Este portão monumental é tudo o que resta de uma grande fábrica têxtil, que depois virou quartel da Guarda Civil.",
+    "more": "A fábrica era da família Muntadas, de Igualada. Em 1839, os filhos de Maties Muntadas fundaram juntos a empresa."
    },
    "es": {
-    "hook": "Solo la puerta monumental de Sant Pau 92 queda de la fábrica textil Muntadas que luego fue cuartel de la Guardia Civil. ¿Quién fundó el linaje?",
-    "more": "Maties Muntadas de Igualada; sus hijos formaron Pau Muntadas i Germans en 1839 con un capital de 145.939 libras barcelonesas."
+    "hook": "Carrer de Sant Pau, número 92. Esta portalada monumental es lo único que queda de una gran fábrica textil, que luego fue cuartel de la Guardia Civil.",
+    "more": "La fábrica era de la familia Muntadas, de Igualada. En 1839 los hijos de Maties Muntadas fundaron juntos la empresa."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/L%27Espanya_Industrial_%28el_Raval%29"
@@ -25851,17 +25690,18 @@
     "pt": "Gaixample",
     "es": "Gaixample"
    },
+   "style": 2,
    "en": {
-    "hook": "Gaixample blends gai and Eixample for the late-20th-century gay strip of bars and shops. Which street packs the densest venues?",
-    "more": "Diputació between Aribau and Villarroel, inside the rectangle of Balmes, Gran Via, Comte d'Urgell and Aragó."
+    "hook": "The streets around here are called the Gaixample, from gai, gay, and Eixample. From the end of the twentieth century, gay bars and shops gathered here.",
+    "more": "The densest stretch is Carrer de la Diputació, between Aribau and Villarroel."
    },
    "pt": {
-    "hook": "Gaixample mistura gai e Eixample na faixa gay de bares e lojas do fim do século XX. Qual rua concentra mais locais?",
-    "more": "Diputació entre Aribau e Villarroel, no retângulo de Balmes, Gran Via, Comte d'Urgell e Aragó."
+    "hook": "As ruas por aqui são chamadas de Gaixample, de gai, gay, e Eixample. A partir do fim do século XX, bares e lojas gays se reuniram aqui.",
+    "more": "O trecho mais cheio é a Carrer de la Diputació, entre Aribau e Villarroel."
    },
    "es": {
-    "hook": "Gaixample mezcla gai y Eixample en la franja gay de bares y tiendas de finales del siglo XX. ¿Qué calle concentra más locales?",
-    "more": "Diputació entre Aribau y Villarroel, dentro del rectángulo de Balmes, Gran Via, Comte d'Urgell y Aragó."
+    "hook": "Las calles de alrededor se llaman el Gaixample, de gai y Eixample. Desde finales del siglo XX, aquí se juntaron bares y tiendas gais.",
+    "more": "El tramo más denso es la calle de la Diputació, entre Aribau y Villarroel."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Gaixample"
@@ -25949,17 +25789,19 @@
     "pt": "Cine Fantasio",
     "es": "Cine Fantasio"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 69",
    "en": {
-    "hook": "Passeig de Gràcia 69 opened as Fantasio on 4 April 1931 under Luis Cabezas. What comfort made it famous in summer?",
-    "more": "Air conditioning rare for cinemas then. In 1963 Spain premiered Orson Welles's The Trial here; Balañá later fitted 812 seats."
+    "hook": "Passeig de Gràcia, number 69. The Fantasio cinema opened here on the 4th of April 1931, and in summer it was famous for something rare then, air conditioning.",
+    "more": "In 1963 Orson Welles's The Trial had its Spanish premiere here."
    },
    "pt": {
-    "hook": "O Passeig de Gràcia 69 abriu como Fantasio em 4 de abril de 1931 sob Luis Cabezas. Que conforto o fez famoso no verão?",
-    "more": "Ar-condicionado raro nos cinemas da época. Em 1963 estreou na Espanha O processo de Orson Welles; Balañá depois deixou 812 lugares."
+    "hook": "Passeig de Gràcia, número 69. O cinema Fantasio abriu aqui em 4 de abril de 1931 e, no verão, era famoso por uma coisa rara na época, o ar-condicionado.",
+    "more": "Em 1963, O Processo, de Orson Welles, teve aqui a estreia espanhola."
    },
    "es": {
-    "hook": "Passeig de Gràcia 69 abrió como Fantasio el 4 de abril de 1931 bajo Luis Cabezas. ¿Qué confort lo hizo famoso en verano?",
-    "more": "Aire acondicionado poco habitual entonces. En 1963 se estrenó en España El proceso de Orson Welles; Balañá dejó luego 812 localidades."
+    "hook": "Passeig de Gràcia, número 69. El cine Fantasio abrió aquí el 4 de abril de 1931 y, en verano, era famoso por algo raro entonces, el aire acondicionado.",
+    "more": "En 1963 se estrenó aquí en España El proceso, de Orson Welles."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cine_Fantasio"
@@ -26020,17 +25862,18 @@
     "pt": "Sítio de Sant Pau del Camp",
     "es": "Yacimiento de Sant Pau del Camp"
    },
+   "style": 2,
    "en": {
-    "hook": "Under Sant Pau gardens and the Civil Guard barracks, digs in the early 1990s found Bronze Age and Neolithic layers. What Roman find sparked the survey?",
-    "more": "A necropolis and villa located in 1989 during parking works, plus a late-antique cemetery from the 4th–6th centuries nearby."
+    "hook": "Under these gardens and the barracks, digs in the early 1990s found layers from the Bronze Age and even the Neolithic.",
+    "more": "It all began in 1989, when works for a car park uncovered a Roman cemetery and villa."
    },
    "pt": {
-    "hook": "Sob os jardins de Sant Pau e o quartel da Guàrdia Civil, escavações do início dos anos 1990 acharam Bronze e Neolítico. Que achado romano impulsionou a prospeção?",
-    "more": "Uma necrópole e villa localizadas em 1989 em obras de estacionamento, e uma necrópole tardoantiga dos séculos IV–VI por perto."
+    "hook": "Debaixo destes jardins e do quartel, escavações no começo dos anos 1990 encontraram camadas da Idade do Bronze e até do Neolítico.",
+    "more": "Tudo começou em 1989, quando obras para um estacionamento revelaram um cemitério e uma vila romanos."
    },
    "es": {
-    "hook": "Bajo los jardines de Sant Pau y el cuartel de la Guardia Civil, excavaciones de inicios de los 1990 hallaron Bronce y Neolítico. ¿Qué hallazgo romano impulsó la prospección?",
-    "more": "Una necrópolis y villa localizadas en 1989 en obras de aparcamiento, y una necrópolis tardoantigua de los siglos IV–VI cerca."
+    "hook": "Bajo estos jardines y el cuartel, unas excavaciones a principios de los noventa encontraron capas de la Edad del Bronce e incluso del Neolítico.",
+    "more": "Todo empezó en 1989, cuando unas obras para un aparcamiento sacaron a la luz una necrópolis y una villa romanas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Jaciment_arqueol%C3%B2gic_de_Sant_Pau_del_Camp"
@@ -26141,17 +25984,18 @@
     "pt": "Quadrat d'Or",
     "es": "Cuadrado de Oro"
    },
+   "style": 2,
    "en": {
-    "hook": "Around Passeig de Gràcia, the Quadrat d'Or packs modernist landmarks from Batlló to La Pedrera. Who coined the name?",
-    "more": "The 1990 Cultural Olympiad exhibition for the 1992 Games; the square sits between Aribau, Passeig de Sant Joan, the Rondes and Diagonal."
+    "hook": "You are in the Quadrat d'Or, the golden square, the part of the Eixample around Passeig de Gràcia with the most art nouveau buildings.",
+    "more": "The name came from an exhibition in 1990, during the build-up to the 1992 Olympic Games."
    },
    "pt": {
-    "hook": "Em torno do Passeig de Gràcia, o Quadrat d'Or concentra marcos modernistas de Batlló à Pedrera. Quem cunhou o nome?",
-    "more": "A exposição da Olimpíada Cultural de 1990 para os Jogos de 1992; o quadrado fica entre Aribau, Passeig de Sant Joan, as Rondas e a Diagonal."
+    "hook": "Você está no Quadrat d'Or, o quadrado de ouro, a parte do Eixample em volta do Passeig de Gràcia com mais prédios modernistas.",
+    "more": "O nome surgiu de uma exposição em 1990, na preparação para os Jogos Olímpicos de 1992."
    },
    "es": {
-    "hook": "En torno al Passeig de Gràcia, el Quadrat d'Or concentra hitos modernistas de Batlló a La Pedrera. ¿Quién acuñó el nombre?",
-    "more": "La exposición de la Olimpiada Cultural de 1990 para los Juegos de 1992; el cuadrado queda entre Aribau, Passeig de Sant Joan, las Rondas y Diagonal."
+    "hook": "Estás en el Quadrat d'Or, el cuadrado de oro, la parte del Eixample alrededor del Passeig de Gràcia con más edificios modernistas.",
+    "more": "El nombre nació de una exposición en 1990, en la preparación de los Juegos Olímpicos de 1992."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Quadrat_d%27Or"
@@ -26566,17 +26410,18 @@
     "pt": "Novo Velódromo de Barcelona",
     "es": "Nuevo Velódromo de Barcelona"
    },
+   "style": 2,
    "en": {
-    "hook": "The Aragó street velodrome between Muntaner and Casanova opened officially on 29 June 1901. How long was the cement-and-wood track?",
-    "more": "250 metres. It hosted cycling and football until 1903 after Bonanova stopped being a bike venue."
+    "hook": "A velodrome stood on Carrer d'Aragó, between Muntaner and Casanova, and it officially opened on the 29th of June 1901.",
+    "more": "Its track, of cement and wood, was two hundred and fifty metres long. It held cycling races and football matches until 1903."
    },
    "pt": {
-    "hook": "O velódromo da rua Aragó entre Muntaner e Casanova abriu oficialmente em 29 de junho de 1901. Qual era o comprimento da pista de cimento e madeira?",
-    "more": "250 metros. Acolheu ciclismo e futebol até 1903 depois que a Bonanova deixou de ser velódromo."
+    "hook": "Um velódromo ficava na Carrer d'Aragó, entre Muntaner e Casanova, e foi inaugurado oficialmente em 29 de junho de 1901.",
+    "more": "A pista, de cimento e madeira, tinha duzentos e cinquenta metros. Recebeu corridas de bicicleta e jogos de futebol até 1903."
    },
    "es": {
-    "hook": "El velódromo de la calle Aragó entre Muntaner y Casanova abrió oficialmente el 29 de junio de 1901. ¿Cuánto medía la pista de cemento y madera?",
-    "more": "250 metros. Acogió ciclismo y fútbol hasta 1903 tras dejar Bonanova de ser velódromo."
+    "hook": "Un velódromo estuvo en la calle d'Aragó, entre Muntaner y Casanova, y se inauguró oficialmente el 29 de junio de 1901.",
+    "more": "Su pista, de cemento y madera, medía doscientos cincuenta metros. Acogió carreras ciclistas y partidos de fútbol hasta 1903."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Nou_Vel%C3%B2drom_de_Barcelona",
@@ -26734,27 +26579,7 @@
    "validity": "current youth/cultural use: verify before sessions"
   },
   "Q112861566": {
-   "title": {
-    "en": "Casa-fàbrica Sadó",
-    "pt": "Casa-fábrica Sadó",
-    "es": "Casa-fábrica Sadó"
-   },
-   "en": {
-    "hook": "Cloth shopkeeper and indianes maker Jaume Amat bought the Sant Pau vault house in 1798 and raised a floor. Who drew that remodel?",
-    "more": "Master builder Jeroni Pedrerol in 1799. Neighbour Josep Botey rebuilt the corner house to Josep Coll's plans around the same time."
-   },
-   "pt": {
-    "hook": "O lojista de tecidos e fabricante de indianas Jaume Amat comprou a casa da Volta de Sant Pau em 1798 e acrescentou um andar. Quem desenhou a reforma?",
-    "more": "O mestre de obras Jeroni Pedrerol em 1799. O vizinho Josep Botey reconstruiu a esquina com planos de Josep Coll na mesma época."
-   },
-   "es": {
-    "hook": "El tendero de telas y fabricante de indianas Jaume Amat compró la casa de la Volta de Sant Pau en 1798 y añadió un piso. ¿Quién dibujó la reforma?",
-    "more": "El maestro de obras Jeroni Pedrerol en 1799. El vecino Josep Botey reconstruyó la esquina con planos de Josep Coll por entonces."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sad%C3%B3"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and builders only, no fact worth telling aloud"
   },
   "Q19257065": {
    "title": {
@@ -27189,17 +27014,19 @@
     "pt": "Casa Enric Batlló",
     "es": "Casa Enric Batlló"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 75",
    "en": {
-    "hook": "Vilaseca finished Enric Batlló's Mallorca–Passeig de Gràcia mansion in 1896; iron by Sancristòfol, ceramics by Pujol i Bausis. What hotel opened here in 1986?",
-    "more": "Hotel Monument, after an early-1980s gut for lodging; GERESA has owned it since 1995."
+    "hook": "Passeig de Gràcia, number 75. Josep Vilaseca finished this mansion for Enric Batlló in 1896, with ironwork and ceramics by local workshops.",
+    "more": "In the early 1980s the inside was emptied for lodging, and in 1986 the Hotel Monument opened here."
    },
    "pt": {
-    "hook": "Vilaseca terminou o palacete de Enric Batlló em Mallorca–Passeig de Gràcia em 1896; ferro de Sancristòfol, cerâmica Pujol i Bausis. Que hotel abriu aqui em 1986?",
-    "more": "Hotel Monument, após reforma do início dos anos 1980 para hospedagem; a GERESA é dona desde 1995."
+    "hook": "Passeig de Gràcia, número 75. Josep Vilaseca terminou esta mansão para Enric Batlló em 1896, com ferragens e cerâmicas de oficinas da cidade.",
+    "more": "No começo dos anos 1980, o interior foi esvaziado para hospedagem, e em 1986 o Hotel Monument abriu aqui."
    },
    "es": {
-    "hook": "Vilaseca terminó el palacete de Enric Batlló en Mallorca–Passeig de Gràcia en 1896; hierro de Sancristòfol, cerámica Pujol i Bausis. ¿Qué hotel abrió aquí en 1986?",
-    "more": "Hotel Monument, tras una reforma de inicios de los 1980 para alojamiento; GERESA lo posee desde 1995."
+    "hook": "Passeig de Gràcia, número 75. Josep Vilaseca terminó esta mansión para Enric Batlló en 1896, con forja y cerámica de talleres de la ciudad.",
+    "more": "A principios de los ochenta se vació el interior para alojamiento, y en 1986 abrió aquí el Hotel Monument."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Enric_Batll%C3%B3"
@@ -27642,17 +27469,19 @@
     "pt": "Fábrica Dotres, Clavé i Fabra",
     "es": "Fábrica Dotres, Clavé i Fabra"
    },
+   "style": 2,
+   "address": "Carrer de Sant Pau, 116",
    "en": {
-    "hook": "Only façades survive of this silk-tulle works on Sant Pau, Reina Amàlia and Carretes. Who bought two orchard plots from Josep Francesc Besora in March 1833?",
-    "more": "Miquel Clavé i Espanya, partnering with Gaspar Dotres after exile ties in Lyon. Clavé, Fabra i Cia held a five-year privilege to import silk-tulle machinery."
+    "hook": "Carrer de Sant Pau, number 116. Only the fronts are left of a factory that made silk tulle, the fine net used for veils.",
+    "more": "Its partners had ties to Lyon, and their firm held a five-year privilege to bring in machines for making silk tulle."
    },
    "pt": {
-    "hook": "Só fachadas sobrevivem desta fábrica de tule de seda em Sant Pau, Reina Amàlia e Carretes. Quem comprou dois lotes de horta a Josep Francesc Besora em março de 1833?",
-    "more": "Miquel Clavé i Espanya, em sociedade com Gaspar Dotres após laços de exílio em Lyon. Clavé, Fabra i Cia tinha privilégio de cinco anos para importar maquinaria de tule de seda."
+    "hook": "Carrer de Sant Pau, número 116. Só restam as fachadas de uma fábrica de tule de seda, o tecido fino usado em véus.",
+    "more": "Os sócios tinham ligações com Lyon, e a firma deles teve um privilégio de cinco anos para trazer máquinas de fazer tule de seda."
    },
    "es": {
-    "hook": "Solo sobreviven fachadas de esta fábrica de tul de seda en Sant Pau, Reina Amàlia y Carretes. ¿Quién compró dos parcelas de huerto a Josep Francesc Besora en marzo de 1833?",
-    "more": "Miquel Clavé i Espanya, asociado con Gaspar Dotres tras lazos de exilio en Lyon. Clavé, Fabra i Cia tenía privilegio de cinco años para importar maquinaria de tul de seda."
+    "hook": "Carrer de Sant Pau, número 116. Solo quedan las fachadas de una fábrica de tul de seda, la red fina que se usa en los velos.",
+    "more": "Sus socios tenían lazos con Lyon, y la firma tuvo un privilegio de cinco años para traer máquinas de tul de seda."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Dotres%2C_Clav%C3%A9_i_Fabra"
@@ -27778,17 +27607,19 @@
     "pt": "Edifício Banca Catalana",
     "es": "Edificio Banca Catalana"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 84",
    "en": {
-    "hook": "Tous and Fargas built this rationalist bank at Passeig de Gràcia 84 in 1965–1968, facing Gaudí's Casa Milà. What frees the ground floor of pillars?",
-    "more": "Deep beams at the first floor that hold the structure up. The façade dials of the bank era are gone; a hotel occupies the building now."
+    "hook": "Passeig de Gràcia, number 84. This plain, modern bank building from 1965 to 1968 faces Gaudí's Casa Milà.",
+    "more": "Notice that the ground floor has no pillars. Deep beams at the first floor carry the weight instead. Today it is a hotel."
    },
    "pt": {
-    "hook": "Tous e Fargas ergueram este banco racionalista no Passeig de Gràcia 84 em 1965–1968, diante da Casa Milà de Gaudí. O que libera o térreo de pilares?",
-    "more": "Vigas profundas no primeiro piso que sustentam a estrutura. Os relógios da fachada da era do banco sumiram; um hotel ocupa o prédio agora."
+    "hook": "Passeig de Gràcia, número 84. Este prédio de banco, simples e moderno, de 1965 a 1968, fica de frente para a Casa Milà de Gaudí.",
+    "more": "Repare que o térreo não tem pilares. Vigas fundas no primeiro andar seguram o peso. Hoje é um hotel."
    },
    "es": {
-    "hook": "Tous y Fargas levantaron este banco racionalista en Passeig de Gràcia 84 en 1965–1968, frente a la Casa Milà de Gaudí. ¿Qué libera la planta baja de pilares?",
-    "more": "Jácenas en la primera planta que apuntalan el edificio. Los relojes de fachada de la era bancaria ya no están; un hotel ocupa el edificio."
+    "hook": "Passeig de Gràcia, número 84. Este edificio de banco, sencillo y moderno, de 1965 a 1968, está frente a la Casa Milà de Gaudí.",
+    "more": "Fíjate en que la planta baja no tiene pilares. Unas vigas de gran canto en el primer piso sostienen el peso. Hoy es un hotel."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Edifici_de_Banca_Catalana_%28Passeig_de_Gr%C3%A0cia%29",
@@ -27815,17 +27646,18 @@
     "pt": "Grup Escolar Collaso i Gil",
     "es": "Grupo Escolar Collaso i Gil"
    },
+   "style": 2,
    "en": {
-    "hook": "Near Sant Pau del Camp, Josep Collaso left one million pesetas in 1926 for a school. Who laid the first stone in 1932?",
-    "more": "Francesc Macià, then president of the Generalitat. Josep Goday designed it from 1931 on the old Sant Pau barracks site, with exposed brick inspired by northern Europe."
+    "hook": "In 1926 Josep Collaso left a million pesetas to build a school, and in 1932 the president of Catalonia, Francesc Macià, laid its first stone.",
+    "more": "The architect Josep Goday designed it on the site of an old army barracks, with bare brick inspired by northern Europe."
    },
    "pt": {
-    "hook": "Perto de Sant Pau del Camp, Josep Collaso deixou um milhão de pesetas em 1926 para uma escola. Quem colocou a primeira pedra em 1932?",
-    "more": "Francesc Macià, então presidente da Generalitat. Josep Goday a projetou desde 1931 no solar do quartel de Sant Pau, com tijolo à vista inspirado no norte da Europa."
+    "hook": "Em 1926, Josep Collaso deixou um milhão de pesetas para construir uma escola, e em 1932 o presidente da Catalunha, Francesc Macià, lançou a pedra fundamental.",
+    "more": "O arquiteto Josep Goday a projetou no terreno de um antigo quartel, com tijolo aparente inspirado no norte da Europa."
    },
    "es": {
-    "hook": "Cerca de Sant Pau del Camp, Josep Collaso dejó un millón de pesetas en 1926 para una escuela. ¿Quién puso la primera piedra en 1932?",
-    "more": "Francesc Macià, entonces presidente de la Generalitat. Josep Goday la proyectó desde 1931 en el solar del cuartel de Sant Pau, con ladrillo visto inspirado en el norte de Europa."
+    "hook": "En 1926 Josep Collaso dejó un millón de pesetas para construir una escuela, y en 1932 el presidente de Cataluña, Francesc Macià, puso la primera piedra.",
+    "more": "El arquitecto Josep Goday la proyectó en el solar de un antiguo cuartel, con ladrillo visto inspirado en el norte de Europa."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Grup_Escolar_Collaso_i_Gil"
@@ -27912,17 +27744,19 @@
     "pt": "Suites Avenue",
     "es": "Suites Avenue"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 83",
    "en": {
-    "hook": "Passeig de Gràcia 83 once held a 1900 Domènech i Estapà house, then the 1959 Edifici Europa offices. Who shaped the hotel façade redesign?",
-    "more": "Toyo Ito, with Toni Olaya (Factoria UDA) and Carles Bassó. The Modernista house for Josepa Trius was demolished in 1959."
+    "hook": "Passeig de Gràcia, number 83. A house from 1900 stood here until 1959, when it was pulled down for an office block.",
+    "more": "Today it is a hotel, and its new front was designed with the Japanese architect Toyo Ito."
    },
    "pt": {
-    "hook": "O Passeig de Gràcia 83 já teve uma casa Domènech i Estapà de 1900 e depois os escritórios Edifici Europa de 1959. Quem moldou a fachada do hotel?",
-    "more": "Toyo Ito, com Toni Olaya (Factoria UDA) e Carles Bassó. A casa modernista de Josepa Trius foi demolida em 1959."
+    "hook": "Passeig de Gràcia, número 83. Uma casa de 1900 ficou aqui até 1959, quando foi derrubada para dar lugar a um prédio de escritórios.",
+    "more": "Hoje é um hotel, e a nova fachada foi desenhada com o arquiteto japonês Toyo Ito."
    },
    "es": {
-    "hook": "Passeig de Gràcia 83 tuvo una casa Domènech i Estapà de 1900 y luego las oficinas Edifici Europa de 1959. ¿Quién dio forma a la fachada del hotel?",
-    "more": "Toyo Ito, con Toni Olaya (Factoria UDA) y Carles Bassó. La casa modernista de Josepa Trius se derribó en 1959."
+    "hook": "Passeig de Gràcia, número 83. Aquí hubo una casa de 1900 hasta 1959, cuando se derribó para un edificio de oficinas.",
+    "more": "Hoy es un hotel, y su nueva fachada se diseñó con el arquitecto japonés Toyo Ito."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Suites_Avenue_Luxe"
@@ -28019,17 +27853,18 @@
     "pt": "Estação Urgell",
     "es": "Estación Urgell"
    },
+   "style": 2,
    "en": {
-    "hook": "Under Gran Via between Urgell and Villarroel, this L1 stop opened in 1926 as Urgel. What line section was it part of?",
-    "more": "The first Ferrocarril Metropolità Transversal stretch from Catalunya to Bordeta. Twin side platforms are 88 m long; the name became Urgell in 1982."
+    "hook": "Under the Gran Via here is Urgell station, opened in 1926 on the first stretch of what is now line one.",
+    "more": "Its two platforms are eighty-eight metres long. It was spelled Urgel until 1982."
    },
    "pt": {
-    "hook": "Sob a Gran Via entre Urgell e Villarroel, esta parada da L1 abriu em 1926 como Urgel. De que trecho de linha fazia parte?",
-    "more": "O primeiro trecho do Ferrocarril Metropolità Transversal de Catalunya a Bordeta. As plataformas laterais têm 88 m; o nome passou a Urgell em 1982."
+    "hook": "Debaixo da Gran Via fica a estação Urgell, aberta em 1926 no primeiro trecho do que hoje é a linha um.",
+    "more": "As duas plataformas têm oitenta e oito metros. O nome se escrevia Urgel até 1982."
    },
    "es": {
-    "hook": "Bajo la Gran Via entre Urgell y Villarroel, esta parada de la L1 abrió en 1926 como Urgel. ¿De qué tramo de línea formaba parte?",
-    "more": "El primer tramo del Ferrocarril Metropolità Transversal de Catalunya a Bordeta. Los andenes laterales miden 88 m; el nombre pasó a Urgell en 1982."
+    "hook": "Bajo la Gran Via está la estación de Urgell, abierta en 1926 en el primer tramo de lo que hoy es la línea uno.",
+    "more": "Sus dos andenes miden ochenta y ocho metros. Se escribía Urgel hasta 1982."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_d%27Urgell",
@@ -28068,17 +27903,18 @@
     "pt": "La Llama Store",
     "es": "La Llama Store"
    },
+   "style": 2,
    "en": {
-    "hook": "Abigail López founded this humour bookshop-gallery in November 2017. Which Monty Python sketch inspired the name?",
-    "more": "«Llamas», where John Cleese speaks Spanish about llamas. Partner Kike García, co-founder of El Mundo Today, runs the social media."
+    "hook": "This shop calls itself the first bookshop in the world devoted to humour. It opened in November 2017.",
+    "more": "Its name comes from a Monty Python sketch, Llamas, where John Cleese talks about llamas in Spanish."
    },
    "pt": {
-    "hook": "Abigail López fundou esta livraria-galeria de humor em novembro de 2017. Que sketch do Monty Python inspirou o nome?",
-    "more": "«Llamas», em que John Cleese fala espanhol sobre lhamas. O parceiro Kike García, cofundador de El Mundo Today, cuida das redes."
+    "hook": "Esta loja se diz a primeira livraria do mundo dedicada ao humor. Ela abriu em novembro de 2017.",
+    "more": "O nome vem de um esquete do Monty Python, Llamas, em que John Cleese fala sobre lhamas em espanhol."
    },
    "es": {
-    "hook": "Abigail López fundó esta librería-galería de humor en noviembre de 2017. ¿Qué sketch de Monty Python inspiró el nombre?",
-    "more": "«Llamas», donde John Cleese habla en español sobre llamas. Su pareja Kike García, cofundador de El Mundo Today, lleva las redes."
+    "hook": "Esta tienda se presenta como la primera librería del mundo dedicada al humor. Abrió en noviembre de 2017.",
+    "more": "El nombre viene de un sketch de los Monty Python, Llamas, en el que John Cleese habla de llamas en español."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/La_llama_store"
@@ -28087,27 +27923,7 @@
    "validity": "living shop: confirm still open before use"
   },
   "Q20104632": {
-   "title": {
-    "en": "Casa-fàbrica Estruch",
-    "pt": "Casa-fàbrica Estruch",
-    "es": "Casa-fábrica Estruch"
-   },
-   "en": {
-    "hook": "Reina Amàlia 38 once mixed a corner dwelling on Sant Pau with a multi-storey factory. How did the large garden plot reach Anna Maria Besora?",
-    "more": "After a 1831–32 creditors' auction of Francesc Camó's orchard, Josep Modolell bought it and transferred it to her in good faith."
-   },
-   "pt": {
-    "hook": "O Reina Amàlia 38 misturou habitação na esquina com Sant Pau e uma fábrica de andares. Como o grande horto chegou a Anna Maria Besora?",
-    "more": "Após um leilão de credores de 1831–32 do horto de Francesc Camó, Josep Modolell o comprou e o transferiu a ela de boa-fé."
-   },
-   "es": {
-    "hook": "Reina Amàlia 38 mezcló vivienda en la esquina con Sant Pau y una fábrica de pisos. ¿Cómo llegó el gran huerto a Anna Maria Besora?",
-    "more": "Tras una subasta de acreedores de 1831–32 del huerto de Francesc Camó, Josep Modolell lo compró y se lo traspasó de buena fe."
-   },
-   "sources": [
-    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Estruch"
-   ],
-   "confidence": "medium (single Catalan source)"
+   "skip": "owners and an auction only, no fact worth telling aloud"
   },
   "Q21281036": {
    "title": {
@@ -28690,17 +28506,19 @@
     "pt": "Casa Milà (La Pedrera)",
     "es": "Casa Milà (La Pedrera)"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 92",
    "en": {
-    "hook": "Pere Milà and Roser Segimon hired Gaudí for Passeig de Gràcia 92; building ran 1906–1912. When did UNESCO list it?",
-    "more": "1984. Self-supporting stone façade, free-plan floors, underground garage and roof terrace mark his last private residence; Fundació Catalunya-La Pedrera runs it since 2013."
+    "hook": "Passeig de Gràcia, number 92. Pere Milà and Roser Segimon hired Gaudí for this house, built between 1906 and 1912. UNESCO listed it in 1984.",
+    "more": "The stone front holds itself up, the floors have no fixed walls, and it had an underground garage. It was Gaudí's last private home for a client."
    },
    "pt": {
-    "hook": "Pere Milà e Roser Segimon contrataram Gaudí para o Passeig de Gràcia 92; a obra foi de 1906 a 1912. Quando a UNESCO a listou?",
-    "more": "1984. Fachada de pedra autoportante, plantas livres, garagem subterrânea e terraço marcam sua última residência privada; a Fundació Catalunya-La Pedrera a gere desde 2013."
+    "hook": "Passeig de Gràcia, número 92. Pere Milà e Roser Segimon contrataram Gaudí para esta casa, construída entre 1906 e 1912. A UNESCO a declarou patrimônio em 1984.",
+    "more": "A fachada de pedra se sustenta sozinha, os andares não têm paredes fixas, e ela tinha garagem subterrânea. Foi a última casa particular que Gaudí fez para um cliente."
    },
    "es": {
-    "hook": "Pere Milà y Roser Segimon encargaron a Gaudí el Passeig de Gràcia 92; se construyó entre 1906 y 1912. ¿Cuándo la listó la UNESCO?",
-    "more": "1984. Fachada de piedra autoportante, plantas libres, garaje subterráneo y terraza marcan su última residencia privada; la Fundació Catalunya-La Pedrera la gestiona desde 2013."
+    "hook": "Passeig de Gràcia, número 92. Pere Milà y Roser Segimon encargaron a Gaudí esta casa, construida entre 1906 y 1912. La UNESCO la declaró patrimonio en 1984.",
+    "more": "La fachada de piedra se sostiene sola, las plantas no tienen muros fijos, y tenía garaje subterráneo. Fue la última casa privada que Gaudí hizo para un cliente."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Casa_Mil%C3%A0",
@@ -28716,17 +28534,18 @@
     "pt": "Murales do vestíbulo da Casa Milà",
     "es": "Pinturas del vestíbulo de la Casa Milà"
    },
+   "style": 2,
    "en": {
-    "hook": "Oil on plaster fills both Pedrera lobbies and the noble stair with myth and flowers. Who painted them around 1909–1912?",
-    "more": "Iu Pascual, Alexandre Clapés and Xavier Nogués together. Gaudí's wide basement ramps also let carriages—and early cars—reach the stables."
+    "hook": "The two entrance halls of La Pedrera and its main staircase are painted from floor to ceiling, with myths and flowers.",
+    "more": "Three painters did them together, around 1909 to 1912, Iu Pascual, Alexandre Clapés and Xavier Nogués. Gaudí's wide ramps in the basement let carriages reach the stables."
    },
    "pt": {
-    "hook": "Óleo sobre gesso cobre os dois vestíbulos da Pedrera e a escada nobre com mitos e flores. Quem os pintou por volta de 1909–1912?",
-    "more": "Iu Pascual, Alexandre Clapés e Xavier Nogués juntos. As amplas rampas do porão de Gaudí também deixavam carruagens—e os primeiros carros—chegarem às cocheiras."
+    "hook": "Os dois saguões da Pedrera e a escada principal são pintados do chão ao teto, com mitos e flores.",
+    "more": "Três pintores os fizeram juntos, por volta de 1909 a 1912, Iu Pascual, Alexandre Clapés e Xavier Nogués. As rampas largas de Gaudí no subsolo deixavam as carruagens chegar às cocheiras."
    },
    "es": {
-    "hook": "Aceite sobre yeso llena ambos vestíbulos de la Pedrera y la escalera noble con mitos y flores. ¿Quién los pintó hacia 1909–1912?",
-    "more": "Iu Pascual, Alexandre Clapés y Xavier Nogués juntos. Las amplias rampas del sótano de Gaudí también dejaban subir carruajes—y los primeros coches—a las caballerizas."
+    "hook": "Los dos vestíbulos de la Pedrera y su escalera noble están pintados de arriba abajo, con mitos y flores.",
+    "more": "Los pintaron juntos tres artistas, hacia 1909 a 1912, Iu Pascual, Alexandre Clapés y Xavier Nogués. Las rampas anchas de Gaudí en el sótano dejaban llegar los carruajes a las cuadras."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Pintures_murals_del_vest%C3%ADbul_de_la_Casa_Mil%C3%A0"
@@ -28815,17 +28634,19 @@
     "pt": "Cases Codina i Casas-Carbó",
     "es": "Casas Codina y Casas-Carbó"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 94-96",
    "en": {
-    "hook": "Beside La Pedrera, Passeig de Gràcia 94–96 began when Ramon Casas i Gatell bought a closed factory plot in August 1892. Who drew number 96?",
-    "more": "Antoni Rovira i Rabassa. The principal floor housed the family and painter Ramon Casas i Carbó's studio; tribune permits followed in 1894."
+    "hook": "Passeig de Gràcia, numbers 94 to 96. These houses next to La Pedrera began in 1892, when Ramon Casas i Gatell bought the plot of a closed factory.",
+    "more": "The main floor of number 96 was the family home, and the studio of his son, the painter Ramon Casas."
    },
    "pt": {
-    "hook": "Ao lado da Pedrera, o Passeig de Gràcia 94–96 começou quando Ramon Casas i Gatell comprou um solar de fábrica fechada em agosto de 1892. Quem desenhou o 96?",
-    "more": "Antoni Rovira i Rabassa. O piso principal abrigou a família e o ateliê do pintor Ramon Casas i Carbó; tribunas foram pedidas em 1894."
+    "hook": "Passeig de Gràcia, números 94 a 96. Estas casas ao lado da Pedrera começaram em 1892, quando Ramon Casas i Gatell comprou o terreno de uma fábrica fechada.",
+    "more": "O andar nobre do número 96 era a casa da família e o ateliê do filho, o pintor Ramon Casas."
    },
    "es": {
-    "hook": "Junto a la Pedrera, Passeig de Gràcia 94–96 empezó cuando Ramon Casas i Gatell compró un solar de fábrica cerrada en agosto de 1892. ¿Quién dibujó el 96?",
-    "more": "Antoni Rovira i Rabassa. El piso principal alojó a la familia y el taller del pintor Ramon Casas i Carbó; las tribunas se pidieron en 1894."
+    "hook": "Passeig de Gràcia, números 94 a 96. Estas casas junto a la Pedrera empezaron en 1892, cuando Ramon Casas i Gatell compró el solar de una fábrica cerrada.",
+    "more": "La planta noble del número 96 era la vivienda de la familia y el estudio de su hijo, el pintor Ramon Casas."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/Cases_Codina_i_Casas-Carb%C3%B3"
@@ -28841,17 +28662,19 @@
     "pt": "Casa Ramon Casas",
     "es": "Casa Ramon Casas"
    },
+   "style": 2,
+   "address": "Passeig de Gràcia, 96",
    "en": {
-    "hook": "Painter Ramon Casas lived in this carved-stone Modernista house at Passeig de Gràcia 96. Which shop later occupied his principal floor?",
-    "more": "Vinçon, according to the Spanish source; a jewellery shop followed. Rovira i Rabassa's project is dated 1898 in that article."
+    "hook": "Passeig de Gràcia, number 96. The painter Ramon Casas lived in this carved stone house.",
+    "more": "Later, according to the Spanish source, the shop Vinçon took over his main floor, and after it a jewellery shop."
    },
    "pt": {
-    "hook": "O pintor Ramon Casas viveu nesta casa modernista de pedra lavrada no Passeig de Gràcia 96. Que loja depois ocupou o piso principal?",
-    "more": "A Vinçon, segundo a fonte espanhola; depois uma joalheria. O projeto de Rovira i Rabassa é datado de 1898 nesse artigo."
+    "hook": "Passeig de Gràcia, número 96. O pintor Ramon Casas morou nesta casa de pedra esculpida.",
+    "more": "Mais tarde, segundo a fonte espanhola, a loja Vinçon ocupou o andar principal dele, e depois uma joalheria."
    },
    "es": {
-    "hook": "El pintor Ramon Casas vivió en esta casa modernista de piedra labrada en Passeig de Gràcia 96. ¿Qué tienda ocupó luego su piso principal?",
-    "more": "Vinçon, según la fuente española; después una joyería. El proyecto de Rovira i Rabassa se data de 1898 en ese artículo."
+    "hook": "Passeig de Gràcia, número 96. El pintor Ramon Casas vivió en esta casa de piedra tallada.",
+    "more": "Más tarde, según la fuente española, la tienda Vinçon ocupó su planta principal, y después una joyería."
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Casa_Ramon_Casas"
@@ -29069,28 +28892,7 @@
    "validity": "living municipal service: confirm still open before use"
   },
   "Q1171015": {
-   "title": {
-    "en": "Fundació Suñol",
-    "pt": "Fundació Suñol",
-    "es": "Fundación Suñol"
-   },
-   "en": {
-    "hook": "This private foundation shows Josep Suñol's contemporary collection of more than 1,200 works. Where does its Nivell Zero space sit?",
-    "more": "Annexed to the exhibition rooms inside the Pedrera residential block, used for avant-garde programmes beside Warhol, Picasso, Miró and Tàpies pieces."
-   },
-   "pt": {
-    "hook": "Esta fundação privada mostra a coleção contemporânea de Josep Suñol com mais de 1.200 obras. Onde fica o espaço Nivell Zero?",
-    "more": "Anexo às salas de exposição no bloco residencial da Pedrera, para programas de vanguarda junto a peças de Warhol, Picasso, Miró e Tàpies."
-   },
-   "es": {
-    "hook": "Esta fundación privada muestra la colección contemporánea de Josep Suñol con más de 1.200 obras. ¿Dónde está el espacio Nivell Zero?",
-    "more": "Anejo a las salas de exposición en el bloque residencial de la Pedrera, para programas de vanguardia junto a piezas de Warhol, Picasso, Miró y Tàpies."
-   },
-   "sources": [
-    "https://pt.wikipedia.org/wiki/Fundaci%C3%B3_Su%C3%B1ol"
-   ],
-   "confidence": "medium (single Portuguese source)",
-   "validity": "living foundation: confirm still exhibiting at stated site before use"
+   "skip": "no source text, location in the current entry unclear"
   },
   "Q26836770": {
    "title": {
@@ -29306,17 +29108,18 @@
     "pt": "Alzina de Mossèn Cinto",
     "es": "Encina de Mossèn Cinto"
    },
+   "style": 2,
    "en": {
-    "hook": "Before Palau Robert on Passeig de Gràcia stands a holm oak planted where a century-old tree died in 1908. Who praised the first tree in 1903?",
-    "more": "Poet Jacint Verdaguer (Mossèn Cinto), in a text mourning the rural world vanishing as Barcelona grew. The replacement oak is itself now centenarian."
+    "hook": "In front of Palau Robert stands a holm oak, planted where a hundred-year-old tree died in 1908.",
+    "more": "The poet Jacint Verdaguer praised that first oak in 1903, in a text mourning the countryside that was vanishing as the city grew. The new oak is now over a hundred years old too."
    },
    "pt": {
-    "hook": "Diante do Palau Robert no Passeig de Gràcia há uma azinheira onde uma árvore centenária morreu em 1908. Quem louvou a primeira em 1903?",
-    "more": "O poeta Jacint Verdaguer (Mossèn Cinto), num texto que lamentava o mundo rural sumindo com o crescimento de Barcelona. A azinheira substituta já é centenária."
+    "hook": "Em frente ao Palau Robert há uma azinheira, plantada onde uma árvore centenária morreu em 1908.",
+    "more": "O poeta Jacint Verdaguer elogiou aquela primeira árvore em 1903, num texto de luto pelo campo que sumia enquanto a cidade crescia. A nova azinheira também já passou dos cem anos."
    },
    "es": {
-    "hook": "Ante el Palau Robert en Passeig de Gràcia hay una encina donde un árbol centenario murió en 1908. ¿Quién alabó el primero en 1903?",
-    "more": "El poeta Jacint Verdaguer (Mossèn Cinto), en un texto que lloraba el mundo rural que desaparecía al crecer Barcelona. La encina de reemplazo ya es centenaria."
+    "hook": "Delante del Palau Robert hay una encina, plantada donde murió un árbol centenario en 1908.",
+    "more": "El poeta Jacint Verdaguer elogió aquella primera encina en 1903, en un texto que lloraba el campo que desaparecía mientras crecía la ciudad. La nueva encina también tiene ya más de cien años."
    },
    "sources": [
     "https://ca.wikipedia.org/wiki/L%27alzina_de_Moss%C3%A8n_Cinto"
