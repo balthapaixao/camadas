@@ -1,0 +1,477 @@
+{
+ "batch": "bcn-r027",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q98637317",
+   "walk_m": 242,
+   "layer": 3,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Confiteria i Colmado Vallés",
+     "pt": "Confiteria i Colmado Vallés",
+     "es": "Confitería y Colmado Vallés"
+    },
+    "en": {
+     "hook": "Provença 241 keeps grocery fittings and an Aureli Tolosa ceiling from a shop around 1885. Who took over in 1929 and kept the furniture?",
+     "more": "Francesc Mauri Ciuró. After a 1955 fire the pieces were restored; a tea room was added in 1969 under the third generation."
+    },
+    "pt": {
+     "hook": "Provença 241 guarda móveis de mercearia e um teto de Aureli Tolosa de uma loja por volta de 1885. Quem assumiu em 1929 e manteve o mobiliário?",
+     "more": "Francesc Mauri Ciuró. Após um incêndio em 1955 as peças foram restauradas; um salão de chá foi acrescentado em 1969 na terceira geração."
+    },
+    "es": {
+     "hook": "Provença 241 conserva mobiliario de ultramarinos y un techo de Aureli Tolosa de una tienda hacia 1885. ¿Quién la tomó en 1929 y guardó los muebles?",
+     "more": "Francesc Mauri Ciuró. Tras un incendio en 1955 se restauraron; en 1969 la tercera generación añadió un salón de té."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Confiteria_i_Colmado_Vall%C3%A9s"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living shop: confirm still operating as Vallés before use"
+   }
+  },
+  {
+   "id": "Q126895995",
+   "walk_m": 247,
+   "layer": 3,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Julibert",
+     "pt": "Casa-fábrica Julibert",
+     "es": "Casa-fábrica Julibert"
+    },
+    "en": {
+     "hook": "At Guifré 6 copper founder Josep Julibert built this Raval factory-house in 1871. Which architect signed the project?",
+     "more": "Emili Sala i Cortés. The same year engineer Baldomer Sala planned a metal foundry furnace in the inner workshop bay."
+    },
+    "pt": {
+     "hook": "No Guifré 6 o fundidor de cobre Josep Julibert ergueu esta casa-fábrica do Raval em 1871. Qual arquiteto assinou o projeto?",
+     "more": "Emili Sala i Cortés. No mesmo ano o engenheiro Baldomer Sala planejou um forno de fundição na quadra interior."
+    },
+    "es": {
+     "hook": "En Guifré 6 el fundidor de cobre Josep Julibert alzó esta casa-fábrica del Raval en 1871. ¿Qué arquitecto firmó el proyecto?",
+     "more": "Emili Sala i Cortés. Ese mismo año el ingeniero Baldomer Sala proyectó un horno de fundición en la nave interior."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Julibert"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3661140",
+   "walk_m": 248,
+   "layer": 1,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Casa Pich i Pon",
+     "pt": "Casa Pich i Pon",
+     "es": "Casa Pich i Pon"
+    },
+    "en": {
+     "hook": "Joan Pich i Pon asked Puig i Cadafalch for this Plaça de Catalunya corner in 1918. What did the free floor plates let tenants do?",
+     "more": "Arrange each rented intermediate floor as they wished, while the owner kept the top as his home. Portal decoration nods to Catalan Baroque; square openings already hint at rationalism."
+    },
+    "pt": {
+     "hook": "Joan Pich i Pon pediu a Puig i Cadafalch este canto da Plaça de Catalunya em 1918. O que as lajes livres permitiam aos inquilinos?",
+     "more": "Dispor cada andar intermediário alugado como quisessem, enquanto o dono ficava com o topo como residência. O portal lembra o barroco catalão; os vãos quadrados já apontam ao racionalismo."
+    },
+    "es": {
+     "hook": "Joan Pich i Pon encargó a Puig i Cadafalch esta esquina de Plaça de Catalunya en 1918. ¿Qué permitían las losas libres a los inquilinos?",
+     "more": "Distribuir cada piso intermedio alquilado a su gusto, mientras el dueño se quedaba el ático como vivienda. El portal recuerda el barroco catalán; los huecos cuadrados ya apuntan al racionalismo."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pich_i_Pon",
+     "https://es.wikipedia.org/wiki/Casa_Pich_i_Pon"
+    ],
+    "confidence": "high (Catalan + Spanish)"
+   }
+  },
+  {
+   "id": "Q16013785",
+   "walk_m": 249,
+   "layer": 2,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Fountain of Santa Eulàlia",
+     "pt": "Fonte de Santa Eulàlia",
+     "es": "Fuente de Santa Eulalia"
+    },
+    "en": {
+     "hook": "Built in 1673 on Plaça del Pedró, this is called Barcelona's oldest public monument. Whose statue stands there now?",
+     "more": "Frederic Marès's 1951 figure. Earlier images by Parés and Darder, then Tramulles and Bonifaç, were destroyed in 1936; tradition places the saint's crucifixion on this square."
+    },
+    "pt": {
+     "hook": "Erguida em 1673 na Plaça del Pedró, é dita o monumento público mais antigo de Barcelona. De quem é a estátua atual?",
+     "more": "A figura de 1951 de Frederic Marès. Imagens anteriores de Parés e Darder, depois Tramulles e Bonifaç, foram destruídas em 1936; a tradição situa a crucificação da santa nesta praça."
+    },
+    "es": {
+     "hook": "Erigida en 1673 en la Plaça del Pedró, se considera el monumento público más antiguo de Barcelona. ¿De quién es la estatua actual?",
+     "more": "La figura de 1951 de Frederic Marès. Imágenes anteriores de Parés y Darder, luego Tramulles y Bonifaç, se destruyeron en 1936; la tradición sitúa la crucifixión de la santa en esta plaza."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Font_de_Santa_Eul%C3%A0lia_%28del_Pedr%C3%B3%29",
+     "https://es.wikipedia.org/wiki/Fuente_de_Santa_Eulalia"
+    ],
+    "confidence": "high (ca/es; 1936 destruction noted factually)"
+   }
+  },
+  {
+   "id": "Q47170498",
+   "walk_m": 250,
+   "layer": 3,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Coll",
+     "pt": "Casa Francesc Coll",
+     "es": "Casa Francesc Coll"
+    },
+    "en": {
+     "hook": "In 1913 Construcciones y Pavimentos filed Gran Via 464-466 for Francesc Coll. Who designed the five-storey corner block?",
+     "more": "Eduard Ferrés i Puig. Coll sought a bakery oven permit in 1914; in 1916 the city ordered an unlicensed attic demolished."
+    },
+    "pt": {
+     "hook": "Em 1913 a Construcciones y Pavimentos pediu licença para Gran Via 464-466 de Francesc Coll. Quem projetou o quarteirão de cinco andares?",
+     "more": "Eduard Ferrés i Puig. Coll pediu forno de padaria em 1914; em 1916 a cidade mandou derrubar um ático sem licença."
+    },
+    "es": {
+     "hook": "En 1913 Construcciones y Pavimentos pidió licencia para Gran Via 464-466 de Francesc Coll. ¿Quién diseñó el bloque de cinco pisos?",
+     "more": "Eduard Ferrés i Puig. Coll pidió un horno de pan en 1914; en 1916 el Ayuntamiento ordenó derribar un ático sin licencia."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Coll"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q20106506",
+   "walk_m": 250,
+   "layer": 3,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Fira de Reis per Sant Tomàs",
+     "pt": "Feira de Reis por Sant Tomàs",
+     "es": "Feria de Reyes por Sant Tomàs"
+    },
+    "en": {
+     "hook": "Since 1877 a Three Kings fair lines Gran Via between Muntaner and Calàbria from late December to 6 January. What festive snack do visitors eat there?",
+     "more": "Hot chocolate with churros, beside stalls of jewellery, clothes, toys and gifts run with artisan and fair-trader associations."
+    },
+    "pt": {
+     "hook": "Desde 1877 uma feira de Reis ocupa a Gran Via entre Muntaner e Calàbria do fim de dezembro a 6 de janeiro. Que lanche festivo se come lá?",
+     "more": "Chocolate quente com churros, junto a barracas de bijuteria, roupa, brinquedos e presentes com associações de artesãos e feirantes."
+    },
+    "es": {
+     "hook": "Desde 1877 una feria de Reyes ocupa la Gran Via entre Muntaner y Calàbria de finales de diciembre al 6 de enero. ¿Qué merienda festiva se come allí?",
+     "more": "Chocolate con churros, junto a puestos de bisutería, ropa, juguetes y regalos con asociaciones de artesanos y feriantes."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Fira_de_Reis_per_Sant_Tom%C3%A0s"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "seasonal fair: confirm dates and location each December before use"
+   }
+  },
+  {
+   "id": "Q18005837",
+   "walk_m": 250,
+   "layer": 3,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "Pompeia music-hall",
+     "pt": "Pompeia music-hall",
+     "es": "Pompeia music-hall"
+    },
+    "en": {
+     "hook": "At Paral·lel 107 / Nou de la Rambla 52, a small music-hall once sat in the avenue's golden age. What names did the site carry before Pompeia?",
+     "more": "Cafè Lionès in the late 1800s, then Teatre El Paradís in 1900, renamed El Trianon on 17 October 1901—not the Travessera de Gràcia Teatre Pompeia."
+    },
+    "pt": {
+     "hook": "No Paral·lel 107 / Nou de la Rambla 52, um music-hall pequeno marcou a era de ouro da avenida. Que nomes o sítio teve antes de Pompeia?",
+     "more": "Cafè Lionès no fim do século XIX, depois Teatre El Paradís em 1900, rebatizado El Trianon em 17 de outubro de 1901—não o Teatre Pompeia da Travessera de Gràcia."
+    },
+    "es": {
+     "hook": "En Paral·lel 107 / Nou de la Rambla 52, un music-hall pequeño marcó la edad de oro de la avenida. ¿Qué nombres tuvo el solar antes de Pompeia?",
+     "more": "Cafè Lionès a finales del XIX, luego Teatre El Paradís en 1900, rebautizado El Trianon el 17 de octubre de 1901—no el Teatre Pompeia de Travessera de Gràcia."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pompeia_%28music-hall%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q16089609",
+   "walk_m": 256,
+   "layer": 2,
+   "sources_file": "bcn-029.json",
+   "current": {
+    "title": {
+     "en": "A Joan Güell i Ferrer",
+     "pt": "A Joan Güell i Ferrer",
+     "es": "A Joan Güell i Ferrer"
+    },
+    "en": {
+     "hook": "At Gran Via and Rambla de Catalunya a monument to industrialist Joan Güell was created in 1888 by Joan Martorell and several sculptors including Rossend Nobas.",
+     "more": "Destroyed in 1936, it was rebuilt by Frederic Marès in 1941. Güell founded the Vapor Vell textile works in Sants; his son Eusebi was Gaudí's patron."
+    },
+    "pt": {
+     "hook": "Na Gran Via com a Rambla de Catalunya um monumento ao industrial Joan Güell foi criado em 1888 por Joan Martorell e vários escultores, entre eles Rossend Nobas.",
+     "more": "Destruído em 1936, foi reconstruído por Frederic Marès em 1941. Güell fundou o Vapor Vell em Sants; o filho Eusebi foi mecenas de Gaudí."
+    },
+    "es": {
+     "hook": "En Gran Via con Rambla de Catalunya un monumento al industrial Joan Güell se creó en 1888 por Joan Martorell y varios escultores, entre ellos Rossend Nobas.",
+     "more": "Destruido en 1936, lo reconstruyó Frederic Marès en 1941. Güell fundó el Vapor Vell en Sants; su hijo Eusebi fue mecenas de Gaudí."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/A_Joan_G%C3%BCell_i_Ferrer"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "care": "Civil War destruction of the original: serious tone; no question; state facts without taking sides"
+   }
+  },
+  {
+   "id": "Q11913846",
+   "walk_m": 256,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Cinerama Waldorf",
+     "pt": "Cinerama Waldorf",
+     "es": "Cinerama Waldorf"
+    },
+    "en": {
+     "hook": "Calàbria 38 opened as Cine Mistral in 1934 and became Cinerama Waldorf on 3 June 1966. Which Blake Edwards film inaugurated the three-camera system here?",
+     "more": "The Great Race (La carrera del Siglo). It was the city's third three-camera cinerama house, after Nuevo and Florida; four screens arrived in 1985."
+    },
+    "pt": {
+     "hook": "Calàbria 38 abriu como Cine Mistral em 1934 e virou Cinerama Waldorf em 3 de junho de 1966. Que filme de Blake Edwards inaugurou o sistema de três câmeras aqui?",
+     "more": "The Great Race (La carrera del Siglo). Foi a terceira casa de cinerama de três câmeras da cidade, depois do Nuevo e do Florida; quatro salas chegaram em 1985."
+    },
+    "es": {
+     "hook": "Calàbria 38 abrió como Cine Mistral en 1934 y pasó a Cinerama Waldorf el 3 de junio de 1966. ¿Qué filme de Blake Edwards inauguró aquí el sistema de tres cámaras?",
+     "more": "The Great Race (La carrera del Siglo). Fue la tercera sala de cinerama de tres cámaras de la ciudad, tras el Nuevo y el Florida; cuatro pantallas llegaron en 1985."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cinerama_Waldorf"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q30348439",
+   "walk_m": 256,
+   "layer": 3,
+   "sources_file": "bcn-086.json",
+   "current": {
+    "title": {
+     "en": "Cine Texas",
+     "pt": "Cine Texas",
+     "es": "Cine Texas"
+    },
+    "en": {
+     "hook": "Bailèn 205 opened around 1911 as Cine Bailèn in a shed locals called La Barraca. Who tightened the programming in the early 1930s?",
+     "more": "Francesc Benaiges. Later names include Lauren Gràcia and Cinemes Texas; sources disagree on the exact opening year."
+    },
+    "pt": {
+     "hook": "Bailèn 205 abriu por volta de 1911 como Cine Bailèn num cobertão que o povo chamava La Barraca. Quem firmou a programação no início dos anos 1930?",
+     "more": "Francesc Benaiges. Nomes posteriores incluem Lauren Gràcia e Cinemes Texas; as fontes discordam do ano exato de abertura."
+    },
+    "es": {
+     "hook": "Bailèn 205 abrió hacia 1911 como Cine Bailèn en un cobertizo que la gente llamaba La Barraca. ¿Quién fijó la programación a inicios de los años 1930?",
+     "more": "Francesc Benaiges. Nombres posteriores incluyen Lauren Gràcia y Cinemes Texas; las fuentes discrepan del año exacto de apertura."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Texas"
+    ],
+    "confidence": "medium (single Catalan source; opening year uncertain)",
+    "validity": "cinema history: confirm whether Texas/Lauren still operates at Bailèn 205 before use"
+   }
+  },
+  {
+   "id": "Q47170807",
+   "walk_m": 257,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Former Hostal del Carme",
+     "pt": "Antigo Hostal del Carme",
+     "es": "Antiguo Hostal del Carme"
+    },
+    "en": {
+     "hook": "Joan Amades called this Pedró building one of the Raval's great inns; by the late 1800s it held a dairy. What date is carved on the first-floor lintel?",
+     "more": "1703, flanked by small sculpted busts said to come from a sixteenth-century predecessor. The ground-floor opening uses polished limestone that reads like marble."
+    },
+    "pt": {
+     "hook": "Joan Amades chamou este prédio do Pedró de um dos grandes hostels do Raval; no fim do século XIX havia uma vaqueria. Que data está na lintel do primeiro piso?",
+     "more": "1703, ladeada por pequenos bustos ditos de um edifício do século XVI. A abertura do rés do chão usa calcário polido que lembra mármore."
+    },
+    "es": {
+     "hook": "Joan Amades llamó a este edificio del Pedró uno de los grandes hostales del Raval; a finales del XIX había una vaquería. ¿Qué fecha hay en el dintel del primer piso?",
+     "more": "1703, flanqueada por pequeños bustos que se dicen de un edificio del siglo XVI. El hueco de planta baja usa caliza pulida que recuerda al mármol."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Antic_Hostal_del_Carme"
+    ],
+    "confidence": "medium (single Catalan source; Amades as tradition)"
+   }
+  },
+  {
+   "id": "Q124815749",
+   "walk_m": 258,
+   "layer": 3,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Carné",
+     "pt": "Casa-fàbrica Carné",
+     "es": "Casa-fábrica Carné"
+    },
+    "en": {
+     "hook": "At Joaquín Costa 24, a gas works for La Propagadora del Gas was planned in 1854 but never built. Who later put a 4 CV steam boiler here?",
+     "more": "Machinist Amadeu Carné i Tort in 1882, after chemist Joan Gualbert Subirà had held a parcel. In 1894 Joan Serra raised two yard floors and three on the street house."
+    },
+    "pt": {
+     "hook": "No Joaquín Costa 24, uma fábrica de gás da Propagadora del Gas foi projetada em 1854, mas não saiu. Quem depois pôs uma caldeira a vapor de 4 CV?",
+     "more": "O maquinista Amadeu Carné i Tort em 1882, após o químico Joan Gualbert Subirà ter tido uma parcela. Em 1894 Joan Serra acrescentou dois andares no pátio e três na casa da rua."
+    },
+    "es": {
+     "hook": "En Joaquín Costa 24, una fábrica de gas de La Propagadora del Gas se proyectó en 1854, pero no se hizo. ¿Quién instaló luego una caldera de vapor de 4 CV?",
+     "more": "El maquinista Amadeu Carné i Tort en 1882, tras poseer una parcela el químico Joan Gualbert Subirà. En 1894 Joan Serra remató dos pisos en el patio y tres en la casa de la calle."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Carn%C3%A9"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q126895994",
+   "walk_m": 259,
+   "layer": 2,
+   "sources_file": "bcn-064.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Martí i Salarich",
+     "pt": "Casa-fábrica Martí i Salarich",
+     "es": "Casa-fábrica Martí i Salarich"
+    },
+    "en": {
+     "hook": "At Guifré 9 locksmith Miquel Martí i Salarich built an iron-bed factory after 1859. Who signed the 1862 new-build and raise projects?",
+     "more": "Master builder Felip Ubach. Rafael Sabadell had granted him the plot with a duty to invest 2,000 duros within two years."
+    },
+    "pt": {
+     "hook": "No Guifré 9 o serralheiro Miquel Martí i Salarich ergueu uma fábrica de camas de ferro após 1859. Quem assinou os projetos de 1862?",
+     "more": "O mestre Felip Ubach. Rafael Sabadell lhe cedeu a parcela com obrigação de investir 2.000 duros em dois anos."
+    },
+    "es": {
+     "hook": "En Guifré 9 el cerrajero Miquel Martí i Salarich alzó una fábrica de camas de hierro tras 1859. ¿Quién firmó los proyectos de 1862?",
+     "more": "El maestro Felip Ubach. Rafael Sabadell le otorgó la parcela con obligación de invertir 2.000 duros en dos años."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Mart%C3%AD_i_Salarich"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11913831",
+   "walk_m": 260,
+   "layer": 3,
+   "sources_file": "bcn-086.json",
+   "current": {
+    "title": {
+     "en": "Cine Mistral",
+     "pt": "Cine Mistral",
+     "es": "Cine Mistral"
+    },
+    "en": {
+     "hook": "Antoni Ferrer built this 1,750-seat house at Calàbria 33, opened on 8 December 1934. What experimental sound arrived in June 1936?",
+     "more": "Relief sound later known as Dolby, according to the Catalan source. First bills included El ídolo de las mujeres and Guerra de valses."
+    },
+    "pt": {
+     "hook": "Antoni Ferrer ergueu esta sala de 1.750 lugares no Calàbria 33, aberta em 8 de dezembro de 1934. Que som experimental chegou em junho de 1936?",
+     "more": "Som em relevo depois conhecido como Dolby, segundo a fonte catalã. As primeiras sessões incluíram El ídolo de las mujeres e Guerra de valses."
+    },
+    "es": {
+     "hook": "Antoni Ferrer levantó esta sala de 1.750 localidades en Calàbria 33, abierta el 8 de diciembre de 1934. ¿Qué sonido experimental llegó en junio de 1936?",
+     "more": "Sonido en relieve luego conocido como Dolby, según la fuente catalana. Las primeras sesiones incluyeron El ídolo de las mujeres y Guerra de valses."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Mistral"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q124413387",
+   "walk_m": 262,
+   "layer": 3,
+   "sources_file": "bcn-047.json",
+   "current": {
+    "title": {
+     "en": "New chapel of the Casa de la Misericòrdia",
+     "pt": "Capela nova da Casa de la Misericòrdia",
+     "es": "Capilla nueva de la Casa de la Misericòrdia"
+    },
+    "en": {
+     "hook": "On Montalegre 4 a single-nave church closes the west side of the Pati dels Tarongers. Who designed it and when was it built?",
+     "more": "Architect Enric Fatjó, between 1887 and 1889, during late-19th-century reforms of the Casa de la Misericòrdia. You reach it by a monumental stair from the patio."
+    },
+    "pt": {
+     "hook": "No Montalegre 4 uma igreja de nave única fecha o lado oeste do Pati dels Tarongers. Quem a projetou e quando foi construída?",
+     "more": "O arquiteto Enric Fatjó, entre 1887 e 1889, nas reformas de fim do século XIX da Casa de la Misericòrdia. Chega-se por uma escada monumental desde o pátio."
+    },
+    "es": {
+     "hook": "En Montalegre 4 una iglesia de nave única cierra el lado oeste del Pati dels Tarongers. ¿Quién la proyectó y cuándo se construyó?",
+     "more": "El arquitecto Enric Fatjó, entre 1887 y 1889, en las reformas de finales del XIX de la Casa de la Misericòrdia. Se llega por una escalera monumental desde el patio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Capella_nova_de_la_Casa_de_la_Miseric%C3%B2rdia"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q115184681",
+   "walk_m": 263,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Casacuberta",
+     "pt": "Casa-fábrica Casacuberta",
+     "es": "Casa-fábrica Casacuberta"
+    },
+    "en": {
+     "hook": "On Carretes, tavern-keeper Jaume Casacuberta built a four-storey house in 1796. Who designed it for him?",
+     "more": "Master builder Josep Coll. In 1833 Francesc Casacuberta added a Reina Amàlia factory by Josep Pedrerol; only the Carretes house survives of the pair."
+    },
+    "pt": {
+     "hook": "Em Carretes, o tavernário Jaume Casacuberta ergueu casa de quatro pisos em 1796. Quem a projetou?",
+     "more": "O mestre de obras Josep Coll. Em 1833 Francesc Casacuberta acrescentou uma fábrica na Reina Amàlia por Josep Pedrerol; só a casa de Carretes sobrevive do par."
+    },
+    "es": {
+     "hook": "En Carretes, el tabernero Jaume Casacuberta levantó una casa de cuatro pisos en 1796. ¿Quién la diseñó?",
+     "more": "El maestro de obras Josep Coll. En 1833 Francesc Casacuberta añadió una fábrica en Reina Amàlia por Josep Pedrerol; solo sobrevive la casa de Carretes del par."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Casacuberta"
+    ],
+    "confidence": "medium (single Catalan source; partly conserved)"
+   }
+  }
+ ]
+}

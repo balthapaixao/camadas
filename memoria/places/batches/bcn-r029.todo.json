@@ -1,0 +1,478 @@
+{
+ "batch": "bcn-r029",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q116182018",
+   "walk_m": 288,
+   "layer": 3,
+   "sources_file": "bcn-019.json",
+   "current": {
+    "title": {
+     "en": "Cases Pere Molins",
+     "pt": "Cases Pere Molins",
+     "es": "Casas Pere Molins"
+    },
+    "en": {
+     "hook": "On the Rambla in 1850, Pere Molins took a factory house from Josep Almirall and ordered twin façades. How many were built?",
+     "more": "Only no. 127, to architect Joan Vilà i Geliu's matched plans; no. 129 was not built the same way. The pair now hosts a hotel."
+    },
+    "pt": {
+     "hook": "Na Rambla em 1850, Pere Molins recebeu uma casa-fábrica de Josep Almirall e pediu fachadas gêmeas. Quantas foram construídas?",
+     "more": "Só o nº 127, nos projetos iguais do arquiteto Joan Vilà i Geliu; o nº 129 não saiu igual. O conjunto hoje abriga um hotel."
+    },
+    "es": {
+     "hook": "En la Rambla en 1850, Pere Molins tomó una casa-fábrica de Josep Almirall y encargó fachadas gemelas. ¿Cuántas se construyeron?",
+     "more": "Solo el nº 127, según los proyectos idénticos del arquitecto Joan Vilà i Geliu; el nº 129 no se hizo igual. El conjunto hoy alberga un hotel."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Pere_Molins"
+    ],
+    "confidence": "medium (single Catalan source; article cuts off mid-sentence on no. 129)",
+    "validity": "hotel use: verify the current hotel before narrating as open"
+   }
+  },
+  {
+   "id": "Q117377971",
+   "walk_m": 294,
+   "layer": 2,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Hospital de Sant Llàtzer",
+     "pt": "Hospital de Sant Llàtzer",
+     "es": "Hospital de Sant Llàtzer"
+    },
+    "en": {
+     "hook": "Outside the walls by today's Plaça del Pedró, a 12th-century hospital cared for lepers. Which bishop helped found Santa Maria dels Mesells?",
+     "more": "Guillem de Torroja (1144–1171) with the cathedral chapter. The single-nave church with barrel vault and semicircular apse survives as BCIL; a 1355 altar honoured Sant Llàtzer."
+    },
+    "pt": {
+     "hook": "Fora das muralhas junto à atual Plaça del Pedró, um hospital do século XII cuidava de leprosos. Qual bispo ajudou a fundar Santa Maria dels Mesells?",
+     "more": "Guillem de Torroja (1144–1171) com o cabido. A igreja de nave única com abóbada de berço e ábside semicircular sobrevive como BCIL; um altar de 1355 honrou Sant Llàtzer."
+    },
+    "es": {
+     "hook": "Fuera de las murallas junto a la actual Plaça del Pedró, un hospital del siglo XII atendía a leprosos. ¿Qué obispo ayudó a fundar Santa Maria dels Mesells?",
+     "more": "Guillem de Torroja (1144–1171) con el cabildo. La iglesia de nave única con bóveda de cañón y ábside semicircular sobrevive como BCIL; un altar de 1355 honró a Sant Llàtzer."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Hospital_de_Sant_Ll%C3%A0tzer_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q17606986",
+   "walk_m": 297,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Jardins d'Euterpe",
+     "pt": "Jardins d'Euterpe",
+     "es": "Jardines de Euterpe"
+    },
+    "en": {
+     "hook": "Josep Anselm Clavé opened these summer gardens off Passeig de Gràcia on 5 June 1857 for his choral concerts. How long did they last?",
+     "more": "Only until 1861, when housing replaced the block between Gran Via, València, Rambla de Catalunya and Passeig de Gràcia. A Jeroni Suñol statue of muse Euterpe gave the gardens their name."
+    },
+    "pt": {
+     "hook": "Josep Anselm Clavé abriu estes jardins de verão junto ao Passeig de Gràcia em 5 de junho de 1857 para seus concertos corais. Quanto tempo duraram?",
+     "more": "Só até 1861, quando moradias substituíram a quadra entre Gran Via, València, Rambla de Catalunya e Passeig de Gràcia. Uma estátua de Euterpe de Jeroni Suñol deu o nome."
+    },
+    "es": {
+     "hook": "Josep Anselm Clavé abrió estos jardines de verano junto al Passeig de Gràcia el 5 de junio de 1857 para sus conciertos corales. ¿Cuánto duraron?",
+     "more": "Solo hasta 1861, cuando viviendas sustituyeron la manzana entre Gran Via, València, Rambla de Catalunya y Passeig de Gràcia. Una estatua de Euterpe de Jeroni Suñol dio el nombre."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Jardins_d%27Euterpe"
+    ],
+    "confidence": "medium (single Catalan source; gardens gone)"
+   }
+  },
+  {
+   "id": "Q11951029",
+   "walk_m": 298,
+   "layer": 3,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Teatre Tantarantana",
+     "pt": "Teatre Tantarantana",
+     "es": "Teatro Tantarantana"
+    },
+    "en": {
+     "hook": "Julio Álvarez and Víctor Suáñez opened this family theatre in an old garage on 24 October 1992. Where did it move in 1996?",
+     "more": "Carrer de les Flors 22 in the Raval. The first house on Carrer Tantarantana held about 75 on wooden benches."
+    },
+    "pt": {
+     "hook": "Julio Álvarez e Víctor Suáñez abriram este teatro familiar num antigo garagem em 24 de outubro de 1992. Para onde se mudou em 1996?",
+     "more": "Carrer de les Flors 22, no Raval. A primeira casa no Carrer Tantarantana cabia cerca de 75 pessoas em bancos de madeira."
+    },
+    "es": {
+     "hook": "Julio Álvarez y Víctor Suáñez abrieron este teatro familiar en un antiguo garaje el 24 de octubre de 1992. ¿Adónde se mudó en 1996?",
+     "more": "Carrer de les Flors 22, en el Raval. La primera casa en Carrer Tantarantana cabía unas 75 personas en bancos de madera."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Teatre_Tantarantana"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living theatre: confirm still operating at Flors 22 before use"
+   }
+  },
+  {
+   "id": "Q128485657",
+   "walk_m": 299,
+   "layer": 3,
+   "sources_file": "bcn-081.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Bonet",
+     "pt": "Casa-fàbrica Bonet",
+     "es": "Casa-fábrica Bonet"
+    },
+    "en": {
+     "hook": "In 1850 dyer Josep Bonet took a plot in Hort de la Bomba and built Reina Amàlia 35. Who drew the first one-storey house?",
+     "more": "Master builder Jeroni Granell i Barrera in 1851. In 1861 Oleguer Vilageliu added three floors; Bonet sought a steam engine permit in 1852."
+    },
+    "pt": {
+     "hook": "Em 1850 o tintureiro Josep Bonet tomou um lote no Hort de la Bomba e ergueu Reina Amàlia 35. Quem desenhou a primeira casa de um piso?",
+     "more": "O mestre de obras Jeroni Granell i Barrera em 1851. Em 1861 Oleguer Vilageliu acrescentou três andares; Bonet pediu permissão para máquina a vapor em 1852."
+    },
+    "es": {
+     "hook": "En 1850 el tintorero Josep Bonet tomó una parcela en Hort de la Bomba y levantó Reina Amàlia 35. ¿Quién dibujó la primera casa de un piso?",
+     "more": "El maestro de obras Jeroni Granell i Barrera en 1851. En 1861 Oleguer Vilageliu añadió tres pisos; Bonet pidió permiso para máquina de vapor en 1852."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Bonet"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q21903341",
+   "walk_m": 300,
+   "layer": 3,
+   "sources_file": "bcn-009.json",
+   "current": {
+    "title": {
+     "en": "Former Banca Arnús",
+     "pt": "Antiga Banca Arnús",
+     "es": "Antigua Banca Arnús"
+    },
+    "en": {
+     "hook": "Enric Sagnier monumentalised this Plaça de Catalunya–Rambla corner for Banca Arnús in 1925. What bank moved in in 1947?",
+     "more": "Banco Central. Domes articulate the façades of the merged Teresa Maspons and Ignasi Serra houses; the block later became large stores."
+    },
+    "pt": {
+     "hook": "Enric Sagnier monumentalizou esta esquina Plaça de Catalunya–Rambla para a Banca Arnús em 1925. Que banco entrou em 1947?",
+     "more": "O Banco Central. Cúpulas articulam as fachadas das casas Teresa Maspons e Ignasi Serra unidas; o quarteirão depois virou grandes lojas."
+    },
+    "es": {
+     "hook": "Enric Sagnier monumentalizó esta esquina Plaça de Catalunya–Rambla para Banca Arnús en 1925. ¿Qué banco entró en 1947?",
+     "more": "El Banco Central. Las cúpulas articulan las fachadas de las casas Teresa Maspons e Ignasi Serra unidas; el bloque pasó luego a grandes almacenes."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Banc_Central_%28antiga_Banca_Arn%C3%BAs%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q5755362",
+   "walk_m": 305,
+   "layer": 3,
+   "sources_file": "bcn-038.json",
+   "current": {
+    "title": {
+     "en": "Col·legi de Sant Guillem d'Aquitània",
+     "pt": "Colégio de Sant Guillem d'Aquitània",
+     "es": "Colegio de Sant Guillem d'Aquitània"
+    },
+    "en": {
+     "hook": "At Elisabets 12–14 a former Augustinian college now hosts a research centre. Which centre since 1988?",
+     "more": "CIDOB. Founded by shod Augustinians in 1587, the building passed through Misericòrdia, a girls' school, the Women's Culture Institute, and the Theatre Institute."
+    },
+    "pt": {
+     "hook": "No Elisabets 12–14, um antigo colégio agostiniano hoje abriga um centro de pesquisa. Qual centro desde 1988?",
+     "more": "O CIDOB. Fundado pelos agostinianos calçados em 1587, o prédio passou pela Misericòrdia, uma escola de meninas, o Institut de Cultura de la Dona e o Institut del Teatre."
+    },
+    "es": {
+     "hook": "En Elisabets 12–14, un antiguo colegio agustino aloja hoy un centro de investigación. ¿Qué centro desde 1988?",
+     "more": "CIDOB. Fundado por agustinos calzados en 1587, el edificio pasó por Misericòrdia, una escuela de niñas, el Institut de Cultura de la Dona y el Institut del Teatre."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Col%C2%B7legi_de_Sant_Guillem_d%27Aquit%C3%A0nia"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "institution occupant: confirm CIDOB still occupies Elisabets 12–14 before use"
+   }
+  },
+  {
+   "id": "Q11905721",
+   "walk_m": 306,
+   "layer": 3,
+   "sources_file": "bcn-029.json",
+   "current": {
+    "title": {
+     "en": "Convent del Bonsuccés",
+     "pt": "Convento del Bonsuccés",
+     "es": "Convento del Bonsuccés"
+    },
+    "en": {
+     "hook": "Servite friars laid the first stone of this Raval convent in 1626 and consecrated the church to Mare de Déu del Bon Succés in 1635. Who signed the main door?",
+     "more": "Mallorcan sculptor Miquel Perelló, in 1690. The complex is now the Ciutat Vella district council seat."
+    },
+    "pt": {
+     "hook": "Os frades servitas lançaram a primeira pedra deste convento do Raval em 1626 e consagraram a igreja à Mare de Déu del Bon Succés em 1635. Quem assinou a porta principal?",
+     "more": "O escultor mallorquino Miquel Perelló, em 1690. O conjunto é hoje a sede do conselho de distrito de Ciutat Vella."
+    },
+    "es": {
+     "hook": "Los frailes servitas pusieron la primera piedra de este convento del Raval en 1626 y consagraron la iglesia a la Mare de Déu del Bon Succés en 1635. ¿Quién firmó la puerta principal?",
+     "more": "El escultor mallorquín Miquel Perelló, en 1690. El conjunto es hoy la sede del consejo de distrito de Ciutat Vella."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_del_Bonsucc%C3%A9s"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170826",
+   "walk_m": 307,
+   "layer": 3,
+   "sources_file": "bcn-020.json",
+   "current": {
+    "title": {
+     "en": "Fleca Artesana",
+     "pt": "Fleca Artesana",
+     "es": "Fleca Artesana"
+    },
+    "en": {
+     "hook": "Under Casa Pere Bernis on Tallers, a bakery front still shows its founding year in etched glass. Which year?",
+     "more": "1876. A timber canopy on carved uprights spans two round arches; floral etched panels remain on the right. The interior has been fully rebuilt."
+    },
+    "pt": {
+     "hook": "Sob a Casa Pere Bernis em Tallers, a fachada de uma padaria ainda mostra o ano de fundação no vidro gravado. Qual ano?",
+     "more": "1876. Uma marquise de madeira em montantes esculpidos cobre dois arcos de volta perfeita; painéis florais gravados restam à direita. O interior foi todo reformado."
+    },
+    "es": {
+     "hook": "Bajo la Casa Pere Bernis en Tallers, el frente de una panadería aún muestra el año de fundación en vidrio grabado. ¿Qué año?",
+     "more": "1876. Una marquesina de madera sobre montantes tallados cubre dos arcos de medio punto; paneles florales grabados quedan a la derecha. El interior se ha reformado por completo."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Fleca_Artesana_%28carrer_Tallers%2C_Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living bakery: verify Fleca Artesana still trades at Tallers 2 before narrating as open"
+   }
+  },
+  {
+   "id": "Q20104635",
+   "walk_m": 308,
+   "layer": 2,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Gònima",
+     "pt": "Casa-fábrica Gònima",
+     "es": "Casa-fábrica Gònima"
+    },
+    "en": {
+     "hook": "Locals still call Carme 106 Ca l'Erasme. Who bought this indianes house-factory in 1783 and rebuilt it?",
+     "more": "Merchant Erasme de Gònima i Passarell. In 1785 he also sought a factory on Riera Alta with a sgraffito façade; the owner's palace front on Carme is listed BCIL."
+    },
+    "pt": {
+     "hook": "Os locais ainda chamam Carme 106 de Ca l'Erasme. Quem comprou esta casa-fábrica de indianas em 1783 e a reconstruiu?",
+     "more": "O comerciante Erasme de Gònima i Passarell. Em 1785 pediu também uma fábrica na Riera Alta com fachada esgrafitada; o palácio do dono na Carme é BCIL."
+    },
+    "es": {
+     "hook": "Los vecinos aún llaman Ca l'Erasme a Carme 106. ¿Quién compró esta casa-fábrica de indianas en 1783 y la reedificó?",
+     "more": "El comerciante Erasme de Gònima i Passarell. En 1785 pidió también una fábrica en Riera Alta con fachada esgrafiada; el palacio del dueño en Carme es BCIL."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_G%C3%B2nima"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q23855988",
+   "walk_m": 310,
+   "layer": 3,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Farreras",
+     "pt": "Casa Francesc Farreras",
+     "es": "Casa Francesc Farreras"
+    },
+    "en": {
+     "hook": "Antoni Millàs designed three united blocks on Gran Via 536–542 and Villarroel in 1902. How do the flats share access?",
+     "more": "One communal stair at the parcel centre. The Gran Via front is the most regular, two symmetric halves."
+    },
+    "pt": {
+     "hook": "Antoni Millàs projetou três blocos unidos na Gran Via 536–542 e Villarroel em 1902. Como os apartamentos partilham o acesso?",
+     "more": "Uma escada comunitária no centro do lote. A fachada da Gran Via é a mais regular, duas metades simétricas."
+    },
+    "es": {
+     "hook": "Antoni Millàs proyectó tres bloques unidos en Gran Via 536–542 y Villarroel en 1902. ¿Cómo comparten el acceso los pisos?",
+     "more": "Una escalera comunitaria en el centro de la parcela. La fachada de la Gran Via es la más regular, dos mitades simétricas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Farreras"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q124256742",
+   "walk_m": 310,
+   "layer": 3,
+   "sources_file": "bcn-077.json",
+   "current": {
+    "title": {
+     "en": "Casa Pau Tresmots",
+     "pt": "Casa Pau Tresmots",
+     "es": "Casa Pau Tresmots"
+    },
+    "en": {
+     "hook": "On Sant Pacià 23 a recent façade job wiped original sgraffiti and put copies in another technique. Who first bought this new-street plot?",
+     "more": "Gabriel Reynés leased land from mason Anton Xarrié in 1797, then ceded it in 1803 to his father and wax-chandler brother for subdivision."
+    },
+    "pt": {
+     "hook": "No Sant Pacià 23 uma obra recente apagou os esgrafitos originais e pôs cópias noutra técnica. Quem primeiro comprou este lote da rua nova?",
+     "more": "Gabriel Reynés arrendou terreno ao pedreiro Anton Xarrié em 1797 e o cedeu em 1803 ao pai e ao irmão cerieiro para parcelar."
+    },
+    "es": {
+     "hook": "En Sant Pacià 23 una obra reciente borró los esgrafiados originales y puso copias con otra técnica. ¿Quién compró primero este solar de la calle nueva?",
+     "more": "Gabriel Reynés arrendó terreno al albañil Anton Xarrié en 1797 y lo cedió en 1803 a su padre y a su hermano cerero para parcelar."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pau_Tresmots"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170821",
+   "walk_m": 315,
+   "layer": 3,
+   "sources_file": "bcn-083.json",
+   "current": {
+    "title": {
+     "en": "La Confiteria",
+     "pt": "La Confiteria",
+     "es": "La Confitería"
+    },
+    "en": {
+     "hook": "On Sant Pau 128 at Ronda de Sant Pau, this shopfront still shows acid-etched lettering under the balcony slab. What category of interest is it?",
+     "more": "E1, great interest. Metal-and-wood frames, painted glass putti and basement grilles mark one of the Raval's best-preserved confectionery fronts."
+    },
+    "pt": {
+     "hook": "Em Sant Pau 128 na Ronda de Sant Pau, esta fachada ainda mostra letras gravadas a ácido sob a laje da sacada. Que categoria de interesse tem?",
+     "more": "E1, grande interesse. Caixilhos de metal e madeira, anjinhos pintados no vidro e grades do porão marcam uma das frentes de confeitaria mais preservadas do Raval."
+    },
+    "es": {
+     "hook": "En Sant Pau 128 con Ronda de Sant Pau, este frente aún muestra letras al ácido bajo el balcón. ¿Qué categoría de interés tiene?",
+     "more": "E1, gran interés. Bastidores de metal y madera, angelotes pintados en el cristal y rejas del sótano marcan uno de los frentes de confitería mejor conservados del Raval."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/La_Confiteria_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living premises: confirm current use of the historic front before use"
+   }
+  },
+  {
+   "id": "Q47170831",
+   "walk_m": 316,
+   "layer": 3,
+   "sources_file": "bcn-040.json",
+   "current": {
+    "title": {
+     "en": "Herbolari Llansà",
+     "pt": "Herbolari Llansà",
+     "es": "Herbolario Llansà"
+    },
+    "en": {
+     "hook": "At Elisabets 18 a green-and-white wood herbalist still keeps its marble-top counter. When was it founded?",
+     "more": "In 1907 by Ricard Llansà i Claramunt, maternal grandfather of owner Francesca Ubach. It moved here in 1915 from Bou de la Plaça Nova."
+    },
+    "pt": {
+     "hook": "No Elisabets 18 uma herboristeria de madeira verde e branca ainda guarda o balcão de mármore. Quando foi fundada?",
+     "more": "Em 1907 por Ricard Llansà i Claramunt, avô materno da proprietária Francesca Ubach. Veio para cá em 1915 desde o Bou de la Plaça Nova."
+    },
+    "es": {
+     "hook": "En Elisabets 18 una herboristería de madera verde y blanca aún guarda el mostrador de mármol. ¿Cuándo se fundó?",
+     "more": "En 1907 por Ricard Llansà i Claramunt, abuelo materno de la propietaria Francesca Ubach. Se trasladó aquí en 1915 desde el Bou de la Plaça Nova."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Herbolari_Llans%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living herbalist: confirm Llansà is still open at Elisabets 18 before use"
+   }
+  },
+  {
+   "id": "Q47170813",
+   "walk_m": 316,
+   "layer": 3,
+   "sources_file": "bcn-018.json",
+   "current": {
+    "title": {
+     "en": "Casa Pere Bernis",
+     "pt": "Casa Pere Bernis",
+     "es": "Casa Pere Bernis"
+    },
+    "en": {
+     "hook": "On the Rambla–Tallers corner, Pere Bernis asked in 1851 to demolish and rebuild. Who drew the house that became a hotel in 1926?",
+     "more": "Master builder Narcís Nuet. The ground floor is a portico of round arches on a rusticated base; upper balconies shrink as the floors rise."
+    },
+    "pt": {
+     "hook": "Na esquina Rambla–Tallers, Pere Bernis pediu em 1851 para demolir e reconstruir. Quem projetou a casa que virou hotel em 1926?",
+     "more": "O mestre de obras Narcís Nuet. O rés do chão é um pórtico de arcos de volta perfeita sobre base almofadada; os balcões diminuem conforme sobem os andares."
+    },
+    "es": {
+     "hook": "En la esquina Rambla–Tallers, Pere Bernis pidió en 1851 derribar y reedificar. ¿Quién trazó la casa que se convirtió en hotel en 1926?",
+     "more": "El maestro de obras Narcís Nuet. La planta baja es un pórtico de arcos de medio punto sobre basamento almohadillado; los balcones se achican conforme se sube."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pere_Bernis"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "Hotel Lloret: verify the hotel still operates here before narrating as open"
+   }
+  },
+  {
+   "id": "Q63532901",
+   "walk_m": 317,
+   "layer": 2,
+   "sources_file": "bcn-011.json",
+   "current": {
+    "title": {
+     "en": "Banco Español de Crédito building",
+     "pt": "Edifício do Banco Español de Crédito",
+     "es": "Edificio del Banco Español de Crédito"
+    },
+    "en": {
+     "hook": "Another Plaça de Catalunya bank pile from the 1940s. Who built this stone classic for Banesto?",
+     "more": "Eusebi Bona, between 1940 and 1950. A tower of two stacked bodies crowns it; the ground floor alternates pilasters and barred openings in a Mannerist play of pediments above."
+    },
+    "pt": {
+     "hook": "Outro banco de pedra da Plaça de Catalunya nos anos 1940. Quem ergueu este clássico para o Banesto?",
+     "more": "Eusebi Bona, entre 1940 e 1950. Uma torre de dois corpos empilhados o coroa; o rés do chão alterna pilastras e vãos gradeados, com frontões manieristas acima."
+    },
+    "es": {
+     "hook": "Otro banco de piedra de Plaça de Catalunya en los años 1940. ¿Quién levantó este clásico para Banesto?",
+     "more": "Eusebi Bona, entre 1940 y 1950. Una torre de dos cuerpos apilados lo corona; la planta baja alterna pilastras y vanos enrejados, con frontones manieristas arriba."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Edificio_del_Banco_Espa%C3%B1ol_de_Cr%C3%A9dito_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  }
+ ]
+}

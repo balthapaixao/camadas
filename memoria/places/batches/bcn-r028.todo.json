@@ -1,0 +1,479 @@
+{
+ "batch": "bcn-r028",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q48781970",
+   "walk_m": 264,
+   "layer": 2,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Plaça del Pedró",
+     "pt": "Praça del Pedró",
+     "es": "Plaza del Pedró"
+    },
+    "en": {
+     "hook": "This triangular Raval square at Carme and Hospital takes its name from a pedró to Santa Eulàlia. What does tradition say happened here?",
+     "more": "Legend holds she was martyred and crucified on this spot. The square holds the Font de Santa Eulàlia; 2012 works found 5th–7th-century skeletons and medieval convent walls."
+    },
+    "pt": {
+     "hook": "Esta praça triangular do Raval em Carme e Hospital deve o nome a um pedró de Santa Eulàlia. O que a tradição diz que ocorreu aqui?",
+     "more": "A lenda diz que ela foi martirizada e crucificada neste lugar. A praça tem a Font de Santa Eulàlia; obras de 2012 acharam esqueletos dos séculos V–VII e muros de convento medieval."
+    },
+    "es": {
+     "hook": "Esta plaza triangular del Raval en Carme y Hospital debe su nombre a un pedró de Santa Eulàlia. ¿Qué dice la tradición que ocurrió aquí?",
+     "more": "La leyenda dice que fue martirizada y crucificada en este lugar. La plaza tiene la Font de Santa Eulàlia; obras de 2012 hallaron esqueletos de los ss. V–VII y muros de convento medieval."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Pedr%C3%B3",
+     "https://es.wikipedia.org/wiki/Plaza_del_Pedr%C3%B3"
+    ],
+    "confidence": "high (ca/es; legend framed as legend)"
+   }
+  },
+  {
+   "id": "Q47170543",
+   "walk_m": 264,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Casa Pericas",
+     "pt": "Casa Pericas",
+     "es": "Casa Pericas"
+    },
+    "en": {
+     "hook": "At Diagonal and Còrsega, Josep Maria Pericas designed this 1919 family house with two cylindrical tribunes. Where is the main door?",
+     "more": "At the right angle of the Diagonal façade, a round-arched portal with an ornate iron door leading to vestibule and light well."
+    },
+    "pt": {
+     "hook": "Na Diagonal com Còrsega, Josep Maria Pericas projetou esta casa familiar de 1919 com duas tribunas cilíndricas. Onde fica a porta principal?",
+     "more": "No ângulo direito da fachada da Diagonal, portal de arco de meio ponto com porta de ferro ornamentada que leva ao vestíbulo e ao poço de luz."
+    },
+    "es": {
+     "hook": "En Diagonal con Còrsega, Josep Maria Pericas diseñó esta casa familiar de 1919 con dos tribunas cilíndricas. ¿Dónde está la puerta principal?",
+     "more": "En el ángulo derecho de la fachada a Diagonal, portal de arco de medio punto con puerta de hierro ornamentada hacia el vestíbulo y el patio de luces."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pericas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q2472213",
+   "walk_m": 265,
+   "layer": 2,
+   "sources_file": "bcn-084.json",
+   "current": {
+    "title": {
+     "en": "Provença–Diagonal station",
+     "pt": "Estação Provença–Diagonal",
+     "es": "Estación Provença–Diagonal"
+    },
+    "en": {
+     "hook": "Under Diagonal and Provença, FGC and TMB lines share a major hub. How many TMB passengers did Diagonal see in 2024?",
+     "more": "Over 16 million, the second-busiest TMB metro station that year. Provença serves L6, L7 and Vallès suburban trains; Diagonal serves L3 and L5."
+    },
+    "pt": {
+     "hook": "Sob Diagonal e Provença, linhas FGC e TMB compartilham um grande nó. Quantos passageiros TMB a Diagonal teve em 2024?",
+     "more": "Mais de 16 milhões, a segunda estação de metrô TMB mais usada naquele ano. Provença serve L6, L7 e suburbanos do Vallès; Diagonal serve L3 e L5."
+    },
+    "es": {
+     "hook": "Bajo Diagonal y Provença, líneas FGC y TMB comparten un gran nodo. ¿Cuántos viajeros TMB tuvo Diagonal en 2024?",
+     "more": "Más de 16 millones, la segunda estación de metro TMB más usada ese año. Provença sirve L6, L7 y suburbanos del Vallès; Diagonal sirve L3 y L5."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Proven%C3%A7a%E2%80%93Diagonal_station"
+    ],
+    "confidence": "medium (single English source)"
+   }
+  },
+  {
+   "id": "Q114801942",
+   "walk_m": 265,
+   "layer": 3,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Boisselot i Bernareggi",
+     "pt": "Casa-fàbrica Boisselot i Bernareggi",
+     "es": "Casa-fábrica Boisselot i Bernareggi"
+    },
+    "en": {
+     "hook": "At Joaquín Costa 22, piano makers Xavier Boisselot and Francesc Bernareggi raised a five-level house-factory from 1857. Who drew the plans?",
+     "more": "Master builder Felip Ubach, who also designed the rear yards and an 1859 3 CV steam engine install. The partnership re-formed as a limited firm in 1862."
+    },
+    "pt": {
+     "hook": "No Joaquín Costa 22, os fabricantes de pianos Xavier Boisselot e Francesc Bernareggi ergueram uma casa-fábrica de cinco níveis a partir de 1857. Quem desenhou?",
+     "more": "O mestre de obras Felip Ubach, que também projetou os pátios e uma máquina a vapor de 3 CV em 1859. A sociedade se reconstituiu como comanditária em 1862."
+    },
+    "es": {
+     "hook": "En Joaquín Costa 22, los fabricantes de pianos Xavier Boisselot y Francesc Bernareggi levantaron una casa-fábrica de cinco niveles desde 1857. ¿Quién trazó el proyecto?",
+     "more": "El maestro de obras Felip Ubach, que también diseñó las naves traseras y una máquina de vapor de 3 CV en 1859. La sociedad se refundó como comanditaria en 1862."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Boisselot_i_Bernareggi"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19368147",
+   "walk_m": 266,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Piscines Folch i Torres",
+     "pt": "Piscinas Folch i Torres",
+     "es": "Piscinas Folch i Torres"
+    },
+    "en": {
+     "hook": "A sports pool once filled Reina Amàlia 31–33 with a two-storey front of nine openings per floor. What 1790 façade art did Comas note on Carretes 58?",
+     "more": "Louis XVI-style sgraffiti by an orchard-owner turned builder of Sant Pau. Early 20th-century sawmills of Sazatornil and Salazar occupied Reina Amàlia 33 before the pools."
+    },
+    "pt": {
+     "hook": "Uma piscina esportiva houve em Reina Amàlia 31–33 com fachada de dois pisos e nove vãos. Que arte de fachada de 1790 Comas notou em Carretes 58?",
+     "more": "Esgrafitos estilo Luís XVI de um hortelão virado construtor de Sant Pau. No início do século XX as serrarias de Sazatornil e Salazar ocuparam Reina Amàlia 33 antes das piscinas."
+    },
+    "es": {
+     "hook": "Hubo una piscina deportiva en Reina Amàlia 31–33 con fachada de dos pisos y nueve huecos. ¿Qué arte de fachada de 1790 anotó Comas en Carretes 58?",
+     "more": "Esgrafiados estilo Luis XVI de un hortelano vuelto constructor de Sant Pau. A principios del siglo XX los aserraderos de Sazatornil y Salazar ocuparon Reina Amàlia 33 antes de las piscinas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Piscines_Folch_i_Torres"
+    ],
+    "confidence": "medium (single Catalan source; facility gone)"
+   }
+  },
+  {
+   "id": "Q81084279",
+   "walk_m": 267,
+   "layer": 3,
+   "sources_file": "bcn-062.json",
+   "current": {
+    "title": {
+     "en": "Casa Bonaventura Barba",
+     "pt": "Casa Bonaventura Barba",
+     "es": "Casa Bonaventura Barba"
+    },
+    "en": {
+     "hook": "At Joaquim Costa 19 butcher Bonaventura Barba hired master builder Pere Puig after taking the plot in emphyteusis. Which year marks the iron grille?",
+     "more": "1857, between lobby and stair landing. Rafael Sabadell had granted him the parcel in 1855; Puig's project followed in 1856."
+    },
+    "pt": {
+     "hook": "No Joaquim Costa 19 o açougueiro Bonaventura Barba contratou o mestre Pere Puig após o emprazamento. Que ano marca a grade de ferro?",
+     "more": "1857, entre o vestíbulo e o patamar. Rafael Sabadell lhe cedeu a parcela em 1855; o projeto de Puig veio em 1856."
+    },
+    "es": {
+     "hook": "En Joaquim Costa 19 el carnicero Bonaventura Barba encargó al maestro Pere Puig tras el enfiteusis. ¿Qué año marca la reja de hierro?",
+     "more": "1857, entre el vestíbulo y el rellano. Rafael Sabadell le otorgó la parcela en 1855; el proyecto de Puig llegó en 1856."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Barba"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166685",
+   "walk_m": 270,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Casa Rafael Galceran",
+     "pt": "Casa Rafael Galceran",
+     "es": "Casa Rafael Galceran"
+    },
+    "en": {
+     "hook": "At Tallers and Sitges the parcel tip is so sharp the corner almost vanishes. Who designed the house in 1851?",
+     "more": "Master builder Josep Calçada, for Rafael Galceran. A very tall commercial ground floor sits under four housing floors, with stone round arches along the shop front."
+    },
+    "pt": {
+     "hook": "Na Tallers com Sitges a ponta do lote é tão aguda que a esquina quase some. Quem projetou a casa em 1851?",
+     "more": "O mestre Josep Calçada, para Rafael Galceran. Um rés do chão comercial muito alto sustenta quatro andares de moradia, com arcos de meio ponto de pedra na loja."
+    },
+    "es": {
+     "hook": "En Tallers con Sitges la punta de la parcela es tan aguda que la esquina casi desaparece. ¿Quién diseñó la casa en 1851?",
+     "more": "El maestro Josep Calçada, para Rafael Galceran. Una planta baja comercial muy alta sostiene cuatro pisos de viviendas, con arcos de medio punto de piedra en el frente comercial."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Rafael_Galceran"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q2447148",
+   "walk_m": 272,
+   "layer": 2,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Museu Tàpies",
+     "pt": "Museu Tàpies",
+     "es": "Museo Tàpies"
+    },
+    "en": {
+     "hook": "Antoni Tàpies founded this contemporary art centre in 1984; it opened in June 1990. How large is the Tàpies gift?",
+     "more": "More than 360 original works plus about 1,000 prints and artist books from every period, given by the painter and Teresa Tàpies. Until 2024 it was called Fundació Antoni Tàpies."
+    },
+    "pt": {
+     "hook": "Antoni Tàpies fundou este centro de arte contemporânea em 1984; abriu em junho de 1990. Quão grande é o acervo doado?",
+     "more": "Mais de 360 obras originais e cerca de 1.000 gravuras e livros de artista de todos os períodos, doados pelo pintor e por Teresa Tàpies. Até 2024 chamava-se Fundació Antoni Tàpies."
+    },
+    "es": {
+     "hook": "Antoni Tàpies fundó este centro de arte contemporáneo en 1984; abrió en junio de 1990. ¿De qué tamaño es el legado Tàpies?",
+     "more": "Más de 360 obras originales y unos 1.000 grabados y libros de artista de todos los periodos, donados por el pintor y Teresa Tàpies. Hasta 2024 se llamó Fundació Antoni Tàpies."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_T%C3%A0pies"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "museum name: confirm Museu Tàpies branding after 2024 rename"
+   }
+  },
+  {
+   "id": "Q20787811",
+   "walk_m": 274,
+   "layer": 2,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Montaner i Simon Building",
+     "pt": "Edifício Montaner i Simon",
+     "es": "Edificio Montaner i Simon"
+    },
+    "en": {
+     "hook": "This Aragó 255 building is now Museu Tàpies. Which Domènech designed the publishing house that opened here in 1886?",
+     "more": "Lluís Domènech i Montaner, for Ramon de Montaner and Francesc Simon after a December 1879 permit. Works ran 1881–85; the firm closed in 1981 and the City ceded it to the Tàpies foundation."
+    },
+    "pt": {
+     "hook": "Este prédio da Aragó 255 é hoje o Museu Tàpies. Qual Domènech projetou a editora inaugurada aqui em 1886?",
+     "more": "Lluís Domènech i Montaner, para Ramon de Montaner e Francesc Simon após licença de dezembro de 1879. Obras de 1881–85; a firma fechou em 1981 e a prefeitura cedeu-o à fundação Tàpies."
+    },
+    "es": {
+     "hook": "Este edificio de Aragó 255 es hoy el Museu Tàpies. ¿Qué Domènech diseñó la editorial inaugurada aquí en 1886?",
+     "more": "Lluís Domènech i Montaner, para Ramon de Montaner y Francesc Simon tras licencia de diciembre de 1879. Obras de 1881–85; la firma cerró en 1981 y el Ayuntamiento lo cedió a la fundación Tàpies."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_Montaner_i_Simon"
+    ],
+    "confidence": "high (Catalan BCIN entry)"
+   }
+  },
+  {
+   "id": "Q1067140",
+   "walk_m": 275,
+   "layer": 1,
+   "sources_file": "bcn-051.json",
+   "current": {
+    "title": {
+     "en": "Barcelona Museum of Contemporary Art",
+     "pt": "Museu de Arte Contemporânea de Barcelona",
+     "es": "Museo de Arte Contemporáneo de Barcelona"
+    },
+    "en": {
+     "hook": "MACBA opened to the public on 28 November 1995 in Plaça dels Àngels, El Raval. Who designed the building?",
+     "more": "Richard Meier and Partners, recommended by the City Council in 1986. A 1987 foundation and 1988 consortium pushed the museum forward."
+    },
+    "pt": {
+     "hook": "O MACBA abriu ao público em 28 de novembro de 1995 na Plaça dels Àngels, no Raval. Quem projetou o edifício?",
+     "more": "Richard Meier and Partners, recomendados pela Câmara em 1986. Uma fundação de 1987 e um consórcio de 1988 impulsionaram o museu."
+    },
+    "es": {
+     "hook": "El MACBA abrió al público el 28 de noviembre de 1995 en la Plaça dels Àngels, en El Raval. ¿Quién diseñó el edificio?",
+     "more": "Richard Meier and Partners, recomendados por el Ayuntamiento en 1986. Una fundación de 1987 y un consorcio de 1988 impulsaron el museo."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/Barcelona_Museum_of_Contemporary_Art",
+     "https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_Barcelona"
+    ],
+    "confidence": "high (en/es)",
+    "validity": "museum director and programme change: confirm current opening before use"
+   }
+  },
+  {
+   "id": "Q1273818",
+   "walk_m": 279,
+   "layer": 1,
+   "sources_file": "bcn-075.json",
+   "current": {
+    "title": {
+     "en": "EADA Business School",
+     "pt": "EADA Business School",
+     "es": "EADA Business School"
+    },
+    "en": {
+     "hook": "Arturo Alsina and Irene Vázquez founded EADA in Barcelona in 1957 as a management consultancy. When did teaching begin?",
+     "more": "Two years later it added specialist business training, becoming a public limited company in 1967. Degrees are granted with the University of Vic – Central University of Catalonia."
+    },
+    "pt": {
+     "hook": "Arturo Alsina e Irene Vázquez fundaram a EADA em Barcelona em 1957 como consultoria de gestão. Quando começou o ensino?",
+     "more": "Dois anos depois acrescentou formação empresarial especializada e virou sociedade anônima em 1967. Os diplomas vêm com a Universitat de Vic – Universitat Central de Catalunya."
+    },
+    "es": {
+     "hook": "Arturo Alsina e Irene Vázquez fundaron EADA en Barcelona en 1957 como consultoría de gestión. ¿Cuándo empezó la docencia?",
+     "more": "Dos años después añadió formación empresarial especializada y pasó a sociedad anónima en 1967. Los títulos se otorgan con la Universitat de Vic – Universitat Central de Catalunya."
+    },
+    "sources": [
+     "https://en.wikipedia.org/wiki/EADA_Business_School"
+    ],
+    "confidence": "medium (single English source)",
+    "validity": "active school: confirm campus address and access before directing visitors"
+   }
+  },
+  {
+   "id": "Q33125393",
+   "walk_m": 280,
+   "layer": 3,
+   "sources_file": "bcn-077.json",
+   "current": {
+    "title": {
+     "en": "Cine Excelsior",
+     "pt": "Cine Excelsior",
+     "es": "Cine Excelsior"
+    },
+    "en": {
+     "hook": "Gran Via 544 opened as Excelsior on 7 December 1911 with 1,018 seats. How briefly was it renamed Excelso after the Civil War?",
+     "more": "From 17 June to 7 August 1940, then it took the old name again the next day."
+    },
+    "pt": {
+     "hook": "A Gran Via 544 abriu como Excelsior em 7 de dezembro de 1911 com 1.018 lugares. Por quanto tempo se chamou Excelso após a Guerra Civil?",
+     "more": "De 17 de junho a 7 de agosto de 1940; no dia seguinte retomou o nome antigo."
+    },
+    "es": {
+     "hook": "Gran Via 544 abrió como Excelsior el 7 de diciembre de 1911 con 1.018 localidades. ¿Cuánto tiempo se llamó Excelso tras la Guerra Civil?",
+     "more": "Del 17 de junio al 7 de agosto de 1940; al día siguiente recuperó el nombre antiguo."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Excelsior"
+    ],
+    "confidence": "medium (single Catalan source; cinema gone)"
+   }
+  },
+  {
+   "id": "Q20101214",
+   "walk_m": 282,
+   "layer": 2,
+   "sources_file": "bcn-068.json",
+   "current": {
+    "title": {
+     "en": "Sock (Antoni Tàpies)",
+     "pt": "Meia (Antoni Tàpies)",
+     "es": "Calcetín (Antoni Tàpies)"
+    },
+    "en": {
+     "hook": "A 2.75 m sock sculpture sits on the Museu Tàpies terrace. For which hall did Gae Aulenti first ask Tàpies for a piece in 1991?",
+     "more": "The Oval Hall of the Palau Nacional during MNAC works. The first proposal sparked controversy; the foundation later made a smaller version of the white sock pierced by black filaments."
+    },
+    "pt": {
+     "hook": "Uma escultura de meia de 2,75 m fica no terraço do Museu Tàpies. Para qual sala Gae Aulenti pediu uma peça a Tàpies em 1991?",
+     "more": "O Salão Oval do Palau Nacional nas obras do MNAC. A proposta inicial gerou polêmica; a fundação depois fez uma versão menor da meia branca atravessada por filamentos pretos."
+    },
+    "es": {
+     "hook": "Una escultura de calcetín de 2,75 m está en la terraza del Museu Tàpies. ¿Para qué sala Gae Aulenti pidió una pieza a Tàpies en 1991?",
+     "more": "El Salón Oval del Palau Nacional en las obras del MNAC. La propuesta inicial suscitó polémica; la fundación luego hizo una versión menor del calcetín blanco atravesado por filamentos negros."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Calcet%C3%ADn_%28Antoni_T%C3%A0pies%29"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q13405928",
+   "walk_m": 283,
+   "layer": 2,
+   "sources_file": "bcn-005.json",
+   "current": {
+    "title": {
+     "en": "Monument to Francesc Macià",
+     "pt": "Monumento a Francesc Macià",
+     "es": "Monumento a Francesc Macià"
+    },
+    "en": {
+     "hook": "At the south end of Plaça de Catalunya, facing the Rambla, stands Josep Maria Subirachs's monument to Francesc Macià, inaugurated on 25 December 1991.",
+     "more": "Macià (1859–1933) was president of the Generalitat until his death and had proclaimed the Catalan Republic from the Palau de la Generalitat on 14 April 1931. The idea of a monument arose in 1977 with the return of democracy."
+    },
+    "pt": {
+     "hook": "No extremo sul da Plaça de Catalunya, de frente para a Rambla, fica o monumento de Josep Maria Subirachs a Francesc Macià, inaugurado em 25 de dezembro de 1991.",
+     "more": "Macià (1859–1933) foi presidente da Generalitat até a morte e proclamou a República Catalã do Palau de la Generalitat em 14 de abril de 1931. A ideia do monumento surgiu em 1977 com a volta da democracia."
+    },
+    "es": {
+     "hook": "En el extremo sur de la plaza de Cataluña, frente a la Rambla, está el monumento de Josep Maria Subirachs a Francesc Macià, inaugurado el 25 de diciembre de 1991.",
+     "more": "Macià (1859–1933) fue presidente de la Generalitat hasta su muerte y proclamó la República Catalana desde el Palau de la Generalitat el 14 de abril de 1931. La idea del monumento surgió en 1977 con el retorno de la democracia."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Monument_a_Francesc_Maci%C3%A0",
+     "https://es.wikipedia.org/wiki/Monumento_a_Francesc_Maci%C3%A0"
+    ],
+    "confidence": "high",
+    "care": "political figure and Catalan Republic of 1931: serious tone, no guessing question, no political side"
+   }
+  },
+  {
+   "id": "Q19256294",
+   "walk_m": 284,
+   "layer": 3,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Casa Àngel Batlló",
+     "pt": "Casa Àngel Batlló",
+     "es": "Casa Ángel Batlló"
+    },
+    "en": {
+     "hook": "Josep Vilaseca's largest Batlló commission fills Mallorca 253–257, designed 1891 and finished 1896 beside brother Enric's house. How many façades share the block?",
+     "more": "Three dwellings under one composition, with six balcony axes and floral vertical bands rising to ogival crowns."
+    },
+    "pt": {
+     "hook": "A maior encomenda Batlló de Josep Vilaseca preenche Mallorca 253–257, projetada em 1891 e pronta em 1896 ao lado da do irmão Enric. Quantas fachadas partilham o bloco?",
+     "more": "Três moradias sob uma composição, com seis eixos de balcões e faixas florais verticais até coroas ogivais."
+    },
+    "es": {
+     "hook": "El mayor encargo Batlló de Josep Vilaseca llena Mallorca 253–257, proyectado en 1891 y acabado en 1896 junto a la de su hermano Enric. ¿Cuántas fachadas comparten el bloque?",
+     "more": "Tres viviendas bajo una composición, con seis ejes de balcones y franjas florales verticales hasta coronas ojivales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_%C3%80ngel_Batll%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q2723971",
+   "walk_m": 285,
+   "layer": 1,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Font de Canaletes",
+     "pt": "Font de Canaletes",
+     "es": "Fuente de Canaletas"
+    },
+    "en": {
+     "hook": "At the top of the Rambla, Barça fans gather at this cast-iron fountain after wins. What does the pavement tradition say if you drink here?",
+     "more": "That you will return to Barcelona. The present four-spout fountain under a four-light lamp replaced earlier canaletes that once fed from Collserola and later the Montcada mine."
+    },
+    "pt": {
+     "hook": "No alto da Rambla, torcedores do Barça se reúnem nesta fonte de ferro após as vitórias. O que a tradição do chão diz se você beber aqui?",
+     "more": "Que você voltará a Barcelona. A fonte atual de quatro bicos sob um lampião de quatro luzes substituiu canaletes antigas alimentadas por Collserola e depois pela mina de Montcada."
+    },
+    "es": {
+     "hook": "En lo alto de la Rambla, los aficionados del Barça se juntan en esta fuente de hierro tras las victorias. ¿Qué dice la tradición del suelo si bebes aquí?",
+     "more": "Que volverás a Barcelona. La fuente actual de cuatro caños bajo un farol de cuatro luces sustituyó unas canaletas antiguas alimentadas por Collserola y luego por la mina de Montcada."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Font_de_Canaletes",
+     "https://en.wikipedia.org/wiki/Font_de_Canaletes"
+    ],
+    "confidence": "high (ca/en; tradition flagged as tradition)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "batch": "bcn-r028",
+ "pivot": "en",
+ "written": "2026-12-06 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q48781970": {
+   "title": {
+    "en": "Plaça del Pedró",
+    "pt": "Praça del Pedró",
+    "es": "Plaza del Pedró"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This triangle where Carme and Hospital meet is named after a small stone pillar to Santa Eulàlia, who tradition says was martyred here.",
+    "more": "In 2012, works on the square uncovered skeletons from the fifth to the seventh century, and walls of a medieval convent."
+   },
+   "pt": {
+    "hook": "Este triângulo onde a Carme e a Hospital se encontram leva o nome de um pequeno pilar de pedra para Santa Eulàlia, que segundo a tradição foi martirizada aqui.",
+    "more": "Em 2012, obras na praça revelaram esqueletos dos séculos V a VII e muros de um convento medieval."
+   },
+   "es": {
+    "hook": "Este triángulo donde se juntan Carme y Hospital lleva el nombre de un pequeño pilar de piedra dedicado a Santa Eulàlia, que según la tradición fue martirizada aquí.",
+    "more": "En 2012, unas obras en la plaza sacaron a la luz esqueletos de los siglos V al VII y muros de un convento medieval."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_del_Pedr%C3%B3",
+    "https://es.wikipedia.org/wiki/Plaza_del_Pedr%C3%B3"
+   ],
+   "confidence": "high (ca/es; legend framed as legend)"
+  },
+  "Q47170543": {
+   "title": {
+    "en": "Casa Pericas",
+    "pt": "Casa Pericas",
+    "es": "Casa Pericas"
+   },
+   "style": 2,
+   "address": "Avinguda Diagonal / Carrer de Còrsega",
+   "en": {
+    "hook": "Corner of Avinguda Diagonal and Carrer de Còrsega. Josep Maria Pericas designed this family house in 1919, with two round bay windows.",
+    "more": "The main door is on the Diagonal side, a round arch with an ornate iron door that leads into the hall."
+   },
+   "pt": {
+    "hook": "Esquina de Avinguda Diagonal com Carrer de Còrsega. Josep Maria Pericas desenhou esta casa de família em 1919, com duas janelas salientes redondas.",
+    "more": "A porta principal fica do lado da Diagonal, um arco redondo com uma porta de ferro trabalhado que leva ao saguão."
+   },
+   "es": {
+    "hook": "Esquina de Avinguda Diagonal con Carrer de Còrsega. Josep Maria Pericas diseñó esta casa familiar en 1919, con dos tribunas redondas.",
+    "more": "La puerta principal está en el lado de la Diagonal, un arco de medio punto con una puerta de hierro trabajado que lleva al vestíbulo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pericas"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2472213": {
+   "title": {
+    "en": "Provença–Diagonal station",
+    "pt": "Estação Provença–Diagonal",
+    "es": "Estación Provença–Diagonal"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Two stations meet under your feet here, Diagonal for the metro and Provença for the Catalan railways, and together they form one of the city's big hubs.",
+    "more": "In 2024 more than sixteen million people used the Diagonal metro station, the second busiest in the network that year."
+   },
+   "pt": {
+    "hook": "Duas estações se encontram debaixo dos seus pés, Diagonal do metrô e Provença dos trens catalães, e juntas formam um dos grandes nós de transporte da cidade.",
+    "more": "Em 2024, mais de dezesseis milhões de pessoas usaram a estação Diagonal do metrô, a segunda mais movimentada da rede naquele ano."
+   },
+   "es": {
+    "hook": "Bajo tus pies se juntan dos estaciones, Diagonal del metro y Provença de los Ferrocarrils, y juntas forman uno de los grandes nudos de la ciudad.",
+    "more": "En 2024 más de dieciséis millones de personas usaron la estación Diagonal del metro, la segunda con más viajeros de la red ese año."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Proven%C3%A7a%E2%80%93Diagonal_station"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q114801942": {
+   "title": {
+    "en": "Casa-fàbrica Boisselot i Bernareggi",
+    "pt": "Casa-fàbrica Boisselot i Bernareggi",
+    "es": "Casa-fábrica Boisselot i Bernareggi"
+   },
+   "style": 2,
+   "address": "Carrer de Joaquín Costa, 22",
+   "en": {
+    "hook": "Carrer de Joaquín Costa, number 22. Two piano makers, Xavier Boisselot and Francesc Bernareggi, built their house and factory here from 1857.",
+    "more": "The master builder Felip Ubach drew the plans, and in 1859 a small steam engine was installed in the workshops at the back."
+   },
+   "pt": {
+    "hook": "Carrer de Joaquín Costa, número 22. Dois fabricantes de pianos, Xavier Boisselot e Francesc Bernareggi, construíram aqui a casa e a fábrica a partir de 1857.",
+    "more": "O mestre de obras Felip Ubach fez o projeto, e em 1859 uma pequena máquina a vapor foi instalada nas oficinas dos fundos."
+   },
+   "es": {
+    "hook": "Carrer de Joaquín Costa, número 22. Dos fabricantes de pianos, Xavier Boisselot y Francesc Bernareggi, levantaron aquí su casa fábrica a partir de 1857.",
+    "more": "El maestro de obras Felip Ubach hizo los planos, y en 1859 se instaló una pequeña máquina de vapor en los talleres del fondo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Boisselot_i_Bernareggi"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q19368147": {
+   "title": {
+    "en": "Piscines Folch i Torres",
+    "pt": "Piscinas Folch i Torres",
+    "es": "Piscinas Folch i Torres"
+   },
+   "style": 2,
+   "address": "Carrer de la Reina Amàlia, 31-33",
+   "en": {
+    "hook": "Carrer de la Reina Amàlia, numbers 31 to 33. A public swimming pool once stood here, behind a two-storey front with nine openings on each floor.",
+    "more": "Before the pools, early in the twentieth century, this site held sawmills."
+   },
+   "pt": {
+    "hook": "Carrer de la Reina Amàlia, números 31 a 33. Aqui ficava uma piscina pública, atrás de uma fachada de dois andares com nove aberturas em cada um.",
+    "more": "Antes das piscinas, no começo do século XX, o terreno tinha serrarias."
+   },
+   "es": {
+    "hook": "Carrer de la Reina Amàlia, números 31 a 33. Aquí había unas piscinas públicas, detrás de una fachada de dos plantas con nueve aberturas en cada una.",
+    "more": "Antes de las piscinas, a principios del siglo XX, el solar tenía serrerías."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Piscines_Folch_i_Torres"
+   ],
+   "confidence": "medium (single Catalan source; facility gone)"
+  },
+  "Q81084279": {
+   "title": {
+    "en": "Casa Bonaventura Barba",
+    "pt": "Casa Bonaventura Barba",
+    "es": "Casa Bonaventura Barba"
+   },
+   "style": 2,
+   "address": "Carrer de Joaquín Costa, 19",
+   "en": {
+    "hook": "Carrer de Joaquín Costa, number 19. A butcher, Bonaventura Barba, built this house in the 1850s.",
+    "more": "Look at the iron grille between the entrance hall and the stairs. It carries the year it was finished, 1857."
+   },
+   "pt": {
+    "hook": "Carrer de Joaquín Costa, número 19. Um açougueiro, Bonaventura Barba, construiu esta casa nos anos 1850.",
+    "more": "Repare na grade de ferro entre o saguão e a escada. Ela traz o ano em que a casa ficou pronta, 1857."
+   },
+   "es": {
+    "hook": "Carrer de Joaquín Costa, número 19. Un carnicero, Bonaventura Barba, levantó esta casa en los años 1850.",
+    "more": "Fíjate en la reja de hierro entre el vestíbulo y la escalera. Lleva el año en que se terminó, 1857."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Barba"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q47166685": {
+   "title": {
+    "en": "Casa Rafael Galceran",
+    "pt": "Casa Rafael Galceran",
+    "es": "Casa Rafael Galceran"
+   },
+   "style": 2,
+   "address": "Carrer dels Tallers / Carrer de les Sitges",
+   "en": {
+    "hook": "Corner of Carrer dels Tallers and Carrer de les Sitges. The plot here is so sharp that the corner almost disappears.",
+    "more": "The house was designed in 1851 by Josep Calçada. Under four floors of homes there is a very tall shop floor, with round stone arches along the front."
+   },
+   "pt": {
+    "hook": "Esquina de Carrer dels Tallers com Carrer de les Sitges. O terreno aqui é tão pontudo que a esquina quase desaparece.",
+    "more": "A casa foi desenhada em 1851 por Josep Calçada. Embaixo de quatro andares de moradias há um térreo comercial muito alto, com arcos redondos de pedra ao longo da fachada."
+   },
+   "es": {
+    "hook": "Esquina de Carrer dels Tallers con Carrer de les Sitges. El solar es tan puntiagudo que la esquina casi desaparece.",
+    "more": "La casa la diseñó en 1851 Josep Calçada. Bajo cuatro pisos de viviendas hay una planta baja comercial muy alta, con arcos de piedra de medio punto a lo largo de la fachada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Rafael_Galceran"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2447148": {
+   "title": {
+    "en": "Museu Tàpies",
+    "pt": "Museu Tàpies",
+    "es": "Museo Tàpies"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The painter Antoni Tàpies founded this art centre in 1984, and it opened in June 1990.",
+    "more": "He and his wife Teresa gave it more than three hundred and sixty original works, plus about a thousand prints and artist books. Until 2024 it was called the Fundació Antoni Tàpies."
+   },
+   "pt": {
+    "hook": "O pintor Antoni Tàpies fundou este centro de arte em 1984, e ele abriu em junho de 1990.",
+    "more": "Ele e a mulher, Teresa, doaram mais de trezentas e sessenta obras originais, além de cerca de mil gravuras e livros de artista. Até 2024 se chamava Fundació Antoni Tàpies."
+   },
+   "es": {
+    "hook": "El pintor Antoni Tàpies fundó este centro de arte en 1984, y abrió en junio de 1990.",
+    "more": "Él y su mujer, Teresa, le donaron más de trescientas sesenta obras originales y cerca de mil grabados y libros de artista. Hasta 2024 se llamaba Fundació Antoni Tàpies."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_T%C3%A0pies"
+   ],
+   "confidence": "medium (single Spanish source)",
+   "validity": "museum name: confirm Museu Tàpies branding after 2024 rename"
+  },
+  "Q20787811": {
+   "title": {
+    "en": "Montaner i Simon Building",
+    "pt": "Edifício Montaner i Simon",
+    "es": "Edificio Montaner i Simon"
+   },
+   "style": 2,
+   "address": "Carrer d'Aragó, 255",
+   "en": {
+    "hook": "Carrer d'Aragó, number 255. This building was a publishing house, designed by Lluís Domènech i Montaner, and it opened in 1886.",
+    "more": "It was built for the publishers Ramon de Montaner and Francesc Simon. The firm closed in 1981, and the city gave the building to the Tàpies foundation."
+   },
+   "pt": {
+    "hook": "Carrer d'Aragó, número 255. Este prédio era uma editora, desenhada por Lluís Domènech i Montaner, e abriu em 1886.",
+    "more": "Foi construído para os editores Ramon de Montaner e Francesc Simon. A editora fechou em 1981, e a prefeitura cedeu o prédio à fundação Tàpies."
+   },
+   "es": {
+    "hook": "Carrer d'Aragó, número 255. Este edificio era una editorial, diseñada por Lluís Domènech i Montaner, y abrió en 1886.",
+    "more": "Se construyó para los editores Ramon de Montaner y Francesc Simon. La editorial cerró en 1981, y el Ayuntamiento cedió el edificio a la fundación Tàpies."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Edifici_Montaner_i_Simon"
+   ],
+   "confidence": "high (Catalan BCIN entry)"
+  },
+  "Q1067140": {
+   "title": {
+    "en": "Barcelona Museum of Contemporary Art",
+    "pt": "Museu de Arte Contemporânea de Barcelona",
+    "es": "Museo de Arte Contemporáneo de Barcelona"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The city's museum of contemporary art opened here on the 28th of November 1995. The building is by the architect Richard Meier.",
+    "more": "The city chose him in 1986, and a foundation and a public consortium pushed the museum forward in the following years."
+   },
+   "pt": {
+    "hook": "O museu de arte contemporânea da cidade abriu aqui em 28 de novembro de 1995. O prédio é do arquiteto Richard Meier.",
+    "more": "A prefeitura o escolheu em 1986, e uma fundação e um consórcio público levaram o museu adiante nos anos seguintes."
+   },
+   "es": {
+    "hook": "El museo de arte contemporáneo de la ciudad abrió aquí el 28 de noviembre de 1995. El edificio es del arquitecto Richard Meier.",
+    "more": "El Ayuntamiento lo eligió en 1986, y una fundación y un consorcio público impulsaron el museo en los años siguientes."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barcelona_Museum_of_Contemporary_Art",
+    "https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_Barcelona"
+   ],
+   "confidence": "high (en/es)",
+   "validity": "museum director and programme change: confirm current opening before use"
+  },
+  "Q1273818": {
+   "skip": "business school offices, nothing to see or tell on the street"
+  },
+  "Q33125393": {
+   "title": {
+    "en": "Cine Excelsior",
+    "pt": "Cine Excelsior",
+    "es": "Cine Excelsior"
+   },
+   "style": 2,
+   "address": "Gran Via de les Corts Catalanes, 544",
+   "en": {
+    "hook": "Gran Via de les Corts Catalanes, number 544. A cinema called the Excelsior opened here on the 7th of December 1911, with about a thousand seats.",
+    "more": "After the Civil War it was renamed Excelso, but only for a few weeks, from June to August 1940. Then it took its old name back."
+   },
+   "pt": {
+    "hook": "Gran Via de les Corts Catalanes, número 544. Um cinema chamado Excelsior abriu aqui em 7 de dezembro de 1911, com cerca de mil lugares.",
+    "more": "Depois da Guerra Civil foi rebatizado Excelso, mas só por algumas semanas, de junho a agosto de 1940. Depois voltou ao nome antigo."
+   },
+   "es": {
+    "hook": "Gran Via de les Corts Catalanes, número 544. Un cine llamado Excelsior abrió aquí el 7 de diciembre de 1911, con unas mil butacas.",
+    "more": "Después de la Guerra Civil se rebautizó Excelso, pero solo unas semanas, de junio a agosto de 1940. Luego recuperó su nombre."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cine_Excelsior"
+   ],
+   "confidence": "medium (single Catalan source; cinema gone)"
+  },
+  "Q20101214": {
+   "title": {
+    "en": "Sock (Antoni Tàpies)",
+    "pt": "Meia (Antoni Tàpies)",
+    "es": "Calcetín (Antoni Tàpies)"
+   },
+   "style": 2,
+   "en": {
+    "hook": "On the museum terrace there is a giant sock, nearly three metres tall, by Antoni Tàpies.",
+    "more": "It began in 1991, as a proposal for a hall of the national art museum, and it caused a controversy. Later the foundation made this smaller version, a white sock pierced with black threads."
+   },
+   "pt": {
+    "hook": "No terraço do museu há uma meia gigante, de quase três metros, de Antoni Tàpies.",
+    "more": "Ela começou em 1991, como proposta para um salão do museu nacional de arte, e gerou polêmica. Depois a fundação fez esta versão menor, uma meia branca atravessada por fios pretos."
+   },
+   "es": {
+    "hook": "En la terraza del museo hay un calcetín gigante, de casi tres metros, de Antoni Tàpies.",
+    "more": "Empezó en 1991, como propuesta para una sala del museo nacional de arte, y causó polémica. Después la fundación hizo esta versión más pequeña, un calcetín blanco atravesado por hilos negros."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calcet%C3%ADn_%28Antoni_T%C3%A0pies%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q13405928": {
+   "title": {
+    "en": "Monument to Francesc Macià",
+    "pt": "Monumento a Francesc Macià",
+    "es": "Monumento a Francesc Macià"
+   },
+   "style": 2,
+   "en": {
+    "hook": "At the south end of the square, facing the Rambla, stands Subirachs's monument to Francesc Macià, unveiled on Christmas Day 1991.",
+    "more": "Macià was president of the Catalan government until he died in 1933. On the 14th of April 1931 he had proclaimed the Catalan Republic."
+   },
+   "pt": {
+    "hook": "No extremo sul da praça, de frente para a Rambla, fica o monumento de Subirachs a Francesc Macià, inaugurado no dia de Natal de 1991.",
+    "more": "Macià foi presidente do governo catalão até morrer, em 1933. Em 14 de abril de 1931, ele tinha proclamado a República Catalã."
+   },
+   "es": {
+    "hook": "En el extremo sur de la plaza, frente a la Rambla, está el monumento de Subirachs a Francesc Macià, inaugurado el día de Navidad de 1991.",
+    "more": "Macià fue presidente del gobierno catalán hasta su muerte, en 1933. El 14 de abril de 1931 había proclamado la República Catalana."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Monument_a_Francesc_Maci%C3%A0",
+    "https://es.wikipedia.org/wiki/Monumento_a_Francesc_Maci%C3%A0"
+   ],
+   "confidence": "high",
+   "care": "political figure and Catalan Republic of 1931: serious tone, no guessing question, no political side"
+  },
+  "Q19256294": {
+   "title": {
+    "en": "Casa Àngel Batlló",
+    "pt": "Casa Àngel Batlló",
+    "es": "Casa Ángel Batlló"
+   },
+   "style": 2,
+   "address": "Carrer de Mallorca, 253-257",
+   "en": {
+    "hook": "Carrer de Mallorca, numbers 253 to 257. This was Josep Vilaseca's biggest commission for the Batlló family, designed in 1891 and finished in 1896.",
+    "more": "Three homes share one front. Look at the bands of flowers rising up between the balconies to pointed tops."
+   },
+   "pt": {
+    "hook": "Carrer de Mallorca, números 253 a 257. Esta foi a maior encomenda de Josep Vilaseca para a família Batlló, desenhada em 1891 e terminada em 1896.",
+    "more": "Três casas dividem uma só fachada. Repare nas faixas de flores que sobem entre as varandas até terminar em pontas."
+   },
+   "es": {
+    "hook": "Carrer de Mallorca, números 253 a 257. Este fue el mayor encargo de Josep Vilaseca para la familia Batlló, diseñado en 1891 y terminado en 1896.",
+    "more": "Tres viviendas comparten una sola fachada. Fíjate en las franjas de flores que suben entre los balcones hasta rematar en punta."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_%C3%80ngel_Batll%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q2723971": {
+   "title": {
+    "en": "Font de Canaletes",
+    "pt": "Font de Canaletes",
+    "es": "Fuente de Canaletas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This iron fountain at the top of the Rambla is where Barça fans gather after a win. An old saying goes that if you drink from it, you will come back to Barcelona.",
+    "more": "The fountain you see, with four spouts under a four-light lamp, replaced older pipes, the canaletes, that once brought water down from the hills."
+   },
+   "pt": {
+    "hook": "Esta fonte de ferro no alto da Rambla é onde os torcedores do Barça se reúnem depois de uma vitória. Um velho ditado diz que quem bebe dela volta a Barcelona.",
+    "more": "A fonte que você vê, com quatro bicas debaixo de um poste de quatro luzes, substituiu canos antigos, as canaletes, que traziam água das colinas."
+   },
+   "es": {
+    "hook": "Esta fuente de hierro en lo alto de la Rambla es donde se reúnen los aficionados del Barça tras una victoria. Un viejo dicho asegura que quien bebe de ella vuelve a Barcelona.",
+    "more": "La fuente que ves, con cuatro caños bajo una farola de cuatro luces, sustituyó a unas cañerías antiguas, las canaletes, que traían agua de las colinas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_de_Canaletes",
+    "https://en.wikipedia.org/wiki/Font_de_Canaletes"
+   ],
+   "confidence": "high (ca/en; tradition flagged as tradition)"
+  }
+ }
+}
