@@ -947,22 +947,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This manor house from the 1600s and 1700s was first known simply as the houses of Costa do Castelo. Look at the carefully carved stone around its windows and doors.",
-    "more": "It got its present name at the end of the monarchy, in the early twentieth century, when the last counts of Vila Flor bought it and came to live here. It still belongs to them."
+    "hook": "Costa do Castelo, numbers 30 to 42. This manor house from the 1600s and 1700s was first known simply as the houses of Costa do Castelo.",
+    "more": "Look at the carefully carved stone around its windows and doors. It got its present name at the end of the monarchy, in the early twentieth century, when the last counts of Vila Flor bought it and came to live here. It still belongs to them."
    },
    "pt": {
-    "hook": "Este solar dos séculos dezessete e dezoito era conhecido primeiro só como as Casas da Costa do Castelo. Repare na pedra trabalhada em volta das janelas e portas.",
-    "more": "Ganhou o nome atual no fim da monarquia, no começo do século vinte, quando os últimos condes de Vila Flor o compraram e vieram morar aqui. Ainda pertence a eles."
+    "hook": "Costa do Castelo, números 30 a 42. Este solar dos séculos dezessete e dezoito era conhecido primeiro só como as Casas da Costa do Castelo.",
+    "more": "Repare na pedra trabalhada em volta das janelas e portas. Ganhou o nome atual no fim da monarquia, no começo do século vinte, quando os últimos condes de Vila Flor o compraram e vieram morar aqui. Ainda pertence a eles."
    },
    "es": {
-    "hook": "Esta casa señorial de los siglos diecisiete y dieciocho se conocía al principio solo como las casas de la Costa do Castelo. Fíjate en la piedra labrada de ventanas y puertas.",
-    "more": "Tomó su nombre actual al final de la monarquía, a principios del siglo veinte, cuando los últimos condes de Vila Flor la compraron y vinieron a vivir aquí. Todavía les pertenece."
+    "hook": "Costa do Castelo, números 30 a 42. Esta casa señorial de los siglos diecisiete y dieciocho se conocía al principio solo como las casas de la Costa do Castelo.",
+    "more": "Fíjate en la piedra labrada de ventanas y puertas. Tomó su nombre actual al final de la monarquía, a principios del siglo veinte, cuando los últimos condes de Vila Flor la compraron y vinieron a vivir aquí. Todavía les pertenece."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Vila_Flor"
    ],
    "confidence": "medium (single Portuguese source)",
-   "validity": "privately owned palace: do not claim public access without checking"
+   "validity": "privately owned palace: do not claim public access without checking",
+   "address": "Costa do Castelo, 30-42"
   },
   "Q3781561": {
    "skip": "not a walkable place: ancient Roman city of Lisbon as a whole"
@@ -978,21 +979,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "Tradition says this Mouraria church stands where an old chapel stood in the time of the Christian reconquest. The parish church rose here in the early thirteenth century.",
-    "more": "It is one of the rare buildings in Lisbon whose artworks largely escaped the 1755 earthquake. It needs so much care that it was put on the World Monuments Watch list."
+    "hook": "At the top of the Escadinhas de São Cristóvão. Tradition says this Mouraria church stands where an old chapel stood in the time of the Christian reconquest.",
+    "more": "The parish church rose here in the early thirteenth century. It is one of the rare buildings in Lisbon whose artworks largely escaped the 1755 earthquake. It needs so much care that it was put on the World Monuments Watch list."
    },
    "pt": {
-    "hook": "Diz a tradição que esta igreja da Mouraria fica onde havia uma antiga ermida da época da reconquista cristã. A igreja paroquial surgiu aqui no começo do século treze.",
-    "more": "É um dos raros prédios de Lisboa cujas obras de arte escaparam em boa parte ao terremoto de 1755. Precisa de tanto cuidado que entrou na lista do World Monuments Watch."
+    "hook": "No alto das Escadinhas de São Cristóvão. Diz a tradição que esta igreja da Mouraria fica onde havia uma antiga ermida da época da reconquista cristã.",
+    "more": "A igreja paroquial surgiu aqui no começo do século treze. É um dos raros prédios de Lisboa cujas obras de arte escaparam em boa parte ao terremoto de 1755. Precisa de tanto cuidado que entrou na lista do World Monuments Watch."
    },
    "es": {
-    "hook": "Cuenta la tradición que esta iglesia de la Mouraria está donde hubo una antigua ermita de la época de la reconquista cristiana. La iglesia parroquial se levantó aquí a principios del siglo trece.",
-    "more": "Es uno de los raros edificios de Lisboa cuyas obras de arte se salvaron en buena parte del terremoto de 1755. Necesita tanto cuidado que entró en la lista del World Monuments Watch."
+    "hook": "En lo alto de las Escadinhas de São Cristóvão. Cuenta la tradición que esta iglesia de la Mouraria está donde hubo una antigua ermita de la época de la reconquista cristiana.",
+    "more": "La iglesia parroquial se levantó aquí a principios del siglo trece. Es uno de los raros edificios de Lisboa cuyas obras de arte se salvaron en buena parte del terremoto de 1755. Necesita tanto cuidado que entró en la lista del World Monuments Watch."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Crist%C3%B3v%C3%A3o_%28Lisboa%29"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Escadinhas de São Cristóvão (top)"
   },
   "Q742117": {
    "skip": "not a walkable place: historical province of Estremadura"
@@ -1096,15 +1098,15 @@
    },
    "style": 2,
    "en": {
-    "hook": "This museum of fado and the Portuguese guitar opened in 1998 in an old water pumping station, built in 1868.",
+    "hook": "Largo do Chafariz de Dentro. This museum of fado and the Portuguese guitar opened in 1998 in an old water pumping station, built in 1868.",
     "more": "Besides the exhibition, it has a school, a workshop where guitars are made, and a sound archive going back to the early twentieth century. It helped fado's bid to become intangible heritage of humanity, approved in 2011."
    },
    "pt": {
-    "hook": "Este museu do fado e da guitarra portuguesa abriu em 1998 numa antiga estação elevatória de águas, construída em 1868.",
+    "hook": "Largo do Chafariz de Dentro. Este museu do fado e da guitarra portuguesa abriu em 1998 numa antiga estação elevatória de águas, construída em 1868.",
     "more": "Além da exposição, tem uma escola, uma oficina onde se fazem guitarras e um arquivo sonoro com gravações do começo do século vinte. Ajudou na candidatura do fado a patrimônio imaterial da humanidade, aprovada em 2011."
    },
    "es": {
-    "hook": "Este museo del fado y de la guitarra portuguesa abrió en 1998 en una antigua estación de bombeo de agua, construida en 1868.",
+    "hook": "Largo do Chafariz de Dentro. Este museo del fado y de la guitarra portuguesa abrió en 1998 en una antigua estación de bombeo de agua, construida en 1868.",
     "more": "Además de la exposición, tiene una escuela, un taller donde se construyen guitarras y un archivo sonoro con grabaciones de principios del siglo veinte. Ayudó a la candidatura del fado como patrimonio inmaterial de la humanidad, aprobada en 2011."
    },
    "sources": [
@@ -1113,7 +1115,8 @@
     "https://es.wikipedia.org/wiki/Museo_del_Fado"
    ],
    "confidence": "high",
-   "validity": "municipal museum: verify opening hours before narrating a visit"
+   "validity": "municipal museum: verify opening hours before narrating a visit",
+   "address": "Largo do Chafariz de Dentro"
   },
   "Q9630871": {
    "title": {
@@ -1395,22 +1398,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This is one of the oldest convents in Lisbon, founded in 1271 on the city's highest hill. In front of it, a viewpoint looks out over the city and the Tagus.",
+    "hook": "Largo da Graça. This is one of the oldest convents in Lisbon, founded in 1271 on the city's highest hill. In front of it, a viewpoint looks out over the city and the Tagus.",
     "more": "It belonged to the Augustinian hermits and was once their headquarters in Portugal. In 1566 the remains of Afonso de Albuquerque were buried in one of its chapels."
    },
    "pt": {
-    "hook": "Este é um dos conventos mais antigos de Lisboa, fundado em 1271 na colina mais alta da cidade. Na frente dele, um miradouro se abre sobre a cidade e o Tejo.",
+    "hook": "Largo da Graça. Este é um dos conventos mais antigos de Lisboa, fundado em 1271 na colina mais alta da cidade. Na frente dele, um miradouro se abre sobre a cidade e o Tejo.",
     "more": "Ele pertencia aos eremitas de Santo Agostinho e já foi a sede deles em Portugal. Em 1566 os restos de Afonso de Albuquerque foram sepultados numa das capelas."
    },
    "es": {
-    "hook": "Es uno de los conventos más antiguos de Lisboa, fundado en 1271 en la colina más alta de la ciudad. Delante, un mirador se abre sobre la ciudad y el Tajo.",
+    "hook": "Largo da Graça. Es uno de los conventos más antiguos de Lisboa, fundado en 1271 en la colina más alta de la ciudad. Delante, un mirador se abre sobre la ciudad y el Tajo.",
     "more": "Perteneció a los ermitaños de San Agustín y fue su sede en Portugal. En 1566 los restos de Afonso de Albuquerque se enterraron en una de sus capillas."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Gra%C3%A7a_Convent",
     "https://es.wikipedia.org/wiki/Convento_de_Gracia_%28Lisboa%29"
    ],
-   "confidence": "high"
+   "confidence": "high",
+   "address": "Largo da Graça"
   },
   "Q1709719": {
    "title": {
@@ -1574,22 +1578,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This parish was born just after the taking of Lisbon in 1147, in a small chapel for a Virgin brought by English crusaders. Tradition says the first baptism after the conquest was here.",
+    "hook": "Rua Garrett. This parish was born just after the taking of Lisbon in 1147, in a small chapel for a Virgin brought by English crusaders. Tradition says the first baptism after the conquest was here.",
     "more": "The 1755 earthquake wiped out the old church. This one, finished in 1784, mixes late baroque and neoclassical forms, a good example of the city rebuilt after the quake."
    },
    "pt": {
-    "hook": "Esta paróquia nasceu logo após a tomada de Lisboa, em 1147, numa capelinha para uma Virgem dos cruzados ingleses. Diz a tradição que o primeiro batismo depois da conquista foi aqui.",
+    "hook": "Rua Garrett. Esta paróquia nasceu logo após a tomada de Lisboa, em 1147, numa capelinha para uma Virgem dos cruzados ingleses. Diz a tradição que o primeiro batismo depois da conquista foi aqui.",
     "more": "O terremoto de 1755 acabou com a igreja antiga. Esta, terminada em 1784, mistura barroco tardio e neoclássico, um bom exemplo da cidade refeita depois do tremor."
    },
    "es": {
-    "hook": "Esta parroquia nació justo tras la toma de Lisboa en 1147, en una capillita para una Virgen de los cruzados ingleses. Según la tradición, el primer bautizo tras la conquista fue aquí.",
+    "hook": "Rua Garrett. Esta parroquia nació justo tras la toma de Lisboa en 1147, en una capillita para una Virgen de los cruzados ingleses. Según la tradición, el primer bautizo tras la conquista fue aquí.",
     "more": "El terremoto de 1755 acabó con la iglesia antigua. Esta, terminada en 1784, mezcla barroco tardío y neoclásico, un buen ejemplo de la ciudad rehecha tras el temblor."
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Martyrs%2C_Lisbon",
     "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_los_M%C3%A1rtires"
    ],
-   "confidence": "medium (baptism and crusader chapel told as tradition)"
+   "confidence": "medium (baptism and crusader chapel told as tradition)",
+   "address": "Rua Garrett"
   },
   "Q168001": {
    "title": {
@@ -1844,15 +1849,15 @@
    },
    "style": 2,
    "en": {
-    "hook": "This café opened in 1905 to sell real Brazilian coffee, from Minas Gerais. It also sold oil, flour, tea and wine.",
+    "hook": "Rua Garrett, numbers 102 to 122. This café opened in 1905 to sell real Brazilian coffee, from Minas Gerais. It also sold oil, flour, tea and wine.",
     "more": "In the 1920s it became the meeting place of Lisbon's writers and artists, Fernando Pessoa among them. His bronze statue sits outside at a table."
    },
    "pt": {
-    "hook": "Este café abriu em 1905 para vender o verdadeiro café brasileiro, de Minas Gerais. Também vendia azeite, farinha, chá e vinho.",
+    "hook": "Rua Garrett, números 102 a 122. Este café abriu em 1905 para vender o verdadeiro café brasileiro, de Minas Gerais. Também vendia azeite, farinha, chá e vinho.",
     "more": "Nos anos 1920 virou ponto de encontro de escritores e artistas de Lisboa, entre eles Fernando Pessoa. A estátua de bronze dele está lá fora, sentada a uma mesa."
    },
    "es": {
-    "hook": "Este café abrió en 1905 para vender el auténtico café brasileño, de Minas Gerais. También vendía aceite, harina, té y vino.",
+    "hook": "Rua Garrett, números 102 a 122. Este café abrió en 1905 para vender el auténtico café brasileño, de Minas Gerais. También vendía aceite, harina, té y vino.",
     "more": "En los años veinte se convirtió en punto de encuentro de escritores y artistas de Lisboa, entre ellos Fernando Pessoa. Su estatua de bronce está fuera, sentada a una mesa."
    },
    "sources": [
@@ -1861,7 +1866,8 @@
     "https://es.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira"
    ],
    "confidence": "high",
-   "validity": "living café: verify it still operates on Rua Garrett before narrating as open"
+   "validity": "living café: verify it still operates on Rua Garrett before narrating as open",
+   "address": "Rua Garrett, 102-122"
   },
   "Q133501412": {
    "title": {
@@ -1944,22 +1950,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This was one of the first buildings in Portugal made of iron and glass, the new materials of the late nineteenth century. It opened as a market on the seventh of October 1877.",
+    "hook": "Campo de Santa Clara. This was one of the first buildings in Portugal made of iron and glass, the new materials of the late nineteenth century. It opened as a market on the seventh of October 1877.",
     "more": "It was designed by Emiliano Augusto de Bettencourt, an architect of the public works ministry. The floor slopes gently so the water would drain away."
    },
    "pt": {
-    "hook": "Este foi um dos primeiros prédios de Portugal feitos de ferro e vidro, os materiais novos do fim do século dezenove. Abriu como mercado em 7 de outubro de 1877.",
+    "hook": "Campo de Santa Clara. Este foi um dos primeiros prédios de Portugal feitos de ferro e vidro, os materiais novos do fim do século dezenove. Abriu como mercado em 7 de outubro de 1877.",
     "more": "O projeto é de Emiliano Augusto de Bettencourt, arquiteto do ministério das obras públicas. O piso tem uma leve inclinação para a água escorrer."
    },
    "es": {
-    "hook": "Fue uno de los primeros edificios de Portugal hechos de hierro y vidrio, los materiales nuevos de finales del siglo diecinueve. Abrió como mercado el 7 de octubre de 1877.",
+    "hook": "Campo de Santa Clara. Fue uno de los primeros edificios de Portugal hechos de hierro y vidrio, los materiales nuevos de finales del siglo diecinueve. Abrió como mercado el 7 de octubre de 1877.",
     "more": "Lo proyectó Emiliano Augusto de Bettencourt, arquitecto del ministerio de obras públicas. El suelo tiene una ligera pendiente para que el agua escurra."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Mercado_de_Santa_Clara"
    ],
    "confidence": "medium (single Portuguese source)",
-   "validity": "living market building: verify current market use and hours before narrating as open"
+   "validity": "living market building: verify current market use and hours before narrating as open",
+   "address": "Campo de Santa Clara"
   },
   "Q922693": {
    "skip": "institution: European Maritime Safety Agency headquarters, not a walkable place story"
@@ -2104,21 +2111,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "Only the front of this theatre is left. It opened in 1845, and at the end of the nineteenth century it staged some of the first Portuguese revues, the comic musical shows.",
+    "hook": "Rua Nova da Trindade. Only the front of this theatre is left. It opened in 1845, and at the end of the nineteenth century it staged some of the first Portuguese revues, the comic musical shows.",
     "more": "The great actor Francisco Taborda began his career here in 1846. In 1921 a fire destroyed the theatre completely, and one person died."
    },
    "pt": {
-    "hook": "Deste teatro só resta a fachada. Ele abriu em 1845 e, no fim do século dezenove, apresentou algumas das primeiras revistas à portuguesa.",
+    "hook": "Rua Nova da Trindade. Deste teatro só resta a fachada. Ele abriu em 1845 e, no fim do século dezenove, apresentou algumas das primeiras revistas à portuguesa.",
     "more": "O grande ator Francisco Taborda começou a carreira aqui em 1846. Em 1921 um incêndio destruiu o teatro por completo, e uma pessoa morreu."
    },
    "es": {
-    "hook": "De este teatro solo queda la fachada. Abrió en 1845 y, a finales del siglo diecinueve, presentó algunas de las primeras revistas portuguesas, los espectáculos cómicos musicales.",
+    "hook": "Rua Nova da Trindade. De este teatro solo queda la fachada. Abrió en 1845 y, a finales del siglo diecinueve, presentó algunas de las primeras revistas portuguesas, los espectáculos cómicos musicales.",
     "more": "El gran actor Francisco Taborda empezó aquí su carrera en 1846. En 1921 un incendio destruyó el teatro por completo, y murió una persona."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Teatro_Gymnasio"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Rua Nova da Trindade"
   },
   "Q1657876": {
    "title": {
@@ -2128,22 +2136,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This is the church of the Italians. It was built for the many Italian merchants in Lisbon, most of them from Venice and Genoa.",
+    "hook": "Largo do Chiado. This is the church of the Italians. It was built for the many Italian merchants in Lisbon, most of them from Venice and Genoa.",
     "more": "It began as a small chapel by the old Santa Catarina gate. After the 1755 earthquake it was rebuilt by José da Costa e Silva, and it reopened in 1785."
    },
    "pt": {
-    "hook": "Esta é a igreja dos italianos. Foi erguida para os muitos comerciantes italianos de Lisboa, principalmente de Veneza e de Gênova.",
+    "hook": "Largo do Chiado. Esta é a igreja dos italianos. Foi erguida para os muitos comerciantes italianos de Lisboa, principalmente de Veneza e de Gênova.",
     "more": "Ela começou como uma pequena ermida junto à antiga Porta de Santa Catarina. Depois do terremoto de 1755 foi reconstruída por José da Costa e Silva e reabriu em 1785."
    },
    "es": {
-    "hook": "Esta es la iglesia de los italianos. Se levantó para los muchos comerciantes italianos de Lisboa, sobre todo venecianos y genoveses.",
+    "hook": "Largo do Chiado. Esta es la iglesia de los italianos. Se levantó para los muchos comerciantes italianos de Lisboa, sobre todo venecianos y genoveses.",
     "more": "Empezó como una pequeña ermita junto a la antigua Puerta de Santa Catarina. Tras el terremoto de 1755 la reconstruyó José da Costa e Silva, y reabrió en 1785."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Igreja_do_Loreto",
     "https://es.wikipedia.org/wiki/Iglesia_de_Loreto_%28Lisboa%29"
    ],
-   "confidence": "medium (pt and es disagree on early dates; rebuild facts align)"
+   "confidence": "medium (pt and es disagree on early dates; rebuild facts align)",
+   "address": "Largo do Chiado"
   },
   "Q10343917": {
    "title": {
@@ -2177,21 +2186,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This house was built in 1864 on the old grounds of the Trinity convent. Its tiled front was painted by Luís Ferreira, known as Ferreira of the Signboards.",
-    "more": "Six figures stand for Earth, Water, Commerce, Industry, Science and Agriculture, with Masonic symbols among them. Tradition says the artist Rafael Bordalo Pinheiro died here in 1905."
+    "hook": "Rua da Trindade, numbers 26 to 34. This house was built in 1864 on the old grounds of the Trinity convent.",
+    "more": "Its tiled front was painted by Luís Ferreira, known as Ferreira of the Signboards. Six figures stand for Earth, Water, Commerce, Industry, Science and Agriculture, with Masonic symbols among them. Tradition says the artist Rafael Bordalo Pinheiro died here in 1905."
    },
    "pt": {
-    "hook": "Esta casa foi construída em 1864 nos antigos terrenos do Convento da Trindade. A fachada de azulejos foi pintada por Luís Ferreira, conhecido como Ferreira das Tabuletas.",
-    "more": "Seis figuras representam a Terra, a Água, o Comércio, a Indústria, a Ciência e a Agricultura, com símbolos maçônicos no meio. Diz-se que o artista Rafael Bordalo Pinheiro morreu aqui em 1905."
+    "hook": "Rua da Trindade, números 26 a 34. Esta casa foi construída em 1864 nos antigos terrenos do Convento da Trindade.",
+    "more": "A fachada de azulejos foi pintada por Luís Ferreira, conhecido como Ferreira das Tabuletas. Seis figuras representam a Terra, a Água, o Comércio, a Indústria, a Ciência e a Agricultura, com símbolos maçônicos no meio. Diz-se que o artista Rafael Bordalo Pinheiro morreu aqui em 1905."
    },
    "es": {
-    "hook": "Esta casa se construyó en 1864 en los antiguos terrenos del convento de la Trindade. Su fachada de azulejos la pintó Luís Ferreira, conocido como Ferreira das Tabuletas, el de los letreros.",
-    "more": "Seis figuras representan la Tierra, el Agua, el Comercio, la Industria, la Ciencia y la Agricultura, con símbolos masónicos entre ellas. Se dice que el artista Rafael Bordalo Pinheiro murió aquí en 1905."
+    "hook": "Rua da Trindade, números 26 a 34. Esta casa se construyó en 1864 en los antiguos terrenos del convento de la Trindade.",
+    "more": "Su fachada de azulejos la pintó Luís Ferreira, conocido como Ferreira das Tabuletas. Seis figuras representan la Tierra, el Agua, el Comercio, la Industria, la Ciencia y la Agricultura, con símbolos masónicos entre ellas. Se dice que el artista Rafael Bordalo Pinheiro murió aquí en 1905."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Casa_do_Ferreira_das_Tabuletas"
    ],
-   "confidence": "medium (single Portuguese source; Bordalo death as tradition)"
+   "confidence": "medium (single Portuguese source; Bordalo death as tradition)",
+   "address": "Rua da Trindade, 26-34"
   },
   "Q10343973": {
    "title": {
@@ -2358,15 +2368,15 @@
    },
    "style": 2,
    "en": {
-    "hook": "This hall opened on the fourteenth of August 1890 with an operetta, Boccaccio, before the building work was even finished.",
+    "hook": "Rua das Portas de Santo Antão, numbers 92 to 104. This hall opened on the fourteenth of August 1890 with an operetta, Boccaccio, before the building work was even finished.",
     "more": "It is really two buildings joined together: a box-shaped entrance on the street, and behind it a great twelve-sided hall. Its promoters aimed at more than four thousand seats."
    },
    "pt": {
-    "hook": "Esta sala abriu em 14 de agosto de 1890 com uma opereta, Boccaccio, quando as obras ainda nem estavam terminadas.",
+    "hook": "Rua das Portas de Santo Antão, números 92 a 104. Esta sala abriu em 14 de agosto de 1890 com uma opereta, Boccaccio, quando as obras ainda nem estavam terminadas.",
     "more": "Na verdade são dois prédios juntos: uma entrada em forma de caixa na rua e, atrás, uma grande sala de doze lados. Os promotores queriam mais de quatro mil lugares."
    },
    "es": {
-    "hook": "Esta sala abrió el 14 de agosto de 1890 con una opereta, Boccaccio, cuando las obras ni siquiera estaban terminadas.",
+    "hook": "Rua das Portas de Santo Antão, números 92 a 104. Esta sala abrió el 14 de agosto de 1890 con una opereta, Boccaccio, cuando las obras ni siquiera estaban terminadas.",
     "more": "En realidad son dos edificios unidos: una entrada en forma de caja en la calle y, detrás, una gran sala de doce lados. Sus promotores aspiraban a más de cuatro mil localidades."
    },
    "sources": [
@@ -2374,7 +2384,8 @@
     "https://es.wikipedia.org/wiki/Coliseu_dos_Recreios"
    ],
    "confidence": "high",
-   "validity": "living venue: verify Coliseu still presents shows before narrating as open"
+   "validity": "living venue: verify Coliseu still presents shows before narrating as open",
+   "address": "Rua das Portas de Santo Antão, 92-104"
   },
   "Q2676124": {
    "title": {
@@ -2563,21 +2574,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This was a monastery of Bernardine monks, begun in 1591. Its first design is credited to the Italian architect Filippo Terzi.",
+    "hook": "Rua Nova do Desterro. This was a monastery of Bernardine monks, begun in 1591. Its first design is credited to the Italian architect Filippo Terzi.",
     "more": "The order was dissolved in 1834, and the building became the Desterro Hospital. The 1755 earthquake had already wrecked much of it, but a sober front and marble inside survive."
    },
    "pt": {
-    "hook": "Este era um mosteiro dos monges de São Bernardo, começado em 1591. O primeiro projeto é atribuído ao arquiteto italiano Filippo Terzi.",
+    "hook": "Rua Nova do Desterro. Este era um mosteiro dos monges de São Bernardo, começado em 1591. O primeiro projeto é atribuído ao arquiteto italiano Filippo Terzi.",
     "more": "A ordem foi extinta em 1834, e o prédio virou o Hospital do Desterro. O terremoto de 1755 já tinha arruinado boa parte dele, mas restam uma fachada sóbria e mármores lá dentro."
    },
    "es": {
-    "hook": "Era un monasterio de monjes bernardos, empezado en 1591. El primer proyecto se atribuye al arquitecto italiano Filippo Terzi.",
+    "hook": "Rua Nova do Desterro. Era un monasterio de monjes bernardos, empezado en 1591. El primer proyecto se atribuye al arquitecto italiano Filippo Terzi.",
     "more": "La orden se extinguió en 1834, y el edificio pasó a ser el Hospital do Desterro. El terremoto de 1755 ya había arruinado buena parte, pero quedan una fachada sobria y mármoles en el interior."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Convento_de_Nossa_Senhora_do_Desterro_%28Lisboa%29"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Rua Nova do Desterro"
   },
   "Q1092430": {
    "title": {
@@ -2587,21 +2599,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This cinema opened on the twenty-first of September 1927, and it is considered the cinema with the most history in Lisbon.",
+    "hook": "Rua dos Condes. This cinema opened on the twenty-first of September 1927, and it is considered the cinema with the most history in Lisbon.",
     "more": "It was the only theatre in the city with Art Deco touches, above all the decorated frame over its stage. After it closed, the building became flats and a shop, keeping the balconies and that stage front."
    },
    "pt": {
-    "hook": "Este cinema abriu em 21 de setembro de 1927, e é considerado o cinema com mais história de Lisboa.",
+    "hook": "Rua dos Condes. Este cinema abriu em 21 de setembro de 1927, e é considerado o cinema com mais história de Lisboa.",
     "more": "Era a única sala da cidade com toques art déco, principalmente o frontão decorado sobre o palco. Depois de fechar, o prédio virou apartamentos e uma loja, mantendo os balcões e esse frontão."
    },
    "es": {
-    "hook": "Este cine abrió el 21 de septiembre de 1927, y se considera el cine con más historia de Lisboa.",
+    "hook": "Rua dos Condes. Este cine abrió el 21 de septiembre de 1927, y se considera el cine con más historia de Lisboa.",
     "more": "Era la única sala de la ciudad con toques art déco, sobre todo el frontón decorado sobre el escenario. Tras cerrar, el edificio se convirtió en pisos y una tienda, conservando los palcos y ese frontón."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Cinema_Od%C3%A9on"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Rua dos Condes"
   },
   "Q96406468": {
    "title": {
@@ -2685,21 +2698,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "From 1591 until 2007, this old convent took in the sick. In 1856 it officially became part of the São José Hospital.",
+    "hook": "Rua Nova do Desterro. From 1591 until 2007, this old convent took in the sick. In 1856 it officially became part of the São José Hospital.",
     "more": "It had worked as a hospital long before that. In 1750, after a fire at the All Saints Hospital, patients were brought here."
    },
    "pt": {
-    "hook": "De 1591 até 2007, este antigo convento recebeu doentes. Em 1856 passou oficialmente a fazer parte do Hospital de São José.",
+    "hook": "Rua Nova do Desterro. De 1591 até 2007, este antigo convento recebeu doentes. Em 1856 passou oficialmente a fazer parte do Hospital de São José.",
     "more": "Ele já funcionava como hospital muito antes. Em 1750, depois de um incêndio no Hospital de Todos-os-Santos, os doentes foram trazidos para cá."
    },
    "es": {
-    "hook": "De 1591 a 2007, este antiguo convento acogió a enfermos. En 1856 pasó oficialmente a formar parte del Hospital de São José.",
+    "hook": "Rua Nova do Desterro. De 1591 a 2007, este antiguo convento acogió a enfermos. En 1856 pasó oficialmente a formar parte del Hospital de São José.",
     "more": "Ya funcionaba como hospital mucho antes. En 1750, tras un incendio en el Hospital de Todos los Santos, los enfermos fueron traídos aquí."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Hospital_do_Desterro"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Rua Nova do Desterro"
   },
   "Q10378952": {
    "skip": "disappeared theatre: demolished and rebuilt; site now a Hard Rock Café"
@@ -2764,22 +2778,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This tile factory was built between 1849 and 1865 by António da Costa Lamego, where he already had a pottery workshop. Its whole front is covered in tiles.",
+    "hook": "Largo do Intendente, numbers 23 to 27. This tile factory was built between 1849 and 1865 by António da Costa Lamego, where he already had a pottery workshop. Its whole front is covered in tiles.",
     "more": "They were painted by Luís Ferreira, Ferreira of the Signboards, the same artist as the tiled house in the Chiado. Allegories of Commerce and Industry stand beside the door."
    },
    "pt": {
-    "hook": "Esta fábrica de cerâmica foi construída entre 1849 e 1865 por António da Costa Lamego, onde ele já tinha uma olaria. A fachada inteira é coberta de azulejos.",
+    "hook": "Largo do Intendente, números 23 a 27. Esta fábrica de cerâmica foi construída entre 1849 e 1865 por António da Costa Lamego, onde ele já tinha uma olaria. A fachada inteira é coberta de azulejos.",
     "more": "Foram pintados por Luís Ferreira, o Ferreira das Tabuletas, o mesmo artista da casa de azulejos do Chiado. Alegorias do Comércio e da Indústria ladeiam a porta."
    },
    "es": {
-    "hook": "Esta fábrica de cerámica la construyó entre 1849 y 1865 António da Costa Lamego, donde ya tenía un taller de alfarería. Toda su fachada está cubierta de azulejos.",
+    "hook": "Largo do Intendente, números 23 a 27. Esta fábrica de cerámica la construyó entre 1849 y 1865 António da Costa Lamego, donde ya tenía un taller de alfarería. Toda su fachada está cubierta de azulejos.",
     "more": "Los pintó Luís Ferreira, el Ferreira das Tabuletas, el mismo artista de la casa de azulejos del Chiado. Alegorías del Comercio y la Industria flanquean la puerta."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/F%C3%A1brica_de_Cer%C3%A2mica_da_Vi%C3%BAva_Lamego"
    ],
    "confidence": "medium (single Portuguese source)",
-   "validity": "living ceramics firm/shopfront: verify Viúva Lamego still trades here before narrating as open"
+   "validity": "living ceramics firm/shopfront: verify Viúva Lamego still trades here before narrating as open",
+   "address": "Largo do Intendente, 23-27"
   },
   "Q1078864": {
    "title": {
@@ -3044,21 +3059,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This palace was finished in 1747 by João Frederico Ludovice, the architect of the great palace and convent of Mafra. He built it with stone left over from Mafra.",
-    "more": "In its upper floors he used a wooden cage against earthquakes, a technique taught at Mafra. After 1755 the same idea was used to rebuild the whole Baixa."
+    "hook": "Beside the São Pedro de Alcântara viewpoint. This palace was finished in 1747 by João Frederico Ludovice, the architect of the great palace and convent of Mafra.",
+    "more": "He built it with stone left over from Mafra. In its upper floors he used a wooden cage against earthquakes, a technique taught at Mafra. After 1755 the same idea was used to rebuild the whole Baixa."
    },
    "pt": {
-    "hook": "Este palácio foi terminado em 1747 por João Frederico Ludovice, o arquiteto do palácio-convento de Mafra. Ele o construiu com as sobras de pedra das obras de Mafra.",
-    "more": "Nos andares de cima ele usou uma gaiola de madeira contra terremotos, técnica ensinada em Mafra. Depois de 1755, a mesma ideia foi usada para reconstruir toda a Baixa."
+    "hook": "Junto ao Miradouro de São Pedro de Alcântara. Este palácio foi terminado em 1747 por João Frederico Ludovice, o arquiteto do palácio-convento de Mafra.",
+    "more": "Ele o construiu com as sobras de pedra das obras de Mafra. Nos andares de cima ele usou uma gaiola de madeira contra terremotos, técnica ensinada em Mafra. Depois de 1755, a mesma ideia foi usada para reconstruir toda a Baixa."
    },
    "es": {
-    "hook": "Este palacio lo terminó en 1747 João Frederico Ludovice, el arquitecto del palacio convento de Mafra. Lo construyó con la piedra sobrante de las obras de Mafra.",
-    "more": "En los pisos altos usó una jaula de madera contra los terremotos, una técnica que se enseñaba en Mafra. Después de 1755, la misma idea sirvió para reconstruir toda la Baixa."
+    "hook": "Junto al mirador de São Pedro de Alcântara. Este palacio lo terminó en 1747 João Frederico Ludovice, el arquitecto del palacio convento de Mafra.",
+    "more": "Lo construyó con la piedra sobrante de las obras de Mafra. En los pisos altos usó una jaula de madera contra los terremotos, una técnica que se enseñaba en Mafra. Después de 1755, la misma idea sirvió para reconstruir toda la Baixa."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Ludovice"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Miradouro de São Pedro de Alcântara"
   },
   "Q7922575": {
    "title": {
@@ -3270,21 +3286,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This church belonged to the carpenters and stonemasons, under the banner of Saint Joseph. It became a parish church in 1567, on the site of an old chapel.",
+    "hook": "Rua de São José. This church belonged to the carpenters and stonemasons, under the banner of Saint Joseph. It became a parish church in 1567, on the site of an old chapel.",
     "more": "After the 1755 earthquake it was rebuilt following the instructions of the master mason Caetano Tomás. Next door was once the Casa dos Vinte e Quatro."
    },
    "pt": {
-    "hook": "Esta igreja era dos carpinteiros e pedreiros, sob a bandeira de São José. Virou igreja paroquial em 1567, no lugar de uma antiga ermida.",
+    "hook": "Rua de São José. Esta igreja era dos carpinteiros e pedreiros, sob a bandeira de São José. Virou igreja paroquial em 1567, no lugar de uma antiga ermida.",
     "more": "Depois do terremoto de 1755 foi reconstruída segundo as instruções do mestre-pedreiro Caetano Tomás. No prédio ao lado funcionou a Casa dos Vinte e Quatro."
    },
    "es": {
-    "hook": "Esta iglesia era de los carpinteros y canteros, bajo la bandera de San José. Se convirtió en parroquia en 1567, donde había una antigua ermita.",
+    "hook": "Rua de São José. Esta iglesia era de los carpinteros y canteros, bajo la bandera de San José. Se convirtió en parroquia en 1567, donde había una antigua ermita.",
     "more": "Tras el terremoto de 1755 se reconstruyó según las instrucciones del maestro cantero Caetano Tomás. En el edificio de al lado funcionó la Casa dos Vinte e Quatro."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jos%C3%A9_dos_Carpinteiros"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Rua de São José"
   },
   "Q1657860": {
    "title": {
@@ -3342,21 +3359,22 @@
    },
    "style": 2,
    "en": {
-    "hook": "This small romantic garden sits on a terrace in the middle of the square, with exotic trees and a pond with a fountain.",
+    "hook": "Praça da Alegria. This small romantic garden sits on a terrace in the middle of the square, with exotic trees and a pond with a fountain.",
     "more": "On its west side stands a bust of Alfredo Keil, musician, painter and poet. He wrote the music of A Portuguesa, today Portugal's national anthem."
    },
    "pt": {
-    "hook": "Este pequeno jardim romântico fica num socalco no meio da praça, com árvores exóticas e um lago com repuxo.",
+    "hook": "Praça da Alegria. Este pequeno jardim romântico fica num socalco no meio da praça, com árvores exóticas e um lago com repuxo.",
     "more": "No lado poente há um busto de Alfredo Keil, músico, pintor e poeta. Foi ele quem compôs a música de A Portuguesa, o atual hino nacional português."
    },
    "es": {
-    "hook": "Este pequeño jardín romántico está en una terraza en medio de la plaza, con árboles exóticos y un estanque con surtidor.",
+    "hook": "Praça da Alegria. Este pequeño jardín romántico está en una terraza en medio de la plaza, con árboles exóticos y un estanque con surtidor.",
     "more": "En el lado oeste hay un busto de Alfredo Keil, músico, pintor y poeta. Él compuso la música de A Portuguesa, el actual himno nacional portugués."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Jardim_Alfredo_Keil"
    ],
-   "confidence": "medium (single Portuguese source)"
+   "confidence": "medium (single Portuguese source)",
+   "address": "Praça da Alegria"
   },
   "Q10302676": {
    "skip": "disappeared institution: polytechnic closed in 2016; later campus was in Lumiar"
@@ -3432,23 +3450,24 @@
    },
    "style": 2,
    "en": {
-    "hook": "Adolfo de Lima Mayer had this house built from 1899, to designs by the Italian architect Nicola Bigaglia. In 1902 it was the very first building to win the Valmor Prize.",
-    "more": "In 1918 the Spanish government bought it, and it became Spain's embassy. Three years later its garden became the Parque Mayer, the home of Lisbon's revue theatres."
+    "hook": "Rua do Salitre, numbers 1 to 3. Adolfo de Lima Mayer had this house built from 1899, to designs by the Italian architect Nicola Bigaglia.",
+    "more": "In 1902 it was the very first building to win the Valmor Prize. In 1918 the Spanish government bought it, and it became Spain's embassy. Three years later its garden became the Parque Mayer, the home of Lisbon's revue theatres."
    },
    "pt": {
-    "hook": "Adolfo de Lima Mayer mandou construir esta casa a partir de 1899, com projeto do arquiteto italiano Nicola Bigaglia. Em 1902 foi a primeira obra a ganhar o Prêmio Valmor.",
-    "more": "Em 1918 o governo espanhol a comprou, e ela virou a embaixada da Espanha. Três anos depois, o jardim virou o Parque Mayer, a casa do teatro de revista de Lisboa."
+    "hook": "Rua do Salitre, números 1 a 3. Adolfo de Lima Mayer mandou construir esta casa a partir de 1899, com projeto do arquiteto italiano Nicola Bigaglia.",
+    "more": "Em 1902 foi a primeira obra a ganhar o Prêmio Valmor. Em 1918 o governo espanhol a comprou, e ela virou a embaixada da Espanha. Três anos depois, o jardim virou o Parque Mayer, a casa do teatro de revista de Lisboa."
    },
    "es": {
-    "hook": "Adolfo de Lima Mayer hizo construir esta casa desde 1899, con proyecto del arquitecto italiano Nicola Bigaglia. En 1902 fue la primera obra que ganó el Premio Valmor.",
-    "more": "En 1918 la compró el gobierno español, y se convirtió en la embajada de España. Tres años después, su jardín pasó a ser el Parque Mayer, la casa del teatro de revista de Lisboa."
+    "hook": "Rua do Salitre, números 1 a 3. Adolfo de Lima Mayer hizo construir esta casa desde 1899, con proyecto del arquitecto italiano Nicola Bigaglia.",
+    "more": "En 1902 fue la primera obra que ganó el Premio Valmor. En 1918 la compró el gobierno español, y se convirtió en la embajada de España. Tres años después, su jardín pasó a ser el Parque Mayer, la casa del teatro de revista de Lisboa."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Lima_Mayer",
     "https://en.wikipedia.org/wiki/Palacete_Mayer"
    ],
    "confidence": "high",
-   "validity": "diplomatic use: verify Spanish consular/embassy services still occupy the palace before narrating current use"
+   "validity": "diplomatic use: verify Spanish consular/embassy services still occupy the palace before narrating current use",
+   "address": "Rua do Salitre, 1-3"
   },
   "Q10378939": {
    "title": {
@@ -3586,22 +3605,23 @@
    },
    "style": 2,
    "en": {
-    "hook": "This hall opened on the thirty-first of July 1931, designed by Luís Cristino da Silva. It marks the first wave of modern architecture in Portugal.",
+    "hook": "Parque Mayer. This hall opened on the thirty-first of July 1931, designed by Luís Cristino da Silva. It marks the first wave of modern architecture in Portugal.",
     "more": "After a long restoration it reopened in 2016, and won the Valmor Prize that year. It seats four hundred, or about fifteen hundred standing when the seats are pulled back."
    },
    "pt": {
-    "hook": "Esta sala abriu em 31 de julho de 1931, com projeto de Luís Cristino da Silva. Ela marca o primeiro modernismo da arquitetura portuguesa.",
+    "hook": "Parque Mayer. Esta sala abriu em 31 de julho de 1931, com projeto de Luís Cristino da Silva. Ela marca o primeiro modernismo da arquitetura portuguesa.",
     "more": "Depois de uma longa reabilitação reabriu em 2016, e ganhou o Prêmio Valmor naquele ano. Tem quatrocentos lugares sentados, ou cerca de mil e quinhentos em pé quando a plateia se recolhe."
    },
    "es": {
-    "hook": "Esta sala abrió el 31 de julio de 1931, con proyecto de Luís Cristino da Silva. Marca la primera arquitectura moderna de Portugal.",
+    "hook": "Parque Mayer. Esta sala abrió el 31 de julio de 1931, con proyecto de Luís Cristino da Silva. Marca la primera arquitectura moderna de Portugal.",
     "more": "Tras una larga rehabilitación reabrió en 2016, y ganó el Premio Valmor ese año. Tiene cuatrocientas butacas, o unas mil quinientas personas de pie cuando se recoge el patio."
    },
    "sources": [
     "https://pt.wikipedia.org/wiki/Cineteatro_Capit%C3%B3lio"
    ],
    "confidence": "medium (single Portuguese source)",
-   "validity": "living venue: verify Capitólio still presents shows before narrating as open"
+   "validity": "living venue: verify Capitólio still presents shows before narrating as open",
+   "address": "Parque Mayer"
   },
   "Q3516762": {
    "title": {
