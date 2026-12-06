@@ -1,0 +1,480 @@
+{
+ "batch": "bcn-r031",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q15081105",
+   "walk_m": 347,
+   "layer": 1,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa Ramon Mulleras",
+     "pt": "Casa Ramon Mulleras",
+     "es": "Casa Ramon Mulleras"
+    },
+    "en": {
+     "hook": "At Passeig de Gràcia 37 on the Block of Discord, Enric Sagnier remade this 1868 house in a sober neoclassical vein by 1911. How does it stand out from its neighbours?",
+     "more": "Its restraint contrasts with Batlló, Amatller and Lleó Morera next door. Ramon Mulleras commissioned the remodel of Pau Martorell's original."
+    },
+    "pt": {
+     "hook": "No Passeig de Gràcia 37 na Illa de la Discòrdia, Enric Sagnier reformou esta casa de 1868 em chave neoclássica sóbria até 1911. Como se destaca dos vizinhos?",
+     "more": "A sobriedade contrasta com Batlló, Amatller e Lleó Morera ao lado. Ramon Mulleras encomendou a reforma do original de Pau Martorell."
+    },
+    "es": {
+     "hook": "En el Passeig de Gràcia 37 en la Illa de la Discòrdia, Enric Sagnier reformó esta casa de 1868 en clave neoclásica sobria hacia 1911. ¿Cómo se distingue de sus vecinos?",
+     "more": "Su sobriedad contrasta con Batlló, Amatller y Lleó Morera al lado. Ramon Mulleras encargó la reforma del original de Pau Martorell."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Ramon_Mulleras",
+     "https://en.wikipedia.org/wiki/Casa_Mulleras"
+    ],
+    "confidence": "high (ca/en)"
+   }
+  },
+  {
+   "id": "Q19291114",
+   "walk_m": 347,
+   "layer": 2,
+   "sources_file": "bcn-029.json",
+   "current": {
+    "title": {
+     "en": "Homenatge al llibre",
+     "pt": "Homenagem ao livro",
+     "es": "Homenaje al libro"
+    },
+    "en": {
+     "hook": "Joan Brossa's 1994 urban poem on Gran Via by Passeig de Gràcia is a book on a metal half-sphere. What toy inspired it?",
+     "more": "The roly-poly saltamartí. It was meant to rock when people pushed it, but technical and budget limits left the piece static; Josep Pla-Narbona shaped the design."
+    },
+    "pt": {
+     "hook": "O poema urbano de Joan Brossa de 1994 na Gran Via junto ao Passeig de Gràcia é um livro sobre uma semiesfera metálica. Que brinquedo o inspirou?",
+     "more": "O joão-bobo saltamartí. Devia oscilar quando as pessoas o empurrassem, mas limites técnicos e de orçamento deixaram a peça estática; Josep Pla-Narbona deu forma ao desenho."
+    },
+    "es": {
+     "hook": "El poema urbano de Joan Brossa de 1994 en Gran Via junto al Passeig de Gràcia es un libro sobre una semiesfera metálica. ¿Qué juguete lo inspiró?",
+     "more": "El saltamartí. Debía oscilar al empujarlo la gente, pero límites técnicos y de presupuesto dejaron la pieza estática; Josep Pla-Narbona dio forma al diseño."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Homenatge_al_llibre"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q106657252",
+   "walk_m": 348,
+   "layer": 2,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "La Llama Store",
+     "pt": "La Llama Store",
+     "es": "La Llama Store"
+    },
+    "en": {
+     "hook": "Abigail López founded this humour bookshop-gallery in November 2017. Which Monty Python sketch inspired the name?",
+     "more": "«Llamas», where John Cleese speaks Spanish about llamas. Partner Kike García, co-founder of El Mundo Today, runs the social media."
+    },
+    "pt": {
+     "hook": "Abigail López fundou esta livraria-galeria de humor em novembro de 2017. Que sketch do Monty Python inspirou o nome?",
+     "more": "«Llamas», em que John Cleese fala espanhol sobre lhamas. O parceiro Kike García, cofundador de El Mundo Today, cuida das redes."
+    },
+    "es": {
+     "hook": "Abigail López fundó esta librería-galería de humor en noviembre de 2017. ¿Qué sketch de Monty Python inspiró el nombre?",
+     "more": "«Llamas», donde John Cleese habla en español sobre llamas. Su pareja Kike García, cofundador de El Mundo Today, lleva las redes."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/La_llama_store"
+    ],
+    "confidence": "medium (single Spanish source)",
+    "validity": "living shop: confirm still open before use"
+   }
+  },
+  {
+   "id": "Q20104632",
+   "walk_m": 349,
+   "layer": 3,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Estruch",
+     "pt": "Casa-fàbrica Estruch",
+     "es": "Casa-fábrica Estruch"
+    },
+    "en": {
+     "hook": "Reina Amàlia 38 once mixed a corner dwelling on Sant Pau with a multi-storey factory. How did the large garden plot reach Anna Maria Besora?",
+     "more": "After a 1831–32 creditors' auction of Francesc Camó's orchard, Josep Modolell bought it and transferred it to her in good faith."
+    },
+    "pt": {
+     "hook": "O Reina Amàlia 38 misturou habitação na esquina com Sant Pau e uma fábrica de andares. Como o grande horto chegou a Anna Maria Besora?",
+     "more": "Após um leilão de credores de 1831–32 do horto de Francesc Camó, Josep Modolell o comprou e o transferiu a ela de boa-fé."
+    },
+    "es": {
+     "hook": "Reina Amàlia 38 mezcló vivienda en la esquina con Sant Pau y una fábrica de pisos. ¿Cómo llegó el gran huerto a Anna Maria Besora?",
+     "more": "Tras una subasta de acreedores de 1831–32 del huerto de Francesc Camó, Josep Modolell lo compró y se lo traspasó de buena fe."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Estruch"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q20104554",
+   "walk_m": 350,
+   "layer": 1,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Casa Ferran Guardiola",
+     "pt": "Casa Ferran Guardiola",
+     "es": "Casa Ferran Guardiola"
+    },
+    "en": {
+     "hook": "Nicknamed the Chinese House, this Consell de Cent–Muntaner corner mixes Art Déco, Modernisme and Sezession orientalisms. Who built it for whom?",
+     "more": "Valencian architect Joan Francesc Guardiola, with Joan Gordillo, finished it in 1929 for his brother Ferran: one chamfer façade, twin lobbies and fifteen regular vertical axes."
+    },
+    "pt": {
+     "hook": "Apelidada Casa Chinesa, esta esquina Consell de Cent–Muntaner mistura Art Déco, Modernismo e orientalismos Sezession. Quem construiu para quem?",
+     "more": "O arquiteto valenciano Joan Francesc Guardiola, com Joan Gordillo, concluiu-a em 1929 para o irmão Ferran: uma fachada no chaflán, dois vestíbulos e quinze eixos verticais."
+    },
+    "es": {
+     "hook": "Apodada Casa China, esta esquina Consell de Cent–Muntaner mezcla Art Déco, Modernismo y orientalismos Sezession. ¿Quién la hizo y para quién?",
+     "more": "El arquitecto valenciano Joan Francesc Guardiola, con Joan Gordillo, la terminó en 1929 para su hermano Ferran: una fachada en el chaflán, dos vestíbulos y quince ejes verticales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Ferran_Guardiola",
+     "https://es.wikipedia.org/wiki/Casa_Ferran_Guardiola"
+    ],
+    "confidence": "high (ca/es; es gives 1929 completion)"
+   }
+  },
+  {
+   "id": "Q2330791",
+   "walk_m": 352,
+   "layer": 0,
+   "sources_file": "bcn-060.json",
+   "current": {
+    "title": {
+     "en": "Casa Lleó i Morera",
+     "pt": "Casa Lleó i Morera",
+     "es": "Casa Lleó Morera"
+    },
+    "en": {
+     "hook": "At Passeig de Gràcia 35, Domènech i Montaner remade this 1864 house for Francesca Morera; finished 10 March 1905. What prize did it alone win on the Block of Discord?",
+     "more": "The City's 1906 artistic buildings award. It shares Illa de la Discòrdia with Gaudí's Batlló and Puig i Cadafalch's Amatller."
+    },
+    "pt": {
+     "hook": "No Passeig de Gràcia 35, Domènech i Montaner reformou esta casa de 1864 para Francesca Morera; acabada em 10 de março de 1905. Que prêmio só ela ganhou na Illa de la Discòrdia?",
+     "more": "O prêmio de edifícios artísticos da Câmara em 1906. Divide a Illa de la Discòrdia com a Batlló de Gaudí e a Amatller de Puig i Cadafalch."
+    },
+    "es": {
+     "hook": "En el Passeig de Gràcia 35, Domènech i Montaner reformó esta casa de 1864 para Francesca Morera; acabada el 10 de marzo de 1905. ¿Qué premio solo ella ganó en la Illa de la Discòrdia?",
+     "more": "El premio de edificios artísticos del Ayuntamiento de 1906. Comparte la Illa de la Discòrdia con la Batlló de Gaudí y la Amatller de Puig i Cadafalch."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Lle%C3%B3_i_Morera",
+     "https://es.wikipedia.org/wiki/Casa_Lle%C3%B3_Morera",
+     "https://en.wikipedia.org/wiki/Casa_Lle%C3%B3_Morera"
+    ],
+    "confidence": "high (ca/es/en)"
+   }
+  },
+  {
+   "id": "Q16004135",
+   "walk_m": 352,
+   "layer": 2,
+   "sources_file": "bcn-005.json",
+   "current": {
+    "title": {
+     "en": "Barcelona (sculpture)",
+     "pt": "Barcelona (escultura)",
+     "es": "Barcelona (escultura)"
+    },
+    "en": {
+     "hook": "Frederic Marès cast this bronze for Plaça de Catalunya in 1928 as one of four statues for the Catalan provinces. What does the seated woman hold?",
+     "more": "A ship, with arms raised, while she sits on a horse; beside them stands a semi-nude man in a winged helmet with a toothed wheel. It faces Passeig de Gràcia at the square's north-west sector."
+    },
+    "pt": {
+     "hook": "Frederic Marès fundiu este bronze para a Plaça de Catalunya em 1928 como uma das quatro estátuas das províncias catalãs. O que a mulher sentada segura?",
+     "more": "Um navio, com os braços erguidos, enquanto ela senta num cavalo; ao lado fica um homem seminú com capacete alado e uma roda dentada. Olha para o Passeig de Gràcia no setor noroeste da praça."
+    },
+    "es": {
+     "hook": "Frederic Marès fundió este bronce para la plaza de Cataluña en 1928 como una de las cuatro estatuas de las provincias catalanas. ¿Qué sostiene la mujer sentada?",
+     "more": "Un barco, con los brazos alzados, mientras se sienta sobre un caballo; a su lado hay un hombre semidesnudo con casco alado y una rueda dentada. Mira al Passeig de Gràcia en el sector noroeste de la plaza."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Barcelona_%28escultura%29"
+    ],
+    "confidence": "medium (single Spanish source)"
+   }
+  },
+  {
+   "id": "Q122615370",
+   "walk_m": 353,
+   "layer": 3,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Casa Sebastià Anton Pascual",
+     "pt": "Casa Sebastià Anton Pascual",
+     "es": "Casa Sebastià Anton Pascual"
+    },
+    "en": {
+     "hook": "Collector Sebastià Anton Pascual bought the former Elisabets convent house on Xuclà and added a hall for his picture gallery. When did the widow raise two rental floors?",
+     "more": "In 1877, with master of works Jaume Brossa i Mascaró stuccoing the façade and giving balconies stone slabs. Pascual had asked to remodel third-floor balconies in 1872 shortly before his death."
+    },
+    "pt": {
+     "hook": "O colecionador Sebastià Anton Pascual comprou a antiga casa do convento de Elisabets na Xuclà e acrescentou um salão para a pinacoteca. Quando a viúva ergueu dois andares de aluguel?",
+     "more": "Em 1877, com o mestre de obras Jaume Brossa i Mascaró estucando a fachada e dando lajes de pedra aos balcões. Pascual pedira reforma dos balcões do terceiro andar em 1872 pouco antes de morrer."
+    },
+    "es": {
+     "hook": "El coleccionista Sebastià Anton Pascual compró la antigua casa del convento de Elisabets en Xuclà y añadió un salón para su pinacoteca. ¿Cuándo alzó la viuda dos pisos de alquiler?",
+     "more": "En 1877, con el maestro de obras Jaume Brossa i Mascaró estucando la fachada y dando losas de piedra a los balcones. Pascual había pedido reformar balcones del tercer piso en 1872 poco antes de morir."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Sebasti%C3%A0_Anton_Pascual"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q131850326",
+   "walk_m": 353,
+   "layer": 3,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Fàbrica Dotres, Clavé i Fabra",
+     "pt": "Fábrica Dotres, Clavé i Fabra",
+     "es": "Fábrica Dotres, Clavé i Fabra"
+    },
+    "en": {
+     "hook": "Only façades survive of this silk-tulle works on Sant Pau, Reina Amàlia and Carretes. Who bought two orchard plots from Josep Francesc Besora in March 1833?",
+     "more": "Miquel Clavé i Espanya, partnering with Gaspar Dotres after exile ties in Lyon. Clavé, Fabra i Cia held a five-year privilege to import silk-tulle machinery."
+    },
+    "pt": {
+     "hook": "Só fachadas sobrevivem desta fábrica de tule de seda em Sant Pau, Reina Amàlia e Carretes. Quem comprou dois lotes de horta a Josep Francesc Besora em março de 1833?",
+     "more": "Miquel Clavé i Espanya, em sociedade com Gaspar Dotres após laços de exílio em Lyon. Clavé, Fabra i Cia tinha privilégio de cinco anos para importar maquinaria de tule de seda."
+    },
+    "es": {
+     "hook": "Solo sobreviven fachadas de esta fábrica de tul de seda en Sant Pau, Reina Amàlia y Carretes. ¿Quién compró dos parcelas de huerto a Josep Francesc Besora en marzo de 1833?",
+     "more": "Miquel Clavé i Espanya, asociado con Gaspar Dotres tras lazos de exilio en Lyon. Clavé, Fabra i Cia tenía privilegio de cinco años para importar maquinaria de tul de seda."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Dotres%2C_Clav%C3%A9_i_Fabra"
+    ],
+    "confidence": "medium (single Catalan source; façades only)"
+   }
+  },
+  {
+   "id": "Q3813596",
+   "walk_m": 358,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Gaixample",
+     "pt": "Gaixample",
+     "es": "Gaixample"
+    },
+    "en": {
+     "hook": "Gaixample blends gai and Eixample for the late-20th-century gay strip of bars and shops. Which street packs the densest venues?",
+     "more": "Diputació between Aribau and Villarroel, inside the rectangle of Balmes, Gran Via, Comte d'Urgell and Aragó."
+    },
+    "pt": {
+     "hook": "Gaixample mistura gai e Eixample na faixa gay de bares e lojas do fim do século XX. Qual rua concentra mais locais?",
+     "more": "Diputació entre Aribau e Villarroel, no retângulo de Balmes, Gran Via, Comte d'Urgell e Aragó."
+    },
+    "es": {
+     "hook": "Gaixample mezcla gai y Eixample en la franja gay de bares y tiendas de finales del siglo XX. ¿Qué calle concentra más locales?",
+     "more": "Diputació entre Aribau y Villarroel, dentro del rectángulo de Balmes, Gran Via, Comte d'Urgell y Aragó."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Gaixample"
+    ],
+    "confidence": "medium (single Catalan source; informal toponym)",
+    "validity": "venue mix changes: treat as area name, not a venue list"
+   }
+  },
+  {
+   "id": "Q1419892",
+   "walk_m": 359,
+   "layer": 0,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Passeig de Gràcia",
+     "pt": "Passeig de Gràcia",
+     "es": "Paseo de Gracia"
+    },
+    "en": {
+     "hook": "Once the rural Camí de Jesús to independent Gràcia, this boulevard opened in 1827. How wide was it then, and what is it known for now?",
+     "more": "42 metres in 1827 as an aristocratic parade; today's 61-metre section hosts Gaudí and Domènech i Montaner works listed as World Heritage and ranks among Spain's dearest retail streets."
+    },
+    "pt": {
+     "hook": "Antes o Camí de Jesús rural até a Gràcia independente, este bulevar abriu em 1827. Qual a largura então, e pelo que é conhecido hoje?",
+     "more": "42 metros em 1827 como passeio aristocrático; a seção atual de 61 m abriga obras de Gaudí e Domènech i Montaner Patrimônio Mundial e está entre as ruas comerciais mais caras da Espanha."
+    },
+    "es": {
+     "hook": "Antes el rural Camí de Jesús hacia la Gràcia independiente, este bulevar abrió en 1827. ¿Cuánto medía entonces, y por qué destaca hoy?",
+     "more": "42 metros en 1827 como paseo aristocrático; la sección actual de 61 m aloja obras de Gaudí y Domènech i Montaner Patrimonio Mundial y figura entre las calles comerciales más caras de España."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Paseo_de_Gracia",
+     "https://en.wikipedia.org/wiki/Passeig_de_Gr%C3%A0cia"
+    ],
+    "confidence": "high (es/en agree on 1827 width; es adds 61 m and rent ranking)"
+   }
+  },
+  {
+   "id": "Q23851999",
+   "walk_m": 359,
+   "layer": 2,
+   "sources_file": "bcn-079.json",
+   "current": {
+    "title": {
+     "en": "Casa Enric Batlló",
+     "pt": "Casa Enric Batlló",
+     "es": "Casa Enric Batlló"
+    },
+    "en": {
+     "hook": "Vilaseca finished Enric Batlló's Mallorca–Passeig de Gràcia mansion in 1896; iron by Sancristòfol, ceramics by Pujol i Bausis. What hotel opened here in 1986?",
+     "more": "Hotel Monument, after an early-1980s gut for lodging; GERESA has owned it since 1995."
+    },
+    "pt": {
+     "hook": "Vilaseca terminou o palacete de Enric Batlló em Mallorca–Passeig de Gràcia em 1896; ferro de Sancristòfol, cerâmica Pujol i Bausis. Que hotel abriu aqui em 1986?",
+     "more": "Hotel Monument, após reforma do início dos anos 1980 para hospedagem; a GERESA é dona desde 1995."
+    },
+    "es": {
+     "hook": "Vilaseca terminó el palacete de Enric Batlló en Mallorca–Passeig de Gràcia en 1896; hierro de Sancristòfol, cerámica Pujol i Bausis. ¿Qué hotel abrió aquí en 1986?",
+     "more": "Hotel Monument, tras una reforma de inicios de los 1980 para alojamiento; GERESA lo posee desde 1995."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Enric_Batll%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel still operating: verify before sessions"
+   }
+  },
+  {
+   "id": "Q112814580",
+   "walk_m": 361,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Armengol-Capdevila factory",
+     "pt": "Fábrica Armengol-Capdevila",
+     "es": "Fábrica Armengol-Capdevila"
+    },
+    "en": {
+     "hook": "Miquel Capdevila's Riereta house-factory, finished under Joan Vilà with 29 cast-iron columns, was leased to Jaume Armengol in 1842. How did the works end?",
+     "more": "The 18 January 1851 fire that began next door at Capdevila i Mata destroyed all but the boiler room. Armengol's 16 CV Woolf-system engine from Rouen had already sparked a performance lawsuit."
+    },
+    "pt": {
+     "hook": "A casa-fábrica de Miquel Capdevila na Riereta, acabada por Joan Vilà com 29 colunas de ferro, foi alugada a Jaume Armengol em 1842. Como acabou a fábrica?",
+     "more": "O incêndio de 18 de janeiro de 1851 iniciado na vizinha Capdevila i Mata destruiu tudo menos a sala de caldeiras. O vapor Woolf de 16 CV de Rouen já gerara um litígio de rendimento."
+    },
+    "es": {
+     "hook": "La casa-fábrica de Miquel Capdevila en Riereta, acabada por Joan Vilà con 29 columnas de hierro, se alquiló a Jaume Armengol en 1842. ¿Cómo acabó la fábrica?",
+     "more": "El incendio del 18 de enero de 1851 iniciado en la vecina Capdevila i Mata destruyó todo salvo la sala de calderas. El vapor Woolf de 16 CV de Rouen ya había motivado un litigio de rendimiento."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/F%C3%A0brica_Armengol-Capdevila"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q47171109",
+   "walk_m": 362,
+   "layer": 3,
+   "sources_file": "bcn-081.json",
+   "current": {
+    "title": {
+     "en": "Suites Avenue",
+     "pt": "Suites Avenue",
+     "es": "Suites Avenue"
+    },
+    "en": {
+     "hook": "Passeig de Gràcia 83 once held a 1900 Domènech i Estapà house, then the 1959 Edifici Europa offices. Who shaped the hotel façade redesign?",
+     "more": "Toyo Ito, with Toni Olaya (Factoria UDA) and Carles Bassó. The Modernista house for Josepa Trius was demolished in 1959."
+    },
+    "pt": {
+     "hook": "O Passeig de Gràcia 83 já teve uma casa Domènech i Estapà de 1900 e depois os escritórios Edifici Europa de 1959. Quem moldou a fachada do hotel?",
+     "more": "Toyo Ito, com Toni Olaya (Factoria UDA) e Carles Bassó. A casa modernista de Josepa Trius foi demolida em 1959."
+    },
+    "es": {
+     "hook": "Passeig de Gràcia 83 tuvo una casa Domènech i Estapà de 1900 y luego las oficinas Edifici Europa de 1959. ¿Quién dio forma a la fachada del hotel?",
+     "more": "Toyo Ito, con Toni Olaya (Factoria UDA) y Carles Bassó. La casa modernista de Josepa Trius se derribó en 1959."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Suites_Avenue_Luxe"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living hotel: confirm Suites Avenue still operates here before use"
+   }
+  },
+  {
+   "id": "Q112817132",
+   "walk_m": 364,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Vapor Capdevila i Mata",
+     "pt": "Vapor Capdevila i Mata",
+     "es": "Vapor Capdevila i Mata"
+    },
+    "en": {
+     "hook": "Capdevila, Mata and partners raised a steam cotton spinning mill on Riereta and Aurora from 1840. What happened on 18 January 1851?",
+     "more": "A fire that destroyed the factory and spread to neighbouring Armengol. Architect Josep Fontserè had designed the first house-factory; cast-iron columns came from Valentí Esparó. Now housing."
+    },
+    "pt": {
+     "hook": "Capdevila, Mata e sócios ergueram uma fiação a vapor em Riereta e Aurora desde 1840. O que ocorreu em 18 de janeiro de 1851?",
+     "more": "Um incêndio que destruiu a fábrica e se espalhou à vizinha Armengol. Josep Fontserè projetara a primeira casa-fábrica; colunas de ferro de Valentí Esparó. Hoje são moradias."
+    },
+    "es": {
+     "hook": "Capdevila, Mata y socios alzaron una hilatura a vapor en Riereta y Aurora desde 1840. ¿Qué ocurrió el 18 de enero de 1851?",
+     "more": "Un incendio que destruyó la fábrica y se propagó a la vecina Armengol. Josep Fontserè proyectó la primera casa-fábrica; columnas de hierro de Valentí Esparó. Hoy son viviendas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Vapor_Capdevila_i_Mata"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q33230354",
+   "walk_m": 366,
+   "layer": 3,
+   "sources_file": "bcn-076.json",
+   "current": {
+    "title": {
+     "en": "Cine Fantasio",
+     "pt": "Cine Fantasio",
+     "es": "Cine Fantasio"
+    },
+    "en": {
+     "hook": "Passeig de Gràcia 69 opened as Fantasio on 4 April 1931 under Luis Cabezas. What comfort made it famous in summer?",
+     "more": "Air conditioning rare for cinemas then. In 1963 Spain premiered Orson Welles's The Trial here; Balañá later fitted 812 seats."
+    },
+    "pt": {
+     "hook": "O Passeig de Gràcia 69 abriu como Fantasio em 4 de abril de 1931 sob Luis Cabezas. Que conforto o fez famoso no verão?",
+     "more": "Ar-condicionado raro nos cinemas da época. Em 1963 estreou na Espanha O processo de Orson Welles; Balañá depois deixou 812 lugares."
+    },
+    "es": {
+     "hook": "Passeig de Gràcia 69 abrió como Fantasio el 4 de abril de 1931 bajo Luis Cabezas. ¿Qué confort lo hizo famoso en verano?",
+     "more": "Aire acondicionado poco habitual entonces. En 1963 se estrenó en España El proceso de Orson Welles; Balañá dejó luego 812 localidades."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cine_Fantasio"
+    ],
+    "confidence": "medium (single Catalan source; cinema gone)"
+   }
+  }
+ ]
+}

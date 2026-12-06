@@ -1,0 +1,475 @@
+{
+ "batch": "bcn-r032",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q113663625",
+   "walk_m": 369,
+   "layer": 3,
+   "sources_file": "bcn-085.json",
+   "current": {
+    "title": {
+     "en": "Alzina de Mossèn Cinto",
+     "pt": "Alzina de Mossèn Cinto",
+     "es": "Encina de Mossèn Cinto"
+    },
+    "en": {
+     "hook": "Before Palau Robert on Passeig de Gràcia stands a holm oak planted where a century-old tree died in 1908. Who praised the first tree in 1903?",
+     "more": "Poet Jacint Verdaguer (Mossèn Cinto), in a text mourning the rural world vanishing as Barcelona grew. The replacement oak is itself now centenarian."
+    },
+    "pt": {
+     "hook": "Diante do Palau Robert no Passeig de Gràcia há uma azinheira onde uma árvore centenária morreu em 1908. Quem louvou a primeira em 1903?",
+     "more": "O poeta Jacint Verdaguer (Mossèn Cinto), num texto que lamentava o mundo rural sumindo com o crescimento de Barcelona. A azinheira substituta já é centenária."
+    },
+    "es": {
+     "hook": "Ante el Palau Robert en Passeig de Gràcia hay una encina donde un árbol centenario murió en 1908. ¿Quién alabó el primero en 1903?",
+     "more": "El poeta Jacint Verdaguer (Mossèn Cinto), en un texto que lloraba el mundo rural que desaparecía al crecer Barcelona. La encina de reemplazo ya es centenaria."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/L%27alzina_de_Moss%C3%A8n_Cinto"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q4859854",
+   "walk_m": 369,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Barcelona International Centre of Photography",
+     "pt": "Centro Internacional de Fotografia de Barcelona",
+     "es": "Centro Internacional de Fotografía de Barcelona"
+    },
+    "en": {
+     "hook": "Albert Guspi opened the CIFB in October 1978 in the old Balius pasta factory on Carrer de l'Aurora. What still marks the façade?",
+     "more": "A mural by Arranz Bravo and Bartolozzi summarizing photography from Daguerre to Robert Frank and locals like Maspons and Miserachs—restored in 1997, now a Petit paisatge."
+    },
+    "pt": {
+     "hook": "Albert Guspi abriu o CIFB em outubro de 1978 na antiga fábrica Balius no Carrer de l'Aurora. O que ainda marca a fachada?",
+     "more": "Um mural de Arranz Bravo e Bartolozzi que resume a fotografia de Daguerre a Robert Frank e locais como Maspons e Miserachs—restaurado em 1997, hoje Petit paisatge."
+    },
+    "es": {
+     "hook": "Albert Guspi abrió el CIFB en octubre de 1978 en la antigua fábrica Balius del Carrer de l'Aurora. ¿Qué marca aún la fachada?",
+     "more": "Un mural de Arranz Bravo y Bartolozzi que resume la fotografía de Daguerre a Robert Frank y locales como Maspons y Miserachs—restaurado en 1997, hoy Petit paisatge."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Centre_Internacional_de_Fotografia_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Barcelona_International_Centre_of_Photography"
+    ],
+    "confidence": "high (ca/en; centre closed after ~5 years, mural remains)"
+   }
+  },
+  {
+   "id": "Q44611470",
+   "walk_m": 372,
+   "layer": 3,
+   "sources_file": "bcn-021.json",
+   "current": {
+    "title": {
+     "en": "Building of the Royal Academy of Sciences and Arts",
+     "pt": "Edifício da Real Academia de Ciências e Artes",
+     "es": "Edificio de la Real Academia de Ciencias y Artes"
+    },
+    "en": {
+     "hook": "On La Rambla this academy building, catalogued as a national cultural asset, now shares the site with Teatre Poliorama. When did RACAB first settle here?",
+     "more": "In 1786 it took the northern part of the former Jesuit Col·legi de Cordelles in emphyteusis. After that college was demolished, president Julián Casaña asked in 1878 for a reform by Josep Oriol Mestres."
+    },
+    "pt": {
+     "hook": "Nesta Rambla o prédio da academia, bem de interesse nacional, hoje divide o sítio com o Teatre Poliorama. Quando a RACAB se instalou aqui?",
+     "more": "Em 1786 obteve em enfiteuse a parte norte do antigo Col·legi de Cordelles dos jesuítas. Depois do derrube, o presidente Julián Casaña pediu em 1878 a reforma a Josep Oriol Mestres."
+    },
+    "es": {
+     "hook": "En La Rambla este edificio de la academia, bien de interés nacional, comparte el solar con el Teatre Poliorama. ¿Cuándo se instaló aquí la RACAB?",
+     "more": "En 1786 obtuvo en enfiteusis la parte norte del antiguo Col·legi de Cordelles jesuita. Tras el derribo, el presidente Julián Casaña pidió en 1878 la reforma a Josep Oriol Mestres."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_de_la_Reial_Acad%C3%A8mia_de_Ci%C3%A8ncies_i_Arts_de_Barcelona"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "Teatre Poliorama occupancy: verify before naming current theatre use"
+   }
+  },
+  {
+   "id": "Q2094288",
+   "walk_m": 373,
+   "layer": 2,
+   "sources_file": "bcn-082.json",
+   "current": {
+    "title": {
+     "en": "Urgell metro station",
+     "pt": "Estação Urgell",
+     "es": "Estación Urgell"
+    },
+    "en": {
+     "hook": "Under Gran Via between Urgell and Villarroel, this L1 stop opened in 1926 as Urgel. What line section was it part of?",
+     "more": "The first Ferrocarril Metropolità Transversal stretch from Catalunya to Bordeta. Twin side platforms are 88 m long; the name became Urgell in 1982."
+    },
+    "pt": {
+     "hook": "Sob a Gran Via entre Urgell e Villarroel, esta parada da L1 abriu em 1926 como Urgel. De que trecho de linha fazia parte?",
+     "more": "O primeiro trecho do Ferrocarril Metropolità Transversal de Catalunya a Bordeta. As plataformas laterais têm 88 m; o nome passou a Urgell em 1982."
+    },
+    "es": {
+     "hook": "Bajo la Gran Via entre Urgell y Villarroel, esta parada de la L1 abrió en 1926 como Urgel. ¿De qué tramo de línea formaba parte?",
+     "more": "El primer tramo del Ferrocarril Metropolità Transversal de Catalunya a Bordeta. Los andenes laterales miden 88 m; el nombre pasó a Urgell en 1982."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Estaci%C3%B3_d%27Urgell",
+     "https://en.wikipedia.org/wiki/Urgell_station"
+    ],
+    "confidence": "high (ca/en)"
+   }
+  },
+  {
+   "id": "Q112164500",
+   "walk_m": 376,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Lloberas",
+     "pt": "Casa-fábrica Lloberas",
+     "es": "Casa-fábrica Lloberas"
+    },
+    "en": {
+     "hook": "Francesc Lloberas built this Riereta–Aurora cotton spinning house-factory from 1841 with cast-iron columns by Valentí Esparó. How many columns per floor?",
+     "more": "Six per floor, twenty-four in all, under architect Joan Vilà i Geliu. Tenant Francesc Jordà later fitted a 10 CV steam engine; by 1850 two spinners shared the block."
+    },
+    "pt": {
+     "hook": "Francesc Lloberas ergueu esta casa-fábrica de fiação em Riereta–Aurora desde 1841 com colunas de ferro de Valentí Esparó. Quantas colunas por andar?",
+     "more": "Seis por andar, vinte e quatro no total, sob o arquiteto Joan Vilà i Geliu. O inquilino Francesc Jordà instalou depois um vapor de 10 CV; em 1850 dois fiadores dividiam o bloco."
+    },
+    "es": {
+     "hook": "Francesc Lloberas alzó esta casa-fábrica de hilatura en Riereta–Aurora desde 1841 con columnas de hierro de Valentí Esparó. ¿Cuántas columnas por planta?",
+     "more": "Seis por planta, veinticuatro en total, bajo el arquitecto Joan Vilà i Geliu. El inquilino Francesc Jordà instaló luego un vapor de 10 CV; en 1850 dos hiladores compartían el bloque."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Lloberas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3633869",
+   "walk_m": 377,
+   "layer": 2,
+   "sources_file": "bcn-047.json",
+   "current": {
+    "title": {
+     "en": "Bench-lampposts of Passeig de Gràcia",
+     "pt": "Fanais-banco do Passeig de Gràcia",
+     "es": "Farolas-banco del Passeig de Gràcia"
+    },
+    "en": {
+     "hook": "Thirty-two curved trencadís benches along Passeig de Gràcia each sprout an inverted-L wrought-iron lamp. Who designed them in 1906?",
+     "more": "Municipal architect Pere Falqués, cast in Manuel Ballarín's foundry. Each structure actually holds two lamps, one lower on a spiral arm."
+    },
+    "pt": {
+     "hook": "Trinta e dois bancos curvos de trencadís no Passeig de Gràcia cada um nasce um fanal de ferro em L invertido. Quem os desenhou em 1906?",
+     "more": "O arquiteto municipal Pere Falqués, fundidos no ateliê de Manuel Ballarín. Cada estrutura sustenta dois fanais, um mais baixo num braço em espiral."
+    },
+    "es": {
+     "hook": "Treinta y dos bancos curvos de trencadís en el Passeig de Gràcia brotan cada uno una farola de hierro en L invertida. ¿Quién las diseñó en 1906?",
+     "more": "El arquitecto municipal Pere Falqués, fundidas en el taller de Manuel Ballarín. Cada estructura sostiene dos faroles, uno más bajo en un brazo en espiral."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Fanals-banc_del_passeig_de_Gr%C3%A0cia"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q130260618",
+   "walk_m": 379,
+   "layer": 3,
+   "sources_file": "bcn-063.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Bosch i Mas",
+     "pt": "Casa Francesc Bosch i Mas",
+     "es": "Casa Francesc Bosch i Mas"
+    },
+    "en": {
+     "hook": "At Carme 76–80 on Joaquín Costa architect Francesc Bosch remodelled his façade in 1772. What did the 2021 restoration uncover?",
+     "more": "Sgraffiti with Masonic motifs from that period. Later Domènec Solà ran the Escudo de Hierro machine workshop here in 1853."
+    },
+    "pt": {
+     "hook": "No Carme 76–80 na Joaquín Costa o arquiteto Francesc Bosch reformou a fachada em 1772. O que a restauração de 2021 revelou?",
+     "more": "Esgrafitos com motivos maçônicos dessa época. Depois Domènec Solà teve aqui a oficina de máquinas Escudo de Hierro em 1853."
+    },
+    "es": {
+     "hook": "En Carme 76–80 en Joaquín Costa el arquitecto Francesc Bosch reformó la fachada en 1772. ¿Qué descubrió la restauración de 2021?",
+     "more": "Esgrafiados con motivos masónicos de esa época. Luego Domènec Solà tuvo aquí el taller de maquinaria Escudo de Hierro en 1853."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Bosch_i_Mas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q114568138",
+   "walk_m": 386,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Balius",
+     "pt": "Casa-fábrica Balius",
+     "es": "Casa-fábrica Balius"
+    },
+    "en": {
+     "hook": "Andreu Balius, married into the Bonaplata indianes family, raised this neoclassical house-factory on Aurora and Riereta from 1839. What did he steam-power in 1841?",
+     "more": "A 16 CV engine for elastic-gum spinning; in 1846 he won a royal privilege for leather substitutes in rubber with cotton, linen, wool or silk cloth. It pairs with neighbouring Terrés."
+    },
+    "pt": {
+     "hook": "Andreu Balius, ligado à família Bonaplata, ergueu esta casa-fábrica neoclássica em Aurora e Riereta desde 1839. O que moveu a vapor em 1841?",
+     "more": "Um motor de 16 CV para fiação de goma elástica; em 1846 obteve privilégio real para substitutos de couro em borracha com tecidos. Forma conjunto com a vizinha Terrés."
+    },
+    "es": {
+     "hook": "Andreu Balius, emparentado con los Bonaplata, alzó esta casa-fábrica neoclásica en Aurora y Riereta desde 1839. ¿Qué movió a vapor en 1841?",
+     "more": "Un motor de 16 CV para hilatura de goma elástica; en 1846 obtuvo privilegio real para sustitutos del cuero en caucho con tejidos. Forma conjunto con la vecina Terrés."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Balius"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q17623656",
+   "walk_m": 390,
+   "layer": 3,
+   "sources_file": "bcn-078.json",
+   "current": {
+    "title": {
+     "en": "Nou Velòdrom de Barcelona",
+     "pt": "Novo Velódromo de Barcelona",
+     "es": "Nuevo Velódromo de Barcelona"
+    },
+    "en": {
+     "hook": "The Aragó street velodrome between Muntaner and Casanova opened officially on 29 June 1901. How long was the cement-and-wood track?",
+     "more": "250 metres. It hosted cycling and football until 1903 after Bonanova stopped being a bike venue."
+    },
+    "pt": {
+     "hook": "O velódromo da rua Aragó entre Muntaner e Casanova abriu oficialmente em 29 de junho de 1901. Qual era o comprimento da pista de cimento e madeira?",
+     "more": "250 metros. Acolheu ciclismo e futebol até 1903 depois que a Bonanova deixou de ser velódromo."
+    },
+    "es": {
+     "hook": "El velódromo de la calle Aragó entre Muntaner y Casanova abrió oficialmente el 29 de junio de 1901. ¿Cuánto medía la pista de cemento y madera?",
+     "more": "250 metros. Acogió ciclismo y fútbol hasta 1903 tras dejar Bonanova de ser velódromo."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Nou_Vel%C3%B2drom_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Nuevo_Vel%C3%B3dromo_de_Barcelona"
+    ],
+    "confidence": "high (ca + es agree on 1901–1903 and 250 m)"
+   }
+  },
+  {
+   "id": "Q119891359",
+   "walk_m": 390,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Vilella",
+     "pt": "Casa-fábrica Vilella",
+     "es": "Casa-fábrica Vilella"
+    },
+    "en": {
+     "hook": "Cotton maker Esteve Bonardell built a four-storey house-factory at Sant Pacià and Carretes in 1804. Who designed it, and what did it cost?",
+     "more": "Master builder Gaietà Probens with carpenter Dídac Mascaró finished the same year for 9,403 pounds and 8 diners. Bonardell sold it to Pau Milà in 1807; the Riereta works are gone."
+    },
+    "pt": {
+     "hook": "O fabricante Esteve Bonardell ergueu uma casa-fábrica de quatro pisos em Sant Pacià e Carretes em 1804. Quem projetou e quanto custou?",
+     "more": "O mestre de obras Gaietà Probens com o carpinteiro Dídac Mascaró terminou no mesmo ano por 9.403 libras e 8 dinheiros. Bonardell vendeu a Pau Milà em 1807; as obras da Riereta sumiram."
+    },
+    "es": {
+     "hook": "El fabricante Esteve Bonardell alzó una casa-fábrica de cuatro pisos en Sant Pacià y Carretes en 1804. ¿Quién la proyectó y cuánto costó?",
+     "more": "El maestro de obras Gaietà Probens con el carpintero Dídac Mascaró la terminó el mismo año por 9.403 libras y 8 dineros. Bonardell la vendió a Pau Milà en 1807; las obras de Riereta desaparecieron."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilella"
+    ],
+    "confidence": "medium (single Catalan source; demolished)"
+   }
+  },
+  {
+   "id": "Q23817622",
+   "walk_m": 390,
+   "layer": 3,
+   "sources_file": "bcn-005.json",
+   "current": {
+    "title": {
+     "en": "Casa Elena Castellana",
+     "pt": "Casa Elena Castellana",
+     "es": "Casa Elena Castellana"
+    },
+    "en": {
+     "hook": "On Santa Anna, Elena Castellana i Franquesa ordered this house in 1907. Who was the architect?",
+     "more": "Jaume Torres i Grau. It has a ground floor, five storeys and a terrace; five segmental arches on the street, with attached columns and floral capitals that continue into the arch intrados."
+    },
+    "pt": {
+     "hook": "Na Santa Anna, Elena Castellana i Franquesa encomendou esta casa em 1907. Quem foi o arquiteto?",
+     "more": "Jaume Torres i Grau. Tem rés do chão, cinco andares e terraço; cinco arcos rebaixados na rua, com colunas adossadas e capitéis florais que seguem no intradorso dos arcos."
+    },
+    "es": {
+     "hook": "En Santa Anna, Elena Castellana i Franquesa encargó esta casa en 1907. ¿Quién fue el arquitecto?",
+     "more": "Jaume Torres i Grau. Tiene planta baja, cinco pisos y terraza; cinco arcos rebajados a la calle, con columnas adosadas y capiteles florales que siguen en el intradós de los arcos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Elena_Castellana"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q114932896",
+   "walk_m": 390,
+   "layer": 3,
+   "sources_file": "bcn-073.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesca Vilardell",
+     "pt": "Casa Francesca Vilardell",
+     "es": "Casa Francesca Vilardell"
+    },
+    "en": {
+     "hook": "In 1850 Francesca Vilardell bought the Vilella house-factory at auction and rebuilt it from scratch. Who was the architect?",
+     "more": "Josep Buxareu. From the start Rubió i Manresa ran a vulcanised rubber and gutta-percha works here—billiard cushions, pipes and sheet rubber—at Riereta 16."
+    },
+    "pt": {
+     "hook": "Em 1850 Francesca Vilardell comprou a casa-fábrica Vilella em leilão e a reconstruiu do zero. Quem foi o arquiteto?",
+     "more": "Josep Buxareu. Desde o início Rubió i Manresa tinha aqui uma fábrica de borracha vulcanizada e guta-percha—bandas de bilhar, tubos e chapas—na Riereta 16."
+    },
+    "es": {
+     "hook": "En 1850 Francesca Vilardell compró la casa-fábrica Vilella en subasta y la reconstruyó de cero. ¿Quién fue el arquitecto?",
+     "more": "Josep Buxareu. Desde el inicio Rubió i Manresa tuvo aquí una fábrica de caucho vulcanizado y gutapercha—bandas de billar, tubos y plancha—en Riereta 16."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesca_Vilardell"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q3926575",
+   "walk_m": 391,
+   "layer": 2,
+   "sources_file": "bcn-077.json",
+   "current": {
+    "title": {
+     "en": "Quadrat d'Or",
+     "pt": "Quadrat d'Or",
+     "es": "Cuadrado de Oro"
+    },
+    "en": {
+     "hook": "Around Passeig de Gràcia, the Quadrat d'Or packs modernist landmarks from Batlló to La Pedrera. Who coined the name?",
+     "more": "The 1990 Cultural Olympiad exhibition for the 1992 Games; the square sits between Aribau, Passeig de Sant Joan, the Rondes and Diagonal."
+    },
+    "pt": {
+     "hook": "Em torno do Passeig de Gràcia, o Quadrat d'Or concentra marcos modernistas de Batlló à Pedrera. Quem cunhou o nome?",
+     "more": "A exposição da Olimpíada Cultural de 1990 para os Jogos de 1992; o quadrado fica entre Aribau, Passeig de Sant Joan, as Rondas e a Diagonal."
+    },
+    "es": {
+     "hook": "En torno al Passeig de Gràcia, el Quadrat d'Or concentra hitos modernistas de Batlló a La Pedrera. ¿Quién acuñó el nombre?",
+     "more": "La exposición de la Olimpiada Cultural de 1990 para los Juegos de 1992; el cuadrado queda entre Aribau, Passeig de Sant Joan, las Rondas y Diagonal."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Quadrat_d%27Or"
+    ],
+    "confidence": "medium (single Catalan source; informal district label)"
+   }
+  },
+  {
+   "id": "Q114572688",
+   "walk_m": 392,
+   "layer": 3,
+   "sources_file": "bcn-072.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Terrés",
+     "pt": "Casa-fábrica Terrés",
+     "es": "Casa-fábrica Terrés"
+    },
+    "en": {
+     "hook": "Pere Terrés raised this Riereta–Sant Rafael house-factory from 1839 beside Balius, in the same neoclassical triple plan. How powerful was its 1841 steam engine?",
+     "more": "20 CV. After his 1851 suspension of payments, Igualada industrialists Castells bought it in 1852 and formed Castells i Cia for cotton spinning. Part of the block survives."
+    },
+    "pt": {
+     "hook": "Pere Terrés ergueu esta casa-fábrica em Riereta–Sant Rafael desde 1839 junto à Balius, no mesmo plano neoclássico. Qual a potência do vapor de 1841?",
+     "more": "20 CV. Após a suspensão de pagamentos de 1851, industriais de Igualada Castells compraram-na em 1852 e formaram Castells i Cia de fiação. Parte do bloco resta."
+    },
+    "es": {
+     "hook": "Pere Terrés alzó esta casa-fábrica en Riereta–Sant Rafael desde 1839 junto a Balius, en el mismo plan neoclásico. ¿Qué potencia tenía el vapor de 1841?",
+     "more": "20 CV. Tras la suspensión de pagos de 1851, industriales de Igualada Castells la compraron en 1852 y formaron Castells i Cia de hilatura. Parte del bloque sobrevive."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Terr%C3%A9s"
+    ],
+    "confidence": "medium (single Catalan source; partially conserved)"
+   }
+  },
+  {
+   "id": "Q23857223",
+   "walk_m": 397,
+   "layer": 2,
+   "sources_file": "bcn-022.json",
+   "current": {
+    "title": {
+     "en": "Cases Rocamora",
+     "pt": "Cases Rocamora",
+     "es": "Casas Rocamora"
+    },
+    "en": {
+     "hook": "On Passeig de Gràcia and Casp, candle-maker Antoni Rocamora bought three plots that included café and theatre entrances. When did he seek building leave?",
+     "more": "In 1914, for three houses by architect Joaquim Bassegoda. Between 1863 and 1883 the Prado Catalán stood here; Café and Teatre Novedades arrived in 1884."
+    },
+    "pt": {
+     "hook": "No Passeig de Gràcia com Casp, o cerieiro Antoni Rocamora comprou três lotes que incluíam entradas de café e teatro. Quando pediu licença para construir?",
+     "more": "Em 1914, para três casas do arquiteto Joaquim Bassegoda. Entre 1863 e 1883 esteve aqui o Prado Catalán; o Café e o Teatre Novedades chegaram em 1884."
+    },
+    "es": {
+     "hook": "En el Passeig de Gràcia con Casp, el cerero Antoni Rocamora compró tres parcelas que incluían entradas de café y teatro. ¿Cuándo pidió licencia para construir?",
+     "more": "En 1914, para tres casas del arquitecto Joaquim Bassegoda. Entre 1863 y 1883 estuvo aquí el Prado Catalán; el Café y el Teatre Novedades llegaron en 1884."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Rocamora"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170811",
+   "walk_m": 401,
+   "layer": 2,
+   "sources_file": "bcn-081.json",
+   "current": {
+    "title": {
+     "en": "Grup Escolar Collaso i Gil",
+     "pt": "Grup Escolar Collaso i Gil",
+     "es": "Grupo Escolar Collaso i Gil"
+    },
+    "en": {
+     "hook": "Near Sant Pau del Camp, Josep Collaso left one million pesetas in 1926 for a school. Who laid the first stone in 1932?",
+     "more": "Francesc Macià, then president of the Generalitat. Josep Goday designed it from 1931 on the old Sant Pau barracks site, with exposed brick inspired by northern Europe."
+    },
+    "pt": {
+     "hook": "Perto de Sant Pau del Camp, Josep Collaso deixou um milhão de pesetas em 1926 para uma escola. Quem colocou a primeira pedra em 1932?",
+     "more": "Francesc Macià, então presidente da Generalitat. Josep Goday a projetou desde 1931 no solar do quartel de Sant Pau, com tijolo à vista inspirado no norte da Europa."
+    },
+    "es": {
+     "hook": "Cerca de Sant Pau del Camp, Josep Collaso dejó un millón de pesetas en 1926 para una escuela. ¿Quién puso la primera piedra en 1932?",
+     "more": "Francesc Macià, entonces presidente de la Generalitat. Josep Goday la proyectó desde 1931 en el solar del cuartel de Sant Pau, con ladrillo visto inspirado en el norte de Europa."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Grup_Escolar_Collaso_i_Gil"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}
