@@ -1,0 +1,478 @@
+{
+ "batch": "bcn-r064",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q44844296",
+   "walk_m": 1195,
+   "layer": 3,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Palau Nadal",
+     "pt": "Palau Nadal",
+     "es": "Palacio Nadal"
+    },
+    "en": {
+     "hook": "Montcada 14 joins two former plots and has housed the Museu de Cultures del Món since 2015. Who bought the larger house in 1610?",
+     "more": "Knight Rafael de Nadal, for 3,000 pounds. His son Jeroni bought the southern neighbour in 1637, uniting the palace."
+    },
+    "pt": {
+     "hook": "Montcada 14 reúne dois antigos solares e abriga o Museu de Cultures del Món desde 2015. Quem comprou a casa maior em 1610?",
+     "more": "O cavaleiro Rafael de Nadal, por 3.000 libras. O filho Jeroni comprou a vizinha do sul em 1637, unindo o palácio."
+    },
+    "es": {
+     "hook": "Montcada 14 reúne dos antiguos solares y alberga el Museu de Cultures del Món desde 2015. ¿Quién compró la casa mayor en 1610?",
+     "more": "El caballero Rafael de Nadal, por 3.000 libras. Su hijo Jeroni compró la vecina del sur en 1637, uniendo el palacio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Nadal"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "museum tenancy may change: confirm Museu de Cultures del Món still here before use"
+   }
+  },
+  {
+   "id": "Q117744185",
+   "walk_m": 1195,
+   "layer": 3,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Safaretjos de Pau Giralt",
+     "pt": "Safaretjos de Pau Giralt",
+     "es": "Lavaderos de Pau Giralt"
+    },
+    "en": {
+     "hook": "Silk dyer Pau Giralt rebuilt wash houses on Riudarenes after buying a ruined house in 1832. Who redesigned them after the 1842 bombs?",
+     "more": "Architect Francesc Daniel Molina, with a rebuild permit in March 1843. Giralt fed the laundry with water from the Montcada mine via Sant Just."
+    },
+    "pt": {
+     "hook": "O tintureiro de sedas Pau Giralt reconstruiu lavanderias em Riudarenes após comprar uma casa em ruínas em 1832. Quem as redesenhou após as bombas de 1842?",
+     "more": "O arquiteto Francesc Daniel Molina, com licença em março de 1843. Giralt abastecia os tanques com água da mina de Montcada via Sant Just."
+    },
+    "es": {
+     "hook": "El tintorero de sedas Pau Giralt reconstruyó lavaderos en Riudarenes tras comprar una casa en ruinas en 1832. ¿Quién los rediseñó tras las bombas de 1842?",
+     "more": "El arquitecto Francesc Daniel Molina, con permiso en marzo de 1843. Giralt alimentaba los lavaderos con agua de la mina de Montcada vía Sant Just."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Safaretjos_de_Pau_Giralt"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q17599332",
+   "walk_m": 1197,
+   "layer": 2,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Convent de Santa Caterina",
+     "pt": "Convento de Santa Caterina",
+     "es": "Convento de Santa Catalina"
+    },
+    "en": {
+     "hook": "A Dominican convent here from the 13th century was demolished after 1836 and replaced by Santa Caterina market. What can you still see?",
+     "more": "Archaeological remains in the MUHBA Santa Caterina space under the market, rebuilt 1997–2004 by Miralles and Tagliabue. Bishop Berenguer de Palou gave land in 1219."
+    },
+    "pt": {
+     "hook": "Um convento dominicano do século XIII aqui foi demolido após 1836 e deu lugar ao mercado de Santa Caterina. O que ainda se vê?",
+     "more": "Restos arqueológicos no Espai MUHBA Santa Caterina sob o mercado, reformado em 1997–2004 por Miralles e Tagliabue. O bispo Berenguer de Palou cedeu terreno em 1219."
+    },
+    "es": {
+     "hook": "Un convento dominico del siglo XIII aquí se derribó tras 1836 y fue sustituido por el mercado de Santa Catalina. ¿Qué puedes ver aún?",
+     "more": "Restos arqueológicos en el espacio MUHBA Santa Caterina bajo el mercado, reformado en 1997–2004 por Miralles y Tagliabue. El obispo Berenguer de Palou dio terrenos en 1219."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_de_Santa_Caterina_%28Barcelona%29",
+     "https://es.wikipedia.org/wiki/Convento_de_Santa_Catalina_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es; ca stresses 13th-c. founding, es gives 1243 church date)"
+   }
+  },
+  {
+   "id": "Q47170323",
+   "walk_m": 1197,
+   "layer": 2,
+   "sources_file": "bcn-062.json",
+   "current": {
+    "title": {
+     "en": "Palau del Marquès d'Alfarràs",
+     "pt": "Palácio do Marquês d'Alfarràs",
+     "es": "Palacio del Marqués de Alfarràs"
+    },
+    "en": {
+     "hook": "On Josep Anselm Clavé and Nou de Sant Francesc the second Marquès d'Alfarràs bought houses from 1765 to assemble this palace. Is it listed?",
+     "more": "Yes, as a local cultural heritage asset. He gathered several adjoining plots once linked to earlier owners on Dormitori de Sant Francesc."
+    },
+    "pt": {
+     "hook": "Na Josep Anselm Clavé e Nou de Sant Francesc o segundo marquês d'Alfarràs comprou casas desde 1765 para montar este palácio. Está catalogado?",
+     "more": "Sim, como bem cultural de interesse local. Ele reuniu parcelas vizinhas ligadas a donos anteriores no Dormitori de Sant Francesc."
+    },
+    "es": {
+     "hook": "En Josep Anselm Clavé y Nou de Sant Francesc el segundo marqués de Alfarràs compró casas desde 1765 para reunir este palacio. ¿Está catalogado?",
+     "more": "Sí, como bien cultural de interés local. Reunió parcelas contiguas ligadas a dueños anteriores en Dormitori de Sant Francesc."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_d%27Alfarr%C3%A0s_%28Barcelona%29"
+    ],
+    "confidence": "medium (single Catalan source; article truncated)"
+   }
+  },
+  {
+   "id": "Q17595390",
+   "walk_m": 1197,
+   "layer": 2,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Casal del Metge",
+     "pt": "Casal del Metge",
+     "es": "Casal del Metge"
+    },
+    "en": {
+     "hook": "This noucentista office block on Via Laietana was planned in 1930 as the Catalan doctors' syndicate seat. Who designed it?",
+     "more": "Adolf Florensa and Enric Catà. The first assembly met in July 1932; the inauguration followed on 10 December. Bohigas praised its classical urban clarity."
+    },
+    "pt": {
+     "hook": "Este bloco noucentista na Via Laietana foi planejado em 1930 como sede do sindicato dos médicos catalães. Quem o projetou?",
+     "more": "Adolf Florensa e Enric Catà. A primeira assembleia foi em julho de 1932; a inauguração, em 10 de dezembro. Bohigas elogiou a clareza clássica urbana."
+    },
+    "es": {
+     "hook": "Este bloque noucentista en Via Laietana se proyectó en 1930 como sede del sindicato de médicos de Cataluña. ¿Quién lo diseñó?",
+     "more": "Adolf Florensa y Enric Catà. La primera asamblea fue en julio de 1932; la inauguración, el 10 de diciembre. Bohigas alabó su claridad clásica urbana."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casal_del_Metge",
+     "https://es.wikipedia.org/wiki/Casal_del_Metge"
+    ],
+    "confidence": "high (ca/es)"
+   }
+  },
+  {
+   "id": "Q47170355",
+   "walk_m": 1197,
+   "layer": 3,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Casa del Gremi d'Assaonadors",
+     "pt": "Casa del Gremi d'Assaonadors",
+     "es": "Casa del Gremio de Curtidores"
+    },
+    "en": {
+     "hook": "Beside Capella d'en Marcús, the tanners' guild house shows a niche to Saint John the Evangelist. When was the statue first set?",
+     "more": "In 1628, with the guild arms. Destroyed in 1936 during the Civil War, it was remade in 1958 from old photos, paid by neighbours and the city."
+    },
+    "pt": {
+     "hook": "Ao lado da Capella d'en Marcús, a casa do grêmio dos curtidores tem um nicho de São João Evangelista. Quando a estátua foi colocada?",
+     "more": "Em 1628, com as armas do grêmio. Destruída em 1936 na Guerra Civil, foi refeita em 1958 a partir de fotos antigas, paga por vizinhos e a prefeitura."
+    },
+    "es": {
+     "hook": "Junto a la Capella d'en Marcús, la casa del gremio de curtidores muestra una hornacina de San Juan Evangelista. ¿Cuándo se puso la estatua?",
+     "more": "En 1628, con el escudo del gremio. Destruida en 1936 durante la Guerra Civil, se rehizo en 1958 a partir de fotos antiguas, costeada por vecinos y el Ayuntamiento."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Gremi_d%27Assaonadors"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19255936",
+   "walk_m": 1197,
+   "layer": 3,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Casa Antoni Roger",
+     "pt": "Casa Antoni Roger",
+     "es": "Casa Antoni Roger"
+    },
+    "en": {
+     "hook": "At Ausiàs Marc and Girona, this early Sagnier corner house from 1888 now holds two public institutes. Which ones?",
+     "more": "The Escola d'Administració Pública de Catalunya and the European Institute of the Mediterranean, since 2000. Antoni Roger and his brother commissioned three dwellings here."
+    },
+    "pt": {
+     "hook": "Na esquina Ausiàs Marc e Girona, esta casa precoce de Sagnier de 1888 abriga hoje dois institutos públicos. Quais?",
+     "more": "A Escola d'Administració Pública de Catalunya e o Instituto Europeu do Mediterrâneo, desde 2000. Antoni Roger e o irmão encomendaram três prédios aqui."
+    },
+    "es": {
+     "hook": "En la esquina Ausiàs Marc y Girona, esta casa temprana de Sagnier de 1888 alberga hoy dos institutos públicos. ¿Cuáles?",
+     "more": "La Escola d'Administració Pública de Catalunya y el Instituto Europeo del Mediterráneo, desde 2000. Antoni Roger y su hermano encargaron tres viviendas aquí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Antoni_Roger"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "confirm both institutes still housed here before use"
+   }
+  },
+  {
+   "id": "Q47170524",
+   "walk_m": 1197,
+   "layer": 3,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Casa Enric i Victorià de la Riva",
+     "pt": "Casa Enric i Victorià de la Riva",
+     "es": "Casa Enric i Victorià de la Riva"
+    },
+    "en": {
+     "hook": "On Girona and Alí Bei, Enric Sagnier finished the brothers de la Riva's corner house in 1899. What occupies it now?",
+     "more": "The Social Courts. A twin block at Girona 4 was planned the same year; a 1970s bank phase added the attic."
+    },
+    "pt": {
+     "hook": "Na Girona e Alí Bei, Enric Sagnier concluiu em 1899 a casa de esquina dos irmãos de la Riva. O que ocupa o prédio agora?",
+     "more": "Os Juizados Sociais. Um bloco gêmeo no Girona 4 foi planejado no mesmo ano; uma fase bancária nos anos 1970 acrescentou o ático."
+    },
+    "es": {
+     "hook": "En Girona y Alí Bei, Enric Sagnier terminó en 1899 la casa en esquina de los hermanos de la Riva. ¿Qué la ocupa ahora?",
+     "more": "Los Juzgados de lo Social. Un bloque gemelo en Girona 4 se proyectó el mismo año; una fase bancaria en los años 1970 añadió el ático."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Enric_i_Victori%C3%A0_de_la_Riva"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "confirm Social Courts still here before use"
+   }
+  },
+  {
+   "id": "Q24344740",
+   "walk_m": 1197,
+   "layer": 3,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Farmàcia Joaquim Cases",
+     "pt": "Farmácia Joaquim Cases",
+     "es": "Farmacia Joaquim Cases"
+    },
+    "en": {
+     "hook": "This E1 pharmacy on Plaça de la Llana once sold the reconstituting solució Cases across Spain and America. Who invented it?",
+     "more": "Josep Casas i Montserrat, secretary of the Academy of Medicine, after marrying into Teodor Aviñó's shop bought in 1864. Twin glazed portals still face both streets."
+    },
+    "pt": {
+     "hook": "Esta farmácia E1 na Plaça de la Llana já vendeu a solució Cases reconstituinte pela Espanha e América. Quem a inventou?",
+     "more": "Josep Casas i Montserrat, secretário da Academia de Medicina, após casar na loja que Teodor Aviñó comprou em 1864. Portais geminados de vidro ainda dão para as duas ruas."
+    },
+    "es": {
+     "hook": "Esta farmacia E1 en la plaza de la Llana vendió la solució Cases reconstituyente por España y América. ¿Quién la inventó?",
+     "more": "Josep Casas i Montserrat, secretario de la Academia de Medicina, tras casarse en la tienda que Teodor Aviñó compró en 1864. Portales gemelos acristalados siguen abiertos a ambas calles."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Farm%C3%A0cia_Joaquim_Cases"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living pharmacy: confirm still operating before use"
+   }
+  },
+  {
+   "id": "Q47171096",
+   "walk_m": 1197,
+   "layer": 3,
+   "sources_file": "bcn-058.json",
+   "current": {
+    "title": {
+     "en": "Cases Marfà",
+     "pt": "Cases Marfà",
+     "es": "Casas Marfà"
+    },
+    "en": {
+     "hook": "Twin five-storey houses at Alí Bei 27–29 were built 1900–1902 for the Marfà textile heirs. Which architect?",
+     "more": "Manuel Comas i Thos, for uncle-tutor Emili Marfà i Artigas on behalf of Joaquim and Antoni Marfà i Serra. Later the Casas i Jover print-works office sat here."
+    },
+    "pt": {
+     "hook": "Casas gêmeas de cinco andares em Alí Bei 27–29 foram feitas em 1900–1902 para os herdeiros têxteis Marfà. Qual arquiteto?",
+     "more": "Manuel Comas i Thos, para o tio-tutor Emili Marfà i Artigas em nome de Joaquim e Antoni Marfà i Serra. Depois ficou o escritório da estamparia Casas i Jover."
+    },
+    "es": {
+     "hook": "Casas gemelas de cinco pisos en Alí Bei 27–29 se construyeron en 1900–1902 para los herederos textiles Marfà. ¿Qué arquitecto?",
+     "more": "Manuel Comas i Thos, para el tío-tutor Emili Marfà i Artigas en nombre de Joaquim y Antoni Marfà i Serra. Luego estuvo el despacho de la estampación Casas i Jover."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Marf%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source; year typed as 900 in source, meaning 1900)"
+   }
+  },
+  {
+   "id": "Q3824017",
+   "walk_m": 1198,
+   "layer": 2,
+   "sources_file": "bcn-070.json",
+   "current": {
+    "title": {
+     "en": "Passeig de Colom",
+     "pt": "Passeig de Colom",
+     "es": "Paseo de Colón"
+    },
+    "en": {
+     "hook": "Palm-lined Passeig de Colom runs from the Columbus monument to the post office. What older sea wall did it replace from 1878?",
+     "more": "The 16th-century Muralla de Mar, widened in 1834 into a favourite elevated promenade of the bourgeoisie. English notes Cervantes lodging at number 6."
+    },
+    "pt": {
+     "hook": "O Passeig de Colom com palmeiras vai do monumento a Colombo aos Correios. Que muralha marítima antiga ele substituiu a partir de 1878?",
+     "more": "A Muralla de Mar do século XVI, alargada em 1834 num passeio elevado favorito da burguesia. O inglês nota Cervantes hospedado no nº 6."
+    },
+    "es": {
+     "hook": "El Paseo de Colón con palmeras va del monumento a Colón a Correos. ¿Qué muralla marítima antigua sustituyó desde 1878?",
+     "more": "La Muralla de Mar del siglo XVI, ensanchada en 1834 en un paseo elevado favorito de la burguesía. El inglés señala a Cervantes alojado en el nº 6."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Paseo_de_Col%C3%B3n_%28Barcelona%29",
+     "https://en.wikipedia.org/wiki/Passeig_de_Colom%2C_Barcelona"
+    ],
+    "confidence": "high (es/en agree on sea-wall origin)"
+   }
+  },
+  {
+   "id": "Q115058529",
+   "walk_m": 1199,
+   "layer": 3,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Cases Nadal i Pujolà",
+     "pt": "Cases Nadal i Pujolà",
+     "es": "Casas Nadal i Pujolà"
+    },
+    "en": {
+     "hook": "Two 'Siamese' mid-19th-century houses share the Còdols 18–20 corner. Who built them in 1851?",
+     "more": "Brothers Antoni and Joan Nadal i Pujolà, each owning one number after a 1849 split of an emphyteusis from Ferran de Móra."
+    },
+    "pt": {
+     "hook": "Duas casas 'siamesas' de meados do século XIX compartilham a esquina Còdols 18–20. Quem as construiu em 1851?",
+     "more": "Os irmãos Antoni e Joan Nadal i Pujolà, cada um dono de um número após a divisão de 1849 de uma enfiteuse de Ferran de Móra."
+    },
+    "es": {
+     "hook": "Dos casas 'siamesas' de mediados del siglo XIX comparten la esquina Còdols 18–20. ¿Quiénes las construyeron en 1851?",
+     "more": "Los hermanos Antoni y Joan Nadal i Pujolà, cada uno dueño de un número tras la división de 1849 de una enfiteusis de Ferran de Móra."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Nadal_i_Pujol%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47166666",
+   "walk_m": 1200,
+   "layer": 3,
+   "sources_file": "bcn-006.json",
+   "current": {
+    "title": {
+     "en": "Palace of the Baron of Esponellà",
+     "pt": "Palácio do Barão d'Esponellà",
+     "es": "Palacio del Barón de Esponellà"
+    },
+    "en": {
+     "hook": "This palace on Carrer de Basea was home to an Austrian-side officer made baron in 1717. What cut the street short later?",
+     "more": "Via Laietana. Demolitions reached its west party wall, which became a new façade on Carrer de la Nau after Gaspar de Berart received the title from Archduke Charles."
+    },
+    "pt": {
+     "hook": "Este palácio na Carrer de Basea foi casa de um militar do lado austríaco feito barão em 1717. O que encurtou a rua depois?",
+     "more": "A Via Laietana. As demolições chegaram à parede oeste, que virou fachada nova na Carrer de la Nau depois que Gaspar de Berart recebeu o título do arquiduque Carlos."
+    },
+    "es": {
+     "hook": "Este palacio en la calle de Basea fue casa de un militar austracista hecho barón en 1717. ¿Qué acortó la calle después?",
+     "more": "La Via Laietana. Los derribos llegaron a la medianera oeste, que pasó a ser fachada nueva en la calle de la Nau tras el título que Gaspar de Berart recibió del archiduque Carlos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_del_Bar%C3%B3_d%27Esponell%C3%A0"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q81331668",
+   "walk_m": 1201,
+   "layer": 3,
+   "sources_file": "bcn-048.json",
+   "current": {
+    "title": {
+     "en": "Volta dels Jueus",
+     "pt": "Volta dels Jueus",
+     "es": "Volta dels Jueus"
+    },
+    "en": {
+     "hook": "Portal Nou opens into the Volta dels Jueus through a covered passage on two stone basket arches. What do those arches carry?",
+     "more": "A timber beam ceiling. The street name and the vaulted entry mark numbers 21 and 23, rebuilt and raised floor by floor from the late 18th century."
+    },
+    "pt": {
+     "hook": "O Portal Nou abre à Volta dels Jueus por um passage coberto sobre dois arcos carpanéis de pedra. O que esses arcos sustentam?",
+     "more": "Um forro de vigas de madeira. O nome da rua e a entrada abobadada marcam os números 21 e 23, reconstruídos e elevados andar a andar desde o fim do século XVIII."
+    },
+    "es": {
+     "hook": "Portal Nou abre a la Volta dels Jueus por un pasaje cubierto sobre dos arcos carpaneles de piedra. ¿Qué sostienen esos arcos?",
+     "more": "Un forjado de vigas de madera. El nombre de la calle y la entrada abovedada marcan los números 21 y 23, reconstruidos y elevados piso a piso desde finales del siglo XVIII."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Volta_dels_Jueus"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q117866410",
+   "walk_m": 1201,
+   "layer": 3,
+   "sources_file": "bcn-038.json",
+   "current": {
+    "title": {
+     "en": "Casa del Comte del Fonollar",
+     "pt": "Casa del Comte del Fonollar",
+     "es": "Casa del Conde del Fonollar"
+    },
+    "en": {
+     "hook": "At Avinyó and Gignàs, a count rebuilt the house after Carrer de Milans opened. How much did the 1861 works cost?",
+     "more": "20,500 duros, to Felip Ubach's project. In 1867 the count sold it to five-year-old Salvador Samà for 59,000 duros, mostly to clear debts."
+    },
+    "pt": {
+     "hook": "Na Avinyó com Gignàs, um conde reedificou a casa após abrir o Carrer de Milans. Quanto custaram as obras de 1861?",
+     "more": "20.500 duros, com projeto de Felip Ubach. Em 1867 o conde vendeu a Salvador Samà, de cinco anos, por 59.000 duros, em grande parte para pagar dívidas."
+    },
+    "es": {
+     "hook": "En Avinyó con Gignàs, un conde reedificó la casa tras abrir la calle de Milans. ¿Cuánto costaron las obras de 1861?",
+     "more": "20.500 duros, con proyecto de Felip Ubach. En 1867 el conde la vendió al niño Salvador Samà, de cinco años, por 59.000 duros, en gran parte para saldar deudas."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Comte_del_Fonollar_%28Gign%C3%A0s%29"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q109578291",
+   "walk_m": 1202,
+   "layer": 3,
+   "sources_file": "bcn-022.json",
+   "current": {
+    "title": {
+     "en": "Casa Jaume Rusiñol",
+     "pt": "Casa Jaume Rusiñol",
+     "es": "Casa Jaume Rusiñol"
+    },
+    "en": {
+     "hook": "On Carrer de la Princesa this corner later held the Manlleu textile maker Jaume Rusiñol's office. Whose sons grew up linked to the house?",
+     "more": "Santiago Rusiñol i Prats and Albert Rusiñol i Prats, baptized after the grandparents. Jaume bought from Josep Sanmartí i Carlos in 1867; earlier Jeroni Granell i Barrera had enlarged the building."
+    },
+    "pt": {
+     "hook": "Nesta esquina da Carrer de la Princesa ficou o escritório do tecelão de Manlleu Jaume Rusiñol. Que filhos cresceram ligados à casa?",
+     "more": "Santiago Rusiñol i Prats e Albert Rusiñol i Prats, batizados com os nomes dos avós. Jaume comprou de Josep Sanmartí i Carlos em 1867; antes Jeroni Granell i Barrera ampliara o prédio."
+    },
+    "es": {
+     "hook": "En esta esquina del carrer de la Princesa estuvo el despacho del fabricante de Manlleu Jaume Rusiñol. ¿Qué hijos crecieron ligados a la casa?",
+     "more": "Santiago Rusiñol i Prats y Albert Rusiñol i Prats, bautizados con los nombres de los abuelos. Jaume compró a Josep Sanmartí i Carlos en 1867; antes Jeroni Granell i Barrera había ampliado el edificio."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Jaume_Rusi%C3%B1ol"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "batch": "bcn-r062",
+ "pivot": "en",
+ "written": "2026-12-09 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q99484737": {
+   "title": {
+    "en": "Monument to US Navy sailors",
+    "pt": "Monumento aos marinheiros da Marinha dos EUA",
+    "es": "Monumento a los marinos de la Armada de EE. UU."
+   },
+   "style": 2,
+   "en": {
+    "hook": "This memorial by the sculptor Gabriel Alabert remembers forty-nine sailors and marines of the United States Sixth Fleet who died here on the night of the seventeenth of January 1977.",
+    "more": "Their launch, carrying a hundred and thirty men back to their ships, overturned while swerving to avoid a cargo ship. City firefighters found men trapped in an air pocket under the hull, and five were saved."
+   },
+   "pt": {
+    "hook": "Este memorial do escultor Gabriel Alabert lembra quarenta e nove marinheiros e fuzileiros da Sexta Frota dos Estados Unidos que morreram aqui na noite de dezessete de janeiro de 1977.",
+    "more": "A lancha deles, com cento e trinta homens voltando para os navios, virou ao desviar de um cargueiro. Os bombeiros da cidade acharam homens presos numa bolha de ar sob o casco, e cinco foram salvos."
+   },
+   "es": {
+    "hook": "Este memorial del escultor Gabriel Alabert recuerda a cuarenta y nueve marineros e infantes de marina de la Sexta Flota de Estados Unidos que murieron aquí la noche del diecisiete de enero de 1977.",
+    "more": "Su lancha, con ciento treinta hombres de vuelta a sus barcos, volcó al esquivar un mercante. Los bomberos de la ciudad hallaron hombres atrapados en una bolsa de aire bajo el casco, y salvaron a cinco."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/A_la_mem%C3%B2ria_dels_membres_de_la_Marina_dels_EUA"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "Fatal accident: serious tone, no guessing question, no blame narrative"
+  },
+  "Q136447927": {
+   "title": {
+    "en": "Casa-fàbrica Puig i Bas",
+    "pt": "Casa-fàbrica Puig i Bas",
+    "es": "Casa-fábrica Puig i Bas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de les Basses de Sant Pere, number 10 bis. At the end of the 1700s Jaume Puig i Bas ran a factory of printed cotton cloth in this house.",
+    "more": "In 1801 he also took the plot next door, which belonged to a music teacher living in Paris, on condition he spent three thousand pounds on it in six years."
+   },
+   "pt": {
+    "hook": "Carrer de les Basses de Sant Pere, número 10 bis. No fim do século dezoito Jaume Puig i Bas tinha nesta casa uma fábrica de chita, o tecido de algodão estampado.",
+    "more": "Em 1801 ficou também com o terreno vizinho, de um professor de música que morava em Paris, com a condição de gastar três mil libras nele em seis anos."
+   },
+   "es": {
+    "hook": "Carrer de les Basses de Sant Pere, número 10 bis. A finales del siglo dieciocho Jaume Puig i Bas tenía en esta casa una fábrica de indianas, la tela de algodón estampada.",
+    "more": "En 1801 se quedó también la finca vecina, de un profesor de música que vivía en París, con la condición de invertir tres mil libras en seis años."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Puig_i_Bas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de les Basses de Sant Pere, 10 bis"
+  },
+  "Q47170751": {
+   "title": {
+    "en": "Palau Vilana-Perles",
+    "pt": "Palau Vilana-Perles",
+    "es": "Palacio Vilana-Perles"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Regomir, numbers 11 to 19. A plaque recalls that Ramon Frederic de Vilana-Perles lived here, captain of the city militia and later first minister of Charles the Third of Aragon.",
+    "more": "The king made him marquis of Rialb. His father, a notary, put the house together from 1671, joining two houses to a rundown medieval one on the corner. People long called it the Gualbes palace, but that name is a mistake."
+   },
+   "pt": {
+    "hook": "Carrer del Regomir, números 11 a 19. Uma placa lembra que aqui morou Ramon Frederic de Vilana-Perles, capitão da milícia da cidade e depois primeiro-ministro de Carlos Terceiro de Aragão.",
+    "more": "O rei o fez marquês de Rialb. O pai dele, notário, montou a casa a partir de 1671, juntando duas casas a uma medieval em ruínas na esquina. Muita gente a chamou de palácio dos Gualbes, mas o nome está errado."
+   },
+   "es": {
+    "hook": "Carrer del Regomir, números 11 a 19. Una placa recuerda que aquí vivió Ramon Frederic de Vilana-Perles, capitán de la milicia de la ciudad y luego primer ministro de Carlos Tercero de Aragón.",
+    "more": "El rey lo hizo marqués de Rialb. Su padre, notario, formó la casa desde 1671, uniendo dos casas a una medieval ruinosa de la esquina. Mucha gente la llamó palacio de los Gualbes, pero el nombre es un error."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Vilana-Perles"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer del Regomir, 11-19"
+  },
+  "Q47166672": {
+   "title": {
+    "en": "Casa Mateu Cuyàs",
+    "pt": "Casa Mateu Cuyàs",
+    "es": "Casa Mateu Cuyàs"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de la Princesa, number 27. When this street was cut through in 1852, the city took a slice of Mateu Cuyàs's plot, and his old house was pulled down completely.",
+    "more": "He was allowed to reuse the old materials that were still good. In 1854 the master builder Felip Ubach drew the new house. Look at the five low, wide arches that join the shops and the mezzanine."
+   },
+   "pt": {
+    "hook": "Carrer de la Princesa, número 27. Quando esta rua foi aberta em 1852, a prefeitura tomou uma fatia do terreno de Mateu Cuyàs, e a casa velha dele foi derrubada inteira.",
+    "more": "Ele pôde reaproveitar os materiais antigos que ainda estavam bons. Em 1854 o mestre de obras Felip Ubach desenhou a casa nova. Repare nos cinco arcos baixos e largos que unem as lojas e a sobreloja."
+   },
+   "es": {
+    "hook": "Carrer de la Princesa, número 27. Cuando se abrió esta calle en 1852, el Ayuntamiento expropió una parte del solar de Mateu Cuyàs, y su casa vieja se derribó entera.",
+    "more": "Pudo aprovechar los materiales viejos que seguían en buen estado. En 1854 el maestro de obras Felip Ubach dibujó la casa nueva. Fíjate en los cinco arcos bajos y anchos que unen las tiendas y el entresuelo."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Mateu_Cuy%C3%A0s"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de la Princesa, 27"
+  },
+  "Q47171065": {
+   "title": {
+    "en": "Bar Mundial",
+    "pt": "Bar Mundial",
+    "es": "Bar Mundial"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Plaça de Sant Agustí Vell, number 1. The Bar Mundial was founded in 1925, and the photos on its walls show that from 1929 to 1967 it was the meeting place of a group of boxers.",
+    "more": "Before it there was a place called the Union Bar, or the Petit Bar. Inside you still see the original marble counter, round marble tables on iron legs, and a band of tiles along the walls."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Agustí Vell, número 1. O Bar Mundial foi fundado em 1925, e as fotos nas paredes mostram que de 1929 a 1967 ele foi ponto de encontro de uma turma de boxeadores.",
+    "more": "Antes dele havia ali um lugar chamado Union Bar, ou Petit Bar. Lá dentro ainda estão o balcão original de mármore, mesas redondas de mármore com pés de ferro e uma faixa de azulejos nas paredes."
+   },
+   "es": {
+    "hook": "Plaça de Sant Agustí Vell, número 1. El Bar Mundial se fundó en 1925, y las fotos de sus paredes muestran que de 1929 a 1967 fue punto de encuentro de una peña de boxeadores.",
+    "more": "Antes hubo aquí un local llamado Union Bar, o Petit Bar. Dentro siguen la barra original de mármol, mesas redondas de mármol con patas de hierro y un zócalo de azulejos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Bar_Mundial"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living bar: confirm still open at Sant Agustí Vell 1 before use",
+   "address": "Plaça de Sant Agustí Vell, 1"
+  },
+  "Q128800407": {
+   "title": {
+    "en": "Casa-fàbrica Baladia",
+    "pt": "Casa-fàbrica Baladia",
+    "es": "Casa-fábrica Baladia"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Rec Comtal, number 4. In 1717 a tanner, Josep Baladia, settled here with the right to take water from the old channel that ran along this street.",
+    "more": "His son rebuilt the house in 1781 with three floors. His grandson bought a plot across Carrer dels Ocells, and in 1800 he asked to build a bridge over the street to join them."
+   },
+   "pt": {
+    "hook": "Carrer del Rec Comtal, número 4. Em 1717 um curtidor, Josep Baladia, se instalou aqui com o direito de tirar água do antigo canal que corria por esta rua.",
+    "more": "O filho dele reconstruiu a casa em 1781 com três andares. O neto comprou um terreno do outro lado do Carrer dels Ocells e, em 1800, pediu licença para fazer uma ponte por cima da rua, ligando os dois."
+   },
+   "es": {
+    "hook": "Carrer del Rec Comtal, número 4. En 1717 un curtidor, Josep Baladia, se instaló aquí con derecho a tomar agua del viejo canal que corría por esta calle.",
+    "more": "Su hijo reconstruyó la casa en 1781 con tres pisos. Su nieto compró un solar al otro lado de la calle dels Ocells, y en 1800 pidió permiso para tender un puente sobre la calle y unirlos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Baladia"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer del Rec Comtal, 4"
+  },
+  "Q629323": {
+   "title": {
+    "en": "Rec Comtal",
+    "pt": "Rec Comtal",
+    "es": "Rec Comtal"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Rec Comtal ran through here, the canal that brought water from the Besòs river to the city walls. Count Miro began it in the 900s, though it may go back to Roman times.",
+    "more": "Its water irrigated fields and turned the mills built along its course, and it kept supplying the city until the middle of the twentieth century. Large remains of it were found at Plaça de les Glòries in 2016."
+   },
+   "pt": {
+    "hook": "Por aqui passava o Rec Comtal, o canal que trazia água do rio Besòs até as muralhas da cidade. O conde Miró o começou no século dez, mas ele pode vir do tempo dos romanos.",
+    "more": "A água dele irrigava campos e movia os moinhos ao longo do caminho, e abasteceu a cidade até meados do século vinte. Em 2016 acharam grandes restos dele na Plaça de les Glòries."
+   },
+   "es": {
+    "hook": "Por aquí pasaba el Rec Comtal, el canal que traía agua del río Besòs hasta las murallas de la ciudad. Lo empezó el conde Miró en el siglo diez, aunque puede venir de época romana.",
+    "more": "Su agua regaba campos y movía los molinos de su recorrido, y abasteció a la ciudad hasta mediados del siglo veinte. En 2016 aparecieron grandes restos en la Plaça de les Glòries."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rec_Comtal"
+   ],
+   "confidence": "medium (single English source)"
+  },
+  "Q133830253": {
+   "title": {
+    "en": "Casa-fàbrica Garriga",
+    "pt": "Casa-fàbrica Garriga",
+    "es": "Casa-fábrica Garriga"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Rec Comtal, number 6. In 1851 a silk weaver, Josep Garriga, bought half of an old estate at auction and had this house and workshop built.",
+    "more": "The master builder Felip Ubach drew it. In 1863 Garriga shared the sheds with another maker: he wove black silk shawls, and his neighbour wool and cotton cloth."
+   },
+   "pt": {
+    "hook": "Carrer del Rec Comtal, número 6. Em 1851 um fabricante de sedas, Josep Garriga, comprou num leilão metade de uma propriedade antiga e mandou fazer esta casa com oficina.",
+    "more": "O mestre de obras Felip Ubach a desenhou. Em 1863 Garriga dividia os galpões com outro fabricante: ele tecia xales de seda preta, e o vizinho panos de lã e algodão."
+   },
+   "es": {
+    "hook": "Carrer del Rec Comtal, número 6. En 1851 un fabricante de sedas, Josep Garriga, compró en subasta la mitad de una finca antigua y se hizo construir esta casa con taller.",
+    "more": "La dibujó el maestro de obras Felip Ubach. En 1863 Garriga compartía las naves con otro fabricante: él tejía pañuelos de seda negra, y el vecino telas de lana y algodón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Garriga"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer del Rec Comtal, 6"
+  },
+  "Q81330251": {
+   "title": {
+    "en": "Casa-fàbrica Vilarasau",
+    "pt": "Casa-fábrica Vilarasau",
+    "es": "Casa-fábrica Vilarasau"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de la Blanqueria, number 12. This narrow house, probably from the 1500s, held a tannery in the middle of the 1800s, on a street named after the leather trade.",
+    "more": "In 1870 the tanner Jaume Vilarasau set up a company here with his two sons. Look at the round arch of the doorway, made of large wedge-shaped stones, and the single balcony on each floor."
+   },
+   "pt": {
+    "hook": "Carrer de la Blanqueria, número 12. Esta casa estreita, provavelmente do século dezesseis, tinha um curtume em meados do século dezenove, numa rua que leva o nome do ofício do couro.",
+    "more": "Em 1870 o curtidor Jaume Vilarasau montou aqui uma empresa com os dois filhos. Repare no arco redondo da porta, feito de grandes pedras em cunha, e na única varanda de cada andar."
+   },
+   "es": {
+    "hook": "Carrer de la Blanqueria, número 12. Esta casa estrecha, probablemente del siglo dieciséis, tenía una curtiduría a mediados del siglo diecinueve, en una calle que lleva el nombre del oficio del cuero.",
+    "more": "En 1870 el curtidor Jaume Vilarasau fundó aquí una empresa con sus dos hijos. Fíjate en el arco redondo del portal, de grandes dovelas, y en el único balcón de cada piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vilarasau"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de la Blanqueria, 12"
+  },
+  "Q56402494": {
+   "title": {
+    "en": "Font del Gat",
+    "pt": "Font del Gat",
+    "es": "Fuente del Gat"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Corner of Carrer dels Carders and Carrer d'en Tantarantana. This Gothic fountain was a drinking trough for the horses that came into the city through the Portal Nou gate.",
+    "more": "Until the early 1900s the water came out of a cat's head, hence the name. The original disappeared when the house was pulled down in 1996 for social housing, and what you see is a reconstruction."
+   },
+   "pt": {
+    "hook": "Esquina do Carrer dels Carders com o Carrer d'en Tantarantana. Esta fonte gótica era o bebedouro dos cavalos que entravam na cidade pelo Portal Nou.",
+    "more": "Até o começo do século vinte a água saía de uma cabeça de gato, daí o nome. A original sumiu quando a casa foi derrubada em 1996 para moradia social, e o que você vê é uma reconstrução."
+   },
+   "es": {
+    "hook": "Esquina de la calle dels Carders con la d'en Tantarantana. Esta fuente gótica era el abrevadero de los caballos que entraban en la ciudad por el Portal Nou.",
+    "more": "Hasta principios del siglo veinte el agua salía de una cabeza de gato, de ahí el nombre. La original desapareció cuando se derribó la casa en 1996 para vivienda social, y lo que ves es una reconstrucción."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Font_del_Gat_%28Rec_Comtal%29",
+    "https://es.wikipedia.org/wiki/Font_del_gat_%28abrevadero%29",
+    "https://en.wikipedia.org/wiki/Font_del_gat_%28Rec_Comtal%29"
+   ],
+   "confidence": "high (ca/es/en)",
+   "validity": "reconstruction after 1996 demolition: confirm the fountain is still visible before use",
+   "address": "Corner of Carrer dels Carders and Carrer d'en Tantarantana"
+  },
+  "Q19848811": {
+   "title": {
+    "en": "Carrer de la Princesa",
+    "pt": "Carrer de la Princesa",
+    "es": "Carrer de la Princesa"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This street is named after Princess Isabel, daughter of Queen Isabel the Second, born in 1851, two years before it opened. In 1932 it became Pablo Iglesias street, and the old name came back in 1939.",
+    "more": "It was planned in the 1820s as the first big straight street cut through the walled city's tangle of alleys, from the Rambla to the Ciutadella fortress, partly so troops could move fast."
+   },
+   "pt": {
+    "hook": "Esta rua leva o nome de uma princesa, Isabel, filha da rainha Isabel Segunda, nascida em 1851, dois anos antes da abertura. Em 1932 virou rua Pablo Iglesias, e o nome antigo voltou em 1939.",
+    "more": "Foi planejada nos anos 1820 como a primeira grande rua reta aberta no emaranhado de becos da cidade murada, da Rambla até a fortaleza da Ciutadella, em parte para as tropas andarem rápido."
+   },
+   "es": {
+    "hook": "Esta calle lleva el nombre de una princesa, Isabel, hija de la reina Isabel Segunda, nacida en 1851, dos años antes de su apertura. En 1932 pasó a ser calle Pablo Iglesias, y el nombre volvió en 1939.",
+    "more": "Se proyectó en los años 1820 como la primera gran calle recta abierta en la maraña de callejones de la ciudad amurallada, de la Rambla a la Ciutadella, en parte para mover tropas deprisa."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_la_Princesa_%28Barcelona%29"
+   ],
+   "confidence": "medium (single Spanish source)"
+  },
+  "Q19368152": {
+   "title": {
+    "en": "Plaça de Sant Agustí Vell",
+    "pt": "Plaça de Sant Agustí Vell",
+    "es": "Plaza de Sant Agustí Vell"
+   },
+   "style": 2,
+   "en": {
+    "hook": "This square takes its name from a convent of Augustinian friars who settled here in 1309. Most of it was pulled down in the 1700s to clear open ground in front of the Ciutadella fortress.",
+    "more": "It was later called Academy square, after a school of mathematics for military engineers set up in the old convent gatehouse. Look at the porches on the east side, built in different centuries."
+   },
+   "pt": {
+    "hook": "Esta praça leva o nome de um convento de frades agostinianos que se instalaram aqui em 1309. Quase tudo foi derrubado no século dezoito para abrir campo livre diante da fortaleza da Ciutadella.",
+    "more": "Depois se chamou praça da Academia, por uma escola de matemática para engenheiros militares instalada na antiga portaria do convento. Repare nos pórticos do lado leste, feitos em séculos diferentes."
+   },
+   "es": {
+    "hook": "Esta plaza toma su nombre de un convento de frailes agustinos que se instaló aquí en 1309. Casi todo se derribó en el siglo dieciocho para despejar terreno delante de la fortaleza de la Ciutadella.",
+    "more": "Luego se llamó plaza de la Academia, por una escuela de matemáticas para ingenieros militares instalada en la antigua portería del convento. Fíjate en los porches del lado este, de siglos distintos."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_Sant_Agust%C3%AD_Vell"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q21603826": {
+   "title": {
+    "en": "Carrer del Sotstinent Navarro",
+    "pt": "Carrer del Sotstinent Navarro",
+    "es": "Calle del Sotstinent Navarro"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Seven towers of the Roman wall line this street, which is named after Josep Navarro, a sub-lieutenant in the war against Napoleon who was executed by firing squad in 1809.",
+    "more": "Between the second and third towers the Roman wall is topped by a wall with a balcony from the 1500s. Further on, through an old arch, you can glimpse the Gothic gallery of the Palau Requesens courtyard."
+   },
+   "pt": {
+    "hook": "Sete torres da muralha romana acompanham esta rua, que leva o nome de Josep Navarro, um subtenente da guerra contra Napoleão fuzilado em 1809.",
+    "more": "Entre a segunda e a terceira torre, a muralha romana é coroada por um muro com uma varanda do século dezesseis. Mais adiante, por um arco antigo, dá para ver a galeria gótica do pátio do Palau Requesens."
+   },
+   "es": {
+    "hook": "Siete torres de la muralla romana acompañan esta calle, que lleva el nombre de Josep Navarro, un subteniente de la guerra contra Napoleón fusilado en 1809.",
+    "more": "Entre la segunda y la tercera torre, la muralla romana está coronada por un muro con un balcón del siglo dieciséis. Más allá, por un arco antiguo, se ve la galería gótica del patio del Palau Requesens."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_del_Sotstinent_Navarro"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "care": "execution by firing squad in 1809: serious tone, no guessing question"
+  },
+  "Q131674787": {
+   "title": {
+    "en": "Casa-fàbrica Solà-Viñas",
+    "pt": "Casa-fàbrica Solà-Viñas",
+    "es": "Casa-fábrica Solà-Viñas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Rec Comtal, number 12. In 1681 a wool worker from Alella, Francesc Lleonart, took this house with its dye works and asked to repair it.",
+    "more": "During the siege of 1697 it was left outside the city's second line of defence, made by knocking down a row of houses, and it was badly damaged. Later it passed to a family of cloth dyers."
+   },
+   "pt": {
+    "hook": "Carrer del Rec Comtal, número 12. Em 1681 um cardador de lã de Alella, Francesc Lleonart, ficou com esta casa e a tinturaria dela, e pediu licença para obras.",
+    "more": "No cerco de 1697 ela ficou fora da segunda linha de defesa da cidade, feita derrubando uma fileira de casas, e saiu muito danificada. Depois passou a uma família de tintureiros de pano."
+   },
+   "es": {
+    "hook": "Carrer del Rec Comtal, número 12. En 1681 un pelaire de Alella, Francesc Lleonart, se quedó esta casa con su tinte y pidió permiso para obras.",
+    "more": "En el sitio de 1697 quedó fuera de la segunda línea de defensa de la ciudad, hecha derribando una hilera de casas, y sufrió muchos daños. Después pasó a una familia de tintoreros de paño."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sol%C3%A0-Vi%C3%B1as"
+   ],
+   "confidence": "medium (single Catalan source; later ownership chain is dense)",
+   "address": "Carrer del Rec Comtal, 12"
+  },
+  "Q21903377": {
+   "title": {
+    "en": "Casa Ferran-Civil",
+    "pt": "Casa Ferran-Civil",
+    "es": "Casa Ferran-Civil"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Correu Vell, number 5. The Ferran family lived here, chief postmasters of Catalonia, which set them against the Tassis, who ran the post across the Habsburg empire.",
+    "more": "In 1779 the merchant Mateu Civil took it on, with the duty to spend three thousand pounds. In 1781 he pulled down the old front and rebuilt it two hand spans further back."
+   },
+   "pt": {
+    "hook": "Carrer del Correu Vell, número 5. Esta casa era da família Ferran, que tinha o título de correio-mor da Catalunha, e por isso brigou com os Tassis, donos do correio em todo o império dos Habsburgo.",
+    "more": "Em 1779 o comerciante Mateu Civil ficou com ela, com a obrigação de gastar três mil libras. Em 1781 derrubou a fachada velha e a refez dois palmos mais para trás."
+   },
+   "es": {
+    "hook": "Carrer del Correu Vell, número 5. Esta casa era de los Ferran, correos mayores de Cataluña, y por eso se enfrentaron a los Tassis, dueños del correo en todo el imperio de los Habsburgo.",
+    "more": "En 1779 el comerciante Mateu Civil se quedó con ella, con la obligación de invertir tres mil libras. En 1781 derribó la fachada vieja y la rehízo dos palmos más atrás."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Ferran-Civil"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer del Correu Vell, 5"
+  },
+  "Q8255466": {
+   "title": {
+    "en": "Carrer de Montcada",
+    "pt": "Carrer de Montcada",
+    "es": "Calle de Montcada"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The Montcada family opened this street in the middle of the 1100s, through their own land, to join two neighbourhoods. It soon became the street of the rich merchants of the medieval city.",
+    "more": "Palaces opened onto it from the 1300s to the 1700s. Today several of them hold museums and galleries, like the Picasso Museum in the Berenguer de Aguilar palace."
+   },
+   "pt": {
+    "hook": "A família Montcada abriu esta rua em meados do século doze, nas próprias terras, para ligar dois bairros. Logo virou a rua dos ricos mercadores da cidade medieval.",
+    "more": "Palácios se abriram para ela do século quatorze ao dezoito. Hoje vários abrigam museus e galerias, como o Museu Picasso no palácio Berenguer de Aguilar."
+   },
+   "es": {
+    "hook": "La familia Montcada abrió esta calle a mediados del siglo doce, por sus propias tierras, para unir dos barrios. Pronto fue la calle de los ricos mercaderes de la ciudad medieval.",
+    "more": "Los palacios se abrieron a ella entre los siglos catorce y dieciocho. Hoy varios albergan museos y galerías, como el Museo Picasso en el palacio Berenguer de Aguilar."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Calle_de_Montcada"
+   ],
+   "confidence": "medium (single Spanish source)"
+  }
+ }
+}

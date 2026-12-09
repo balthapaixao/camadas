@@ -1,0 +1,480 @@
+{
+ "batch": "bcn-r065",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q47170787",
+   "walk_m": 1204,
+   "layer": 2,
+   "sources_file": "bcn-012.json",
+   "current": {
+    "title": {
+     "en": "Palau Meca",
+     "pt": "Palau Meca",
+     "es": "Palacio Meca"
+    },
+    "en": {
+     "hook": "Montcada 19 is now part of the Picasso Museum. Which money-changer bought the plot from Pere Desvilar's hospital in 1349?",
+     "more": "Jaume Cavaller, who also added a garden cut from Flassaders houses. Later owners included the Desplà, Cervelló and Santjust lines before Gabriel de Caçador bought it in 1561."
+    },
+    "pt": {
+     "hook": "Montcada 19 hoje faz parte do Museu Picasso. Que cambista comprou o lote ao hospital de Pere Desvilar em 1349?",
+     "more": "Jaume Cavaller, que também acrescentou um horto cortado de casas da Flassaders. Depois vieram as linhas Desplà, Cervelló e Santjust, até Gabriel de Caçador comprar em 1561."
+    },
+    "es": {
+     "hook": "Montcada 19 forma hoy parte del Museo Picasso. ¿Qué cambista compró la finca al hospital de Pere Desvilar en 1349?",
+     "more": "Jaume Cavaller, que también añadió un huerto segregado de casas de Flassaders. Luego vinieron las líneas Desplà, Cervelló y Santjust, hasta que Gabriel de Caçador la compró en 1561."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Meca"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q125896533",
+   "walk_m": 1204,
+   "layer": 3,
+   "sources_file": "bcn-049.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Canet-Santonja",
+     "pt": "Casa-fàbrica Canet-Santonja",
+     "es": "Casa-fábrica Canet-Santonja"
+    },
+    "en": {
+     "hook": "On Portal Nou, Volta dels Jueus and Cortines, this house-factory once belonged to Auvergne playing-card makers before indianes merchant Jaume Canet bought it in 1758. How much did he pay?",
+     "more": "6,400 pounds, with his mother Magdalena Ferrussola. The Grosset family had held a card workshop here since the late 16th century."
+    },
+    "pt": {
+     "hook": "No Portal Nou, Volta dels Jueus e Cortines, esta casa-fábrica pertenceu a fabricantes de cartas de Auvergne antes de Jaume Canet a comprar em 1758. Quanto ele pagou?",
+     "more": "6.400 libras, com a mãe Magdalena Ferrussola. A família Grosset mantinha um ateliê de cartas aqui desde o fim do século XVI."
+    },
+    "es": {
+     "hook": "En Portal Nou, Volta dels Jueus y Cortines, esta casa-fábrica perteneció a fabricantes de naipes de Auvernia antes de que Jaume Canet la comprara en 1758. ¿Cuánto pagó?",
+     "more": "6.400 libras, con su madre Magdalena Ferrussola. La familia Grosset mantuvo un taller de naipes aquí desde finales del siglo XVI."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Canet-Santonja"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q117748959",
+   "walk_m": 1206,
+   "layer": 3,
+   "sources_file": "bcn-040.json",
+   "current": {
+    "title": {
+     "en": "Casa Rosa Bergnes de las Casas",
+     "pt": "Casa Rosa Bergnes de las Casas",
+     "es": "Casa Rosa Bergnes de las Casas"
+    },
+    "en": {
+     "hook": "On Avinyó and Carabassa, a plaque recalls playwright Serafí Pitarra. Whose house was this?",
+     "more": "Rosa Bergnes de las Casas, twin sister of Antoni Bergnes. In 1845 she sold the southern half to Antoni Sala; in 1846 Francesc Daniel Molina designed her new house. Pitarra married her daughter Albina."
+    },
+    "pt": {
+     "hook": "Na Avinyó com Carabassa, uma placa lembra o dramaturgo Serafí Pitarra. De quem era esta casa?",
+     "more": "Rosa Bergnes de las Casas, irmã gêmea de Antoni Bergnes. Em 1845 vendeu a metade sul a Antoni Sala; em 1846 Francesc Daniel Molina projetou a casa nova. Pitarra casou com a filha Albina."
+    },
+    "es": {
+     "hook": "En Avinyó con Carabassa, una placa recuerda al dramaturgo Serafí Pitarra. ¿De quién era esta casa?",
+     "more": "Rosa Bergnes de las Casas, hermana gemela de Antoni Bergnes. En 1845 vendió la mitad sur a Antoni Sala; en 1846 Francesc Daniel Molina diseñó la casa nueva. Pitarra se casó con su hija Albina."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Rosa_Bergnes_de_las_Casas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q130286825",
+   "walk_m": 1206,
+   "layer": 3,
+   "sources_file": "bcn-054.json",
+   "current": {
+    "title": {
+     "en": "Casa Bonaventura Estaper",
+     "pt": "Casa Bonaventura Estaper",
+     "es": "Casa Bonaventura Estaper"
+    },
+    "en": {
+     "hook": "In 1796 mule-hirer Bonaventura Estaper took a Cortines plot in emphyteusis from calico partners Anglí and Sabater. What did he add at once?",
+     "more": "Two extra floors and a remodelled façade, matching Pau Pi's works on the Rec Comtal side of the old mill grounds."
+    },
+    "pt": {
+     "hook": "Em 1796 o alugador de mulas Bonaventura Estaper tomou em enfiteuse um solar em Cortines dos sócios de indianas Anglí e Sabater. O que acrescentou logo?",
+     "more": "Dois andares e uma fachada reformada, em paralelo às obras de Pau Pi no lado Rec Comtal do antigo terreno fabril."
+    },
+    "es": {
+     "hook": "En 1796 el alquilador de mulas Bonaventura Estaper tomó en enfiteusis un solar en Cortines de los socios de indianas Anglí y Sabater. ¿Qué añadió de inmediato?",
+     "more": "Dos pisos y una fachada reformada, en paralelo a las obras de Pau Pi en el lado Rec Comtal del antiguo solar fabril."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Bonaventura_Estaper"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q114358369",
+   "walk_m": 1207,
+   "layer": 2,
+   "sources_file": "bcn-010.json",
+   "current": {
+    "title": {
+     "en": "Tobacco Company building",
+     "pt": "Edifício da Companhia Arrendatária de Tabacos",
+     "es": "Edificio de la Compañía Arrendataria de Tabacos"
+    },
+    "en": {
+     "hook": "Via Laietana 8–10 was designed in 1923 as the Tobacco Lease Company's HQ. Who was the architect?",
+     "more": "Francesc Guàrdia. It later held the tax office; the City has been buying the building in halves to free other sites for housing and a CAP."
+    },
+    "pt": {
+     "hook": "Via Laietana 8–10 foi projetada em 1923 como sede da Companhia Arrendatária de Tabacos. Quem foi o arquiteto?",
+     "more": "Francesc Guàrdia. Depois abrigou a Fazenda; a Câmara vem comprando o prédio em metades para liberar outros sítios para moradia e um CAP."
+    },
+    "es": {
+     "hook": "Via Laietana 8–10 se proyectó en 1923 como sede de la Compañía Arrendataria de Tabacos. ¿Quién fue el arquitecto?",
+     "more": "Francesc Guàrdia. Luego alojó Hacienda; el Ayuntamiento viene comprando el edificio a medias para liberar otros solares a vivienda y un CAP."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_de_la_Companyia_Arrendat%C3%A0ria_de_Tabacs",
+     "https://es.wikipedia.org/wiki/Edificio_de_la_Compa%C3%B1%C3%ADa_Arrendataria_de_Tabacos"
+    ],
+    "confidence": "high (ca/es)",
+    "validity": "municipal purchase and use still changing after 2025 vote: verify current occupancy before use"
+   }
+  },
+  {
+   "id": "Q8350449",
+   "walk_m": 1208,
+   "layer": 2,
+   "sources_file": "bcn-067.json",
+   "current": {
+    "title": {
+     "en": "Convent of Sant Francesc",
+     "pt": "Convento de Sant Francesc",
+     "es": "Convento de San Francisco"
+    },
+    "en": {
+     "hook": "Barcelona's main Franciscan house stood from the Rambla to today's Duc de Medinaceli square. When was the early-Gothic complex demolished?",
+     "more": "In 1837, after 1835–36 disentailment and exclaustration. Tradition says Francis of Assisi lodged nearby in 1211; the definitive church was finished in 1297."
+    },
+    "pt": {
+     "hook": "A principal casa franciscana de Barcelona ia da Rambla à atual praça Duc de Medinaceli. Quando o conjunto gótico primitivo foi demolido?",
+     "more": "Em 1837, após a desamortização e exclaustração de 1835–36. A tradição diz que Francisco de Assis se hospedou perto em 1211; a igreja definitiva acabou em 1297."
+    },
+    "es": {
+     "hook": "La principal casa franciscana de Barcelona iba de la Rambla a la actual plaza Duc de Medinaceli. ¿Cuándo se demolió el conjunto gótico primitivo?",
+     "more": "En 1837, tras la desamortización y exclaustración de 1835–36. La tradición dice que Francisco de Asís se alojó cerca en 1211; la iglesia definitiva acabó en 1297."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Convent_de_Sant_Francesc_de_Barcelona",
+     "https://es.wikipedia.org/wiki/Convento_de_San_Francisco_%28Barcelona%29"
+    ],
+    "confidence": "high (ca/es; demolition year 1837 vs desamortización 1835)"
+   }
+  },
+  {
+   "id": "Q123701798",
+   "walk_m": 1208,
+   "layer": 3,
+   "sources_file": "bcn-023.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Vilarassau",
+     "pt": "Casa Francesc Vilarassau",
+     "es": "Casa Francesc Vilarassau"
+    },
+    "en": {
+     "hook": "On Blanqueria and Assaonadors, royal exchange broker Josep Saurí took two houses in 1780. What leave did he seek in 1785?",
+     "more": "Four balconies on the second floor of the Assaonadors façade. His brother-in-law Antoni Pongem had bought the houses and passed them to him in good faith that year."
+    },
+    "pt": {
+     "hook": "Na Blanqueria com Assaonadors, o corretor real Josep Saurí tomou duas casas em 1780. Que licença pediu em 1785?",
+     "more": "Quatro varandas no segundo andar da fachada dos Assaonadors. O cunhado Antoni Pongem comprara as casas e lhas passara de boa-fé naquele ano."
+    },
+    "es": {
+     "hook": "En Blanqueria con Assaonadors, el corredor real Josep Saurí tomó dos casas en 1780. ¿Qué permiso pidió en 1785?",
+     "more": "Cuatro balcones en el segundo piso de la fachada de Assaonadors. Su cuñado Antoni Pongem había comprado las casas y se las pasó de buena fe ese año."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Vilarassau"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170796",
+   "walk_m": 1208,
+   "layer": 3,
+   "sources_file": "bcn-020.json",
+   "current": {
+    "title": {
+     "en": "Torrons la Campana",
+     "pt": "Torrons la Campana",
+     "es": "Torrons la Campana"
+    },
+    "en": {
+     "hook": "Francesc Mira from Xixona founded this nougat shop on Plaça de l'Àngel before 1890. When did it move to Carrer de la Princesa?",
+     "more": "In 1920. A timber façade frames two openings with volutes and product names; the lintel board still carries the shop name. The business has stayed in the family to the fourth generation."
+    },
+    "pt": {
+     "hook": "Francesc Mira, de Xixona, fundou esta loja de torrão na Plaça de l'Àngel antes de 1890. Quando se mudou para a Carrer de la Princesa?",
+     "more": "Em 1920. Uma fachada de madeira emoldura duas aberturas com volutas e nomes dos produtos; o friso ainda traz o nome da loja. O negócio ficou na família até a quarta geração."
+    },
+    "es": {
+     "hook": "Francesc Mira, de Xixona, fundó esta tienda de turrón en la plaza de l'Àngel antes de 1890. ¿Cuándo se mudó al carrer de la Princesa?",
+     "more": "En 1920. Una fachada de madera enmarca dos vanos con volutas y nombres de productos; el dintel aún lleva el nombre del establecimiento. El negocio ha seguido en la familia hasta la cuarta generación."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Torrons_la_Campana"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living nougat shop: verify Torrons la Campana still trades at Princesa 36 before narrating as open"
+   }
+  },
+  {
+   "id": "Q81330705",
+   "walk_m": 1209,
+   "layer": 3,
+   "sources_file": "bcn-008.json",
+   "current": {
+    "title": {
+     "en": "Asil Bressol del Nen Jesús",
+     "pt": "Asil Bressol del Nen Jesús",
+     "es": "Asilo Cuna del Niño Jesús"
+    },
+    "en": {
+     "hook": "Montcada 18 gathers two 16th-century houses and once included the old Banys Vells. Who unified the plot?",
+     "more": "Francesc Benet Codina i Oliver by 1568, after his father had bought the uphill house in 1528. Today it houses the Order of Malta's Catalan delegation."
+    },
+    "pt": {
+     "hook": "Montcada 18 reúne duas casas do século XVI e já incluiu os Banys Vells. Quem unificou o solar?",
+     "more": "Francesc Benet Codina i Oliver até 1568, depois que o pai comprou a casa de montanha em 1528. Hoje abriga a delegação da Ordem de Malta na Catalunha."
+    },
+    "es": {
+     "hook": "Montcada 18 reúne dos casas del siglo XVI y llegó a incluir los Banys Vells. ¿Quién unificó el solar?",
+     "more": "Francesc Benet Codina i Oliver hacia 1568, tras comprar su padre la casa de montaña en 1528. Hoy alberga la delegación de la Orden de Malta en Cataluña."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Asil_Bressol_del_Nen_Jes%C3%BAs"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "current Order of Malta use: confirm before stating as fact in a live session"
+   }
+  },
+  {
+   "id": "Q21603805",
+   "walk_m": 1210,
+   "layer": 2,
+   "sources_file": "bcn-048.json",
+   "current": {
+    "title": {
+     "en": "Carrer d'en Carabassa",
+     "pt": "Carrer d'en Carabassa",
+     "es": "Calle d'en Carabassa"
+    },
+    "en": {
+     "hook": "This lane from Escudellers to Ample is named after a potter — or, by another telling, a brothel that hung a squash as its sign. What spans the street overhead?",
+     "more": "Two raised bridges that once linked manor houses to their gardens and water towers. Architect Enric Miralles had his studio here."
+    },
+    "pt": {
+     "hook": "Esta rua de Escudellers a Ample leva o nome de um oleiro — ou, noutra versão, de um bordel que pendurava uma abóbora como placa. O que atravessa a rua por cima?",
+     "more": "Duas pontes elevadas que uniam casarões aos jardins e torres de água. O arquiteto Enric Miralles tinha o ateliê aqui."
+    },
+    "es": {
+     "hook": "Esta calle de Escudellers a Ample toma el nombre de un alfarero — o, en otra versión, de un burdel que colgaba una calabaza como emblema. ¿Qué cruza la calle por encima?",
+     "more": "Dos puentes elevados que unían caserones a sus jardines y torres de agua. El arquitecto Enric Miralles tenía su estudio aquí."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carrer_d%27en_Carabassa"
+    ],
+    "confidence": "medium (single Catalan source; name origin contested)"
+   }
+  },
+  {
+   "id": "Q125881606",
+   "walk_m": 1210,
+   "layer": 3,
+   "sources_file": "bcn-049.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Vermell-Franquesa",
+     "pt": "Casa-fàbrica Vermell-Franquesa",
+     "es": "Casa-fábrica Vermell-Franquesa"
+    },
+    "en": {
+     "hook": "On Portal Nou 31 and Cortines 8, indianes maker Pere Vermell took the plot in 1771 with rights to Rec Comtal water. Who received it in emphyteusis in 1815?",
+     "more": "Domènec Franquesa i Pujaló and his son Ramon, also indianes manufacturers, after Vermell's children settled the inheritance."
+    },
+    "pt": {
+     "hook": "No Portal Nou 31 e Cortines 8, o fabricante de indianas Pere Vermell tomou a parcela em 1771 com direito às águas do Rec Comtal. Quem a recebeu em enfiteuse em 1815?",
+     "more": "Domènec Franquesa i Pujaló e o filho Ramon, também fabricantes de indianas, depois que os filhos de Vermell liquidaram a herança."
+    },
+    "es": {
+     "hook": "En Portal Nou 31 y Cortines 8, el fabricante de indianas Pere Vermell tomó la parcela en 1771 con derecho a las aguas del Rec Comtal. ¿Quién la recibió en enfiteusis en 1815?",
+     "more": "Domènec Franquesa i Pujaló y su hijo Ramon, también fabricantes de indianas, tras liquidar la herencia los hijos de Vermell."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Vermell-Franquesa"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11910015",
+   "walk_m": 1211,
+   "layer": 3,
+   "sources_file": "bcn-026.json",
+   "current": {
+    "title": {
+     "en": "Brossa Espai Escènic",
+     "pt": "Brossa Espai Escènic",
+     "es": "Brossa Espai Escènic"
+    },
+    "en": {
+     "hook": "This small Allada Vermell theatre opened in December 1997 in the old Tantarantana space. Who founded it with magician Hausson?",
+     "more": "Actor and director Hermann Bonnín. It holds about 60 people and is tied to Joan Brossa's poetic stage world and avant-garde creation."
+    },
+    "pt": {
+     "hook": "Este pequeno teatro da Allada Vermell abriu em dezembro de 1997 no antigo espaço do Tantarantana. Quem o fundou com o mágico Hausson?",
+     "more": "O ator e diretor Hermann Bonnín. Cabe cerca de 60 pessoas e está ligado ao universo cênico e poético de Joan Brossa e à criação de vanguarda."
+    },
+    "es": {
+     "hook": "Este pequeño teatro de Allada Vermell abrió en diciembre de 1997 en el antiguo espacio del Tantarantana. ¿Quién lo fundó con el mago Hausson?",
+     "more": "El actor y director Hermann Bonnín. Cabe unos 60 espectadores y está ligado al universo escénico y poético de Joan Brossa y a la creación de vanguardia."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Brossa_Espai_Esc%C3%A8nic",
+     "https://en.wikipedia.org/wiki/Brossa_Espai_Esc%C3%A8nic"
+    ],
+    "confidence": "medium (es/en; living venue)",
+    "validity": "living theatre: confirm it still operates and name/address before use"
+   }
+  },
+  {
+   "id": "Q130286824",
+   "walk_m": 1212,
+   "layer": 3,
+   "sources_file": "bcn-055.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Sala-Nadal",
+     "pt": "Casa-fàbrica Sala-Nadal",
+     "es": "Casa-fábrica Sala-Nadal"
+    },
+    "en": {
+     "hook": "Esparto weaver Jacint Esteve and glassmakers founded a short-lived calico firm here in 1736. What hotel occupies the complex now?",
+     "more": "Hotel Catalònia Born. Josep Sala later joined Bernat Glòria's company, then left in secret for another partnership."
+    },
+    "pt": {
+     "hook": "O tecelão de esparto Jacint Esteve e vidreiros fundaram aqui uma firma de indianas de curta vida em 1736. Que hotel ocupa o conjunto agora?",
+     "more": "Hotel Catalònia Born. Josep Sala depois entrou na companhia de Bernat Glòria e saiu em segredo para outra sociedade."
+    },
+    "es": {
+     "hook": "El tejedor de esparto Jacint Esteve y vidrieros fundaron aquí una firma de indianas de corta vida en 1736. ¿Qué hotel ocupa el conjunto ahora?",
+     "more": "Hotel Catalònia Born. Josep Sala luego entró en la compañía de Bernat Glòria y salió en secreto hacia otra sociedad."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Sala-Nadal"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "Hotel Catalònia Born occupancy may change: verify before naming"
+   }
+  },
+  {
+   "id": "Q47166635",
+   "walk_m": 1212,
+   "layer": 3,
+   "sources_file": "bcn-028.json",
+   "current": {
+    "title": {
+     "en": "Cases Pere Masferrer",
+     "pt": "Cases Pere Masferrer",
+     "es": "Casas Pere Masferrer"
+    },
+    "en": {
+     "hook": "In 1851 tailor Pere Masferrer ordered twin Gignàs houses from master of works Francesc Ubach. What fills the ground and mezzanine?",
+     "more": "Large round arches spanning both levels, with big corbels on the keys that carry the continuous first-floor balcony."
+    },
+    "pt": {
+     "hook": "Em 1851 o alfaiate Pere Masferrer encomendou casas gêmeas em Gignàs ao mestre de obras Francesc Ubach. O que preenche o térreo e o mezanino?",
+     "more": "Grandes arcos plenos que ocupam os dois níveis, com mísulas grandes nas chaves que sustentam o balcão contínuo do primeiro andar."
+    },
+    "es": {
+     "hook": "En 1851 el sastre Pere Masferrer encargó casas gemelas en Gignàs al maestro de obras Francesc Ubach. ¿Qué llena la planta baja y el entresuelo?",
+     "more": "Grandes arcos de medio punto que ocupan ambos niveles, con grandes ménsulas en las claves que sostienen el balcón corrido del primer piso."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Cases_Pere_Masferrer"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q131441147",
+   "walk_m": 1212,
+   "layer": 3,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Casa Francesc Camprubí",
+     "pt": "Casa Francesc Camprubí",
+     "es": "Casa Francesc Camprubí"
+    },
+    "en": {
+     "hook": "Cuban fortune from Santiago funded this Gignàs–Regomir corner for indiano Francesc Camprubí's heirs. Who designed the 1851 house?",
+     "more": "Architect Antoni Rovira i Trias, with a named crew of masons, carpenter, locksmith, glaziers and painter. Camprubí's 1846 will ordered his capital invested in property."
+    },
+    "pt": {
+     "hook": "A fortuna de Santiago de Cuba financiou este canto Gignàs–Regomir para os herdeiros do indiano Francesc Camprubí. Quem projetou a casa de 1851?",
+     "more": "O arquiteto Antoni Rovira i Trias, com equipe nomeada de pedreiros, carpinteiro, ferreiro, vidraceiros e pintor. O testamento de 1846 de Camprubí mandava investir o capital em imóveis."
+    },
+    "es": {
+     "hook": "La fortuna de Santiago de Cuba financió esta esquina Gignàs–Regomir para los herederos del indiano Francesc Camprubí. ¿Quién diseñó la casa de 1851?",
+     "more": "El arquitecto Antoni Rovira i Trias, con cuadrilla nombrada de albañiles, carpintero, cerrajero, vidrieros y pintor. El testamento de 1846 de Camprubí ordenaba invertir el capital en inmuebles."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Francesc_Camprub%C3%AD"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q131370048",
+   "walk_m": 1215,
+   "layer": 3,
+   "sources_file": "bcn-017.json",
+   "current": {
+    "title": {
+     "en": "Banc Hispano Colonial building",
+     "pt": "Edifício do Banc Hispano Colonial",
+     "es": "Edificio del Banc Hispano Colonial"
+    },
+    "en": {
+     "hook": "This was the first building on the new Via Laietana, raised for the bank that promoted the avenue. Who designed it?",
+     "more": "Enric Sagnier; planned in 1911 and finished in 1913. Crenellated towers mark the ends and the taller corner; large windows replace load-bearing walls. It now houses a hotel."
+    },
+    "pt": {
+     "hook": "Foi o primeiro prédio da nova Via Laietana, erguido para o banco que promoveu a avenida. Quem o projetou?",
+     "more": "Enric Sagnier; projetado em 1911 e concluído em 1913. Torres ameadas marcam as pontas e o canto mais alto; grandes janelas substituem muros de carga. Hoje abriga um hotel."
+    },
+    "es": {
+     "hook": "Fue el primer edificio de la nueva Via Laietana, levantado para el banco que impulsó la avenida. ¿Quién lo diseñó?",
+     "more": "Enric Sagnier; proyectado en 1911 y terminado en 1913. Torres almenadas marcan los extremos y la esquina más alta; grandes ventanales sustituyen muros de carga. Hoy alberga un hotel."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Edifici_del_Banc_Hispano_Colonial"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "hotel use: verify the current hotel name before narrating as open"
+   }
+  }
+ ]
+}

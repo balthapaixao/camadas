@@ -1,0 +1,477 @@
+{
+ "batch": "bcn-r063",
+ "city": "bcn",
+ "rewrite": true,
+ "places": [
+  {
+   "id": "Q131193968",
+   "walk_m": 1175,
+   "layer": 3,
+   "sources_file": "bcn-047.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Busquets i Partagàs",
+     "pt": "Casa-fàbrica Busquets i Partagàs",
+     "es": "Casa-fábrica Busquets i Partagàs"
+    },
+    "en": {
+     "hook": "On Basses de Sant Pere 4 a listed house-factory stands where a 16th-century dye works once took water from the Rec Comtal. What did the dye shop colour?",
+     "more": "Wool cloth. Notarial papers describe the tint with vats, bells, copper cauldrons and stone tubs before later owners rebuilt parts of the block."
+    },
+    "pt": {
+     "hook": "No Basses de Sant Pere 4 uma casa-fábrica catalogada fica onde no século XVI uma tinturaria tomava água do Rec Comtal. O que a tinturaria coloria?",
+     "more": "Panos de lã. Documentos notariais descrevem o tint com cubas, campanas, caldeiras de cobre e tinas de pedra antes de donos posteriores reconstruírem partes do quarteirão."
+    },
+    "es": {
+     "hook": "En Basses de Sant Pere 4 una casa-fábrica catalogada está donde en el siglo XVI una tintorería tomaba agua del Rec Comtal. ¿Qué teñía el obrador?",
+     "more": "Paños de lana. Papeles notariales describen el tinte con cubas, campanas, calderas de cobre y tinas de piedra antes de que dueños posteriores reconstruyeran partes de la manzana."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Busquets_i_Partag%C3%A0s"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q133828813",
+   "walk_m": 1175,
+   "layer": 3,
+   "sources_file": "bcn-055.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Massana",
+     "pt": "Casa-fàbrica Massana",
+     "es": "Casa-fábrica Massana"
+    },
+    "en": {
+     "hook": "In 1851 cotton weaver Agustí Massana bought the eastern half of the Peresteve estate and built Rec Comtal 8. Who drew the house?",
+     "more": "Master builder Benet Serra. The firm later traded as Widow and Son of Agustí Massana, making table linen and cotton goods."
+    },
+    "pt": {
+     "hook": "Em 1851 o tecelão de algodão Agustí Massana comprou a metade leste da finca Peresteve e ergueu Rec Comtal 8. Quem desenhou a casa?",
+     "more": "O mestre de obras Benet Serra. A firma depois negociou como Viúva e Filho de Agustí Massana, fazendo toalhas e tecidos de algodão."
+    },
+    "es": {
+     "hook": "En 1851 el tejedor de algodón Agustí Massana compró la mitad este de la finca Peresteve y levantó Rec Comtal 8. ¿Quién dibujó la casa?",
+     "more": "El maestro de obras Benet Serra. La firma luego operó como Viuda e Hijo de Agustí Massana, haciendo mantelería y tejidos de algodón."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Massana"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q118517080",
+   "walk_m": 1176,
+   "layer": 3,
+   "sources_file": "bcn-049.json",
+   "current": {
+    "title": {
+     "en": "Casa Pere Comas i Ricart",
+     "pt": "Casa Pere Comas i Ricart",
+     "es": "Casa Pere Comas i Ricart"
+    },
+    "en": {
+     "hook": "On Serra and Còdols, card maker Pere Comas bought this plot in 1852 and moved production here after Josep Buxareu remodelled the Serra facade. What did the 1859 inventory list?",
+     "more": "Presses, moulds for Spanish and French packs, colour stones, papers and finished cards. In 1911 Josep Graner raised four housing floors on the Còdols wing."
+    },
+    "pt": {
+     "hook": "No Serra e Còdols, o fabricante de cartas Pere Comas comprou esta parcela em 1852 e trouxe a produção após a reforma de Buxareu na fachada do Serra. O que listava o inventário de 1859?",
+     "more": "Prensas, moldes para baralhos espanhóis e franceses, pedras de cor, papéis e cartas prontas. Em 1911 Josep Graner elevou quatro andares de moradia na ala de Còdols."
+    },
+    "es": {
+     "hook": "En Serra y Còdols, el fabricante de naipes Pere Comas compró esta parcela en 1852 y trajo la producción tras la reforma de Buxareu en la fachada de Serra. ¿Qué listaba el inventario de 1859?",
+     "more": "Prensas, moldes para barajas españolas y francesas, piedras de color, papeles y naipes acabados. En 1911 Josep Graner alzó cuatro pisos de viviendas en el cuerpo de Còdols."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Pere_Comas_i_Ricart"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q117865531",
+   "walk_m": 1178,
+   "layer": 3,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Carrer de Milans",
+     "pt": "Carrer de Milans",
+     "es": "Calle de Milans"
+    },
+    "en": {
+     "hook": "This Gothic Quarter street is a listed façade set with shared stone balconies. Which family estate shaped the block?",
+     "more": "The Duran merchants held a large finca from 1700; a 1794 will tied heirs of Gertrudis de Duran against the Milans in-laws."
+    },
+    "pt": {
+     "hook": "Esta rua do Bairro Gótico é um conjunto catalogado de fachadas com balcões de pedra. Que patrimônio familiar moldou o quarteirão?",
+     "more": "Os mercadores Duran tinham uma grande finca desde 1700; um testamento de 1794 vinculou herdeiros de Gertrudis de Duran contra os parentes Milans."
+    },
+    "es": {
+     "hook": "Esta calle del Barrio Gótico es un conjunto catalogado de fachadas con balcones de piedra. ¿Qué patrimonio familiar forjó la manzana?",
+     "more": "Los mercaderes Duran tenían una gran finca desde 1700; un testamento de 1794 vinculó herederos de Gertrudis de Duran frente a los parientes Milans."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Carrer_de_Milans"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q11938072",
+   "walk_m": 1178,
+   "layer": 3,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Museu de Cultures del Món",
+     "pt": "Museu de Cultures del Món",
+     "es": "Museo de Culturas del Mundo"
+    },
+    "en": {
+     "hook": "Since early 2015 this museum occupies Palau Nadal and the Palau del Marquès de Lió on Montcada. Whose non-Western collections does it show?",
+     "more": "Those of Barcelona's Ethnological Museum and the Folch Collection, plus other private holdings. From 2018 it has been folded into the Museu Etnològic i de Cultures del Món."
+    },
+    "pt": {
+     "hook": "Desde o início de 2015 este museu ocupa o Palau Nadal e o Palau del Marquès de Lió na Montcada. De quem são as coleções não ocidentais que exibe?",
+     "more": "As do Museu Etnológico de Barcelona e da Coleção Folch, além de outros fundos privados. Desde 2018 integrou-se ao Museu Etnològic i de Cultures del Món."
+    },
+    "es": {
+     "hook": "Desde principios de 2015 este museo ocupa el Palau Nadal y el Palau del Marquès de Lió en Montcada. ¿De quiénes son las colecciones no occidentales que muestra?",
+     "more": "Las del Museo Etnológico de Barcelona y la Colección Folch, más otros fondos privados. Desde 2018 se ha integrado en el Museu Etnològic i de Cultures del Món."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Museu_de_Cultures_del_M%C3%B3n"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "living museum: verify opening status and name under Museu Etnològic i de Cultures del Món before narrating"
+   }
+  },
+  {
+   "id": "Q1050032",
+   "walk_m": 1179,
+   "layer": 0,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Museu Picasso",
+     "pt": "Museu Picasso",
+     "es": "Museo Picasso"
+    },
+    "en": {
+     "hook": "Five medieval palaces on Montcada hold more than 4,000 Picasso works. When did the museum first open to the public?",
+     "more": "9 March 1963, the first museum devoted to Picasso and the only one created in his lifetime. Friend and secretary Jaume Sabartés seeded the collection with Picasso's consent."
+    },
+    "pt": {
+     "hook": "Cinco palácios medievais na Montcada guardam mais de 4.000 obras de Picasso. Quando o museu abriu ao público pela primeira vez?",
+     "more": "Em 9 de março de 1963, o primeiro museu dedicado a Picasso e o único criado em vida dele. O amigo e secretário Jaume Sabartés iniciou a coleção com o consentimento do artista."
+    },
+    "es": {
+     "hook": "Cinco palacios medievales en Montcada guardan más de 4.000 obras de Picasso. ¿Cuándo abrió el museo al público por primera vez?",
+     "more": "El 9 de marzo de 1963, el primer museo dedicado a Picasso y el único creado en vida suya. El amigo y secretario Jaume Sabartés sembró la colección con el consentimiento del artista."
+    },
+    "sources": [
+     "https://es.wikipedia.org/wiki/Museo_Picasso_de_Barcelona",
+     "https://en.wikipedia.org/wiki/Museu_Picasso"
+    ],
+    "confidence": "high (es/en)",
+    "validity": "living museum: verify opening hours before narrating a visit"
+   }
+  },
+  {
+   "id": "Q3816124",
+   "walk_m": 1179,
+   "layer": 2,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Palau del Marquès de Lió",
+     "pt": "Palácio do Marquês de Lió",
+     "es": "Palacio del Marqués de Lió"
+    },
+    "en": {
+     "hook": "Montcada 12 has hosted the Museu de Cultures del Món with Palau Nadal since 2015. From which family did the palace take its usual name?",
+     "more": "The Marquès de Lió (also written Llo or Llió), one of several noble lines that lived here. The building fuses two plots at Montcada and Barra de Ferro around a courtyard and noble stair."
+    },
+    "pt": {
+     "hook": "Montcada 12 abriga o Museu de Cultures del Món com o Palau Nadal desde 2015. De que família o palácio tomou o nome usual?",
+     "more": "Os marqueses de Lió (também Llo ou Llió), uma das várias linhagens nobres que aqui viveram. O edifício funde dois lotes em Montcada e Barra de Ferro em torno de um pátio e escada nobre."
+    },
+    "es": {
+     "hook": "Montcada 12 alberga el Museu de Cultures del Món con el Palau Nadal desde 2015. ¿De qué familia tomó el palacio su nombre habitual?",
+     "more": "Los marqueses de Lió (también Llo o Llió), una de varias líneas nobles que vivieron aquí. El edificio fusiona dos fincas en Montcada y Barra de Ferro en torno a un patio y escalera noble."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Llo_%28Barcelona%29",
+     "https://es.wikipedia.org/wiki/Palacio_del_Marqu%C3%A9s_de_Li%C3%B3"
+    ],
+    "confidence": "medium (ca/es; English still says Disseny Hub, superseded by 2015 museum use in ca/es)"
+   }
+  },
+  {
+   "id": "Q81330280",
+   "walk_m": 1180,
+   "layer": 3,
+   "sources_file": "bcn-025.json",
+   "current": {
+    "title": {
+     "en": "Casa Salvador Puig",
+     "pt": "Casa Salvador Puig",
+     "es": "Casa Salvador Puig"
+    },
+    "en": {
+     "hook": "On Blanqueria a merchant rebuilt the street front in 1774. Who later widened the warehouse door on Carrer dels Cecs in 1806?",
+     "more": "Colonial-goods trader Gabriel Colom i Llansó, under master Joan Garrido i Julià. He had already added a pantry over the third floor in 1795."
+    },
+    "pt": {
+     "hook": "Na Blanqueria um comerciante reconstruiu a fachada em 1774. Quem depois alargou a porta do armazém na Carrer dels Cecs em 1806?",
+     "more": "O comerciante de produtos coloniais Gabriel Colom i Llansó, sob o mestre Joan Garrido i Julià. Já acrescentara uma despensa sobre o terceiro andar em 1795."
+    },
+    "es": {
+     "hook": "En Blanqueria un comerciante reedificó el frente en 1774. ¿Quién ensanchó luego la puerta del almacén en el carrer dels Cecs en 1806?",
+     "more": "El comerciante de productos coloniales Gabriel Colom i Llansó, bajo el maestro Joan Garrido i Julià. Ya había añadido una despensa sobre el tercer piso en 1795."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Salvador_Puig"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q113486467",
+   "walk_m": 1181,
+   "layer": 3,
+   "sources_file": "bcn-052.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Salgado-Güell",
+     "pt": "Casa-fàbrica Salgado-Güell",
+     "es": "Casa-fábrica Salgado-Güell"
+    },
+    "en": {
+     "hook": "In 1784 merchant Joan Salgado bought a Còdols garden and asked to build a house-factory of three floors. What became of the mill wing?",
+     "more": "It was demolished; only the dwelling part survives. The firm Armet i Salgado had started in 1782 with 26,000 pounds of capital."
+    },
+    "pt": {
+     "hook": "Em 1784 o comerciante Joan Salgado comprou um horto nos Còdols e pediu para erguer uma casa-fábrica de três andares. O que foi da nave?",
+     "more": "Foi demolida; só resta a parte de moradia. A firma Armet i Salgado havia começado em 1782 com 26.000 libras de capital."
+    },
+    "es": {
+     "hook": "En 1784 el comerciante Joan Salgado compró un huerto en Còdols y pidió construir una casa-fábrica de tres pisos. ¿Qué pasó con la nave?",
+     "more": "Se derribó; solo sobrevive la parte de viviendas. La firma Armet i Salgado había empezado en 1782 con 26.000 libras de capital."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Salgado-G%C3%BCell"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q118514208",
+   "walk_m": 1181,
+   "layer": 3,
+   "sources_file": "bcn-031.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Castanyer-Comas",
+     "pt": "Casa-fàbrica Castanyer-Comas",
+     "es": "Casa-fábrica Castanyer-Comas"
+    },
+    "en": {
+     "hook": "Tantarantana 4 joins two older houses into one listed casa-fàbrica. What did Josep Puiguriguer set up around 1770?",
+     "more": "An indianes printworks, after he took the neighbouring Alegret house in emphyteusis. The site unites the Clarina-Colomer and Alegret properties."
+    },
+    "pt": {
+     "hook": "Tantarantana 4 une duas casas antigas numa casa-fábrica catalogada. O que Josep Puiguriguer instalou por volta de 1770?",
+     "more": "Uma fábrica de indianas, depois de tomar em enfiteuse a casa vizinha dos Alegret. O solar une as propriedades Clarina-Colomer e Alegret."
+    },
+    "es": {
+     "hook": "Tantarantana 4 une dos casas antiguas en una casa-fábrica catalogada. ¿Qué instaló Josep Puiguriguer hacia 1770?",
+     "more": "Una fábrica de indianas, tras tomar en enfiteusis la casa vecina de los Alegret. El solar une las propiedades Clarina-Colomer y Alegret."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Castanyer-Comas"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q118558956",
+   "walk_m": 1184,
+   "layer": 3,
+   "sources_file": "bcn-035.json",
+   "current": {
+    "title": {
+     "en": "Casa-fàbrica Eudald Fargas",
+     "pt": "Casa-fàbrica Eudald Fargas",
+     "es": "Casa-fábrica Eudald Fargas"
+    },
+    "en": {
+     "hook": "Sant Agustí Vell 15 stands on part of the old municipal bakehouse site. Who commissioned Josep Buxareu's 1846 house-factory?",
+     "more": "Farrier-veterinarian Eudald Fargas, proto-albéitar of Catalonia. The build erased a stretch of the square's arcade and set the façade a few palms back."
+    },
+    "pt": {
+     "hook": "Sant Agustí Vell 15 fica em parte do solar da antiga padaria municipal. Quem encomendou a casa-fábrica de Josep Buxareu em 1846?",
+     "more": "O ferrador-veterinário Eudald Fargas, proto-albéitar da Catalunha. A obra apagou um trecho da arcada da praça e recuou a fachada alguns palmos."
+    },
+    "es": {
+     "hook": "Sant Agustí Vell 15 está en parte del solar de la antigua tahona municipal. ¿Quién encargó la casa-fábrica de Josep Buxareu en 1846?",
+     "more": "El herrador-veterinario Eudald Fargas, proto-albéitar de Cataluña. La obra borró un tramo de la arquería de la plaza y retranqueó la fachada unos palmos."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Eudald_Fargas"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "2026 water-damage evacuation reported: verify building access and habitability before use"
+   }
+  },
+  {
+   "id": "Q47170366",
+   "walk_m": 1186,
+   "layer": 2,
+   "sources_file": "bcn-014.json",
+   "current": {
+    "title": {
+     "en": "Palau Berenguer d'Aguilar",
+     "pt": "Palau Berenguer d'Aguilar",
+     "es": "Palacio Berenguer d'Aguilar"
+    },
+    "en": {
+     "hook": "The Picasso Museum's core palace on Montcada first appears in a 1263 wall dispute. Which family's black cauldron arms were found on the oldest ceiling beams?",
+     "more": "The Caldes, later replaced by the Lledó nettle arms. In 1335 Pere de Lledó's executors sold the house to merchant Pere de Mitjavila for 1,860 pounds."
+    },
+    "pt": {
+     "hook": "O palácio central do Museu Picasso na Montcada aparece num litígio de parede de 1263. De que família eram os brasões da caldeira negra nas vigas mais antigas?",
+     "more": "Os Caldes, depois substituídos pelos lledoners dos Lledó. Em 1335 os testamenteiros de Pere de Lledó venderam a casa ao mercador Pere de Mitjavila por 1.860 libras."
+    },
+    "es": {
+     "hook": "El palacio central del Museo Picasso en Montcada aparece en un litigio de medianera de 1263. ¿De qué familia eran los escudos de la caldera negra en las vigas más antiguas?",
+     "more": "Los Caldes, luego sustituidos por los lledoners de los Lledó. En 1335 los albaceas de Pere de Lledó vendieron la casa al mercader Pere de Mitjavila por 1.860 libras."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_Berenguer_d%27Aguilar"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q122179783",
+   "walk_m": 1186,
+   "layer": 3,
+   "sources_file": "bcn-030.json",
+   "current": {
+    "title": {
+     "en": "Casa Miquel Diumenjó",
+     "pt": "Casa Miquel Diumenjó",
+     "es": "Casa Miquel Diumenjó"
+    },
+    "en": {
+     "hook": "Only the main façade remains of blanquer Miquel Diumenjó's Tantarantana house. What 1861 collapse reshaped the plot?",
+     "more": "A stretch of the Rec Comtal vault fell, threatening the neighbour; Rovira i Trias and Rogent split the damaged land, and Diumenjó rebuilt his side in 1861–62."
+    },
+    "pt": {
+     "hook": "Só resta a fachada principal da casa do blanquer Miquel Diumenjó na Tantarantana. Que desabamento de 1861 redesenhou o lote?",
+     "more": "Um trecho da abóbada do Rec Comtal caiu e ameaçou o vizinho; Rovira i Trias e Rogent dividiram o terreno danificado, e Diumenjó reconstruiu o seu lado em 1861–62."
+    },
+    "es": {
+     "hook": "Solo queda la fachada principal de la casa del blanquer Miquel Diumenjó en Tantarantana. ¿Qué derrumbe de 1861 redibujó la parcela?",
+     "more": "Un tramo de la bóveda del Rec Comtal cayó y amenazó al vecino; Rovira i Trias y Rogent dividieron el terreno dañado, y Diumenjó reconstruyó su lado en 1861–62."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Miquel_Diumenj%C3%B3"
+    ],
+    "confidence": "medium (single Catalan source; façade only)"
+   }
+  },
+  {
+   "id": "Q47166633",
+   "walk_m": 1189,
+   "layer": 2,
+   "sources_file": "bcn-039.json",
+   "current": {
+    "title": {
+     "en": "Casa Llaurador",
+     "pt": "Casa Llaurador",
+     "es": "Casa Llaurador"
+    },
+    "en": {
+     "hook": "This Avinyó–Carabassa house once had a bridge over the side street. Who bought the houses and bridge in 1768?",
+     "more": "Josep de Llaurador i de Vilana-Perles, for 15,000 Barcelona pounds. In 1830 the Royal College of Pharmacy of Sant Victorià moved in, with a botanical garden across Carabassa."
+    },
+    "pt": {
+     "hook": "Esta casa Avinyó–Carabassa já teve uma ponte sobre a rua lateral. Quem comprou as casas e a ponte em 1768?",
+     "more": "Josep de Llaurador i de Vilana-Perles, por 15.000 libras barcelonesas. Em 1830 instalou-se o Real Colégio de Farmácia de Sant Victorià, com jardim botânico do outro lado do Carabassa."
+    },
+    "es": {
+     "hook": "Esta casa Avinyó–Carabassa tuvo un puente sobre la calle lateral. ¿Quién compró las casas y el puente en 1768?",
+     "more": "Josep de Llaurador i de Vilana-Perles, por 15.000 libras barcelonesas. En 1830 se instaló el Real Colegio de Farmacia de Sant Victorià, con jardín botánico al otro lado de Carabassa."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_Llaurador"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q47170361",
+   "walk_m": 1190,
+   "layer": 3,
+   "sources_file": "bcn-013.json",
+   "current": {
+    "title": {
+     "en": "Casa del Baró de Castellet",
+     "pt": "Casa do Barão de Castellet",
+     "es": "Casa del Barón de Castellet"
+    },
+    "en": {
+     "hook": "Montcada 17 now belongs to the Picasso Museum complex. How far back does the first written mention of this house go?",
+     "more": "To 1263, when Guillem de Caldes argued with Martí de Montcada over shared-wall works with no. 15. Later merchants and nobles passed it until it entered the museum group."
+    },
+    "pt": {
+     "hook": "Montcada 17 hoje faz parte do complexo do Museu Picasso. Até quando remonta a primeira menção escrita desta casa?",
+     "more": "A 1263, quando Guillem de Caldes discutiu com Martí de Montcada obras na parede comum com o nº 15. Depois mercadores e nobres a transmitiram até entrar no grupo do museu."
+    },
+    "es": {
+     "hook": "Montcada 17 forma hoy parte del complejo del Museo Picasso. ¿Hasta cuándo remonta la primera mención escrita de esta casa?",
+     "more": "A 1263, cuando Guillem de Caldes discutió con Martí de Montcada obras en la medianera con el nº 15. Luego mercaderes y nobles la transmitieron hasta entrar en el grupo del museo."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Casa_del_Bar%C3%B3_de_Castellet"
+    ],
+    "confidence": "medium (single Catalan source)"
+   }
+  },
+  {
+   "id": "Q19257174",
+   "walk_m": 1191,
+   "layer": 2,
+   "sources_file": "bcn-080.json",
+   "current": {
+    "title": {
+     "en": "Palau del Marquès de Santa Isabel",
+     "pt": "Palácio do Marquês de Santa Isabel",
+     "es": "Palacio del Marqués de Santa Isabel"
+    },
+    "en": {
+     "hook": "On Passeig de Sant Joan and Diputació, Josep Fontserè built this 1883–84 palace for textile maker Frederic Ricart. Whose HQ was it from 1920?",
+     "more": "Aigües de Barcelona, with later reforms by Francesc de Paula del Villar i Carmona. Since November 2007 it houses the Generalitat Interior department; a Civil War shelter opens on rare visits."
+    },
+    "pt": {
+     "hook": "No Passeig de Sant Joan e Diputació, Josep Fontserè ergueu este palácio de 1883–84 para o fabricante Frederic Ricart. De quem foi a sede a partir de 1920?",
+     "more": "Aigües de Barcelona, com reformas posteriores de Francesc de Paula del Villar i Carmona. Desde novembro de 2007 abriga Interior da Generalitat; um refúgio da Guerra Civil abre em visitas pontuais."
+    },
+    "es": {
+     "hook": "En el Passeig de Sant Joan y Diputació, Josep Fontserè levantó este palacio de 1883–84 para el fabricante Frederic Ricart. ¿De quién fue la sede desde 1920?",
+     "more": "Aigües de Barcelona, con reformas posteriores de Francesc de Paula del Villar i Carmona. Desde noviembre de 2007 alberga Interior de la Generalitat; un refugio de la Guerra Civil abre en visitas puntuales."
+    },
+    "sources": [
+     "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Santa_Isabel"
+    ],
+    "confidence": "medium (single Catalan source)",
+    "validity": "government offices; shelter visits are occasional—do not promise access"
+   }
+  }
+ ]
+}

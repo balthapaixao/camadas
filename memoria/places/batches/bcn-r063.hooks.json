@@ -1,0 +1,412 @@
+{
+ "batch": "bcn-r063",
+ "pivot": "en",
+ "written": "2026-12-09 by Claude Code + Claude Opus 5.5",
+ "reviewed": false,
+ "places": {
+  "Q131193968": {
+   "title": {
+    "en": "Casa-fàbrica Busquets i Partagàs",
+    "pt": "Casa-fàbrica Busquets i Partagàs",
+    "es": "Casa-fábrica Busquets i Partagàs"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de les Basses de Sant Pere, number 4. In the 1500s there was a dye works here, taking its water from the old channel, where wool cloth was coloured.",
+    "more": "An old notary's paper lists what it held: four vats with their hoods, big copper cauldrons, stone tubs and large kneading troughs. Over the next centuries the houses were split and rebuilt many times."
+   },
+   "pt": {
+    "hook": "Carrer de les Basses de Sant Pere, número 4. No século dezesseis havia aqui uma tinturaria que pegava água do antigo canal, onde se tingiam panos de lã.",
+    "more": "Um velho documento de notário lista o que ela tinha: quatro tinas com as suas campânulas, grandes caldeirões de cobre, tanques de pedra e enormes amassadeiras. Nos séculos seguintes as casas foram divididas e refeitas muitas vezes."
+   },
+   "es": {
+    "hook": "Carrer de les Basses de Sant Pere, número 4. En el siglo dieciséis había aquí un tinte que tomaba agua del viejo canal, donde se teñían paños de lana.",
+    "more": "Un viejo documento notarial enumera lo que tenía: cuatro tinas con sus campanas, grandes calderas de cobre, pilas de piedra y enormes artesas. En los siglos siguientes las casas se dividieron y rehicieron muchas veces."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Busquets_i_Partag%C3%A0s"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de les Basses de Sant Pere, 4"
+  },
+  "Q133828813": {
+   "title": {
+    "en": "Casa-fàbrica Massana",
+    "pt": "Casa-fàbrica Massana",
+    "es": "Casa-fábrica Massana"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer del Rec Comtal, numbers 8 to 10. In 1851 a cotton weaver from Santpedor, Agustí Massana, bought half of an old estate at auction and built this house with its factory.",
+    "more": "The master builder Benet Serra drew it. After his death his widow and son carried on, making table linen of every kind, in linen and cotton, plain and damask."
+   },
+   "pt": {
+    "hook": "Carrer del Rec Comtal, números 8 a 10. Em 1851 um tecelão de algodão de Santpedor, Agustí Massana, comprou num leilão metade de uma propriedade antiga e construiu esta casa com a fábrica.",
+    "more": "O mestre de obras Benet Serra a desenhou. Depois da morte dele, a viúva e o filho continuaram, fazendo roupa de mesa de todo tipo, de linho e algodão, lisa e adamascada."
+   },
+   "es": {
+    "hook": "Carrer del Rec Comtal, números 8 a 10. En 1851 un tejedor de algodón de Santpedor, Agustí Massana, compró en subasta la mitad de una finca antigua y construyó esta casa con su fábrica.",
+    "more": "La dibujó el maestro de obras Benet Serra. A su muerte, la viuda y el hijo siguieron, haciendo mantelería de todas clases, de hilo y algodón, lisa y adamascada."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Massana"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer del Rec Comtal, 8-10"
+  },
+  "Q118517080": {
+   "title": {
+    "en": "Casa Pere Comas i Ricart",
+    "pt": "Casa Pere Comas i Ricart",
+    "es": "Casa Pere Comas i Ricart"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer d'en Serra, number 12. In 1852 a maker of playing cards, Pere Comas, bought this house, had its front decorated with terracotta, and moved his workshop here.",
+    "more": "When he died in 1859 his widow listed everything in the factory: presses, an engraving press, burnishers, brushes, scissors big and small, and the moulds for Spanish and French packs."
+   },
+   "pt": {
+    "hook": "Carrer d'en Serra, número 12. Em 1852 um fabricante de cartas de baralho, Pere Comas, comprou esta casa, decorou a fachada com terracota e mudou a oficina para cá.",
+    "more": "Quando ele morreu em 1859 a viúva listou tudo o que havia na fábrica: prensas, uma prensa de gravura, brunidores, pincéis, tesouras grandes e pequenas, e os moldes dos baralhos espanhol e francês."
+   },
+   "es": {
+    "hook": "Carrer d'en Serra, número 12. En 1852 un fabricante de naipes, Pere Comas, compró esta casa, decoró la fachada con terracota y trasladó aquí su taller.",
+    "more": "Al morir en 1859 su viuda hizo inventario de la fábrica: prensas, un tórculo, bruñidores, pinceles, tijeras grandes y pequeñas, y los moldes de las barajas española y francesa."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Pere_Comas_i_Ricart"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer d'en Serra, 12"
+  },
+  "Q117865531": {
+   "title": {
+    "en": "Carrer de Milans",
+    "pt": "Carrer de Milans",
+    "es": "Calle de Milans"
+   },
+   "style": 2,
+   "en": {
+    "hook": "The houses along this short street share one continuous front, like a single building, with long balconies on the first floor and little terracotta flowers near the corners.",
+    "more": "The land belonged to the Duran merchants from 1700. Jaume de Duran, a supporter of King Philip the Fifth, launched a big public subscription in 1735 to pay for the Urgell canal."
+   },
+   "pt": {
+    "hook": "As casas desta rua curta dividem uma fachada contínua, como se fossem um prédio só, com varandas compridas no primeiro andar e florzinhas de terracota perto das esquinas.",
+    "more": "O terreno era dos mercadores Duran desde 1700. Jaume de Duran, partidário do rei Filipe Quinto, lançou em 1735 uma grande subscrição pública para pagar o canal de Urgell."
+   },
+   "es": {
+    "hook": "Las casas de esta calle corta comparten una fachada continua, como un solo edificio, con balconadas largas en el primer piso y florecillas de terracota cerca de las esquinas.",
+    "more": "El terreno fue de los mercaderes Duran desde 1700. Jaume de Duran, partidario del rey Felipe Quinto, lanzó en 1735 una gran suscripción pública para pagar el canal de Urgell."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Carrer_de_Milans"
+   ],
+   "confidence": "medium (single Catalan source)"
+  },
+  "Q11938072": {
+   "title": {
+    "en": "Museu de Cultures del Món",
+    "pt": "Museu de Cultures del Món",
+    "es": "Museo de Culturas del Mundo"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de Montcada, numbers 12 to 14. Two old palaces here hold the Museum of World Cultures, opened in 2015, with art from Africa, Asia, Oceania and the Americas.",
+    "more": "The pieces come from the city's Ethnological Museum, which sent twenty-two collecting expeditions between 1952 and 1976, and from the private Folch collection."
+   },
+   "pt": {
+    "hook": "Carrer de Montcada, números 12 a 14. Dois palácios antigos aqui abrigam o Museu de Culturas do Mundo, aberto em 2015, com arte da África, da Ásia, da Oceania e das Américas.",
+    "more": "As peças vêm do Museu Etnológico da cidade, que mandou vinte e duas expedições de coleta entre 1952 e 1976, e da coleção particular Folch."
+   },
+   "es": {
+    "hook": "Carrer de Montcada, números 12 a 14. Dos palacios antiguos albergan aquí el Museo de Culturas del Mundo, abierto en 2015, con arte de África, Asia, Oceanía y América.",
+    "more": "Las piezas vienen del Museo Etnológico de la ciudad, que hizo veintidós campañas de recogida entre 1952 y 1976, y de la colección privada Folch."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Museu_de_Cultures_del_M%C3%B3n"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "living museum: verify opening status and name under Museu Etnològic i de Cultures del Món before narrating",
+   "address": "Carrer de Montcada, 12-14"
+  },
+  "Q1050032": {
+   "title": {
+    "en": "Museu Picasso",
+    "pt": "Museu Picasso",
+    "es": "Museo Picasso"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Five medieval palaces in a row hold more than four thousand works by Picasso, the best collection in the world from his youth. The museum opened on the ninth of March 1963.",
+    "more": "It was the first museum devoted to Picasso, and the only one created while he was alive. The idea came from his friend and secretary Jaume Sabartés, who gave his own collection to start it."
+   },
+   "pt": {
+    "hook": "Cinco palácios medievais em fila guardam mais de quatro mil obras de Picasso, a coleção mais completa do mundo da juventude dele. O museu abriu em nove de março de 1963.",
+    "more": "Foi o primeiro museu dedicado a Picasso, e o único criado com ele ainda vivo. A ideia veio do amigo e secretário dele, Jaume Sabartés, que doou a própria coleção para começar."
+   },
+   "es": {
+    "hook": "Cinco palacios medievales en fila guardan más de cuatro mil obras de Picasso, la colección más completa del mundo de su juventud. El museo abrió el nueve de marzo de 1963.",
+    "more": "Fue el primer museo dedicado a Picasso, y el único creado en vida del pintor. La idea fue de su amigo y secretario Jaume Sabartés, que donó su propia colección para empezar."
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Picasso_de_Barcelona",
+    "https://en.wikipedia.org/wiki/Museu_Picasso"
+   ],
+   "confidence": "high (es/en)",
+   "validity": "living museum: verify opening hours before narrating a visit"
+  },
+  "Q3816124": {
+   "title": {
+    "en": "Palau del Marquès de Lió",
+    "pt": "Palácio do Marquês de Lió",
+    "es": "Palacio del Marqués de Lió"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de Montcada, number 12. This palace is two old houses joined into one, and you can still see the line between them on the front, and again under the eaves.",
+    "more": "Several noble families lived here, and it keeps the name of the marquis of Llió. Inside, the rooms are set around a central courtyard, with a grand stair up to the first floor."
+   },
+   "pt": {
+    "hook": "Carrer de Montcada, número 12. Este palácio são duas casas antigas unidas numa só, e ainda dá para ver a linha entre elas na fachada, e de novo sob o beiral.",
+    "more": "Várias famílias nobres moraram aqui, e ele guarda o nome do marquês de Llió. Lá dentro, as salas ficam em volta de um pátio central, com uma escadaria nobre até o primeiro andar."
+   },
+   "es": {
+    "hook": "Carrer de Montcada, número 12. Este palacio son dos casas antiguas unidas en una, y aún se ve la línea entre ellas en la fachada, y otra vez bajo el alero.",
+    "more": "Aquí vivieron varias familias nobles, y conserva el nombre del marqués de Llió. Dentro, las salas rodean un patio central, con una escalera noble hasta el primer piso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Llo_%28Barcelona%29",
+    "https://es.wikipedia.org/wiki/Palacio_del_Marqu%C3%A9s_de_Li%C3%B3"
+   ],
+   "confidence": "medium (ca/es; English still says Disseny Hub, superseded by 2015 museum use in ca/es)",
+   "address": "Carrer de Montcada, 12"
+  },
+  "Q81330280": {
+   "title": {
+    "en": "Casa Salvador Puig",
+    "pt": "Casa Salvador Puig",
+    "es": "Casa Salvador Puig"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de la Blanqueria, number 14. A merchant, Salvador Puig, rebuilt this front in 1774. Look up at the scratched plaster: little cupids standing on pedestals.",
+    "more": "Later a trader in goods from the colonies, Gabriel Colom, owned it and kept asking for changes: a pantry on the top floor, a wider stair door, and in 1806 a wider warehouse door at the back."
+   },
+   "pt": {
+    "hook": "Carrer de la Blanqueria, número 14. Um comerciante, Salvador Puig, refez esta fachada em 1774. Olhe o reboco raspado lá em cima: cupidos em pé sobre pedestais.",
+    "more": "Depois um comerciante de produtos coloniais, Gabriel Colom, foi o dono e não parou de pedir mudanças: uma despensa no último andar, a porta da escada mais larga e, em 1806, uma porta de armazém maior nos fundos."
+   },
+   "es": {
+    "hook": "Carrer de la Blanqueria, número 14. Un comerciante, Salvador Puig, rehízo esta fachada en 1774. Mira los esgrafiados de arriba: amorcillos de pie sobre pedestales.",
+    "more": "Luego fue de un comerciante de productos coloniales, Gabriel Colom, que no paró de pedir cambios: una despensa en el último piso, la puerta de la escalera más ancha y, en 1806, una puerta de almacén mayor detrás."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Salvador_Puig"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de la Blanqueria, 14"
+  },
+  "Q113486467": {
+   "title": {
+    "en": "Casa-fàbrica Salgado-Güell",
+    "pt": "Casa-fàbrica Salgado-Güell",
+    "es": "Casa-fábrica Salgado-Güell"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer dels Còdols, number 16. In 1784 the merchant Joan Salgado bought a garden here and built a house with a factory of printed cotton, three floors over the ground floor.",
+    "more": "He and his partner had founded the company in 1782 under the protection of Saint Anthony of Padua and the souls in Purgatory. The factory part was later pulled down, and only the homes survive."
+   },
+   "pt": {
+    "hook": "Carrer dels Còdols, número 16. Em 1784 o comerciante Joan Salgado comprou uma horta aqui e construiu uma casa com fábrica de chita, de três andares sobre o térreo.",
+    "more": "Ele e o sócio tinham fundado a empresa em 1782 sob a proteção de Santo Antônio de Pádua e das almas do Purgatório. A parte da fábrica foi derrubada depois, e só sobraram as moradias."
+   },
+   "es": {
+    "hook": "Carrer dels Còdols, número 16. En 1784 el comerciante Joan Salgado compró un huerto aquí y levantó una casa con fábrica de indianas, de tres pisos sobre la planta baja.",
+    "more": "Él y su socio habían fundado la empresa en 1782 bajo la protección de San Antonio de Padua y las almas del Purgatorio. La parte de la fábrica se derribó después, y solo quedan las viviendas."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Salgado-G%C3%BCell"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer dels Còdols, 16"
+  },
+  "Q118514208": {
+   "title": {
+    "en": "Casa-fàbrica Castanyer-Comas",
+    "pt": "Casa-fàbrica Castanyer-Comas",
+    "es": "Casa-fábrica Castanyer-Comas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer d'en Tantarantana, number 4. This building joins two older houses. In one lived the Clarina family, with twelve children, and one daughter, Madrona Clarina, was later called venerable.",
+    "more": "In 1688 the heiress married the merchant Joan Puiguriguer. In 1770 their son took on the house next door too, and the two properties became one."
+   },
+   "pt": {
+    "hook": "Carrer d'en Tantarantana, número 4. Este prédio junta duas casas mais antigas. Numa delas morava a família Clarina, com doze filhos, e uma filha, Madrona Clarina, foi depois chamada de venerável.",
+    "more": "Em 1688 a herdeira se casou com o comerciante Joan Puiguriguer. Em 1770 o filho deles ficou também com a casa vizinha, e as duas propriedades viraram uma."
+   },
+   "es": {
+    "hook": "Carrer d'en Tantarantana, número 4. Este edificio une dos casas más antiguas. En una vivía la familia Clarina, que tuvo doce hijos, y una hija, Madrona Clarina, fue luego llamada venerable.",
+    "more": "En 1688 la heredera se casó con el comerciante Joan Puiguriguer. En 1770 su hijo se quedó también con la casa vecina, y las dos propiedades se hicieron una."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Castanyer-Comas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer d'en Tantarantana, 4"
+  },
+  "Q118558956": {
+   "title": {
+    "en": "Casa-fàbrica Eudald Fargas",
+    "pt": "Casa-fàbrica Eudald Fargas",
+    "es": "Casa-fábrica Eudald Fargas"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Plaça de Sant Agustí Vell, number 15. Eudald Fargas, a farrier and horse doctor, became chief examiner of Catalan vets in 1825, and a report said he passed over twelve hundred in five months.",
+    "more": "Most of them, it said, knew little of the trade. In 1846 he had this house and workshop built on part of the old city bakery, and a stretch of the square's arcade disappeared with it."
+   },
+   "pt": {
+    "hook": "Plaça de Sant Agustí Vell, número 15. Eudald Fargas, ferrador e veterinário, virou examinador dos veterinários catalães em 1825, e um relatório diz que aprovou mais de mil e duzentos em cinco meses.",
+    "more": "A maioria, dizia, sabia pouco do ofício. Em 1846 ele mandou fazer esta casa com oficina sobre parte da antiga padaria municipal, e um trecho das arcadas da praça sumiu com ela."
+   },
+   "es": {
+    "hook": "Plaça de Sant Agustí Vell, número 15. Eudald Fargas, herrador y veterinario, fue examinador de veterinarios catalanes desde 1825, y un informe dice que aprobó a más de mil doscientos en cinco meses.",
+    "more": "La mayoría, decía, sabía poco del oficio. En 1846 se hizo construir esta casa taller sobre parte de la antigua panadería municipal, y con ella desapareció un tramo de los porches de la plaza."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa-f%C3%A0brica_Eudald_Fargas"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "2026 water-damage evacuation reported: verify building access and habitability before use",
+   "address": "Plaça de Sant Agustí Vell, 15"
+  },
+  "Q47170366": {
+   "title": {
+    "en": "Palau Berenguer d'Aguilar",
+    "pt": "Palau Berenguer d'Aguilar",
+    "es": "Palacio Berenguer d'Aguilar"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de Montcada, number 15. When this palace was restored, the oldest painted beams showed a black cauldron on gold, the arms of the Caldes family, who lived here in 1263.",
+    "more": "Later those arms were replaced by nettle trees, the sign of the Lledó family. In 1335 the house was sold to a merchant who died of the plague in 1347. Today it is the heart of the Picasso Museum."
+   },
+   "pt": {
+    "hook": "Carrer de Montcada, número 15. Quando este palácio foi restaurado, as vigas pintadas mais antigas mostraram um caldeirão preto sobre fundo de ouro, o brasão da família Caldes, que morava aqui em 1263.",
+    "more": "Depois esse brasão foi trocado por lódãos, a árvore símbolo da família Lledó. Em 1335 a casa foi vendida a um mercador que morreu de peste em 1347. Hoje é o coração do Museu Picasso."
+   },
+   "es": {
+    "hook": "Carrer de Montcada, número 15. Al restaurar este palacio, las vigas pintadas más antiguas mostraron una caldera negra sobre oro, el escudo de la familia Caldes, que vivía aquí en 1263.",
+    "more": "Luego ese escudo se cambió por almeces, el árbol de la familia Lledó. En 1335 la casa se vendió a un mercader que murió de la peste en 1347. Hoy es el corazón del Museo Picasso."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_Berenguer_d%27Aguilar"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de Montcada, 15"
+  },
+  "Q122179783": {
+   "title": {
+    "en": "Casa Miquel Diumenjó",
+    "pt": "Casa Miquel Diumenjó",
+    "es": "Casa Miquel Diumenjó"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Corner of Carrer d'en Tantarantana and Carrer de l'Allada-Vermell. Only the front is left of the house of a tanner, Miquel Diumenjó, who also made glue here.",
+    "more": "Early in 1861 part of the vault over the old water channel caved in under this street and cracked the house next door. Architects split that plot in two, and Diumenjó rebuilt on his half."
+   },
+   "pt": {
+    "hook": "Esquina do Carrer d'en Tantarantana com o Carrer de l'Allada-Vermell. Só sobrou a fachada da casa de um curtidor, Miquel Diumenjó, que também fazia cola aqui.",
+    "more": "No começo de 1861 um trecho da abóbada sobre o antigo canal desabou embaixo desta rua e rachou a casa vizinha. Arquitetos dividiram aquele terreno em dois, e Diumenjó reconstruiu na sua metade."
+   },
+   "es": {
+    "hook": "Esquina de la calle d'en Tantarantana con la de l'Allada-Vermell. Solo queda la fachada de la casa de un curtidor, Miquel Diumenjó, que también hacía cola aquí.",
+    "more": "A principios de 1861 se hundió un tramo de la bóveda del viejo canal bajo esta calle y dañó la casa vecina. Unos arquitectos partieron ese solar en dos, y Diumenjó reconstruyó en su mitad."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Miquel_Diumenj%C3%B3"
+   ],
+   "confidence": "medium (single Catalan source; façade only)",
+   "address": "Corner of Carrer d'en Tantarantana and Carrer de l'Allada-Vermell"
+  },
+  "Q47166633": {
+   "title": {
+    "en": "Casa Llaurador",
+    "pt": "Casa Llaurador",
+    "es": "Casa Llaurador"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Corner of Carrer d'Avinyó and Carrer d'en Carabassa. This house is also called the house of the bridge, after the little bridge that crosses Carrer d'en Carabassa to a garden on the other side.",
+    "more": "Josep de Llaurador bought the houses, the bridge and the garden in 1768 for fifteen thousand pounds. In 1830 the Royal College of Pharmacy moved in, with its botanical garden across the lane."
+   },
+   "pt": {
+    "hook": "Esquina do Carrer d'Avinyó com o Carrer d'en Carabassa. Esta casa também é chamada casa da ponte, pela pontezinha que cruza o Carrer d'en Carabassa até um jardim do outro lado.",
+    "more": "Josep de Llaurador comprou as casas, a ponte e o jardim em 1768 por quinze mil libras. Em 1830 o Real Colégio de Farmácia se instalou aqui, com o jardim botânico do outro lado do beco."
+   },
+   "es": {
+    "hook": "Esquina de la calle d'Avinyó con la d'en Carabassa. Esta casa también se llama casa del puente, por el puentecito que cruza la calle d'en Carabassa hasta un jardín al otro lado.",
+    "more": "Josep de Llaurador compró las casas, el puente y el huerto en 1768 por quince mil libras. En 1830 se instaló aquí el Real Colegio de Farmacia, con su jardín botánico al otro lado del callejón."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_Llaurador"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Corner of Carrer d'Avinyó and Carrer d'en Carabassa"
+  },
+  "Q47170361": {
+   "title": {
+    "en": "Casa del Baró de Castellet",
+    "pt": "Casa do Barão de Castellet",
+    "es": "Casa del Barón de Castellet"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Carrer de Montcada, number 17. This house is first recorded in 1263, in a quarrel between neighbours over works on the wall it shares with number 15. Today it is part of the Picasso Museum.",
+    "more": "Over the centuries it passed from merchant to merchant, until in 1629 it went to Acaci Antoni de Ripoll, just as his daughter married the son of the owner of the Palau Nadal."
+   },
+   "pt": {
+    "hook": "Carrer de Montcada, número 17. Esta casa aparece pela primeira vez em 1263, numa briga entre vizinhos por obras na parede que ela divide com o número 15. Hoje faz parte do Museu Picasso.",
+    "more": "Ao longo dos séculos passou de mercador em mercador, até que em 1629 foi para Acaci Antoni de Ripoll, bem quando a filha dele se casava com o filho do dono do Palau Nadal."
+   },
+   "es": {
+    "hook": "Carrer de Montcada, número 17. Esta casa aparece por primera vez en 1263, en una disputa entre vecinos por obras en la pared que comparte con el número 15. Hoy forma parte del Museo Picasso.",
+    "more": "Con los siglos pasó de mercader en mercader, hasta que en 1629 fue de Acaci Antoni de Ripoll, justo cuando su hija se casaba con el hijo del dueño del Palau Nadal."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Casa_del_Bar%C3%B3_de_Castellet"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "address": "Carrer de Montcada, 17"
+  },
+  "Q19257174": {
+   "title": {
+    "en": "Palau del Marquès de Santa Isabel",
+    "pt": "Palácio do Marquês de Santa Isabel",
+    "es": "Palacio del Marqués de Santa Isabel"
+   },
+   "style": 2,
+   "en": {
+    "hook": "Passeig de Sant Joan, numbers 39 to 41. Josep Fontserè built this small palace with a garden in 1883 and 1884 for a textile maker, Frederic Ricart, who died before it was finished.",
+    "more": "From 1920 it was the head office of the Barcelona water company. During the Civil War an air raid shelter was dug here, opened for visits now and then. Since 2007 it holds the Catalan Interior department."
+   },
+   "pt": {
+    "hook": "Passeig de Sant Joan, números 39 a 41. Josep Fontserè construiu este palacete com jardim em 1883 e 1884 para um industrial têxtil, Frederic Ricart, que morreu antes de a obra acabar.",
+    "more": "A partir de 1920 foi a sede da companhia de águas de Barcelona. Na Guerra Civil cavaram aqui um abrigo antiaéreo, que às vezes abre para visitas. Desde 2007 abriga o departamento do Interior da Generalitat."
+   },
+   "es": {
+    "hook": "Passeig de Sant Joan, números 39 a 41. Josep Fontserè construyó este palacete con jardín en 1883 y 1884 para un fabricante textil, Frederic Ricart, que murió antes de acabarlo.",
+    "more": "Desde 1920 fue la sede de Aigües de Barcelona. En la Guerra Civil se excavó aquí un refugio antiaéreo, que abre de vez en cuando a las visitas. Desde 2007 alberga el departamento de Interior de la Generalitat."
+   },
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Palau_del_Marqu%C3%A8s_de_Santa_Isabel"
+   ],
+   "confidence": "medium (single Catalan source)",
+   "validity": "government offices; shelter visits are occasional—do not promise access",
+   "address": "Passeig de Sant Joan, 39-41"
+  }
+ }
+}
